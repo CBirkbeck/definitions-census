@@ -558,6 +558,7 @@ Also: First nonzero Laplace eigenvalue.
 For a nonnegative self-adjoint Laplace realization having a least strictly positive eigenvalue, its first positive Laplace eigenvalue is that least value. On a connected closed manifold the eigenvalues are listed with multiplicity as 0=λ₀<λ₁≤λ₂≤⋯, so this value is λ₁.
 
 Built on: Self-adjoint Laplace–Beltrami operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianGeometry §R5c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [SchrodingerOperatorsAndSpectralTypes §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower); [CanonicalModelsAndGonality §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Will Hide, Michael Magee, *Near optimal spectral gaps for hyperbolic surfaces*, Annals of Mathematics 198 (2023), no. 2](https://doi.org/10.4007/annals.2023.198.2.6): as First positive Laplace eigenvalue (connected closed hyperbolic surface)
@@ -568,6 +569,7 @@ Also: Second Neumann eigenfunction; mu_2-eigenfunction.
 A first positive Neumann eigenfunction is any nonzero Neumann eigenfunction whose eigenvalue is the least strictly positive Neumann eigenvalue. No sign, L² normalization or preferred basis of this eigenspace is implicit.
 
 Built on: First positive Neumann eigenvalue; Neumann eigenfunction.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Second Neumann eigenfunction (real second Neumann eigenfunction on a triangle)
@@ -578,6 +580,7 @@ Also: Second Neumann eigenvalue; mu_2.
 For a connected bounded Lipschitz domain, the first positive Neumann eigenvalue is the least strictly positive λ admitting a Neumann eigenfunction. If eigenvalues are listed with multiplicity starting at μ₁=0, it is μ₂; if the list starts at λ₀=0, it is λ₁.
 
 Built on: Neumann eigenfunction.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Second Neumann eigenvalue (Euclidean triangle, multiplicity allowed)
@@ -588,6 +591,7 @@ Also: Corner Bessel expansion.
 A Fourier–Bessel expansion represents a function in separated polar modes: angular eigenfunctions multiplied by radial Bessel functions solving the corresponding radial equation. For a finite-energy Helmholtz solution −Δu=λu on a planar wedge 0<θ<β containing its vertex, homogeneous Neumann sides give u(r,θ)=∑_{n≥0}c_n J_{nπ/β}(√λ r)cos(nπθ/β) for λ>0, while Dirichlet sides use sine modes with n≥1.
 
 Built on: Neumann eigenfunction.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Fourier–Bessel expansion (second Neumann eigenfunction near a triangle vertex)
@@ -597,6 +601,7 @@ Needed by 1 paper (not checked):
 Also: Fundamental solution matrix; Transfer matrix.  
 For a linear system Y′=A(t)Y with locally integrable matrix coefficients, a fundamental matrix is an invertible matrix-valued solution whose columns form a basis of solutions. The normalized fundamental matrix at t₀ satisfies Y(t₀)=I; the transfer matrix from s to t is Y(t)Y(s)^{-1}.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [DiracScatteringAndNonlinearFourierTransform §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexei Poltoratski, *Pointwise convergence of the non-linear Fourier transform*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.4): as Fundamental matrix (Dirac system normalized at t₀=0; Neumann and Dirichlet initial columns)
@@ -606,6 +611,7 @@ Needed by 1 paper (not checked):
 Two connections on a fixed principal bundle are gauge equivalent if a bundle automorphism covering the identity carries one connection to the other. In a trivialization this means A′=OAO^{-1}−(dO)O^{-1} for an admissible G-valued map O; associated electric data transform by e′=OeO^{-1}.
 
 Built on: Connection form; Gauge transformation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [YangMillsConnectionsAndCaloricGauge §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Gauge equivalence (finite-energy Yang–Mills connections and initial pairs with Sobolev gauges)
@@ -615,6 +621,7 @@ Needed by 1 paper (not checked):
 A gauge transformation is an automorphism of a principal G-bundle covering the identity on the base. In a chosen trivialization it is represented by a G-valued map O acting by A↦Ad(O)A−(dO)O^{-1}, and on adjoint-valued tensor fields by pointwise Ad(O).
 
 Built on: Connection form.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothBundlesConnections §B4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [YangMillsConnectionsAndCaloricGauge §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [YangMillsConnectionsAndCaloricGauge §Connections and gauge transformations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Gauge transformation (spatial and spacetime Sobolev gauge maps)
@@ -624,6 +631,7 @@ Needed by 1 paper (not checked):
 Also: White Gaussian noise.  
 Given a real test space with a positive semidefinite covariance form C, a centered Gaussian generalized field W has E[W(h)W(k)]=C(h,k). It is white relative to a measure ν when C(h,k)=∫hk dν; time-white noise with spatial covariance C_t instead has covariance ∫C_t(h_t,k_t)dt on spacetime tests.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [WienerChaosAndMalliavinCalculus §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (same); [ConstructiveFieldTheoryPhi4 §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [GaussianMarkovRandomFieldsAndTheSPDELink §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianMarkovRandomFieldsAndTheSPDELink) (same).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Gaussian white noise (initial phase-space white noise and independent time-white collision noise)
@@ -633,6 +641,7 @@ Needed by 1 paper (not checked):
 A Z/2-graded Hilbert module over a trivially graded C*-algebra B is an orthogonal decomposition E=E⁰⊕E¹ into closed Hilbert submodules, equivalently an adjointable self-adjoint involution ε. An adjointable operator is even if it commutes with the grading and odd if it anticommutes; for graded B the grading must also satisfy ε(ξb)=ε(ξ)γ_B(b).
 
 Built on: Adjointable operator.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [OperatorKTheory §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory); [OperatorKTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory); [GeneralizedCohomology §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Graded Hilbert C*-module (trivially graded A and B in Kasparov cycles)
@@ -643,6 +652,7 @@ Also: Hard-core grand-canonical law.
 For hard spheres in a finite spatial volume, activity z>0, and a nonnegative one-particle weight f, the grand-canonical law assigns the N-particle sector density Z^{-1}z^N/N! times ∏_{i=1}^N f(z_i) times the nonoverlap indicator. The partition function sums these integrals over N≥0, including the empty-sector term 1, and is required to be finite.
 
 Built on: Hard-sphere phase space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (same).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Grand-canonical hard-sphere ensemble (torus, f=f₀, activity μ_ε=ε^{−(d−1)})
@@ -653,6 +663,7 @@ Also: L(G); VN(G).
 For a locally compact group G with a left Haar measure, the group von Neumann algebra is the von Neumann algebra generated in B(L²(G)) by its left regular representation. Equivalently it is the bicommutant of the regular unitaries; for discrete G it is the weak-operator closure of their finite linear span.
 
 Built on: Left regular representation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §V8.RegularL2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Group von Neumann algebra (discrete group)
@@ -663,6 +674,7 @@ Also: Hard-sphere dynamics.
 The hard-sphere flow is the particle evolution on the nonoverlap phase space given by free straight motion between contacts and the elastic collision law at each binary contact, with specular wall reflection if walls are present. It is defined on the regular trajectories avoiding singular multiple or accumulating collisions; the standard measure-theoretic flow is taken on a full-measure regular set and velocities at impacts are chosen right-continuously.
 
 Built on: Elastic binary collision; Hard-sphere phase space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [HardSphereDynamicsAndKineticLimits §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Hard-sphere flow (equal spheres on a flat torus, sectorwise for random N)
@@ -672,6 +684,7 @@ Needed by 1 paper (not checked):
 Also: Exclusion configuration space; Grand-canonical hard-sphere phase space.  
 For N spheres with diameter ε and center space D, the interior phase space is {(x_i,v_i)_{i=1}^N∈(D×R^d)^N:dist(x_i,x_j)>ε for i≠j}, with any wall-clearance conditions also imposed. Contact states lie on its boundary, while the grand-canonical phase space is the disjoint union of the sectors N≥0, including a one-point empty sector.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [HardSphereDynamicsAndKineticLimits §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (same).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Hard-sphere phase space (D=T^d and identical spheres)
@@ -681,6 +694,7 @@ Needed by 1 paper (not checked):
 Also: Harmonic form.  
 On a Riemannian manifold a smooth k-form is harmonic in the Hodge-Laplacian sense when (dd*+d*d)α=0, where d* is the metric formal adjoint of d. On a closed manifold this is equivalent to dα=0 and d*α=0; on an arbitrary open manifold closed and coclosed is a stronger convention unless suitable integrability and boundary conditions are imposed.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Susanna Heikkilä, Pekka Pankka, *De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.3): as Harmonic differential form (closed and coclosed forms on a closed oriented manifold)
@@ -690,6 +704,7 @@ Needed by 1 paper (not checked):
 For a de Rham cohomology class on a closed oriented Riemannian manifold, its harmonic representative is the unique smooth closed and coclosed form belonging to that class. This defines a degree-preserving real-linear choice of representative through Hodge theory, and does not assert preservation of wedge products.
 
 Built on: Harmonic differential form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Susanna Heikkilä, Pekka Pankka, *De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.3): as Harmonic representative (real de Rham classes)
@@ -698,6 +713,7 @@ Needed by 1 paper (not checked):
 
 The Hilbert tensor product H⊗₂K of Hilbert spaces is the completion of their algebraic tensor product for the inner product determined by ⟨x⊗y,x′⊗y′⟩=⟨x,x′⟩⟨y,y′⟩. The construction uses the same scalar field and inner-product linearity convention in both factors.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Hilbert tensor product (complex Hilbert spaces)
@@ -707,6 +723,7 @@ Needed by 1 paper (not checked):
 Also: Homogeneous energy space.  
 For s∈R, define dot H^s(R^n) as the completion of Schwartz functions whose Fourier transforms vanish near zero in the norm ‖|ξ|^s û(ξ)‖₂, with the unitary Fourier transform. Its distributional realization is taken modulo polynomials unless a low-frequency normalization is fixed; for 0<s<n/2 it has the usual realization in L^{2n/(n−2s)}.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [YangMillsConnectionsAndCaloricGauge §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [YangMillsConnectionsAndCaloricGauge §Homogeneous spaces (`d = 4`)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [PDE §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [SemilinearWaveEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Homogeneous Sobolev space (dot H¹(R⁴), higher and fractional orders, and energy-data products)
@@ -717,6 +734,7 @@ Also: Yang–Mills wave equation.
 On a Lorentzian manifold the source-free hyperbolic Yang–Mills equation for a connection A is D_A^α F_{αβ}=0 for every β. The covariant derivative includes the background tensor connection, and contraction uses the Lorentzian inverse metric, with signature (−,+,…,+) here.
 
 Built on: Connection form; Covariant derivative; Curvature form; Minkowski space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocalVariationalFieldTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory) (wider); [LocalVariationalFieldTheory §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Hyperbolic Yang–Mills equation (Minkowski R^{1+4}, energy-critical scaling)
@@ -727,6 +745,7 @@ Also: Approximately finite-dimensional von Neumann algebra.
 A von Neumann algebra is hyperfinite if it is the strong-operator closure of a directed increasing union of finite-dimensional unital *-subalgebras. A sequence suffices in the separable setting; the separably acting hyperfinite type II₁ factor is conventionally denoted R, with its identification up to isomorphism supplied by a uniqueness theorem.
 
 Built on: Type II₁ factor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §13.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Hyperfinite von Neumann algebra (separably acting algebras and the factor R)
@@ -737,6 +756,7 @@ Also: Interior tensor product; Internal tensor product.
 Let E be a right Hilbert B-module and F a right Hilbert C-module with a *-homomorphism π:B→L_C(F). The interior tensor product E⊗_B F is obtained by balancing the algebraic tensor product, quotienting by the zero-length vectors for ⟨ξ⊗η,ξ′⊗η′⟩=⟨η,π(⟨ξ,ξ′⟩)η′⟩, and completing.
 
 Built on: Adjointable operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModules §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Interior tensor product (general)
@@ -746,6 +766,7 @@ Needed by 1 paper (not checked):
 Two self-adjoint operators with compact resolvent are isospectral if their eigenvalue multisets agree, including multiplicities. Domains or compact manifolds are called Laplace isospectral when their specified Laplace realizations are isospectral, using the same boundary condition and sign convention.
 
 Built on: Laplace spectrum; Self-adjoint operator.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PseudodifferentialOperators §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators); [ArithmeticFuchsianGroups §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticFuchsianGroups).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Isospectrality (Dirichlet or Neumann spectra of smooth bounded planar domains)
@@ -755,6 +776,7 @@ Needed by 1 paper (not checked):
 For a differentiable or weakly differentiable map f between oriented Riemannian manifolds of equal dimension n, the signed Jacobian J_f is defined almost everywhere by (Df_x)*vol_N=J_f(x)vol_M. Thus it is det Df in positively oriented orthonormal frames; in coordinates the determinant is multiplied by the target-to-source volume-density ratio.
 
 Built on: Weak differential.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SobolevMapsBetweenManifolds §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (same); [SobolevMapsBetweenManifolds §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Susanna Heikkilä, Pekka Pankka, *De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.3): as Jacobian determinant (weak differential of a quasiregular map)
@@ -765,6 +787,7 @@ Also: Kasparov module.
 For trivially graded C*-algebras A,B, an even Kasparov A–B cycle is (E,π,F), where E is a countably generated graded Hilbert B-module, π:A→L_B(E) is even, and F is odd and adjointable. For every a∈A the operators (F²−1)π(a), (F−F*)π(a), and [F,π(a)] must be compact module operators; odd cycles use the ungraded convention with the same defect conditions.
 
 Built on: Adjointable operator; Compact Hilbert-module operator; Graded Hilbert C*-module.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [OperatorKTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (wider); [NoncommutativeGeometry §N3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Kasparov cycle (general)
@@ -775,6 +798,7 @@ Also: KK-group; Bivariant K-theory.
 For separable C*-algebras A,B, KK_i(A,B) is the abelian group of homotopy classes of degree-i Kasparov cycles, where homotopy is a cycle over C([0,1],B) with the specified endpoint evaluations, up to unitary module isomorphism. Addition is orthogonal direct sum and degenerate cycles represent zero.
 
 Built on: Kasparov cycle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorKTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (wider); [OperatorKTheory §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Kasparov group (general)
@@ -784,6 +808,7 @@ Needed by 1 paper (not checked):
 The Kasparov product is the composition KK_i(A,B)×KK_j(B,C)→KK_{i+j}(A,C), represented on E₁⊗_B E₂ by a cycle operator F satisfying the connection and positivity conditions. The connection condition is T_ξF₂−(−1)^{|ξ|}FT_ξ compact, together with the adjoint condition, where T_ξη=ξ⊗η; the positivity condition is π(a)[F₁⊗1,F]_grπ(a)*≥0 modulo compact operators for every a∈A. Existence and uniqueness of the resulting homotopy class define this bilinear composition independently of the representatives.
 
 Built on: Compact Hilbert-module operator; Interior tensor product of Hilbert modules; Kasparov group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorKTheory §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Kasparov product (general)

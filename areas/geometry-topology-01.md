@@ -707,6 +707,7 @@ Needed by 2 papers (checked):
 Also: ACL property.  
 A map on an open subset of R^n is absolutely continuous on lines if, on every compact coordinate box in the domain, its restriction to almost every line parallel to each coordinate axis is absolutely continuous on the corresponding segment. For vector-valued maps the requirement is componentwise.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QuasiregularMaps §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuasiregularMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Absolute continuity on lines (planar quasiconformal homeomorphisms)
@@ -717,6 +718,7 @@ Also: Admissible cut.
 For an oriented four-dimensional cobordism W with b₂⁺(W)>1, an admissible cut is a separating closed three-manifold N giving W=W₁∪_N W₂ with b₂⁺(W₁),b₂⁺(W₂)>0 and zero connecting map H¹(N;Z)→H²(W;Z). The cut is part of the auxiliary data for defining a mixed cobordism map.
 
 Built on: Positive index of the intersection form; Smooth oriented cobordism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Admissible cut (twice-punctured closed four-manifold)
@@ -726,6 +728,7 @@ Needed by 1 paper (not checked):
 A pointed Heegaard diagram is weakly admissible for a Spinᶜ structure s if every nonzero periodic domain P with zero basepoint multiplicities and ⟨c₁(s),H(P)⟩=0 has positive and negative coefficients. It is strongly admissible if whenever ⟨c₁(s),H(P)⟩=2n≥0, such a P has a coefficient greater than n; analogous conditions on periodic domains of multi-diagrams use the specified compatible Spinᶜ data.
 
 Built on: Domain of a Whitney polygon; First Chern class; Heegaard diagram; Spinᶜ structure.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Admissible Heegaard diagram (pointed and multi-pointed diagrams for completed Floer operations)
@@ -736,6 +739,7 @@ Also: Algebraic universal isomonodromic deformation.
 An isomonodromic deformation of a marked curve with a logarithmic flat connection is a pointed holomorphic family carrying an integrable connection whose fibre monodromy is locally constant under topological identifications. It is universal when every sufficiently small pointed deformation is induced by a unique classifying map, up to the specified isomorphisms, and algebraizable when it is locally analytically isomorphic to the analytification of an algebraic family with integrable logarithmic connection over a finite-type base.
 
 Built on: Analytification; Flat connection; Moduli stack of pointed curves.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same); [MappingClassGroupsAndCanonicalRepresentations §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Algebraic universal isomonodromic deformation (regular singular semisimple connections on complex pointed curves)
@@ -744,6 +748,7 @@ Needed by 1 paper (not checked):
 
 A map between classes of finitely encoded objects is computable if a Turing machine halts on every valid input encoding and returns an encoding of the required output. For objects considered up to isomorphism the output may be any valid presentation of the required isomorphism class; an infinite object requires a specified finite representation.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ComputabilityTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory) (narrower); [SatisfiabilityComplexity §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatisfiabilityComplexity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Algorithmic computability (exact presentations of Floer modules, invariants and spectral-sequence pages)
@@ -753,6 +758,7 @@ Needed by 1 paper (not checked):
 For ε>0 and a potential W on R, the Allen–Cahn energy on a Riemannian domain U is E_ε(u;U)=∫_U(ε|∇u|²/2+W(u)/ε)dvol. Critical points have vanishing first variation against compactly supported scalar variations, with any boundary conditions specified separately.
 
 Built on: Double-well potential.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Allen–Cahn energy (normalized even double well; energy uniformly bounded as ε→0)
@@ -762,6 +768,7 @@ Needed by 1 paper (not checked):
 An ancient oval is a compact noncollapsed ancient mean curvature flow which is not a self-similar shrinking solution. Here noncollapsing uses one positive constant uniformly over all space and time; uniform two-convexity and symmetry are additional conditions.
 
 Built on: Ancient solution; Mean curvature flow; Noncollapsed mean-convex hypersurface; Self-shrinker for mean curvature flow.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Ancient oval (closed hypersurfaces in R^(n+1), n≥2)
@@ -770,6 +777,7 @@ Needed by 1 paper (not checked):
 
 A solution of an evolution equation is ancient if its time interval contains every t<T for some finite T. The definition does not require the terminal time to be maximal; an extinction-time normalization is additional data.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [Poincare3D §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Poincare3D) (narrower); [HeatEquationOnTheLineAndWidder §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeatEquationOnTheLineAndWidder) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Ancient solution (smooth mean curvature flow)
@@ -780,6 +788,7 @@ Also: Locally area-minimizing current.
 A locally integral k-current T is locally absolutely area minimizing if for every relatively compact open U and every admissible current S with ∂S=∂T and support(S-T) compactly contained in U, M_U(T)≤M_U(S). Restricting competitors to T+∂R defines the homological variant, which agrees locally on contractible regions; coefficient group and ambient metric are fixed.
 
 Built on: Integral current; Mass of a current.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Area-minimizing current (boundaryless two-currents in hyperbolic space)
@@ -790,6 +799,7 @@ Also: Mass-minimizing hypersurface.
 An oriented hypersurface is area minimizing when its multiplicity-one integration current is locally area minimizing in the prescribed coefficient class. For singular hypersurfaces this is a property of the associated locally integral current, rather than just vanishing mean curvature of the smooth locus.
 
 Built on: Area-minimizing current; Integral current.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (wider); [GeometricCurrents §G7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Area-minimizing hypersurface (oriented Euclidean hypercones and their smoothing leaves)
@@ -799,6 +809,7 @@ Needed by 1 paper (not checked):
 For a connected complete nodal curve C, its arithmetic genus is p_a(C)=1-χ(O_C). Equivalently it is the sum of the genera of the normalized components plus the first Betti number of the dual graph; this formula also defines it for nodal Riemann surfaces.
 
 Built on: Genus of a surface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexCurveModuli §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli) (narrower); [StableReduction §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Arithmetic genus of a nodal curve (connected domains of stable pseudoholomorphic maps)
@@ -809,6 +820,7 @@ Also: Arithmetic lift.
 An arithmetic lift of a residual representation of a geometric étale fundamental group is a characteristic-zero arithmetic continuous representation with a stable integral lattice whose reduction becomes isomorphic to the residual representation after the specified residue-field extension. Reduction is literal representation reduction, with no semisimplification unless separately required.
 
 Built on: Arithmetic representation of a geometric fundamental group; Invariant lattice.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Arithmetic lift (residue characteristic p, coefficients in an algebraic closure of a p-adic field)
@@ -819,6 +831,7 @@ Also: Arithmetic representation.
 A continuous representation of the geometric étale fundamental group of a variety over K is arithmetic if its conjugacy class has finite orbit under the natural action of Gal(K̄/K). This definition uses the Galois outer action, which is well-defined on representation classes.
 
 Built on: Galois outer action on a geometric fundamental group; Outer action on representation classes.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Arithmetic representation (punctured generic curves)
@@ -828,6 +841,7 @@ Needed by 1 paper (not checked):
 Also: Ideal boundary.  
 For a subset S of a space X with a specified ideal compactification X∪∂∞X, its asymptotic boundary is closure(S)∩∂∞X. For a current or varifold one applies the definition to its support; equality with a prescribed boundary excludes additional ideal accumulation points.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FuchsianOrbifoldsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Asymptotic boundary (hyperbolic half-space compactification, including its point at infinity)
@@ -837,6 +851,7 @@ Needed by 1 paper (not checked):
 An outgoing null end with affine parameter v→∞ and compact cuts S_v is asymptotically round if, after identifying the cuts with a unit sphere along its generators, v^(-2)h_v tends to the round metric in a specified topology. The exact-round-tail variant requires h_v=v²h_round for all sufficiently large v, and the generators have unbounded affine parameter.
 
 Built on: Induced metric; Lie-transported frame; Null geodesic; Null hypersurface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Asymptotically flat null hypersurface (exact round tail in four-dimensional vacuum exterior)
@@ -846,6 +861,7 @@ Needed by 1 paper (not checked):
 Also: Complex dilatation.  
 For a weakly differentiable planar map f, its Beltrami coefficient is μ_f=∂̄f/∂f wherever ∂f≠0, with Wirtinger derivatives ∂=(∂x-i∂y)/2 and ∂̄=(∂x+i∂y)/2. Set μ_f=0 where the derivative is undefined or ∂f=0; for quasiconformal maps this specifies an almost-everywhere representative.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TeichmullerGeometry §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Beltrami coefficient (orientation-preserving planar quasiconformal maps)
@@ -856,6 +872,7 @@ Also: Blow-down limit.
 A blow-down limit of a k-current T in Euclidean space is a local flat limit of (x↦x/R_j)_#T for some sequence R_j→∞. The current pushforward includes its k-dimensional Jacobian; a limit is called a tangent cone at infinity when it is dilation invariant.
 
 Built on: Flat norm; Integral current.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MinimalSurfaces §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
 Needed by 1 paper (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Blow-down limit (multiplicity-one area-minimizing cone as subsequential limit)
@@ -864,6 +881,7 @@ Needed by 1 paper (not checked):
 
 For a Riemannian manifold M with boundary, the boundary distance function is d_g restricted to ∂M×∂M, with distance measured by curves in M. Partial boundary distance data restrict this function to a specified subset of boundary pairs.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianManifoldsWithConvexBoundary §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary).  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Boundary distance function (data on U×U for open U⊂∂M)

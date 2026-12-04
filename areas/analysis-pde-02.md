@@ -541,6 +541,7 @@ Also: Hadamard well-posedness.
 A Cauchy problem is well posed in specified data and solution spaces if every admissible datum has a solution on the stipulated interval, the solution is unique in the specified class, and the solution map depends continuously on the datum in the stated topologies. Local well-posedness permits an interval depending on the datum, while global well-posedness requires the entire time axis or half-axis; if solutions have gauge freedom, uniqueness is formulated after gauge fixing or modulo the admissible gauge group.
 
 Built on: Gauge equivalence.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [YangMillsConnectionsAndCaloricGauge §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge); [CompressibleEulerEquations §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations); [SemilinearWaveEquations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Well-posed Cauchy problem (finite-energy Yang–Mills data and solutions)
@@ -551,6 +552,7 @@ Also: Harmonic Yang–Mills connection; Stationary Yang–Mills connection.
 A Yang–Mills connection on a Riemannian manifold is a connection A whose curvature satisfies D_A*F_A=0, equivalently a stationary point of the Yang–Mills energy under compactly supported variations. In flat coordinates this is ∑_j D_j F_{jk}=0, interpreted distributionally for weak connections.
 
 Built on: Connection form; Covariant derivative; Curvature form; Yang–Mills energy.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [YangMillsConnectionsAndCaloricGauge §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [FourManifolds §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Harmonic Yang–Mills connection (nonflat finite-energy H¹_loc connections on R⁴)
@@ -561,6 +563,7 @@ Also: Static Yang–Mills energy; Local Yang–Mills energy.
 For a spatial connection with curvature F and an invariant inner product on its Lie algebra, fix the static energy convention E_stat=∫|F|²=∫∑_{j<k}|F_{jk}|², where the 2-form norm uses orthonormal frames. On a Minkowski time slice the hyperbolic energy is E=∫(∑_{j<k}|F_{jk}|²+∑_j|F_{0j}|²), and restricting the integral to a region defines local energy.
 
 Built on: Curvature form; Minkowski space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [YangMillsConnectionsAndCaloricGauge §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [FourManifolds §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Yang–Mills energy (four spatial dimensions and the chosen compact-group invariant inner product)
@@ -571,6 +574,7 @@ Also: Gauss constraint; Gauss law constraint.
 For a spatial connection a and an adjoint-valued electric one-form e, the source-free Yang–Mills Gauss constraint is D_a^j e_j=0. The contraction uses the spatial Riemannian metric and the equation is distributional at low regularity; for evolution data e_j=F_{0j}.
 
 Built on: Covariant derivative; Curvature form.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LocalVariationalFieldTheory §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Gauss constraint (initial data on R⁴)
@@ -581,6 +585,7 @@ Also: Ground-state energy.
 For a specified base manifold, structure group, invariant inner product and admissible finite-energy class, the Yang–Mills ground-state energy is the infimum of the static energies of nonflat stationary Yang–Mills connections. An attaining connection is a ground state; the infimum of an empty class is +∞, and existence of a nonflat minimizer is an additional theorem.
 
 Built on: Yang–Mills connection; Yang–Mills energy.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [YangMillsConnectionsAndCaloricGauge §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Ground-state energy (nontrivial harmonic Yang–Mills connections on R⁴)
@@ -590,6 +595,7 @@ Needed by 1 paper (not checked):
 On a Riemannian manifold the Yang–Mills heat flow is ∂_s A=−D_A*F_A in heat temporal gauge A_s=0. In flat coordinates it reads ∂_sA_j=∑_ℓD_ℓF_{ℓj}, with the forward sign that decreases the Yang–Mills energy; a gauge-covariant version writes F_{sj}=D^ℓF_{ℓj}.
 
 Built on: Covariant derivative; Curvature form; Yang–Mills energy.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [YangMillsConnectionsAndCaloricGauge §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Yang–Mills heat flow (spatial connections on R⁴)
@@ -600,6 +606,7 @@ Also: Soliton.
 A Yang–Mills soliton on Minkowski spacetime is a solution obtained, up to gauge, by a Lorentz transformation of a nonflat finite-energy stationary spatial Yang–Mills connection. Before boosting, the spatial connection is independent of time and the temporal component is set to zero.
 
 Built on: Gauge equivalence; Lorentz boost; Yang–Mills connection; Yang–Mills energy.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Soliton (boosted harmonic connections on R⁴)

@@ -8,6 +8,7 @@ Also: Lowest-weight cohomology.
 For a smooth complex algebraic variety or an algebraic stack with the corresponding weight bounds, the pure-weight part in degree k is W_kH^k(X,Q) of its canonical mixed Hodge structure. Since weights below k vanish, this is a pure weight-k sub-Hodge structure; it does not mean all of H^k is pure.
 
 Built on: Mixed Hodge structure on algebraic cohomology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivicStructuresInModuliOfCurves §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (same); [MotivicStructuresInModuliOfCurves §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Samir Canning, Hannah Larson, Sam Payne, *Extensions of tautological rings and motivic structures in the cohomology of the moduli spaces of stable curves*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Pure-weight cohomology (W_kH^k of smooth curve-moduli stacks, especially M_{7,n})
@@ -18,6 +19,7 @@ Also: Pure global F-regularity; Relative pure F-regularity.
 Let X be a normal F-finite scheme of characteristic p and Δ an effective Q-divisor. In the floor/all-large-exponents convention, (X,Δ) is purely globally F-regular if for every effective integral divisor D sharing no component with floor Δ, the map O_X→F_*^e O_X(floor((p^e−1)Δ)+D), induced by Frobenius and inclusion, splits for every sufficiently large e (depending on D). Relative pure global F-regularity over Z means this condition holds locally over Z.
 
 Built on: Log pair.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Relative pure F-regularity (relative pure global F-regularity with floor rounding and every sufficiently large e)
@@ -28,6 +30,7 @@ Also: Plt pair.
 An effective boundary pair (X,Δ) is purely log terminal if every exceptional prime divisor over X has positive log discrepancy and the coefficients of Δ are at most one. Equivalently, all divisorial valuations other than the coefficient-one prime components on X have positive log discrepancy. The condition can be imposed on an open neighborhood of a chosen boundary component; unlike klt it permits coefficient-one components.
 
 Built on: Log pair; Log discrepancy.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Purely log terminal pair (a single coefficient-one prime boundary, locally near that prime)

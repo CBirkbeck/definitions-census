@@ -8,6 +8,7 @@ Also: ∞-categorical sheaf; Sheaf with values in an infinity category.
 For a Grothendieck site and an infinity category C with the required limits, a C-valued sheaf is a presheaf satisfying descent: its value on each object is the limit of its values on the Čech nerve of every covering family. On scheme sites expressed by single covering morphisms, also require finite disjoint unions to be carried to finite products; hyperdescent is a separate stronger requirement.
 
 Built on: Limit in an infinity category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArcTopologyAndDescent §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArcTopologyAndDescent) (narrower); [EnhancedDerivedSheaves §E2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [SolidAnalyticRings §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolidAnalyticRings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *The arc-topology*, Duke Mathematical Journal (2021)](https://math.uchicago.edu/~amathew/): as ∞-categorical sheaf (Čech descent for infinity-category-valued presheaves on qcqs schemes)
@@ -18,6 +19,7 @@ Also: Integral local shtuka space.
 For a parahoric model Gcal and a local datum (G,b,{μ}), the integral local shtuka v-sheaf over Spd O_breveE classifies a Gcal-torsor on the relative Witt-vector space with a leg given by an untilt, a Frobenius isomorphism away from that leg bounded by μ, and a quasi-isogeny to the b-framing shtuka. Isomorphisms preserve both Frobenius and framing, and the definition uses v-descent over test perfectoid spaces. The name integral local Shimura variety is standard in the minuscule case; arbitrary bounds give integral local shtuka spaces, and formal-scheme representability is an additional assertion.
 
 Built on: Local shtuka datum; Parahoric group scheme; Diamondification; Torsor; Moduli space of local p-adic shtukas.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ShimuraVarietiesPartII §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII); [ShimuraVarietiesPartII §From TauCetiRoadmap.HeckeStacksAndLocalShtukas](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII); [HeckeStacksAndLocalShtukas §HS2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, Dong Gyu Lim, Yujie Xu, *The connected components of affine Deligne–Lusztig varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-2): as Integral local Shimura variety (integral parahoric one-leg local shtuka v-sheaves, not necessarily minuscule)
@@ -26,6 +28,7 @@ Needed by 1 paper (not checked):
 
 For a linear algebraic group G over a number field K, choose a faithful K-representation on V and a full O_K-lattice L⊂V. Its integral subgroup consists of g∈G(K) satisfying gL=L; different such choices give commensurable subgroups, though not literally the same subset.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdelicAlgebraicGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (wider); [AdelicAlgebraicGroups §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (wider).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Integral points of a linear algebraic group (Q- and number-field groups used in arithmeticity and period quotients)
@@ -805,6 +808,7 @@ Needed by 1 paper (not checked):
 In the same complete filtered Q-algebra with Adams operations, define Log(g)=Σ_{m≥1}μ(m)ψ^m(log g)/m for g in 1 plus the augmentation ideal, where μ is the number-theoretic Mobius function. Under the formal-degree convergence hypotheses it is inverse to the plethystic exponential. The inner log is the ordinary power-series logarithm, while Log is the plethystic operation.
 
 Built on: Adams operation; Plethystic exponential.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivicStructuresInModuliOfCurves §From HabiroNahmSeries](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (same); [SymmetricFunctions §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (narrower); [HabiroNahmSeries §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HabiroNahmSeries) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Schiffmann, *Indecomposable vector bundles and stable Higgs bundles over smooth projective curves*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p06): as Plethystic logarithm (Möbius inverse of the plethystic exponential on formal series)
@@ -814,6 +818,7 @@ Needed by 1 paper (not checked):
 For a closed d-dimensional oriented manifold and a coefficient ring R, the Poincaré pairing is (a,b)↦⟨a∪b,[X]⟩ on H^i(X,R)×H^{d-i}(X,R). Use the orientation local system when needed, or F₂ coefficients without orientability; sum over connected components, and use semialgebraic duality for real closed fields.
 
 Built on: Fundamental class; Cup product in sheaf cohomology.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DifferentialGeometry §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [FourManifolds §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, Olivier Wittenberg, *On the integral Hodge conjecture for real varieties, I*, Inventiones Mathematicae (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Poincaré duality pairing (mod-two degrees d−1 and 1 on compact smooth real loci)
@@ -823,6 +828,7 @@ Needed by 1 paper (not checked):
 For an algebraic stack X over F_q with a finite groupoid of rational points, its stack point count is #X(F_q)=Σ_[x∈X(F_q)]1/|Aut_Fq(x)|. It counts rational objects up to rational isomorphism and need not equal the number of rational points of a coarse moduli space.
 
 Built on: Algebraic stack; Groupoid cardinality.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [WeilConjectures §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (same); [WeilConjectures §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (wider); [WeilConjectures §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonas Bergström, Carel Faber, Sam Payne, *Polynomial point counts and odd cohomology vanishing on moduli spaces of stable curves*, Annals of Mathematics 199 (2024), no. 3](https://annals.math.princeton.edu/2024/199-3/p07): as Point count of an algebraic stack (finite-field rational objects of pointed-curve moduli stacks)
@@ -832,6 +838,7 @@ Needed by 1 paper (not checked):
 A field-valued point of an algebraic stack X is an object of X(Spec K), or equivalently a morphism Spec K→X. Topological points are equivalence classes under becoming isomorphic after a common field extension, and their topology is the quotient topology from a smooth atlas.
 
 Built on: Algebraic stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [StackPointsAndResidualGerbes §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StackPointsAndResidualGerbes) (same); [StackPointsAndResidualGerbes §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StackPointsAndResidualGerbes) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Point of an algebraic stack (closed, rational and pointed stack objects)
@@ -841,6 +848,7 @@ Needed by 1 paper (not checked):
 A polarized complex variation of Hodge structure consists of a complex local system with a smooth decomposition E=⊕E^p and a flat nondegenerate Hermitian form making the summands orthogonal with alternating definite signs. The filtration F^p=⊕_{r≥p}E^r is holomorphic and transverse for the flat connection, with the conjugate transversality for the opposite filtration; no underlying real structure identifying conjugate pieces is required.
 
 Built on: Griffiths transversality.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Polarized complex variation of Hodge structure (complex homogeneous variations on ball quotients)
@@ -850,6 +858,7 @@ Needed by 1 paper (not checked):
 A scheme or algebraic stack over Z has polynomial point count if a polynomial P(t)∈Q[t] gives its point count over every finite field as P(q). Variants over a smaller base or excluding finitely many characteristics must state that restriction explicitly; for stacks use groupoid-weighted counts.
 
 Built on: Point count of an algebraic stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [WeilConjectures §5.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonas Bergström, Carel Faber, Sam Payne, *Polynomial point counts and odd cohomology vanishing on moduli spaces of stable curves*, Annals of Mathematics 199 (2024), no. 3](https://annals.math.princeton.edu/2024/199-3/p07): as Polynomial point count (one Q-polynomial for all finite fields and all characteristics)
@@ -860,6 +869,7 @@ Also: positive current.
 A (1,1)-current on a complex n-manifold is a distributional degree-two form acting on compactly supported smooth (n−1,n−1)-forms. It is positive if it is nonnegative on strongly positive test forms, locally nonnegative sums of products iα₁∧ᾱ₁∧⋯∧iα_{n−1}∧ᾱ_{n−1}; closedness is a separate condition.
 
 Built on: Dolbeault operator; Real (1,1)-form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Positive (1,1)-current (distributional positivity for plurisubharmonic potentials)
@@ -869,6 +879,7 @@ Needed by 1 paper (not checked):
 An infinity-category is presentable if it admits all small colimits and is accessible: for some regular cardinal κ it is generated under κ-filtered colimits by an essentially small subcategory of κ-compact objects. An object is κ-compact when its mapping-space functor preserves κ-filtered colimits.
 
 Built on: Limit in an infinity category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Presentable infinity-category (general)
@@ -879,6 +890,7 @@ Also: Prime-to-p profinite roots of unity.
 Over a field of characteristic p, define hatμ^(p′)=lim_{(n,p)=1}μ_n with transition μ_m→μ_n given by the (m/n)-th power whenever n divides m. It is a pro-etale diagonalizable group with character group (Q/Z)_{p′}; in characteristic zero take all positive n. A map from it to a finite group scheme factors through a finite μ_n, but no choice of geometric generator is canonical.
 
 Built on: Multiplicative group sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss and Paul Ziegler, *Geometric stabilisation via p-adic integration*, Journal of the American Mathematical Society (2020)](https://www.ams.org/journals/jams/2020-33-03/S0894-0347-2020-00948-1/viewer/): as Prime-to-characteristic roots-of-unity group (prime-to-p profinite multiplicative roots-of-unity group)
@@ -889,6 +901,7 @@ Also: Principal p-congruence cover.
 For an integral model of an algebraic group and an arithmetic level Γ, the principal congruence subgroup of an ideal I is the kernel of reduction modulo I on Γ, and the corresponding quotient inclusion defines the principal congruence cover. In the adelic p-level version with K=G(Z_p)K^p, replace G(Z_p) by ker(G(Z_p)→G(F_p)) while holding K^p fixed, and intersect with the rational subgroup preserving the chosen domain.
 
 Built on: Arithmetic locally symmetric variety; Arithmetic subgroup.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.0.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [AdelicAlgebraicGroups §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [HilbertModularForms §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benson Farb, Mark Kisin and Jesse Wolfson, *Essential dimension via prismatic cohomology*, Duke Mathematical Journal (2024)](https://people.math.harvard.edu/~kisin/preprints.html): as Principal p-congruence cover (full hyperspecial level G(Z_p), reduction kernel modulo p, fixed away-from-p level)
@@ -899,6 +912,7 @@ Also: PPAV.
 A principally polarized abelian variety is a pair (A,λ) consisting of an abelian variety and a principal polarization. Its isomorphisms are abelian-variety isomorphisms f with f∨λ′f=λ.
 
 Built on: Principal polarization.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AbelianSchemesAndArithmeticModuli §A2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (wider); [ArithmeticStatisticsPartI §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartI) (narrower); [PELModuli §M6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (wider).  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Principally polarized abelian variety (objects classified by A_g)
@@ -909,6 +923,7 @@ Also: Covariant prismatic Dieudonné module.
 For a finite locally free commutative p-power-order group G over a perfectoid ring A, its covariant prismatic Dieudonné module is Ext¹_{A_Δ}(G*,O_Δ), where G* is the Cartier dual. After choosing ξ generating ker(θ:A_inf(A)→A), its module realization has Frobenius-semilinear F and inverse-Frobenius-semilinear V with FV=φ(ξ) and VF=ξ; in this torsion setting the module is finitely presented, p-power torsion, and of projective dimension at most one.
 
 Built on: Weil pairing.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PurityForFlatCohomology §From TauCetiRoadmap.PrismaticCohomologyPartII](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology) (same); [PurityForFlatCohomology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology) (same); [PrismaticCohomologyPartIII §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Prismatic Dieudonné module (finite flat p-power torsion groups over a perfectoid ring)
@@ -918,6 +933,7 @@ Needed by 1 paper (not checked):
 The rigid pro-étale site is Scholze’s site of pro-objects in the étale site which locally have presentations by inverse systems of étale spaces with transition maps eventually finite étale and surjective. The topology is the rigid pro-étale covering topology of Scholze, including its transfinite presentation condition, rather than a topology on arbitrary inverse limits.
 
 Built on: Small étale site of a rigid-analytic space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicEtaleGeometry §A1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry) (wider).  
 Needed by 1 paper (not checked):
 
 - [Bogdan Zavyalov, *Mod-p Poincaré Duality in p-adic analytic geometry*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.2): as Pro-étale site of a rigid space (Scholze pro-étale site for rigid p-adic duality)
@@ -927,6 +943,7 @@ Needed by 1 paper (not checked):
 On the category of perfectoid spaces (optionally in characteristic p or over a fixed base), use pro-étale morphisms as admissible maps. A family {X_i→X} covers if each quasicompact open U of X is covered by the images of finitely many quasicompact opens in members of the family; the resulting Grothendieck topology is the pro-étale topology.
 
 Built on: Perfectoid space; Pro-étale morphism of perfectoid spaces.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondsAndVStacks §D2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (same); [DiamondsAndVStacks §D2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Étale cohomology of diamonds*, arXiv:1709.07343](https://arxiv.org/abs/1709.07343): as Pro-étale topology on perfectoid spaces (general)
@@ -935,6 +952,7 @@ Needed by 1 paper (not checked):
 
 For a nondegenerate Hermitian form h of signature (p,q), U(p,q) is its group of complex linear isometries, and PU(p,q) is the quotient by the unit scalar subgroup. These are real algebraic groups with their associated real Lie group structures, and SU(p,q) maps onto PU(p,q) with finite central kernel.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [BallQuotientsAndComplexHyperbolicLattices §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Projective indefinite unitary group PU(1,n) (PU(1,n), including the finite cover SU(1,n))
@@ -945,6 +963,7 @@ Also: Proper action.
 An action a:G×_S X→X of a group scheme on an algebraic space is proper if (a,pr_2):G×_S X→X×_S X is a proper morphism. Properness of G or of the action map a by itself is not this condition.
 
 Built on: Proper morphism of algebraic stacks.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jakub Witaszek, *Keel's base point free theorem and quotients in mixed characteristic*, Annals of Mathematics 195 (2022), no. 2](https://annals.math.princeton.edu/2022/195-2/p04): as Proper action (general)
@@ -953,6 +972,7 @@ Needed by 1 paper (not checked):
 
 A locally finite-type morphism of rigid-analytic spaces is proper if it is quasi-compact and partially proper in the adic valuative sense. Partial properness includes separatedness and the unique extension of compatible maps from Spa(k,k°) across Spa(k,k⁺) for the valuation fields used in the adic valuative criterion.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicSpacesPartII §R0.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Bogdan Zavyalov, *Mod-p Poincaré Duality in p-adic analytic geometry*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.2): as Proper morphism of rigid-analytic spaces (structural morphisms of smooth proper rigid spaces)
@@ -962,6 +982,7 @@ Needed by 1 paper (not checked):
 If D is a Cartier divisor on Y with local meromorphic equations g_i and f:X→Y is a morphism for which their pullbacks are defined and remain non-zero-divisors, the pulled-back equations define f^*D. This applies in particular to dominant morphisms of integral schemes, and for a Q-Cartier divisor set f^*D=(1/m)f^*(mD) for any positive Cartier multiple, independent of the choice of m.
 
 Built on: Rational Cartier divisor.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MultiplierIdealsOfPairsAndPointSeparation §9.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation) (narrower); [SchemeKTheoryOperationsPartII §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jakub Witaszek, *Keel's base point free theorem and quotients in mixed characteristic*, Annals of Mathematics 195 (2022), no. 2](https://annals.math.princeton.edu/2022/195-2/p04): as Pullback of a Cartier divisor (dominant maps of integral schemes; Q-Cartier extension)
@@ -971,6 +992,7 @@ Needed by 1 paper (not checked):
 Also: pure-dimensional adic space.  
 For a locally spectral space, its dimension is the supremum of lengths of strict specialization chains. In the topological equidimensionality convention used here, it is pure of dimension d if every nonempty open subspace has dimension d.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicEtaleGeometry §A2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Bogdan Zavyalov, *Mod-p Poincaré Duality in p-adic analytic geometry*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.2): as Pure dimension of an adic space (pure-dimensional smooth proper adic spaces)
@@ -980,6 +1002,7 @@ Needed by 1 paper (not checked):
 An l-adic representation of the Galois group of a number field or finite field is pure of weight w if, at the specified unramified finite places v, every eigenvalue of geometric Frobenius is algebraic and has absolute value |k(v)|^{w/2} under every complex embedding. For a compatible system the same condition is required at all common good places. Algebraic integrality of eigenvalues is an additional condition, not included in this weight convention.
 
 Built on: Geometric Frobenius conjugacy class; Weil number.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [WeightsInEtaleCohomology §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeightsInEtaleCohomology) (narrower); [DeligneWeightsAndPurity §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Pure Galois representation (pure l-adic Kloosterman-moment representations of weight k+1)
@@ -988,6 +1011,7 @@ Needed by 1 paper (not checked):
 
 An R-linear map u:M→N is pure if Q⊗_R M→Q⊗_R N is injective for every R-module Q. A pure ring homomorphism is one whose underlying module map is pure.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PerfectoidSpacesPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpacesPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Pure module homomorphism (ring maps including Frobenius maps tested on every module)
@@ -997,6 +1021,7 @@ Needed by 1 paper (not checked):
 For a field k embedded in C, the rational Nori category of mixed motives is the universal Q-linear abelian category with faithful exact Betti realization factoring the singular cohomology diagram of algebraic pairs, including functoriality and boundary arrows, with the Tate object inverted. A pure Nori motive of weight w is an object M with W_{w−1}M=0 and W_wM=M for the canonical motivic weight filtration. This specifies the Nori notion of purity and does not substitute numerical or Chow motives.
 
 Built on: Singular cohomology; Tate twist; Motivic weight filtration.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [KloostermanMomentsAndPotentialAutomorphy §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy); [KloostermanMomentsAndPotentialAutomorphy §From TauCetiRoadmap.MotivesAndAlgebraicCycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy); [MotivesAndAlgebraicCycles §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Pure motive (pure objects in rational Nori motives over Q)
