@@ -547,6 +547,7 @@ Needed by 1 paper (not checked):
 Let a group of order p act on a locally finite convolution problem and take coefficients of characteristic p. Restriction of invariant convolution kernels to the fixed-point set defines the Brauer homomorphism when the fixed-set convolution is defined: contributions of nonfixed p-orbits vanish. In the Hecke setting with a sigma-plain compact open K, the fixed cosets identify with G^sigma/K^sigma and this gives H(G,K;k)^sigma→H(G^sigma,K^sigma;k).
 
 Built on: Spherical Hecke algebra; Convolution.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [ModularCharactersAndBlocks §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (same).  
 Needed by 1 paper (checked):
 
 - [David Treumann and Akshay Venkatesh, *Functoriality, Smith theory, and the Brauer homomorphism*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p04): as Brauer homomorphism (general)

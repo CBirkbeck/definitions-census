@@ -30,6 +30,23 @@ In this repository: [`areas/`](areas/README.md) has the list by area, [`papers.m
 - **Each entry** has a name, other names in use, an area, a definition, the notions it is built on, and the papers
   that need it, with the name and the case in which each paper uses it.
 
+## Which definitions the Tau Ceti roadmaps already contain
+
+The [Tau Ceti roadmaps](https://github.com/TauCetiProject/TauCetiRoadmap) are plans for formalising areas of
+mathematics, and many of them define notions of this list. For the 485 entries that were read a second time, the
+list says whether a roadmap defines the notion and where, with a link to the roadmap and the section number:
+
+| Outcome | Entries |
+|---|---|
+| A roadmap defines it, in the generality or for the cases these papers need | 331 |
+| Roadmaps define a narrower notion than these papers need | 37 |
+| Not settled (one reader finds the roadmaps' notion too narrow, or two readers disagree) | 99 |
+| No roadmap defines it | 18 |
+| Not compared with the roadmaps | 2,852 |
+
+Beside each place the list says whether the roadmap's notion is the same as, narrower than or wider than the entry.
+These entries are the ones most papers need, so the table says little about the rest of the list.
+
 ## How it was made, and how far to trust it
 
 The list was compiled with AI models reading open copies of the papers (arXiv, the publishers' open pages, the

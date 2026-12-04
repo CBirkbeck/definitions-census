@@ -19,8 +19,8 @@
   nav { display:flex; gap:.5rem; margin: .75rem 0; }
   nav button { font: inherit; padding:.35rem .8rem; border:1px solid var(--line); background:var(--card); color:var(--fg); border-radius:.4rem; cursor:pointer; }
   nav button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
-  form { display:grid; grid-template-columns: 1fr auto auto; gap:.5rem; margin:.5rem 0 1rem; }
-  @media (max-width: 40rem) { form { grid-template-columns: 1fr; } }
+  form { display:grid; grid-template-columns: 1fr auto auto auto; gap:.5rem; margin:.5rem 0 1rem; }
+  @media (max-width: 52rem) { form { grid-template-columns: 1fr; } }
   input, select { font: inherit; padding:.45rem .6rem; border:1px solid var(--line); border-radius:.4rem; background:var(--card); color:var(--fg); width:100%; }
   label { font-size:.8rem; color:var(--muted); display:block; }
   #status { color: var(--muted); margin:.25rem 0 .75rem; }
@@ -54,6 +54,10 @@
     <div><label for="min">Needed by</label><select id="min">
       <option value="1">any number of papers</option><option value="2">2 or more papers</option>
       <option value="5">5 or more papers</option><option value="10">10 or more papers</option></select></div>
+    <div><label for="rm">Tau Ceti roadmaps</label><select id="rm">
+      <option value="">any</option><option value="covered">a roadmap defines it</option>
+      <option value="narrower">roadmaps define a narrower notion</option><option value="unsettled">not settled</option>
+      <option value="none">no roadmap defines it</option><option value="unchecked">not compared</option></select></div>
   </form>
   <div id="status" role="status"></div>
 </header>
@@ -89,6 +93,20 @@ function card(d) {
   if (d.aka.length) a.append(el("div", "meta", "Also: " + d.aka.join("; ")));
   a.append(el("div", "def", d.definition));
   if (d.built_on.length) a.append(el("div", "meta", "Built on: " + d.built_on.join("; ")));
+  if (d.roadmaps) {
+    const r = el("div", "meta"); r.append("Tau Ceti roadmaps: " + d.roadmaps.coverage + ".");
+    if (d.roadmaps.where.length) {
+      r.append(" Places: ");
+      d.roadmaps.where.slice(0, 8).forEach((w, i) => {
+        if (i) r.append("; ");
+        const l = el("a", "", w.roadmap + " §" + w.section); l.href = w.url; l.rel = "noopener"; r.append(l);
+        if (w.generality) r.append(" (" + w.generality + ")");
+      });
+      if (d.roadmaps.where.length > 8) r.append("; and " + (d.roadmaps.where.length - 8) + " more");
+      r.append(".");
+    }
+    a.append(r);
+  } else a.append(el("div", "meta", "Tau Ceti roadmaps: not compared."));
   const det = el("details"); det.append(el("summary", "", "Papers that need it (" + d.papers.length + ")"));
   det.addEventListener("toggle", () => {
     if (!det.open || det.dataset.done) return;
@@ -111,20 +129,20 @@ function paperCard(p) {
   const a = el("article");
   const h = el("div", "def"); h.append(paperLine(p)); a.append(h);
   const b = el("button", "link", p.definitions + " definitions of the list"); b.type = "button";
-  b.addEventListener("click", () => { paper = p.id; view = "defs"; $("q").value = ""; $("area").value = ""; $("min").value = "1"; shown = PAGE; render(); window.scrollTo(0, 0); });
+  b.addEventListener("click", () => { paper = p.id; view = "defs"; $("q").value = ""; $("area").value = ""; $("min").value = "1"; $("rm").value = ""; shown = PAGE; render(); window.scrollTo(0, 0); });
   a.append(b);
   return a;
 }
 
 function render() {
   $("tab-defs").setAttribute("aria-pressed", view === "defs"); $("tab-papers").setAttribute("aria-pressed", view === "papers");
-  $("area").disabled = $("min").disabled = view !== "defs";
+  $("area").disabled = $("min").disabled = $("rm").disabled = view !== "defs";
   const q = norm($("q").value.trim()), list = $("list"), status = $("status");
   list.replaceChildren(); status.replaceChildren();
   let rows;
   if (view === "defs") {
-    const area = $("area").value, min = +$("min").value;
-    rows = DEFS.filter(d => (!area || d.area === area) && d.papers.length >= min && (!paper || d.papers.some(u => u.paper === paper)) && (!q || d._s.includes(q)));
+    const area = $("area").value, min = +$("min").value, rm = $("rm").value;
+    rows = DEFS.filter(d => (!area || d.area === area) && d.papers.length >= min && (!rm || (d.roadmaps ? d.roadmaps.class : "unchecked") === rm) && (!paper || d.papers.some(u => u.paper === paper)) && (!q || d._s.includes(q)));
     status.append(rows.length + " of " + DEFS.length + " definitions");
     if (paper) {
       const p = BYID.get(paper);
@@ -155,7 +173,7 @@ async function main() {
   DEFS.sort((a, b) => b.papers.length - a.papers.length || a.name.localeCompare(b.name));
   for (const [a, n] of [...areas].sort((x, y) => y[1] - x[1])) { const o = el("option", "", a + " (" + n + ")"); o.value = a; $("area").append(o); }
   $("lead").textContent = DEFS.length.toLocaleString("en") + " definitions needed to state the main theorems of " + PAPERS.length + " research papers, with the papers that need each.";
-  for (const id of ["q", "area", "min"]) $(id).addEventListener("input", () => { shown = PAGE; render(); });
+  for (const id of ["q", "area", "min", "rm"]) $(id).addEventListener("input", () => { shown = PAGE; render(); });
   $("tab-defs").addEventListener("click", () => { view = "defs"; shown = PAGE; render(); });
   $("tab-papers").addEventListener("click", () => { view = "papers"; paper = ""; shown = PAGE; render(); });
   render();

@@ -18,6 +18,7 @@ Needed by 3 papers (not checked):
 For an embedded hypersurface Σ with chosen unit normal ν, the Euclidean normal graph of a scalar function f is {x+f(x)ν(x):x∈Σ}, when this parametrization is embedded. In a Riemannian ambient manifold replace addition by exp_x(f(x)ν(x)); smallness within a tubular neighborhood guarantees the usual graph interpretation.
 
 Built on: Normal bundle; Outward unit normal.  
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [RiemannianGeometry §R4.9.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [MinimalSurfaces §12.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces); [TaubesGromov §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov).  
 Needed by 3 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Normal graph (ordered sheets over a cooriented hypersurface)
@@ -41,6 +42,7 @@ Also: Caustic.
 In a planar table with a nonsingular specular billiard map, a caustic is an interior regular curve such that every nonsingular trajectory segment tangent to it remains tangent after reflection. For a closed regular convex caustic in a smooth strictly convex table, either consistent choice of tangent orientation gives an invariant phase-space circle, and its induced circle map defines the rotation number. Rationality means that this rotation number is rational; requiring every associated trajectory to be periodic is an additional condition.
 
 Built on: Billiard map; Billiard rotation number; Rotation number; Rotational invariant curve.  
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [MathematicalBilliards §5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
 Needed by 2 papers (checked and corrected):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Caustic (nested convex C¹ caustics near a positively curved boundary)
@@ -52,6 +54,7 @@ Also: Birkhoff billiard map; Billiard ball map.
 For a smooth billiard domain, the billiard map sends a boundary point and an inward unit direction to the next transverse boundary impact and the reflected inward direction v−2⟨v,N⟩N, wherever that next impact exists. For a strictly convex planar table it is defined on (s,φ)∈(R/ℓZ)×(0,π), with counterclockwise arclength s and outgoing angle φ from the positive tangent.
 
 Built on: Billiard collision space; Outward unit normal; Smooth domain.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [MathematicalBilliards §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
 Needed by 2 papers (checked):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Billiard map (C² centrally symmetric strictly convex planar table)
@@ -61,6 +64,7 @@ Needed by 2 papers (checked):
 
 For a linear differential operator P and spectral parameter λ, a generalized eigenfunction is a nonzero distributional solution of Pu=λu in a specified local regularity class, without requiring global membership in the Hilbert-space operator domain. Boundary or initial normalization may select particular such solutions but is extra data.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [DiracScatteringAndNonlinearFourierTransform §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 2 papers (checked):
 
 - [Alexei Poltoratski, *Pointwise convergence of the non-linear Fourier transform*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.4): as Generalized eigenfunction (locally absolutely continuous half-line Dirac solutions with Neumann or Dirichlet initial data)
@@ -72,6 +76,7 @@ Also: Maslov phase index.
 For a loop of Lagrangian n-planes in a real symplectic vector space of dimension 2n, choose a compatible Hermitian identification and define its Maslov index as the winding number of the induced det-squared map on U(n)/O(n). With the oscillatory convention exp(i Q/(2h)), h>0, eliminating a nondegenerate real quadratic form Q contributes the phase exp(i pi signature(Q)/4); the opposite exponential convention conjugates it. A reflected-wave phase or a Whitney disk/polygon index additionally requires its boundary, corner and trivialization conventions and a comparison with this loop index.
 
 Built on: Oscillatory integral.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [PseudoholomorphicCurveAnalysis §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (narrower); [HeegaardFloer §3.4 (F1.4)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.2 (F4.B)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [FukayaTheory §1.2b (FK1.2b)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §2.2 (FK2.2)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Maslov index (microlocal phase r_q modulo 8 of a reflected billiard wave trace)
@@ -82,6 +87,7 @@ Needed by 2 papers (checked and corrected):
 For a differentiable scalar function on a domain with a smooth boundary part, the Neumann boundary condition prescribes its outward normal derivative ∂_νu=g; the homogeneous condition is g=0. For the Laplacian on a Lipschitz domain the weak version is encoded by integration by parts against all H¹ test functions, with no Dirichlet trace constraint.
 
 Built on: Normal derivative; Sobolev space.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [PDE §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [BoundaryIntegralEquationsAndBoundaryElements §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [BoundaryIntegralEquationsAndBoundaryElements §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower).  
 Needed by 2 papers (checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Neumann boundary condition (homogeneous condition on open sides of a triangle, in the variational realization)
@@ -92,6 +98,7 @@ Needed by 2 papers (checked):
 Also: Integer-order Sobolev space; W^{k,p} space; H^k space.  
 For an open Ω⊂R^n, integer k≥0 and 1≤p≤∞, W^{k,p}(Ω) consists of L^p functions whose distributional partial derivatives of every order at most k are in L^p, modulo almost-everywhere equality. Its norm combines these derivative L^p norms, with the sum or maximum convention fixed up to equivalence; H^k=W^{k,2}, and real, complex or finite-dimensional vector values are allowed.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [YangMillsConnectionsAndCaloricGauge §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [PseudoholomorphicCurveAnalysis §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (narrower); [SobolevMapsBetweenManifolds §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (narrower); [PseudodifferentialOperators §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (narrower).  
 Needed by 2 papers (checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Sobolev space (H¹ on a planar triangle for weak Neumann eigenfunctions)
@@ -103,6 +110,7 @@ Also: Strongly convex boundary; Differentially strictly convex boundary.
 The boundary of a smooth Riemannian domain is strictly convex if its second fundamental form II(X,Y)=⟨∇_Xν_out,Y⟩ is positive definite on every boundary tangent space. In the planar case this means strictly positive curvature with the outward-normal convention that makes a round disk positive; global convexity of an ambient Euclidean domain is a separate condition when needed.
 
 Built on: Outward unit normal; Second fundamental form; Smooth domain; Unit normal field.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RiemannianManifoldsWithConvexBoundary §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (wider).  
 Needed by 2 papers (checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Strictly convex boundary (boundary points and observed regions in rigidity problems)

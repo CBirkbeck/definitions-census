@@ -428,6 +428,7 @@ Needed by 1 paper (not checked):
 For an open immersion j:U↪X of spaces or topoi, extension by zero j_! on sheaves of modules is the left adjoint to restriction j^*. It agrees with the original sheaf on U and has zero stalks outside U when stalks describe the topos; in the étale setting it is exact and applies degreewise to complexes.
 
 Built on: Derived inverse image.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [EtaleCohomologyFoundations §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [ImplicitAtlases §0.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ImplicitAtlases) (narrower); [EnhancedDerivedSheaves §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [AdicCoefficientsAndComparisons §L0/six-operations-for-adic-coefficients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisons) (narrower).  
 Needed by 1 paper (checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Extension by zero (exact extension of étale Λ-sheaves along an open immersion)

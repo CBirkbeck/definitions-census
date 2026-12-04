@@ -19,6 +19,7 @@ Also: Equilibrium state.
 For a dynamical system and a potential φ, an equilibrium measure is an invariant probability μ attaining the variational pressure: h_μ(T)+∫φ dμ=P(φ). For a real flow use h_μ(g¹) and require invariance under the entire flow, and for extended-valued potentials interpret the integral in the extended-real sense whenever the entropy-plus-integral expression is defined.
 
 Built on: Dynamical potential; Kolmogorov–Sinai entropy; Variational pressure.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [ClassicalErgodicTheory §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower); [ClassicalErgodicTheory §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 2 papers (checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Equilibrium measure (surface diffeomorphism; Hölder or extended-valued geometric potential)
@@ -29,6 +30,7 @@ Needed by 2 papers (checked):
 Also: Infinite-volume dimer Gibbs measure; Infinite-volume Gibbs state; thermodynamic limit; Gibbs equilibrium state; DLR state.  
 For a lattice or locally finite spin system with a specification γ_Λ of finite-region conditional probability kernels, a Gibbs measure is a probability μ whose conditional law in every finite Λ given the exterior is γ_Λ, μ-almost surely. The kernels may be Boltzmann laws with a Hamiltonian and a priori measure, or uniform laws on compatible tiling fillings; boundary conditions and a choice of phase are additional data when selecting a particular infinite-volume state.
 
+Tau Ceti roadmaps: two readers disagree on whether a roadmap covers it. Places: [DimerModelsAndLozengeTilings §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [DimerModelsAndLozengeTilings §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [DimerModelsAndLozengeTilings §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [GibbsMeasuresAndTheIsingModel §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel) (narrower); [GibbsMeasuresAndTheIsingModel §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel) (narrower).  
 Needed by 2 papers (checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Infinite-volume Gibbs state (zero-field Ising or scalar-spin DLR state selected by free-boundary thermodynamic limits)
@@ -40,6 +42,7 @@ Also: Measure-theoretic entropy; Metric entropy.
 For a probability-preserving transformation T, its metric entropy is h_μ(T)=sup_P lim_(n→∞)n⁻¹H_μ(∨_(j=0)^(n−1)T^(−j)P), with the supremum over finite measurable partitions. Partition entropy uses natural logarithms and 0 log 0=0, and for a probability-preserving real flow entropy per unit time means h_μ(g¹).
 
 Built on: Shannon entropy.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same).  
 Needed by 2 papers (checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Measure-theoretic entropy (surface diffeomorphism and its invariant measures)
@@ -60,6 +63,7 @@ Needed by 2 papers (not checked):
 
 A map or flow T on a topological space is topologically mixing if for every pair of nonempty open sets U,V there is a threshold t₀ such that Tᵗ(U)∩V≠∅ for every allowed t≥t₀. Allowed forward times are the nonnegative integers for iterates of a map and the nonnegative reals for a flow, with the relative topology used on an invariant subspace.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [ClassicalErgodicTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 2 papers (checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Topological mixing (surface diffeomorphism and an iterate on a cyclic component)
@@ -71,6 +75,7 @@ Also: Topological pressure.
 For a system T and potential φ, variational pressure is P_T(φ)=sup_μ(h_μ(T)+∫φ dμ) over invariant Borel probability measures, with sup ∅=−∞ and only well-defined extended-real sums permitted. For a flow g use h_μ(g¹) and measures invariant under every gᵗ; for a bounded-above Borel potential on a finite-topological-entropy system the sum is unambiguous even if ∫φ dμ=−∞, and the supremum can equivalently be taken over ergodic measures in the usual ergodic-decomposition setting.
 
 Built on: Dynamical potential; Kolmogorov–Sinai entropy.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [ClassicalErgodicTheory §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower); [ClassicalErgodicTheory §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 2 papers (checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Topological pressure (bounded-above surface potentials, including discontinuous geometric potentials; supremum over ergodic measures)

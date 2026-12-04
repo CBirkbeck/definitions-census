@@ -64,6 +64,7 @@ Also: Isogeny.
 An isogeny of abelian schemes is a finite locally free surjective group homomorphism. With the global convention, rational quasi-isogenies are the units in Hom_S(A,B)⊗Q, and the prime-to-p category has Hom_S(A,B)⊗Z_(p), whose units are the prime-to-p quasi-isogenies. Identifying this with inversion of every fiberwise prime-to-p isogeny requires bounded denominators, for example on a quasi-compact base; sheafified local quasi-isogenies are a different convention on unrestricted bases.
 
 Built on: Abelian scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [AbelianSchemesAndArithmeticModuli §A3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same); [AbelianSchemesAndArithmeticModuli §A6.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (wider); [PELModuli §M1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower).  
 Needed by 3 papers (checked and corrected):
 
 - [Stéphane Bijakowski, Vincent Pilloni, Benoît Stroh, *Classicité de formes modulaires surconvergentes*, Annals of Mathematics 183 (2016), no. 3](https://annals.math.princeton.edu/2016/183-3/p05): as Isogeny (quotient isogenies of abelian schemes by finite flat subgroup schemes)
@@ -130,6 +131,7 @@ Needed by 3 papers (not checked):
 Also: Uniform lattice; Cocompact lattice; Lattice in a Lie group.  
 A lattice in a locally compact Hausdorff group G is a discrete subgroup Γ such that G/Γ admits a nonzero finite G-invariant Radon measure. For the unimodular second-countable Lie groups under consideration, this is equivalent to a measurable fundamental domain having finite positive Haar measure, with left and right quotient conventions related by inversion.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [VonNeumannAlgebras §9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [ProbabilisticAndMetricNumberTheory §4.9a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower); [BallQuotientsAndComplexHyperbolicLattices §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower).  
 Needed by 3 papers (checked and corrected):
 
 - [Gaëtan Chenevier, Olivier Taïbi, *Discrete series multiplicities for classical groups over Z and level 1 algebraic cusp forms*, Publications Mathématiques de l'IHÉS (2020)](https://pmihes.centre-mersenne.org/volume/PMIHES_2020__131_/): as Lattice in a locally compact group (torsion-free cocompact arithmetic lattices for Euler–Poincaré normalization)
@@ -265,6 +267,7 @@ Needed by 3 papers (not checked):
 For a rational Hodge structure V given by h:S to GL(V_R), its Mumford–Tate group is the smallest algebraic Q-subgroup of GL(V) through which h factors over R. Equivalently it fixes all rational Hodge tensors in all tensor constructions on V and its dual; using all Galois conjugates, it is also the Q-algebraic envelope of the Hodge cocharacter.
 
 Built on: Deligne torus; Hodge structure with coefficients; Hodge cocharacter; Hodge class.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [ShimuraData §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (narrower); [ShimuraVarieties §P.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
 Needed by 3 papers (checked):
 
 - [Mark Kisin, *Mod p points on Shimura varieties of abelian type*, Journal of the American Mathematical Society (2017)](https://people.math.harvard.edu/~kisin/preprints.html): as Mumford–Tate group (rational Hodge structure of an abelian variety or Shimura point)
@@ -524,6 +527,7 @@ Also: Quotient algebraic stack.
 For a group scheme H acting on an S-scheme or algebraic space X, the quotient stack [X/H] assigns to T the groupoid of H-torsors P on T equipped with an H-equivariant morphism P to X. Arrows are compatible torsor isomorphisms and descent uses the fppf topology; the classifying stack BH is the case X=S.
 
 Built on: Principal G-bundle; Stack in groupoids.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [SchemeAndStackFoundations §1.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
 Needed by 3 papers (checked):
 
 - [Laurent Fargues and Peter Scholze, *Geometrization of the local Langlands correspondence*, arXiv:2102.13459](https://arxiv.org/abs/2102.13459): as Quotient algebraic stack (algebraic quotient parameter stacks and BG for affine algebraic groups)

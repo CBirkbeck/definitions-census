@@ -653,6 +653,7 @@ Needed by 1 paper (not checked):
 
 A resolution of singularities of a reduced finite-type scheme X is a proper birational morphism Y→X with Y regular, taken componentwise if necessary. A strong resolution additionally is an isomorphism over the regular locus; over a perfect field a regular finite-type source is smooth.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [ResolutionOfSingularitiesCharacteristicZero §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ResolutionOfSingularitiesCharacteristicZero) (narrower); [NashBlowups §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups) (narrower); [NashBlowups §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups) (narrower).  
 Needed by 1 paper (checked):
 
 - [Jan Hendrik Bruinier, Stephan Ehlen, Tonghai Yang, *CM values of higher automorphic Green functions for orthogonal groups*, Inventiones Mathematicae (2021)](https://link.springer.com/journal/222/volumes-and-issues/225-3): as Resolution of singularities (the chosen Kuga–Sato fiber-product resolution)

@@ -657,6 +657,7 @@ Needed by 1 paper (not checked):
 
 A vector is K-finite when the linear span of its K-orbit is finite dimensional over the chosen coefficient field. For a continuous complex representation of a compact Hausdorff group on a Hausdorff topological vector space, this finite-dimensional invariant span is a finite direct sum of irreducible K-representations; K-finiteness itself imposes no smoothness in noncompact directions.
 
+Tau Ceti roadmaps: two readers disagree on whether a roadmap covers it. Places: [AutomorphicFormsOnReductiveGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (same).  
 Needed by 1 paper (checked and corrected):
 
 - [Laurent Clozel and Jack A. Thorne, *Level-raising and symmetric power functoriality, III*, Duke Mathematical Journal (2017)](https://www.maths.cam.ac.uk/person/jat58?page=3): as K-finite vector (archimedean maximal compact action)

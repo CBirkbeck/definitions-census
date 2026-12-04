@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Parabolic and Levi subgroup; Parabolic and Levi subgroups; Parabolic subgroup.  
 For a connected reductive group over a field k, a k-parabolic is a smooth closed k-subgroup whose geometric base change contains a Borel; equivalently its homogeneous quotient is proper. A Levi factor is a reductive k-subgroup complementary to the unipotent radical, and parabolics are opposite relative to a common Levi when their intersection is that Levi. Over the reals, specify the Lie-group components and take the corresponding intersection with the real points.
 
+Tau Ceti roadmaps: two readers disagree on whether a roadmap covers it. Places: [ReductiveGroups §7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same).  
 Needed by 7 papers (checked and corrected):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Parabolic subgroup (geometric parabolics and P(λ) via the t→0 conjugation limit)
@@ -23,6 +24,7 @@ Also: Connective algebraic K-theory spectrum; Algebraic K-theory spectrum.
 The connective algebraic K-theory of an exact or Waldhausen category C is the connective spectrum obtained by iterating the S-construction, taking equivalences, realizing, and looping. For a ring or scheme use its exact category of finite projective modules or its stable category of perfect complexes, respectively, and write K_i=π_iK for i≥0.
 
 Built on: Waldhausen S-construction; Perfect complex.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [StableHomotopyKTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same); [StableHomotopyKTheory §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same); [RefinedTraceMethods §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
 Needed by 5 papers (checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Algebraic K-theory (rings and perfect complexes on schemes)
@@ -37,6 +39,7 @@ Also: Tensor product of spectra.
 The smash product is the colimit-preserving symmetric monoidal product on spectra whose unit is the sphere spectrum and for which suspension spectra carry smash products of pointed spaces to tensor products. It is closed: the function spectrum F(X,Y) represents Z↦Map(Z∧X,Y).
 
 Built on: Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [GeneralizedCohomology §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 5 papers (checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Smash product (smash over the sphere, including HZ and HF_p)
@@ -51,6 +54,7 @@ Also: Naive equivariant spectrum; Homotopy-coherent group action.
 A homotopy-coherent action of a topological group G on a spectrum is a functor BG→Sp, where BG is its classifying infinity-groupoid. Morphisms are natural transformations, including all coherences; this is the naive equivariant theory rather than a choice of genuine representation-sphere stabilization.
 
 Built on: Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (wider); [BordismFormalGroups §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 5 papers (checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Spectrum with group action (S¹ and C_p)
@@ -65,6 +69,7 @@ Also: Compactly supported etale cohomology; Compactly supported ℓ-adic cohomol
 For a separated finite-type scheme X over an algebraically closed field and ℓ invertible on X, compactly supported étale cohomology is H_c^i(X,F)=H^i(RΓ( X̄,j_!F)) for a compactification j:X↪X̄ with X̄ proper. With ℓ-adic coefficients one forms the compatible derived inverse system of torsion coefficients, passes to the derived ℓ-adic limit and inverts ℓ, extending the coefficient field if needed.
 
 Built on: Constructible l-adic sheaf; Derived direct image; Extension by zero.  
+Tau Ceti roadmaps: two readers disagree on whether a roadmap covers it. Places: [EtaleCohomologyFoundations §F.2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (wider); [EtaleCohomologyFoundations §F.4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (same); [EtaleCohomologyFoundations §F.4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (same).  
 Needed by 4 papers (checked):
 
 - [Tim Browning, Will Sawin, *A geometric version of the circle method*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.4): as Compactly supported ℓ-adic cohomology (geometric Q_ℓ-cohomology with arithmetic action)
@@ -77,6 +82,7 @@ Needed by 4 papers (checked):
 The cyclotomic trace is the canonical natural transformation K→TC whose composite with TC→THH is the topological Dennis trace. Its connective unit normalization is obtained through the coherent finite TC stages, or through the cyclotomic THH construction; this does not assert that TC itself is a filtered-colimit-preserving additive invariant. A nonconnective trace is used on domains where the cyclotomic THH factorization supplies the corresponding map from nonconnective K-theory.
 
 Built on: Connective algebraic K-theory; Nonconnective algebraic K-theory; Topological cyclic homology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RefinedTraceMethods §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (wider).  
 Needed by 4 papers (checked and corrected):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Cyclotomic trace (unit-normalized connective trace)
@@ -90,6 +96,7 @@ Also: p-completion of a spectrum or complex.
 For a prime p and an object E in spectra or a derived module category, its derived p-completion is lim_r cofib(p^r:E→E), with the usual reduction transition maps. The object is derived p-complete if the canonical map to this limit is an equivalence; completion is taken before rationalization when p-adic rational coefficients are specified.
 
 Built on: Homotopy limit; Homotopy cofiber.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [GeneralizedCohomology §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [DerivedModuleAlgebra §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower); [DerivedModuleAlgebra §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower); [DerivedModuleAlgebra §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower).  
 Needed by 4 papers (checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Derived p-completion (arbitrary prime p, including subsequent rationalization)
@@ -103,6 +110,7 @@ Also: moduli space of polystable Higgs bundles; Moduli space of Higgs bundles; H
 For a compact Riemann surface X, a real reductive group G and a holomorphic line bundle L, the L-twisted Higgs bundle moduli space parametrizes isomorphism classes of polystable L-twisted G-Higgs bundles, equivalently S-equivalence classes of semistable ones. It carries the analytic moduli topology, realizable as the Hausdorff quotient of the appropriate space of solutions to the gauge equations, and may include all or a fixed set of topological types.
 
 Built on: Polystable Higgs pair; Reduction of structure group; Twisted Higgs bundle for a real reductive group.  
+Tau Ceti roadmaps: a roadmap defines a related notion; one reader finds it narrower than these papers need, and this is not settled. Places: [TopologicalMirrorSymmetryForHitchinSystems §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower); [CountingBundlesAndHallAlgebrasOfCurves §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves) (narrower).  
 Needed by 4 papers (checked):
 
 - [Steven Bradlow, Brian Collier, Oscar García-Prada, Peter B. Gothen, André Oliveira, *A general Cayley correspondence and higher rank Teichmüller spaces*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.1): as Higgs bundle moduli space (all topological types and arbitrary holomorphic twist L)
@@ -116,6 +124,7 @@ Also: Derived colimit.
 For a diagram D:J→C in an infinity-category, a homotopy colimit is a cocone D→L such that Map_C(L,T)≃lim_{j∈J^op}Map_C(D(j),T) naturally in T. Geometric realization is the special case indexed by the opposite simplex category, and coproducts and homotopy pushouts are other cases.
 
 Built on: Homotopy limit.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [GeneralizedCohomology §2.11 (G2.11)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (wider); [StableHomotopyKTheory §2.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
 Needed by 4 papers (checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Homotopy colimit (realizations and direct sums of spectra)
@@ -129,6 +138,7 @@ Also: Borel homotopy orbit.
 For an object E with a coherent G-action in an infinity-category admitting colimits, its homotopy-orbit object is colim_BG E. For spectra this construction is the Borel orbit spectrum and is denoted E_hG.
 
 Built on: Spectrum with group action; Homotopy colimit.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [BordismFormalGroups §6.5 (F6.5)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower); [AInfCohomology §AI.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower).  
 Needed by 4 papers (checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Homotopy orbit (spectra with S¹ or finite cyclic action)
@@ -142,6 +152,7 @@ Also: Rank of a symmetric space; R-rank.
 The real rank of a real semisimple Lie algebra is dim_R a for a maximal abelian subspace a of the noncompact Cartan summand p, and the real rank of a Lie group with this Lie algebra is that number. Equivalently it is the maximal-flat dimension of its noncompact symmetric space, or the dimension of a maximal R-split torus in the algebraic realization.
 
 Built on: Cartan involution; Flat in a Riemannian manifold; Maximal split Cartan subspace; Riemannian symmetric space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RealSemisimpleLieGroups §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [RealSemisimpleLieGroups §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 4 papers (checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Real rank (maximal-flat definition for noncompact symmetric spaces)
@@ -155,6 +166,7 @@ Also: Restricted root; Restricted root system and restricted root space; Restric
 For a real semisimple Lie algebra and a maximal split Cartan subspace a, put g_α={X:[H,X]=α(H)X for all H∈a}. The restricted roots are the nonzero α∈a* with g_α≠0, with multiplicity dim_R g_α; they form a possibly nonreduced root system.
 
 Built on: Cartan involution; Maximal split Cartan subspace.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RealSemisimpleLieGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [RealSemisimpleLieGroups §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [LieGroups §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (narrower).  
 Needed by 4 papers (checked):
 
 - [Aaron Brown, David Fisher, Sebastian Hurtado, *Zimmer's conjecture: Subexponential growth, measure rigidity, and strong property (T)*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.1): as Restricted root system and restricted root space (possibly nonreduced restricted root system and spaces)
@@ -180,6 +192,7 @@ Also: Block; ell-block; Brauer p-block; p-block; Brauer block; block of a finite
 For a finite group G over a splitting field k of characteristic p, a p-block is a primitive central idempotent b of kG, or equivalently the indecomposable algebra summand kGb. In a splitting p-modular system (K,O,k), its unique lift to Z(OG) acts as identity on precisely the ordinary irreducible representations belonging to b.
 
 Built on: Central idempotent; Splitting modular system.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [ModularCharactersAndBlocks §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (wider); [ModularCharactersAndBlocks §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (same).  
 Needed by 3 papers (checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Block (nondefining-characteristic blocks of finite reductive groups)
@@ -203,6 +216,7 @@ Also: Deligne–Lusztig character; Deligne–Lusztig virtual representation; R_w
 For an F-stable Levi L of a parabolic with unipotent radical U in a connected reductive group G, Lusztig induction R_L^G is the map on characteristic-zero representation Grothendieck groups given by the alternating compactly supported cohomology bimodule of {gU:g⁻¹F(g)∈UF(U)}. For a maximal torus L=T and a character θ of T^F, this gives the Deligne–Lusztig virtual character R_T^G(θ), with the right-action convention chosen so that an F-stable Borel gives ordinary induction of θ inflated from T^F.
 
 Built on: Compactly supported étale cohomology; Deligne–Lusztig variety; Finite reductive group; Levi subgroup.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [FiniteReductiveGroups §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (narrower).  
 Needed by 3 papers (checked):
 
 - [Meinolf Geck, *Green functions and Glauberman degree-divisibility*, Annals of Mathematics 192 (2020), no. 1](https://doi.org/10.4007/annals.2020.192.1.4): as Deligne–Lusztig character (trivial torus character; R_w has no extra rank sign)
@@ -329,6 +343,7 @@ Needed by 3 papers (not checked):
 For an automorphic representation π with local Langlands parameters, its adjoint L-function is the Euler product of local L-factors obtained by applying the adjoint representation of the dual group on the relevant Lie algebra, with the central trivial part removed when that is the convention. For GL₂ the representation is on sl₂ and the unramified factor is ∏_{u∈{α/β,1,β/α}}(1−u q⁻ˢ)⁻¹; a partial L-function omits a specified set of places.
 
 Built on: Asai L-function; Automorphic L-function; Standard automorphic L-function.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [AutomorphicLFunctionsAndLocalFactors §AL.3.16.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower).  
 Needed by 2 papers (in doubt):
 
 - [Raphaël Beuzart-Plessis, Yifeng Liu, Wei Zhang, Xinwen Zhu, *Isolation of cuspidal spectrum, with application to the Gan–Gross–Prasad conjecture*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.5): as Adjoint L-function (unitary groups, Asai sign (−1)^m)
@@ -349,6 +364,7 @@ Needed by 2 papers (not checked):
 Also: Simple Lie group; Almost-simple Lie group.  
 An almost simple Lie group is a connected nonabelian real Lie group with simple Lie algebra. This permits discrete central normal subgroups, so abstract group simplicity or a trivial center must be imposed separately.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same).  
 Needed by 2 papers (checked):
 
 - [Aaron Brown, Federico Rodriguez Hertz, Zhiren Wang, *Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.2): as Simple Lie group (simple factors of semisimple real groups)
@@ -370,6 +386,7 @@ Also: Action on characters and blocks; Automorphism action on a block.
 An automorphism a of a finite group G acts on characters by (a·χ)(g)=χ(a⁻¹(g)) and on its group algebra by Σ c_g g ↦ Σ c_g a(g). Its action on primitive central idempotents transports blocks, and the block stabilizer is the subgroup of automorphisms fixing the chosen block.
 
 Built on: Block of a finite group; Central idempotent.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [ModularCharactersAndBlocksPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCharactersAndBlocksPartII) (narrower).  
 Needed by 2 papers (checked):
 
 - [Gunter Malle, Gabriel Navarro, A. A. Schaeffer Fry, Pham Huu Tiep, *Brauer’s Height Zero Conjecture*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.4): as Automorphism action on a block (block stabilizer restricted to a defect-group centralizer)
@@ -402,6 +419,7 @@ Also: B-subpair; block subpair.
 For a block b of kG in characteristic p, a b-Brauer pair is a pair (Q,c) with Q a p-subgroup, c a block of kC_G(Q), and Br_Q(b)c=c. The containment (Q,c)≤(P,d) means Q≤P and every primitive idempotent i of (kG)^P with Br_P(i)d≠0 also satisfies Br_Q(i)c≠0.
 
 Built on: Block of a finite group; Brauer homomorphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [ModularCharactersAndBlocks §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (same).  
 Needed by 2 papers (checked):
 
 - [Gunter Malle, Gabriel Navarro, A. A. Schaeffer Fry, Pham Huu Tiep, *Brauer’s Height Zero Conjecture*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.4): as Brauer pair (maximal pairs at a defect group)
@@ -424,6 +442,7 @@ Also: Canonical bundle and holomorphic differentials; canonical line bundle; hol
 For a complex manifold X of complex dimension d, the canonical bundle is K_X=∧ᵈT^{*1,0}X; its global holomorphic sections are holomorphic top-degree forms. Its mth tensor power gives pluricanonical forms, and a square root is a line bundle S together with an isomorphism S⊗²≃K_X.
 
 Built on: Invertible sheaf; Smooth morphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [ComplexManifolds §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (same); [K3Surfaces §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces) (narrower); [StableReduction §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower); [ExoticMonoidalStructuresAndAbstractAutomorphicity §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExoticMonoidalStructuresAndAbstractAutomorphicity) (narrower).  
 Needed by 2 papers (checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Canonical sheaf (smooth surfaces over a field)
@@ -435,6 +454,7 @@ Also: Coarse root.
 Two restricted roots are coarsely equivalent if one is a positive real multiple of the other. A coarse restricted root is an equivalence class ξ, and its root space is g_ξ=⊕_{α∈ξ}g_α.
 
 Built on: Restricted root system.  
+Tau Ceti roadmaps: no roadmap defines it.  
 Needed by 2 papers (checked):
 
 - [Aaron Brown, David Fisher, Sebastian Hurtado, *Zimmer's conjecture: Subexponential growth, measure rigidity, and strong property (T)*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.1): as Coarse restricted root (general)
@@ -477,6 +497,7 @@ Also: Defect group; block defect group.
 For a block b of a finite group in characteristic p, a defect group is a p-subgroup D maximal under inclusion among Q with Br_Q(b)≠0. Its order pᵈ defines the defect d of b, and choices of D are conjugate.
 
 Built on: Block of a finite group; Brauer homomorphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [ModularCharactersAndBlocks §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (wider).  
 Needed by 2 papers (checked):
 
 - [Gunter Malle, Gabriel Navarro, A. A. Schaeffer Fry, Pham Huu Tiep, *Brauer’s Height Zero Conjecture*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.4): as Defect group (general)
@@ -591,6 +612,7 @@ Needed by 2 papers (not checked):
 For a strongly continuous unitary representation π of a locally compact group with fixed left Haar measure, its integrated representation sends f∈L¹(G) to π(f)v=∫_G f(g)π(g)v dg. This is a bounded operator defined by vector integration, equivalently by integrating all matrix coefficients.
 
 Built on: Convolution; Strongly continuous unitary representation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [SmoothBanachRepresentations §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations) (narrower); [AutomorphicFormsOnReductiveGroups §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower).  
 Needed by 2 papers (checked):
 
 - [Raphaël Beuzart-Plessis, Yifeng Liu, Wei Zhang, Xinwen Zhu, *Isolation of cuspidal spectrum, with application to the Gan–Gross–Prasad conjecture*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.5): as Integrated representation (Schwartz test functions and right regular action)
@@ -622,6 +644,7 @@ Needed by 2 papers (not checked):
 For a connected center-free semisimple Lie group G with no compact factors, a lattice Γ is irreducible if its projection to every nontrivial proper normal factor is dense. For groups with finite center one uses the corresponding adjoint or finite central cover formulation.
 
 Built on: Lattice in a Lie group; Lattice in a locally compact group; Semisimple Lie group; Semisimple Lie group without compact factors; Semisimple factor.  
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [ShimuraVarieties §7.0d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties).  
 Needed by 2 papers (checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Irreducible lattice (noncompact symmetric spaces and their lattices)
@@ -675,6 +698,7 @@ Also: Maximal abelian subspace of the noncompact part.
 For a real semisimple Lie algebra with Cartan decomposition g=k⊕p, a maximal split Cartan subspace is an inclusion-maximal abelian linear subspace a⊂p. Its exponential is the connected split abelian subgroup A in the associated real group.
 
 Built on: Cartan involution.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RealSemisimpleLieGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [LieGroups §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (narrower).  
 Needed by 2 papers (checked):
 
 - [Aaron Brown, Federico Rodriguez Hertz, Zhiren Wang, *Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.2): as Maximal split Cartan subspace (general)
@@ -758,6 +782,7 @@ Needed by 2 papers (not checked):
 Also: System of positive roots; Simple restricted roots and positive roots.  
 For a finite crystallographic real root system, possibly nonreduced, a positive system is the set of roots on which a fixed functional, nonzero on every root, is positive. Its simple roots are the positive roots not expressible as a sum of two positive roots; every root is an integral combination of these with coefficients all nonnegative or all nonpositive.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RealSemisimpleLieGroups §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [LieGroups §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Aaron Brown, David Fisher, Sebastian Hurtado, *Zimmer's conjecture: Subexponential growth, measure rigidity, and strong property (T)*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.1): as Simple restricted roots and positive roots (possibly nonreduced restricted roots)
@@ -791,6 +816,7 @@ Also: Symmetric space of noncompact type.
 A Riemannian symmetric space is a connected complete Riemannian manifold for which every point admits a global isometry fixing it and acting by −Id on its tangent space. In the noncompact semisimple case it is G/K with K maximal compact, carrying the invariant metric induced by the Killing form on p, or specified positive rescalings on its simple factors.
 
 Built on: Cartan involution; Homogeneous space; Maximal compact subgroup; Semisimple Lie group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RealSemisimpleLieGroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (wider).  
 Needed by 2 papers (checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Riemannian symmetric space (noncompact type with an allowed G-invariant metric)
@@ -802,6 +828,7 @@ Also: Based root datum.
 A reduced root datum consists of finite-rank free abelian groups in perfect duality, finite root and coroot subsets in compatible bijection, pairing two on corresponding elements, and preservation of both subsets by the corresponding dual reflections, with the only roots proportional to a root being it and its negative. A based datum also specifies a simple-root base. A reductive group supplies character and cocharacter lattices of a maximal torus and a compatible Galois descent action, expressed by Frobenius over a finite field and by a specified based/star action when a chosen base is to be preserved.
 
 Built on: Cocharacter.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RootSystems §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (same); [ReductiveGroups §7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same); [ReductiveGroupsPartII §RG2.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Root datum (based root datum of a reductive algebraic group with Frobenius)
@@ -853,6 +880,7 @@ Needed by 2 papers (not checked):
 A semisimple factor of a connected semisimple Lie group is a connected closed normal subgroup associated to a sum of simple ideals in its Lie algebra. In a center-free group it is the product of a subset of the simple direct factors; with finite center the corresponding decomposition is a finite central product.
 
 Built on: Almost simple Lie group; Semisimple Lie group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 2 papers (checked):
 
 - [Aaron Brown, Federico Rodriguez Hertz, Zhiren Wang, *Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.2): as Semisimple factor (general)
@@ -862,6 +890,7 @@ Needed by 2 papers (checked):
 
 A semisimple Lie group in the connected convention is a connected real Lie group whose Lie algebra has zero solvable radical. Finite center, trivial center and absence of compact factors are additional hypotheses.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups); [LieGroups §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups).  
 Needed by 2 papers (checked):
 
 - [Aaron Brown, Federico Rodriguez Hertz, Zhiren Wang, *Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.2): as Semisimple Lie group (general)
@@ -903,6 +932,7 @@ Needed by 2 papers (not checked):
 Also: ell-modular system; ℓ-modular system.  
 A p-modular system is a triple (K,O,k) with O a complete discrete valuation ring, fraction field K of characteristic zero and residue field k of characteristic p. It is splitting for the finite groups under consideration if both K and k are splitting fields for all those groups, meaning their simple modules are absolutely irreducible.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [ModularCharactersAndBlocks §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (narrower); [ModularCharactersAndBlocksPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCharactersAndBlocksPartII) (narrower).  
 Needed by 2 papers (checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Splitting modular system (sufficiently large ℓ-adic system for nondefining-characteristic theory)
@@ -913,6 +943,7 @@ Needed by 2 papers (checked):
 Let G be connected reductive over an algebraically closed field of characteristic different from l, and use representations and local systems over an algebraic closure of Q_l. The ordinary Springer correspondence injects irreducible representations of its Weyl group into pairs consisting of a geometric unipotent orbit and an irreducible G-equivariant l-adic local system, using the commuting Weyl and centralizer-component-group actions on top Springer-fiber cohomology. Normalize the Weyl action so that the trivial representation corresponds to the regular unipotent orbit with trivial local system.
 
 Built on: Centralizer component group; Lisse l-adic sheaf; Springer fiber; Unipotent conjugacy class; Weyl group.  
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [SmoothRepresentationsOfLocalGroupsPartII §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII).  
 Needed by 2 papers (checked and corrected):
 
 - [Meinolf Geck, *Green functions and Glauberman degree-divisibility*, Annals of Mathematics 192 (2020), no. 1](https://doi.org/10.4007/annals.2020.192.1.4): as Springer correspondence (geometric decomposition and Grothendieck-cover normalization)
@@ -978,6 +1009,7 @@ Also: Unipotent ell-block; Unipotent Brauer character; Unipotent character and b
 A unipotent ℓ-block of a connected finite reductive group is a block containing at least one ordinary unipotent character. For a specified finite group of rational points with normal connected-component subgroup, the disconnected convention uses blocks covering a unipotent block of that subgroup; unipotent characters there mean characters lying over unipotent characters of the connected component.
 
 Built on: Block of a finite group; Unipotent character.  
+Tau Ceti roadmaps: no roadmap defines it.  
 Needed by 2 papers (checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Unipotent block (connected finite reductive group, all modular simples in a unipotent block)

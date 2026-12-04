@@ -553,6 +553,7 @@ Needed by 2 papers (not checked):
 Let G be a connected reductive group over an algebraic closure of a finite field, with Frobenius F and an F-stable Borel B=TU. For w in its Weyl group and a representative ẇ in N_G(T), set X(w)={gB:g^(−1)F(g)∈BwB} and Y(w)={gU:g^(−1)F(g)∈UẇU}. The finite group G^F acts on the left, while the cover Y(w)→X(w) has right torus action by {t∈T:ẇF(t)ẇ^(−1)=t}.
 
 Built on: Reductive group scheme; Parabolic subgroup; Maximal torus.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [FiniteReductiveGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (narrower).  
 Needed by 2 papers (checked):
 
 - [Daniel Le, Bao V. Le Hung, Brandon Levin, Stefano Morra, *Local models for Galois deformation rings and applications*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-3): as Deligne–Lusztig variety (X(w) and its torus cover Y(w) for finite reductive groups)
@@ -594,6 +595,7 @@ Needed by 2 papers (not checked):
 
 The derived inverse limit of a tower in a derived category is its homotopy limit. For a countable tower of module complexes K_n it is represented by cone(1−shift:∏K_n→∏K_n)[−1]; for sheaves the products must also be derived.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [EnhancedDerivedSheaves §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [EnhancedDerivedSheaves §E2:towers.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 2 papers (checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2018)](https://www.numdam.org/volume/PMIHES_2018__128_/): as Derived inverse limit (countable towers of module complexes and sheaf complexes)

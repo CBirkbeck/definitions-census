@@ -8,6 +8,7 @@ Also: p-th Nash entropy.
 For a measurable g≥0 and p>0, the logarithmic p-moment is the extended nonnegative integral ∫g|log g|^p dμ, with the integrand set to zero at g=0. Adding ∫g dμ gives an equivalent finiteness condition when g already has finite mass (in particular for a probability density), or when μ is finite, but not on an arbitrary measure space without such a hypothesis. If g=exp(qF) for real q, its moment is |q|^p∫exp(qF)|F|^p dμ, with q^p valid when q>0.
 
 Built on: Hermitian volume form.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [ComplexHessianEquations §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Logarithmic integrability and generalized entropy (normalized Kähler entropy with q=n)
@@ -175,6 +176,7 @@ Also: Relative Hessian endomorphism.
 For a positive Hermitian form g and another Hermitian form a on the same complex vector bundle, the relative endomorphism h=g^{-1}a is defined by a(u,v)=g(hu,v). It is self-adjoint and has real eigenvalues counted with multiplicity; applying a symmetric function to those eigenvalues is independent of the frame and eigenvalue order.
 
 Built on: Real (1,1)-form; Vector bundle.  
+Tau Ceti roadmaps: two readers disagree on whether a roadmap covers it. Places: [ComplexHessianEquations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower); [ComplexHessianEquations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower).  
 Needed by 2 papers (checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Relative Hermitian endomorphism (ω_X^{-1}(χ+tω_X+i∂∂̄φ))

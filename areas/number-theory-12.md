@@ -880,6 +880,7 @@ Needed by 1 paper (not checked):
 A Hodge homomorphism on a finite-dimensional real vector space V is a real algebraic group homomorphism h:Res_(C/R)G_m→GL(V). With the cohomological convention V_C=⊕V^(p,q), h(z) acts on V^(p,q) as z^(−p) z̄^(−q), with complex conjugation interchanging (p,q) and (q,p); a specified G-structure requires h to factor through G_R. Pure weight w requires p+q=w for every nonzero summand.
 
 Built on: Deligne torus; Algebraic representation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [ShimuraVarieties §P.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (same).  
 Needed by 1 paper (checked):
 
 - [Jacob Tsimerman, *The André-Oort conjecture for A_g*, Annals of Mathematics 187 (2018), no. 2](https://annals.math.princeton.edu/2018/187-2/p02): as Hodge homomorphism (Siegel complex structures on real symplectic spaces)

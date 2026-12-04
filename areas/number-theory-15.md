@@ -736,6 +736,7 @@ Needed by 1 paper (not checked):
 A polarization of an abelian scheme A/S is a homomorphism λ:A→A∨ which on geometric fibres is induced by an ample line bundle L through a↦t_a*L⊗L^(−1). It is principal if λ is an isomorphism; a chosen global L is not part of the datum, and an isomorphism of polarized schemes must respect λ.
 
 Built on: Abelian scheme; Dual abelian scheme; Ample line bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [AbelianSchemesAndArithmeticModuli §A2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same); [JacobianChallenge §E.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (narrower).  
 Needed by 1 paper (checked):
 
 - [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Principal polarization (isomorphism A→A∨ induced fibrewise by an ample line bundle, without a globally chosen bundle)

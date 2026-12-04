@@ -8,6 +8,7 @@ Also: Integrable connection.
 A connection ∇ on a vector bundle is flat when its curvature ∇² vanishes. In the logarithmic variant on a smooth complex space with a normal-crossings divisor D, ∇:E→E⊗Ω¹(log D) obeys the Leibniz rule and the same zero-curvature condition on logarithmic forms.
 
 Built on: Logarithmic differential form.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [CrystallineCohomology §CR.1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [CrystallineCohomology §CR.5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [SmoothBundlesConnections §B5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
 Needed by 11 papers (checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Flat connection (logarithmic bundles on curves and total spaces of isomonodromic families)
@@ -28,6 +29,7 @@ Also: Extrinsic curvature tensor.
 For a C² immersion i into a pseudo-Riemannian manifold with a C¹ metric and nondegenerate induced metric h, define II(X,Y) as the normal projection of the ambient covariant derivative of di(Y) in direction di(X). For a chosen normal field N, set A_N(X,Y)=g(nabla_X N,di(Y))=-g(II(X,Y),N), which is outward-positive on Euclidean spheres. The contraction h^{ia}h^{jb}g(II_ij,II_ab) is the squared norm in the Riemannian case, whose nonnegative square root is the norm; in indefinite signature it is only a signed quadratic contraction.
 
 Built on: Induced metric; Levi-Civita connection; Normal bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [SemiRiemannianFoundations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider); [RiemannianGeometry §R5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [RiemannianManifoldsWithConvexBoundary §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower); [LorentzianGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [LorentzianGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [AffineMorseLefschetz §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineMorseLefschetz) (narrower).  
 Needed by 10 papers (checked and corrected):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Second fundamental form (normal-valued form and norm of Riemannian hypersurfaces)
@@ -47,6 +49,7 @@ Also: Lightlike hypersurface; Characteristic hypersurface of a Lorentzian metric
 A C¹ hypersurface in a Lorentzian manifold is null when its induced metric is degenerate; its radical is then a one-dimensional line equal to its normal line. For a regular level set {u=c}, this is equivalent to g⁻¹(du,du)=0 on that level set.
 
 Built on: Induced metric; Lorentzian metric.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider).  
 Needed by 5 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null hypersurface (finite-regularity vacuum exterior cones)
@@ -61,6 +64,7 @@ Also: Mean curvature vector.
 For a nondegenerate immersed submanifold with vector-valued second fundamental form II, its mean curvature vector is the metric trace H⃗=tr_h II, without division by dimension. For a Riemannian hypersurface with outward unit normal ν and scalar form A(X,Y)=g(∇_Xν,Y), write H=tr_h A so H⃗=-Hν and a radius-r round n-sphere has H=n/r.
 
 Built on: Induced metric; Second fundamental form.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RiemannianGeometry §R5a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [SemiRiemannianFoundations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower); [LorentzianGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [Varifolds §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower); [RiemannianManifoldsWithConvexBoundary §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
 Needed by 4 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Mean curvature (minimal hypersurfaces and Allen–Cahn level sets)
@@ -74,6 +78,7 @@ Also: Minimal submanifold of codimension one.
 A minimal hypersurface is a smooth immersed codimension-one submanifold whose mean curvature vector vanishes identically. Equivalently it is critical for area under compactly supported normal variations, with closedness, embeddedness, two-sidedness and minimizing properties imposed separately.
 
 Built on: Mean curvature.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RiemannianGeometry §R5a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (wider); [MinimalSurfaces §MS1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (wider); [Varifolds §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
 Needed by 4 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Minimal hypersurface (closed Riemannian hypersurfaces)
@@ -87,6 +92,7 @@ Also: Null eikonal function; Eikonal function; Null coordinate function.
 An optical function on a Lorentzian manifold is a real C¹ function u with nowhere-zero differential satisfying g⁻¹(du,du)=0. Its level sets form null hypersurfaces, with any future-increasing or incoming/outgoing labeling convention specified separately.
 
 Built on: Lorentzian metric; Null hypersurface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [CompressibleEulerEquationsPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
 Needed by 4 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Optical function (finite-regularity vacuum exterior optical coordinates)
@@ -99,6 +105,7 @@ Needed by 4 papers (checked):
 A varifold V is stationary in an open set if δV(X)=0 for every compactly supported C¹ ambient vector field X in that set. Stationarity is relative to the ambient metric and includes tests through the singular support, without imposing minimizing or stability conditions.
 
 Built on: First variation of a varifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [Varifolds §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
 Needed by 4 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Stationary varifold (minimal-varifold limits of Allen–Cahn sequences)
@@ -110,6 +117,7 @@ Needed by 4 papers (checked):
 
 For an H^k-measurable set E in Euclidean space with locally finite normalized H^k measure, a k-dimensional linear subspace P is an approximate tangent plane at x in the cone sense if the upper k-density is positive and, for every ε>0, r^(-k) H^k({y∈E∩B(x,r): dist(y-x,P)>ε|y-x|}) tends to zero as r decreases to zero. This condition does not in general require an existing finite density or full-plane measure blow-up. For a countably k-rectifiable E, at H^k-almost every point the density is one and the rescaled restricted measures converge to H^k on P.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [GeometricMeasureTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (narrower); [Varifolds §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
 Needed by 3 papers (checked and corrected):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Approximate tangent plane (rectifiable hypersurface carriers)
@@ -122,6 +130,7 @@ Also: Causal character; Causal type.
 For a Lorentzian metric of signature (-,+,…,+), a nonzero vector v is timelike, null or spacelike according as g(v,v) is negative, zero or positive. A nonzero causal vector is timelike or null, and is future-directed when g(v,T)<0 for a chosen future timelike vector T.
 
 Built on: Lorentzian metric; Time orientation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [SemiRiemannianFoundations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider); [LorentzianGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [LorentzianGeometry §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [CompressibleEulerEquations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 3 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Causal vector (four-dimensional Lorentzian geometry)
@@ -133,6 +142,7 @@ Needed by 3 papers (checked):
 In a time-oriented Lorentzian manifold, a future causal curve is a locally Lipschitz curve whose tangent is nonzero and future causal almost everywhere; piecewise C¹ regular curves are a common restricted class. Timelike curves require timelike tangent, and inextendibility means absence of a continuation in the given spacetime, up to orientation-preserving reparametrization.
 
 Built on: Causal character of a tangent vector; Time orientation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [LorentzianGeometry §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [CompressibleEulerEquations §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 3 papers (checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Causal curve (Einstein–scalar spacetime)
@@ -145,6 +155,7 @@ Also: Double-null coordinate system; Double-null gauge; Double null gauge.
 A double-null foliation of a Lorentzian manifold is determined by two optical functions u,v with linearly independent differentials. Their level hypersurfaces are null and their intersections are spacelike codimension-two cuts; angular coordinates on these cuts yield a local double-null atlas.
 
 Built on: Null hypersurface; Optical function; Spacelike submanifold.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [LorentzianGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower).  
 Needed by 3 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Double-null coordinate system (sphere cuts with shift in the u direction)
@@ -156,6 +167,7 @@ Needed by 3 papers (checked):
 Also: Hölder function space; C^(k,α) space.  
 For an integer k≥0 and 0<α≤1, C^(k,α) consists of functions with continuous derivatives through order k and α-Hölder kth derivatives, measured in coordinate charts. On compact sets its norm combines suprema of derivatives up to k with the seminorm sup_(x≠y)|D^kf(x)-D^kf(y)|/|x-y|^α; local spaces require this on every compact coordinate subdomain.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [PDE §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [HolderMapsBetweenManifolds §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HolderMapsBetweenManifolds) (wider); [HolderMapsBetweenManifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HolderMapsBetweenManifolds) (same); [SemiRiemannianFoundations §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower); [PseudodifferentialOperators §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (narrower).  
 Needed by 3 papers (checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Hölder differentiability (C^(1,α) cluster interfaces and diffeomorphisms)
@@ -168,6 +180,7 @@ Also: Locally integral current.
 A locally integral k-current is locally given by integration of k-forms over a countably k-rectifiable set with integer multiplicity, measurable orientation and locally finite mass, and its boundary is also integer rectifiable with locally finite mass. An integral current of finite mass has both its mass and boundary mass finite globally; zero boundary defines an integral cycle.
 
 Built on: Approximate tangent plane; Current; Mass of a current.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [GeometricCurrents §G2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 3 papers (checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Integral current (finite-mass currents supported in a compact manifold)
@@ -180,6 +193,7 @@ Also: Integer-multiplicity rectifiable varifold.
 An integral k-varifold is represented by a countably k-rectifiable carrier S with locally integrable positive integer multiplicity θ, via V(φ)=∫_Sφ(x,T_xS)θ(x)dH^k(x). Changes on null sets and zero-multiplicity pieces do not affect it; multiplicity need not be constant without further hypotheses.
 
 Built on: Approximate tangent plane; Varifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [Varifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
 Needed by 3 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Integral varifold (minimal-hypersurface limits of Allen–Cahn solutions)
@@ -192,6 +206,7 @@ Also: Jacobi operator; Stability operator.
 With Δ=div grad, the normal Jacobi operator on a minimal hypersurface is L=Δ^⊥+(|II|²+Ric(ν,ν)), acting on normal sections, or Lf=Δf+(|II|²+Ric(ν,ν))f in a unit-normal trivialization. For a Euclidean cone C over Σ, L_C=∂r²+(n-1)r⁻¹∂r+r⁻²(Δ_Σ+|A_Σ|²).
 
 Built on: Minimal hypersurface; Normal bundle; Ricci tensor; Second fundamental form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RiemannianGeometry §R5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (wider); [MinimalSurfaces §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (same); [MinimalSurfaces §MS7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 3 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Jacobi operator (Riemannian closed hypersurfaces, including one-sided ones)
@@ -204,6 +219,7 @@ Also: Riemannian mass; Hyperbolic mass.
 For a real k-current T, its mass in an open set U is the supremum of |T(ω)| over smooth compactly supported k-forms in U whose pointwise comass is at most one. For a rectifiable current this is ∫_U|θ|dH^k in the ambient metric; for mod-two chains one instead uses the reduced multiplicity zero or one.
 
 Built on: Current; Riemannian area measure of a rectifiable set.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [GeometricCurrents §G1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower); [GeometricCurrents §G2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
 Needed by 3 papers (checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Mass of a current (global and local mass, integer and mod-two coefficients)
@@ -216,6 +232,7 @@ Also: Spacelike surface; Spacelike two-surface.
 A submanifold of a Lorentzian manifold is spacelike if the pullback metric is positive definite on every tangent space. Its induced tensor is then a Riemannian metric, and the definition applies in any positive codimension.
 
 Built on: Induced metric; Lorentzian metric.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 3 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Spacelike surface (two-dimensional sphere cuts in a vacuum exterior)
@@ -228,6 +245,7 @@ Also: Lorentzian spacetime.
 A spacetime is a connected time-oriented Lorentzian manifold of dimension at least two. Dimension, metric regularity and any included initial boundary or corners are specified separately, with four-dimensional smooth interiors the usual general-relativistic case.
 
 Built on: Lorentzian metric; Time orientation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider).  
 Needed by 3 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Spacetime (finite-regularity vacuum exterior with included characteristic boundary)
@@ -239,6 +257,7 @@ Needed by 3 papers (checked):
 A time orientation of a Lorentzian manifold is a continuous choice of one component of the timelike cone at each point. Equivalently it is an equivalence class of continuous timelike vector fields, where T and T′ are equivalent when g(T,T′)<0 everywhere; the chosen component is called future.
 
 Built on: Lorentzian metric.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 3 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Time orientation (future outgoing and incoming null directions in four dimensions)
@@ -250,6 +269,7 @@ Needed by 3 papers (checked):
 A k-varifold on a Riemannian manifold M is a Radon measure on the unoriented Grassmann bundle G_k(M). Its geometric support is the support of its pushforward under (x,P)↦x, and varifold convergence means convergence against compactly supported continuous functions on the Grassmann bundle.
 
 Built on: Grassmann bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [Varifolds §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [Varifolds §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [GeometricCurrents §G6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
 Needed by 3 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Varifold (Riemannian hypersurface limits)
@@ -261,6 +281,7 @@ Needed by 3 papers (checked):
 A subset A of a time-oriented Lorentzian manifold is achronal if no timelike curve joins two of its points. Equivalently A∩I⁺(A) is empty, which also excludes timelike loops through A.
 
 Built on: Causal future; Spacetime.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 2 papers (checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Achronal set (marginally outer trapped tube)
@@ -272,6 +293,7 @@ Also: Acoustical metric.
 For a spatial Riemannian metric h, velocity field v and positive sound speed c, the acoustic metric on time times space is g=-c²dt²+h_ij(dx^i-v^i dt)(dx^j-v^j dt). It has signature (-,+,…,+) and is time-oriented by ∂t+v; this convention includes no additional conformal factor.
 
 Built on: Lorentzian metric; Sound speed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [CompressibleEulerEquations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 2 papers (checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Acoustic metric (Euclidean spatial metric in two dimensions)
@@ -283,6 +305,7 @@ Also: Areal radius.
 For a closed n-dimensional Riemannian manifold with n≥1 and volume A, define its area radius by r=(A/vol(S^n))^(1/n), using the unit round n-sphere. For a spacelike two-sphere with its induced Riemannian metric this is r=√(A/(4π)), without any roundness assumption.
 
 Built on: Induced metric.  
+Tau Ceti roadmaps: no roadmap defines it.  
 Needed by 2 papers (checked and corrected):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Area radius (arbitrary spacelike two-sphere)
@@ -293,6 +316,7 @@ Needed by 2 papers (checked and corrected):
 A Riemannian metric is bumpy for minimal hypersurfaces if every closed immersed minimal hypersurface has no nonzero normal Jacobi field. This quantifies over immersed multiple covers as well as embeddings, with the Jacobi operator acting on normal sections.
 
 Built on: Jacobi field on a minimal hypersurface; Minimal hypersurface.  
+Tau Ceti roadmaps: no roadmap defines it.  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Bumpy metric (closed ambient Riemannian manifolds)
@@ -303,6 +327,7 @@ Needed by 2 papers (checked):
 A tangent-bundle connection induces connections on all tensor bundles by the Leibniz rule and compatibility with contractions; for a covariant tensor T, (∇_X T)(Y₁,…,Y_r)=X(T(Y₁,…,Y_r))−Σ_j T(Y₁,…,∇_X Y_j,…,Y_r). For a smooth subbundle S with a specified smooth projection π onto S, its projected connection is ∇^S_X s=π(∇_X s), with the corresponding induced connection on tensors of S. In the metric setting orthogonal projection supplies this choice when S is nondegenerate, as for spacelike sphere cuts.
 
 Built on: Levi-Civita connection.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [SmoothBundlesConnections §B3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider); [SemiRiemannianFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider); [SemiRiemannianFoundations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Covariant derivative of a tensor field (angular tensors and projected null derivatives on sphere cuts)
@@ -314,6 +339,7 @@ Also: Future domain of dependence.
 In a spacetime, D⁺(S) consists of points p such that every past-inextendible causal curve through p meets S. Define D⁻ by reversing time and D(S)=D⁺(S)∪D⁻(S), always relative to the chosen ambient solution region.
 
 Built on: Causal curve; Spacetime.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [LorentzianGeometry §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [CompressibleEulerEquations §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 2 papers (checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Domain of dependence (vacuum Cauchy development)
@@ -325,6 +351,7 @@ Also: Flat distance.
 For a k-chain T in a fixed coefficient class, its flat norm is inf{M(A)+M(B):T=A+∂B}, with A of degree k and B of degree k+1 in the specified ambient space. The flat distance is the flat norm of a difference; local versions use restrictions and local masses on relatively compact regions.
 
 Built on: Mass of a current.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [GeometricCurrents §G4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
 Needed by 2 papers (checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Flat norm (integral or mod-two chains supported in a compact manifold)
@@ -334,6 +361,7 @@ Needed by 2 papers (checked):
 
 For an N-dimensional smooth manifold M, its k-plane Grassmann bundle is G_k(M)={(x,P):x∈M, P⊂T_xM is an unoriented k-dimensional linear subspace}. It is topologized and given its bundle charts by the tangent-bundle charts and the ordinary Grassmannian of k-planes in R^N.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [GeometricCurrents §G6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower); [Varifolds §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Grassmann bundle (tangent k-plane bundles over Riemannian manifolds)
@@ -345,6 +373,7 @@ Also: Hawking quasi-local mass.
 For a closed spacelike two-sphere S of area A and future null normals L,L̄ normalized by g(L,L̄)=-2, its Hawking mass is m_H=√(A/(16π))[1+(1/(16π))∫_S θ_Lθ_L̄ dA]. In spherical symmetry this is r(1-g⁻¹(dr,dr))/2, with r=√(A/(4π)).
 
 Built on: Area radius; Null expansion; Null frame.  
+Tau Ceti roadmaps: no roadmap defines it.  
 Needed by 2 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Hawking mass (arbitrary spacelike two-spheres in a vacuum exterior)
@@ -356,6 +385,7 @@ Also: First fundamental form.
 For an immersion i:S→M into a pseudo-Riemannian manifold, the induced metric tensor is i*g(X,Y)=g(diX,diY). It is positive definite on spacelike submanifolds and may be degenerate on null submanifolds, so in the latter case the word metric denotes the pullback tensor rather than a nondegenerate metric.
 
 Built on: Lorentzian metric.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [SemiRiemannianFoundations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower); [LorentzianGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [LorentzianGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower).  
 Needed by 2 papers (checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Induced metric (spacelike two-sphere cuts and null hypersurfaces)
@@ -366,6 +396,7 @@ Needed by 2 papers (checked):
 Also: Intrinsic arclength distance.  
 For a subset S of a metric space, define its intrinsic extended distance by the infimum of the lengths of continuous rectifiable curves in S joining the two points, with infimum of the empty set equal to infinity; it is finite on each rectifiably path-connected component. On a rectifiable Jordan curve of length L, a once-around arclength parametrization identifies this distance with min(|s−t|, L−|s−t|) for s,t in [0,L], with the endpoints identified.
 
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [RiemannianGeometry §R4.9.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [RiemannianGeometry §R7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [QuantumFoundations §9.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations).  
 Needed by 2 papers (checked and corrected):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Intrinsic distance (planar domains and their rescalings)
@@ -377,6 +408,7 @@ Also: Inverse density function.
 For an optical function u and time function t with −g⁻¹(dt,du)>0, set μ=(−g⁻¹(dt,du))⁻¹, and on a spacelike slice with induced metric h set κ=|grad_h(u|Σ)|⁻¹ where that gradient is nonzero. For the acoustic normalization g=−c²dt²+|dx−v dt|², c>0, and the branch (∂t+v·∇)u=c|∇u|, the slices have Euclidean metric and μ=cκ.
 
 Built on: Acoustic metric; Optical function; Sound speed.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [CompressibleEulerEquationsPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Inverse foliation density (μ and κ in two-dimensional smooth rarefaction estimates)
@@ -387,6 +419,7 @@ Needed by 2 papers (checked and corrected):
 Also: Irrotational flow; Curl-free vector field.  
 A vector field v on a Riemannian manifold is irrotational when its metric-dual one-form v♭ is closed, either classically or distributionally at the stated regularity. In the Euclidean plane this means ∂₁v²-∂₂v¹=0; global existence of a single-valued potential additionally requires exactness.
 
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [IncompressibleFluids §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids); [CompressibleEulerEquationsPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII).  
 Needed by 2 papers (checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Irrotational flow (smooth spatial Euler velocity on a cylinder)
@@ -397,6 +430,7 @@ Needed by 2 papers (checked):
 Also: Isentropic compressible Euler system; Barotropic Euler equation.  
 For density ρ and velocity v with pressure p=p(ρ), the isentropic Euler equations are ∂tρ+div(ρv)=0 and ∂t(ρv)+div(ρv⊗v)+∇p(ρ)=0. For classical fields with ρ>0 these are equivalently (∂t+v·∇)ρ=-ρ div v and (∂t+v·∇)v=-ρ⁻¹∇p(ρ).
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [CompressibleEulerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 2 papers (checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Isentropic Euler equation (classical positive-density flow on R×(R/2πZ))
@@ -408,6 +442,7 @@ Also: Jacobi field.
 A normal Jacobi field on a minimal hypersurface is a smooth section of its normal bundle annihilated by the Jacobi operator. With a chosen global unit normal it is fν with Lf=0; positivity refers to f relative to that chosen normal or to a specified two-sided cover.
 
 Built on: Jacobi operator of a minimal hypersurface; Minimal hypersurface; Normal bundle; Two-sided double cover of a hypersurface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [MinimalSurfaces §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces); [MinimalSurfaces §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces); [MinimalSurfaces §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Jacobi field (closed minimal hypersurfaces and their covers)
@@ -419,6 +454,7 @@ Also: Quadratic minimal cone; Generalized Simons cone.
 For integers p,q≥1, the Lawson product cone C^(p,q)⊂R^(p+1)×R^(q+1) is q|x|²=p|y|², with link S^p(√(p/(p+q)))×S^q(√(q/(p+q))). It is a minimal hypercone; stability, area minimization and taking a cylinder C^(p,q)×R^ℓ are additional qualifications.
 
 Built on: Geometric cone; Minimal hypersurface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (same); [Varifolds §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [GeometricCurrents §G7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
 Needed by 2 papers (checked):
 
 - [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Lawson product cone and its cylindrical extension (p=n-1, q=m-1, |ξ|=√((m-1)/(n-1))|x| and cylindrical extension)
@@ -429,6 +465,7 @@ Needed by 2 papers (checked):
 Also: Metric of index one.  
 A Lorentzian metric on a smooth manifold of dimension n+1≥2 is a symmetric covariant two-tensor that is nondegenerate with signature (-,+,…,+) at every point. Its regularity is specified separately, allowing continuous metrics; classical connection and curvature constructions require additional differentiability.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [SemiRiemannianFoundations §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
 Needed by 2 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Lorentzian metric (C^N interior, C^(1,α) up to a characteristic cone)
@@ -439,6 +476,7 @@ Needed by 2 papers (checked):
 Also: Morse index; Variational index.  
 The Morse index of a real symmetric quadratic form Q is the supremum of the dimensions of linear subspaces on which Q is negative definite. For a variational critical point it is applied to the second variation on the specified allowed variations, with compactly supported tests for a Dirichlet index and normal sections for minimal submanifolds.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RiemannianGeometry §R3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [RiemannianGeometry §R5c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [MinimalSurfaces §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [MinimalSurfaces §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Morse index (Allen–Cahn critical points and minimal hypersurfaces)
@@ -450,6 +488,7 @@ Also: Unit-density integral varifold.
 A multiplicity-one varifold is an integral varifold whose reduced carrier multiplicity equals one almost everywhere. For a locally finite-area smooth submanifold it is obtained by integrating the tangent-plane map against its area measure, with no additional mass placed on singular points of its closure.
 
 Built on: Integral varifold; Riemannian area measure of a rectifiable set.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [Varifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider); [Varifolds §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
 Needed by 2 papers (checked):
 
 - [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Multiplicity-one hypersurface varifold (hypersurface regular locus in Euclidean or perturbed ambient metric)
@@ -460,6 +499,7 @@ Needed by 2 papers (checked):
 For an immersion i:S→M, the normal bundle is the quotient i*TM/di(TS). For a nondegenerate induced metric it is canonically represented by the orthogonal complement of di(TS); for a Riemannian hypersurface it is a real line bundle whose sections describe normal variations.
 
 Built on: Induced metric.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RiemannianGeometry §R5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [SemiRiemannianFoundations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower); [CharacteristicClasses §7.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower); [ComplexManifolds §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (narrower).  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Normal bundle (immersed Riemannian hypersurfaces, possibly one-sided)
@@ -471,6 +511,7 @@ Also: Expansion scalar.
 For a spacelike codimension-two submanifold with induced metric h and null normal L, the expansion is θ_L=tr_h χ_L, where χ_L(X,Y)=g(∇_X L,Y). It is the logarithmic first variation of its area density along L, and rescales by a when L is replaced by a positive multiple aL.
 
 Built on: Induced metric; Null second fundamental form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider).  
 Needed by 2 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null expansion (outgoing and incoming future expansions of two-sphere cuts)
@@ -482,6 +523,7 @@ Also: Normalized null frame.
 A null frame in a time-oriented Lorentzian (n+1)-manifold consists of future null vectors L,L̄ with g(L,L̄)=-2 and an orthonormal basis of their spacelike orthogonal complement. Reciprocal rescaling L↦aL, L̄↦a⁻¹L̄ with a>0 preserves the normalization; angular coordinate frames may replace the orthonormal screen basis if their metric components are retained.
 
 Built on: Causal character of a tangent vector; Time orientation.  
+Tau Ceti roadmaps: no roadmap defines it.  
 Needed by 2 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null frame (double-null and geodesic frames, shift in u direction)
@@ -493,6 +535,7 @@ Also: Affinely parametrized lightlike geodesic.
 An affinely parametrized null geodesic is a C² curve with nonzero null tangent satisfying ∇_(γ′)γ′=0. An unparametrized null geodesic allows ∇_(γ′)γ′=fγ′ after reparametrization; affine lifetime is measured with a specified initial tangent, not by the identically zero Lorentzian arclength.
 
 Built on: Causal character of a tangent vector; Levi-Civita connection.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [LorentzianGeometry §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [SemiRiemannianFoundations §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
 Needed by 2 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null geodesic (future affine null geodesics with normalized tangent)
@@ -504,6 +547,7 @@ Also: Double-null lapse.
 For transverse optical functions u,v with g⁻¹(du,dv)<0, the positive double-null lapse is Ω=(-2g⁻¹(du,dv))^(-1/2). Thus in the convention g=-2Ω²(du⊗dv+dv⊗du)+angular terms, the coordinate null generators have inner product -2Ω².
 
 Built on: Optical function.  
+Tau Ceti roadmaps: no roadmap defines it.  
 Needed by 2 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null lapse (vacuum exterior, shift in u direction)
@@ -515,6 +559,7 @@ Also: Null shear tensor.
 On a spacelike cut of dimension m>0 with induced metric h and null normal L, the shear is sigma_L=chi_L-(tr_h chi_L)h/m. It scales by a when L is replaced by aL; on a zero-dimensional cut the shear is the zero tensor, and the sphere cuts in four-dimensional spacetime have m=2.
 
 Built on: Null expansion; Null second fundamental form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider).  
 Needed by 2 papers (checked and corrected):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null shear (incoming shear in a vacuum exterior)
@@ -526,6 +571,7 @@ Also: Weighted perimeter; Perimeter with density.
 Let (M,g) be a smooth Riemannian n-manifold, n>=1, let W be C¹, and put dmu=e^{-W}dvol_g; for an open U, define P_mu(E;U) as the supremum of integral_E div_mu X dmu over C¹ vector fields compactly supported in U with |X|_g<=1, where div_mu X=div_g X-dW(X). For a measurable set E of locally finite perimeter this equals integral_(partial*E intersect U) e^{-W} dH_g^{n-1}, equivalently the weighted variation measure of its indicator; W=0 gives ordinary Riemannian perimeter.
 
 Built on: Weighted divergence.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [GaussianIsoperimetryAndClusters §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Perimeter (unweighted closed Riemannian manifold)
@@ -536,6 +582,7 @@ Needed by 2 papers (checked and corrected):
 Also: Polytropic gas law; Gamma-law pressure.  
 A polytropic equation of state is the pressure law p(ρ)=Kρ^γ for positive density, with K>0 and a specified exponent γ. In the usual isentropic gas regime γ>1, and additional restrictions on γ belong to the particular model or estimates.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [CompressibleEulerEquations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 2 papers (checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Polytropic equation of state (K=k₀>0 and 1<γ<3)
@@ -546,6 +593,7 @@ Needed by 2 papers (checked):
 For an oriented Riemannian hypersurface with unit normal ν, principal curvatures are the real eigenvalues of the self-adjoint shape operator S(X)=∇_Xν, counted with multiplicity. With this convention outward spheres have positive eigenvalues, their sum is the unaveraged scalar mean curvature, and reversing ν reverses all signs.
 
 Built on: Mean curvature; Second fundamental form; Unit normal field.  
+Tau Ceti roadmaps: two readers disagree on whether a roadmap covers it. Places: [RiemannianGeometry §R5a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (same); [RiemannianManifoldsWithConvexBoundary §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
 Needed by 2 papers (checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Principal curvature (ordered eigenvalues in mean curvature flow)
@@ -556,6 +604,7 @@ Needed by 2 papers (checked):
 For a one-dimensional quasilinear hyperbolic system U_t+A(U)U_x=0, a scalar R(U) transported by characteristic speed λ satisfies dR·A=λ dR and hence (∂t+λ∂x)R(U)=0 on smooth solutions. Such a scalar is a Riemann invariant in the transport convention; some texts instead name invariants constant along a chosen state-space eigenvector curve.
 
 Built on: Isentropic Euler equation; Sound speed.  
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [CompressibleEulerEquations §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations); [CompressibleEulerEquations §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations); [CompressibleEulerEquationsPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII).  
 Needed by 2 papers (checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Riemann invariant (w=c/(γ-1)-v¹/2 and w̄=c/(γ-1)+v¹/2 for polytropic Euler)
@@ -567,6 +616,7 @@ Also: Second variation of area; Area index form.
 For compactly supported normal sections ξ,η along a minimal hypersurface, the second variation is Q(ξ,η)=∫[⟨∇^⊥ξ,∇^⊥η⟩-(|II|²+Ric(ν,ν))⟨ξ,η⟩]dvol. In a unit-normal trivialization this becomes ∫[⟨∇f,∇h⟩-(|II|²+Ric(ν,ν))fh], and on the two-sided cover of a one-sided hypersurface descending variations are the odd scalar functions, with half the cover integral.
 
 Built on: Minimal hypersurface; Normal bundle; Ricci tensor; Second fundamental form; Two-sided double cover of a hypersurface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RiemannianGeometry §R5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (wider).  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Second variation of area (closed minimal hypersurfaces, including one-sided components)
@@ -577,6 +627,7 @@ Needed by 2 papers (checked):
 Also: W^(k,p) space of sections.  
 Let E be a smooth finite-rank real or complex vector bundle over a Riemannian manifold, with smooth fibre metric and connection; for k∈ℕ and 1≤p≤∞, W^(k,p)(E) is the space of almost-everywhere equivalence classes of measurable sections whose distributional covariant derivatives of orders 0 through k lie in L^p. Use the p-sum of their L^p norms for finite p and their maximum for p=∞, and define W^(k,p)_loc by the corresponding condition on relatively compact coordinate domains. Smooth auxiliary choices give equivalent norms on a compact base, and H^k denotes the p=2 space with the tensor metrics used in the derivative norms.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [PseudodifferentialOperators §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (narrower); [ComplexKahlerGeometry §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [PseudoholomorphicCurveAnalysis §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (narrower); [HeegaardFloer §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [RiemannianGeometry §R5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [CompressibleEulerEquations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Sobolev space of sections (complex bundles over closed surfaces, k≥1 and 1<p<∞)
@@ -586,6 +637,7 @@ Needed by 2 papers (checked and corrected):
 
 For a barotropic pressure law p(ρ) with p′(ρ)>0, the positive sound speed is c(ρ)=√p′(ρ). For p=Kρ^γ this is √(Kγ)ρ^((γ-1)/2), with positive density and the chosen parameters ensuring hyperbolicity.
 
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [CompressibleEulerEquations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 2 papers (checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Sound speed (polytropic Euler with K=k₀>0, 1<γ<3, density bounded away from zero)
@@ -596,6 +648,7 @@ Needed by 2 papers (checked):
 A minimal hypersurface is stable if its area second variation is nonnegative for every compactly supported smooth normal section. On a closed hypersurface this means its variational Morse index is zero, while stability of the full two-sided cover is a separate stronger requirement for a one-sided hypersurface.
 
 Built on: Minimal hypersurface; Morse index of a quadratic form; Second variation of area of a minimal hypersurface; Two-sided double cover of a hypersurface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [RiemannianGeometry §R5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (wider); [MinimalSurfaces §Layer 7 (MS7)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Stable minimal hypersurface (closed minimal hypersurfaces and explicitly specified covers)
@@ -607,6 +660,7 @@ Also: Surface divergence.
 For a k-plane P⊂T_xM and ambient C¹ vector field X, div_P X=Σ_(i=1)^k g(∇_(e_i)X,e_i) for any orthonormal basis of P. It is the trace of the derivative restricted and projected to P; along a submanifold use P=T_xS.
 
 Built on: Levi-Civita connection.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [Varifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
 Needed by 2 papers (checked):
 
 - [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Tangential divergence (stationarity in Euclidean and constructed ambient metrics)
@@ -618,6 +672,7 @@ Also: Two-sided double cover.
 The two-sided double cover of a Riemannian hypersurface is its unit normal bundle projected onto the hypersurface, with its tautological unit normal along the lifted immersion. Its deck involution reverses that normal, so descending normal sections correspond to odd scalar functions; for a connected one-sided hypersurface the cover is connected.
 
 Built on: Normal bundle; Unit normal field.  
+Tau Ceti roadmaps: two readers disagree on whether a roadmap covers it. Places: [RiemannianGeometry §R7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [RiemannianGeometry §R5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (same).  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Two-sided double cover (lifted minimal hypersurfaces, Jacobi fields and cover stability)
@@ -629,6 +684,7 @@ Also: Coorientable hypersurface.
 A Riemannian hypersurface is two-sided if its normal line bundle is trivial, equivalently if it admits a global smooth unit normal. It is one-sided otherwise; this property concerns the normal bundle and is not in general the same as orientability of the hypersurface.
 
 Built on: Normal bundle; Unit normal field.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RiemannianGeometry §R7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 2 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Two-sided hypersurface (closed minimal hypersurfaces)
@@ -640,6 +696,7 @@ Also: Einstein vacuum equation; Ricci-flat Lorentzian metric.
 The vacuum Einstein equation in dimension d>2 is Ric(g)-(R(g)/2)g+Λg=0, with a specified cosmological constant Λ. For Λ=0 this is Ric(g)=0; the classical equation requires sufficient metric regularity, while a weak formulation specifies distributional curvature and its integrability.
 
 Built on: Lorentzian metric; Ricci tensor; Scalar curvature.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [SemiRiemannianFoundations §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
 Needed by 2 papers (checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Einstein vacuum equation (Λ=0, classical interior and distributional characteristic trace)

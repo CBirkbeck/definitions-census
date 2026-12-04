@@ -918,6 +918,7 @@ Needed by 1 paper (not checked):
 
 An animated commutative ring is a simplicial commutative ring considered up to weak equivalence, or equivalently an object of the sifted-colimit completion of finite polynomial rings. Derived quotients are homotopy pushouts in this category; over general base rings this notion is not identified with an arbitrary E∞ algebra in D(Z).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [EnhancedDerivedSheaves §E5:animation.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same).  
 Needed by 1 paper (checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Animated ring (derived quotients and animation of prismatic constructions)
