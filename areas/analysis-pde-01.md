@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Genus; Genus of a surface.  
 The genus of a connected closed orientable surface is the nonnegative integer g for which its Euler characteristic is 2−2g. For an orientable surface of finite type with punctures or boundary, its genus is that of the closed surface obtained by filling punctures and capping boundary circles.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Will Hide, Michael Magee, *Near optimal spectral gaps for hyperbolic surfaces*, Annals of Mathematics 198 (2023), no. 2](https://doi.org/10.4007/annals.2023.198.2.6): as Genus (closed genus of random covering surfaces)
@@ -30,6 +31,7 @@ Needed by 3 papers (checked):
 Also: Local weak-* convergence of measures; Vague convergence of measures; Local weak convergence of Radon measures; Weak-* convergence against compactly supported test functions.  
 A net of Radon measures μ_i on a locally compact Hausdorff space converges vaguely to μ if ∫φ dμ_i→∫φ dμ for every continuous compactly supported test function φ. These tests are local and differ from testing all bounded continuous functions on a noncompact space.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower); [SpatialPointProcessFoundations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Susanna Heikkilä, Pekka Pankka, *De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.3): as Vague convergence (sequences of Radon measures on a Euclidean ball)

@@ -33,19 +33,21 @@ In this repository: [`areas/`](areas/README.md) has the list by area, [`papers.m
 ## Which definitions the Tau Ceti roadmaps already contain
 
 The [Tau Ceti roadmaps](https://github.com/TauCetiProject/TauCetiRoadmap) are plans for formalising areas of
-mathematics, and many of them define notions of this list. For the 485 entries that were read a second time, the
-list says whether a roadmap defines the notion and where, with a link to the roadmap and the section number:
+mathematics, and many of them define notions of this list. For 685 entries the list says whether a roadmap
+defines the notion and where, with a link to the roadmap and the section number. 485 of these comparisons were
+read twice; the other 200 rest on a single reading, and say so:
 
 | Outcome | Entries |
 |---|---|
-| A roadmap defines it, in the generality or for the cases these papers need | 331 |
-| Roadmaps define a narrower notion than these papers need | 37 |
-| Not settled (one reader finds the roadmaps' notion too narrow, or two readers disagree) | 99 |
-| No roadmap defines it | 18 |
-| Not compared with the roadmaps | 2,852 |
+| A roadmap defines it, in the generality or for the cases these papers need | 458 |
+| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 99 |
+| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 99 |
+| No roadmap defines it | 29 |
+| Not compared with the roadmaps | 2,652 |
 
 Beside each place the list says whether the roadmap's notion is the same as, narrower than or wider than the entry.
-These entries are the ones most papers need, so the table says little about the rest of the list.
+A single reading is less reliable than two: among the entries read twice, the second reader changed the first
+reader's verdict on roadmap coverage in a noticeable share of cases.
 
 ## How it was made, and how far to trust it
 

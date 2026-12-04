@@ -938,6 +938,7 @@ Also: Invariant lattice; G-stable lattice.
 For a finite-dimensional representation V over the fraction field E of a discrete valuation ring O_E, a stable lattice is a finite free O_E-submodule L spanning V over E and preserved by the group action. Reduction L/m_E L is an actual residual representation; different stable lattices can have different extension classes even when their semisimplifications agree.
 
 Built on: Galois representation; Residual representation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EtaleCohomologyFoundations §F.4.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [ArithmeticGaloisRepresentations §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [ModularCharactersAndBlocks §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (narrower); [GaloisRepresentationsOfUnitaryEigenforms §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/GaloisRepresentationsOfUnitaryEigenforms) (narrower).  
 Needed by 7 papers (not checked):
 
 - [Chandrashekhar Khare and Jean-Pierre Wintenberger, *Serre’s modularity conjecture (I)*, Inventiones mathematicae 178 (2009), 485–504](https://www.math.ucla.edu/~shekhar/papers/results.pdf): as Stable lattice (integral lattice in a continuous p-adic Galois representation)

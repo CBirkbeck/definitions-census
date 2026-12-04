@@ -108,6 +108,7 @@ Also: Divided-power envelope; PD envelope.
 For an ideal I in a ring A, its divided power envelope is an initial A-algebra D equipped with a divided power ideal J containing the image of I. In a relative version the divided powers must extend prescribed divided powers on the base, and completion, when desired, is performed after this universal construction.
 
 Built on: Divided power thickening.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DerivedDeRhamCohomology §PD.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (same); [PadicPeriodRings §3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicPeriodRings) (narrower); [PadicComparisonForFunctorCohomology §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/PadicComparisonForFunctorCohomology) (narrower).  
 Needed by 34 papers (not checked):
 
 - [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Divided power envelope (relative envelope of ker(theta), compatible with divided powers on (p))
@@ -410,6 +411,7 @@ Also: Algebraic de Rham cohomology; Relative de Rham cohomology.
 The de Rham complex of a morphism is Ω^• with Ω^i=∧^iΩ¹ and the exterior derivative extending the universal derivation and satisfying the graded Leibniz rule. Formal and analytic settings use continuous differentials, log settings use log differentials, and the overconvergent version applies j† to forms on a frame; all retain the form-degree filtration.
 
 Built on: Kähler differential; Overconvergent extension functor.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DerivedDeRhamCohomology §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [AdicSpacesPartIII §R3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [AdicSpacesPartIV §F1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [AdicSpacesPartIV §F1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [PadicDifferentialEquationsAndRigidCohomology §RD.4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower); [ComplexComparisonPartII §C5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
 Needed by 24 papers (not checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2018)](https://www.numdam.org/volume/PMIHES_2018__128_/): as De Rham complex (ordinary, continuous formal and analytic differentials)
@@ -1988,6 +1990,7 @@ Needed by 11 papers (checked and corrected):
 Also: Derived category.  
 The derived infinity-category of an abelian category is the infinity-categorical localization of its category of cochain complexes at quasi-isomorphisms, using the usual differential-graded enhancement. Its homotopy category is the ordinary derived category, while its mapping spaces retain higher extension data.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EnhancedDerivedSheaves §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [EnhancedDerivedSheaves §E1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [DiamondEtaleCohomology §C2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondEtaleCohomology) (narrower); [SmoothRepresentationsOfLocalGroups §SR.0d.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 11 papers (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Derived infinity-category (complexes of étale sheaves)
