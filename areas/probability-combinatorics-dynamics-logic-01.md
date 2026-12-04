@@ -8,6 +8,7 @@ Also: Ample class; Ample divisor class.
 A real numerical Cartier divisor class on a projective variety is ample if it lies in the cone of positive real linear combinations of classes of ample line bundles. Here a line bundle is ample when some positive tensor power is very ample.
 
 Built on: Numerical cycle space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (wider); [AbelianSchemesAndArithmeticModuli §A6.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Ample class (real polarization of a normal projective variety)
@@ -54,6 +55,7 @@ Also: Numerical equivalence of line bundles.
 A k-cycle on a projective variety is numerically trivial if every degree-k polynomial in Chern-class operators of vector bundles has degree zero when applied to it, and two cycles are numerically equivalent if their difference is trivial. On a smooth projective d-fold this agrees with vanishing of all complementary intersection numbers; dually, expressions in Chern classes are identified when they act with the same degree on every k-cycle.
 
 Built on: Algebraic Chern class; Intersection product.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [SchemeAndStackFoundations §5.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Numerical equivalence (smooth cycle pairing and dual Chern-class quotient on normal varieties)

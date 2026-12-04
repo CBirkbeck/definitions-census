@@ -716,6 +716,7 @@ Also: Hermitian bundle map; Hermitian bundle.
 Let X carry an involution sigma and let L be a line bundle with a sigma-linearization whose square is the identity. An L-valued Hermitian form on a vector bundle E is a bilinear pairing E tensor sigma*E to L equal to its sigma-transpose; it is nondegenerate if its adjoint E to (sigma*E) dual tensor L is an isomorphism, and generically nondegenerate if that adjoint is an isomorphism at generic points.
 
 Built on: Serre dual bundle; Finite étale torsor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FunctionFieldArithmetic §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Higher Siegel–Weil formula for unitary groups: the non-singular terms*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/235-2): as Hermitian bundle (nondegenerate omega_Xprime-valued Hermitian bundle for an étale double cover); Hermitian bundle map (possibly degenerate omega_Xprime-valued Hermitian bundle map; nonsingular means generically invertible)
@@ -724,6 +725,7 @@ Needed by 1 paper (not checked):
 
 A Hermitian metric on a complex vector bundle assigns a positive-definite Hermitian form to each fiber, varying smoothly in local trivializations. We take the form linear in the first variable and conjugate-linear in the second, so the induced norm satisfies norm(v)^2=h(v,v); continuous metrics replace smooth dependence by continuity.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider); [ArakelovGeometryAndAbelianHeightsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower); [ArakelovGeometryAndAbelianHeights §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ziyang Gao, Philipp Habegger, *Heights in families of abelian varieties and the Geometric Bogomolov Conjecture*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p03): as Hermitian metric (smooth metric on a complex line bundle)
@@ -733,6 +735,7 @@ Needed by 1 paper (not checked):
 Fix an arithmetic subgroup Γ of U(n,n), its matrix upper-half-space domain and an integer weight k. A smooth scalar Hermitian modular form in the smooth convention is a function f with f((az+b)(cz+d)^(−1))=det(cz+d)^k f(z) and the stipulated growth condition at every cusp; a character or vector-valued automorphy factor can be included as additional data. Holomorphic Hermitian modular forms additionally require holomorphy on the domain and at cusps, while smooth nonholomorphic forms need not satisfy that restriction.
 
 Built on: Hermitian symmetric domain; Unitary group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AutomorphicCongruences §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences); [HermitianFormsAndLattices §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices).  
 Needed by 1 paper (not checked):
 
 - [Chao Li, Wei Zhang, *Kudla–Rapoport cycles and derivatives of local densities*, Journal of the American Mathematical Society (2022)](https://www.math.columbia.edu/~chaoli/): as Hermitian modular form (possibly nonholomorphic scalar-weight n form for U(n,n))
@@ -742,6 +745,7 @@ Needed by 1 paper (not checked):
 For an L-twisted Higgs bundle (E,theta), its Higgs complex has degree-j term E tensor Omega_X^j tensor L^j and differential e tensor omega mapping to theta(e) wedge omega. It starts in degree zero, and integrability of theta makes the differential square zero; take L=O_X for the ordinary untwisted complex.
 
 Built on: Higgs bundle; Kähler differential.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HodgeTateAndCanonicalSubgroups §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower); [HodgeTateAndCanonicalSubgroups §7.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, *A p-adic Simpson correspondence for smooth proper rigid varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Higgs complex (degree-j term E tensor Omega^j(-j))
@@ -751,6 +755,7 @@ Needed by 1 paper (not checked):
 A higher Heegner cycle on a Kuga–Sato variety is a cycle in a CM fiber obtained from graphs of CM endomorphisms, with horizontal and vertical corrections removing the nonprimitive cohomology, followed by the alternating projector on the fiber factors. In codimension κ, the conventional cycle is built from κ−1 corrected graph divisors, with normalization, orientation and level pushforward factors specified separately.
 
 Built on: Kuga–Sato variety; Small CM cycle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jan Hendrik Bruinier, Stephan Ehlen, Tonghai Yang, *CM values of higher automorphic Green functions for orthogonal groups*, Inventiones Mathematicae (2021)](https://link.springer.com/journal/222/volumes-and-issues/225-3): as Higher Heegner cycle (codimension κ normalized CM cycles with self-intersection (−1)^(κ−1), level descent and m^((κ−1)/2) weights)
@@ -761,6 +766,7 @@ Also: Local monodromy conjugacy class; Nielsen type.
 For a tame G-cover and a marked branch point, choose a point above it with cyclic inertia I of order e and its faithful cotangent character χ:I→μ_e. After choosing compatible primitive roots of unity, the Higman invariant is the conjugacy class in G of χ^(−1)(ζ_e), independent of the chosen point above the marking.
 
 Built on: Admissible G-cover; Stabilizer character of a line bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NonabelianLevelStructures §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures) (narrower).  
 Needed by 1 paper (not checked):
 
 - [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Higman invariant (monodromy conjugacy class at the sole marking of a genus-one G-cover)
@@ -770,6 +776,7 @@ Needed by 1 paper (not checked):
 For a totally real field F of degree d, a congruence subgroup Γ, weight κ=(k_τ), and coefficient representation ρ, a Hilbert modular form satisfies f(γz)=∏_τ(c_τz_τ+d_τ)^(k_τ)ρ(γ)f(z) on H^d, with the chosen multiplier when needed. Holomorphic forms are holomorphic in all variables and at cusps, cusp forms have zero constant terms at every cusp, and real-analytic variants impose their stated smoothness and growth conditions instead. Parallel weight means all k_τ agree.
 
 Built on: Congruence subgroup; Fourier expansion at a cusp; Cusp of a modular curve.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HilbertModularForms §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower); [HilbertModularForms §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower); [HilbertModularForms §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yingkun Li, *Algebraicity of higher Green functions at a CM point*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Hilbert modular form (real-analytic, holomorphic, and cuspidal vector-valued forms for a totally real field)
@@ -779,6 +786,7 @@ Needed by 1 paper (not checked):
 A Hilbert modular newform over a totally real field is a normalized cuspidal holomorphic Hilbert modular form of specified weight and central character which is a simultaneous Hecke eigenvector in the new subspace at its conductor level. The new subspace is the Petersson-orthogonal complement of the oldforms obtained from lower levels, and normalization fixes the first Fourier coefficient to one; in weight notation (k,r), k_tau>=2 and k_tau congruent to r modulo 2 fix the archimedean lowest weights and norm twist.
 
 Built on: Cuspidal automorphic form; Petersson inner product; Central character; Newvector.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModularForms §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (same).  
 Needed by 1 paper (not checked):
 
 - [Atsushi Ichino, Kartik Prasanna, *Hodge classes and the Jacquet–Langlands correspondence*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as Hilbert modular newform (holomorphic cuspidal eigenform of weight (k,r), even k and r=0 in the main case)
@@ -788,6 +796,7 @@ Needed by 1 paper (not checked):
 Also: Maximal unramified abelian p-extension.  
 For a number field K and prime p, the Hilbert p-class field is the maximal abelian extension of K of p-power degree unramified at every place, inside a fixed algebraic closure. Under the ordinary class-field convention its Galois group is the p-primary quotient of the ideal class group; if only finite-place unramifiedness is required the convention at real places must instead be specified.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticKTheoryPartII §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticKTheoryPartII) (same); [IntegralIwasawaTheory §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Maximal unramified abelian p-extension (maximal everywhere-unramified abelian p-extension of a cyclotomic number field)
@@ -797,6 +806,7 @@ Needed by 1 paper (not checked):
 For a projective morphism X→S with a chosen relatively ample line bundle and polynomial P, the Hilbert functor assigns to T→S the closed subschemes Z of X_T that are flat over T and have fiberwise Hilbert polynomial P. Its representing scheme, when it exists, is Hilb^P_(X/S); for a quasi-projective space one uses the corresponding locus of families in a projective compactification satisfying the required containment and properness conditions.
 
 Built on: Hilbert polynomial; Projective morphism; Flat family of coherent sheaves.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (wider); [SchemeAndStackFoundations §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [HeightsRationalPointsAndObstructionsPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructionsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Hilbert scheme (fixed-Hilbert-polynomial projective families; open/quasi-projective restrictions)
@@ -806,6 +816,7 @@ Needed by 1 paper (not checked):
 A Hilbert subset of an integral k-variety Y is specified by a dense open Y_0 and finitely many integral finite etale covers W_i to Y_0. It consists of the scheme points y of Y_0 for which every fiber (W_i)_y is irreducible; restricting to k-rational points gives the rational-point version.
 
 Built on: Étale site.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Yonatan Harpaz and Olivier Wittenberg, *On the fibration method for zero-cycles and rational points*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p05): as Hilbert subset (scheme points, including nonrational closed points and generic points)
@@ -815,6 +826,7 @@ Needed by 1 paper (not checked):
 For an effectively presented ring R with a fixed effective coefficient encoding, Hilbert’s tenth problem over R asks for an algorithm deciding whether an input polynomial in finitely many variables has a zero in R. A negative solution means that this solvability predicate is not computable; the problem over a general R is a definition, not an assertion of undecidability.
 
 Built on: Diophantine set.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §4.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower); [LogicAndDefinabilityInNumberTheory §4.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Levent Alpöge, Manjul Bhargava, Wei Ho, Ari Shnidman, *Rank stability in quadratic extensions and Hilbert's tenth problem for the ring of integers of a number field*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-3): as Hilbert's tenth problem (general)
@@ -824,6 +836,7 @@ Needed by 1 paper (not checked):
 For X over a field k and a coefficient sheaf with descent, the Hochschild–Serre spectral sequence E_2^(a,b)=H^a(G_k,H^b_et(X_kbar,F))⇒H^(a+b)_et(X,F) supplies its abutment with a decreasing filtration by Galois degree. Its associated graded pieces are E_∞^(a,b); the edge morphism from the first filtered piece has values in the appropriate surviving part of H^1(G_k,H^(n−1)_et), subject to the spectral-sequence differentials.
 
 Built on: Galois action on étale cohomology; Étale cohomology of an adic space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GaloisActionOnEtaleCohomology §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisActionOnEtaleCohomology); [SchemeAndStackFoundations §2.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [ArithmeticGaloisDuality §R02.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisDuality).  
 Needed by 1 paper (not checked):
 
 - [Daniel Disegni, Yifeng Liu, *A p-adic arithmetic inner product formula*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/236-1): as Hochschild–Serre filtration (geometrically trivial absolute cycle classes projected to H^1(E,V_π))
@@ -834,6 +847,7 @@ Also: Hodge number and Newton number.
 For a filtered Frobenius–monodromy module D over K_0 with filtered extension D_K, its Hodge number is t_H(D)=sum_i i dim_K gr^i(D_K) and its Newton number is t_N(D)=v_p(det Phi), computed from a matrix of the semilinear Frobenius with v_p(p)=1. Use degree t_H-t_N; for an f-fold Frobenius normalize its determinant valuation by dividing by f if retaining the one-step convention.
 
 Built on: Filtered Frobenius–monodromy module.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (same); [PadicLocalLanglandsForGL2Qp §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (same).  
 Needed by 1 paper (not checked):
 
 - [Laurent Fargues and Jean-Marc Fontaine, *Courbes et fibrés vectoriels en théorie de Hodge p-adique*, Astérisque 406 (2018)](https://www.imo.universite-paris-saclay.fr/~fontaine/courbe.pdf): as Hodge and Newton numbers (filtered Frobenius module with N=0, one-step Witt Frobenius)
@@ -843,6 +857,7 @@ Needed by 1 paper (not checked):
 For an abelian scheme π:A→S with zero section e, its Hodge bundle is ω_A=e*Ω¹_(A/S), equivalently π_*Ω¹_(A/S), the locally free sheaf of invariant differentials of rank dim(A/S). On the moduli stack it is the bundle obtained from the universal abelian scheme; its determinant is the Hodge determinant line bundle.
 
 Built on: Abelian scheme; Kähler differential.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AbelianSchemesAndArithmeticModuli §A1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same); [AbelianSchemesAndArithmeticModuli §A6.38](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same); [PELModuli §M6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (same); [ShimuraCompactifications §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications) (wider).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Hodge bundle (rank-g invariant cotangent bundle on an abelian scheme and on A_g)
@@ -852,6 +867,7 @@ Needed by 1 paper (not checked):
 For a smooth algebraic or analytic space, ordinary Hodge cohomology is H^q(X,Omega^p). More generally, for a filtered flat bundle E satisfying Griffiths transversality, define the Hodge cohomology of bidegree (q,p) to be the degree-(p+q) hypercohomology of gr_F^p DR(E), where the degree-j filtration term in DR(E) is F^(p-j)E tensor Omega^j. With the trivial coefficient filtration this reduces to H^q(X,Omega^p).
 
 Built on: Filtered vector bundle with connection; de Rham complex; Hypercohomology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HodgeTateAndCanonicalSubgroups §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (wider); [CohomologyOfFunctorsOnTestRings §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/CohomologyOfFunctorsOnTestRings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *p-adic Hodge theory for rigid-analytic varieties*, Forum of Mathematics, Pi 1 (2013), e1](https://people.mpim-bonn.mpg.de/scholze/pAdicHodgeTheory.pdf): as Hodge cohomology (graded filtered de Rham hypercohomology with flat coefficients)
@@ -862,6 +878,7 @@ Also: Dieudonné Hodge filtration.
 The Hodge filtration of the contravariant Dieudonné crystal of a p-divisible group X evaluated on its base S is Fil^0=D(X)_S, Fil^1=ω_X and Fil^2=0, with quotient D(X)_S/Fil^1=Lie(X^∨). For an abelian scheme it identifies with the degree-one de Rham Hodge filtration. With specified tensors, being of type μ means that locally under tensor-preserving trivializations this filtration is the one induced by μ, with the weight convention fixed.
 
 Built on: Dieudonné crystal; Algebraic de Rham cohomology; Cocharacter.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AbelianSchemesAndArithmeticModuli §A4.CR.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same); [FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chao Li, Wei Zhang, *On the arithmetic Siegel–Weil formula for GSpin Shimura varieties*, Inventiones Mathematicae (2022)](https://www.math.columbia.edu/~chaoli/): as Hodge filtration (contravariant Fil^1=ω_X, quotient Lie(X^∨), and μ-type condition)
@@ -871,6 +888,7 @@ Needed by 1 paper (not checked):
 A splitting at degree zero of a filtered vector space D is a linear section s:D/Fil⁰D→D of the quotient map, equivalently a complement D=Fil⁰D⊕im(s). For a de Rham realization it is called a Hodge filtration splitting, and an equivariant splitting is required to commute with the stated endomorphism algebra.
 
 Built on: Algebraic de Rham cohomology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnabelianGeometryAndNonabelianChabauty §Nekovář's local heights](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (same); [AnabelianGeometryAndNonabelianChabauty §Equivariant balanced height features](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (same); [EffectiveDiophantineMethods §6.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EffectiveDiophantineMethods) (same).  
 Needed by 1 paper (not checked):
 
 - [Jennifer S. Balakrishnan, Netan Dogra, J. Steffen Müller, Jan Tuitman and Jan Vonk, *Explicit Chabauty–Kim for the split Cartan modular curve of level 13*, Annals of Mathematics 189 (2019)](https://arxiv.org/abs/1711.05846): as Hodge filtration splitting (general)
@@ -890,6 +908,7 @@ Needed by 1 paper (checked):
 Also: L-Hodge structure.  
 Fix a coefficient field L embedded in C, a finite-dimensional L-vector space V, and a specified real structure on V_C=V tensor_L C when it is not canonically supplied by L contained in R. A pure Hodge structure of weight n in this selected-embedding sense is a finite decreasing filtration F on V_C with V_C=F^p direct-sum conjugate(F^q) whenever p+q=n+1; the morphisms in the filtration convention are L-linear maps whose complexifications preserve F.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HodgeClassesForJacquetLanglands §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeClassesForJacquetLanglands) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Atsushi Ichino, Kartik Prasanna, *Hodge classes and the Jacquet–Langlands correspondence*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as Hodge structure with coefficients (selected-embedding L-filtration convention)
@@ -899,6 +918,7 @@ Needed by 1 paper (not checked):
 For a pure uniformizable dual t-motive M, its Hodge–Pink realization has underlying k-space H^M=Hom_{A_t}(H_B(M),k), where k=F_q(t), and its weight filtration has a single jump at -w(M). Under the Betti comparison, its Hodge–Pink lattice is q^M=Hom_{C_infinity[t]}(sigma M_C,C_infinity[[t-theta]]) inside C_infinity((t-theta)) tensor_k H^M, where M_C is the scalar extension of M to C_infinity[t]. Together these data define H(M).
 
 Built on: Hodge–Pink structure; Pure dual t-motive; Uniformizable dual t-motive; Betti realization of a dual t-motive.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Hodge–Pink realization (pure uniformizable effective dual t-motives)
@@ -908,6 +928,7 @@ Needed by 1 paper (not checked):
 Put k=F_q(t), k_infinity=F_q((1/t)), C=C_infinity, and z=t-theta; a Hodge–Pink structure is a finite-dimensional k-space H with an exhaustive separated increasing rational weight filtration W and a full C[[z]]-lattice q in C((z)) tensor_k H, using t mapped to theta+z. For every k_infinity-subspace V of H tensor_k k_infinity, set q_V=q intersect (C((z)) tensor_{k_infinity} V) and p_V=C[[z]] tensor_{k_infinity} V, using the continuous Taylor-expansion embedding k_infinity into C[[z]] at theta; require dim_C(q_V/(q_V intersect p_V))-dim_C(p_V/(q_V intersect p_V)) <= sum_mu mu dim_{k_infinity} gr_mu^W V, with equality for V=(W_mu H) tensor_k k_infinity. Morphisms are k-linear maps preserving W and carrying q into the target lattice; a structure is pure when W has a single jump.
 
 Built on: Completed algebraic closure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Hodge–Pink structure (locally semistable global function-field Hodge–Pink structures)
@@ -918,6 +939,7 @@ Also: Full complex multiplication of a Hodge–Pink structure.
 A Hodge–Pink structure H over k=F_q(t) has full complex multiplication by a CM function field K/k when it is equipped with an injective unital k-algebra map K to End_HP(H) and dim_k H=[K:k]. The endomorphisms preserve both its weight filtration and its Hodge–Pink lattice, so the underlying k-space is one-dimensional over K.
 
 Built on: Hodge–Pink structure; CM function field.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Full complex multiplication (full multiplication by a specified CM function field)
@@ -927,6 +949,7 @@ Needed by 1 paper (not checked):
 A Hodge–Pink substructure of (H,W,q) is a k-subspace Hprime endowed with W_mu Hprime=Hprime intersect W_mu H and qprime=q intersect (C_infinity((z)) tensor_k Hprime), such that (Hprime,W,qprime) satisfies the local semistability condition for a Hodge–Pink structure. Thus the inclusion is strict for the induced filtration and lattice; an arbitrary subspace is not automatically a substructure.
 
 Built on: Hodge–Pink structure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Hodge–Pink substructure (substructures of Hodge–Pink realizations of pure uniformizable CM dual t-motives)

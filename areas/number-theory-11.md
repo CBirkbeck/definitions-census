@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 In the contravariant convention, the Dieudonné module of a p-divisible group H over a perfect field k is the evaluation of its Dieudonné crystal on W(k), a finite free W(k)-module M with σ-linear F and σ⁻¹-linear V satisfying FV=VF=p. It has pM⊂F(M)⊂M and morphisms of groups induce maps in the reverse direction; inverting p gives its contravariant rational Dieudonné isocrystal.
 
 Built on: p-divisible group; Crystal; Rational Dieudonné module.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (same); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pol van Hoften, appendix by Rong Zhou, *Mod p points on Shimura varieties of parahoric level*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Dieudonné module (contravariant integral module of a p-divisible group over a perfect field)

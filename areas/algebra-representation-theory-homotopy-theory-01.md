@@ -1111,6 +1111,7 @@ Also: A∞-enhancement.
 An A-infinity enhancement of a k-linear triangulated category T is a pretriangulated k-linear A-infinity category A together with an exact equivalence H⁰(A) ≃ T. We use strict units; a differential graded enhancement is the special case with all operations of arity greater than two zero.
 
 Built on: Cohomology category; Pretriangulated A-infinity category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ZigzagPreprojective §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZigzagPreprojective); [SmoothRepresentationsOfLocalGroups §SR.0d.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups); [DGAInfinity §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity).  
 Needed by 1 paper (not checked):
 
 - [Alice Rizzardo, Michel Van den Bergh, *A k-linear triangulated category without a model*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.3): as A-infinity enhancement (strictly unital k-linear enhancement; graded and degree-zero formulations)

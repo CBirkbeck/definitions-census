@@ -37,6 +37,7 @@ Needed by 1 paper (not checked):
 In the normal convention, a Q-Gorenstein scheme is a normal scheme with a canonical Weil divisor K_X for which some positive multiple is Cartier. The property is independent of the chosen canonical divisor; nonnormal versions require a separately specified reflexive canonical-sheaf convention.
 
 Built on: Canonical divisor; Rational Cartier divisor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MultiplierIdealsOfPairsAndPointSeparation §9.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation); [AlgebraicModuliForArithmeticGeometryPartII §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Q-Gorenstein scheme (normal Q-Gorenstein schemes, including complete local rings)
@@ -46,6 +47,7 @@ Needed by 1 paper (not checked):
 A morphism of algebraic stacks X→Y is quasi-compact if X×_Y T is quasi-compact for every quasi-compact scheme T→Y. A stack is quasi-compact if it admits a smooth surjective atlas from a quasi-compact scheme.
 
 Built on: Algebraic stack; Fiber product of stacks.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Quasi-compact morphism (representable and nonrepresentable stack morphisms)
@@ -56,6 +58,7 @@ Also: qe scheme.
 A locally noetherian scheme is quasi-excellent if each affine coordinate ring is a G-ring and satisfies J-2. Here the G-ring condition requires geometrically regular formal fibers of every local ring, and J-2 requires the regular locus of every finite-type algebra to be open; universal catenarity is not required.
 
 Built on: J-2 ring; Formal fiber.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §0.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 1 paper (not checked):
 
 - [Michael Temkin, *Tame distillation and desingularization by p-alterations*, Annals of Mathematics 186 (2017), no. 1](https://annals.math.princeton.edu/2017/186-1/p03): as Quasi-excellent scheme (general)
@@ -65,6 +68,7 @@ Needed by 1 paper (not checked):
 A locally separated morphism of pro-étale stacks on perfectoid spaces is quasi-pro-étale if its base change by every strictly totally disconnected perfectoid space is represented by a pro-étale morphism of perfectoid spaces. Testing on these spaces is part of the definition and does not assert pro-étale representability after every perfectoid base change.
 
 Built on: Strictly totally disconnected perfectoid space; Pro-étale morphism of perfectoid spaces; Separated morphism of v-stacks.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondsAndVStacks §D3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Étale cohomology of diamonds*, arXiv:1709.07343](https://arxiv.org/abs/1709.07343): as Quasi-pro-étale morphism (general)
@@ -74,6 +78,7 @@ Needed by 1 paper (not checked):
 For a smooth quintic Q⊂P⁴ with hyperplane class H, the small unexponentiated I-function is I(q,z)=zΣ_{d≥0}q^d∏_{m=1}^{5d}(5H+mz)/∏_{m=1}^d(H+mz)^5, interpreted in cohomology with H⁴=0. Its expansion I=Σ_{j=0}³I_j(q)H^jz^{1−j} has I₀(0)=1 and I₁(0)=0; the version including exp(H log q/z) is a different normalization.
 
 Built on: Hyperplane class; Quintic threefold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Quintic I-function (unexponentiated small I-function)
@@ -83,6 +88,7 @@ Needed by 1 paper (not checked):
 A quintic threefold is a degree-five hypersurface in P⁴, and a smooth quintic threefold is one whose defining equation cuts out a smooth variety. A smooth quintic is a Calabi–Yau threefold; any use of its deformation-invariant Gromov–Witten theory is a further theorem.
 
 Built on: Algebraic hypersurface.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PotentialAutomorphyDworkMotivesPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialAutomorphyDworkMotivesPartII) (narrower); [PotentialAutomorphyDworkMotivesPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialAutomorphyDworkMotivesPartII) (narrower); [PeriodsAndSpecialValues §PS.8.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodsAndSpecialValues) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Quintic threefold (smooth complex quintics, with the Fermat representative for NMSP)
@@ -93,6 +99,7 @@ Also: Virtual rank; Euler rank.
 The rank of a perfect complex M over a ring R at a prime q is Σ_i(−1)^i dim_{κ(q)}H^i(M⊗^L_R κ(q)). It is a locally constant integer-valued function, equivalently the alternating sum of ranks in a bounded finite-projective presentation; for a perfect stalk complex over a local coefficient ring use its residue field.
 
 Built on: Perfect complex; Derived tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (wider); [FourierDeligneTransform §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierDeligneTransform) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Rank of a perfect complex (perfect coefficient stalks over a finite local ring)
@@ -103,6 +110,7 @@ Also: (l-ind); independence of l.
 For a reductive Q-group G and a family of G(Q_ℓ)-valued representations with Frobenius elements at specified finite places, rational compatibility means that at each such place a single point of the adjoint quotient Conj(G)(Q) maps to every eligible ℓ-adic Frobenius class. This compares geometric semisimple conjugacy classes rather than chosen elements of G(Q_ℓ), and omits the residue-characteristic prime when the family is only prime-to-p.
 
 Built on: Adjoint quotient of a reductive group; Geometric Frobenius conjugacy class.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartIII §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartIII) (narrower); [ShimuraVarietiesPartII §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower); [ShimuraVarietiesPartII §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as l-independence property (all ℓ≠p at a finite-field Shimura point or good-reduction place)
@@ -112,6 +120,7 @@ Needed by 1 paper (not checked):
 In a presentable stable category, localization of M at a multiplicative set S⊂Z is universal among maps from M to objects on which every s∈S acts invertibly. Rationalization takes S=Z∖{0} and is denoted M⊗Q, while M[1/p] is the sequential colimit of multiplication by p; in a compatible monoidal category these can be computed by tensoring with the localized unit.
 
 Built on: Presentable infinity-category; Stable infinity-category; Limit in an infinity category.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeneralizedCohomology §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [ClassicalAdicEtaleCohomologyPartII §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Rationalization (complexes, spectra and motives; also inversion of p)
@@ -120,6 +129,7 @@ Needed by 1 paper (not checked):
 
 A geometrically integral proper variety X is rationally chain connected if, after algebraic closure, two general points can be joined by a connected chain of images of projective lines. More precisely, a family of such chains with two marked points has dominant evaluation to X×X. Dominance need not be separable, and replacing a chain by a single rational curve gives a different condition in this generality.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomologyPartII §6.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Rationally chain connected variety (geometric rational-chain connectedness without separability)
@@ -128,6 +138,7 @@ Needed by 1 paper (not checked):
 
 A real (1,1)-form on a complex or almost complex manifold is a real two-form whose complexification has pure bidegree (1,1). In a local complex coframe it is iΣa_{j k̄}θ^j∧θ̄^k with a Hermitian coefficient matrix; positivity or closedness is an additional condition.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexHessianEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Real (1,1)-form (smooth real forms used as complex Hessian backgrounds)
@@ -137,6 +148,7 @@ Needed by 1 paper (not checked):
 A real algebraic curve, in the real-locus convention, is a real polynomial zero set of semialgebraic dimension one. It may be reducible or singular and may have isolated zero-dimensional components; this is different from specifying a scheme of Krull dimension one over R.
 
 Built on: Semialgebraic dimension.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Real algebraic curve (real algebraic subsets of the j-plane R²≅C)
@@ -147,6 +159,7 @@ Also: R-Cartier divisor.
 An R-Cartier divisor on a normal integral scheme is a real Weil divisor locally expressible as a finite real linear combination of Cartier divisors. Pullback and intersection with curves are extended by real linearity wherever the Cartier operations are defined.
 
 Built on: Intersection number.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Real Cartier divisor (real combinations of Cartier divisors over an excellent base)
@@ -156,6 +169,7 @@ Needed by 1 paper (not checked):
 For a reductive group in a characteristic where the regular-centralizer construction applies, the regular centralizer is the smooth commutative group scheme J over the Chevalley base c whose pullback to g^reg is the universal centralizer. Here g^reg consists of elements with centralizer dimension equal to the reductive rank; the regular semisimple locus has torus centralizers. A Kostant section constructs J by pulling back the universal centralizer, and a Hitchin section a gives J_a by base change, including the line-bundle and outer twists.
 
 Built on: Chevalley morphism; Reductive group scheme; Hitchin base.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss and Paul Ziegler, *Geometric stabilisation via p-adic integration*, Journal of the American Mathematical Society (2020)](https://www.ams.org/journals/jams/2020-33-03/S0894-0347-2020-00948-1/viewer/): as Regular centralizer (smooth commutative regular centralizer and its pullbacks to a curve)
@@ -165,6 +179,7 @@ Needed by 1 paper (not checked):
 On a smooth complex algebraic variety X, a coherent D_X-module is holonomic when it is zero or its characteristic variety has dimension dim X. It is regular holonomic if its induced meromorphic connections have regular singularities, tested by the regularity criterion on smooth curves and their compactifications. In the algebraic convention regularity includes infinity; this is stronger than merely regularity of the analytification at points of X.
 
 Built on: D-module; Characteristic variety; Regular singular connection.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpringerResolutionAndCharacteristicCycles §9.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (wider); [SpringerResolutionAndCharacteristicCycles §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (wider).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Regular holonomic D-module (algebraic regular holonomic left D-modules, including regularity at infinity)
@@ -173,6 +188,7 @@ Needed by 1 paper (not checked):
 
 For a ring A, a closed subset Z⊂Spec A, and its vanishing ideal I(Z), define the regular-sequence depth along Z as the supremum of lengths of sequences in I(Z) acting successively as non-zero-divisors on the successive quotients of A. Here the final quotient is permitted to be zero, so this is the unrestricted regular-sequence convention rather than an implicit noetherian local depth convention.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PurityForFlatCohomology §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology); [PurityForFlatCohomology §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology); [SchemeAndStackFoundations §0.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Depth along a closed subset (non-noetherian rings with a regular sequence vanishing on Z)
@@ -183,6 +199,7 @@ Also: Relabeling morphism.
 For a permutation σ∈S_n, the relabeling automorphism of M_{g,n} or M̄_{g,n} sends (C,s₁,…,s_n) to (C,s_{σ⁻¹(1)},…,s_{σ⁻¹(n)}). This convention gives a left action of S_n, compatible with base change.
 
 Built on: Moduli stack of stable curves; Moduli stack of smooth pointed curves.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableReductionPartII §7.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Samir Canning, Hannah Larson, Sam Payne, *Extensions of tautological rings and motivic structures in the cohomology of the moduli spaces of stable curves*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Relabeling morphism (permutations of ordered markings on M̄_{g,n})
@@ -193,6 +210,7 @@ Also: Relative dualizing complex; Étale dualizing complex.
 For f:X→S in a six-operation theory with tensor unit 1_S, its relative dualizing object is ω_f=f^!1_S. In the étale theory write K_X/S=Rf^!Λ_S; for f smooth of pure relative dimension d with admissible coefficients, purity identifies it with Λ_X(d)[2d].
 
 Built on: Exceptional inverse image; Six-functor formalism; Tate twist.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleCohomologyFoundations §F.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [VStackSheavesAndLisseCategoriesPartII §7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower); [DiamondSixOperations §S4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondSixOperations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Relative dualizing complex (K_X/S=Rh^!Λ for étale sheaves)
@@ -202,6 +220,7 @@ Needed by 1 paper (not checked):
 For a proper morphism X→S in a setting where the relative numerical divisor space is finite-dimensional, its relative Picard number is ρ(X/S)=dim_R N¹(X/S). Here N¹ is Cartier divisor classes modulo equality of degrees on curves contracted by X→S, tensored with R.
 
 Built on: Numerical equivalence.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Relative Picard number (relative numerical divisor rank in the proper noetherian setting)
@@ -210,6 +229,7 @@ Needed by 1 paper (not checked):
 
 Over an affinoid adic space Spa(A,A⁺), the relative closed unit d-polydisc is the adic spectrum of the Tate algebra A⟨T₁,…,T_d⟩ with the integral closure of the natural plus subring. The Tate algebra consists of restricted power series whose coefficients tend to zero; these local models glue over a rigid base.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicEtaleGeometry §A2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry) (wider).  
 Needed by 1 paper (not checked):
 
 - [Bogdan Zavyalov, *Mod-p Poincaré Duality in p-adic analytic geometry*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.2): as Relative rigid polydisc (closed unit polydiscs in smooth local charts)
@@ -219,6 +239,7 @@ Needed by 1 paper (not checked):
 For a reductive group with a maximal split torus, a choice of positive relative roots determines the simple roots: the positive roots not expressible as a sum of two positive roots. For a parabolic P, the analogous simple weights on its split central component A_P are the nonzero restrictions of simple roots outside the Levi, and every weight of A_P on Lie(N_P) is a nonnegative integral combination of them.
 
 Built on: Langlands decomposition.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdelicAlgebraicGroups §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [AdelicAlgebraicGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [RealSemisimpleLieGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Relative simple root (simple A_P-weights on Lie(N_P))
@@ -228,6 +249,7 @@ Needed by 1 paper (not checked):
 For two positive volume forms ν and ν₀ on an oriented manifold, the relative volume density ν/ν₀ is the unique positive function r satisfying ν=rν₀. It is a pointwise ratio of top forms, so any exponential parameterization such as r=exp(nF) fixes the corresponding normalization of F.
 
 Built on: Hermitian volume form.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RiemannianGeometry §R5a.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, *On L^infinity estimates for fully non-linear partial differential equations*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.6): as Relative volume density (ratios of Hermitian and tame symplectic top powers)
@@ -237,6 +259,7 @@ Needed by 1 paper (not checked):
 For a connected reductive group G over F and a maximal F-split torus S, its relative Weyl group is N_G(S)(F)/Z_G(S)(F), acting faithfully on the relative root system. A choice of positive roots makes it a finite Coxeter group with simple reflections. It is different in general from the absolute Weyl group after algebraic closure.
 
 Built on: Relative root system; Reductive group scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [AdelicAlgebraicGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xuhua He, *Cordial elements and dimensions of affine Deligne–Lusztig varieties*, Forum of Mathematics, Pi (2021)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A0F34FDF4105CBC68BD961812700E85E): as Relative Weyl group (relative Weyl group over the completed maximal unramified field)
@@ -246,6 +269,7 @@ Needed by 1 paper (not checked):
 For f:X→S, an invertible sheaf L is f-ample if on inverse images of an affine open covering of S it is ample. A Q-Cartier divisor D is f-ample if some positive Cartier multiple mD has O_X(mD) f-ample; D is f-anti-ample when −D is f-ample. In finite-type settings this yields local projective embeddings after taking sufficiently positive powers, without requiring one global projective-space embedding.
 
 Built on: Invertible sheaf; Rational Cartier divisor; Projective morphism.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Relatively ample divisor (relative ampleness for Q-Cartier divisors and anti-ampleness)
@@ -256,6 +280,7 @@ Also: Base point free line bundle; Relatively base point free line bundle.
 For f:X→S, a line bundle L is relatively globally generated if the evaluation morphism f^*f_*L→L is surjective. Thus locally on S its relative global sections generate every stalk; over an affine base this is the usual global generation or base-point-free condition.
 
 Built on: Invertible sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jakub Witaszek, *Keel's base point free theorem and quotients in mixed characteristic*, Annals of Mathematics 195 (2022), no. 2](https://annals.math.princeton.edu/2022/195-2/p04): as Base point free line bundle (relative to the indicated base S)
