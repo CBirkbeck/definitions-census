@@ -528,6 +528,7 @@ Needed by 1 paper (not checked):
 Also: Rotational graph with spherical fibres.  
 For a nonnegative function u on Ω⊂R^b, its spherical graph with fibre dimension m-1 is {(x,ξ)∈Ω×R^m:|ξ|=u(x)}. Where u is positive and smooth it is parametrized by (x,ω)↦(x,u(x)ω) for ω∈S^(m-1); zero-radius points require separate regular-locus analysis.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Symmetric graph (base (x,y)∈R^n×R^ℓ, rotational ξ∈R^m)
@@ -538,6 +539,7 @@ Also: SME.
 For a positive function u on Ω⊂R^b, the symmetric minimal surface equation with fibre dimension m-1 is (δ_ij-u_i u_j/(1+|Du|²))u_ij-(m-1)/u=0. Equivalently div(Du/√(1+|Du|²))=(m-1)/(u√(1+|Du|²)); it is the zero-mean-curvature equation of the spherical graph.
 
 Built on: Mean curvature; Symmetric graph.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Symmetric minimal surface equation (b=n+ℓ, all base variables included)
@@ -546,6 +548,7 @@ Needed by 1 paper (not checked):
 
 The symplectic area of a map u from a closed oriented surface to (M,ω) is ∫_Σu*ω. Since ω is closed, this is the pairing ⟨[ω],u_*[Σ]⟩ and therefore depends only on the represented homology class.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GromovWittenTheory §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Symplectic area (closed pseudoholomorphic curves and stable-map classes)
@@ -555,6 +558,7 @@ Needed by 1 paper (not checked):
 A tangent varifold of V at x is any weak local limit of (η_(x,r_j))_#V as r_j↓0, with η_(x,r)(y)=(y-x)/r in Euclidean space or the corresponding local metric coordinates. When that limit is dilation invariant it is a tangent cone; stationarity and density hypotheses give the usual conical tangent objects.
 
 Built on: Geometric cone; Pushforward of a varifold; Vague convergence of measures.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [Varifolds §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [Varifolds §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Tangent cone of a varifold (specified multiplicity-one cone at an isolated singular point)
@@ -565,6 +569,7 @@ Also: Boundary tangential parametrization; Tangential identification of lens dat
 For an inward or outward unit vector v at a boundary point with outward normal ν, its tangential boundary coordinate is w=v-g(v,ν)ν. The inverse on |w|<1 is w-√(1-|w|²)ν for inward vectors and w+√(1-|w|²)ν for outward vectors, with |w|=1 the glancing boundary.
 
 Built on: Unit normal field; Unit tangent bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianManifoldsWithConvexBoundary §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (same).  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Boundary tangential parametrization (metric comparison of lens data)
@@ -575,6 +580,7 @@ Also: Future trapped surface.
 A future trapped surface is a closed spacelike codimension-two submanifold for which both future null expansions are strictly negative everywhere. Outgoing and incoming choices may be positively rescaled without changing this condition; past trapped surfaces reverse the time orientation.
 
 Built on: Null expansion; Spacelike submanifold; Time orientation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [LorentzianGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Trapped surface (smooth spacelike two-spheres in Einstein–scalar spacetime)
@@ -585,6 +591,7 @@ Also: No concentration of mass.
 A family of locally finite measures μ_x indexed by X has no concentration of mass if lim_(r↓0) sup_(x∈X,p∈M) μ_x(B_r(p))=0. For a family of currents one applies this to their mass measures; the uniform supremum over both centres and parameters is essential.
 
 Built on: Mass of a current.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as No concentration of mass (flat-continuous mod-two sweepout families)
@@ -594,6 +601,7 @@ Needed by 1 paper (not checked):
 A mean-convex hypersurface is uniformly two-convex if its two smallest principal curvatures satisfy λ₁+λ₂≥βH for one β>0 at all points. For a family or flow the same β must work at all times, whereas the unqualified strict two-convex condition only asks λ₁+λ₂>0.
 
 Built on: Mean curvature; Mean-convex hypersurface; Principal curvature.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Uniformly two-convex hypersurface (ancient mean curvature flows, n≥2)
@@ -603,6 +611,7 @@ Needed by 1 paper (not checked):
 Also: Unit normal.  
 A unit normal field along a Riemannian hypersurface is a smooth section ν of the ambient tangent bundle along the immersion, orthogonal to every tangent vector and satisfying g(ν,ν)=1. For the smooth boundary of a region, the outward choice is the one pointing out of that region.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DifferentialGeometry §12.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [RiemannianGeometry §R7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [BoundaryIntegralEquationsAndBoundaryElements §Normals](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Unit normal (outward normal to a Euclidean mean-convex boundary)
@@ -613,6 +622,7 @@ Also: Unit sphere bundle of the tangent bundle.
 For a Riemannian manifold, the unit tangent bundle is SM={(p,v)∈TM:g_p(v,v)=1}. At a boundary with outward unit normal ν, its incoming and outgoing parts have g(v,ν)<0 and >0 respectively, with g(v,ν)=0 the glancing set.
 
 Built on: Unit normal field.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianManifoldsWithConvexBoundary §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (same).  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Unit tangent bundle (geodesic lens and scattering data)
@@ -622,6 +632,7 @@ Needed by 1 paper (not checked):
 Also: Unit tangent.  
 For a regular parametrized curve γ, its oriented unit tangent is γ′/|γ′|. A rectifiable curve has the corresponding almost-everywhere unit tangent under arclength parametrization, with arbitrary exceptional-point values immaterial to arclength integrals.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MathematicalBilliards §Tables](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Unit tangent (positively oriented Jordan curve of length L, speed L/(2π))
@@ -631,6 +642,7 @@ Needed by 1 paper (not checked):
 Also: Unitarizable local system.  
 A finite-rank complex local system is unitary if its monodromy preserves some positive-definite Hermitian form. Equivalently its monodromy is conjugate into a unitary group, or has relatively compact image in GL_r(C); a particular preserved form need not be part of the data.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Unitary local system (complex local systems on punctured curve families)
@@ -641,6 +653,7 @@ Also: Vacuum initial data set.
 A vacuum initial datum with zero cosmological constant is a Riemannian manifold (Σ,h) and a symmetric two-tensor k satisfying R_h+(tr_hk)²-|k|_h²=0 and div_hk-d(tr_hk)=0. Its spacetime convention uses a future unit timelike normal N and k(X,Y)=g(∇_XN,Y).
 
 Built on: Divergence of a tensor; Scalar curvature; Second fundamental form.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LorentzianGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Vacuum constraint datum (smooth three-dimensional initial hypersurface)
@@ -651,6 +664,7 @@ Also: Potential flow potential.
 A velocity potential for a vector field v is a scalar φ such that v=-grad φ in the chosen sign convention. A closed velocity one-form has such potentials locally, while a global single-valued potential requires that one-form to be exact; φ is determined only up to locally constant additions.
 
 Built on: Irrotational vector field.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Velocity potential (planar Euler velocity, local potentials or a potential on the cylinder’s universal cover)
@@ -661,6 +675,7 @@ Also: Virtual fundamental class.
 For a compact oriented moduli problem equipped with compatible Fredholm finite-dimensional reductions or an equivalent virtual structure, the virtual fundamental cycle is the rational homology class represented by coherent transverse perturbations with finite-isotropy weights. Its degree is the virtual index, and the class is defined only after specifying a framework that provides compatibility, compactness and invariance under the allowed choices.
 
 Built on: Oriented orbifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ImplicitAtlases §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ImplicitAtlases) (same); [AnalyticStableMaps §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Virtual fundamental cycle (stable pseudoholomorphic maps and stable covers of a curve)
@@ -671,6 +686,7 @@ Also: Sequence of p-widths.
 For a closed Riemannian (n+1)-manifold, its kth width is ω_k=inf_Φ sup_(x∈X)M(Φ(x)), where Φ ranges over cohomological k-sweepouts in the null-homologous mod-two n-cycle space with no concentration of mass and allowed finite parameter complexes. The sequence (ω_k)_(k≥1) is the volume spectrum, with the sweepout class and topology part of the definition.
 
 Built on: Cohomological sweepout; Integral cycle space; Mass of a current; Uniform nonconcentration of mass.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Volume spectrum (finite cubical parameter domains, flat-continuous maps)
@@ -679,6 +695,7 @@ Needed by 1 paper (not checked):
 
 For a site x_i in a finite set of distinct points of a metric space, its closed Voronoi cell is {x:d(x,x_i)≤d(x,x_j) for all j}. In Euclidean space its interior is described by strict inequalities against all other sites, yielding disjoint open cells with omitted tie boundaries.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GaussianIsoperimetryAndClusters §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower); [LatticePackingsAndPerfectForms §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Voronoi cell (open Euclidean cells, equidistant sites for Gaussian simplicial clusters)
@@ -689,6 +706,7 @@ Also: D’Alembert operator; D’Alembertian; Lorentzian Laplacian.
 For a sufficiently differentiable Lorentzian metric g, the scalar wave operator is □_gφ=tr_g(∇²φ)=g^(μν)(∂μ∂νφ-Γ^λ_(μν)∂λφ). Equivalently it is |det g|^(-1/2)∂μ(|det g|^(1/2)g^(μν)∂νφ), with principal sign -∂t²+Σ∂i² in flat spacetime.
 
 Built on: Levi-Civita connection; Lorentzian metric.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SemilinearWaveEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [RelativisticQuantumFieldTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Wave operator (massless scalar field equation)
@@ -698,6 +716,7 @@ Needed by 1 paper (not checked):
 Also: Weak solution; Distributional solution.  
 For U_t+Σ_j∂_(x_j)F_j(U)=0, a weak solution has locally integrable conserved variables and fluxes and satisfies ∫[U·∂tφ+Σ_jF_j(U)·∂_(x_j)φ]=0 for every compactly supported smooth test field. Initial data are included by the boundary term ∫U₀·φ(0,x)dx, or an equivalent specified initial trace.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HamiltonJacobiAndConservationLaws §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower); [HamiltonJacobiAndConservationLaws §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Weak solution (isentropic Euler U=(ρ,ρv), periodic transverse coordinate)
@@ -708,6 +727,7 @@ Also: Mass measure of a varifold; Weight measure.
 The weight measure of a varifold V on G_k(M) is ||V||=π_#V under π(x,P)=x. Its mass in a region A is ||V||(A), and for an integral representation (S,θ) it equals θH^k restricted to S.
 
 Built on: Varifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider); [Varifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Mass measure of a varifold (locally finite Euclidean n-varifolds)
@@ -716,6 +736,7 @@ Needed by 1 paper (not checked):
 
 For a Riemannian density dμ=e^(-W)dvol, the weighted divergence is div_μX=e^W div_g(e^(-W)X)=div_gX-⟨∇W,X⟩. It is the divergence compatible with integration against μ; for standard Gaussian measure on Euclidean space it is div X-⟨x,X⟩.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GaussianIsoperimetryAndClusters §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Weighted divergence (Gaussian cluster variations)
@@ -725,6 +746,7 @@ Needed by 1 paper (not checked):
 For an oriented hypersurface and density e^(-W), its weighted scalar mean curvature is H_μ=H-⟨∇W,ν⟩ with H=tr(X↦∇_Xν). It is the coefficient of outward normal speed in the weighted-area first variation; in Gaussian space H_γ=H-⟨x,ν⟩.
 
 Built on: Mean curvature; Unit normal field.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Weighted mean curvature (interfaces of Gaussian clusters)
@@ -735,6 +757,7 @@ Also: Weighted strict stability; Coercive stability inequality.
 For a smooth hypersurface regular locus M in Euclidean space and a positive weight r̃ on M, weighted strict stability means that some κ>0 satisfies ∫_M|A|²ζ²+κ∫_M(|∇_Mζ|²+r̃⁻²ζ²)≤∫_M|∇_Mζ|² for every compactly supported ambient smooth ζ. All terms use Euclidean geometry and are interpreted as nonnegative integrals with finite right-hand side, so tests may meet the singular closure.
 
 Built on: Regular locus of a hypersurface closure; Second fundamental form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (wider).  
 Needed by 1 paper (not checked):
 
 - [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Strict weighted stability (r̃=|x|+|ξ| near a cylindrical singular axis)
@@ -745,6 +768,7 @@ Also: Weighted surface divergence.
 For an ambient vector field X along a submanifold S and density e^(-W), the weighted tangential divergence is div_(S,μ)X=div_SX-⟨∇W,X⟩. This convention is defined for non-tangential X as well; for tangential X it is the intrinsic divergence relative to the induced weighted area density.
 
 Built on: Tangential divergence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Weighted surface divergence (weighted cluster-interface variations and tangential components)
@@ -755,6 +779,7 @@ Also: Weil–Petersson curve; WP curve.
 A Weil–Petersson quasicircle is a planar quasicircle whose interior conformal parametrization f:D→Ω satisfies log f′ in the holomorphic Dirichlet space. Equivalently ∫_D|f″/f′|²dxdy<∞; a logarithm exists since f′ is nonzero and the disk is simply connected.
 
 Built on: Dirichlet space; Quasicircle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Weil–Petersson curve (bounded planar complementary domain)
