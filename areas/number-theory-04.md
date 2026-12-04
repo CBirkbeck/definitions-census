@@ -1145,6 +1145,7 @@ Also: 2-fibre product; Fibre product of stacks; Fiber product of stacks; 2-pullb
 For morphisms f:X→Z and g:Y→Z of stacks in groupoids over a site, the 2-fibre product X×_Z Y is the stack whose objects over U are triples (x,y,α) with x∈X(U), y∈Y(U) and α:f(x)≅g(y) in Z(U), and whose morphisms are pairs of morphisms compatible with α. It is the 2-categorical pullback, defined up to equivalence, and is algebraic when X, Y and Z are algebraic stacks.
 
 Built on: Stack in groupoids; Algebraic stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider); [DiamondsAndVStacks §D0.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Fiber product of stacks (base change of stacks, including restriction to a leg base)

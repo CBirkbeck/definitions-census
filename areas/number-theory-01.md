@@ -118,7 +118,7 @@ For an ideal I in a ring A, its divided power envelope is an initial A-algebra D
 
 Built on: Divided power thickening.  
 Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DerivedDeRhamCohomology §PD.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (same); [PadicPeriodRings §3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicPeriodRings) (narrower); [PadicComparisonForFunctorCohomology §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/PadicComparisonForFunctorCohomology) (narrower).  
-Needed by 34 papers (not checked):
+Needed by 34 papers (checked):
 
 - [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Divided power envelope (relative envelope of ker(theta), compatible with divided powers on (p))
 - [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Cohomology of p-adic Stein spaces*, Inventiones Mathematicae (2020)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Divided-power envelope (relative PD envelope compatible with the base powers of p, then p-adic completion)
@@ -546,7 +546,7 @@ The de Rham complex of a morphism is Ω^• with Ω^i=∧^iΩ¹ and the exterior
 
 Built on: Kähler differential; Overconvergent extension functor.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DerivedDeRhamCohomology §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [AdicSpacesPartIII §R3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [AdicSpacesPartIV §F1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [AdicSpacesPartIV §F1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [PadicDifferentialEquationsAndRigidCohomology §RD.4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower); [ComplexComparisonPartII §C5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
-Needed by 25 papers (not checked):
+Needed by 25 papers (checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2018)](https://www.numdam.org/volume/PMIHES_2018__128_/): as De Rham complex (ordinary, continuous formal and analytic differentials)
 - [Federico Binda, Hiroki Kato, Alberto Vezzani, *On the p-adic weight-monodromy conjecture for complete intersections in toric varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Overconvergent de Rham complex (overconvergent and logarithmic complexes on tubes)

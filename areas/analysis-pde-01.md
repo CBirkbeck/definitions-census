@@ -5,10 +5,11 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 ### Approximate tangent space
 
 Also: Approximate tangent line; Approximate tangent plane.  
-For an H^k-measurable set S⊂R^n with H^k(S∩K)<∞ for compact K, a k-dimensional linear subspace P is the approximate tangent space of S at x if the rescaled measures A↦r^{-k}H^k(S∩(x+rA)) converge vaguely to H^k restricted to P as r↓0. It exists and is unique at H^k-almost every point of a countably k-rectifiable set, giving an almost everywhere defined measurable map x↦T_xS into the Grassmannian G(n,k).
+For an H^k-measurable set E in Euclidean space with locally finite normalized H^k measure, a k-dimensional linear subspace P is an approximate tangent plane at x in the cone sense if the upper k-density is positive and, for every ε>0, r^(-k) H^k({y∈E∩B(x,r): dist(y-x,P)>ε|y-x|}) tends to zero as r decreases to zero. This condition does not in general require an existing finite density or full-plane measure blow-up. For a countably k-rectifiable E, at H^k-almost every point the density is one and the rescaled restricted measures converge to H^k on P.
 
 Built on: Vague convergence.  
-Needed by 18 papers (not checked):
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [GeometricMeasureTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (narrower); [Varifolds §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
+Needed by 18 papers (checked and corrected):
 
 - [Fabrice Bethuel, *Asymptotics for 2-dimensional vectorial Allen-Cahn systems*, Acta Mathematica 234 (2025), no. 2](https://doi.org/10.4310/acta.2025.v234.n2.a1): as Approximate tangent line (k=1 in R², finite-length rectifiable set, density-and-cone formulation at regular points)
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Approximate tangent plane (n-plane of an n-rectifiable boundary in R^{n+1}, positive finite density plus cone formulation)
@@ -310,7 +311,8 @@ Also: Compressible Euler system; Isentropic Euler system; Barotropic Euler equat
 For a density ρ>0 and velocity u on R^d×[0,T) with a barotropic pressure law p(ρ), the isentropic compressible Euler equations are ∂_tρ+div(ρu)=0 and ∂_t(ρu)+div(ρu⊗u)+∇p(ρ)=0, the tensor divergence taken row by row. For smooth solutions with ρ>0 and a polytropic law they are equivalent to ∂_tu+(u·∇)u+ασ∇σ=0, ∂_tσ+u·∇σ+ασ div u=0 with σ the rescaled sound speed.
 
 Built on: Polytropic pressure law; Sound speed.  
-Needed by 5 papers (not checked):
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [CompressibleEulerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
+Needed by 5 papers (checked):
 
 - [Jiajie Chen, Giorgio Cialdea, Steve Shkoller, Vlad Vicol, *Vorticity blowup in 2D compressible Euler equations*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0061): as Isentropic compressible Euler equation (R², polytropic, conservative and sound-speed forms)
 - [Steve Shkoller, Vlad Vicol, *The geometry of maximal development and shock formation for the Euler equations in multiple space dimensions*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01269-x): as Compressible Euler equation (T², polytropic law, sound-speed form in (u,σ) with α=(γ−1)/2 and the conservative form)
@@ -379,6 +381,7 @@ Also: d'Alembertian; D'Alembert operator; Lorentzian Laplace–Beltrami operator
 On a Lorentzian manifold with signature (−,+,…,+), the wave operator is □_gu=|det g|^{-1/2}∂_μ(|det g|^{1/2}g^{μν}∂_νu)=div_g grad_g u, summed over indices; in Minkowski space □=−∂_t²+Δ.
 
 Built on: Minkowski space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SemilinearWaveEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [RelativisticQuantumFieldTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (narrower).  
 Needed by 5 papers (not checked):
 
 - [Yakov Shlapentokh-Rothman, Maxime Van de Moortel, *Polynomial time decay for solutions of the Klein–Gordon equation on a subextremal Reissner–Nordström black hole*, Duke Mathematical Journal 175 (2026), no. 1](https://doi.org/10.1215/00127094-2025-0020): as Wave operator (Reissner–Nordström: −D^{-1}∂_t²+r^{-2}∂_r(r²D∂_r)+r^{-2}Δ_{S²}, extended to the horizon in regular coordinates)
@@ -419,6 +422,7 @@ Also: Branched covering map; Branched cover; Ramified covering; Branched coverin
 A continuous map f:X→Y between surfaces is a branched covering if every w∈Y has a simply connected neighbourhood U such that each connected component V of f^{−1}(U) is simply connected and f|_V:V→U is proper and topologically equivalent to z↦z^d on the unit disk for some d≥1. Points with d≥2 are branch points, d=1 everywhere gives an unbranched covering, and fibres and degree may be infinite.
 
 Built on: Topological equivalence of maps.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TeichmullerGeometry §0.0g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [BelyiMaps §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [BelyiMaps §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Christopher J. Bishop, Lasse Rempe, *Non-compact Riemann surfaces are equilaterally triangulable*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01375-4): as Branched covering (maps X→Ĉ from Riemann surfaces, infinite degree allowed)
@@ -985,7 +989,8 @@ Needed by 3 papers (not checked):
 Also: Connected simple Lie group; Almost simple Lie group; Almost-simple Lie group.  
 A connected Lie group whose Lie algebra is simple: nonabelian with no nonzero proper ideals. Such a group can have nontrivial discrete center, so it need not be simple as an abstract group.
 
-Needed by 3 papers (not checked):
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same).  
+Needed by 3 papers (checked):
 
 - [Javier Parcet, Mikael de la Salle, Eduardo Tablate, *The local geometry of idempotent Schur multipliers*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.6): as Simple Lie group (connected; used for the classification of groups with bounded Lie-group Hilbert transforms)
 - [Aaron Brown, Federico Rodriguez Hertz, Zhiren Wang, *Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.2): as Simple Lie group (simple factors of semisimple real groups)

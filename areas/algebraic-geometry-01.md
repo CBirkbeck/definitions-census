@@ -8,7 +8,8 @@ Also: Derived pushforward; Derived pullback; Rf_*; Lf^*; Derived direct image; T
 For a morphism f:X→Y of schemes or stacks (possibly derived), Lf^*:D_qc(Y)→D_qc(X) is the left derived functor of module pullback (derived tensor product with O_X over f^{-1}O_Y) and Rf_*:D_qc(X)→D_qc(Y) the right derived functor of direct image, with Lf^*⊣Rf_*. For proper f between noetherian schemes Rf_* preserves bounded coherent complexes, and Lf^* does when f has finite Tor dimension (e.g. quasi-smooth).
 
 Built on: Derived category of quasi-coherent complexes; Bounded derived category of coherent sheaves; Finite Tor dimension.  
-Needed by 36 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [SchemeAndStackFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [EnhancedDerivedSheaves §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [AdicCoefficientsAndComparisons §L0/six-operations-for-adic-coefficients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisons) (narrower).  
+Needed by 36 papers (checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Derived pullback and pushforward (on bounded coherent categories, proper p and quasi-smooth q)
 - [Jenia Tevelev, Sebastián Torres, *The BGMN conjecture via stable pairs*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0016): as Derived direct image (Rf_* along projections of smooth projective products, preserving bounded coherent complexes)
@@ -127,7 +128,8 @@ Also: Derived tensor product; ⊗^L; Left derived tensor product; Tor.
 For a sheaf of rings (or ring, dg algebra, or algebroid) A, a complex M of right A-modules and a complex N of left A-modules, M⊗^L_AN is the total tensor complex after replacing M (or N) by a K-flat resolution; it is the left derived functor of ⊗_A, well defined in the derived category of modules over the centre (e.g. C or C((ℏ))). For commutative A it gives the monoidal structure of D(A), and scalar extension along A→B is B⊗^L_A(−).
 
 Built on: Derived category of an abelian category; Algebroid stack.  
-Needed by 25 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [DerivedModuleAlgebra §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower); [EnhancedDerivedSheaves §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [AdicCoefficientsAndComparisons §L0/completed-tensor-and-colimits](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisons) (narrower).  
+Needed by 25 papers (checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Derived tensor product (right/left modules over sheaves of algebras or algebroids (Ŵ_S, right structure via the adjoint ℏ↦−ℏ); also scalar extension of sheaf complexes)
 - [Johannes Krah, *A phantom on a rational surface*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01234-0): as Derived tensor product (complexes of O_{X×Y}-modules)
@@ -223,6 +225,7 @@ Also: Derived category; Derived ∞-category; D(X;R); Derived category of sheave
 For an abelian category A (e.g. sheaves of R-modules on a space, or modules over a ring), D(A) is the localization of the category of cochain complexes in A at quasi-isomorphisms; for Grothendieck abelian A the stable ∞-categorical version is the ∞-categorical localization (equivalently the dg nerve of K-injective complexes), whose homotopy category is the triangulated derived category. Bounded variants restrict cohomological degrees, and a tensor structure on A (e.g. representations over a field with diagonal action) induces a monoidal structure on D(A).
 
 Built on: Localization of an infinity-category.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EnhancedDerivedSheaves §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [EnhancedDerivedSheaves §E1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [DiamondEtaleCohomology §C2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondEtaleCohomology) (narrower); [SmoothRepresentationsOfLocalGroups §SR.0d.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 17 papers (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Derived category (stable ∞-category of complexes of sheaves of R-modules on a complex manifold (R=C, C[[ℏ]], C((ℏ)))); Derived representation category (Rep(Z)=D(C[T,T^{−1}]) of complexes with an automorphism T, monoidal by ⊗ over C with T⊗T)
@@ -300,7 +303,7 @@ Also: Semisimplification of a representation; Jordan–Hölder semisimplificatio
 For a finite-length object M in an abelian category, its semisimplification is the direct sum of the simple quotients in a composition series. Jordan–Hölder makes its isomorphism class independent of the series, but there is generally no canonical splitting map from M.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticGaloisRepresentations §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [LanglandsParameterStacks §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower).  
-Needed by 15 papers (not checked):
+Needed by 15 papers (checked):
 
 - [Samir Canning, Hannah Larson, Sam Payne, *Extensions of tautological rings and motivic structures in the cohomology of the moduli spaces of stable curves*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Semisimplification (finite-length representations and cohomological realizations)
 - [Christopher Skinner, *A converse to a theorem of Gross, Zagier, and Kolyvagin*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.1): as Semisimplification of a representation (finite-dimensional residual representations)
@@ -324,7 +327,8 @@ Also: Geometric invariant theory quotient; Affine categorical quotient; X//G; Af
 For a reductive group G acting on an affine variety X=Spec A over a field, the affine GIT quotient is X//G=Spec(A^G) with the G-invariant morphism π:X→X//G. A^G is finitely generated, π is a categorical and good quotient, and the points of X//G correspond to closed G-orbits; on the stable locus π is a geometric quotient.
 
 Built on: Geometric quotient by a group scheme.  
-Needed by 14 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines a related notion; one reader finds it narrower than these papers need, and this is not settled. Places: [ArithmeticGaloisRepresentations §1.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [LanglandsParameterStacks §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower); [LanglandsParameterStacks §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower).  
+Needed by 14 papers (checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Geometric invariant theory quotient (tuples in GL_r(C)^{2g} by simultaneous conjugation)
 - [Anton Mellit, *Toric stratifications of character varieties*, Publications mathématiques de l'IHÉS 142 (2025), no. 1](https://doi.org/10.1007/s10240-025-00158-0): as Affine GIT quotient (GL_n and products of centralizers acting on affine complex varieties; geometric quotient on the generic locus)
@@ -393,7 +397,8 @@ Also: Mumford–Takemoto stability; μ-stability; Slope semistability; Slope-sta
 On a smooth projective variety X of dimension n with ample class H, the slope of a coherent sheaf E of positive rank is μ_H(E)=c_1(E)·H^{n−1}/rk(E) (some normalizations divide by H^n), and +∞ for torsion sheaves. A torsion-free sheaf E is μ-semistable (resp. stable) if μ_H(F)≤μ_H(E) (resp. <) for every nonzero subsheaf F of smaller rank; equivalently μ_H(F)≤μ_H(E/F) for every nontrivial short exact sequence 0→F→E→E/F→0.
 
 Built on: Chern class; Torsion-free sheaf; Intersection number.  
-Needed by 13 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines a related notion; one reader finds it narrower than these papers need, and this is not settled. Places: [VectorBundlesAndIsocrystals §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VectorBundlesAndIsocrystals) (narrower); [GlobalShtukasAndFunctionFieldLanglands §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower).  
+Needed by 13 papers (checked):
 
 - [S. Feyzbakhsh, R. P. Thomas, *Rank r DT theory from rank 0*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0050): as Slope semistability (threefolds, μ_H=ch_1·H^2/(ch_0H^3))
 - [Davesh Maulik, Junliang Shen, *The $P=W$ conjecture for $\mathrm{GL}_n$*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.3): as Slope stability (stability of twisted Higgs bundles on a curve via θ-invariant subsheaves)
@@ -501,6 +506,7 @@ Also: Hermitian metric; Hermitian structure; Hermitian metric on a complex manif
 A Hermitian metric on a complex (smooth or holomorphic) vector bundle E over a manifold M is a smoothly varying positive-definite Hermitian inner product on each fibre. In a local frame it is a smooth positive-definite Hermitian matrix function H, transforming as H'=g^†Hg when the frame is multiplied by g; it defines adjoints of bundle-valued forms, e.g. θ*_H of a Higgs field.
 
 Built on: Vector bundle; Analytification.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections); [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections).  
 Needed by 11 papers (not checked):
 
 - [Davesh Maulik, Junliang Shen, *The $P=W$ conjecture for $\mathrm{GL}_n$*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.3): as Hermitian metric (metrics on the analytic bundle underlying a Higgs bundle on a curve)
@@ -521,6 +527,7 @@ Also: Perverse sheaf; Middle-perversity t-structure; Middle-perversity perverse 
 On the bounded constructible derived category of a complex algebraic variety X (or of a finite-type scheme over a field, with ℓ-adic coefficients), the middle-perversity t-structure has pD^{≤0}={K: dim supp H^{-i}(K)≤i for all i} and pD^{≥0}={K: DK∈pD^{≤0}}, where D is Verdier duality. Equivalently, for a stratification adapted to K, H^j(i_S^*K)=0 for j>−dim S and H^j(i_S^!K)=0 for j<−dim S. Its heart is the abelian category of perverse sheaves, normalized so that L[dim X] is perverse for a local system L on smooth X; it defines the truncations pτ_{≤k} and cohomology functors pH^k.
 
 Built on: Bounded constructible derived category; Exceptional inverse image; Algebraic stratification; Verdier dual.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleDualityAndPerverseSheaves §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (same); [EtaleCohomologyFoundations §F.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (same); [GeometricSatakeAndFusion §1.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [MixedHodgeModulesAndIrregularHodgeTheory §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower); [LefschetzPencilsAndVanishingCycles §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (wider).  
 Needed by 11 papers (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Perverse t-structure (middle perversity on D^b_c(B,Q) of a complex variety)
@@ -690,10 +697,11 @@ Needed by 9 papers (checked and corrected):
 ### Formal completion along a closed subscheme
 
 Also: Formal completion; X_{/Z}; Formal completion of a derived stack; Formal neighbourhood; X^∧_Z.  
-For a locally noetherian (formal) scheme X and a closed subscheme Z with ideal 𝓘, the formal completion X_{/Z} is the formal scheme with underlying space |Z| and structure sheaf lim_n O_X/𝓘^n; affine-locally it is Spf of the completion of A for the ideal defining Z (for a formal scheme, the completion for the sum of that ideal and an ideal of definition). It comes with a canonical morphism X_{/Z}→X.
+For a scheme X and a quasi-coherent ideal sheaf I of finite type, its formal completion along V(I) has underlying space V(I) and topological structure sheaf lim_n (O_X/I^(n+1)) restricted to V(I), with the inverse-limit topology. The completed module sheaf is lim_n (M/I^(n+1)M) on the same support. For a group scheme whose identity section is closed, completion along that section inherits the group operations in formal schemes.
 
 Built on: Formal scheme.  
-Needed by 9 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines a related notion; one reader finds it narrower than these papers need, and this is not settled. Places: [SchemeAndStackFoundations §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [AdicSpacesPartIII §F0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [ModularCurves §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurves) (narrower).  
+Needed by 9 papers (checked and corrected):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Formal completion (completion of a formal scheme along a closed subscheme; its generic fibre realizes the closed tube)
 - [David Ben-Zvi, Harrison Chen, David Helm, David Nadler, *Coherent Springer theory and the categorical Deligne-Langlands correspondence*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01224-2): as Formal completion (completion of g along the nilpotent cone; Coh(N̂)=Coh_N(g))
@@ -1250,6 +1258,7 @@ Also: Nisnevich site; completely decomposed étale topology; Completely decompos
 A family of étale morphisms {U_i→U} is a Nisnevich covering if every point x∈U has a preimage u in some U_i with κ(x)→κ(u) an isomorphism. These coverings define the Nisnevich topology on Sm_S and on the small étale site of a scheme; it lies between the Zariski and étale topologies, and its points correspond to henselizations of local rings.
 
 Built on: Étale morphism; Category of smooth schemes.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeAndStackFoundations §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 5 papers (not checked):
 
 - [Jean Fasel, *Suslin’s cancellation conjecture in the smooth case*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0076): as Nisnevich topology (on Sm_k and on the small étale site of X)
@@ -1264,6 +1273,7 @@ Also: Normal crossing variety; nc divisor; Reduced normal crossing scheme; Doubl
 A reduced divisor D in a regular scheme X has normal crossings if, étale (or analytically) locally at each point, it is defined by x_1⋯x_k=0 for part of a regular system of parameters; it has simple normal crossings if in addition its components are regular. Abstractly, a normal crossing variety is a scheme étale locally isomorphic to such a divisor. Its double locus is its singular locus; on a surface, the triple points are the points with three local branches.
 
 Built on: Simple normal crossing divisor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §4.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [EtaleHomotopyTypes §3.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same).  
 Needed by 5 papers (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as Normal crossing divisor (reduced normal crossing surfaces with double curves and triple points; snc variant)
@@ -1321,6 +1331,7 @@ Also: quasi-coherent sheaf on an algebraic stack; cartesian sheaf on the lisse-�
 On a ringed space a sheaf of modules is quasi-coherent if locally it is a cokernel of a map of free modules; on a scheme this means it is M̃ on affine opens. On an algebraic stack X it is a cartesian sheaf of O_X-modules on the lisse-étale (or big fppf) site, equivalently quasi-coherent sheaves F_U on schemes U smooth over X with isomorphisms f^*F_V≅F_U for smooth f:U→V over X satisfying the cocycle condition. It supports pullback, pushforward along quasi-compact quasi-separated morphisms and the derived category D_qc(X).
 
 Built on: Algebraic stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [PrismaticCohomologyPartII §4.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (wider); [PrismaticCohomologyPartII §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (narrower); [SchemeAndStackFoundations §1.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [FunctorOfPoints §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctorOfPoints) (wider).  
 Needed by 5 papers (not checked):
 
 - [Matthew Satriano, Jeremy Usatine, *Crepant resolutions of log-terminal singularities via Artin stacks*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0021): as Quasi-coherent sheaf on an algebraic stack (Artin stacks, including invertible and ideal sheaves, f^*, f_*, D_qc and Lf^*)

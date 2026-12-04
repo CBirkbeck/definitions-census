@@ -79,7 +79,8 @@ Also: Topological genus; Non-orientable genus; Number of cross-caps; Genus of a 
 For a compact connected surface, cap each boundary circle by a disk to obtain a closed surface S; its genus is the number γ of handles, with χ(S)=2−2γ, if S is orientable, and the number γ of cross-caps, with χ(S)=2−γ, if S is non-orientable. By the classification of surfaces, orientability, genus and the number of boundary components determine a compact connected surface up to diffeomorphism.
 
 Built on: Euler characteristic.  
-Needed by 21 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [GeometricTopology §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider); [MordellLawrenceVenkatesh §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (wider); [TeichmullerGeometry §0.0f](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (wider).  
+Needed by 21 papers (checked):
 
 - [Mikhail Karpukhin, Daniel Stern, *From Steklov to Laplace: free boundary minimal surfaces with many boundary components*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0041): as Genus of a compact surface (orientable and non-orientable compact surfaces)
 - [Olivier Guichard, François Labourie, Anna Wienhard, *Positivity and representations of surface groups*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10022): as Genus of a surface (closed connected oriented surfaces, g≥2)
@@ -109,7 +110,8 @@ Also: Generalized flag manifold; Generalized flag variety; G/P; Flag variety; Fu
 For a real semisimple Lie group G and a parabolic subgroup P, the flag manifold is the homogeneous space G/P, a compact smooth manifold. Since P=N_G(p) it is G-equivariantly identified, via gP↦Ad(g)p, with the conjugacy class of the parabolic subalgebra p, a closed orbit in a Grassmannian of g.
 
 Built on: Parabolic subgroup; Homogeneous space.  
-Needed by 20 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [NilpotentOrbits §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower); [FlagVarieties §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FlagVarieties) (narrower); [FlagVarieties §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FlagVarieties) (narrower); [SchubertGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry) (narrower).  
+Needed by 20 papers (checked):
 
 - [Jeremy Kahn, François Labourie, Shahar Mozes, *Surface groups in uniform lattices of some semi-simple groups*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a2): as Flag manifold (G/P⁺ for the sl₂-parabolic, as the G-orbit of p⁺ in a Grassmannian of g)
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Flag variety (full flag variety G/B with its quotient scheme structure)
@@ -207,6 +209,7 @@ Also: Covariant derivative; Koszul connection; Hermitian connection; Unitary con
 A connection on a smooth real or complex vector bundle E→M is a linear map ∇:Γ(E)→Γ(T*M⊗E) with ∇(fs)=df⊗s+f∇s; it is compatible with a fibre metric h if d(h(s,t))=h(∇s,t)+h(s,∇t), and its curvature is F_∇=∇∘∇∈Ω²(End E). Equivalently, a connection on a principal G-bundle is a G-equivariant Lie(G)-valued 1-form restricting to the Maurer–Cartan form on fibres; for G=U(1) it is an invariant iR-valued 1-form whose exterior derivative descends to the curvature on the base.
 
 Built on: Principal bundle; Hermitian vector bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same); [SmoothBundlesConnections §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same).  
 Needed by 12 papers (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Connection (unitary connections on Hermitian line bundles and principal U(1)-connections)
@@ -353,6 +356,7 @@ Also: Universal principal bundle; Classifying space BG; Universal vector bundle;
 For a topological group G, a universal principal G-bundle EG→BG is a numerable principal G-bundle with contractible total space; its base BG, the classifying space, is unique up to homotopy equivalence (Milnor’s join construction gives one). For G=O(n) the universal rank-n vector bundle is γ_n=EO(n)×_{O(n)}ℝⁿ→BO(n), modelled by the tautological bundle over the infinite Grassmannian colim_N Gr_n(ℝ^N); stabilization gives γ→BO=colim_n BO(n).
 
 Built on: Principal bundle; Associated bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CharacteristicClasses §1.1b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower); [AlgebraicTopology §8.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower).  
 Needed by 11 papers (not checked):
 
 - [Manuel Krannich, Alexander Kupers, *The Disc-structure space*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.25): as Universal vector bundle (universal real rank-n vector bundle over the infinite Grassmannian, and the stable universal bundle over BO)
@@ -391,6 +395,7 @@ Needed by 10 papers (checked):
 Also: Weak convergence of Radon measures; Local weak convergence of measures; Weak-* convergence of Radon measures; Vague convergence; Local weak-* convergence of measures; Vague convergence of measures; Local weak convergence of Radon measures; Weak-* convergence against compactly supported test functions; Weak-* convergence of measures; Vague topology; vague convergence; topology of vague convergence.  
 Radon measures μ_i on a locally compact Hausdorff space X converge vaguely (weakly as Radon measures) to μ if ∫f dμ_i→∫f dμ for every continuous compactly supported f:X→R. This is weaker than narrow convergence of finite measures, which tests all bounded continuous functions; for varifolds it is applied on the Grassmann bundle.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower); [SpatialPointProcessFoundations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (narrower).  
 Needed by 10 papers (not checked):
 
 - [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Weak convergence of Radon measures (local weak convergence on R^(n+1) and on R^(n+1)×G(n,n+1) for varifolds)
@@ -500,6 +505,7 @@ Also: Relative fundamental class; [X,∂X]; Orientation class; Fundamental class
 For a compact R-oriented n-manifold X, possibly with boundary, the fundamental class [X,∂X]∈H_n(X,∂X;R) is the unique class restricting at each interior point x to the chosen local orientation generator of H_n(X,X∖x;R); for closed X it is [X]∈H_n(X;R), and the connecting map sends [X,∂X] to [∂X] with the boundary orientation.
 
 Built on: Relative homology.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineMorseLefschetz §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineMorseLefschetz) (narrower); [EtaleDualityAndPerverseSheaves §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [AlgebraicTopology §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower).  
 Needed by 8 papers (not checked):
 
 - [Sungkyung Kang, JungHwan Park, Masaki Taniguchi, *Exotic Dehn twists and homotopy coherent group actions*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01378-1): as Fundamental class of a manifold with boundary (compact oriented 4-manifolds with boundary, integer coefficients)
@@ -550,7 +556,8 @@ Also: Normal graph; Normal perturbation; Normal graph over a curve; normal defor
 For an embedded submanifold M of R^N (or of a Riemannian manifold) and a small normal vector field v along M, the normal graph of v is {x+v(x):x∈M} (respectively {exp_x v(x)}). For a cooriented hypersurface with unit normal ν one writes v=uν. When v is small in C¹ relative to the normal injectivity radius this is an embedded submanifold diffeomorphic to M, and 'arbitrarily small perturbation' means v in every C^∞ neighbourhood of the zero section.
 
 Built on: Normal bundle; Unit normal field; Smooth convergence of tensor fields.  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [RiemannianGeometry §R4.9.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [MinimalSurfaces §12.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces); [TaubesGromov §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov).  
+Needed by 8 papers (checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Normal graph (Euclidean closed embedded hypersurfaces, v=uν small in C^∞)
 - [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Normal graph (scalar normal graphs uν over Euclidean hypersurfaces, arbitrarily small in C^∞ on compact M)
@@ -600,7 +607,8 @@ Needed by 8 papers (not checked):
 Also: SNC divisor; Strict normal crossings divisor; SNC support; Simple normal crossings divisor.  
 An effective divisor D=Σa_iD_i on a regular scheme or complex manifold has simple normal crossing (SNC) support if each component D_i is regular (smooth) and, at every point, the components through it are cut out by part of a regular system of parameters (locally z_1⋯z_k=0 in coordinates). D is an SNC divisor if moreover it is reduced. Normal crossings without 'simple' allows components with self-intersections.
 
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [SchemeAndStackFoundations §4.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
+Needed by 8 papers (checked):
 
 - [Yang Li, *Intermediate complex structure limit for Calabi-Yau metrics*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-024-01314-9): as Simple normal crossing divisor (smooth divisors meeting transversally on a smooth projective variety; SNC central fibres of models)
 - [Marco D’Addezio, *Parabolicity conjecture of F-isocrystals*, Annals of Mathematics 198 (2023), no. 2](https://annals.math.princeton.edu/2023/198-2/p03): as Simple normal crossings divisor (boundary divisor on a smooth compactification)
@@ -732,6 +740,7 @@ Also: Θ-Anosov representation; P_Θ-Anosov representation; Parabolic Anosov rep
 For a hyperbolic group Γ (e.g. a closed surface group) and a real semisimple Lie group G, a representation ρ:Γ→G is P_Θ-Anosov if there are continuous ρ-equivariant transverse boundary maps ξ:∂Γ→F_Θ and ξ^opp:∂Γ→F_Θ^opp whose induced sections of the flat flag bundles over the geodesic flow space (the unit tangent bundle for surfaces) are contracting, respectively expanding, for the flow lifted by parallel transport. Equivalent formulations use contracting neighbourhoods of the section or uniform gaps α(μ(ρ(γ)))≥c|γ|−C, α∈Θ, of the Cartan projection; Anosov representations are quasi-isometric embeddings and form an open subset of Hom(Γ,G).
 
 Built on: Gromov boundary; Flag variety; Flat associated vector bundle; Geodesic flow; Unit tangent bundle; Representation variety; Quasi-isometric embedding.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 6 papers (not checked):
 
 - [Olivier Guichard, François Labourie, Anna Wienhard, *Positivity and representations of surface groups*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10022): as Θ-Anosov representation (surface groups; contracting-neighbourhood formulation with fibre metrics and (Φ_T)*g≤½g)
@@ -971,6 +980,7 @@ Needed by 5 papers (not checked):
 Also: Ordered configuration space; Conf_T(M); Framed configuration space; Pure configuration space; Configuration space of distinct points; Collision-free configuration space; Conf_n(X); F(X, n).  
 For a finite set T and a space M, the ordered configuration space Conf_T(M)⊂M^T is the subspace of injective maps T→M (for T={1,…,n}, n-tuples of distinct points); the unordered version is its quotient by the symmetric group. For a smooth d-manifold M the framed configuration space additionally records at each point x a linear isomorphism ℝ^d→T_xM, i.e. it is the restriction of the product of frame bundles to Conf_T(M).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
 Needed by 5 papers (not checked):
 
 - [Manuel Krannich, Alexander Kupers, *The Disc-structure space*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.25): as Configuration space (ordered (labelled) and framed configurations; evaluation of embeddings at disc centres)
@@ -1081,6 +1091,7 @@ Needed by 5 papers (not checked):
 Also: Integration of differential forms; Integral of a pulled-back form; Integration of a differential form.  
 For an oriented n-manifold M and a compactly supported continuous n-form ω, ∫_Mω=Σ_i∫(φ_i⁻¹)*(ρ_iω) over oriented charts φ_i with a subordinate partition of unity ρ_i, independent of the choices; for a smooth map u:Σ→M from an oriented k-manifold one sets ∫_u η=∫_Σu*η. For noncompact domains the integral is the Lebesgue integral of the associated density when it is absolutely integrable (or an improper limit over an exhaustion).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DifferentialGeometry §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (same).  
 Needed by 5 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Integration of a differential form (pulled-back 2-forms over oriented, possibly noncompact, parameterized surfaces)

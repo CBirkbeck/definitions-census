@@ -294,6 +294,7 @@ Also: Sobolev map; W^{1,p}(M,N); W^{1,2}(M,N); Sobolev mapping; Manifold-valued 
 For a compact Riemannian manifold M and a closed Riemannian manifold N isometrically embedded in R^L, W^{1,p}(M,N)={u∈W^{1,p}(M,R^L): u(x)∈N for almost every x}, with the topology of W^{1,p}(M,R^L); local versions W^{1,p}_loc are used on open subsets of R^m. The space does not depend on the embedding up to homeomorphism (a lemma).
 
 Built on: Sobolev space of sections; Isometric embedding.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SobolevMapsBetweenManifolds §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (same); [SobolevMapsBetweenManifolds §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (narrower); [SobolevMapsBetweenManifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Mikhail Karpukhin, Daniel Stern, *Existence of harmonic maps and eigenvalue optimization in higher dimensions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01247-3): as Sobolev map (p=2, closed N⊂R^L; local versions on R^m)
@@ -843,6 +844,7 @@ Also: Positive structure relative to Θ; Θ-positivity; Theta-positive structure
 For a real semisimple Lie group G and a subset Θ of simple restricted roots, G admits a Θ-positive structure (Guichard–Wienhard) if for each β∈Θ the identity component L_Θ° of the Levi subgroup preserves a sharp open convex cone in the L_Θ°-module u_β⊂u_Θ; this produces an L_Θ°-invariant semigroup U_Θ^{>0}⊂U_Θ such that, for the flags x,y fixed by P_Θ and P_Θ^opp, the orbit U_Θ^{>0}·y is a connected component of the set of flags transverse to both x and y. The groups admitting one are the split real forms (Θ=Δ), Hermitian groups of tube type, groups locally isomorphic to SO(p,q), and certain exceptional real forms.
 
 Built on: Unipotent radical; Levi subgroup; Flag variety; Opposite parabolic subgroups.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Olivier Guichard, François Labourie, Anna Wienhard, *Positivity and representations of surface groups*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10022): as Θ-positive structure (operative characterization: a semigroup N⊂U_Θ whose orbit of y is a component of Ω_x∩Ω_y)

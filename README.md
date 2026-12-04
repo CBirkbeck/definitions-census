@@ -32,17 +32,17 @@ In this repository: [`areas/`](areas/README.md) has the list by area, [`papers.m
 ## Which definitions the Tau Ceti roadmaps already contain
 
 The [Tau Ceti roadmaps](https://github.com/TauCetiProject/TauCetiRoadmap) are plans for formalising areas of
-mathematics, and many of them define notions of this list. For 3,232 entries the list says whether a roadmap
-defines the notion and where, with a link to the roadmap and the section number. 467 of these comparisons were
-read twice; the other 2,765 rest on a single reading, and say so:
+mathematics, and many of them define notions of this list. For 3,320 entries the list says whether a roadmap
+defines the notion and where, with a link to the roadmap and the section number. 480 of these comparisons were
+read twice; the other 2,840 rest on a single reading, and say so:
 
 | Outcome | Entries |
 |---|---|
-| A roadmap defines it, in the generality or for the cases these papers need | 1,961 |
-| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 575 |
-| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 96 |
-| No roadmap defines it | 600 |
-| Not compared with the roadmaps | 5,003 |
+| A roadmap defines it, in the generality or for the cases these papers need | 2,022 |
+| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 591 |
+| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 100 |
+| No roadmap defines it | 607 |
+| Not compared with the roadmaps | 4,915 |
 
 Beside each place the list says whether the roadmap's notion is the same as, narrower than or wider than the entry.
 A single reading is less reliable than two: among the entries read twice, the second reader changed the first
@@ -54,10 +54,10 @@ The list was compiled with AI models reading open copies of the papers (arXiv, t
 authors' own pages). The definitions are restatements at the generality a textbook would give; they are not quotations
 from the papers, and a paper's own definition may differ in conventions or generality.
 
-- 467 entries were read a second time against the literature:
-  356 were found correct, 103 were corrected (the corrected definition is the one
+- 491 entries were read a second time against the literature:
+  375 were found correct, 108 were corrected (the corrected definition is the one
   shown), and 8 remain in doubt. Each entry says which.
-- The other 7,768 entries have not been checked. Expect mistakes in hypotheses and generality, and in
+- The other 7,744 entries have not been checked. Expect mistakes in hypotheses and generality, and in
   which paper needs what. The list is a map for finding what a body of recent work relies on, not a reference to cite.
 - The six areas are coarse, and an entry sits in one area although it may be used in several.
 

@@ -85,6 +85,7 @@ Also: j^† functor; j-dagger functor; Sheaf of overconvergent sections; Overcon
 Let j:V↪W be the inclusion of an open (e.g. a tube ]T[ into ]T̄[) admitting a cofinal system of strict neighbourhoods V′ with inclusions α_{V′}:V′↪W. For a sheaf F of abelian groups or modules on W, j^†F=colim_{V′} α_{V′*}α_{V′}^{-1}F; j^†O_W is the sheaf of overconvergent functions. In the adic formulation this is ι_*ι^{-1}F for the inclusion ι of the closure of V in W.
 
 Built on: Strict neighborhood; Tube.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same); [PadicDifferentialEquationsAndRigidCohomology §RD.3.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same).  
 Needed by 2 papers (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Overconvergent section (tube inclusions in proper frames; j^†O and j^† of de Rham complexes)
@@ -173,6 +174,7 @@ Also: p-profinite completion; p-finite space; Pro-p completion of a pro-space; �
 A space is p-finite if it has finitely many components and each component has finitely many non-zero homotopy groups, all finite p-groups. The pro-p-finite completion is the left adjoint X↦X^∧_p of the inclusion Pro(S_{p-fin})→Pro(S); homotopy groups of a pointed pro-p-finite space are pro-p-finite groups.
 
 Built on: Pro-object; ∞-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleHomotopyTypes §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same); [EtaleHomotopyTypes §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (narrower); [EtaleHomotopyTypes §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Pro-p-finite completion of a pro-space (pro-spaces, notably the étale homotopy type)
@@ -354,6 +356,7 @@ Also: Smooth relative adic group; Analytic group; Rigid group; Group object in a
 A rigid-analytic (adic) group over an adic space S is a group object G→S in the category of adic spaces over S, usually required smooth over S; for S=Spa(K) with K a complete non-archimedean field it is a rigid-analytic group over K, e.g. the analytification of an algebraic group. Its Lie algebra is the relative tangent bundle pulled back along the identity section, a vector bundle on S with bracket from invariant derivations.
 
 Built on: Smooth morphism of rigid-analytic spaces; Analytification; Lie algebra of an algebraic group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicSpacesPartII §R1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (same).  
 Needed by 2 papers (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as Smooth relative adic group (smooth group objects over an adic base S, notably the regular centralizer J over X×A)
@@ -442,6 +445,7 @@ Also: Smooth formal morphism; Formally smooth morphism of formal schemes.
 A morphism of formal schemes f:X→Y (locally noetherian or of finite ideal type) is smooth if it is locally of formally finite presentation and formally smooth: liftings exist, locally, along nilpotent thickenings of affine schemes mapping continuously to X and Y. For adic morphisms this is equivalent to smoothness of every reduction X×_Y Y_n→Y_n modulo powers of an ideal of definition of Y.
 
 Built on: Formal scheme; Smooth morphism.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartIII §R2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [PrismaticCohomology §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Smooth formal morphism (smooth frames: formally smooth, locally of formal finite presentation, or adic smooth near the open part T)
@@ -499,6 +503,7 @@ Needed by 2 papers (not checked):
 Also: stack in groupoids; moduli stack; category fibred in groupoids with effective descent; Stack in groupoids; Moduli stack.  
 A stack (in groupoids) over a site C is a category fibred in groupoids X→C such that for every object U and x,y∈X(U) the presheaf Isom(x,y) on C/U is a sheaf, and every descent datum for objects relative to a covering of U is effective. A moduli stack has as objects over U families of geometric objects over U, with pullback as fibred structure; one uses the big étale or fppf site of schemes in the algebraic setting and a site of complex analytic spaces in the analytic setting.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Tom Coates, Alexander Givental, Hsian-Hua Tseng, *Virasoro Constraints for Toric Bundles*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.2): as Moduli stack (moduli stacks of stable maps: Deligne–Mumford in the algebraic case, analytic analogue for compact Kähler targets)
@@ -532,6 +537,7 @@ Also: Vector subbundle; Saturated locally free subsheaf.
 A subbundle of a vector bundle (finite locally free sheaf) E on a scheme, complex space or manifold is a subsheaf F⊂E such that both F and the quotient E/F are locally free; equivalently an injection of vector bundles that stays injective on every fibre F(x)→E(x). A locally free subsheaf whose quotient has torsion is not a subbundle; on a smooth curve every subsheaf has a saturation that is a subbundle of the same rank.
 
 Built on: Vector bundle; Coherent sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (same); [ArakelovGeometryAndAbelianHeights §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights) (narrower); [VectorBundlesAndIsocrystals §Saturation and torsion degree on the geometric curve](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VectorBundlesAndIsocrystals) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jenia Tevelev, Sebastián Torres, *The BGMN conjecture via stable pairs*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0016): as Subbundle (algebraic vector bundles on a smooth projective curve; locally free cokernel)

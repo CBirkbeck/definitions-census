@@ -473,6 +473,7 @@ Needed by 2 papers (not checked):
 Also: Property (T); Kazhdan property (T).  
 A locally compact group G has property (T) if every continuous unitary representation with almost invariant vectors (for each compact Q⊂G and ε>0 a unit vector moved by less than ε by all of Q) has a nonzero invariant vector. For σ-compact G this is equivalent (Delorme–Guichardet) to every continuous affine isometric action on a real Hilbert space having a fixed point.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FactorRigidity §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as Kazhdan's property (T) (discrete groups)

@@ -346,6 +346,7 @@ Also: Parity complex; Even complex.
 On a variety with a stratification satisfying parity conditions (e.g. a Schubert stratification by affine spaces), with coefficients in a field or complete local principal ideal domain k, a constructible complex F is even if for every stratum inclusion i_λ the stalks H^j(i_λ^*F) and costalks H^j(i_λ^!F) are free local systems vanishing for odd j, odd if F[1] is even, and a parity complex if it is the direct sum of an even and an odd complex. Indecomposable parity sheaves are determined, up to shift, by a stratum and a local system on it (Juteau–Mautner–Williamson).
 
 Built on: Constructible adic derived category; Schubert stratification; Exceptional inverse image.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SheafTheoreticSmithTheory §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Parity complex (Iwahori-equivariant parity complexes on the affine flag variety, normalized extensions of either parity)
@@ -477,6 +478,7 @@ Needed by 2 papers (not checked):
 Also: Rank; Absolute rank; Reductive rank; Absolute rank of a reductive group.  
 The rank of a smooth connected affine algebraic group G over an algebraically closed field is the dimension of a maximal torus, independent of the choice since maximal tori are conjugate. Over a general field one uses the rank after base change to an algebraic closure (absolute rank), distinguished from the k-rank, the dimension of a maximal k-split torus.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GroupSchemesOverABase §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (wider).  
 Needed by 2 papers (not checked):
 
 - [Robert M. Guralnick, Michael Larsen, Pham Huu Tiep, *Character levels and character bounds for finite classical groups*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01221-5): as Rank of an algebraic group (over an algebraically closed field)
@@ -795,6 +797,7 @@ Also: A_PL; Piecewise polynomial differential forms; Sullivan's polynomial forms
 For q ≥ 0 let (A_PL)_q = Λ(t_0,…,t_q, dt_0,…,dt_q)/(Σ t_i − 1, Σ dt_i), the free graded-commutative Q-algebra with |t_i| = 0, |dt_i| = 1 and d(t_i) = dt_i modulo these relations; these form a simplicial CDGA. For a simplicial set K, A_PL(K) is the CDGA of simplicial maps K → A_PL (compatible polynomial forms on the simplices of K), and for a space X, A_PL(X) = A_PL(Sing X); this contravariant functor is connected to rational singular cochains by natural quasi-isomorphisms of dg algebras.
 
 Built on: Commutative differential graded algebra; Singular cochain algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RationalHomotopyModels §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (wider); [RationalHomotopyModels §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower); [RationalHomotopyModels §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels).  
 Needed by 2 papers (not checked):
 
 - [Pedro Boavida de Brito, Joana Cirici, Geoffroy Horel, *Equivariant formality of the little disks operad*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10029): as Sullivan polynomial forms (spaces via singular simplicial sets, rational coefficients)

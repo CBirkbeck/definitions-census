@@ -702,6 +702,7 @@ Also: Strictly positive (1,1)-form; Semipositive (1,1)-form.
 A real (1,1)-form ω=iΣh_(jk)dz_j∧dz̄_k on a complex manifold is semipositive if the Hermitian matrix (h_(jk)) is positive semidefinite at every point, and strictly positive if it is positive definite. On a singular reduced complex space a form is strictly positive if near every point it is represented by a strictly positive form on a local ambient complex manifold.
 
 Built on: Differential form of bidegree.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexHessianEquations §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower); [ComplexHessianEquations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (wider).  
 Needed by 2 papers (not checked):
 
 - [Junyi Xie, Xinyi Yuan, *Partial heights, entire curves, and the geometric Bombieri-Lang conjecture*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n2): as Strictly positive (1,1)-form (singular reduced analytic varieties, positivity via ambient representatives; pairs (D,ω) positive near π^(−1)(closure of D))

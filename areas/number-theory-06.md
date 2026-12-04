@@ -303,6 +303,7 @@ Also: D_et(X,Λ); derived category of étale sheaves; derived étale category; �
 For a scheme, adic space or locally spatial diamond X and a coefficient ring Λ, D_et(X,Λ) is the derived category of sheaves of Λ-modules on the étale site of X. For a small v-sheaf X (Scholze) it is the full subcategory of D(X_v,Λ) of complexes whose pullbacks to strictly totally disconnected perfectoid spaces come from the étale site, equivalently obtained by v-descent. ℓ-adic coefficients use derived ℓ-complete complexes (limits of mod ℓ^n), and rational ones invert ℓ.
 
 Built on: Small v-sheaf; Diamond; Étale site; Derived infinity-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondEtaleCohomology §C2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondEtaleCohomology) (same).  
 Needed by 3 papers (not checked):
 
 - [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Derived étale category (small v-sheaves with ℓ-adic coefficients Λ=Q_ℓ(√q), with i*, Rj_*, j_!, f^!)

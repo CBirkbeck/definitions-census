@@ -400,6 +400,7 @@ Also: β-number; Jones beta number; David–Semmes β_p number; Parabolic β-num
 For a set Σ with measure σ (typically AD-regular), P∈Σ, r>0 and 1≤p<∞, β_p(P,r)=inf_H(σ(Δ_r(P))^{−1}∫_{Δ_r(P)}(dist(Q,H)/r)^pdσ(Q))^{1/p}, the infimum over affine planes H of the relevant dimension, Δ_r(P)=Σ∩B(P,r); Jones's β_∞ uses sup_{Q∈Δ_r(P)}dist(Q,H)/r. In the parabolic setting distances are parabolic and the competitors are the time-independent planes H×R.
 
 Built on: Ahlfors–David regular set; Parabolic distance.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Simon Bortz, Steve Hofmann, José María Martell, Kaj Nyström, *Solvability of the \(\mathrm{L}^{p}\) Dirichlet problem for the heat equation is equivalent to parabolic uniform rectifiability in the case of a parabolic Lipschitz graph*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01300-1): as Parabolic beta number (parabolic β̃_2 on Σ⊂R^n×R, t-independent hyperplanes, average over the surface ball)

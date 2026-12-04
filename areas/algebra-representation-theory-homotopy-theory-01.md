@@ -5,11 +5,11 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 ### Parabolic subgroup of a real semisimple Lie group
 
 Also: Parabolic subgroup; Parabolic subgroup of a reductive algebraic group; Parabolic and Levi subgroup; Parabolic and Levi subgroups; Standard parabolic subgroup; P_Θ; Rational parabolic subgroup.  
-For a connected real semisimple Lie group G with finite center and Iwasawa data K,A,N, put M=Z_K(A) and P₀=MAN. A parabolic subgroup is a conjugate of a subgroup containing P₀, with the full normalizer component convention; standard means it contains the chosen P₀ and proper means it is not G.
+For a connected reductive group over a field k, a k-parabolic is a smooth closed k-subgroup whose geometric base change contains a Borel; equivalently its homogeneous quotient is proper. A Levi factor is a reductive k-subgroup complementary to the unipotent radical, and parabolics are opposite relative to a common Levi when their intersection is that Levi. Over the reals, specify the Lie-group components and take the corresponding intersection with the real points.
 
 Built on: Analytic subgroup; Maximal compact subgroup; Maximal split Cartan subspace; Parabolic subalgebra of a real semisimple Lie algebra; Positive root system.  
 Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [RealSemisimpleLieGroups §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [AutomorphicFormsOnReductiveGroups §2.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower).  
-Needed by 18 papers (not checked):
+Needed by 18 papers (checked and corrected):
 
 - [Aaron Brown, Federico Rodriguez Hertz, Zhiren Wang, *Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.2): as Parabolic subgroup (closed standard and maximal proper parabolics; Q=G also allowed)
 - [Olivier Guichard, Anna Wienhard, *Generalizing Lusztig’s total positivity*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01303-y): as Parabolic subgroup (standard P_Θ and opposite P_Θ^opp as normalizers of u_Θ, u_Θ^opp (Levi roots spanned by Δ∖Θ); P_Δ minimal)
@@ -37,7 +37,7 @@ For w in an extended affine Weyl group and a finite-order compatible automorphis
 
 Built on: Iwahori–Weyl group; Twisted conjugation.  
 Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BunGAndNewtonStrata §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (narrower); [ReductiveGroupsPartII §RG2.4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
-Needed by 17 papers (not checked):
+Needed by 17 papers (checked):
 
 - [Xuhua He, *Cocenters of p-adic groups, I: Newton decomposition*, Forum of Mathematics, Pi (2018)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/01F1E9B6DCF4D2EE542DC17AC8197077): as Newton point (dominant twisted Newton point in a local-group apartment)
 - [Penghui Li, David Nadler, Zhiwei Yun, *Functions on the commuting stack via Langlands duality*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.5): as Newton point (conjugacy classes in the extended affine Weyl group)
@@ -63,6 +63,7 @@ Also: Bruhat stratification; Schubert cells; Schubert variety; Schubert cell; Op
 For a (partial, affine or Kac–Moody) flag variety G/P with Borel or Iwahori subgroup B, the Schubert stratification is its decomposition into B-orbits X_w°=BwP/P indexed by W/W_P (resp. the extended affine Weyl group), each isomorphic to an affine space of dimension ℓ(w) for w minimal in its coset. The Schubert variety X_w is the reduced closure of X_w°, the union of the X_y° with y≤w in the Bruhat order.
 
 Built on: Flag variety; Affine flag variety; Iwahori subgroup; Extended affine Weyl group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FormalConnectionsOpers §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [GeometricSatakeAndFusion §0.38](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower).  
 Needed by 13 papers (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Schubert stratification (Iwahori orbits on the affine flag variety)
@@ -104,10 +105,11 @@ Needed by 12 papers (checked):
 ### Harish-Chandra character
 
 Also: Distribution character; Character distribution; Θ_π; Normalized character Φ_π; Harish–Chandra character.  
-For an admissible representation π of a reductive p-adic group G and f∈C_c^∞(G), the operator π(f)=∫_G f(g)π(g)dg has finite rank, and Θ_π(f)=tr π(f) is an invariant distribution on G, depending on the Haar measure dg. By Harish-Chandra's regularity theorem (characteristic zero) it is represented by a locally integrable function, locally constant on the regular semisimple set and also written Θ_π; the normalized character is |D_G|^{1/2}Θ_π.
+For an admissible smooth representation π of G(F) over a characteristic-zero field C, normalize a rational-valued Haar measure on compact open subsets, for example by giving one compact open subgroup volume 1, and map its values into C. For a compactly supported locally constant C-valued function f, the algebraic Hecke integral π(f) has finite rank and Θ_π(f)=tr(π(f)); the trace can be taken on the finite-dimensional invariants of any sufficiently small compact open subgroup for which f is bi-invariant. When this distribution is represented by a locally integrable function whose restriction to the regular semisimple locus is locally constant, that restriction is its Harish–Chandra character.
 
 Built on: Admissible smooth representation; Trace of a finite-rank operator; Distribution on a totally disconnected space; Regular semisimple element of a reductive group; Weyl discriminant.  
-Needed by 11 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines a related notion; one reader finds it narrower than these papers need, and this is not settled. Places: [EndoscopicTransferAndUnitaryTraceComparison §2.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [SmoothRepresentationsOfLocalGroupsPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII) (narrower); [VStackSheavesAndLisseCategoriesPartII §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower).  
+Needed by 11 papers (checked and corrected):
 
 - [Loren Spice, *Explicit asymptotic expansions in \(p\)-adic harmonic analysis II*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01410-y): as Harish–Chandra character (the representing function on G_rss and the normalized character |D_red|^{1/2}Θ_π, for tame supercuspidals)
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Character distribution (the distribution f↦tr π(f) for admissible representations of p-adic U_7)
@@ -209,6 +211,7 @@ Also: K(p,n)^*; K(n)^*; Small Morava K-theory; Morava K-theory; K(m); K(p,m).
 For a prime p and 1≤n≤∞, algebraic Morava K-theory is the free oriented cohomology theory K(n)^*=BP^*⊗_{BP_*}K(n)_*, where K(n)_*=F_p[v_n,v_n^{-1}] receives BP_* by v_n↦v_n and v_i↦0 for i≠n (including v_0=p). For n=∞ one takes K(∞)_*=F_p via the augmentation, so that K(∞)^*=CH^*/p.
 
 Built on: Free oriented cohomology theory; Brown–Peterson coefficient ring.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same); [ChromaticHomotopyTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChromaticHomotopyTheory) (narrower).  
 Needed by 8 papers (not checked):
 
 - [Peng Du, Alexander Vishik, *On the Balmer spectrum of the Morel–Voevodsky category*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0051): as Morava K-theory (algebro-geometric) (1≤m≤∞, periodic coefficients F_p[v_m^{±1}], K(p,∞)^*=CH^*/p)
@@ -297,7 +300,8 @@ Also: Induced module; Costandard module; H⁰(λ); ∇(λ); Algebraic induced hi
 For a split connected reductive group H with Borel subgroup B and a dominant weight λ, the induced module ∇(λ)=H⁰(λ)=ind_B^H k_λ is the finite-dimensional rational H-module of global sections of the associated line bundle on H/B. It has simple socle L(λ), highest weight λ and Weyl's character (Kempf vanishing), and the ∇(λ) are the costandard objects of the highest-weight category of rational H-modules.
 
 Built on: Algebraic induction; Highest-weight category; Associated bundle; Flag variety.  
-Needed by 7 papers (not checked):
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [PotentialAutomorphyInfrastructure §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialAutomorphyInfrastructure) (narrower); [IntegralHeckeAndGaloisDeterminants §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralHeckeAndGaloisDeterminants) (narrower).  
+Needed by 7 papers (checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Dual Weyl module (connected reductive H; for disconnected H_red the costandard objects N_ω)
 - [Valentin Buciumas, Manish M. Patnaik, *Metaplectic covers of p-adic groups and quantum groups at roots of unity*, Duke Mathematical Journal 174 (2025), no. 16](https://doi.org/10.1215/00127094-2025-0022): as Costandard module (quantum group at a root of unity, contravariant dual of Δ_λ)
@@ -473,6 +477,7 @@ Also: Dwyer–Kan localization; ∞-categorical localization; Localization of an
 For an ∞-category (or ordinary category) C and a class W of morphisms, the localization C[W^{-1}] is an ∞-category with a functor C→C[W^{-1}] sending W to equivalences such that, for every ∞-category D, precomposition gives an equivalence from Fun(C[W^{-1}],D) to the full subcategory of Fun(C,D) of functors inverting W.
 
 Built on: Functor of infinity-categories.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [EnhancedDerivedSheaves §E3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [EnhancedDerivedSheaves §E0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same).  
 Needed by 6 papers (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as ∞-categorical localization (categories with weak equivalences)
@@ -518,7 +523,8 @@ Also: Bernstein center; Z_R(G); Centre of the category of smooth representations
 For a locally profinite group G (e.g. a reductive p-adic group) and a commutative ring R, the Bernstein centre Z_R(G) is the ring of natural endomorphisms of the identity functor of the category Rep_R(G) of smooth R[G]-modules; it is a commutative R-algebra acting on every smooth representation. Over C it is the product over Bernstein components of rings of regular functions on quotients of complex tori of unramified characters.
 
 Built on: Admissible smooth representation; Bernstein component.  
-Needed by 5 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [SmoothRepresentationsOfLocalGroups §SR.0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [SmoothRepresentationsOfLocalGroups §SR.1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Needed by 5 papers (checked):
 
 - [Jean-François Dat, David Helm, Robert Kurinczuk, Gilbert Moss, *Finiteness for Hecke algebras of 𝑝-adic groups*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1034): as Bernstein center (coefficient ring R, e.g. Z[1/p]-algebras)
 - [Laurent Fargues and Peter Scholze, *Geometrization of the local Langlands correspondence*, arXiv:2102.13459](https://arxiv.org/abs/2102.13459): as Bernstein center (derived smooth Lambda-representations, described using centers of compact-induction endomorphism algebras)
@@ -562,6 +568,7 @@ Also: KU; ku; Complex topological K-theory spectrum; Complex topological K-theor
 The complex K-theory spectrum KU is the E∞-ring spectrum representing complex topological K-theory, with KU^0(X)=K(X) for finite CW complexes, Ω^∞KU≃Z×BU and Bott periodicity KU≃Σ²KU, so π_*KU=Z[β^{±1}] with |β|=2. Its connective cover ku=τ_≥0KU has π_*ku=Z[β], and Ω^∞τ_≥2nKU=BU⟨2n⟩ for n≥1.
 
 Built on: E-n ring spectrum; Connective cover; Infinite loop space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [TopologicalKTheory §T2.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (narrower).  
 Needed by 5 papers (not checked):
 
 - [Hood Chatham, Jeremy Hahn, Allen Yuan, *Wilson spaces, snaith constructions, and elliptic orientations*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01239-3): as Complex K-theory spectrum (KU, ku and the covers τ_≥n KU)
@@ -590,7 +597,8 @@ Needed by 5 papers (not checked):
 Also: δ-ring; δ_p-ring; p-derivation; Frobenius lift; p-derivation ring; Delta ring; Ring with a p-derivation.  
 A δ-ring (for a prime p) is a commutative ring A with a map δ: A → A such that δ(0) = δ(1) = 0, δ(x+y) = δ(x) + δ(y) + (x^p + y^p − (x+y)^p)/p and δ(xy) = x^pδ(y) + y^pδ(x) + pδ(x)δ(y). Then φ(x) = x^p + pδ(x) is a ring endomorphism lifting Frobenius modulo p, and on p-torsion-free rings a δ-structure is the same as such a Frobenius lift; morphisms are ring maps commuting with δ.
 
-Needed by 5 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [PrismaticCohomology §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (same).  
+Needed by 5 papers (checked):
 
 - [Shachar Carmeli, Thomas Nikolaus, Allen Yuan, *Maps between spherical group rings*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01446-0): as Delta-ring (δ_p-rings and their category, with mapping sets Map_{δ_p-Ring})
 - [Johannes Anschütz, Arthur-César Le Bras, *Prismatic Dieudonné Theory*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as δ-ring (p-local commutative rings allowing p-torsion)
@@ -676,6 +684,7 @@ Also: Épinglage; Pinned reductive group; Pinning (T, B, (x_i)); x_i, y_i, φ_i 
 For a split connected reductive group G over a field k, a pinning is a triple (T, B, (x_i)_{i∈D}): a split maximal torus T, a Borel subgroup B ⊇ T, and for each simple root α_i an isomorphism x_i : G_a → U_{α_i} onto the root subgroup (equivalently a nonzero vector of g_{α_i}). There are then unique y_i : G_a → U_{−α_i} and homomorphisms φ_i : SL_2 → G sending the upper unitriangular matrix with entry z to x_i(z), the lower one to y_i(z), and diag(b, b^{-1}) to α_i^∨(b). The adjoint group G_ad(k) acts simply transitively on the set of pinnings.
 
 Built on: Root subgroup; Root datum; Borel subgroup; Simple root; Coroot.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroups §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (wider).  
 Needed by 5 papers (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Pinning of an algebraic group (complex simple group, with the homomorphisms φ_i : SL_2(C) → G)
@@ -759,6 +768,7 @@ Needed by 4 papers (checked):
 Also: Algebraic centralizer; Scheme-theoretic centralizer; C_G(g).  
 For a group scheme G over a field k and g∈G(k), the centralizer C_G(g) is the closed subgroup scheme representing R↦{x∈G(R): xgx^{−1}=g}, the scheme-theoretic stabilizer of g under conjugation; similarly for subgroups and for elements of Lie G under the adjoint action. It need not be smooth in positive characteristic, and its dimension is that of the reduced variety C_G(g)_red.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GroupSchemesOverABase §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase); [ReductiveGroupsPartII §RG2.1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII); [GroupSchemesOverABase §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase).  
 Needed by 4 papers (not checked):
 
 - [Robert M. Guralnick, Michael Larsen, Pham Huu Tiep, *Character levels and character bounds for finite classical groups*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01221-5): as Algebraic centralizer (elements of connected reductive groups)
@@ -909,6 +919,7 @@ Also: Good filtration (D-modules); Filtration compatible with the order filtrati
 For a (twisted) sheaf of differential operators D with order filtration F_•D on a smooth variety and a D-module M, a good filtration is an exhaustive increasing filtration F_pM by O-coherent subsheaves with F_pD·F_qM⊆F_{p+q}M such that gr^F M is locally finitely generated over gr^F D; equivalently F_pD·F_qM=F_{p+q}M for all p≥0 and q large. A D-module admits good filtrations locally iff it is coherent.
 
 Built on: D-module; Sheaf of twisted differential operators; Associated graded module.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LanglandsParameterStacks §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (wider).  
 Needed by 4 papers (not checked):
 
 - [Dougal Davis, Lucas Mason-Brown, *The fundamental parallelepiped conjecture for real reductive groups*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2025-0088): as Good filtration (D_λ-modules on the flag variety)
@@ -1055,6 +1066,7 @@ Also: Regular semisimple element; Regular semisimple.
 A semisimple element s of a connected reductive algebraic group G (or of its Lie algebra) is regular if the identity component of its centralizer is a maximal torus, equivalently dim C_G(s)=rank G, equivalently α(s)≠1 (resp. dα(s)≠0) for every root α relative to a maximal torus containing s. In GL_n, SL_n and their Lie algebras this means that the eigenvalues over an algebraic closure are pairwise distinct, i.e. the characteristic polynomial is squarefree.
 
 Built on: Root datum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Michael Larsen, Pham Huu Tiep, *Uniform character bounds for finite classical groups*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.1): as Regular semisimple element (type-A matrix groups: squarefree characteristic polynomial)
@@ -1443,6 +1455,7 @@ Needed by 3 papers (not checked):
 Also: Injective envelope.  
 In an abelian category, an injective hull of an object M is a monomorphism M→E into an injective object that is essential: every nonzero subobject of E meets M nontrivially. Injective hulls exist in every Grothendieck abelian category (Eckmann–Schopf for modules) and are unique up to non-unique isomorphism.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ModpRepresentationsOfGL2OverLocalFields §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModpRepresentationsOfGL2OverLocalFields) (narrower); [DerivedModuleAlgebra §1.M.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Injective envelope (finite truncations of a highest-weight category)

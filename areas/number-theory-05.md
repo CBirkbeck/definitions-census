@@ -285,6 +285,7 @@ Also: Coroot order; Dominant cocharacter; Dominance order on weights; Root order
 Given a based root datum with positive coroots, for rational cocharacters λ,λ′∈X_*(T)_Q one writes λ≤λ′ if λ′−λ is a nonnegative rational linear combination of positive (equivalently simple) coroots; the integral version requires integer coefficients. A cocharacter λ is dominant if ⟨α,λ⟩≥0 for every positive root α and antidominant if all these pairings are ≤0; absolute or relative coroots are used as specified.
 
 Built on: Abstract root datum of a reductive group; Cocharacter.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [BunGAndNewtonStrata §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (narrower); [RootSystemsPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RootSystemsPartII) (narrower); [GeometricSatakeAndFusionPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusionPartII) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Eva Viehmann, *On Newton strata in the BdR+-Grassmannian*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0005): as Dominance order (rational cocharacters, absolute or relative positive coroots; dominant and anti-dominant)

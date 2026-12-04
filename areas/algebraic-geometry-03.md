@@ -19,6 +19,7 @@ Also: Beauville–Bogomolov form; Beauville form; BBF form; q_X.
 For an irreducible holomorphic symplectic manifold X of dimension 2n, the Beauville–Bogomolov–Fujiki form is the unique primitive integral nondegenerate quadratic form q_X on H^2(X,Z) such that ∫_Xα^{2n}=c_Xq_X(α)^n for all α with a constant c_X>0 (the Fujiki constant) and q_X is positive on Kähler classes (fixing the sign). It has signature (3,b_2−3); Beauville's formula defines a real multiple of it from a holomorphic symplectic form σ normalized by ∫(σσ̄)^n=1.
 
 Built on: Irreducible holomorphic symplectic manifold; Singular cohomology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Olivier Debarre, Daniel Huybrechts, Emanuele Macrì, Claire Voisin, *Computing Riemann–Roch polynomials and classifying hyper-Kähler fourfolds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1016): as Beauville–Bogomolov–Fujiki form (primitive integral normalization on irreducible holomorphic symplectic manifolds, fourfolds)
@@ -84,6 +85,7 @@ Also: Bott class; β.
 In complex topological K-theory the Bott element β∈K̃^0(S^2)=π_2KU is the class of the reduced tautological line bundle [H]−1 on CP^1≅S^2 (up to a conventional sign), and multiplication by β gives Bott periodicity. In semi-topological K-theory of C the corresponding class lies in π_2K^st(C); inverting it yields Blanc's topological K-theory.
 
 Built on: Spectrum; Topological K-theory of a dg category; Vector bundle; Topological realization of an algebraic stack.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [TopologicalKTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (narrower); [GeneralizedCohomology §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Tudor Padurariu, Yukinobu Toda, *Quasi-BPS categories for K3 surfaces*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10021): as Bott element (degree-two class of semi-topological K-theory of C)
@@ -261,6 +263,7 @@ Also: Cyclic homology; Homotopy orbit complex; HC_*; HC.
 For a mixed complex (C,b,B) the cyclic complex is the homotopy orbit complex C_{hS^1}=C⊗^L_{k[B]}k, modelled by (C[u^{−1}],b+uB) with u of homological degree −2; its homology is cyclic homology. In characteristic zero, for the Hochschild complex of an algebra or dg category, it is quasi-isomorphic to Connes' complex of cyclic coinvariants.
 
 Built on: Hochschild chain complex.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [RefinedTraceMethods §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [PrismaticCohomologyPartIII §7.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower); [KTheoryFiniteLocalFields §4.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryFiniteLocalFields) (same).  
 Needed by 2 papers (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Cyclic complex (dg categories over C; target of right CY traces)
@@ -317,6 +320,7 @@ Also: Left derived inverse image; Lf^*; Derived inverse image.
 For a morphism f:X→Y of ringed spaces (e.g. schemes), Lf^*:D^-(O_Y)→D^-(O_X), or D(O_Y)→D(O_X) using K-flat resolutions, is the left derived functor of f^*=O_X⊗_{f^{-1}O_Y}f^{-1}(−). It agrees with f^* on flat modules and for flat f, and preserves bounded coherent complexes when f has finite Tor dimension (e.g. any morphism between smooth varieties).
 
 Built on: Bounded derived category of coherent sheaves.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [SchemeAndStackFoundations §2.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Derived pullback (projections of products of smooth varieties over a base, coherent complexes)
@@ -536,6 +540,7 @@ Also: Deligne weight; ι-weight; Weight of a Frobenius eigenvalue; Iota-weight.
 Fix a prime power q and an isomorphism ι:Q̄_ℓ≅C. An element λ∈Q̄_ℓ^× has weight r relative to q if |ι(λ)|=q^{r/2}. A Q̄_ℓ-sheaf on a scheme X_0 over F_q is ι-pure of weight r if at every closed point x the eigenvalues of geometric Frobenius on the stalk have weight r relative to q^{deg x}, and mixed if it has a finite filtration with pure subquotients. On a Frobenius module (e.g. a stalk or Ext group) the weight-r part is the sum of the generalized eigenspaces whose eigenvalues have weight r.
 
 Built on: Constructible sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DeligneWeightsAndPurity §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (wider).  
 Needed by 2 papers (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Frobenius weight (stalks and Ext spaces of complexes on varieties over F_q, with a fixed k≅C)
@@ -955,6 +960,7 @@ Also: Lubin–Tate deformation space; Lubin–Tate tower; M_n.
 Fix a formal O_F-module 𝕏 of height H over the residue field of F̆, the completed maximal unramified extension. The Lubin–Tate space M_n represents the functor on Spf O_{F̆}-schemes S of isomorphism classes of (X,ρ,α): X a formal O_F-module over S, ρ:X_{S̄}→𝕏_{S̄} an O_F-linear quasi-isogeny of height zero over the special fibre, and α a Drinfeld level-π^n structure. It is a regular local formal scheme, M_0≅Spf O_{F̆}[[u_1,…,u_{H−1}]], and M_n→M_0 is finite flat.
 
 Built on: Formal O-module; Isogeny of formal O-modules; Drinfeld level structure; Formal scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §12.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same); [EndoscopicTransferAndUnitaryTraceComparison §12.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same).  
 Needed by 2 papers (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Lubin–Tate deformation space (height H=2h, level π^n)

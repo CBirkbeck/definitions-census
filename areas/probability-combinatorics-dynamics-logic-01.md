@@ -8,7 +8,8 @@ Also: Jacobi variety; Jacobian of a Riemann surface; J(R); Jacobian scheme; Rela
 The Jacobian of a compact Riemann surface R of genus g is the g-dimensional complex torus J(R)=ℂ^g/(ℤ^g+Bℤ^g), B the period matrix for a chosen canonical homology basis; intrinsically it is the dual of the space of holomorphic differentials modulo the lattice of periods of H₁(R;ℤ). Different markings give isomorphic tori; it is a principally polarized abelian variety.
 
 Built on: Period matrix of a Riemann surface.  
-Needed by 19 papers (not checked):
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [JacobianChallenge §D.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (narrower); [JacobianChallengePartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallengePartII) (narrower).  
+Needed by 19 papers (checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Jacobian variety (marked compact Riemann surfaces)
 - [Xinyi Yuan, *Arithmetic bigness and a uniform Bogomolov-type result*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.2): as Relative Jacobian scheme (relative degree-zero Picard scheme)
@@ -35,6 +36,7 @@ Needed by 19 papers (not checked):
 Also: smooth boundary; regular domain; smooth domain; Smooth boundary; Smooth domain.  
 An open subset D of a smooth manifold M has smooth boundary if every boundary point has a chart of M taking D to the open half-space {x_n<0} and ∂D to {x_n=0}. Equivalently its closure is a properly embedded codimension-0 submanifold with boundary (a regular domain).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianGeometry §R5c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [RiemannianManifoldsWithConvexBoundary §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (wider).  
 Needed by 16 papers (not checked):
 
 - [Wooyeon Kim, *Effective equidistribution of expanding translates in the space of affine lattices*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0001): as Smooth boundary (relatively compact identity neighbourhood in a Lie group H≅ℝ^{mn})
@@ -136,10 +138,10 @@ Needed by 8 papers (not checked):
 ### Toric variety
 
 Also: normal toric variety; torus embedding; Torus embedding; Toric embedding.  
-A toric variety over ℂ (or a field) is an irreducible variety X containing an algebraic torus T≅G_mⁿ as a dense Zariski-open subset such that the translation action of T on itself extends to an algebraic action T×X→X. Many authors also require X to be normal, in which case X is classified by a fan. If an ambient torus acts with a kernel, the relevant torus is the effective quotient acting on the dense orbit.
+Over a field, a torus embedding is a normal separated variety with a specified dense open torus and an extension of its translation action. For a split torus with character lattice M, strongly convex rational polyhedral cones in the real cocharacter space give the charts Spec R[sigma-dual intersect M], and a fan glues them to a relative toric scheme; over arbitrary R the total scheme need not be normal. A torsor under that torus gives the corresponding twisted embedding by descent, with the torsor as its dense open part.
 
 Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [WeilConjectures §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower); [ShimuraCompactifications §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications) (narrower).  
-Needed by 7 papers (not checked):
+Needed by 7 papers (checked and corrected):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Toric variety (normal complex toric varieties, possibly with a non-effective ambient torus action)
 - [Ana Caraiani, Peter Scholze, *On the generic part of the cohomology of non-compact unitary Shimura varieties*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.1): as Torus embedding (toric charts and embeddings of torus torsors)
@@ -243,6 +245,7 @@ Needed by 6 papers (not checked):
 Also: projective bundle; P(E); P_X(V); Projective bundle; P^1-bundle.  
 For a vector bundle E of rank r on X (algebraic or topological), its projectivization π:P(E)→X is the bundle whose fibre over x is the projective space of lines in E_x, with tautological line subbundle O(−1)⊆π*E; it is locally trivial with fibre P^{r−1}. Grothendieck's convention P(E)=Proj Sym E parametrises one-dimensional quotients instead, so the two conventions differ by E↔E*.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (wider); [SchemeAndStackFoundations §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 6 papers (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Projective bundle (line (subbundle) convention; mainly P_X(L⊕ℂ_χ) with its two distinguished sections)
@@ -1095,6 +1098,7 @@ Also: Split real semisimple Lie group; Real-split Lie group; Split real form; No
 A real semisimple Lie group G (or its Lie algebra g) is ℝ-split if g has a Cartan subalgebra h such that ad(H) is diagonalizable over ℝ for every H ∈ h, equivalently if its real rank equals the rank of its complexification; examples are SL(n, ℝ) and Sp(2n, ℝ).
 
 Built on: Semisimple Lie group; Real rank of a semisimple Lie group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same).  
 Needed by 3 papers (not checked):
 
 - [Ralf Spatzier, Kurt Vinhage, *Cartan actions of higher rank abelian groups and their classification*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1033): as Real-split Lie group (real semisimple groups with an ℝ-diagonalizable Cartan subalgebra)
@@ -1151,6 +1155,7 @@ Also: X^alg; transcendental part; X^trans; Algebraic part of a definable set.
 For X⊆ℝⁿ, the algebraic part X^alg is the union of all connected positive-dimensional semialgebraic subsets of X, and the transcendental part is X^trans=X∖X^alg. The pieces need be neither closed nor algebraic varieties. X^trans may contain algebraic or rational points.
 
 Built on: Dimension of a definable set.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §6.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Gal Binyamini, Dmitry Novikov, Benny Zak, *Wilkie’s conjecture for Pfaffian structures*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.5): as Algebraic part (algebraic part X^alg); Transcendental part (transcendental part X^trans=X∖X^alg)

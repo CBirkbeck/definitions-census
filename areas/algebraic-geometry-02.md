@@ -21,6 +21,7 @@ Also: Generic character; Whittaker character; Nondegenerate unipotent character;
 For a split reductive group G with Borel B=TU and simple roots Δ, an additive character ψ:U→G_a is nondegenerate if its restriction to every simple root subgroup U_α, α∈Δ, is nonzero. Every such character factors through U/[U,U]≅∏_{α∈Δ}U_α; after a pinning x_α:G_a≅U_α it is Σ_α c_α x_α^{−1} with all c_α≠0, the standard one having c_α=1.
 
 Built on: Based root datum.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Nondegenerate unipotent character (algebraic characters U→G_a of complex groups, standard via a pinning)
@@ -503,6 +504,7 @@ Also: Frame; Berthelot frame; W(k)-frame; V-frame; Frame in rigid cohomology.
 Over a perfect field k of characteristic p with W=W(k) (or a complete DVR V with residue field k), a frame is a triple T⊂T̄⊂P of an open immersion of k-varieties T→T̄ and a closed immersion of T̄ into a formal W-scheme P. It is proper if T̄ is proper over k and smooth if P is smooth over W in a neighbourhood of T; a frame over S carries a morphism T→S. Morphisms of frames are compatible triples of morphisms.
 
 Built on: Formal scheme; Closed immersion of algebraic stacks; Smooth morphism of formal schemes.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Frame (formal W(k)-schemes of finite ideal type, not necessarily adic over W(k); proper frames; morphisms need not be smooth)
@@ -675,6 +677,7 @@ Also: Negative cyclic homology; HC^-; Homotopy fixed points of the Hochschild co
 For a mixed complex (C,b,B), e.g. the Hochschild complex of a dg category with Connes' operator, the negative cyclic complex is (C[[u]],b+uB) with u of homological degree −2; it computes the homotopy fixed points RHom_{k[B]}(k,C) of the circle action, and setting u=0 maps it to the Hochschild complex.
 
 Built on: Hochschild chain complex.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [RefinedTraceMethods §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [PrismaticCohomologyPartIII §7.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Negative cyclic complex (dg categories over C)
@@ -878,6 +881,7 @@ Also: principal nilpotent element; regular nilpotent orbit; irregular nilpotent 
 A nilpotent element e of the Lie algebra g of a reductive group G is regular (principal) if its centralizer in g has the minimal possible dimension, rank G. In characteristic zero the regular nilpotent elements form a single open dense G-orbit in the nilpotent cone, containing the sum of nonzero simple root vectors; the complement is the irregular nilpotent locus.
 
 Built on: Nilpotent cone.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FormalConnectionsOpers §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [KloostermanSheavesAndBesselIsocrystals §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals) (narrower); [NilpotentOrbits §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower); [FormalConnectionsOpers §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Regular nilpotent element (regular orbit and irregular locus N^irreg in the nilpotent cone)
@@ -1001,6 +1005,7 @@ Also: Strict morphism; Strict étale morphism; Strict smooth morphism; Strict lo
 A morphism f:(Y,M_Y)→(X,M_X) of log schemes (or log algebraic stacks) is strict if the induced map f^*M_X→M_Y from the pulled-back log structure is an isomorphism; for integral log structures, equivalently, the maps of characteristic monoids are isomorphisms. Strict étale (smooth) means strict with étale (smooth) underlying morphism.
 
 Built on: Logarithmic structure; Étale morphism; Smooth morphism.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CrystallineCohomology §CR.5:log-algebra.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [HodgeTateAndCanonicalSubgroups §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Strict morphism (log schemes and log algebraic stacks)
