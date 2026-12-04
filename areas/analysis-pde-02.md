@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 For a C¹ boundary of a domain in a Riemannian manifold, the outward unit normal is the unit vector orthogonal to the boundary tangent space and pointing toward the complement of the domain. It is determined by the metric and the domain side; reversing the side reverses the normal.
 
 Built on: Smooth domain.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BoundaryIntegralEquationsAndBoundaryElements §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [DifferentialGeometry §12.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Outward unit normal (smooth plane curves, including the unit circle)
@@ -15,6 +16,7 @@ Needed by 1 paper (not checked):
 
 A parametrix is an approximate solution operator or kernel whose defect in the specified equation is smoothing; for an operator P an inverse parametrix Q satisfies PQ−I and QP−I smoothing in the region under consideration. For an evolution kernel or a traced oscillatory representation, the term also denotes a model distribution agreeing with the target distribution modulo a smooth function.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PseudodifferentialOperators §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Parametrix (localized billiard wave trace modulo C∞)

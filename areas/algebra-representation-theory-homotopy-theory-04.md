@@ -453,6 +453,7 @@ Also: Nonperiodic symmetric L-group; Ranicki original symmetric L-group.
 For n≥0, the short symmetric L-group is the abelian group of length-n symmetric Poincaré chain complexes modulo bordism by length-(n+1) symmetric Poincaré pairs. Addition is orthogonal sum and the inverse reverses the symmetric structure; no 4-periodic identification is imposed.
 
 Built on: Symmetric Poincaré chain complex; Symmetric Poincaré pair.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianKTheoryOfPoincareCategories §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (wider).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as Short symmetric L-group (general)
@@ -462,6 +463,7 @@ Needed by 1 paper (not checked):
 For a root system with chosen positive system, a simple root is a positive root that cannot be expressed as a sum of two positive roots. The simple roots form the base used to describe standard parabolics; in a nonreduced system this convention selects the indivisible simple roots.
 
 Built on: Positive root system.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [LieGroupsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (narrower); [AdelicAlgebraicGroups §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Brown, Federico Rodriguez Hertz, Zhiren Wang, *Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.2): as Simple root (simple restricted roots indexing omitted parabolic directions)
@@ -472,6 +474,7 @@ Also: Simple simply connected algebraic group; almost simple simply connected gr
 A connected almost simple algebraic group is simply connected if every central isogeny onto it from a connected semisimple algebraic group is an isomorphism. A central isogeny here is a surjective finite faithfully flat homomorphism with central kernel, including possible nonreduced kernels.
 
 Built on: Almost simple algebraic group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ReductiveGroups §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups); [ReductiveGroupsPartII §RG2.1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII); [OrthogonalTamagawaAndLatticeMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrthogonalTamagawaAndLatticeMass).  
 Needed by 1 paper (not checked):
 
 - [Lucas Ruhstorfer, *The Alperin–McKay and Brauer’s height zero conjecture for the prime 2*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.2): as Simple simply connected algebraic group (simple simply connected groups with Frobenius)
@@ -481,6 +484,7 @@ Needed by 1 paper (not checked):
 Also: Lipschitz chain.  
 For a metric space X, a singular Lipschitz d-chain with integer coefficients is a finite formal integer combination of Lipschitz maps Δᵈ→X. The boundary of a simplex is the alternating sum of its restrictions to ordered faces, giving the Lipschitz subcomplex of singular chains; a cycle has zero boundary.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Singular Lipschitz chain (integer chains on Riemannian and piecewise Euclidean spaces)
@@ -491,6 +495,7 @@ Also: θ(π).
 When the big theta lift Θ_H(π) has finite length, its small theta lift is its cosocle θ_H(π). Irreducibility or vanishing of this quotient is a statement of theta duality in settings where it holds, not part of the bare cosocle definition.
 
 Built on: Big theta lift; Cosocle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower); [MetaplecticAutomorphicForms §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (same).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Small theta lift (exceptional theta correspondence)
@@ -500,6 +505,7 @@ Needed by 1 paper (not checked):
 Also: Based smash product.  
 The smash product of pointed spaces (X,x₀),(Y,y₀) is the pointed quotient X∧Y=(X×Y)/(X×{y₀}∪{x₀}×Y), with the collapsed subspace as basepoint. It is the tensor product of pointed spaces with unit S⁰; for a homotopy-invariant construction use the derived quotient, which agrees with this model for well-pointed cofibrant spaces.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [AlgebraicTopology §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [DGFloerPartII §1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloerPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Smash product of pointed spaces (sphere smash powers in orthogonal spectra)
@@ -509,6 +515,7 @@ Needed by 1 paper (not checked):
 A localization L of a monoidal category is smashing if there is a natural equivalence L(X)≃X⊗L(1) compatible with its unit X→L(X). In the stable spectral setting this identifies the localization with tensoring by the idempotent object L(1).
 
 Built on: Monoidal infinity-category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [BordismFormalGroups §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups); [GeneralAlgebraicKTheoryPartII §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII); [AnalyticStacks §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks).  
 Needed by 1 paper (not checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Smashing localization (localizations of spectral sheaves with sheafified smash product)
@@ -519,6 +526,7 @@ Also: Special representation; Special Weyl-group character.
 An irreducible representation E of a finite Weyl group is special if its character invariants satisfy a(E)=b(E). This uses the equal-parameter generic-degree a-value and the least symmetric-power occurrence b-value.
 
 Built on: Lusztig a-invariant of a character; b-invariant of a Weyl-group representation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Special representation (general)
@@ -529,6 +537,7 @@ Also: Special class.
 A unipotent conjugacy class is special if it is the class in the ordinary Springer pair associated to a special Weyl-group representation. Use the Springer normalization sending the trivial Weyl representation to the regular unipotent class and the sign representation to the identity class.
 
 Built on: Special representation of a Weyl group; Springer correspondence; Unipotent conjugacy class.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Special unipotent class (special class attached to a Lusztig family)
@@ -539,6 +548,7 @@ Also: Stable sphere.
 The sphere spectrum S is the suspension spectrum Σ∞S⁰ of the pointed zero-sphere, represented by the prespectrum with nth space S^n and the standard suspension maps. It is the unit for smash product of spectra and has its canonical commutative ring-spectrum structure.
 
 Built on: Suspension spectrum; Smash product of spectra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:presentability.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [RefinedTraceMethods §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same).  
 Needed by 1 paper (not checked):
 
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Sphere spectrum (orthogonal sphere spectrum and monoidal unit of Sp)
@@ -549,6 +559,7 @@ Also: Spherical Witt ring.
 For a perfect commutative F_p-algebra k, its spherical Witt ring W_S(k) is the connective p-complete E∞-ring lifting k over the p-complete sphere, characterized by a specified equivalence W_S(k)∧_S HF_p≃Hk in the spherical Witt lifting construction. It has π₀W_S(k)=W(k), a natural truncation map to HW(k), and a functorial Frobenius induced by the Frobenius of k; the lifting property, rather than π₀ alone, specifies the object.
 
 Built on: E-n ring spectrum; Derived p-completion; Eilenberg–Mac Lane spectrum; Smash product of spectra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [StableHomotopyKTheoryPartII §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ruochuan Liu, Guozhen Wang, *Topological cyclic homology of local fields*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-2): as Spherical Witt vector (perfect characteristic-p coefficient ring k and its spherical Witt lift)
@@ -559,6 +570,7 @@ Also: Split G₂.
 The split algebraic group of type G₂ is the automorphism group of the split octonion algebra over the base field. It is a split connected simple group whose root system is G₂ and whose simply connected and adjoint forms coincide.
 
 Built on: Root datum; Almost simple algebraic group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Split group of type G₂ (F-points over a nonarchimedean characteristic-zero field)
@@ -568,6 +580,7 @@ Needed by 1 paper (not checked):
 A split real form of a complex semisimple Lie algebra is a real form admitting a real Cartan subalgebra whose adjoint action diagonalizes over R. Equivalently its real rank equals the rank of its complexification.
 
 Built on: Real form of a complex Lie algebra or group; Real rank.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Steven Bradlow, Brian Collier, Oscar García-Prada, Peter B. Gothen, André Oliveira, *A general Cayley correspondence and higher rank Teichmüller spaces*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.1): as Split real form (split real forms used for principal Fuchsian and Hitchin representations)
@@ -578,6 +591,7 @@ Also: Springer fibre.
 For a unipotent element u of a connected reductive group, the Springer fiber B_u is the closed variety of Borel subgroups containing u, equivalently the fixed flags of u on G/B. For a nilpotent Lie algebra element x the analogous fiber consists of Borels B with x∈Lie(B).
 
 Built on: Flag variety; Nilpotent element of a reductive Lie algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [NilpotentOrbits §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Springer fiber (unipotent Springer fiber and its top cohomology)
@@ -588,6 +602,7 @@ Also: Springer morphism.
 A Springer isomorphism is a G-equivariant isomorphism of varieties from the unipotent variety of a reductive algebraic group to its nilpotent cone. Over a finite field one may require Frobenius equivariance; existence and stronger compatibility with filtrations require appropriate characteristic and group hypotheses.
 
 Built on: Nilpotent element of a reductive Lie algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [NilpotentOrbits §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Springer isomorphism (G- and F-equivariant map with Kawanaka filtration compatibility)
@@ -598,6 +613,7 @@ Also: Equivalence of spectra.
 A stable equivalence is a map of spectra inducing isomorphisms on π_i for every integer i. An equivalence in degrees at least r imposes this condition only for i≥r and is a weaker, explicitly bounded-range condition.
 
 Built on: Stable homotopy group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [GeneralizedCohomology §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Dustin Clausen, Akhil Mathew, Matthew Morrow, *K-theory and topological cyclic homology of henselian pairs*, Journal of the American Mathematical Society (2021)](https://math.uchicago.edu/~amathew/): as Equivalence of spectra (general)
@@ -607,6 +623,7 @@ Needed by 1 paper (not checked):
 For an automorphic representation π of GL_n over a global field, the standard L-function is the Euler product of the standard local factors, with unramified factor det(1−A_v q_v^{−s})⁻¹ for the normalized Satake parameter A_v. A partial finite L-function omits specified ramified places and all archimedean factors, while the completed function includes the latter; inner-form representations use their specified transfer.
 
 Built on: Hecke operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicLFunctionsAndLocalFactors §AL.2.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.2.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.4.1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Paul D. Nelson, *Quantum variance on quaternion algebras, III*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.3): as Standard automorphic L-function (GL₂ transfer from a quaternion algebra; α+β=a_p/√q and αβ=1)
@@ -617,6 +634,7 @@ Also: Standard parabolic subalgebra of a real semisimple Lie algebra.
 Fix a Cartan decomposition, a maximal split Cartan subspace a and positive restricted roots Σ⁺ with base Π in a real semisimple Lie algebra. For I⊆Π, the standard parabolic subalgebra is q_I=Z_k(a)⊕a⊕⊕_{α∈Σ⁺∪(Σ∩span_R I)}g_α, equivalently any subalgebra containing Z_k(a)⊕a⊕⊕_{α∈Σ⁺}g_α.
 
 Built on: Cartan involution; Maximal split Cartan subspace; Positive root system; Restricted root system; Simple root.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [RealSemisimpleLieGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Aaron Brown, David Fisher, Sebastian Hurtado, *Zimmer's conjecture: Subexponential growth, measure rigidity, and strong property (T)*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.1): as Standard parabolic subalgebra of a real semisimple Lie algebra (real standard parabolics in the minimal resonant codimension)
@@ -625,6 +643,7 @@ Needed by 1 paper (not checked):
 
 For a measurable left G-action on X and a probability measure μ on G, a probability measure ν on X is μ-stationary if ν=μ*ν=∫_G g_*ν dμ(g). Equivalently ∫f dν=∫∫f(gx)dν(x)dμ(g) for bounded measurable f.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SubadditiveAndMultiplicativeErgodicTheorems §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems).  
 Needed by 1 paper (not checked):
 
 - [Mikolaj Fraczyk, Tsachik Gelander, *Infinite volume and infinite injectivity radius*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.6): as Stationary measure (conjugation action on Sub(G))
@@ -633,6 +652,7 @@ Needed by 1 paper (not checked):
 
 A Steinberg endomorphism of a connected reductive algebraic group over an algebraic closure of a finite field is an algebraic group endomorphism F with a positive iterate equal to a Frobenius morphism for a finite-field structure. It defines a finite fixed-point group G^F and includes the endomorphisms giving Suzuki and Ree groups.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroups §Layer 9E](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Meinolf Geck, *Green functions and Glauberman degree-divisibility*, Annals of Mathematics 192 (2020), no. 1](https://doi.org/10.4007/annals.2020.192.1.4): as Steinberg endomorphism (general)
@@ -641,6 +661,7 @@ Needed by 1 paper (not checked):
 
 A strongly continuous unitary representation of a topological group G is a homomorphism π:G→U(H) on a complex Hilbert space such that g↦π(g)v is continuous for every v∈H. Here U(H) consists of surjective linear isometries, and an invariant vector satisfies π(g)v=v for all g.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroupsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII) (same); [ProbabilisticAndMetricNumberTheory §4.9a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (same); [CompactGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/CompactGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mikolaj Fraczyk, Tsachik Gelander, *Infinite volume and infinite injectivity radius*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.6): as Strongly continuous unitary representation (general)
@@ -650,6 +671,7 @@ Needed by 1 paper (not checked):
 The supercuspidal support of an irreducible smooth complex representation π of a reductive p-adic group is the G-conjugacy class of pairs (M,σ) with σ supercuspidal for which π is a subquotient of parabolic induction of σ. Existence and uniqueness of this class are the support theorem; passing to unramified twists gives the associated inertial class.
 
 Built on: Supercuspidal representation; Normalized parabolic induction.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Supercuspidal support (general)
@@ -660,6 +682,7 @@ Also: Spectrum shift.
 The suspension of a spectrum X is ΣX=S¹∧X, equivalently the cofiber of X→0 in spectra. Suspension is an equivalence with inverse the loop functor Ω, and integer powers satisfy π_k(Σ^nX)=π_{k−n}(X).
 
 Built on: Spectrum; Smash product of spectra; Homotopy cofiber.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableHomotopyKTheory §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same); [EnhancedDerivedSheaves §E0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [GeneralizedCohomology §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Markus Land, Akhil Mathew, Lennart Meier, Georg Tamme, *Purity in chromatically localized algebraic K-theory*, Journal of the American Mathematical Society (2024)](https://math.uchicago.edu/~amathew/): as Suspension of a spectrum (integer shifts in stable homotopy groups and periodic telescopes)
@@ -669,6 +692,7 @@ Needed by 1 paper (not checked):
 For a ring with coefficient duality, an n-dimensional symmetric Poincaré chain complex is a bounded finite projective chain complex C with a cycle representing a class in H_n(Hom_R(DC,C)^hC₂) whose leading term gives a chain homotopy equivalence DC[n]→C. In the short version, n≥0 and C is supported in homological degrees 0,…,n; the C₂-action is the graded transpose with the coefficient involution.
 
 Built on: Symmetric Poincaré structure; Homotopy fixed point.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianKTheoryOfPoincareCategories §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (same); [SymplecticReidemeisterTorsionModSquares §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticReidemeisterTorsionModSquares) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as Symmetric Poincaré chain complex (short length-n complexes)
@@ -678,6 +702,7 @@ Needed by 1 paper (not checked):
 An (n+1)-dimensional symmetric Poincaré pair is a chain map f:C→D with a relative symmetric cycle (δφ,φ) whose boundary φ makes C an n-dimensional symmetric Poincaré complex and whose relative duality map D^{n+1−*}→Cone(f) is a chain homotopy equivalence. In the short convention C and D are finite projective and supported in degrees 0,…,n and 0,…,n+1 respectively; the relative cycle includes the nullhomotopy making the boundary structure extend over D.
 
 Built on: Symmetric Poincaré chain complex; Homotopy cofiber.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianKTheoryOfPoincareCategories §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (same).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as Symmetric Poincaré pair (short finite-projective symmetric pairs)

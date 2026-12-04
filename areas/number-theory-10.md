@@ -244,6 +244,7 @@ Needed by 1 paper (not checked):
 
 For a Lie algebra lattice g_0 over a complete discrete valuation ring O, its adically completed enveloping algebra is Uhat(g_0)=lim_n U_O(g_0)/ϖ^n U_O(g_0). The corresponding completed enveloping algebra over K=Frac(O) in this convention is K⊗_O Uhat(g_0); the integral lattice is part of the construction and differs from completing U_K(g_0⊗K) in the unit ideal (ϖ).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyAnalyticDistributionsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticDistributionsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Weibo Fu, *Sharp bounds for multiplicities of Bianchi modular forms*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p03): as Completed universal enveloping algebra (p-adic completion of U(⊕sl₂(O)) followed by rationalization)
@@ -253,6 +254,7 @@ Needed by 1 paper (not checked):
 A p-divisible group is completely slope divisible if there exist integers s>0 and s≥r_1>...>r_m≥0 and a filtration 0=G_0⊂...⊂G_m=G by p-divisible subgroups such that p^(−r_i)F^s:G_i→G_i^(p^s) is an isogeny and its map on G_i/G_{i−1} is an isomorphism. The quotients are thus isoclinic with the indicated Frobenius slopes; extra endomorphisms or polarizations must respect the prescribed filtration.
 
 Built on: p-divisible group; Newton slope.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IgusaVarietiesAndTorsionConcentration §0.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentration) (same); [EndoscopicTransferAndUnitaryTraceComparison §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same).  
 Needed by 1 paper (not checked):
 
 - [Ana Caraiani, Peter Scholze, *On the generic part of the cohomology of compact unitary Shimura varieties*, Annals of Mathematics 186 (2017), no. 3](https://annals.math.princeton.edu/2017/186-3/p01): as Completely slope divisible p-divisible group (reference PEL groups over F_pbar with slope decomposition)
@@ -262,6 +264,7 @@ Needed by 1 paper (not checked):
 A complex analytic space is a locally ringed space locally isomorphic to a closed subspace of an open subset of C^n defined by a coherent ideal of holomorphic functions, with the quotient structure sheaf. Nilpotents and singularities are allowed; its reduced underlying analytic set and its smooth manifold locus are distinct associated objects.
 
 Built on: Coherent sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C-1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Ziyang Gao, Philipp Habegger, *Heights in families of abelian varieties and the Geometric Bogomolov Conjecture*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p03): as Complex analytic space (complex analytic spaces arising in analytification, including singular spaces)
@@ -271,6 +274,7 @@ Needed by 1 paper (not checked):
 For a group scheme G with represented relative identity component G^0, its component group is the fppf quotient pi_0(G)=G/G^0. For smooth groups of finite type over a field it is étale, and in relative situations it is an étale group algebraic space or group scheme under the appropriate representability hypotheses; finiteness and constancy are extra conditions.
 
 Built on: Identity component of a group scheme; Group scheme quotient.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [NeronModelsAndSemistableAbelianVarieties §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties) (narrower); [GroupSchemesOverABase §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Vytautas Paškūnas and Julian Quast, *On local Galois deformation rings: generalised reductive groups*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Component group scheme (finite étale, and constant in the stated deformation theorems)
@@ -280,6 +284,7 @@ Needed by 1 paper (not checked):
 A condensed infinity-category is a sheaf of infinity-categories on profinite sets for the topology of finite jointly surjective families. Descent is taken in infinity-categories, retaining coherent identifications; a linear version additionally has mapping objects and composition compatible with condensed coefficient modules.
 
 Built on: Relatively discrete condensed algebra.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeckeStacksAndLocalShtukas §HS1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (narrower); [AnalyticStacks §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laurent Fargues and Peter Scholze, *Geometrization of the local Langlands correspondence*, arXiv:2102.13459](https://arxiv.org/abs/2102.13459): as Condensed infinity-category (condensed Lambda-linear categories with continuous Weil actions)
@@ -290,6 +295,7 @@ Also: Automorphic conductor.
 For an irreducible generic admissible representation π of GL_n(K) over a nonarchimedean local field, its conductor exponent is the least a≥0 with π^(K₁(p^a))≠0, where K₁ has last row congruent to (0,…,0,1) modulo p^a. The conductor of a generic automorphic representation is the product of prime ideals raised to these local exponents; equivalently the exponent is that of its local Langlands parameter under the compatible normalization.
 
 Built on: Admissible representation; Generic representation; Local Langlands correspondence; Artin conductor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicLFunctionsAndLocalFactors §AL.3.3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.2.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [GL2AutomorphicRepresentationsAndTransfer §R16.3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2AutomorphicRepresentationsAndTransfer) (narrower); [GL2AutomorphicRepresentationsAndTransfer §R16.6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2AutomorphicRepresentationsAndTransfer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [James Newton, Jack A. Thorne, *Symmetric power functoriality for holomorphic modular forms*, Publications Mathématiques de l'IHÉS (2021)](https://pmihes.centre-mersenne.org/volume/PMIHES_2021__134_/): as Conductor of an automorphic representation (GL₂ over Q and K₁-newvector conductor exponents)
@@ -299,6 +305,7 @@ Needed by 1 paper (not checked):
 Also: Transfer-operator conformal measure.  
 For a finite or countable family of differentiable inverse branches gamma on a domain X and a real exponent s, form the transfer operator L_s f(x)=sum_gamma |det Dgamma(x)|^s f(gamma x), where the sums and integrals are defined. A conformal probability measure in this transfer-operator convention is a Borel probability measure nu satisfying integral L_s f dnu=integral f dnu for every continuous test function, equivalently L_s^*nu=nu. The branches need not preserve angles, and this normalized eigenmeasure condition makes no uniqueness assertion.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ProbabilisticAndMetricNumberTheoryPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheoryPartII) (narrower); [ProbabilisticAndMetricNumberTheoryPartII §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alex Gamburd, Michael Magee, Ryan Ronan, *An asymptotic formula for integer points on Markoff-Hurwitz varieties*, Annals of Mathematics 190 (2019), no. 3](https://annals.math.princeton.edu/2019/190-3/p02): as Conformal measure (projective domain of dimension n-2; exponent s=beta/(n-1), countable accelerated branches and eigenvalue one)
@@ -308,6 +315,7 @@ Needed by 1 paper (not checked):
 Let M be a finite torsion-free lattice over a domain R, and suppose its generic fiber splits into a selected eigenspace V_1 and its complementary space V_2. The congruence module is C=M/((M intersect V_1)+(M intersect V_2)), and its congruence ideal is Ann_R(C). In a setting with perfect duality the complementary space may be the orthogonal complement of the dual eigenlattice; equality with alternative Hecke-algebra definitions requires the appropriate duality and freeness hypotheses.
 
 Built on: Spherical Hecke algebra.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LengthBoundsInPadicFamilies §1.7a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/LengthBoundsInPadicFamilies) (narrower); [PadicFamilies §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamilies) (narrower); [PadicFamilies §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamilies) (narrower); [NormsOfThetaLiftsAndExchangeIdentities §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/NormsOfThetaLiftsAndExchangeIdentities) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ellen Eischen, Michael Harris, Jianshu Li, Christopher Skinner, *p-adic L-functions for unitary groups*, Forum of Mathematics, Pi (2020)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/85BC64C1D182D4DE7F91091602ED00B0): as Congruence ideal (ordinary cohomology lattice with normalized Serre orthogonality and chi-twisted rational structure)
@@ -318,6 +326,7 @@ Also: Congruence of newforms.
 After embedding coefficient fields in a common valued field, two modular eigenforms are congruent modulo an ideal if their specified Hecke eigenvalues have equal reductions modulo that ideal. One must state which operators are compared: an away-from-a-finite-set congruence uses only T_ℓ at good primes, while a full q-expansion congruence compares all coefficients.
 
 Built on: Galois representation attached to a cuspidal eigenform.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicCongruences §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences) (narrower); [EllipticCurveModularityPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurveModularityPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kentaro Nakamura, *Zeta morphisms for rank two universal deformations*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Congruence of newforms (newforms congruent at almost all primes modulo a common coefficient uniformizer)
@@ -326,6 +335,7 @@ Needed by 1 paper (not checked):
 
 A conic bundle is a flat projective morphism X→B whose geometric fibers are plane conics and whose generic fiber is smooth, allowing specified singular conic fibers. Locally it is given by a ternary quadratic form in a projective-plane bundle; a rational point on a fiber is a nonzero homogeneous vector satisfying that form modulo scalar multiplication.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII); [HeightsRationalPointsAndObstructions §3.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions).  
 Needed by 1 paper (not checked):
 
 - [Alexei N. Skorobogatov, Efthymios Sofos, *Schinzel Hypothesis on average and rational points*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-2): as Conic bundle (diagonal ternary quadratic equation over A¹_Q)
@@ -335,6 +345,7 @@ Needed by 1 paper (not checked):
 The conjugate filtration on the derived Hodge–Tate complex of an algebra S over the reduction of a prism (A,I) is the increasing filtration obtained by deriving the canonical truncation filtration from smooth algebras. Its ith graded piece is the p-completion of L∧^i L_{S/(A/I)}[−i]⊗(I/I²)^{⊗(−i)}.
 
 Built on: Conormal twist; Cotangent complex; Derived exterior power; Derived tensor product; Filtered complex.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomology §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (same); [PerfectoidSpaces §P4.15.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Conjugate filtration (derived Hodge–Tate/prismatic cohomology)
@@ -344,6 +355,7 @@ Needed by 1 paper (not checked):
 The underlying topological space of an algebraic stack has points given by geometric objects modulo common field-extension equivalence, with its topology induced by a smooth atlas. A connected component is a maximal connected subset of this space; it corresponds to an open-and-closed substack when the component is open, as in the locally Noetherian situations at issue.
 
 Built on: Algebraic stack.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NonabelianLevelStructures §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures); [NonabelianLevelStructures §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures).  
 Needed by 1 paper (not checked):
 
 - [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Connected component of an algebraic stack (general)
@@ -353,6 +365,7 @@ Needed by 1 paper (not checked):
 Also: Hodge–Tate Breuil–Kisin twist.  
 For an effective Cartier ideal I⊂A, the conormal line is I/I² over A/I, and the ith conormal twist of M is M{i}=M⊗_{A/I}(I/I²)^{⊗i}. For negative i use powers of the dual line; this is a reduced twist rather than the integral Breuil–Kisin line.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomology §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Conormal twist (reduced Hodge–Tate twists of a prism)
@@ -362,6 +375,7 @@ Needed by 1 paper (not checked):
 A family of Frobenius isocrystals has constant Newton polygon if its multiset of Newton slopes, with multiplicities and a fixed Frobenius normalization, is identical at every geometric point of the base. For a p-divisible group or abelian scheme this condition is imposed on the associated rational Dieudonné or crystalline realization.
 
 Built on: F-crystal; Newton slope.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PadicDifferentialEquationsAndRigidCohomologyPartII §MS.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomologyPartII); [IgusaVarietiesAndTorsionConcentration §0.29](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentration); [IgusaVarietiesAndTorsionConcentration §0.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentration).  
 Needed by 1 paper (not checked):
 
 - [Marco D’Addezio, *Parabolicity conjecture of F-isocrystals*, Annals of Mathematics 198 (2023), no. 2](https://annals.math.princeton.edu/2023/198-2/p03): as Constant Newton polygon (F^n-isocrystals and first crystalline cohomology of abelian schemes)
@@ -371,6 +385,7 @@ Needed by 1 paper (not checked):
 A sheaf of modules on the étale site of a noetherian scheme or algebraic space is constructible if the space has a finite partition into locally closed strata on each of which the sheaf is locally constant with finitely generated stalks. For sheaves of sets the analogous condition uses finite stalks, and for adic coefficients constructibility is imposed through compatible finite-level systems.
 
 Built on: Locally constant sheaf; Étale site.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleCohomologyFoundations §F.0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [AdicCoefficientsAndComparisons §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisons) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pierre Deligne, *La conjecture de Weil. II*, Publications mathématiques de l'IHÉS 52 (1980), 137–252](https://www.numdam.org/article/PMIHES_1980__52__137_0.pdf): as Constructible sheaf (torsion modules over a noetherian coefficient ring)
@@ -381,6 +396,7 @@ Also: Primitive continued fraction cycle.
 For an eventually periodic continued-fraction expansion under a specified algorithm, its primitive period is the shortest nonempty repeating block in the periodic tail. When no starting point in the periodic orbit is distinguished, the period is taken modulo cyclic rotation; its length is the number of digits in that shortest block.
 
 Built on: Minus continued fraction.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModularSurfaces §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularSurfaces) (narrower); [AnalyticNumberTheoryPartI §2.1c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (narrower); [FuchsianOrbifoldsPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [W. Duke, Ö. Imamoḡlu, Á. Tóth, *Geometric invariants for real quadratic fields*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p08): as Primitive continued fraction cycle (primitive minus-fraction cycle of a real quadratic narrow ideal class, with length and digit sum)
@@ -390,6 +406,7 @@ Needed by 1 paper (not checked):
 For a condensed group H acting on a condensed infinity-category C, a continuous H-equivariant object is an object of its category of homotopy fixed points for that action, with the descent coherences imposed in the condensed setting. If the action on C is trivial, this is a functor from the condensed classifying groupoid BH to C.
 
 Built on: Condensed infinity-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeckeStacksAndLocalShtukas §HS1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laurent Fargues and Peter Scholze, *Geometrization of the local Langlands correspondence*, arXiv:2102.13459](https://arxiv.org/abs/2102.13459): as Continuous equivariant object (trivial category action and coherent continuous action of W_E^I on objects)
@@ -399,6 +416,7 @@ Needed by 1 paper (not checked):
 Let G be the points of a reductive group over a nonarchimedean local field, P a standard parabolic, and E a complete nonarchimedean coefficient field. Its continuous generalized Steinberg representation is C(G/P,E) modulo the sum of the pullbacks of C(G/Q,E) for standard Q strictly containing P, with left translation and the quotient of the supremum-norm topology; use the closed sum if a separated Banach quotient is required. The integral image of O_E-valued functions specifies the usual invariant lattice.
 
 Built on: Parabolic subgroup.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ProetaleCohomologyOfPAdicCurvesAndTowers §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProetaleCohomologyOfPAdicCurvesAndTowers) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Cohomology of p-adic Stein spaces*, Inventiones Mathematicae (2020)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Continuous generalized Steinberg representation (G=GL_(d+1)(K), E=Q_p; prescribed index r and unit ball)
@@ -408,6 +426,7 @@ Needed by 1 paper (not checked):
 For a profinite group G acting on a pseudocompact O-module M, continuous group homology is the left derived functor of continuous coinvariants in the specified topological module category, computed by the completed bar construction or completed Tor over O[[G]]. In the rational Iwasawa convention for suitable modules it is Tor_i^(K[[G]])(K,M), with K the trivial right augmentation module; the coefficient and topology convention must be fixed.
 
 Built on: Iwasawa algebra; Derived tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NoncommutativeAndEquivariantIwasawa §F.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (same); [NoncommutativeAndEquivariantIwasawa §0.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Weibo Fu, *Sharp bounds for multiplicities of Bianchi modular forms*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p03): as Continuous group homology (derived coinvariants for rational Iwasawa modules, with diagonal tensor actions)
@@ -417,6 +436,7 @@ Needed by 1 paper (not checked):
 An integrable connection on a vector bundle on a smooth nonarchimedean analytic space is convergent in the radius-one convention if its Taylor isomorphism converges on every closed polydisc of radius eta<1 about the diagonal in suitable smooth coordinates. If nabla=sum theta_i tensor dx_i, this means norm(theta^alpha(e)/alpha!) eta^|alpha| tends to zero as |alpha| tends to infinity for every local section e and every 0<eta<1, with the corresponding formal-model coordinates and equivalent Banach norms.
 
 Built on: Integrable connection; Rigid analytic space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.3.33](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same); [PadicDifferentialEquationsAndRigidCohomology §RD.3.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Haoyang Guo, Emanuel Reinecke, *A prismatic approach to crystalline local systems*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/236-1): as Convergent connection (flat rigid analytic realizations of crystalline coefficients, used for descent)
@@ -426,6 +446,7 @@ Needed by 1 paper (not checked):
 Fix a residue-characteristic-p base and a compatible q-power Frobenius lift on its characteristic-zero coefficient field. A convergent F-isocrystal is a locally free isocrystal on the convergent site equipped with an isomorphism F_q^*E→E; on smooth lift charts this is a finite projective module over the completed lift with an integrable connection, convergent Taylor descent and a horizontal Frobenius isomorphism. Morphisms respect descent, connection and Frobenius.
 
 Built on: Isocrystal; Convergent connection; Frobenius lift; Differential Frobenius module.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.3.34](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Nobuo Tsuzuki, *Minimal slope conjecture of F-isocrystals*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-1): as Convergent F-isocrystal (smooth varieties via completed smooth lifts and convergent Taylor descent)
@@ -436,6 +457,7 @@ Also: Forgetful functor from overconvergent to convergent F-isocrystals.
 The convergent realization functor forgets overconvergence by restricting an overconvergent F-isocrystal to the convergent site. On a smooth affine lift it sends a module M† over A†_K to Â_K⊗_(A†_K)M† with its induced connection, Frobenius and Taylor descent, and it extends morphisms by the same scalar extension.
 
 Built on: Overconvergent F-isocrystal; Convergent F-isocrystal.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.3.37](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Nobuo Tsuzuki, *Minimal slope conjecture of F-isocrystals*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-1): as Convergent realization (completion of a weakly completed smooth-lift module)
@@ -445,6 +467,7 @@ Needed by 1 paper (not checked):
 A complete hyperbolic manifold H^n/Γ is convex cocompact if Γ acts cocompactly on the convex hull of its limit set. Equivalently its convex core is compact, with the usual separate conventions for elementary groups.
 
 Built on: Limit set and convex core.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Convex cocompact hyperbolic manifold (real hyperbolic manifolds)
@@ -454,6 +477,7 @@ Needed by 1 paper (not checked):
 Also: Corestriction; Cohomological transfer.  
 For a finite-index open subgroup H of a profinite group G and a continuous coefficient module M in the chosen cohomology category, corestriction is the transfer map cor_H^G:H^i(H,M)→H^i(G,M) obtained by summing over coset representatives in the cochain transfer construction. Its normalization satisfies cor_H^G∘res_H^G=[G:H] on H^i(G,M), and compact coefficients use the compatible continuous or inverse-limit construction.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ProfiniteCohomology §10.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomology) (narrower); [ProfiniteCohomology §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomology) (narrower); [ArithmeticGaloisDuality §R02.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisDuality) (wider).  
 Needed by 1 paper (not checked):
 
 - [Kentaro Nakamura, *Zeta morphisms for rank two universal deformations*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Corestriction (finite Galois extensions and cyclotomic inverse limits)
@@ -464,6 +488,7 @@ Also: Cousin map.
 Given a decreasing closed-support filtration of a space and a sheaf complex, the localization triangles for consecutive supports form an exact couple and a spectral sequence. Its first differential between the local cohomology groups of successive strata is the Cousin differential, with signs fixed by the connecting morphisms of that exact couple; suitable degree or purity hypotheses assemble these maps into a Cousin complex.
 
 Built on: Local cohomology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [PadicFamiliesPartII §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamiliesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [George Boxer, Frank Calegari, Toby Gee and Vincent Pilloni, *Modularity theorems for abelian surfaces*, arXiv:2502.20645](https://arxiv.org/abs/2502.20645): as Cousin map (Ordinary localized degree-two to degree-three map for adjacent Bruhat strata, with a torus-character twist)

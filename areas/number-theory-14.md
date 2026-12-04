@@ -38,6 +38,7 @@ Needed by 1 paper (not checked):
 For an Anderson A-module E over R, its Lie module is Lie(E)=R^d with A acting through the constant coefficient ∂E_a of E_a. After scalar extension to an R-algebra S this gives Lie_E(S); over the completion at infinity in generic characteristic, the differential action extends to the completed fraction field.
 
 Built on: Anderson module.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DrinfeldModulesAndTModulesPartII §Anderson t-modules and logarithmic subspaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DrinfeldModulesAndTModulesPartII).  
 Needed by 1 paper (not checked):
 
 - [Bruno Anglès, Tuan Ngo Dac, Floric Tavares Ribeiro, *A class formula for admissible Anderson modules*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/229-2): as Lie module (general)
@@ -47,6 +48,7 @@ Needed by 1 paper (not checked):
 For a small v-stack in the Fargues–Scholze sheaf formalism and ell invertible on the base, its lisse derived category is the category of coefficient complexes obtained by the lisse descent construction using smooth charts and the associated étale coefficient categories. Integral ell-adic coefficients are imposed by derived completion and rational coefficients by inverting ell, with any extension to Qbar_ell specified. On a classifying stack of a locally profinite group this gives the derived category of smooth representations in the coefficient convention.
 
 Built on: v-stack; Adic coefficient complex; Smooth representation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VStackSheavesAndLisseCategories §VS3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (narrower); [VStackSheavesAndLisseCategories §VS3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Hansen, *Excursion operators and the stable Bernstein center*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Lisse derived category (Fargues–Scholze D_lis(Bun_G,Qbar_ell))
@@ -56,6 +58,7 @@ Needed by 1 paper (not checked):
 For local Bessel data, the matrix-coefficient period is obtained from the functional f↦integral_B f(b)psi_B(b)db on compactly supported smooth functions. In the tempered setting define its regularized value on matrix coefficients through the canonical continuous extension to the weak Harish-Chandra Schwartz space, whenever the local Bessel extension theorem applies, using the specified Haar measures.
 
 Built on: Bessel subgroup; Bessel character; Weak Harish-Chandra Schwartz space; Matrix coefficient.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GanGrossPrasadUnitaryGroups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower); [GanGrossPrasadUnitaryGroups §3.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (wider); [GanGrossPrasadUnitaryGroups §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Raphaël Beuzart-Plessis and Pierre-Henri Chaudouard, *The global Gan-Gross-Prasad conjecture for unitary groups. II. From Eisenstein series to Bessel periods*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as Local Bessel period (continuous regularization on tempered matrix coefficients)
@@ -66,6 +69,7 @@ Also: Hasse invariant of a central simple algebra.
 For a nonarchimedean local field K, the local Brauer invariant is the isomorphism inv_K:Br(K)→Q/Z, normalized so that the cyclic algebra for the unramified degree-n extension, arithmetic Frobenius σ and parameter π^a has invariant a/n modulo Z. This algebra has a generator u with ux=σ(x)u and u^n=π^a; the invariant is attached to its central-simple-algebra Brauer class.
 
 Built on: Local field.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassFieldTheory §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (same); [ClassFieldTheory §C.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze and Jared Weinstein, *Berkeley lectures on p-adic geometry*, Annals of Mathematics Studies 207, Princeton University Press (2020)](https://people.mpim-bonn.mpg.de/scholze/Berkeley.pdf): as Hasse invariant (division algebra with invariant 1/n and arithmetic Frobenius)
@@ -76,6 +80,7 @@ Also: EL Rapoport–Zink datum; EL datum.
 A local EL datum consists of a semisimple finite-dimensional algebra B over Q_p, a faithful finite B-module V, a minuscule cocharacter class for G=GL_B(V) with weights 0 and 1, and an acceptable isocrystal class in B(G,{μ}) in the bσ convention. An integral datum additionally fixes an order O_B and a periodic O_B-lattice chain whose automorphism model is specified, usually required to be parahoric; the reflex field is that of {μ}.
 
 Built on: Local Shimura datum; Periodic lattice chain; Parahoric group scheme.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PELModuliPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower); [HeckeStacksAndLocalShtukas §HS3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze and Jared Weinstein, *Berkeley lectures on p-adic geometry*, Annals of Mathematics Studies 207, Princeton University Press (2020)](https://people.mpim-bonn.mpg.de/scholze/Berkeley.pdf): as EL datum (semisimple Q_p-algebra, maximal order and periodic lattice chain; inverse μ convention)
@@ -85,6 +90,7 @@ Needed by 1 paper (not checked):
 For a Hecke character χ unramified at a prime q, its local Euler factor is (1−χ(q)N(q)⁻ˢ)⁻¹. At conductor primes the ideal-character convention sets it to 1, and an imprimitive L-function also deletes specified additional factors.
 
 Built on: Hecke L-function.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticNumberTheoryPartI §2.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (same); [IntegralIwasawaTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Guido Kings, Johannes Sprang, *Eisenstein–Kronecker classes, integrality of critical values of Hecke L-functions and p-adic interpolation*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.1): as Euler factor (ramified-prime omission and interpolation corrections)
@@ -93,6 +99,7 @@ Needed by 1 paper (not checked):
 
 A local field is a nondiscrete locally compact topological field, including R, C, finite extensions of Q_p and finite extensions of F_q((t)). For an affine algebraic variety over it, the topology on rational points is induced by affine coordinates and is independent of the chosen embedding.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ProfiniteCohomologyPartII §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomologyPartII) (same); [ReductiveGroupsPartII §RG2.0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Local field and topology on rational points (all nondiscrete locally compact fields and rational-point topology)
@@ -102,6 +109,7 @@ Needed by 1 paper (not checked):
 For a finite Galois extension E/F of nonarchimedean local fields, its fundamental class is the element of H^2(Gal(E/F),E^×) whose Brauer invariant is 1/[E:F] in Q/Z. The same convention for C/R selects its nonzero order-two class; normalize the invariant so that the unramified cyclic algebra for arithmetic Frobenius and a uniformizer has positive invariant 1/[E:F].
 
 Built on: Local field.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassFieldTheory §C.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (wider); [ClassFieldTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (same); [ClassFieldTheory §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tasho Kaletha, *Rigid inner forms of real and p-adic groups*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p06): as Local fundamental class (general)
@@ -112,6 +120,7 @@ Also: Local fundamental gerb.
 For a nonarchimedean local field F, the local fundamental gerbe is the compatible proalgebraic Galois extension assembled from relative local class-field fundamental classes over finite Galois extensions L/F, with kernel given by the slope protorus after passage to the limit. In the convention with local uniformizers corresponding to geometric Frobenius, the unramified degree-n cyclic presentation has a Frobenius lift d with d^n=pi^(-1); over R the corresponding extension of Gal(C/R) by C^times has a conjugation lift w with w^2=-1.
 
 Built on: Galois gerbe; Protorus; Artin reciprocity map; Maximal unramified extension.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin, *Mod p points on Shimura varieties of abelian type*, Journal of the American Mathematical Society (2017)](https://people.math.harvard.edu/~kisin/preprints.html): as Local fundamental gerb (p-adic inverse-limit gerbe, real gerbe, and trivial auxiliary localizations)
@@ -121,6 +130,7 @@ Needed by 1 paper (not checked):
 For subvarieties or analytic subspaces meeting properly at an isolated point in a smooth ambient space, the local intersection multiplicity is the coefficient of that point in their intersection cycle. In the algebraic regular-local formulation it is the alternating sum of lengths of Tor groups, and for a complete intersection cut out on a smooth n-dimensional germ by f₁,…,f_n it is length O/(f₁,…,f_n).
 
 Built on: Analytic germ; Complete intersection subscheme.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchemeAndStackFoundations §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [EtaleDualityAndPerverseSheaves §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [SchemeAndStackFoundations §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gal Binyamini, *Point counting for foliations over number fields*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Local intersection multiplicity (isolated intersections with a smooth leaf, including non-complete-intersections)
@@ -130,6 +140,7 @@ Needed by 1 paper (not checked):
 For a finite extension K/Q_p, its logarithmic norm is the homomorphism ell_K:K^times→Q_p given by ell_K(x)=log_p(Norm_(K/Q_p)(x)), using log_p(p)=0. When such maps are assembled into a regulator one must specify any minus sign and whether the valuation is normalized by a uniformizer or by p.
 
 Built on: Iwasawa logarithm.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegralIwasawaTheoryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheoryPartII) (narrower); [IntegralIwasawaTheoryPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Samit Dasgupta, Mahesh Kakde, Kevin Ventullo, *On the Gross–Stark Conjecture*, Annals of Mathematics 188 (2018), no. 3](https://annals.math.princeton.edu/2018/188-3/p03): as Local logarithmic norm (completion H_P; regulator coordinates use -ell_(H_P))
@@ -140,6 +151,7 @@ Also: Local model triple.
 A local model datum consists of a connected reductive group G over a nonarchimedean local field F, a geometric conjugacy class {mu} of cocharacters, and a parahoric group scheme Gcal over O_F with generic fiber G. In the minuscule mixed-characteristic setting one takes F of characteristic zero and mu minuscule; a quasi-parahoric version allows a specified smooth stabilizer model between the connected parahoric and the full fixer.
 
 Built on: Reductive group scheme; Cocharacter; Parahoric group scheme; Bruhat–Tits stabilizer group scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricSatakeAndFusionPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusionPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin, Georgios Pappas, Rong Zhou, *Integral models of Shimura varieties with parahoric level structure, II*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Local model triple (minuscule class and quasi-parahoric model over a p-adic field)
@@ -149,6 +161,7 @@ Needed by 1 paper (not checked):
 For a linear analytic differential equation or flat connection on a punctured complex disk, its local monodromy is the automorphism of a solution fiber obtained by analytic continuation around a positively oriented generator of the punctured disk’s fundamental group. It is defined up to conjugacy after changing the base point or basis, and finite local monodromy means that this automorphism has finite order.
 
 Built on: Integrable connection; Algebraic differential operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider); [ComplexComparisonPartII §C5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [ConformalMappingPartII §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Frank Calegari, Vesselin Dimitrov, Yunqing Tang, *The unbounded denominators conjecture*, Journal of the American Mathematical Society (2025)](https://math.uchicago.edu/~fcale/research.html): as Local monodromy of a differential equation (Rational equations with specified punctures and finite local monodromy)
@@ -159,6 +172,7 @@ Also: p-adic differential local monodromy representation.
 For a differential module with Frobenius over a Robba ring in the p-adic local-monodromy setting, pass to a finite local extension on which it becomes unipotent and take its horizontal realization with a logarithmic variable adjoined. Descent gives a finite-image inertia representation and a nilpotent monodromy operator commuting with inertia; the latter records logarithmic monodromy, with its sign fixed by the logarithmic-derivation convention. This construction is tensor-functorial and therefore applies to group-valued differential equations representation by representation.
 
 Built on: Robba ring; Integrable connection; Frobenius structure; Group-valued coefficient object.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.2.34](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same); [PadicDifferentialEquationsAndRigidCohomology §RD.2.37](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Local monodromy representation (Robba-ring restriction at infinity and its inertia/monodromy package)
@@ -168,6 +182,7 @@ Needed by 1 paper (not checked):
 For a quadratic extension K/F of nonarchimedean local fields and an O_F-order O in K, its local ring class extension is the finite abelian extension of K corresponding by local class field theory to the subgroup F^× O^×⊂K^×. When K/F is unramified and O=O_F+pi_F^s O_K, its Galois group is O_K^×/O^×, equivalently (O_K/pi_F^s O_K)^×/(O_F/pi_F^s O_F)^× for s≥1. This convention removes the valuation direction; specifying only the unit norm subgroup would leave an unramified extension ambiguity.
 
 Built on: Local field; Order.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LubinTateFormalModulesAndQuasiCanonicalLifts §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ashay A. Burungale, Shinichi Kobayashi, Kazuto Ota, *Rubin's conjecture on local units in the anticyclotomic tower at inert primes*, Annals of Mathematics 194 (2021), no. 3](https://annals.math.princeton.edu/2021/194-3/p08): as Local ring class field (K=Phi unramified quadratic over Q_p, order Z_p+p^s O, degree p^(s−1)(p+1))
@@ -178,6 +193,7 @@ Also: Theta correspondence for Mp and odd SO.
 For a local field of characteristic zero and a fixed nontrivial additive character psi, the local Shimura correspondence assigns to an irreducible genuine representation of Mp_(2n) its nonzero small theta lift to the appropriate special orthogonal group of dimension 2n+1 and trivial discriminant. The target runs over the relevant quadratic spaces, and the correspondence includes this target form as well as the representation; its normalization depends on psi.
 
 Built on: Local theta lift; Metaplectic group; Genuine representation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MetaplecticAutomorphicForms §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [MetaplecticAutomorphicForms §3.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [MetaplecticAutomorphicForms §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan and Atsushi Ichino, *The Shimura–Waldspurger correspondence for Mp_2n*, Annals of Mathematics 188 (2018), no. 3](https://annals.math.princeton.edu/2018/188-3/p05): as Local Shimura correspondence (Mp_(2n) and all odd SO forms of dimension 2n+1 with trivial discriminant)
@@ -187,6 +203,7 @@ Needed by 1 paper (not checked):
 For a formal global Arthur parameter sum_i tau_i ⊠ S_(b_i), its localization at a place v is obtained by replacing each tau_i by the local Langlands parameter of tau_(i,v) and retaining the auxiliary Arthur SL_2 representation S_(b_i). The standard L-embedding and the self-duality, sign and determinant constraints identify this sum with a local Arthur parameter of the classical group, with the required outer-orbit convention in even orthogonal type. In the generic case the auxiliary factor is trivial and the result is a local Langlands parameter, which need not be tempered.
 
 Built on: Global Arthur parameter; Local Langlands correspondence; L-homomorphism; Local Langlands parameter.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularityAndLanglandsExtensions §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensions) (same).  
 Needed by 1 paper (not checked):
 
 - [Dihua Jiang, Lei Zhang, *Arthur parameters and cuspidal automorphic modules of classical groups*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p02): as Localization of an Arthur parameter (generic global parameter, so every Arthur SL_2 block has dimension one)
@@ -196,6 +213,7 @@ Needed by 1 paper (not checked):
 Also: Q_p-algebraic character.  
 A character of the points of an algebraic group over a p-adic field is locally algebraic if on an open neighborhood of the identity it equals an algebraic character (using restriction of scalars when appropriate). For K× with a splitting coefficient field this means δ(z)=prod_tau tau(z)^{k_tau} times a locally constant character, with all k_tau integral.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PhiGammaModulesAndIwasawaCohomology §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PhiGammaModulesAndIwasawaCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Locally algebraic character (characters of K×; generic parameter ratios and pairwise distinct embedding weights)
@@ -205,6 +223,7 @@ Needed by 1 paper (not checked):
 For the local points of an algebraic group, a locally algebraic representation is generated by images of representations L⊗W, with L finite-dimensional algebraic and W smooth. In a given representation V, its locally algebraic vectors are the sum of the images of all equivariant maps L⊗W→V; the algebraic ground field and any restriction of scalars must be specified.
 
 Built on: Smooth representation; Highest weight.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [PadicLocalLanglandsForGL2Qp §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yiwen Ding, *p-Adic Hodge parameters in the crystabelline representations of GL_n*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__142_/): as Locally algebraic representation (smooth generic GL_n principal series tensored with an algebraic highest-weight representation)
@@ -213,6 +232,7 @@ Needed by 1 paper (not checked):
 
 A locally analytic character is a locally analytic group homomorphism from a p-adic analytic group to the additive or multiplicative group of the coefficient field, with the choice of target stated. For a K-analytic group and embedding σ:K→E, a character is locally σ-analytic when its differential is σ-linear; a smooth character is locally constant.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (wider); [PadicHodgeParametersInLocallyAnalyticRepresentations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeParametersInLocallyAnalyticRepresentations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yiwen Ding, *p-Adic Hodge parameters in the crystabelline representations of GL_n*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__142_/): as Locally analytic character (additive Q_p-analytic characters of T(K), with σ-analytic subclasses)
@@ -221,6 +241,7 @@ Needed by 1 paper (not checked):
 
 A function between analytic manifolds over a complete valued field is locally analytic if around each point it is represented in coordinates by a convergent power series. For locally convex vector-valued functions one specifies the coefficient-space convergence topology, and Q_p-analyticity on a K-manifold uses its underlying Q_p charts.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicLocalLanglandsForGL2Qp §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [CompletedCohomologyPartII §F.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Locally analytic function (locally Q_p-analytic functions on p-adic manifolds with locally convex coefficients)
@@ -231,6 +252,7 @@ Also: Emerton Jacquet module.
 For an essentially admissible locally analytic representation V and a parabolic P=MN, the locally analytic Jacquet module is obtained from V^{N_0}, for a suitable compact open N_0⊂N, by taking the finite-slope part for the contracting positive center monoid of M. The monoid acts by translation followed by the normalized averaging operator, and its finite-slope action extends to the full relevant Levi action; in the Borel case this is a T-representation.
 
 Built on: Locally analytic vector; Dominant torus monoid.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OverconvergentAutomorphicForms §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OverconvergentAutomorphicForms) (same).  
 Needed by 1 paper (not checked):
 
 - [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Locally analytic Jacquet module (Emerton J_B for B=TN, with averaging-normalized Hecke action)
@@ -240,6 +262,7 @@ Needed by 1 paper (not checked):
 A locally analytic representation of a p-adic Lie group G over a coefficient field E is a continuous action on a Hausdorff locally convex E-space for which every orbit map is locally analytic over a specified ground field. In the compact-type convention used for admissible representations, its strong dual is required to be coadmissible over D(H,E) for a compact open subgroup H; this is the additional condition called admissibility.
 
 Built on: LB-space; Distribution algebra; Coadmissible module; Locally analytic vector.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (same); [PadicLocalLanglandsForGL2Qp §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (same); [LocallyAnalyticRepresentationsOfLocalGroups §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Yiwen Ding, *p-Adic Hodge parameters in the crystabelline representations of GL_n*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__142_/): as Locally analytic representation (locally Q_p-analytic representations on spaces of compact type); Admissible locally analytic representation (admissible: coadmissible strong dual over compact-open distribution algebras)
@@ -249,6 +272,7 @@ Needed by 1 paper (not checked):
 Let Y be a locally spatial diamond and D a locally closed subset of its underlying space stable under generalization. The associated locally closed subdiamond is the sub-v-sheaf sending a perfectoid test object S to maps S to Y whose underlying topological image is contained in D; the subset and its induced v-sheaf structure are part of the construction.
 
 Built on: Diamond; Locally spatial diamond; v-stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondsAndVStacks §D5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (same).  
 Needed by 1 paper (not checked):
 
 - [Sean Howe, Christian Klevdal, *Admissible pairs and p-adic Hodge structures II: the bi-analytic Ax-Lindemann theorem*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-2): as Locally closed subdiamond (locally closed generalizing subsets of a locally spatial diamond)
@@ -257,6 +281,7 @@ Needed by 1 paper (not checked):
 
 A function f:X→A is locally constant if every point has an open neighborhood on which f is constant. On a profinite X it factors through a finite discrete quotient; when A is a topological coefficient module, LC(X,A) can be equipped with the locally convex direct-limit topology of these finite-level function modules, which is not generally the uniform topology.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Integral p-adic étale cohomology of Drinfeld symmetric spaces*, Duke Mathematical Journal (2021)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Locally constant function (profinite flag spaces and finite-level direct-limit coefficient topology)

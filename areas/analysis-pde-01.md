@@ -769,6 +769,7 @@ Also: K_0-group; Topological K-theory in degree zero.
 For a unital C*-algebra A, K₀(A) is the Grothendieck group of the abelian monoid of stable Murray–von Neumann classes of matrix projections, with block sum as addition. For nonunital A define K₀(A)=ker(K₀(A⁺)→K₀(C)) using the canonical unitization quotient; *-homomorphisms act entrywise on projections.
 
 Built on: K₀ group of a C*-algebra; Murray–von Neumann equivalence.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorKTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [OperatorKTheory §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [OperatorKTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [OperatorKTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as K_0-group (general); K_1-group (general)
@@ -778,6 +779,7 @@ Needed by 1 paper (not checked):
 For a specified nonnegative self-adjoint realization of the Laplacian, its Laplace spectrum is its operator spectrum. When the realization has compact resolvent, its spectral data are recorded as the eigenvalue multiset ordered nondecreasingly and repeated according to eigenspace dimension; a boundary condition is part of the realization.
 
 Built on: Self-adjoint operator; Spectrum of an operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Laplace spectrum (discrete Dirichlet or Neumann spectrum on a smooth bounded planar domain)
@@ -786,6 +788,7 @@ Needed by 1 paper (not checked):
 
 For a locally compact group G with left Haar measure, the left regular representation on L²(G) is (λ_gξ)(h)=ξ(g^{-1}h). In the discrete case Haar measure is counting measure and the Hilbert space is ℓ²(G); left invariance makes each λ_g unitary.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BanachAlgebras §A7.RegularL2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachAlgebras) (same); [VonNeumannAlgebras §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Left regular representation (discrete group)
@@ -796,6 +799,7 @@ Also: Null cone.
 In Minkowski space with light speed one, the future and past null cones from (T,X) are |x−X|=±(t−T) with ±(t−T)>0. Their timelike interiors replace equality by <, and a narrower timelike subcone has |x−X|<γ|t−T| with 0<γ<1 and a chosen time orientation.
 
 Built on: Minkowski space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LorentzianGeometry §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [LorentzianGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [SemilinearWaveEquations §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Light cone (open forward/backward cones and narrower subcones in R^{1+4})
@@ -805,6 +809,7 @@ Needed by 1 paper (not checked):
 For a background density f_t, the linearized collision operator acts by h↦Q(f_t,h)+Q(h,f_t). Including free transport, the kinetic generator is L_t h=−v·∇_x h+Q(f_t,h)+Q(h,f_t); for the elastic hard-sphere convention its adjoint on tests is L_t*ψ=v·∇_xψ+∫f_t(x,w)Δψ dμ_{x,v}.
 
 Built on: Boltzmann collision operator; Collision increment; Collision measure; Transport operator.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Linearized Boltzmann operator (nonstationary Boltzmann background)
@@ -814,6 +819,7 @@ Needed by 1 paper (not checked):
 Also: Dyadic Fourier projection.  
 Choose a smooth function ψ supported in an annulus and satisfying ∑_{k∈Z}ψ(2^{-k}ξ)=1 for ξ≠0. The homogeneous Littlewood–Paley projection P_k is the Fourier multiplier with symbol ψ(2^{-k}ξ); an inhomogeneous decomposition adds a low-frequency cutoff.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Littlewood–Paley projection (spatial dyadic projections used in Yang–Mills norms)
@@ -823,6 +829,7 @@ Needed by 1 paper (not checked):
 Also: Small-ball large-deviation asymptotic.  
 For laws P_n on a metric space and speeds a_n→∞, a local large-deviation principle at x with rate I(x) means lim_{δ↓0}liminf_n a_n^{-1}log P_n(B(x,δ))=lim_{δ↓0}limsup_n a_n^{-1}log P_n(B(x,δ))=−I(x). One may specify closed balls instead, but the order of limits and the set of points where the property is asserted are part of the definition.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LargeDeviations §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LargeDeviations).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Local large-deviation principle (closed Skorokhod path balls, speed μ_ε, only the admissible regular trajectories)
@@ -833,6 +840,7 @@ Also: W^{k,p}_loc; H^k_loc.
 For an open set U, integer k≥0 and 1≤p≤∞, W^{k,p}_loc(U) consists of distributions whose restrictions to every relatively compact open subset belong to W^{k,p}. Its topology is generated by the corresponding local Sobolev seminorms, and H^k_loc denotes p=2; on manifolds or bundles the condition is imposed in local charts and trivializations.
 
 Built on: Sobolev space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [YangMillsConnectionsAndCaloricGauge §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [PseudoholomorphicCurveAnalysis §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (narrower); [SobolevMapsBetweenManifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (narrower); [SobolevMapsBetweenManifolds §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Local Sobolev space (spatial or spacetime H^N_loc, including H¹_loc)
@@ -843,6 +851,7 @@ Also: Lorentz transformation with velocity v.
 For |v|<1 let γ=(1−|v|²)^{-1/2}; the boost sending velocity v to rest is L_v(t,x)=(γ(t−v·x), x+[(γ−1)(v·x)/|v|²−γt]v), with L_0 the identity. It preserves −dt²+|dx|² and acts on tensor fields by the corresponding pullback, so a connection’s components transform as those of a one-form.
 
 Built on: Connection form; Minkowski space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SemilinearWaveEquations §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations); [SemilinearWaveEquations §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations); [RelativisticQuantumFieldTheory §2.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Lorentz boost (boosted Yang–Mills connections on R^{1+4})
@@ -853,6 +862,7 @@ Also: Marked length spectrum; (p,q)-length set.
 For a planar billiard table, its marked billiard length spectrum assigns to a winding and bounce type (p,q) the set of total chord lengths of periodic trajectories of that type. No length multiplicities are included in this set-valued convention, and iterated trajectories retain their actual winding and bounce numbers.
 
 Built on: Billiard rotation number; Periodic billiard trajectory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Marked length spectrum (sets L_{1,q} for strictly convex near-circle tables)
@@ -861,6 +871,7 @@ Needed by 1 paper (not checked):
 
 Relative to a prescribed equation, solution class and initial datum, a solution on an interval is maximal if it has no extension to a strictly larger interval in that class. A finite maximal time endpoint is called finite-time blow-up in this continuation sense, while a global solution exists on the entire stipulated time axis or half-axis.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FourierRestrictionSpacesAndKdV §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [NonlinearSchrodingerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower); [SemilinearWaveEquations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Maximal solution (finite-energy Yang–Mills evolution modulo admissible gauge)
@@ -871,6 +882,7 @@ Also: Spatial tensor product; Minimal C*-algebra tensor product.
 For faithful *-representations A⊂B(H) and B⊂B(K), the minimal tensor product A⊗_min B is the completion of A⊗_alg B in the operator norm of its action on H⊗₂K. The resulting C*-norm is independent of the faithful representations.
 
 Built on: Hilbert tensor product.  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Spatial tensor product (general)
@@ -879,6 +891,7 @@ Needed by 1 paper (not checked):
 
 A nonzero projection p in a C*-algebra A is minimal when pAp=Cp. In a von Neumann algebra this is equivalent to saying that no projection q with 0<q<p exists.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Minimal projection (von Neumann algebras)
@@ -888,6 +901,7 @@ Needed by 1 paper (not checked):
 Also: Flat Lorentzian spacetime.  
 Minkowski space of dimension 1+n is the affine space R×R^n with Lorentzian metric m((t,x),(s,y))=−ts+x·y. We take increasing t as the future time direction and light speed one, so raising a time index reverses its sign and raising spatial indices does not.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [LorentzianGeometry §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Minkowski space (n=4)
@@ -897,6 +911,7 @@ Needed by 1 paper (not checked):
 Also: Stable Murray–von Neumann equivalence.  
 Projections p and q in a C*-algebra are Murray–von Neumann equivalent if a partial isometry v satisfies v*v=p and vv*=q. For projections in different matrix algebras over A, first pad with zero blocks to a common size; their equivalence classes in M_∞(A) form the monoid V(A) under block sum.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorKTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [OperatorKTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [OperatorKTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [VonNeumannAlgebras §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Murray–von Neumann equivalence (stable matrix projection classes)
@@ -907,6 +922,7 @@ Also: Neumann Laplace eigenfunction.
 On a bounded Lipschitz domain Ω, a Neumann Laplace eigenfunction with eigenvalue λ is a nonzero u∈H¹(Ω) satisfying ∫_Ω∇u·∇conjugate(v)=λ∫_Ωu conjugate(v) for every v∈H¹(Ω). This uses the nonnegative operator −div grad and the homogeneous Neumann boundary condition; pointwise values use any continuous or smooth representative justified by regularity theory.
 
 Built on: Neumann boundary condition; Sobolev space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Neumann eigenfunction (real eigenfunctions on a Euclidean triangle)
@@ -916,6 +932,7 @@ Needed by 1 paper (not checked):
 Also: Angular limit; Nontangential limit.  
 For a function F on the upper half-plane, its nontangential boundary value at s∈R is L if F(z)→L as z→s within every region |Re z−s|≤A Im z, A>0. More generally one uses interior approach cones at a sufficiently regular boundary point; existence is a separate property and is often asserted only almost everywhere.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [DiracScatteringAndNonlinearFourierTransform §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexei Poltoratski, *Pointwise convergence of the non-linear Fourier transform*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.4): as Nontangential boundary value (boundary values of a bounded analytic scattering quotient)
@@ -925,6 +942,7 @@ Needed by 1 paper (not checked):
 At a smooth boundary point of a Riemannian domain, the outward normal derivative of a differentiable scalar function u is ∂_νu=du(ν)=⟨∇u,ν⟩. Weak normal derivatives, when defined through Green’s formula, are boundary distributions or traces and need not be pointwise functions.
 
 Built on: Outward unit normal.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [BoundaryIntegralEquationsAndBoundaryElements §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [PDE §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Normal derivative (points in the interiors of triangle sides)
@@ -933,6 +951,7 @@ Needed by 1 paper (not checked):
 
 A family of continuous maps X→Y between metric spaces is normal in the compact-convergence sense if every sequence in it has a subsequence converging uniformly on compact subsets of X to a continuous Y-valued map. This convention permits constant limits and, in the usual locally compact second-countable setting, means relative compactness in the compact-open topology.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ArithmeticDynamics §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics); [ArithmeticDynamics §2.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics); [HilbertModularForms §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms).  
 Needed by 1 paper (not checked):
 
 - [Susanna Heikkilä, Pekka Pankka, *De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.3): as Normal family (maps from a Euclidean ball to a closed Riemannian manifold)
@@ -941,6 +960,7 @@ Needed by 1 paper (not checked):
 
 A positive linear map between von Neumann algebras is normal if it preserves suprema of bounded increasing nets of positive elements. Equivalently it is ultraweakly continuous; this includes positive functionals and normal *-homomorphisms.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Normal positive map (general)
@@ -950,6 +970,7 @@ Needed by 1 paper (not checked):
 A null-frame function space for waves is specified by angular and frequency localizations and a norm assembled from mixed Lebesgue norms in null-adapted coordinates t_ω=(t+ω·x)/√2 and x_ω in the Euclidean orthogonal complement of (1,ω), allowing weighted sums, intersections or atomic decompositions over directions ω. For any specified collection of such localized atoms with assigned norms, the atomic version is the completion in the infimum of the sums of atom norms over all decompositions of a function.
 
 Built on: Littlewood–Paley projection; Minkowski space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Null-frame space (null-frame component of the Yang–Mills S¹ solution space)
@@ -958,6 +979,7 @@ Needed by 1 paper (not checked):
 
 A nondegenerate Euclidean triangle is obtuse if one of its interior angles is strictly greater than π/2. Such an angle is necessarily unique, so right and acute triangles are excluded.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Obtuse triangle (general)
@@ -967,6 +989,7 @@ Needed by 1 paper (not checked):
 An oscillatory integral with real phase φ and amplitude a is a distribution defined by regularizing ∫exp(iφ(x,θ))a(x,θ)dθ, pairing in x against compactly supported smooth test functions, and removing the frequency cutoff. The definition requires a phase and symbol class for which this limit exists and is independent of the chosen smooth cutoff equal to one near zero; a typical admissible phase is homogeneous of degree one with no joint critical point for θ≠0.
 
 Built on: Classical symbol.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PseudodifferentialOperators §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Oscillatory integral (phase ξ(t−L(s)), ξ>0, amplitude ξ^{1/2}a(t,s,ξ), integration in boundary arclength)

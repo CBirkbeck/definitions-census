@@ -18,7 +18,7 @@ Needed by 1 paper (not checked):
 For a de Rham representation with values in a reductive group, a labelled Hodge–Tate cocharacter is the conjugacy class of a homomorphism mu_tau:G_m→G over the coefficient closure whose weight decomposition in every algebraic representation records the Hodge–Tate grading at the embedding tau. Choose the sign so that the cyclotomic character has weight +1; the opposite cocharacter gives the opposite common weight convention. The cocharacter is regular when its centralizer is a maximal torus, equivalently no root pairs to zero with it.
 
 Built on: de Rham representation; Hodge–Tate representation; Cyclotomic character; Reductive group scheme.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GlobalGaloisDeformationsPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalGaloisDeformationsPartII); [PotentialModularityAndCompatibleSystems §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialModularityAndCompatibleSystems); [GaloisRepresentationsOfUnitaryEigenforms §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/GaloisRepresentationsOfUnitaryEigenforms).  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GlobalGaloisDeformationsPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalGaloisDeformationsPartII); [GaloisRepresentationsOfUnitaryEigenforms §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/GaloisRepresentationsOfUnitaryEigenforms); [PotentialModularityAndCompatibleSystems §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialModularityAndCompatibleSystems).  
 Needed by 1 paper (not checked):
 
 - [Najmuddin Fakhruddin, Chandrashekhar Khare, Stefan Patrikis, *Lifting and automorphy of reducible mod p Galois representations over global fields*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/228-1): as Hodge–Tate cocharacter (labelled regular cocharacters of reductive-group de Rham lifts)
@@ -28,6 +28,7 @@ Needed by 1 paper (not checked):
 Prismatic Hodge–Tate cohomology is the reduced prismatic complex, obtained by deriving reduction of the prismatic structure sheaf modulo its invertible prism ideal and taking derived sections. For a quasiregular semiperfectoid ring it is Δ̄_R=Δ_R/I; twists are derived reductions of Δ_R{i}, with Δ̄_R{1}=I/I², extended to other rings by descent and animation.
 
 Built on: Absolute prismatic cohomology; Breuil–Kisin twist; Derived tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomologyPartII §4.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (same); [PrismaticCohomology §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Hodge–Tate cohomology (reduced Δ and Breuil–Kisin twists for p-quasisyntomic rings)
@@ -37,6 +38,7 @@ Needed by 1 paper (not checked):
 For a smooth proper p-adic analytic space X over C, the Hodge–Tate spectral sequence is obtained from the truncation filtration on Rν_*Ô_X for the map from the pro-étale to the analytic site. With the standard Hodge–Tate identifications its E₂^(i,j)=H^i(X,Ω^j)(−j) abuts to H_et^(i+j)(X,Q_p)⊗C.
 
 Built on: Pro-étale site; Integral pro-étale period sheaf; Derived direct image; Tate twist of a realization.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CohomologyComparisons §2.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CohomologyComparisons); [PadicHodgeTheory §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheory).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2018)](https://www.numdam.org/volume/PMIHES_2018__128_/): as Hodge–Tate spectral sequence (smooth proper X/C, E₂ page with cyclotomic twists)
@@ -46,6 +48,7 @@ Needed by 1 paper (not checked):
 For a p-adic formal scheme X, its Hodge–Tate stack assigns to a p-nilpotent test ring S the groupoid of Hodge–Tate Cartier–Witt divisors I→W(S) together with a map Spec(W(S)//I)→X in the formal animated sense. The canonical quotient map to S defines its projection to X, and prismatic twists descend to invertible sheaves O{i} on this stack.
 
 Built on: Cartier–Witt divisor; Adic formal scheme; Breuil–Kisin twist.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PrismaticCohomologyPartII §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (narrower); [PrismaticCohomologyPartII §4.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Hodge–Tate stack (relative Hodge–Tate stack of Spf R with its twist line bundles)
@@ -54,6 +57,7 @@ Needed by 1 paper (not checked):
 
 A holomorphic line bundle on a complex analytic space is a locally free rank-one module over its sheaf of holomorphic functions. Equivalently it is given by nowhere-zero holomorphic transition functions satisfying the cocycle rule; algebraicity is an additional condition outside the proper algebraic comparison setting.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same); [ComplexManifolds §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [François Charles, *Birational boundedness for holomorphic symplectic varieties, Zarhin’s trick for K3 surfaces, and the Tate conjecture*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p04): as Holomorphic line bundle (general)
@@ -63,6 +67,7 @@ Needed by 1 paper (not checked):
 In the Frobenius-generated arithmetic coefficient theory, a holonomic arithmetic D-module on X is an object of the holonomic heart of the overholonomic arithmetic D-module category. Locally it is represented on a smooth formal frame by a coherent module over the overconvergent arithmetic differential operators with the prescribed support and boundary localization, in the subcategory generated by objects admitting a power of Frobenius. This uses the arithmetic holonomic convention and is distinct from ordinary algebraic D-module holonomicity.
 
 Built on: Overholonomic arithmetic D-module; Holonomic t-structure; Arithmetic differential operator; Frame in rigid cohomology.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [KloostermanSheavesAndBesselIsocrystals §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals); [KloostermanSheavesAndBesselIsocrystals §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals); [KloostermanSheavesAndBesselIsocrystals §From TauCetiRoadmap.PadicDifferentialEquationsAndRigidCohomology](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals).  
 Needed by 1 paper (not checked):
 
 - [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Holonomic arithmetic D-module (general)
@@ -72,6 +77,7 @@ Needed by 1 paper (not checked):
 The holonomic t-structure in arithmetic D-module theory is the t-structure locally induced by ordinary cohomological truncation on coherent arithmetic D-module realizations, with support and overconvergent boundary localization imposed. It descends across frames, and its heart is the holonomic arithmetic coefficient category; extension to ind-schemes uses compatible closed-immersion direct images. Under comparison with sheaf-like realizations, smooth isocrystals require the dimension shift of the chosen convention, so this is not the constructible cohomological t-structure.
 
 Built on: Overholonomic arithmetic D-module; Derived category; Ind-scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [KloostermanSheavesAndBesselIsocrystals §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals); [KloostermanSheavesAndBesselIsocrystals §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals); [KloostermanSheavesAndBesselIsocrystals §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals).  
 Needed by 1 paper (not checked):
 
 - [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Holonomic t-structure (Abe–Caro holonomic convention on schemes and ind-schemes)
@@ -81,6 +87,7 @@ Needed by 1 paper (not checked):
 Also: Homogeneous Green function.  
 Let F:K^(N+1)→K^(N+1) be a homogeneous lift of degree d>1 of an endomorphism of P^N over a complete valued field, with no common nonzero zero of its coordinates. Its escape-rate function is G_F(z)=lim_(n→infinity) d^(-n) log ||F^n(z)|| for z nonzero, using a fixed norm, and it satisfies G_F(cz)=log|c|+G_F(z). Replacing F by aF adds log|a|/(d-1), so the lift normalization is part of the local datum.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamics §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laura DeMarco, Holly Krieger, Hexi Ye, *Uniform Manin-Mumford for a family of genus 2 curves*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p05): as Homogeneous escape-rate function (max norm, N=1 and the specified degree-four homogeneous Legendre lift)
@@ -91,6 +98,7 @@ Also: Adelic torus orbit.
 Let T be an anisotropic torus over a number field F embedded in an algebraic group G, and let g∈G(A_F). The homogeneous toral set [T(A_F)g] is the image in G(F)\G(A_F), equipped with the pushforward of Haar probability on the compact quotient T(F)\T(A_F). The embedding need not be maximal, so diagonal embeddings in product groups are included.
 
 Built on: Anisotropic algebraic group; Adelic quotient; Invariant measure on a lattice quotient.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AdelicAlgebraicGroups §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups); [HeegnerPointEulerSystems §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegnerPointEulerSystems).  
 Needed by 1 paper (not checked):
 
 - [Ilya Khayutin, *Joint equidistribution of CM points*, Annals of Mathematics 189 (2019), no. 1](https://annals.math.princeton.edu/2019/189-1/p04): as Homogeneous toral set (maximal Q-anisotropic tori in a quaternionic adjoint group); Joint homogeneous toral set (diagonally embedded torus in a product group, with adelic translations)
@@ -100,6 +108,7 @@ Needed by 1 paper (not checked):
 Fix a category of pro-spaces and a specified class of weak equivalences. Its homotopy category is the localization obtained by formally inverting those weak equivalences; here use pro-simplicial sets and Isaksen homotopy-group weak equivalences. Its slice over a fixed pro-homotopy type is a slice after localization and must not be identified without justification with the homotopy category of the strict slice.
 
 Built on: Pro-object; Weak equivalence of pro-spaces.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleHomotopyTypes §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same); [EtaleHomotopyTypes §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander Schmidt, Jakob Stix, *Anabelian geometry with étale homotopy types*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p05): as Homotopy category of pro-spaces (slice over the étale homotopy type of the base field)
@@ -110,6 +119,7 @@ Also: Coherent group action.
 An action of a topological group G on an object of an infinity-category C is a functor BG→C, where BG is its classifying infinity-groupoid. The underlying object is its value at the basepoint, and functoriality records the action with all coherence data; restriction along subgroup inclusions gives subgroup actions.
 
 Built on: Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [EnhancedDerivedSheaves §E5:presentability.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Topological Hochschild homology and integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__129_/): as Circle action on a spectrum (circle action on THH and restriction to finite subgroups)
@@ -120,6 +130,7 @@ Also: Homotopy fixed points; Homotopy orbit.
 For a homotopy coherent action X:BG→C, its homotopy fixed-point object is lim_BG X and its homotopy-orbit object is colim_BG X, whenever these exist. In spectra they are denoted X^{hG} and X_{hG}; these are derived invariants and coinvariants, not fixed points of an underlying set.
 
 Built on: Homotopy coherent group action; Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [AInfCohomology §AI.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [EnhancedDerivedSheaves §E5:presentability.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Topological Hochschild homology and integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__129_/): as Homotopy fixed point (homotopy fixed points and homotopy orbits of a spectrum)
@@ -130,6 +141,7 @@ Also: Derived limit.
 The homotopy limit of a diagram of spaces or spectra is its limit in the corresponding infinity-category, retaining all coherence homotopies. In a model-category presentation it is the right derived limit, computed after an appropriate fibrant replacement; the dual left derived colimit is the homotopy colimit, which gives mapping telescopes for sequential diagrams.
 
 Built on: Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (wider); [GeneralizedCohomology §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [StableHomotopyKTheory §2.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower); [GeneralizedCohomology §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Homotopy limit (homotopy-invariant limits of spaces or spectra; dual homotopy colimits for telescopes)
@@ -139,6 +151,7 @@ Needed by 1 paper (not checked):
 For a space or simplicial set X, its nth homotopy local system records pi_n(X,x) at every base point together with transport along paths; for n=1 this is interpreted through the fundamental groupoid and its conjugation action. For a pro-space (X_i), the compatible systems of these groupoids and local systems form its homotopy pro-local systems. Their isomorphisms are understood in the pro-category of local systems over the varying base groupoids, rather than at one selected compatible base point.
 
 Built on: Pro-object; Local system.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleHomotopyTypes §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander Schmidt, Jakob Stix, *Anabelian geometry with étale homotopy types*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p05): as Homotopy pro-local system (Isaksen homotopy local systems of pro-simplicial sets)
@@ -149,6 +162,7 @@ Also: Homotopy invariance.
 Fix a site with products and an interval object I. A presheaf or hypersheaf F is I-homotopy-invariant if pullback along X×I→X gives an equivalence F(X)→F(X×I) for every object X; the motivic interval is A¹ in algebraic geometry and the closed unit disc B¹ in the rigid convention here.
 
 Built on: Hypersheaf.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MotivesAndAlgebraicCycles §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [MotivesAndAlgebraicCyclesPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower); [MotivesAndAlgebraicCyclesPartII §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Federico Binda, Hiroki Kato, Alberto Vezzani, *On the p-adic weight-monodromy conjecture for complete intersections in toric varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Homotopy invariance (A¹-invariance for schemes/formal schemes and B¹-invariance for rigid spaces)
@@ -158,6 +172,7 @@ Needed by 1 paper (not checked):
 A morphism f between modules or bundles with connection is horizontal if (f tensor 1) composed with the source connection equals the target connection composed with f. Horizontal morphisms between principal-group connections are the morphisms inducing horizontal maps in every algebraic representation. A horizontal isomorphism to a Frobenius pullback can thus serve as a Frobenius structure.
 
 Built on: Integrable connection; Algebraic representation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomology §CR.1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Horizontal morphism (general)
@@ -167,6 +182,7 @@ Needed by 1 paper (not checked):
 A Hurwitz stack is the stack of finite covers of pointed curves with fixed discrete data such as degree, genera, group action and local ramification classes, with arrows the compatible cartesian isomorphisms. Its admissible-cover compactification allows nodal targets and sources satisfying the admissibility conditions; the branch or forgetful morphism retains the pointed target.
 
 Built on: Algebraic stack; Admissible cover; Admissible G-cover.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (wider); [ArithmeticDynamicsPartII §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamicsPartII) (same); [NonabelianLevelStructures §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures) (same); [InverseGaloisAndArithmeticFundamentalGroups §IG.5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Hurwitz stack (connected admissible G-covers of stable one-pointed genus-one curves, including fixed Higman type)
@@ -176,6 +192,7 @@ Needed by 1 paper (not checked):
 A hyperbolic hermitian plane over a quadratic extension with involution has a basis e,f with h(e,e)=h(f,f)=0 and h(e,f)=a nonzero, h(f,e)=bar(a). The lattice O_E e plus O_E f is specified together with the scale a; orthogonal sums give hyperbolic lattices, and different scales need not be isometric as lattices.
 
 Built on: Hermitian lattice.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HermitianFormsAndLattices §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices); [HermitianFormsAndLattices §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices); [HermitianFormsAndLattices §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices).  
 Needed by 1 paper (not checked):
 
 - [Qiao He, Chao Li, Yousheng Shi, Tonghai Yang, *A proof of the Kudla–Rapoport conjecture for Krämer models*, Invent. Math. 234 (2023), no. 2, 721–817](https://doi.org/10.1007/s00222-023-01209-1): as Hyperbolic hermitian lattice (ramified hyperbolic plane scaled by pi^(-1), not integral)
@@ -185,6 +202,7 @@ Needed by 1 paper (not checked):
 For epsilon-Hermitian forms over a field with involution, a hyperbolic plane is the two-dimensional space with basis e,f satisfying h(e,e)=h(f,f)=0, h(e,f)=1 and h(f,e)=epsilon. This uses semilinearity in the first variable; a hyperbolic space is an orthogonal sum of such planes.
 
 Built on: Skew-Hermitian form.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HermitianFormsAndLattices §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (narrower); [SiegelWeilAndRallisFormulasOnUnitaryGroups §Spaces and groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/SiegelWeilAndRallisFormulasOnUnitaryGroups) (narrower); [DeterminantsOfThetaLiftChains §Conventions and notation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/DeterminantsOfThetaLiftChains) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jaime Lust and Shaun Stevens, *On depth zero L-packets for classical groups*, Proceedings of the London Mathematical Society 121 (2020), 1083–1120](https://arxiv.org/abs/1611.08421): as Hyperbolic plane (general)
@@ -194,6 +212,7 @@ Needed by 1 paper (not checked):
 For a smooth hyperelliptic curve of genus at least two with separable degree-two map to P^1, the hyperelliptic involution is the nonidentity automorphism over P^1. It is the deck involution of the quadratic function-field extension and is independent of the chosen hyperelliptic map.
 
 Built on: Hyperelliptic curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HyperellipticCurves §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperellipticCurves) (same); [HyperellipticCurves §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperellipticCurves) (same).  
 Needed by 1 paper (not checked):
 
 - [Laura DeMarco, Holly Krieger, Hexi Ye, *Uniform Manin-Mumford for a family of genus 2 curves*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p05): as Hyperelliptic involution (genus-two characteristic-zero curves)
@@ -204,6 +223,7 @@ Also: Hyperelliptic class; g¹₂.
 For a specified degree-two map π:C→P¹, the hyperelliptic linear series is the base-point-free degree-two pencil obtained by pulling back O_(P¹)(1) and its two-dimensional section space. Its underlying Picard class is the hyperelliptic class; the same pullback construction applies to a singular curve equipped with such a map.
 
 Built on: Hyperelliptic curve; Picard scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HyperellipticCurves §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperellipticCurves); [NeronModelsAndSemistableAbelianVarieties §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties); [ArithmeticStatisticsPartVI §Degree one arithmetic comparison](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVI).  
 Needed by 1 paper (not checked):
 
 - [Manjul Bhargava, Benedict H. Gross, Xiaoheng Wang, appendix by Tim Dokchitser and Vladimir Dokchitser, *A positive proportion of locally soluble hyperelliptic curves over Q have no point over any odd degree extension*, Journal of the American Mathematical Society (2017)](https://collaborate.princeton.edu/en/publications/a-positive-proportion-of-locally-soluble-hyperelliptic-curves-ove/): as Hyperelliptic class (degree-two class also pulled back to a nodal model)
@@ -213,6 +233,7 @@ Needed by 1 paper (not checked):
 For the standard Rankin–Selberg pair G=GL_n×GL_(n+1), H=GL_n, relative truncation restricts an automorphic function to H and subtracts its parabolic constant terms by an alternating sum over compatible standard parabolics and P_H(F)\H(F). The term for P has coefficient (-1)^(dim a_P-dim a_G) and the obtuse-cone indicator evaluated at the second-factor Harish-Chandra map minus the projected truncation parameter, applied to the corresponding second-factor constant term.
 
 Built on: Constant term of an automorphic function; Harish-Chandra map; Positive Weyl chamber.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GanGrossPrasadUnitaryGroups §6.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups); [AutomorphicSpectralTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory).  
 Needed by 1 paper (not checked):
 
 - [Raphaël Beuzart-Plessis, Pierre-Henri Chaudouard, Michał Zydor, *The global Gan-Gross-Prasad conjecture for unitary groups: the endoscopic case*, Publications Mathématiques de l'IHÉS (2022)](https://pmihes.centre-mersenne.org/volume/PMIHES_2022__135_/): as Ichino–Yamana truncation (Rankin–Selberg restriction GL_n×GL_(n+1) to diagonal GL_n)
@@ -222,6 +243,7 @@ Needed by 1 paper (not checked):
 Also: SO₀(n,1); Proper orthochronous Lorentz group.  
 For q(x)=x₁²+⋯+x_n²−x_{n+1}², SO₀(n,1) is the identity component of the real determinant-one linear isometries of q. It preserves a chosen time orientation and acts as the connected orientation-preserving isometry group of real hyperbolic n-space.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsRankOneSymmetricSpaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsRankOneSymmetricSpaces) (same); [SpecialFunctionsRankOneSymmetricSpaces §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsRankOneSymmetricSpaces) (same).  
 Needed by 1 paper (not checked):
 
 - [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as SO_0(n,1) (SO₀(n,1) acting on real hyperbolic space)
@@ -231,6 +253,7 @@ Needed by 1 paper (not checked):
 An Igusa curve parametrizes ordinary elliptic curves with tame level and a trivialization of the chosen étale or multiplicative p-power part of their p-divisible group. Varying that level forms the Igusa tower over the ordinary locus, with the compatible finite-level automorphism actions.
 
 Built on: Elliptic curve with level structure; Modular curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularCurvesPartII §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (same); [HodgeTateAndCanonicalSubgroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (wider).  
 Needed by 1 paper (not checked):
 
 - [Lue Pan, *On locally analytic vectors of the completed cohomology of modular curves II*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.3): as Igusa curve at tame level (ordinary components of integral modular curves at p-power level)
@@ -239,6 +262,7 @@ Needed by 1 paper (not checked):
 
 For a global function field F with a specified place infinity, a finite extension K/F is imaginary relative to infinity when exactly one place of K lies above infinity. The condition refers to the number of places, so it allows ramification and does not require the extension at infinity to be unramified or inert.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticStatisticsPartI §0.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartI) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Imaginary function field (separable abelian subextensions of the Carlitz cyclotomic and constant-field compositum)
@@ -248,6 +272,7 @@ Needed by 1 paper (not checked):
 Also: Geometrically indecomposable vector bundle.  
 A nonzero vector bundle E is indecomposable if no isomorphism E≅E₁⊕E₂ exists with both summands nonzero. For a bundle on a scheme over a field k, geometric indecomposability means that its pullback to an algebraic closure of k is indecomposable.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CountingBundlesAndHallAlgebrasOfCurves §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves) (same).  
 Needed by 1 paper (not checked):
 
 - [Hongjie Yu, *Comptage des systèmes locaux ℓ-adiques sur une courbe*, Annals of Mathematics 197 (2023), no. 2](https://annals.math.princeton.edu/2023/197-2/p01): as Indecomposable vector bundle (algebraic vector bundles over the stated finite field); Geometrically indecomposable vector bundle (geometrically indecomposable bundles counted by base-field isomorphism classes)

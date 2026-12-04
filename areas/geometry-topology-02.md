@@ -736,6 +736,7 @@ Needed by 1 paper (not checked):
 An oriented hypersurface bounding a region is mean-convex if its scalar mean curvature with the outward-positive sphere convention is nonnegative. Strict mean convexity requires H>0, and a flow is mean-convex when each time slice is.
 
 Built on: Mean curvature.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianManifoldsWithConvexBoundary §Examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary); [RiemannianManifoldsWithConvexBoundary §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary); [RiemannianManifoldsWithConvexBoundary §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary).  
 Needed by 1 paper (not checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Mean-convex hypersurface (noncollapsed ancient hypersurface flows; positive H except the halfspace limit)
@@ -746,6 +747,7 @@ Also: Mechanical entropy pair; Mechanical energy-energy flux pair.
 For a barotropic pressure p(ρ), choose specific internal energy e with e′(ρ)=p(ρ)/ρ² and define η=ρ|v|²/2+ρe(ρ) and q=(η+p)v. This energy and flux form the mechanical entropy pair; adding a constant to e adds a conserved multiple of mass.
 
 Built on: Isentropic Euler equation; Specific enthalpy.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Mechanical entropy pair (p=k₀ρ^γ, e=k₀ρ^(γ-1)/(γ-1))
@@ -754,6 +756,7 @@ Needed by 1 paper (not checked):
 
 For three distinct noncollinear points x,y,z in Euclidean space, Menger curvature is the reciprocal of their circumradius, equivalently 4 times their triangle area divided by |x-y||y-z||z-x|. It is set to zero for collinear or repeated points.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Menger curvature (curvature integrals of rectifiable curves)
@@ -763,6 +766,7 @@ Needed by 1 paper (not checked):
 A min-max minimal hypersurface is the smooth minimal support, with positive integer multiplicities, of a stationary integral varifold arising as a critical varifold limit of slices of a minimizing sequence of sweepout families. The slice masses approach the corresponding min-max width; merely having that numerical area is not sufficient.
 
 Built on: Cohomological sweepout; Integral varifold; Minimal hypersurface; Stationary varifold; Volume spectrum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Min-max minimal hypersurface (volume-spectrum realization in a closed manifold)
@@ -772,6 +776,7 @@ Needed by 1 paper (not checked):
 A minimal disk is a minimal immersed surface with disk topology; embeddedness, properness, and whether a boundary circle is included must be specified. In the asymptotic Plateau setting it is usually a properly embedded surface homeomorphic to the open disk with prescribed ideal boundary.
 
 Built on: Asymptotic boundary; Minimal surface.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MinimalSurfaces §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Minimal disk (embedded hyperbolic disk with quasicircle boundary and finite extrinsic curvature)
@@ -781,6 +786,7 @@ Needed by 1 paper (not checked):
 A minimal surface is a two-dimensional immersion into a Riemannian manifold with zero mean curvature vector. The definition allows arbitrary codimension; embedding, properness and area minimization are additional requirements.
 
 Built on: Mean curvature.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianGeometry §R5a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (wider); [MinimalSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Minimal surface (properly embedded surfaces in hyperbolic space)
@@ -791,6 +797,7 @@ Also: Mixed cobordism map.
 For a Spinᶜ cobordism with b₂⁺>1 and an admissible cut, the mixed map from HF^- of the incoming boundary to HF⁺ of the outgoing boundary is formed from the first minus map, the inverse connecting isomorphism between reduced groups, and the second plus map. The factorization through reduced homology and the grading shift of the connecting morphism are part of this construction.
 
 Built on: Admissible cut in Heegaard Floer theory; Heegaard Floer cobordism map; Reduced Heegaard Floer homology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Mixed cobordism map (twice-punctured closed four-manifold, S³ at both ends)
@@ -800,6 +807,7 @@ Needed by 1 paper (not checked):
 For an almost complex target (M,J), the genus-g, m-marked moduli space in class A consists of J-holomorphic maps from closed connected Riemann surfaces with m ordered distinct marked points, modulo biholomorphisms preserving the markings and map. Its smooth-curve topology is C∞ convergence after appropriate reparametrization, with stability imposed when a finite-automorphism moduli problem is required.
 
 Built on: Genus of a surface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Moduli space of pseudoholomorphic curves (closed curves with variable domain complex structure)
@@ -810,6 +818,7 @@ Also: Covering monodromy group.
 For a connected degree-d covering X→Y, its monodromy group is the image of π₁(Y) in the permutation group of a fibre. Equivalently it is π₁(Y) modulo the normal core of the subgroup defining the covering; a branched covering uses the complement of the branch values.
 
 Built on: Branched covering of surfaces.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BelyiMaps §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [BelyiMaps §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [NoncongruenceModularForms §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncongruenceModularForms) (narrower); [GroupActionsOnRiemannSurfaces §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupActionsOnRiemannSurfaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Monodromy group (finite holomorphic covers after deleting precisely the critical values)
@@ -820,6 +829,7 @@ Also: Multiple cover.
 A pseudoholomorphic map ũ is a d-fold cover of u if ũ=u∘φ for a degree-d holomorphic map of their connected closed Riemann-surface domains. A multiple cover has d≥2, although statements about all covers may include degree one and branched maps.
 
 Built on: Branched covering of surfaces.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §2.24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [HeegaardFloer §4.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Multiple cover (all positive-degree closed covers in super-rigidity)
@@ -829,6 +839,7 @@ Needed by 1 paper (not checked):
 Also: Multiresolution covering.  
 A multiresolution family on a metric space X is a collection of subsets with constants N<∞ and M>1 such that, at each relevant scale r>0, the members with diameter between r and Mr cover X, and every bounded positive-diameter set meets at most N members with diameters comparable to its own within the factor M. Every positive finite-diameter subset of X must also be contained in a member of diameter at most M times its own; on bounded X the scales are restricted to r≤diam(X).
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Multiresolution family (subarc families on chord-arc curves; scales up to total diameter)
@@ -839,6 +850,7 @@ Also: Möbius energy; O’Hara energy E^(2).
 For a rectifiable simple closed curve γ, its Möbius energy is the extended integral ∫_(γ×γ)(|x-y|⁻²-d_int(x,y)⁻²)ds_x ds_y. The intrinsic distance is the shorter arclength distance, and the diagonal may be assigned value zero since it has product arclength measure zero.
 
 Built on: Intrinsic length distance.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Möbius energy (rectifiable Jordan curves, finiteness without an extra chord-arc hypothesis)
@@ -848,6 +860,7 @@ Needed by 1 paper (not checked):
 A singular boundary endpoint is locally naked if a future-directed causal curve from it enters a regular spacetime region, understood through a specified boundary or limiting description. Global nakedness strengthens visibility to a designated distant observer or future null infinity, and therefore requires the corresponding global spacetime structure.
 
 Built on: Causal curve; Spacetime.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Naked singularity (local visibility of the central r=0 background vertex)
@@ -858,6 +871,7 @@ Also: Noncollapsed hypersurface; α-noncollapsed hypersurface; Andrews noncollap
 For α>0, a smooth mean-convex boundary with H>0 is α-noncollapsed if at each point there are interior and exterior tangent balls of radii at least α/H contained on the respective sides. A flow is noncollapsed if one positive α works at every point and time; the flat halfspace is admitted as the zero-curvature limiting model.
 
 Built on: Mean curvature; Mean-convex hypersurface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Noncollapsed hypersurface (compact ancient Euclidean flows, uniform α for all past times)
@@ -867,6 +881,7 @@ Needed by 1 paper (not checked):
 For a nonconstant J-holomorphic curve u, its normal Cauchy–Riemann operator is the operator induced by D_u on the quotient u*TM/T_u. Using a chosen generalized normal complement N_u it is π_N∘D_u restricted to Γ(N_u), with real kernel and cokernel and the same normalization as D_u.
 
 Built on: Generalized normal bundle of a pseudoholomorphic curve; Linearized Cauchy–Riemann operator; Real Cauchy–Riemann operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [TaubesGromov §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Normal Cauchy–Riemann operator (closed curves and all positive-degree covers)
@@ -877,6 +892,7 @@ Also: Null extrinsic curvature; Null deformation form.
 For a spacelike submanifold S and a chosen null normal L, its null second fundamental form is χ_L(X,Y)=g(∇_X L,Y) for tangent X,Y. It is symmetric and equals -g(II(X,Y),L); for a deformation of cuts along L it is half the Lie derivative of their induced metric.
 
 Built on: Induced metric; Levi-Civita connection; Lie derivative; Second fundamental form; Spacelike submanifold.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LorentzianGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [LorentzianGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null second fundamental form (outgoing and incoming forms on spacelike two-spheres)
@@ -887,6 +903,7 @@ Also: Normal obstruction bundle.
 For a family of Fredholm deformation operators whose cokernels have constant dimension and glue compatibly, the obstruction bundle has fibre coker D at each parameter. In an orbifold moduli problem it is an orbibundle, and its extension across nodal strata requires the specified matching and gluing structure.
 
 Built on: Normal Cauchy–Riemann operator; Orbifold vector bundle.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GromovWittenTheory §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [GromovWittenTheory §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Obstruction bundle (normal operators over stable covers of a super-rigid curve in dimension six)
@@ -897,6 +914,7 @@ Also: Orbibundle.
 An orbifold vector bundle is given on each orbifold chart by a vector bundle with a compatible action of the chart’s finite group that is linear on fibres. Equivariant transition maps identify these bundles under chart changes, and an orientation requires all these actions and maps to preserve fibre orientations.
 
 Built on: Oriented orbifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Orbibundle (real oriented cokernel bundles over stable-cover moduli)
@@ -905,6 +923,7 @@ Needed by 1 paper (not checked):
 
 A homeomorphism between oriented topological manifolds preserves orientation if its induced maps on local top-dimensional homology carry the chosen orientation generators to the chosen generators. Conditions of preserving a marked set or fixing individual markings are imposed separately.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometricTopology §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Orientation-preserving homeomorphism (oriented punctured surfaces with the puncture set preserved)
@@ -913,6 +932,7 @@ Needed by 1 paper (not checked):
 
 An oriented smooth orbifold is a space presented by compatible charts U/G with finite smooth group actions, together with chart orientations preserved by the groups and changes of charts. Ineffective finite actions may be allowed and retained as isotropy data, affecting integration weights even when the underlying quotient space is unchanged.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same); [Orbifolds §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower); [Orbifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower); [Orbifolds §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Oriented orbifold (stable-map moduli with possibly ineffective finite isotropy)
@@ -921,6 +941,7 @@ Needed by 1 paper (not checked):
 
 An outer automorphism class [α] of a group G acts on conjugacy classes of representations by [ρ]↦[ρ∘α⁻¹] for a left action. Inner changes of α alter ρ only by conjugacy, so a group acting on G through Out(G) acts on its representation classes.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SurfaceGroupCharacterVarieties §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (same); [SurfaceGroupCharacterVarieties §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower); [SurfaceGroupCharacterVarieties §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Outer action on representation classes (mapping class and arithmetic Galois actions on surface-group representations)
@@ -931,6 +952,7 @@ Also: Ozsváth–Szabó mixed invariant; Heegaard Floer four-manifold invariant.
 For a closed oriented smooth four-manifold X with b₂⁺>1 and Spinᶜ structure s, the Ozsváth–Szabó invariant is obtained by evaluating its mixed Heegaard Floer cobordism map with the prescribed U and exterior-homology insertions. In the scalar F₂ convention set d(s)=(c₁(s)²-2χ(X)-3σ(X))/4 and take the coefficient of the degree-zero generator in U^(d(s)/2)F_mix(Θ⁻) when d(s) is nonnegative and even, and zero otherwise.
 
 Built on: Euler characteristic; First Chern class; Heegaard Floer grading; Intersection form; Mixed Heegaard Floer cobordism map; Positive index of the intersection form; Spinᶜ structure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Ozsváth–Szabó mixed invariant (scalar mod-two invariant without H₁ insertions)
@@ -941,6 +963,7 @@ Also: Parabolic dilation.
 A parabolic rescaling transforms space by x↦a+λRx and time by t↦b+λ²t, where λ>0 and R is orthogonal. For a geometric flow this gives M̃_t=a+λR M_((t-b)/λ²), on the transformed time interval.
 
 Built on: Mean curvature flow.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RicciFlow §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Parabolic rescaling (mean curvature flow modulo scale, rigid motion and time shift)
@@ -950,6 +973,7 @@ Needed by 1 paper (not checked):
 Also: Piecewise C^N solution.  
 A piecewise C^k solution of a PDE is a field satisfying the equation classically in each region of a specified decomposition and extending with C^k regularity from each side to the indicated interfaces. Matching conditions, continuity across interfaces and the distributional equation are additional requirements determined by the PDE and chosen solution class.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HamiltonJacobiAndConservationLaws §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws); [HamiltonJacobiAndConservationLaws §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws); [HamiltonJacobiAndConservationLaws §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Piecewise smooth solution (continuous Euler solution, finitely many characteristic fronts, jumps in first derivatives)
@@ -958,6 +982,7 @@ Needed by 1 paper (not checked):
 
 A polyhedral k-chain is a finite linear combination of oriented k-dimensional polyhedra or simplices with coefficients in a specified abelian group, modulo subdivision and orientation relations. Its boundary is the signed sum of oriented faces, and locally finite chains are defined by requiring finite contributions on compact subsets.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricCurrents §G4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Polyhedral chain (integer or mod-two chains completed in a flat norm)

@@ -290,6 +290,7 @@ Needed by 1 paper (not checked):
 A surface fibration is relatively minimal if no geometric fiber contains an exceptional curve of the first kind, meaning a smooth rational curve of self-intersection −1. This is minimality over the base curve, so it only forbids vertical exceptional curves.
 
 Built on: Algebraic surface; Genus-one fibration.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [NeronModelsAndSemistableAbelianVarietiesPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [StableReduction §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Relatively minimal fibration (geometric relative minimality for genus-one fibrations)
@@ -299,6 +300,7 @@ Needed by 1 paper (not checked):
 When it exists, the residual gerbe at x∈|X| is the reduced gerbe G_x over the residue field κ(x) with a monomorphism G_x→X supported at x, through which field-valued representatives of x factor. At a locally closed point it is the reduced locally closed substack supported there; a chosen rational object neutralizes it as the classifying stack of its stabilizer.
 
 Built on: Classifying stack; Closed immersion of algebraic stacks; Point of an algebraic stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StackPointsAndResidualGerbes §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StackPointsAndResidualGerbes) (same).  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Residual gerbe (closed and locally closed stack points, including nonrational ones)
@@ -308,6 +310,7 @@ Needed by 1 paper (not checked):
 Also: Residue.  
 For a meromorphic one-form f(z)dz near z=u, its residue is the coefficient of (z−u)^{−1} in the Laurent expansion of f, independent of the local parameter. If u≠0, the coefficient of (1−z/u)^{−1} in a function is instead −Res_u(f(z)dz)/u. Iterated residues in several variables require an order and an expansion convention; the input takes highest-index variables first.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CountingBundlesAndHallAlgebrasOfCurves §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves) (narrower); [FormalLaurentPuiseux §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalLaurentPuiseux) (same); [AlgebraicCurves §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicCurves) (narrower); [ColemanIntegration §L0.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ColemanIntegration) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Schiffmann, *Indecomposable vector bundles and stable Higgs bundles over smooth projective curves*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p06): as Residue (differential residues and normalized function residues, including an ordered multivariable iteration)
@@ -318,6 +321,7 @@ Also: R_an,exp.
 The structure R_an,exp is the ordered real field expanded by all restricted real analytic functions and the total real exponential function. Definability allows parameters and arbitrary first-order combinations in this language.
 
 Built on: Restricted analytic structure.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §3.5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (same); [LogicAndDefinabilityInNumberTheory §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Restricted analytic exponential structure (general)
@@ -326,6 +330,7 @@ Needed by 1 paper (not checked):
 
 A restricted analytic function on Rⁿ agrees on a fixed closed cube with a function real analytic on a neighborhood of that cube and is zero outside the cube. One may use [-1,1]ⁿ or [0,1]ⁿ, which generate the same real-field expansion after affine changes of variables.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §3.5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (same); [LogicAndDefinabilityInNumberTheory §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Restricted analytic function (restriction to [0,1]^n and zero extension)
@@ -336,6 +341,7 @@ Also: R_an; Globally subanalytic structure.
 The structure R_an is the ordered real field expanded by all restricted real analytic functions in all finite arities. Its definable sets are called globally subanalytic sets.
 
 Built on: Restricted analytic function.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Restricted analytic structure (general)
@@ -346,6 +352,7 @@ Also: Rigid dualizable presentable category.
 In the Gaitsgory–Rozenblyum convention, a presentably symmetric monoidal stable infinity-category D is rigid if it is dualizable in Pr^L_st, its tensor unit is compact, and its multiplication D⊗D→D has a colimit-preserving right adjoint that is D-bilinear. The last condition uses the natural bimodule structures and their coherent compatibility.
 
 Built on: Tensor product of presentable categories; Dualizable object; Compact object; Symmetric monoidal infinity-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:presentability.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Rigid presentable category (general)
@@ -356,6 +363,7 @@ Also: Slc pair.
 A pair (X,Δ) is semi-log canonical if X is demi-normal, Δ is effective and contains no component of the codimension-one double locus, K_X+Δ is Q-Cartier (or R-Cartier in the real variant), and (X^ν,D+Δ^ν) is log canonical on its normalization, where D is the conductor boundary. A semi-log canonical scheme is the case Δ=0; a geometric condition requires this after algebraic closure.
 
 Built on: Demi-normal scheme; Conductor divisor; Log canonical pair; Almost Cartier divisor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Semi-log canonical scheme (empty-boundary schemes and their geometric surface fibers)
@@ -364,6 +372,7 @@ Needed by 1 paper (not checked):
 
 The dimension of a nonempty semialgebraic subset S⊂R^n is the largest d for which some coordinate projection of S to R^d has nonempty interior. Equivalently it is the largest dimension of a cell in a semialgebraic cell decomposition; set dim ∅=−1.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §3.4d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (wider); [AffineMorseLefschetz §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineMorseLefschetz) (same).  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Real dimension (real dimension of real algebraic subsets of R²)
@@ -372,6 +381,7 @@ Needed by 1 paper (not checked):
 
 A semialgebraic space over a real closed field is a space locally modeled by semialgebraic subsets of affine spaces with semialgebraic transition maps, with a specified admissible atlas. Its semialgebraic site uses open semialgebraic subspaces and finite coverings; finiteness, separation, or local completeness hypotheses are stated when needed.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MotivesAndAlgebraicCycles §7.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [AlgebraicTopologyPartII §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII); [AlgebraicTopologyPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, Olivier Wittenberg, *On the integral Hodge conjecture for real varieties, I*, Inventiones Mathematicae (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Semialgebraic space (locally complete semialgebraic spaces over real closed fields)
@@ -381,6 +391,7 @@ Needed by 1 paper (not checked):
 A semialgebraic triangulation of a semialgebraic space S over a real closed field is a semialgebraic homeomorphism from a union of open simplices of a finite simplicial complex onto S. For closed bounded S the entire finite complex may be used, and compatibility with specified semialgebraic subsets means they are unions of images of open simplices.
 
 Built on: Semialgebraic space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineMorseLefschetz §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineMorseLefschetz) (narrower); [RealAnalyticGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower); [ComplexComparisonPartII §C6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [AlgebraicTopologyPartII §From TauCetiRoadmap.AffineMorseLefschetz and TauCetiRoadmap.RealAnalyticGeometry](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, *The period-index problem for real surfaces*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Semialgebraic triangulation (finite triangulations of closed bounded projective real point sets)
@@ -390,6 +401,7 @@ Needed by 1 paper (not checked):
 A smooth real (1,1)-form is semipositive if its Hermitian coefficient matrix is positive semidefinite at every point. If it is closed and ω is Kähler, χ+tω is Kähler for every t>0 and gives the standard approximation of χ by positive forms.
 
 Built on: Kähler form; Real (1,1)-form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexHessianEquations §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower); [ComplexHessianEquations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Semipositive background and degeneration (closed χ and ω_t=χ+tω_X, 0<t≤1)
@@ -399,6 +411,7 @@ Needed by 1 paper (not checked):
 A geometric fiber of a curve fibration is semistable if it is reduced and connected with at worst ordinary nodes. For a relatively minimal elliptic fibration this includes smooth type I₀ and multiplicative types I_n with n≥1; the singular semistable fibers are exactly the latter.
 
 Built on: Genus-one fibration; Kodaira fiber type.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [StableReduction §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (wider).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Semistable fiber (singular multiplicative fibers only; smooth I₀ excluded)
@@ -409,6 +422,7 @@ Also: S_n condition.
 For a coherent module M on a locally noetherian scheme, Serre’s condition S_n requires depth(M_x)≥min(n,dim Supp(M_x)) at every point x. A scheme satisfies S_n when its structure sheaf does, and zero stalks are treated as satisfying the condition.
 
 Built on: Coherent sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §0.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, *Macaulayfication of Noetherian schemes*, Duke Mathematical Journal (2021)](https://webusers.imj-prg.fr/~kestutis.cesnavicius/): as Serre condition (S₂ for coherent modules and structure sheaves)
@@ -418,6 +432,7 @@ Needed by 1 paper (not checked):
 The Serre S_n locus of a coherent module M on a locally noetherian scheme X is the set of x for which M_x satisfies S_n as an O_X,x-module, including all its prime localizations. It is viewed as an open subscheme only under hypotheses ensuring openness, and is distinct from testing just a single depth inequality at x.
 
 Built on: Serre condition; Coherent sheaf.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, *Macaulayfication of Noetherian schemes*, Duke Mathematical Journal (2021)](https://webusers.imj-prg.fr/~kestutis.cesnavicius/): as Serre locus (S₂ locus, including localizations of each stalk)
@@ -427,6 +442,7 @@ Needed by 1 paper (not checked):
 A closed subvariety Y of pure codimension c in a specified ambient scheme X is a set-theoretic complete intersection if its support is the intersection of c hypersurfaces in X. Affinely this means its defining radical ideal is the radical of an ideal generated by c elements; in projective space the equations are homogeneous, possibly of different degrees. Equality of reduced supports is required, not equality of the original closed subscheme structures.
 
 Built on: Codimension; Algebraic hypersurface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Perfectoid spaces*, Publications mathématiques de l'IHÉS 116 (2012), 245–313](https://arxiv.org/abs/1111.4914): as Set-theoretic complete intersection (closed subvarieties cut out set-theoretically by codimension-many projective hypersurfaces)
@@ -436,6 +452,7 @@ Needed by 1 paper (not checked):
 At a compact open level K, the Shimura stack is the stack retaining the stabilizers of the Shimura quotient. In the finite-refinement setting, choose a normal neat subgroup K₁⊂K and define it as [Sh_{K₁}/(K/K₁)], with different such refinements giving equivalent stacks.
 
 Built on: Neat subgroup; Quotient stack; Shimura variety.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarietiesPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower); [ShimuraVarieties §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Shimura stack at non-neat level (possibly non-neat prime-to-p levels)
@@ -445,6 +462,7 @@ Needed by 1 paper (not checked):
 Fix an affine root apartment and a base alcove. For each root direction, remove the critical strip between the two adjacent affine-root walls of that direction bounding the band containing the base alcove; the connected remaining regions are the shrunken Weyl chambers. With the negative-base-alcove normalization in the input these strips are −1<⟨v,α⟩<0 for positive roots of the reduced affine root system; boundary inclusion does not affect whether an open alcove lies entirely in a chamber.
 
 Built on: Bruhat–Tits building; Relative root system.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeckeStacksAndLocalShtukasPartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Xuhua He, *Cordial elements and dimensions of affine Deligne–Lusztig varieties*, Forum of Mathematics, Pi (2021)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A0F34FDF4105CBC68BD961812700E85E): as Shrunken Weyl chamber (opposite base chamber and critical strips −1<⟨v,α⟩<0)
@@ -454,6 +472,7 @@ Needed by 1 paper (not checked):
 A Siegel moduli problem classifies abelian schemes with a polarization of specified type and a symplectic level structure on their torsion or Tate modules. In the prime-to-p isogeny version, morphisms and polarizations are interpreted in the prime-to-p isogeny category and the level is a K^p-orbit of symplectic-similitude identifications of the prime-to-p rational Tate module, invariant as an étale local-system section.
 
 Built on: Abelian scheme; Isogeny of abelian schemes; Polarization of an abelian scheme; Siegel Shimura datum; Weil pairing; Étale fundamental group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PELModuli §M1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (wider); [PELModuli §M1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (wider); [PELModuli §M5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower); [ShimuraVarieties §5.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Siegel moduli problem with prime-to-p level (weak polarization and adelic prime-to-p level with a fixed symplectic lattice)
@@ -464,6 +483,7 @@ Also: Moduli space of principally polarized abelian varieties; A_g.
 The Siegel moduli space A_g is the coarse algebraic moduli space of principally polarized abelian varieties of dimension g. Its complex analytification is Sp_{2g}(Z)\H_g and its dimension is g(g+1)/2; level structures produce finer moduli problems.
 
 Built on: Coarse moduli space; Complex analytification; Principally polarized abelian variety; Siegel upper half-space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PELModuli §M6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (wider); [PELModuli §M6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (wider); [PELModuli §M5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (wider).  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Siegel moduli space (coarse A_g over Q and its complex points)
@@ -473,6 +493,7 @@ Needed by 1 paper (not checked):
 For a rational parabolic with Langlands factors N_P,A_P,M_P and simple weights Δ, put A_{P,t}={a:α(a)>t for all α∈Δ}, where t>0. A Siegel set is a subset U A_{P,t} W with U⊂N_P and W⊂M_PK relatively compact, or its image in a specified homogeneous quotient; open semialgebraic choices give the variant used in definable reduction theory.
 
 Built on: Langlands decomposition; Relative simple root; Homogeneous space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdelicAlgebraicGroups §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Siegel set (open relatively compact semialgebraic factors and strict root inequalities)
@@ -482,6 +503,7 @@ Needed by 1 paper (not checked):
 For a rational symplectic space (V,ψ), the Siegel double space is the space of complex structures J on V_R preserving ψ for which ψ(v,Jw) is positive or negative definite. With the homomorphism h:S→GSp(V,ψ)_R associated to this weight-minus-one homology structure, this conjugacy class and GSp(V,ψ) form the Siegel Shimura datum.
 
 Built on: Hodge homomorphism; Shimura datum; Symplectic similitude group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PELModuli §M5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (same); [PELModuli §M0.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (wider); [ShimuraVarieties §P.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (same).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Symplectic similitude group and Siegel datum (Siegel double space and Hodge embeddings)
@@ -491,6 +513,7 @@ Needed by 1 paper (not checked):
 Also: Siegel space; H_g.  
 The Siegel upper half-space H_g is the set of symmetric g×g complex matrices whose imaginary part is positive definite. It is an open complex manifold in the space of symmetric matrices, with the usual analytic topology.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SiegelModularForms §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SiegelModularForms) (same); [PELModuli §M3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (same).  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Siegel upper half-space (general)
@@ -501,6 +524,7 @@ Also: Singular support; Microsupport; SS(F).
 For a constructible étale complex F on a smooth scheme X over a field, its singular support SS(F) is the smallest closed conical C⊂T*X such that f is locally acyclic relative to h^*F for every C-transversal test pair X←h W→f Y of smooth schemes. Use coefficients prime to the base characteristic in the setting where existence holds, and for perfect complexes over finite local coefficients use derived reduction to the residue field.
 
 Built on: Cotangent transversality; Local acyclicity; Derived inverse image; Derived tensor product.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Singular support (general)
@@ -511,6 +535,7 @@ Also: Small morphism.
 A proper birational morphism of normal schemes is small if its exceptional locus has codimension at least two in the source. It therefore contracts no prime divisor, although it may contract subvarieties of higher codimension.
 
 Built on: Birational morphism.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII); [GroupSchemesOverABase §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase); [LogicAndDefinabilityInNumberTheoryPartII §1.3b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheoryPartII).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Small morphism (proper birational maps with exceptional locus of codimension at least two)

@@ -873,6 +873,7 @@ Needed by 1 paper (not checked):
 A Riemannian metric is boundary rigid within a specified class if every metric in that class with the same boundary distance function is its pullback by a diffeomorphism fixing the boundary pointwise. Local or partial-data versions specify both the observed boundary pairs and the neighborhood on which this isometry is required.
 
 Built on: Boundary distance function; Isometric embedding.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianManifoldsWithConvexBoundary §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary).  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Boundary rigidity (local boundary recovery from partial distances)
@@ -883,6 +884,7 @@ Also: Critical order of a pseudoholomorphic map.
 At an isolated critical point z of a nonconstant pseudoholomorphic map, its branch order is the positive vanishing order of du as a section of Hom_C(TΣ,T_u), where T_u is the extended tangent line. Locally the leading nonconstant term has order ℓ+1 when the branch order is ℓ.
 
 Built on: Generalized normal bundle of a pseudoholomorphic curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Critical order of a pseudoholomorphic map (closed curves and branched covers)
@@ -892,6 +894,7 @@ Needed by 1 paper (not checked):
 Also: Branched covering.  
 A branched covering of oriented surfaces is a continuous map locally equivalent in oriented charts to z↦z^e for a positive integer e, and a covering away from its branch values. Finite branched covers of compact surfaces may be described by a finite covering of the punctured target followed by filling the punctures.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TeichmullerGeometry §0.0g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [BelyiMaps §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [BelyiMaps §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Branched covering (regular finite H-covers compactified over marked points)
@@ -901,6 +904,7 @@ Needed by 1 paper (not checked):
 For a real Cauchy–Riemann operator D on a complex bundle over a closed Riemann surface, its real determinant line is Λ^max_R ker D⊗(Λ^max_R coker D)*. Its canonical orientation is transported from the complex orientation of a complex-linear operator through the affine space of operators with the same symbol.
 
 Built on: Real Cauchy–Riemann operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Canonical orientation of a Cauchy–Riemann operator (closed and nodal curve deformation operators)
@@ -910,6 +914,7 @@ Needed by 1 paper (not checked):
 For an achronal initial set S, its future Cauchy horizon is H⁺(S)=closure(D⁺(S))∖I⁻(D⁺(S)). The past horizon reverses time, and the Cauchy horizon is their union, with closure and chronological past taken in the chosen ambient extension.
 
 Built on: Achronal set; Causal future; Domain of dependence.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [LorentzianGeometry §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [LorentzianGeometry §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Cauchy horizon (future null boundary v=∞ of a vacuum development)
@@ -919,6 +924,7 @@ Needed by 1 paper (not checked):
 A Cauchy hypersurface in a spacetime is a hypersurface met exactly once by every inextendible causal curve. It is achronal; when one works only with a future development, the initial hypersurface is understood as its initial boundary.
 
 Built on: Causal curve; Spacetime.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [LorentzianGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Cauchy hypersurface (initial hypersurface of a vacuum spacetime)
@@ -929,6 +935,7 @@ Also: Causal future set.
 For a subset A of a spacetime, J⁺(A) consists of A and the endpoints of future-directed causal curves starting in A; I⁺(A) uses timelike curves. Past sets reverse the time direction, and a causal diamond is J⁺(p)∩J⁻(q).
 
 Built on: Causal curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Causal future (smooth vacuum spacetime)
@@ -939,6 +946,7 @@ Also: Centered rarefaction fan.
 For a one-dimensional strictly hyperbolic conservation law U_t+F(U)_x=0, a centered i-rarefaction is a self-similar solution U=R(x/t) joining constant states by an integral curve of the ith characteristic field. Within its nonconstant fan, (DF(R)-ξI)R′=0 and λ_i(R)=ξ, with characteristic speed increasing from left to right.
 
 Built on: Rarefaction wave.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CompressibleEulerEquationsPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [HamiltonJacobiAndConservationLaws §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Centered rarefaction wave (two acoustic families of polytropic Euler)
@@ -949,6 +957,7 @@ Also: Regular characteristic development.
 A characteristic development is a solution of a specified hyperbolic field equation whose restriction to the initial characteristic hypersurfaces realizes the prescribed compatible data. Gauge-equivalent geometric developments are identified by diffeomorphisms fixing the data, whereas a gauge-fixed development carries the chosen coordinates and normalization.
 
 Built on: Characteristic initial datum; Einstein–scalar field equation.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CompressibleEulerEquationsPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Characteristic development (Einstein–scalar double-null region regular away from a singular vertex)
@@ -959,6 +968,7 @@ Also: Characteristic initial data.
 For a hyperbolic system, characteristic initial data prescribe the allowed fields on one or more characteristic hypersurfaces, satisfying all constraints intrinsic to those hypersurfaces. At their intersections the prescribed data must agree and obey the relevant compatibility conditions; gauge choices specify which components are freely prescribed.
 
 Built on: Null hypersurface.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CompressibleEulerEquationsPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Characteristic initial data (metric and massless scalar on two transverse null hypersurfaces)
@@ -969,6 +979,7 @@ Also: Lavrentiev curve.
 A rectifiable Jordan curve is chord-arc if the length of the shorter subarc between any x and y is at most C|x-y| for some finite C independent of x,y. For an embedded arc one uses its unique connecting subarc.
 
 Built on: Intrinsic length distance.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Chord-arc curve (planar and Euclidean-space curves)
@@ -979,6 +990,7 @@ Also: Classical development; Smooth development; Solution development.
 A classical development of positive-density Euler data is a solution on a spacetime region containing the initial set, agreeing with the data, with all points in the future domain of dependence of that set relative to the solution region. Initial sets may contain spacelike and characteristic pieces, and any maximality or continuation property is an additional condition.
 
 Built on: Acoustic metric; Domain of dependence; Isentropic Euler equation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CompressibleEulerEquations §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower); [CompressibleEulerEquationsPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (same); [CompressibleEulerEquationsPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (same); [CompressibleEulerEquationsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Classical development (right-hand initial data and mixed characteristic fan data)
@@ -989,6 +1001,7 @@ Also: q-cluster.
 For a Riemannian manifold with positive density dμ=e^(-W)dvol, a q-cluster is a labelled partition, up to μ-null sets, into q measurable cells of finite weighted perimeter. Its volume vector is (μ(Ω_i)) and its total perimeter is ½Σ_iP_μ(Ω_i), counting each shared interface once.
 
 Built on: Perimeter in a weighted Riemannian manifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GaussianIsoperimetryAndClusters §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Cluster (Gaussian probability measure on R^n)
@@ -999,6 +1012,7 @@ Also: k-sweepout; p-sweepout.
 Fix a cycle space with a specified class λ∈H¹(Z;Z₂); a continuous map Φ:X→Z from a finite parameter complex is a k-sweepout if Φ*(λ^k)≠0. In hypersurface min-max theory Z is the flat-topology component of null-homologous mod-two cycles and λ is its distinguished nonzero degree-one class.
 
 Built on: Cubical complex; Integral cycle space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Cohomological sweepout (finite cubical parameter domains, k≥1)
@@ -1008,6 +1022,7 @@ Needed by 1 paper (not checked):
 Completed minus Heegaard Floer homology is the homology of CF^-⊗_{F[U]}F[[U]], and completed infinity homology uses CF^∞⊗_{F[U,U^(-1)]}F((U)). Completion is performed at chain level with the indicated coefficient rings; the ordinary plus version is retained for U-locally nilpotent complexes.
 
 Built on: Heegaard Floer chain complex; Heegaard Floer homology.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Completed Heegaard Floer homology (F=F₂, closed oriented three-manifolds with Spinᶜ structure)
@@ -1018,6 +1033,7 @@ Also: Conformal vector field.
 A vector field X on a pseudo-Riemannian manifold is conformal Killing when L_Xg=2ψg for a scalar function ψ. It is homothetic when ψ is constant, and along a null hypersurface the same equation may instead be imposed only on its degenerate induced tensor.
 
 Built on: Induced metric; Lie derivative; Null hypersurface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Conformal Killing vector field (homothety ψ=1 along an incoming null cone)
@@ -1027,6 +1043,7 @@ Needed by 1 paper (not checked):
 Also: Welding homeomorphism.  
 For a Jordan curve on the Riemann sphere, choose conformal parametrizations f:D→Ω and g:D*→Ω* of its complementary domains. The welding homeomorphism is f⁻¹∘g on the boundary circle, and is considered up to pre- and post-composition by the boundary Möbius maps arising from changing the parametrizations.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Conformal welding (planar Jordan curve with bounded interior)
@@ -1035,6 +1052,7 @@ Needed by 1 paper (not checked):
 
 A geometric cubical complex is a collection of cubes and their faces such that all faces are included and the intersection of two cubes is either empty or a common face. Its realization is their union, a subcomplex is a face-closed subcollection, and its dimension is the supremum of cube dimensions.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CombinatorialHeegaardFloer §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer); [RiemannianGeometry §R4.9.6e](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry).  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Cubical complex (finite subcomplexes of subdivisions of [0,1]^m)
@@ -1044,6 +1062,7 @@ Needed by 1 paper (not checked):
 A closed minimal hypersurface is degenerately stable if its normal second-variation form is nonnegative and its Jacobi operator has nonzero kernel. If the definition is applied to the full two-sided double cover of a one-sided hypersurface, all normal variations on that cover are tested.
 
 Built on: Jacobi operator of a minimal hypersurface; Minimal hypersurface; Stable minimal hypersurface; Two-sided double cover of a hypersurface.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §R5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [MinimalSurfaces §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Degenerately stable minimal hypersurface (two-sided closed hypersurfaces; full double-cover test for one-sided ones)
@@ -1054,6 +1073,7 @@ Also: Integral Dehn surgery; Integer surgery.
 Dehn surgery on a link in an oriented three-manifold removes tubular solid-torus neighborhoods and glues solid tori back so that each new meridian maps to a specified primitive slope on the boundary torus. An integral framing relative to a chosen longitude λ gives slope λ+nμ, where μ is the meridian and n is the framing integer.
 
 Built on: Link framing.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Integral Dehn surgery (integrally framed links in S³, preferred zero-linking longitudes)
@@ -1062,6 +1082,7 @@ Needed by 1 paper (not checked):
 
 For a complex vector bundle E of rank r, its determinant line bundle is det E=Λ^r_C E. Its transition functions are the determinants of the transition matrices of E, with det of a rank-zero bundle the trivial line.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CharacteristicClasses §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Determinant line bundle (complex tangent and generalized normal bundles of curves)
@@ -1072,6 +1093,7 @@ Also: Determinant line bundle.
 For a Spinᶜ structure with principal bundle P, its determinant line is the associated complex line for the character Spinᶜ(n)→U(1), [a,z]↦z². The characteristic class c₁(s) is the first Chern class of this line.
 
 Built on: First Chern class; Spinᶜ structure.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SeibergWittenTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [FourManifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Determinant line bundle (three-manifolds and four-dimensional cobordisms)
@@ -1081,6 +1103,7 @@ Needed by 1 paper (not checked):
 Also: Dirichlet class.  
 The holomorphic Dirichlet space on the unit disk consists of holomorphic functions f for which |f(0)|²+∫_D|f′|²dxdy is finite. The integral alone is a seminorm with constants in its kernel; specifying the basepoint value gives the full norm.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Dirichlet space (holomorphic logarithm of a Riemann-map derivative)
@@ -1089,6 +1112,7 @@ Needed by 1 paper (not checked):
 
 A real distribution T is nonpositive if T(φ)≤0 for every nonnegative compactly supported smooth test function φ. Inequalities between distributions are defined by applying this criterion to their difference.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HamiltonJacobiAndConservationLaws §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws); [YangMillsConnectionsAndCaloricGauge §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge); [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Distributional inequality (mechanical entropy production ∂tη+div q≤0)
@@ -1099,6 +1123,7 @@ Also: Tensor divergence.
 The divergence of a covariant tensor with respect to a metric connection is the contraction of its covariant derivative against the inverse metric in the chosen tensor slot. For a symmetric covariant two-tensor k, (div k)_j=g^(iℓ)∇_ℓ k_ij, fixing the sign and slot convention.
 
 Built on: Covariant derivative of a tensor field; Induced metric.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LorentzianGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry); [SemiRiemannianFoundations §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations); [LocalVariationalFieldTheory §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Tensor divergence (Riemannian second fundamental form in the vacuum momentum constraint)
