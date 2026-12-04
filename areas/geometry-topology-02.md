@@ -1,576 +1,86 @@
-# Geometry & topology: definitions 101 to 200 of 278
+# Geometry & topology: definitions 101 to 200 of 1633
 
 Ordered by the number of papers that need the definition. [All areas](README.md) · [searchable version](https://cbirkbeck.github.io/definitions-census/)
 
-### Domain of a Whitney polygon
+### Hermitian metric on a holomorphic line bundle
 
-Also: Domain.  
-In a Heegaard multi-diagram, a domain is an integral two-chain in the complementary regions whose boundary along the attaching curves connects the prescribed corner generators. For a represented disk or polygon its coefficients are intersections with point divisors in the symmetric product; a periodic domain has no corner boundary, with basepoint multiplicities normalized as specified.
+Also: Hermitian line bundle; Chern curvature form; First Chern form.  
+A Hermitian metric h on a holomorphic line bundle L is a smooth family of Hermitian inner products on its fibres. Its Chern curvature form is the closed real (1,1)-form given locally by -(i/2π)∂∂̄log|s|_h² for a nonvanishing local holomorphic section s, and it represents c₁(L) in de Rham cohomology.
 
-Built on: Heegaard diagram; Pseudoholomorphic polygon; Whitney disk in Lagrangian Floer theory.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [CombinatorialHeegaardFloer §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer); [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
-Needed by 1 paper (not checked):
+Built on: Holomorphic line bundle.  
+Needed by 4 papers (not checked):
 
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Domain (disks, polygons and periodic domains)
+- [Tristan C. Collins, Yang Li, *Complete Calabi–Yau metrics in the complement of two divisors*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0020): as Hermitian metric on a line bundle (curvature -dd^c log h^(1/2) with the paper's d^c normalization)
+- [Xinyi Yuan, *Arithmetic bigness and a uniform Bogomolov-type result*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.2): as First Chern form and semipositive metric (semipositive smooth and continuous hermitian metrics)
+- [Ziyang Gao, Philipp Habegger, *Heights in families of abelian varieties and the Geometric Bogomolov Conjecture*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p03): as Chern form (c1=-(i/2pi) partial bar-partial log norm-squared)
+- [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as First Chern form (c_1 of a Hermitian line bundle on a complex orbifold as −dd^c log‖s‖^2)
 
-### Double-null coordinate metric
+### Holomorphic differential form
 
-Also: Double-null metric coefficients.  
-In a double-null coordinate gauge with angular coordinates θ, the metric can be written g=-2Ω²(du⊗dv+dv⊗du)+γ_AB(dθ^A-b^A dv)(dθ^B-b^B dv), where Ω>0 and γ is positive definite. The null generators L=∂v+b^A∂A and L̄=∂u then satisfy g(L,L̄)=-2Ω²; putting the shift on du instead is the exchanged gauge.
+Also: Holomorphic p-form; Holomorphic k-form.  
+A holomorphic p-form on a complex manifold X is a holomorphic section of Ω^p_X=Λ^pT*^{1,0}X: in holomorphic coordinates Σ_{|I|=p}f_Idz_I with holomorphic coefficients, transforming by the exterior power of the Jacobian. Holomorphic n-forms (n=dim_C X) are the holomorphic sections of the canonical bundle, which a nowhere-vanishing one trivializes.
 
-Built on: Double-null foliation; Double-null shift vector; Induced metric; Null lapse.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SemiRiemannianFoundations §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations); [LorentzianGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry).  
-Needed by 1 paper (not checked):
+Built on: Holomorphic vector bundle; Canonical bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same); [ComplexManifolds §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (narrower).  
+Needed by 4 papers (not checked):
 
-- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Double-null metric coefficients (vacuum gauge with e₃=L̄ and e₄=Ω⁻²L)
+- [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Holomorphic differential form (general; nowhere-vanishing top forms)
+- [Jason D. Lotay, Felix Schulze, Gábor Székelyhidi, *Ancient solutions and translators of Lagrangian mean curvature flow*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-023-00143-5): as Holomorphic volume form (the standard nowhere-vanishing n-form dz₁∧…∧dz_n on C^n (fixed normalization))
+- [Claudio Llosa Isenrich, Pierre Py, *Subgroups of hyperbolic groups, finiteness properties and complex hyperbolic lattices*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01223-3): as Holomorphic one-form (p=1 on compact Kähler manifolds)
+- [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Holomorphic differential form (holomorphic 2-forms on K3 surfaces and 3-forms on Calabi–Yau threefolds)
 
-### Double-null shift vector
+### Homology sphere
 
-Also: Double-null shift; Angular shift.  
-In a double-null coordinate gauge, the angular shift b is the vector tangent to the cuts that corrects one coordinate vector to be orthogonal to the cuts, such as L̄=∂u+b when the metric contains dθ^A-b^Adu. Its covector is b_A=h_AB b^B, and the coordinate side carrying the shift is a gauge choice.
+Also: Rational homology sphere; Integral homology sphere; Q-homology sphere; R-homology sphere.  
+For a coefficient ring R, an R-homology n-sphere is a closed connected oriented n-manifold M with H_*(M;R)≅H_*(S^n;R), i.e. R in degrees 0 and n and zero otherwise. Integral homology spheres take R=Z and rational ones R=Q; a closed oriented 3-manifold is a rational homology sphere exactly when b₁(M)=0.
 
-Built on: Double-null foliation; Induced metric.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SemiRiemannianFoundations §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations).  
-Needed by 1 paper (not checked):
+Built on: Betti number.  
+Needed by 4 papers (not checked):
 
-- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Shift vector (shift in u direction, b_A=u b̃_A and h=u²h̃)
+- [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Rational homology sphere (rational coefficients, n=3; for Seifert manifolds equivalently genus-zero base and nonzero orbifold degree)
+- [Sungkyung Kang, JungHwan Park, Masaki Taniguchi, *Exotic Dehn twists and homotopy coherent group actions*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01378-1): as Integral homology 3-sphere (integral homology 3-spheres); Rational homology 3-sphere (rational homology 3-spheres)
+- [Siqi He, Richard Wentworth, Boyu Zhang, *\(\mathbb{Z}/2\) harmonic 1-forms, ℝ-trees, and the Morgan-Shalen compactification*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01425-5): as Rational homology sphere (rational, dimension three)
+- [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Homology sphere (rational and integral, dimension three)
 
-### Double-well potential
+### Integer rectifiable current
 
-A double-well potential is a real function W with two distinguished equal-depth minima, usually shifted so their value is zero and W≥0. In the nondegenerate smooth variant W is smooth, vanishes only at the two wells and has positive second derivative there; symmetry, well locations and curvature normalization are additional choices.
+Also: Integer-multiplicity rectifiable current.  
+A finite-mass k-current is integer rectifiable if it is integration over a countably k-rectifiable set with integer multiplicity and measurable orientation; for metric currents, equivalently T=Σ_iρ_{i#}[[θ_i]] with ρ_i:K_i→X bi-Lipschitz on compact K_i⊂R^k, θ_i∈L¹(R^k;Z), and M(T)=Σ_iM(ρ_{i#}[[θ_i]]). No boundary condition is imposed; integral currents are integer rectifiable currents whose boundary has finite mass.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Built on: Integration current; Pushforward of a current; Mass of a current.  
+Needed by 4 papers (not checked):
 
-- [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Double-well potential (even wells ±1; W″(±1)=2; unique interior maximum at zero)
+- [Giuliano Basso, Denis Marti, Stefan Wenger, *Geometric and analytic structures on metric spaces homeomorphic to a manifold*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0064): as Integer rectifiable current (metric currents, bi-Lipschitz parametrizations)
+- [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Integer rectifiable current (finite-mass class R_m(Σ) in a C^(3,α) submanifold, representatives of mod-p classes)
+- [Zhenhua Liu, *On a conjecture of Almgren: area-minimizing submanifolds with fractal singular sets*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.3): as Integer rectifiable current (d-currents on a Riemannian manifold)
+- [Paul Minter, Neshan Wickramasekera, *A structure theory for stable codimension 1 integral varifolds with applications to area minimising hypersurfaces mod 𝑝*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1032): as Rectifiable current (integer multiplicity, locally finite mass, Euclidean)
 
-### Einstein–scalar field equation
+### Intrinsic length distance
 
-Also: Einstein–scalar field system; Einstein–massless-scalar system.  
-For a Lorentzian metric and a real massless scalar φ, the zero-cosmological-constant system with coupling κ is Ric-(R/2)g=κ(dφ⊗dφ-(1/2)|dφ|_g²g) and □_gφ=0. In dimension greater than two its metric equation is equivalently Ric=κ dφ⊗dφ.
+Also: Intrinsic arclength distance.  
+For a subset S of a metric space, define its intrinsic extended distance by the infimum of the lengths of continuous rectifiable curves in S joining the two points, with infimum of the empty set equal to infinity; it is finite on each rectifiably path-connected component. On a rectifiable Jordan curve of length L, a once-around arclength parametrization identifies this distance with min(|s−t|, L−|s−t|) for s,t in [0,L], with the endpoints identified.
 
-Built on: Lorentzian metric; Ricci tensor; Scalar curvature; Scalar-field stress-energy tensor; Wave operator of a Lorentzian metric.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Tau Ceti roadmaps: roadmaps use it without defining it. Places: [RiemannianGeometry §R4.9.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [RiemannianGeometry §R7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [QuantumFoundations §9.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations).  
+Needed by 4 papers (checked and corrected):
 
-- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Einstein–scalar field system (four-dimensional massless field, κ=1)
+- [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Intrinsic distance (planar domains and their rescalings)
+- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Intrinsic arclength distance (shorter-subarc distance on a Jordan curve)
+- [Ulrich Menne, Christian Scharrer, *A priori bounds for geodesic diameter. Part III. A Sobolev–Poincaré inequality and applications to a variety of geometric variational problems*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0051): as Geodesic distance (boundedly compact metric spaces such as closed subsets of R^n, values in [0,∞]; geodesic diameter as its supremum)
+- [Conghan Dong, Antoine Song, *Stability of Euclidean 3-space for the positive mass theorem*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01302-z): as Induced length metric (induced length metric on a closed subset with smooth boundary (complement of a smooth domain) of a Riemannian 3-manifold)
 
-### Entropy solution of a conservation law
+### Jacobi field on a minimal hypersurface
 
-Also: Entropy solution; Admissible bounded weak solution.  
-For a conservation law and a specified collection of entropy–flux pairs (η,q), an entropy solution is a weak solution satisfying ∂tη(U)+div q(U)≤0 in distributions for every pair in that collection. Initial data are imposed through a trace or the corresponding initial term in the integrated inequality.
+Also: Jacobi field.  
+A normal Jacobi field on a minimal hypersurface is a smooth section of its normal bundle annihilated by the Jacobi operator. With a chosen global unit normal it is fν with Lf=0; positivity refers to f relative to that chosen normal or to a specified two-sided cover.
 
-Built on: Distributional inequality; Mechanical entropy pair for isentropic Euler; Weak solution of a conservation law.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HamiltonJacobiAndConservationLaws §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower); [HamiltonJacobiAndConservationLaws §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower).  
-Needed by 1 paper (not checked):
+Built on: Jacobi operator of a minimal hypersurface; Minimal hypersurface; Normal bundle; Two-sided double cover of a hypersurface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [MinimalSurfaces §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces); [MinimalSurfaces §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces); [MinimalSurfaces §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
+Needed by 4 papers (checked):
 
-- [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Entropy solution (bounded isentropic Euler weak solution with only mechanical entropy required)
-
-### Euler characteristic
-
-For a finite CW complex, the Euler characteristic is the alternating sum of its numbers of cells in each dimension. Equivalently it is the alternating sum of the dimensions of rational homology when these are finite and vanish outside finitely many degrees.
-
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicTopology §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [AlgebraicTopology §8.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [HeegaardFloer §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Euler characteristic (compact smooth four-manifolds)
-
-### Euler class of an orbifold vector bundle
-
-Also: Orbifold Euler class.  
-For an oriented rank-r real orbifold vector bundle, its Euler class is the pullback of its Thom class by the zero section in orbifold cohomology. Rational coefficients permit the usual pairing with orbifold or virtual fundamental cycles, incorporating inverse stabilizer orders in integration.
-
-Built on: Orbifold vector bundle; Virtual fundamental cycle.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Orbifold Euler class (oriented obstruction orbibundle paired with a virtual cycle)
-
-### Excess length of an arc
-
-Also: Excess length.  
-For a rectifiable arc γ from x to y in a metric space, its excess length is length(γ)-d(x,y). The normalized excess divides this by length(γ) when that length is positive.
-
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Excess length (Euclidean chord distance; sums over subarcs of a chord-arc curve)
-
-### Exponentially weighted Sobolev space
-
-Also: Exponentially weighted Sobolev space of sections.  
-On a manifold with cylindrical ends and a vector bundle E, W^(k,p,δ)(E) consists of sections η such that e^(δ_j s)η belongs to W^(k,p) on the jth end and η is Sobolev on compact subsets. End coordinates, bundle trivializations and the weight vector δ are fixed; the resulting norm combines an interior Sobolev norm with these weighted end norms.
-
-Built on: Sobolev space of sections.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [AnalyticStableMaps §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps); [SymplecticFieldTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Exponentially weighted Sobolev space of sections (punctured Riemann surfaces, small negative weights, z=e^(-2π(s+it)))
-
-### F-metric in geometric min-max theory
-
-Also: F-metric; Flat-plus-varifold metric.  
-On finite varifolds over a compact Riemannian manifold, the bounded-Lipschitz distance is sup{|∫f dV-∫f dW|:||f||∞≤1, Lip(f)≤1}, for a chosen Grassmann-bundle metric. The F-distance on rectifiable currents is their flat distance plus this distance between associated varifolds; on finite-perimeter sets it is the volume of the symmetric difference plus this distance between their boundary varifolds.
-
-Built on: Flat norm; Set of finite perimeter; Varifold.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as F-metric (compact ambient manifold, integral mod-two cycles and sets)
-
-### Facet
-
-A facet of a convex polyhedron is a face of codimension one in its affine hull. It is the intersection with a supporting hyperplane that gives a maximal proper face.
-
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MixedAndNonconformingFiniteElements §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedAndNonconformingFiniteElements) (narrower); [TensorProductCombinatorics §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TensorProductCombinatorics) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Facet (full-dimensional cells in R^n with at most q-1 facets)
-
-### Fermi coordinate
-
-Also: Normal coordinate about a hypersurface.  
-Fermi coordinates near an embedded submanifold are obtained by applying the ambient exponential map to its normal bundle on a domain where this map is injective. For a cooriented hypersurface they take the form (y,z)↦exp_y(zν_y), with z signed distance and metric g_z+dz².
-
-Built on: Normal bundle; Signed distance function.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianManifoldsWithConvexBoundary §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Fermi coordinate (normal tubes of hypersurfaces in Allen–Cahn sheet estimates)
-
-### Finite total extrinsic curvature
-
-Also: Finite total curvature.  
-A smooth immersed surface has finite total extrinsic curvature if ∫|II|²dA is finite. For a minimal surface in hyperbolic three-space this equals twice ∫|K+1|dA, so finiteness is equivalent to finiteness of the squared principal-curvature integral.
-
-Built on: Mean curvature; Minimal surface; Second fundamental form.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MinimalSurfaces §Layer 9 (MS9)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [MinimalSurfaces §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Finite total curvature (minimal surfaces in hyperbolic space, including higher codimension)
-
-### First Chern number
-
-For a complex vector bundle E on X and an integral two-dimensional homology class A, its first Chern number on A is ⟨c₁(E),A⟩. For a map from a closed oriented surface this is the evaluation on its pushed-forward fundamental class.
-
-Built on: First Chern class.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GromovWittenTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [DGFloer §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower); [HeegaardFloer §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as First Chern number (E=(TM,J), symplectic homology classes)
-
-### First variation of a varifold
-
-The first variation of a k-varifold V is the functional δV(X)=∫_{G_k(M)}div_P X(x)dV(x,P) on compactly supported C¹ ambient vector fields. This is the infinitesimal change of mass under the local flow of X, with compact support used when total mass is infinite.
-
-Built on: Tangential divergence; Varifold.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider).  
-Needed by 1 paper (not checked):
-
-- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as First variation of a varifold (Euclidean integral hypersurface varifolds)
-
-### Flat associated vector bundle
-
-Also: Associated flat vector bundle.  
-For a principal covering P→X with discrete structure group G and a representation ρ:G→GL(V), the flat associated bundle is (P×V)/G with its locally constant transition functions. Equivalently a representation of π₁(X) gives (X̃×V)/π₁(X), with the quotient action fixed to realize the chosen monodromy convention.
-
-Built on: Regular covering.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same); [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Flat associated vector bundle (real finite-group representations twisted with a complex normal bundle)
-
-### Flat chain
-
-For a specified normed coefficient group, a flat k-chain is an element of the completion of polyhedral or appropriately rectifiable k-chains in the flat norm. Local flat chains use the corresponding local completion, with boundary extended continuously.
-
-Built on: Flat norm; Polyhedral chain.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Flat chain (two-chains in hyperbolic space via local Euclidean models)
-
-### Flat defining function of a closed set
-
-Also: Flat smooth defining function for a closed set.  
-A flat defining function for a closed subset K of a smooth manifold is a nonnegative smooth function h with zero set exactly K and every derivative vanishing on K. Quantitative versions prescribe bounds for derivatives by arbitrary powers of distance to K and may impose an overall smallness parameter.
-
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Flat smooth defining function for a closed set (h on R^ℓ, positive on its complement, all-order distance estimates and C³ smallness)
-
-### Fredholm index of a pseudoholomorphic curve
-
-Also: Index of a pseudoholomorphic curve; Expected dimension of the curve moduli space.  
-The index of an unparametrized closed pseudoholomorphic curve is the real Fredholm index of its full deformation problem, including variation of the domain complex structure. In real target dimension 2n it is (n-3)χ(Σ)+2⟨c₁(TM,J),u_*[Σ]⟩, and m marked points add 2m.
-
-Built on: Euler characteristic; First Chern number; Linearized Cauchy–Riemann operator.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Index of a pseudoholomorphic curve (unmarked closed curves)
-
-### Fredholm regular pseudoholomorphic curve
-
-Also: Fredholm regular curve; Regular pseudoholomorphic curve.  
-A pseudoholomorphic curve is Fredholm regular for an unparametrized moduli problem if the full linearized equation, including permitted variations of the domain complex structure and modulo reparametrizations, is surjective. For closed nonconstant curves this is expressed by surjectivity of the normal Cauchy–Riemann operator on the corresponding Sobolev completions.
-
-Built on: Moduli space of pseudoholomorphic curves; Normal Cauchy–Riemann operator; Sobolev space of sections.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §2.24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Fredholm regular curve (closed curves with varying domain complex structure)
-
-### Gagliardo seminorm
-
-Also: Homogeneous fractional Sobolev seminorm; Slobodeckij seminorm.  
-For 0<s<1 and 1≤p<∞ on a domain Ω⊂R^n, the homogeneous fractional Sobolev seminorm is [f]_(s,p)^p=∫_Ω∫_Ω |f(x)-f(y)|^p/|x-y|^(n+sp) dxdy. Manifold versions use distance and volume locally, with equivalent chart constructions and a fixed multiplicative normalization.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorsOnBochnerSpaces §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorsOnBochnerSpaces) (wider); [BoundaryIntegralEquationsAndBoundaryElements §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [ClassicalApproximationSpaces §CA-D07](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalApproximationSpaces) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Homogeneous fractional Sobolev seminorm (s=1/2, p=2, null-direction and angular mixed seminorms)
-
-### Galois outer action on a geometric fundamental group
-
-Also: Galois outer action.  
-For a geometrically connected variety X over K, the geometric-to-arithmetic étale fundamental-group exact sequence induces Gal(K̄/K)→Out(π₁^ét(X_K̄)). An element acts by conjugation by any lift to π₁^ét(X), and changing the lift changes this automorphism by an inner one.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleCohomologyFoundations §F.0.A2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (wider); [BelyiMaps §12.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (wider); [BelyiMaps §12.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [InverseGaloisAndArithmeticFundamentalGroups §IG.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Galois outer action (geometric groups of punctured curves)
-
-### Generalized mean curvature of a varifold
-
-Also: Generalized mean curvature; Weak mean curvature.  
-A varifold with locally bounded first variation has generalized mean curvature H if the absolutely continuous part of δV relative to its weight is -H times that weight. In the no-generalized-boundary variant, δV(X)=-∫g(H,X)d||V|| for all compactly supported C¹ X, with H locally integrable and no singular remainder.
-
-Built on: First variation of a varifold; Weight measure of a varifold.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
-Needed by 1 paper (not checked):
-
-- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Generalized mean curvature (integral varifolds with no singular first-variation part, H in L^p)
-
-### Generalized normal bundle of a pseudoholomorphic curve
-
-Also: Generalized normal bundle; Generalized complex normal bundle.  
-For a nonconstant pseudoholomorphic map u from a Riemann surface, extend im du across its isolated critical points to the complex tangent line subbundle T_u⊂u*TM. Its generalized normal bundle is the quotient u*TM/T_u, or a chosen complex complement N_u representing that quotient.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Generalized normal bundle (branched covers of immersed curves, N_(v∘φ)=φ*N_v)
-
-### Generic pointed curve
-
-A smooth proper pointed curve over a field K is generic in moduli when its classifying map Spec K→M_(g,n) factors through the generic point of the specified irreducible moduli stack over the base field. This is a generic-point condition, stronger than informal general-position or very-general terminology.
-
-Built on: Moduli stack of pointed curves.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §Layer 10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same).  
-Needed by 1 paper (not checked):
-
-- [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Generic pointed curve (generic point of M_(g,n,Q))
-
-### Geodesic exit time
-
-Also: Travel time; Lens length.  
-For inward unit boundary data (p,v), the exit time is the first positive time at which the launched geodesic reaches the boundary again and leaves the interior. Set it to +∞ if it remains trapped, and specify tangential or glancing behavior separately if strict convexity is unavailable.
-
-Built on: Unit tangent bundle.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianManifoldsWithConvexBoundary §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (wider).  
-Needed by 1 paper (not checked):
-
-- [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Geodesic exit time (strictly convex Riemannian boundary)
-
-### Geodesic scattering relation
-
-Also: Scattering relation.  
-For a Riemannian manifold with boundary, the geodesic scattering relation sends an inward unit boundary vector to the first exit point and outward unit tangent of its launched geodesic. It is a partial map defined on data with a returning geodesic; the travel time is separate information.
-
-Built on: Geodesic exit time; Unit tangent bundle.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianManifoldsWithConvexBoundary §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Scattering relation (strictly convex boundary, possibly trapped data)
-
-### Geometric cone
-
-Also: Dilation-invariant cone.  
-A subset C of a vector space is a cone with vertex zero if λC=C for every λ>0. Its link is C∩S^(N-1) after choosing a Euclidean norm; specifying a smooth link, orientation, multiplicity or minimizing property is additional data.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [Varifolds §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Cone (multiplicity-one oriented hypercone with smooth closed link)
-
-### Global hyperbolicity
-
-A smooth spacetime is globally hyperbolic if it is strongly causal and every causal diamond J⁺(p)∩J⁻(q) is compact. Strong causality requires arbitrarily small neighborhoods that no causal curve can leave and subsequently reenter.
-
-Built on: Causal curve; Causal future; Spacetime.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [LorentzianGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
-Needed by 1 paper (not checked):
-
-- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Global hyperbolicity (smooth vacuum interior)
-
-### Grid diagram
-
-Also: Toroidal grid diagram.  
-A toroidal grid diagram specifies an oriented link by O and X markings, horizontal O-to-X segments, and vertical X-to-O segments crossing above horizontal ones. In the free-marking variant there is one O in each row and column, at most one X in each, no doubly marked square, and each X-less row and X-less column meet at a free O whose segments are omitted.
-
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CombinatorialHeegaardFloer §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer); [CombinatorialHeegaardFloer §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer); [CombinatorialHeegaardFloer §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Grid diagram (grid diagrams with at least one free O)
-
-### Gromov compactification
-
-Also: Stable-map compactification.  
-For fixed genus, markings and homology class, the Gromov compactification of a pseudoholomorphic-curve moduli problem includes stable nodal maps and uses convergence after reparametrization, smooth off bubbling and nodal points, with neck collapse and preservation of total energy. Where the ambient compactness hypotheses hold, this yields the stable-map compactification; the topology is part of the construction.
-
-Built on: Moduli space of pseudoholomorphic curves; Stable nodal pseudoholomorphic map; Symplectic area.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Gromov compactification (closed symplectic target and stable covers of a fixed curve)
-
-### Handle attachment
-
-An n-dimensional k-handle is D^k×D^(n-k), attached to the boundary of an n-manifold along a framed embedding S^(k-1)×D^(n-k). The resulting manifold is smoothed along the corners, and the attaching framing is part of the data.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same); [MorseTheory §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Handle attachment (one-, two- and three-handles in four-dimensional cobordisms)
-
-### Hardt–Simon foliation
-
-For an oriented area-minimizing hypercone with isolated vertex, a Hardt–Simon foliation on either complementary component consists of the positive dilations of a smooth area-minimizing hypersurface asymptotic to the cone, each radial ray meeting a leaf once. The initial leaf is determined up to dilation in the standard setting, and a leading asymptotic coefficient may be used to fix its scale.
-
-Built on: Area-minimizing hypersurface; Blow-down limit of a current; Geometric cone.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Hardt–Simon foliation (two sides of a strictly minimizing cone, first Jacobi mode normalized)
-
-### Heegaard diagram
-
-A Heegaard diagram for an oriented three-manifold is a closed oriented surface with two systems of disjoint attaching curves bounding compressing disks in the two handlebodies of a Heegaard splitting. Pointed and multi-pointed variants add basepoints away from the curves and the corresponding extra curves for compression-body or punctured-handlebody presentations.
-
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [CombinatorialHeegaardFloer §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer) (narrower); [HeegaardFloer §6.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Heegaard diagram (pointed, multi-pointed and polygon multi-diagrams)
-
-### Heegaard Floer chain complex
-
-For an admissible pointed Heegaard diagram and Spinᶜ structure s, CF^- is the free F[U]-complex on intersection generators representing s, with differential summing rigid pseudoholomorphic Whitney disks weighted by U^(n_z). The infinity complex inverts U, the plus complex is the quotient by CF^-, and the hat complex sets U to zero in the minus model, with the appropriate grading normalization.
-
-Built on: Admissible Heegaard diagram; Heegaard diagram; Pseudoholomorphic curve count; Spinᶜ structure; Whitney disk in Lagrangian Floer theory.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [CombinatorialHeegaardFloer §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Heegaard Floer chain complex (minus, infinity and plus theories over F₂)
-
-### Heegaard Floer cobordism map
-
-A Spinᶜ cobordism (W,t) induces maps on the corresponding Heegaard Floer theories by composing the handle maps: canonical one- and three-handle operations and holomorphic-triangle maps for two-handles. Source and target structures are the boundary restrictions of t, with coefficient, orientation and grading conventions fixed.
-
-Built on: Handle attachment; Heegaard Floer homology; Pseudoholomorphic polygon; Smooth oriented cobordism; Spinᶜ structure.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [HeegaardFloer §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Heegaard Floer cobordism map (completed minus/infinity and ordinary plus maps over F₂)
-
-### Heegaard Floer grading
-
-Also: Floer grading.  
-The relative grading of generators in a Spinᶜ summand is determined by gr(x)-gr(y)=μ(φ)-2n_z(φ), interpreted modulo the divisibility of c₁(s) when needed. For torsion Spinᶜ structures the absolute rational lift is normalized so the bottom of HF⁺(S³) has degree zero and the highest generator of HF⁻(S³) has degree -2, with U of degree -2.
-
-Built on: First Chern class; Heegaard Floer homology; Maslov index; Spinᶜ structure; Whitney disk in Lagrangian Floer theory.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [HeegaardFloer §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Floer grading (completed minus/infinity and ordinary plus theories over F₂)
-
-### Heegaard Floer homology
-
-Heegaard Floer homology is the homology of the Heegaard Floer chain complex of a closed oriented three-manifold with Spinᶜ structure. Its minus, infinity, plus and hat versions retain their U action and relative or absolute grading, with completion specified separately.
-
-Built on: Heegaard Floer chain complex; Spinᶜ structure.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [CombinatorialHeegaardFloer §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Heegaard Floer homology (minus, infinity and plus theories used in surgery formulas)
-
-### Height excess
-
-Also: L² height excess.  
-For a k-varifold V and a comparison set S in a metric ambient space, the squared height excess in B_r(a) is r^(-k-2)∫_{B_r(a)}dist(x,S)²d||V||(x). The unnormalized integral is also used, so the scale and normalization must be stated.
-
-Built on: Weight measure of a varifold.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Height excess (unit-ball excess relative to a Hardt–Simon leaf)
-
-### Higher direct image local system
-
-Also: Cohomology local system.  
-For a locally topologically trivial family π:X→B and a local system V whose fibre cohomology forms a local system, R^iπ_*V is the ith derived sheaf direct image. Under the fibre-identification hypotheses its stalk is H^i(X_b;V|_(X_b)) and path transport moves both the fibre and coefficients.
-
-Built on: Cohomology with local coefficients.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [MappingClassGroupsAndCanonicalRepresentations §From TauCetiRoadmap.ComplexComparisonPartII](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same); [SchemeAndStackFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
-Needed by 1 paper (not checked):
-
-- [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Higher direct image local system (i=1 for punctured curve families)
-
-### Higher Prym representation
-
-For a finite regular cover of a punctured surface, the subgroup of the pointed mapping class group preserving the covering subgroup acts by uniquely lifting representatives to fix a chosen point over the basepoint. After filling punctures, the induced action on first cohomology of the compactified cover, using inverse pullback for a left action, is a higher Prym representation.
-
-Built on: Branched covering of surfaces; Cohomology with local coefficients; Mapping class group; Punctured surface; Pure mapping class group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same).  
-Needed by 1 paper (not checked):
-
-- [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Higher Prym representation (stabilizer of a surjection π₁(Σ_(g,n))→H up to H-conjugacy)
-
-### Hurwitz space
-
-Also: Hurwitz stratum; Fixed-branching moduli space.  
-A Hurwitz space parametrizes isomorphism classes of finite branched holomorphic coverings of Riemann surfaces with fixed degree and specified ramification data. The target, branch values and markings may be fixed or allowed to vary, and the convention about labeling branch values and their preimages is part of the moduli problem.
-
-Built on: Branched covering of surfaces; Ramification profile.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower); [InverseGaloisAndArithmeticFundamentalGroups §IG.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower); [MordellLawrenceVenkatesh §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (narrower); [MotivicStructuresInModuliOfCurves §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Hurwitz space (fixed closed target, varying distinct critical values, prescribed local multiplicities)
-
-### Hyperbolic convex hull
-
-The hyperbolic convex hull of a set of ideal boundary points is the intersection of closed hyperbolic half-spaces whose ideal closures contain the set. Equivalently it is the closed geodesically convex hull of geodesics joining pairs of distinct prescribed ideal points.
-
-Built on: Asymptotic boundary.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FuchsianOrbifoldsPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Hyperbolic convex hull (ideal Jordan curves in hyperbolic space)
-
-### Hyperbolic dome
-
-Also: Convex hull boundary component.  
-The dome of a domain Ω on the ideal sphere of H³ is the component of the boundary of its hyperbolic convex hull construction facing Ω, equivalently the boundary of the convex hull of the complement of Ω. For a planar Jordan domain in the upper-half-space model it is the envelope of hemispheres based on disks contained in Ω.
-
-Built on: Hyperbolic convex hull.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Hyperbolic dome (two domes bounding the convex hull of a Jordan curve)
-
-### Hypercube of chain complexes
-
-An ℓ-dimensional hypercube of complexes consists of graded modules C^ε at ε∈{0,1}^ℓ and face maps D^η:C^ε→C^(ε+η) of homological degree |η|-1 satisfying the cubical differential relations. Over characteristic two these are Σ_(θ≤η)D^(η-θ)D^θ=0, and shifting vertex degrees by -|ε| makes the sum of all face maps a degree -1 total differential.
-
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Hypercube of chain complexes (Floer surgery hypercubes over F₂, depth filtration -|ε|)
-
-### Incomplete future null infinity
-
-Also: Failure of completeness of future null infinity.  
-In an affine null-geodesic formulation, future null infinity is incomplete if along an asymptotically round outgoing null end with affine cuts S_v, there are v_j→∞ and p_j∈S_(v_j) whose future ingoing null geodesics have uniformly bounded maximal affine length. Their initial tangents are the future ingoing normals orthogonal to the cuts, normalized by g(L,L̄)=-2 against the fixed outgoing affine generator L.
-
-Built on: Asymptotically round null end; Maximal geodesic; Null frame; Null geodesic.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Incomplete future null infinity (operational criterion in a vacuum exterior without conformal compactification)
-
-### Integral current modulo two
-
-An integral current modulo two is a flat chain with Z₂ coefficients that is rectifiable and whose boundary is rectifiable, with the required local or global finiteness of mass and boundary mass. Its reduced multiplicity is zero or one and orientation signs disappear; mass and its associated varifold use this reduced representative.
-
-Built on: Approximate tangent plane; Flat chain; Mass of a current.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Integral current modulo two (finite mass and boundary mass in a compact manifold)
-
-### Integral cycle space
-
-Also: Cycle space.  
-For a manifold M and specified coefficients G, the integral cycle space consists of integral flat chains T with ∂T=0, equipped with the flat topology or an explicitly stronger topology. Its null-homologous subspace consists of those T that bound an integral flat chain in M; this component must be specified in cohomological min-max constructions.
-
-Built on: Flat norm; Integral current; Integral current modulo two.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Cycle space (null-homologous Z₂ hypersurface cycles in a closed connected manifold)
-
-### Intersection form
-
-For an oriented compact 4k-manifold W, its intersection form is the symmetric pairing on middle homology defined by oriented intersections, equivalently by the relative cup product under Poincaré–Lefschetz duality. Over R one quotients by the radical to obtain the nondegenerate form used for the signature and positive index; for a closed manifold this is the usual cup-product pairing on H^(2k).
-
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourManifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [FourManifolds §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [FourManifolds §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Intersection form (four-manifolds with or without boundary, rational squares of characteristic classes when defined)
-
-### Isometric embedding
-
-An isometric embedding of manifolds with metric tensors is a smooth embedding i satisfying i*g_target=g_source. The definition applies to Riemannian or pseudo-Riemannian metrics and also to continuous metric tensors, provided the pullback is defined.
-
-Built on: Induced metric.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §Extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower); [SemiRiemannianFoundations §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Isometric embedding (smooth Lorentzian interior embedded into a continuous Lorentzian extension)
-
-### Isoperimetric cluster
-
-Also: Perimeter-minimizing cluster.  
-An isoperimetric cluster minimizes total perimeter among all labelled clusters with the same prescribed cell-volume vector in the same weighted ambient manifold. Equality of cells and volumes is understood modulo the ambient measure’s null sets.
-
-Built on: Cluster; Perimeter in a weighted Riemannian manifold.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GaussianIsoperimetryAndClusters §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Isoperimetric cluster (Gaussian q-clusters)
-
-### Jacobi indicial root of a minimal cone
-
-Also: Jacobi indicial root; Characteristic exponent.  
-For an n-dimensional Euclidean minimal cone with smooth link Σ, let μ_i be an eigenvalue of -(Δ_Σ+|A_Σ|²). Its Jacobi indicial roots solve γ(γ+n-2)=μ_i, so γ_i^±=-(n-2)/2±√((n-2)²/4+μ_i), and r^γφ_i is the corresponding homogeneous mode.
-
-Built on: Geometric cone; Jacobi operator of a minimal hypersurface; Second fundamental form.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Jacobi indicial root (strictly stable quadratic hypercones; first positive link eigenfunction)
-
-### Jones beta number
-
-Also: Jones β-number; Jones flatness number.  
-For E⊂R^N and a ball or cube Q of scale r, a Jones β-number measures the best normalized distance of E near Q from an affine approximating plane; in the curve sup-norm variant it is c₀r⁻¹ inf_L sup_(x∈E∩aQ)dist(x,L). Dimension of the approximating planes, dilation a, scale r and normalization c₀ are part of the convention, and the empty intersection has β=0.
-
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Jones β-number (affine lines meeting 3Q, r=diam(Q), c₀=2√2/3)
-
-### Junction cone
-
-Also: Cluster junction cone.  
-A junction cone is a dilation-invariant union of interfaces modeling a singular meeting of cells in a perimeter cluster. The standard Y cone consists of three rays at 120 degrees in R², and the T cone consists of the six sectors over the edges of a regular tetrahedron in S²; Euclidean products give higher-dimensional models.
-
-Built on: Cluster; Geometric cone.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GaussianIsoperimetryAndClusters §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower); [GaussianIsoperimetryAndClusters §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Junction cone (Y and T models and their Euclidean products)
+- [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Jacobi field (closed minimal hypersurfaces and their covers)
+- [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Jacobi field (closed minimal hypersurfaces and their covers)
+- [Yangyang Li, Zhihan Wang, *Minimal hypersurfaces for generic metrics in dimension 8*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01333-0): as Jacobi field (C² normal sections killed by the Jacobi operator)
+- [Gábor Székelyhidi, *Uniqueness of certain cylindrical tangent cones*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01445-1): as Jacobi field on a minimal hypersurface (Euclidean minimal hypersurfaces and cones, with growth bounds near the singular set); Jacobi field generated by rotations and translations (Jacobi fields (Az+b)·ν from rotations and translations (normal parts of Euclidean Killing fields))
 
 ### Kerr metric
 
@@ -579,61 +89,25 @@ The Kerr metric with parameters M,a in Boyer–Lindquist coordinates is g=-(1-2M
 
 Built on: Lorentzian metric.  
 Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Needed by 4 papers (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Kerr metric (strictly subextremal rotating interior, 0<|a|<M, r_-<r<r_+, decreasing-r future)
+- [Peter Hintz, *Horizons of some asymptotically stationary space-times*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0058): as Kerr-Newman-de Sitter metric (Kerr–Newman–(anti-)de Sitter family with charge Q and cosmological constant Λ, in Boyer–Lindquist coordinates); Subextremal Kerr-Newman black hole (subextremal Kerr–Newman parameters, Λ=0 and a²+Q²<m² (and subextremal Kerr–Newman–de Sitter))
+- [Stefanos Aretakis, Stefan Czimek, Igor Rodnianski, *The characteristic gluing problem for the Einstein equations and applications*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0030): as Schwarzschild spacetime (a=0 (Schwarzschild, M≥0); its sphere data in a double-null gauge); Kerr spacetime (full family with boosts and translations, parametrized by ADM invariants E>|P|; induced spacelike and sphere data)
+- [Xuantao Chen, Sergiu Klainerman, *Regularity of the future event horizon in perturbations of Kerr*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0052): as Kerr spacetime (subextremal |a|<m, continued regularly across the future outer horizon)
 
-### Lens relation
+### Level set flow
 
-Also: Lens data.  
-The lens data of a Riemannian manifold with boundary consist of its scattering relation together with the geodesic exit time for inward unit boundary vectors. Exit times may be infinite for trapped vectors, while the scattering component is defined only for returning geodesics; comparisons require a specified identification of boundary data.
+Also: Biggest flow; Viscosity level-set flow; Level-set flow; Viscosity level-set mean curvature flow.  
+The level set flow of a closed set Γ₀⊂R^N (or of a closed space-time generator) is the largest weak set flow it generates. That a largest one exists is a theorem. For compact Γ₀ it coincides with the zero set of the viscosity solution u of u_t=|∇u|div(∇u/|∇u|) with Γ₀={u(·,0)=0} (Evans–Spruck, Chen–Giga–Goto; Ilmanen).
 
-Built on: Geodesic exit time; Geodesic scattering relation; Tangential boundary coordinates on the unit tangent bundle.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianManifoldsWithConvexBoundary §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
-Needed by 1 paper (not checked):
+Built on: Weak set flow.  
+Needed by 4 papers (not checked):
 
-- [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Lens relation (tangentially parametrized partial boundary data)
-
-### Lens rigidity
-
-A Riemannian metric is lens rigid in a specified class if equality of lens data with another metric implies a boundary-fixing isometry. Partial or semiglobal versions specify which inward data are observed and which interior region must be recovered.
-
-Built on: Isometric embedding; Lens relation.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianManifoldsWithConvexBoundary §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary); [RiemannianManifoldsWithConvexBoundary §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary).  
-Needed by 1 paper (not checked):
-
-- [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Lens rigidity (semiglobal recovery on a convexly foliated region)
-
-### Levi-Civita connection
-
-For a nondegenerate C¹ pseudo-Riemannian metric, the Levi-Civita connection is the unique torsion-free metric-compatible connection, with coefficients Γ^λ_(μν)=½g^(λρ)(∂μg_(νρ)+∂νg_(μρ)-∂ρg_(μν)). It has one fewer derivative than the metric, so continuous metrics alone do not generally determine it.
-
-Built on: Lorentzian metric.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
-Needed by 1 paper (not checked):
-
-- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Levi-Civita connection (Lorentzian C^N interior and C^(1,α) characteristic boundary)
-
-### Lie derivative
-
-Also: Tensor Lie derivative.  
-The Lie derivative L_XT of a tensor field is the derivative at zero of its pullback by the local flow of X. For a covariant two-tensor it is (L_XT)(Y,Z)=X(T(Y,Z))-T([X,Y],Z)-T(Y,[X,Z]), with the usual analogous rules for other tensor types.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RicciFlow §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Lie derivative (metric and angular tensors along null-coordinate flows)
-
-### Lie-transported frame
-
-Also: Lie-propagated frame.  
-A frame is Lie-transported along a vector field X if each of its vector fields E satisfies [X,E]=0. Equivalently it is transported by the differential of X’s flow; covectors and tensors use the corresponding vanishing Lie derivative.
-
-Built on: Lie derivative.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Lie-propagated frame (angular coordinate frames along a specified coordinate flow)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Level set flow (largest weak set flow, built by iterated removal of regions swept by comparison flows)
+- [Otis Chodosh, J. M. Daniels-Holgate, Felix Schulze, *Mean curvature flow from conical singularities*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01296-8): as Level set flow (closed initial sets in R^{n+1}, biggest flow and barrier construction)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0034): as Level-set flow (closed sets in R^(n+1))
+- [Tang-Kai Lee, Jingze Zhu, *Arnold–Thom conjecture for the arrival time of surfaces*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0039): as Level set flow (closed initial sets in R^(n+1), mainly mean-convex; viscosity characterization included)
 
 ### Linearized Cauchy–Riemann operator
 
@@ -641,114 +115,1084 @@ At a J-holomorphic map u from (Σ,j), the linearized Cauchy–Riemann operator i
 
 Built on: Real Cauchy–Riemann operator.  
 Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
-Needed by 1 paper (not checked):
+Needed by 4 papers (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Linearized Cauchy–Riemann operator (closed curves with the unhalved convention)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Linearized Cauchy–Riemann operator (punctured domains with Lagrangian boundary, asymptotic constraints and domain variations; halved convention; weighted Sobolev realization)
+- [Tobias Ekholm, Vivek Shende, *Skeins on branes*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.30): as Linearized Cauchy–Riemann operator (Lagrangian boundary condition, with domain and parameter variations; transversality as surjectivity)
+- [Nathan Dowlin, *A Spectral Sequence from Khovanov Homology to Knot Floer Homology*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1039): as Cauchy–Riemann operator (linearization at Whitney disks with attaching-torus boundary conditions and strip ends)
 
-### Link framing
+### Lorentzian metric
 
-Also: Integral framing.  
-A framing of a link component in an oriented three-manifold is a homotopy class of trivializations of its oriented normal two-plane bundle. Relative to a chosen reference longitude it is measured by an integer; for links in S³ the surgery matrix has these integers on the diagonal and pairwise linking numbers off-diagonal.
+Also: Metric of index one.  
+A Lorentzian metric on a smooth manifold of dimension n+1≥2 is a symmetric covariant two-tensor that is nondegenerate with signature (-,+,…,+) at every point. Its regularity is specified separately, allowing continuous metrics; classical connection and curvature constructions require additional differentiability.
 
-Built on: Linking number.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [FourManifolds §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
-Needed by 1 paper (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [SemiRiemannianFoundations §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
+Needed by 4 papers (checked):
 
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Link framing (integer framings relative to zero-linking longitudes in S³)
+- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Lorentzian metric (C^N interior, C^(1,α) up to a characteristic cone)
+- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Continuous Lorentzian metric (continuous nondegenerate extension metric in dimension four)
+- [Jan Sbierski, *Lipschitz inextendibility of weak null singularities from curvature blow-up*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01387-0): as Lorentzian manifold (metrics of limited regularity: C⁰, C², locally Lipschitz, on smooth manifolds); Regularity class of a metric (regularity class Γ (C⁰, C², C^k, C^{0,1}_loc) of the metric components in smooth charts)
+- [Peter Hintz, *Horizons of some asymptotically stationary space-times*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0058): as Lorentzian metric (smooth, signature (−,+,+,+) in dimension four, with inverse metric on covectors)
 
-### Link-surgery spectral sequence
+### Measured lamination
 
-Also: Link surgeries spectral sequence; Link surgery spectral sequence.  
-The link-surgery spectral sequence is the spectral sequence of the depth-filtered Floer surgery hypercube associated to a framed link. Its first homology page is the direct sum of Floer homologies of the vertex surgeries, its first differential is induced by the two-handle maps, and higher differentials come from the full higher-face operations.
+Also: Measured geodesic lamination; ML(S).  
+A measured (geodesic) lamination on a hyperbolic surface is a geodesic lamination together with a transverse measure of full support; the space ML(S) also contains the zero measure. ML(S) is topologized by λ↦(i(λ,α))_α over essential simple closed curve classes α, and straightening identifies it with the space MF(S) of measured foliations up to Whitehead equivalence.
 
-Built on: Completed Heegaard Floer homology; Dehn surgery; Heegaard Floer cobordism map; Hypercube of chain complexes.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Built on: Geodesic lamination; Transverse measure; Geometric intersection number; Measured foliation.  
+Needed by 4 papers (not checked):
 
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Link surgeries spectral sequence (completed minus Floer theory over F₂)
+- [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Measured geodesic lamination (closed surfaces; zero measure included in ML)
+- [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Measured geodesic lamination (closed surfaces; ML_g with the R_{>0} scaling and Mod_g actions, weighted integral multicurves as points)
+- [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Measured geodesic lamination (possibly infinite-type hyperbolic surfaces)
+- [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Measured geodesic lamination (closed genus-g surfaces, weighted multicurves included)
 
-### Linking number
+### Metric tangent cone
 
-For disjoint oriented null-homologous cycles of complementary linking dimensions in an oriented manifold, the linking number is the signed intersection of one cycle with a bounding chain for the other, when this is independent of the bounding choice. For oriented links K,J in S³ it is the intersection of J with a Seifert surface for K, equivalently half the signed crossing sum between components.
+Also: Tangent cone of a metric space; Gromov tangent cone; Blow-up limit of a metric space; Gromov–Hausdorff tangent cone; Tangent cone at a point.  
+For a metric space (X,d) and x∈X, a tangent cone at x is a pointed Gromov–Hausdorff limit of (X,d/t_n,x) for some sequence t_n→0⁺; the tangent cone is unique if the limit as t→0⁺ exists. Variants allow base points x_n→x.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
-Needed by 1 paper (not checked):
+Built on: Pointed Gromov–Hausdorff convergence.  
+Needed by 4 papers (not checked):
 
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Linking number (oriented link components in S³)
+- [Omar Mohsen, *Tangent groupoid and tangent cones in sub-Riemannian geometry*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0013): as Tangent cone of a metric space (sub-Riemannian manifolds; all tangent cones along sequences with moving base points)
+- [Elia Bruè, Alessandro Pigati, Daniele Semola, *Topological regularity and stability of noncollapsed spaces with Ricci curvature bounded below*, Duke Mathematical Journal 175 (2026), no. 15](https://doi.org/10.1215/00127094-2025-0078): as Tangent cone (measured tangent cones of noncollapsed Ricci limits and noncollapsed RCD spaces, base point at the tip)
+- [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Metric tangent cone (metric completion of a singular Kähler–Einstein space with rescaled volume r_i^(−2n)m (measured tangent cone))
+- [Alix Deruelle, Felix Schulze, Miles Simon, *Initial stability estimates for Ricci flow and 3-dimensional Ricci-pinched manifolds*, Duke Mathematical Journal 174 (2025), no. 17](https://doi.org/10.1215/00127094-2025-0018): as Metric tangent cone (every tangent at every point, for limits of Ricci flows)
 
-### Local Gromov–Witten invariant
+### Moduli space of hyperbolic surfaces
 
-Also: Multiple-cover contribution.  
-A local Gromov–Witten invariant is the contribution of an isolated compact curve component to the virtual count of maps in a fixed genus and degree. For an embedded super-rigid curve u, it is the pairing of the Euler class of the normal obstruction bundle with the virtual fundamental cycle of stable covers of u’s domain, using rational isotropy weights.
+Also: Riemann moduli space; M_g; M_{g,n}; Moduli space of ideal hyperbolic structures; Moduli space of Riemann surfaces; Moduli space of curves.  
+For a surface S of fixed topological type, the moduli space is the set of hyperbolic structures on S of a prescribed boundary type up to isometry, equivalently the quotient of the (possibly decorated) Teichmüller space by the mapping class group or a specified subgroup, with the quotient topology. For a closed surface of genus g≥2 this is M_g, which by uniformisation is also the moduli space of compact Riemann surfaces of genus g.
 
-Built on: Euler class of an orbifold vector bundle; Gromov compactification; Gromov–Witten invariant; Obstruction bundle; Super-rigid pseudoholomorphic curve; Virtual fundamental cycle.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Built on: Teichmüller space; Decorated Teichmüller space; Mapping class group; Pure mapping class group; Hyperbolic Riemann surface.  
+Needed by 4 papers (not checked):
 
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Local Gromov–Witten invariant (degree-d covers of an embedded curve in a symplectic six-manifold)
+- [Thomas Budzinski, Nicolas Curien, Bram Petri, *On Cheeger constants of hyperbolic surfaces*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01361-w): as Moduli space of hyperbolic surfaces (closed genus g≥2, as a set of isometry classes)
+- [Alexander B. Goncharov, Zhe Sun, *Exponential volumes of moduli spaces of hyperbolic surfaces*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01434-4): as Moduli space of ideal hyperbolic structures (decorated surfaces: decorated Teichmüller space modulo the pure mapping class group)
+- [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Moduli space of hyperbolic surfaces (closed M_g and M_{g,b}(L) with labelled geodesic boundary of fixed lengths)
+- [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Moduli space of Riemann surfaces (closed genus g≥2, quotient topology and Borel sets)
 
-### Logarithmic differential form
+### Normal bundle
 
-Also: Logarithmic differential.  
-For a smooth complex variety or manifold with a simple normal-crossings divisor D locally given by z₁⋯z_r=0, Ω¹(log D) is generated over regular or holomorphic functions by dz₁/z₁,…,dz_r/z_r,dz_(r+1),…,dz_n. Its exterior powers define logarithmic forms of higher degree; on a smooth curve Ω¹(log D)=Ω¹(D).
+For an immersion i:S→M, the normal bundle is the quotient i*TM/di(TS). For a nondegenerate induced metric it is canonically represented by the orthogonal complement of di(TS); for a Riemannian hypersurface it is a real line bundle whose sections describe normal variations.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider); [CrystallineCohomology §CR.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (wider); [LogPluricanonicalForms §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogPluricanonicalForms) (narrower).  
-Needed by 1 paper (not checked):
+Built on: Induced metric.  
+Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RiemannianGeometry §R5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [SemiRiemannianFoundations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower); [CharacteristicClasses §7.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower); [ComplexManifolds §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (narrower).  
+Needed by 4 papers (checked):
 
-- [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Logarithmic differential (curves and total families with disjoint marked divisors)
+- [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Normal bundle (immersed Riemannian hypersurfaces, possibly one-sided)
+- [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Normal bundle (immersed Riemannian hypersurfaces, possibly one-sided)
+- [Otis Chodosh, Chao Li, Paul Minter, Douglas Stryker, *Stable minimal hypersurfaces in $\mathbf {R}^5$*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.5): as Normal bundle (orthogonal complement for immersed Riemannian hypersurfaces)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Normal bundle (embedded J-curve C: N_C=TX|_C/TC, a complex rank-two bundle with complex structure induced by J)
 
-### Lorentzian extension
+### Null geodesic
 
-A C^k Lorentzian extension of (M,g) is a connected manifold of the same dimension with a nondegenerate C^k Lorentzian metric g̃ and a smooth isometric embedding i:M→M̃ whose image is a proper open subset. Here k=0 is allowed and imposes no connection or curvature equation on the added region.
+Also: Affinely parametrized lightlike geodesic.  
+An affinely parametrized null geodesic is a C² curve with nonzero null tangent satisfying ∇_(γ′)γ′=0. An unparametrized null geodesic allows ∇_(γ′)γ′=fγ′ after reparametrization; affine lifetime is measured with a specified initial tangent, not by the identically zero Lorentzian arclength.
 
-Built on: Isometric embedding; Lorentzian metric.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §Extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider); [SemiRiemannianFoundations §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider); [LorentzianGeometry §Extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
-Needed by 1 paper (not checked):
+Built on: Causal character of a tangent vector; Levi-Civita connection.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [LorentzianGeometry §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [SemiRiemannianFoundations §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
+Needed by 4 papers (checked):
 
-- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Continuous Lorentzian extension (continuous extension across a future Cauchy horizon)
+- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null geodesic (future affine null geodesics with normalized tangent)
+- [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Null geodesic (acoustic generators normalized by L(t)=1, generally nonaffine)
+- [Peter Hintz, *Horizons of some asymptotically stationary space-times*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0058): as Null geodesic (Levi-Civita null geodesics, equivalently projected null bicharacteristics of g⁻¹)
+- [Xuantao Chen, Sergiu Klainerman, *Regularity of the future event horizon in perturbations of Kerr*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0052): as Null geodesic (affinely parametrized, future-directed)
 
-### Mapping class group
+### Open book decomposition
 
-The mapping class group of an oriented surface with marked points or punctures is the group of orientation-preserving homeomorphisms preserving the marked set, modulo isotopies preserving it. Composition gives the group operation; punctures may be permuted, and any boundary-fixing convention is specified separately.
+Also: Abstract open book; Open book; (S,h).  
+An abstract open book is a pair (S,h) of a compact oriented surface S with nonempty boundary and a diffeomorphism h of S equal to the identity near ∂S (the monodromy). It determines the closed oriented three-manifold obtained from the mapping torus S×[0,1]/(x,1)∼(h(x),0) by collapsing each circle {x}×S¹, x∈∂S (equivalently gluing solid tori whose meridians are these circles); an open book decomposition of M is an identification of M with this manifold, with binding the image of ∂S and pages the images of S×{t}.
 
-Built on: Orientation-preserving homeomorphism; Punctured surface.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MordellLawrenceVenkatesh §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (same); [GeometricTopology §1.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [TeichmullerGeometry §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
-Needed by 1 paper (not checked):
+Built on: Genus of a surface; Compactly supported homeomorphism.  
+Needed by 4 papers (not checked):
 
-- [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Mapping class group (closed genus-g surface with n punctures, no boundary)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Open book decomposition (connected boundary, page genus g≥2)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Open book decomposition (one boundary circle, page genus g≥1)
+- [Jakob Hedicke, Egor Shelukhin, *Nonorderability and the contact Hofer norm*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0001): as Open book decomposition (closed oriented manifolds of any odd dimension)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Open book decomposition (abstract open book with connected binding, orientation-preserving boundary-fixing monodromy)
 
-### Marginally outer trapped surface
+### Optical function
 
-Also: MOTS.  
-A marginally outer trapped surface is a closed spacelike codimension-two surface with a chosen outgoing future null normal whose expansion vanishes everywhere. Negativity of the incoming expansion is an additional condition, often included when describing a future marginally trapped surface.
+Also: Null eikonal function; Eikonal function; Null coordinate function.  
+An optical function on a Lorentzian manifold is a real C¹ function u with nowhere-zero differential satisfying g⁻¹(du,du)=0. Its level sets form null hypersurfaces, with any future-increasing or incoming/outgoing labeling convention specified separately.
 
-Built on: Null expansion; Spacelike submanifold.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LorentzianGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry).  
-Needed by 1 paper (not checked):
+Built on: Lorentzian metric; Null hypersurface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [CompressibleEulerEquationsPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Needed by 4 papers (checked):
 
-- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Marginally outer trapped surface (two-sphere graphs on incoming null hypersurfaces, negative incoming expansion)
+- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Optical function (finite-regularity vacuum exterior optical coordinates)
+- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Optical function (future-increasing Einstein–scalar double-null coordinates)
+- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Optical function (future-increasing vacuum double-null coordinates)
+- [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Eikonal function (right-going acoustic foliation with u=0 on C₀)
 
-### Marginally outer trapped tube
+### Orbit set
 
-Also: MOTT.  
-A marginally outer trapped tube is a hypersurface foliated by closed spacelike codimension-two surfaces whose outgoing future null expansion vanishes. When required, the incoming expansion is negative; the tube need not be spacelike or achronal by definition.
+Also: Reeb orbit set; ECH orbit set; PFH generator; Admissible orbit set; ECH generator.  
+An orbit set is a finite set {(γ_i,m_i)} of distinct embedded closed Reeb orbits γ_i with positive integer multiplicities m_i. It is admissible, i.e. an ECH/PFH generator, if m_i=1 whenever γ_i is hyperbolic. In a mapping torus its degree is Σm_i·(period of γ_i), the intersection number with a fibre.
 
-Built on: Marginally outer trapped surface; Null expansion; Spacelike submanifold.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Built on: Reeb vector field; Nondegenerate periodic orbit.  
+Needed by 4 papers (not checked):
 
-- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Apparent horizon (two-sphere leaves on an incoming null foliation approaching a singular vertex)
+- [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Reeb orbit set (mapping tori of nondegenerate surface maps, PFH-admissible sets and their degree)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Admissible orbit set (admissible orbit sets of Reeb orbits of a contact form, empty set allowed)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Admissible orbit set (admissible orbit sets of suspension and Reeb orbits, formal product notation); Page degree (degree of an orbit set in a mapping torus: intersection number with the page S×{0})
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Admissible orbit set (Reeb and stable Hamiltonian (mapping torus) orbits)
 
-### Maximal geodesic
+### Oriented orbifold
 
-Also: Maximal affine development of a geodesic.  
-An affinely parametrized geodesic is maximal if it has no extension as a geodesic to a strictly larger parameter interval in the same manifold; future maximality refers only to the upper endpoint. With initial parameter zero its future affine lifetime is the supremum of its future interval, and its numerical value depends on the initial tangent’s normalization.
+An oriented smooth orbifold is a space presented by compatible charts U/G with finite smooth group actions, together with chart orientations preserved by the groups and changes of charts. Ineffective finite actions may be allowed and retained as isotropy data, affecting integration weights even when the underlying quotient space is unchanged.
+
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same); [Orbifolds §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower); [Orbifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower); [Orbifolds §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
+Needed by 4 papers (not checked):
+
+- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Oriented orbifold (stable-map moduli with possibly ineffective finite isotropy)
+- [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Orbifold surface (closed effective oriented 2-orbifold with finitely many cone points of orders α_i≥2; genus of the underlying surface)
+- [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Orbifold (complex-orbifold structure of the moduli space M_g and of strata of quadratic differentials)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Orbifold (complex (hence oriented) orbifolds with possibly ineffective finite isotropy, e.g. smooth-domain stable-map moduli)
+
+### Positive current
+
+Also: Closed positive (1,1)-current; Positive (p,p)-current; Positive (1,1)-current; positive current; Closed positive current; Positive closed current.  
+On a complex n-manifold, a current of bidegree (p,p), i.e. a continuous linear functional on compactly supported smooth (n−p,n−p)-forms, is positive if T(φ)≥0 for every compactly supported strongly positive test form φ, and closed if dT=0. Positive currents are real with measure coefficients; examples are integration currents over analytic subsets and i∂∂̄u for plurisubharmonic u. On singular complex spaces one uses local embeddings, or currents on X_reg with the required local extension.
+
+Built on: Current; Strongly positive form; Plurisubharmonic function; Dolbeault operator.  
+Needed by 4 papers (not checked):
+
+- [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Positive current (closed positive (1,1)-currents on complex spaces)
+- [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Positive (1,1)-current (distributional positivity for plurisubharmonic potentials)
+- [Hans-Joachim Hein, Man-Chun Lee, Valentino Tosatti, *Collapsing immortal Kähler-Ricci flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10): as Closed positive current (closed positive (1,1)-currents on compact Kähler manifolds (extension of the canonical form))
+- [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Positive closed current (real (p,p)-currents tested against strongly positive forms)
+
+### Pseudoholomorphic curve count
+
+Also: Holomorphic curve count.  
+A rigid pseudoholomorphic curve count is the signed count of points of a compact regular zero-dimensional moduli space, or its parity when working over F₂. Automorphisms and domain symmetries must be quotiented as specified, with rational isotropy weights when the moduli problem has finite stabilizers.
+
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FukayaTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [SymplecticFieldTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory) (narrower); [HeegaardFloer §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
+Needed by 4 papers (not checked):
+
+- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Holomorphic curve count (mod-two disk and polygon counts, disk translation quotiented)
+- [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Rigid holomorphic disk count (rigid punctured holomorphic disks with boundary on an exact filling or Legendrian cylinder, asymptotic to Reeb chords, signed over Z and weighted by local-system transports)
+- [Irving Dai, Sungkyung Kang, Abhishek Mallick, JungHwan Park, Matthew Stoffregen, *The \((2,1)\)-cable of the figure-eight knot is not smoothly slice*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01286-w): as Holomorphic disc count in the symmetric product (mod-two count of Maslov-index-one Whitney discs in Sym^g(Σ) modulo translation, n_w=n_z=0)
+- [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Pseudoholomorphic curve count (mod-two counts of index-one discs with n_z=0 and of bordered curves with prescribed Reeb-chord asymptotics)
+
+### Pseudoholomorphic polygon
+
+Also: Holomorphic polygon.  
+For cyclically ordered Lagrangian or totally real submanifolds in an almost complex manifold, a pseudoholomorphic polygon is a map from a disk with ordered boundary punctures whose intervening arcs lie on those submanifolds and whose corners limit to prescribed intersections. Domain-dependent almost complex structures and variation of conformal structure may be included in the moduli problem.
+
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FukayaTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
+Needed by 4 papers (not checked):
+
+- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Holomorphic polygon (Whitney (k+2)-gons in symmetric products, rigid index 1-k)
+- [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Floer polygon moduli space (moduli spaces of Floer polygons with varying stable-disk conformal structure, for wrapped A∞ operations)
+- [Nathan Dowlin, *A Spectral Sequence from Khovanov Homology to Knot Floer Homology*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1039): as Whitney-disk moduli space (moduli spaces of holomorphic bigons (strips) in Sym^r(Σ) in a class φ, modulo translation; signed counts)
+- [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Pseudo-holomorphic disc with Lagrangian boundary (finite-energy discs, strips and polygons with boundary on Lagrangians, possibly Hamiltonian-perturbed; combined with Morse flow lines in pearly trees)
+
+### Pushforward of a varifold
+
+Also: Varifold pushforward.  
+For a C¹ map F proper on the support of a k-varifold V, its pushforward is defined by ∫φd(F_#V)=∫φ(F(x),DF_xP)J_PF(x)dV(x,P), with zero contribution where the k-Jacobian vanishes. For η_(a,r)(x)=(x-a)/r the Jacobian factor is r⁻k, so this is not ordinary measure pushforward on the Grassmann bundle.
+
+Built on: Grassmann bundle; Varifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [Varifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
+Needed by 4 papers (not checked):
+
+- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Varifold pushforward (proper C¹ diffeomorphisms, especially dilations)
+- [Mikhail Karpukhin, Daniel Stern, *From Steklov to Laplace: free boundary minimal surfaces with many boundary components*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0041): as Varifold associated to a map (pushforward of the varifold of a compact Riemannian surface N by a smooth map v:N→R^(n+1), counting multiplicity of branched covers)
+- [Zhenhua Liu, *On a conjecture of Almgren: area-minimizing submanifolds with fractal singular sets*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.3): as Push-forward of a varifold (pushforward by diffeomorphisms of M (the entry also mentions the current pushforward Φ_#T(ω)=T(Φ*ω)))
+- [Paul Minter, Neshan Wickramasekera, *A structure theory for stable codimension 1 integral varifolds with applications to area minimising hypersurfaces mod 𝑝*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1032): as Varifold pushforward (C¹ diffeomorphisms (dilations η_{x,r}), Jacobian-weighted; restriction V⌞U)
+
+### Reeb vector field
+
+Also: Reeb field; Characteristic vector field of a contact form.  
+For a contact form α on a manifold, the Reeb vector field is the unique vector field R with α(R)=1 and ι_Rdα=0. On a Kähler cone it is ξ=J(r∂_r), which is tangent to the link and is the Reeb field of the induced contact form; it generates holomorphic isometries.
+
+Built on: Kähler cone.  
+Needed by 4 papers (not checked):
+
+- [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Reeb vector field (Kähler cones, ξ=J₀(r∂_r))
+- [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Reeb flow (its flow, complete on a closed contact manifold)
+- [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Reeb vector field (stable Hamiltonian structures on three-manifolds, mapping tori)
+- [Tobias Ekholm, Vivek Shende, *Skeins on branes*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.30): as Contact manifold with Reeb vector field (contact form on a (2n−1)-manifold, with symplectization d(e^tα) and Legendrians)
+
+### Regular point of a Brakke flow
+
+Also: Brakke singular set; Singular point of a Brakke flow; Singular set of a Brakke flow.  
+A point X=(x,t) of the spacetime support of a Brakke flow is regular if for some r>0 the flow restricted to the parabolic cylinder B_r(x)×(t−r²,t+r²) is a smooth multiplicity-one mean curvature flow of embedded hypersurfaces. The singular set consists of the non-regular support points, usually excluding the initial time slice.
+
+Built on: Spacetime support of a Brakke flow; Brakke flow; Mean curvature flow.  
+Needed by 4 papers (not checked):
+
+- [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Regular point of a Brakke flow (two-sided parabolic cylinders; initial data excluded from the singular set)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Regular point of a Brakke flow (space-time neighbourhoods; empty regions away from the support are not singular)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0034): as Singular point of a Brakke flow (integral Brakke flows)
+- [Tang-Kai Lee, Jingze Zhu, *Arnold–Thom conjecture for the arrival time of surfaces*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0039): as Singular point of a mean curvature flow (singular points of smooth or level-set mean curvature flows (no smooth embedded MCF neighbourhood); for mean-convex flows critical points of the arrival time)
+
+### Regular set of a current
+
+Also: Regular point of a current; Singular set of a current; Interior singular set; Reg T; Sing T; Regular point of an integral current; Regular set of an integral current; Singular set of an integral current.  
+A point x of the support of a current T (integer, or a flat chain modulo p) not in the support of ∂T is an interior regular point if on some neighbourhood U of x, T⌞U equals (modulo p in the mod-p setting) Q[[Σ]] for a nonzero integer Q and a connected oriented embedded submanifold Σ of a specified regularity (C¹, C^(k,α) or smooth) without boundary in U. Reg T is the relatively open set of such points, and the interior singular set is Sing T=spt T∖(Reg T∪spt ∂T).
+
+Built on: Support of a current; Current of integration; Boundary of a current; Restriction of a current; Hölder submanifold.  
+Needed by 4 papers (not checked):
+
+- [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Regular point of a current modulo p (mod-p classes, regular oriented embedded hypersurfaces with constant nonzero multiplicity); Singular set of a current modulo p (interior singular set relative to the mod-p support and mod-p boundary)
+- [Zhenhua Liu, *On a conjecture of Almgren: area-minimizing submanifolds with fractal singular sets*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.3): as Regular and singular set of a current (integral cycles, smooth embedded submanifolds with integer multiplicity)
+- [Zhenhua Liu, *AREA-MINIMIZING SUBMANIFOLDS ARE NOT GENERICALLY SMOOTH*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0037): as Singular set of an integral current (area-minimizing integral cycles in a closed Riemannian manifold)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0034): as Regular point of an integral current (integral currents with prescribed boundary, interior and boundary regularity)
+
+### Relative homology class between orbit sets
+
+Also: H_2(Y,α,β); Relative second homology of orbit sets; H₂(Y,α,β); Relative homology class of curves.  
+For orbit sets α={(α_i,m_i)} and β={(β_j,n_j)} in a three-manifold Y with Σm_i[α_i]=Σn_j[β_j] in H_1(Y), H_2(Y,α,β) is the set of integral two-chains Z with ∂Z=Σm_iα_i-Σn_jβ_j modulo boundaries of integral three-chains. It is an affine space over H_2(Y;Z).
+
+Built on: Orbit set.  
+Needed by 4 papers (not checked):
+
+- [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Relative homology class between orbit sets (mapping tori; twisted PFH uses classes relative to a reference cycle)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Relative homology class between orbit sets (orbit sets of a contact form on a closed three-manifold)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Relative homology class (classes in cobordisms with orbit-set and chord ends and Lagrangian boundary; H₂(N,γ,γ′) in ECH)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Relative homology class of curves (ECH orbit sets, with analogous relative classes for curves with Lagrangian boundary in the HF/ECH cobordism)
+
+### Relative intersection pairing
+
+Also: Relative self-intersection number; Q_τ; Relative intersection number.  
+For Z∈H_2(Y,α,β) and a trivialization τ, Q_τ(Z)=c_1(N_S,τ)-w_τ(S) for an admissible surface S⊂[-1,1]×Y representing Z (embedded in the interior, with braided ends), where N_S is its normal bundle; equivalently it is a relative self-intersection number with a boundary correction. It is independent of S.
+
+Built on: Relative first Chern number; Asymptotic writhe; Relative homology class between orbit sets.  
+Needed by 4 papers (not checked):
+
+- [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Relative intersection pairing (mapping tori; surfaces in [-1,1]×Y_φ)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Relative intersection pairing (ECH relative classes via τ-framed boundary strands)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Relative intersection pairing (classes in cobordisms with chord ends (pushoff along Jτ) and orbit ends)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Relative intersection pairing (ECH orbit sets and the HF/ECH cobordism W+ (HF boundary pushed in the Jτ direction))
+
+### Riemannian area measure of a rectifiable set
+
+Also: Riemannian Hausdorff area.  
+The k-dimensional area measure of a rectifiable set in a Riemannian manifold is normalized Hausdorff measure for the metric, agreeing with Euclidean k-volume on tangent planes. Relative to Euclidean Hausdorff measure in a chart its density is √det(g(e_i,e_j)) for a Euclidean orthonormal basis of the approximate tangent plane.
+
+Built on: Approximate tangent plane; Induced metric.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
+Needed by 4 papers (not checked):
+
+- [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Hausdorff area and metric area density (singular hypersurface regular locus, Euclidean and perturbed metrics)
+- [Mikhail Karpukhin, Daniel Stern, *From Steklov to Laplace: free boundary minimal surfaces with many boundary components*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0041): as Boundary length measure (k=1: length measure of the boundary curve of a compact Riemannian surface, viewed as a measure on the surface)
+- [Conghan Dong, Antoine Song, *Stability of Euclidean 3-space for the positive mass theorem*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01302-z): as Area of a hypersurface (total area of a smooth compact surface in a Riemannian 3-manifold (2-dimensional Hausdorff measure of the metric))
+- [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Volume measure (top-dimensional case: volume form ω^n of a Kähler metric on X_reg, extended by zero to the metric completion and normalized to agree with H^(2n))
+
+### Self-shrinker for mean curvature flow
+
+Also: Self-similar shrinking solution.  
+A self-shrinker is a hypersurface Σ whose mean curvature flow evolves only by homotheties about a fixed centre a, M_t=a+√(T-t)Σ after translating Σ’s centre to zero. With this scale choice its profile satisfies H⃗+X^⊥/2=0, using unaveraged mean curvature.
+
+Built on: Mean curvature; Mean curvature flow.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §R4.9.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry).  
+Needed by 4 papers (not checked):
+
+- [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Self-similar shrinking solution (compact noncollapsed ancient flow; self-similarity excluded for ancient ovals)
+- [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Self-shrinker (complete smooth hypersurfaces in R^(n+1) of finite entropy (classes S_n, and S_n* without hyperplanes), backward flow √(−t)Σ)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Self-shrinker (smooth boundaryless hypersurfaces in R^(n+1), compact or properly embedded and asymptotically conical)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0034): as Self-shrinker (smooth properly embedded hypersurfaces in R^(n+1) with finite entropy, centred at the origin at time −1)
+
+### Signature of a manifold
+
+Also: Signature; Signature of the intersection form; σ(X).  
+The signature σ(X) of a compact oriented 4k-manifold X is the signature b⁺−b⁻ of its real intersection form on H_{2k}(X;R) (on the nondegenerate quotient when ∂X≠∅), where b^± are the maximal dimensions of positive and negative definite subspaces. For closed X it is the signature of the cup-product pairing on H^{2k}(X;R).
+
+Built on: Intersection form; Positive index of the intersection form.  
+Needed by 4 papers (not checked):
+
+- [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Signature (closed oriented 4-manifolds)
+- [Sungkyung Kang, JungHwan Park, Masaki Taniguchi, *Exotic Dehn twists and homotopy coherent group actions*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01378-1): as Signature of a 4-manifold (compact oriented 4-manifolds with boundary, σ=b⁺−b⁻)
+- [David Baraglia, Hokuto Konno, *Irreducible 4-manifolds can admit exotic diffeomorphisms*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0040): as Signature (closed simply connected four-manifolds)
+- [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Manifold signature (compact oriented 8-manifolds with boundary)
+
+### Simple closed curve on a surface
+
+Also: Essential simple closed curve; Separating curve; Simple closed curve.  
+A simple closed curve on a surface S is an embedding S¹→S, or its image, usually considered up to isotopy. It is essential if it is not null-homotopic and not homotopic into a puncture or boundary component, and separating if its complement is disconnected.
+
+Needed by 4 papers (not checked):
+
+- [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Simple closed curve (curves on the boundary surface of a 3-manifold, up to isotopy; essential and separating)
+- [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Simple closed curve (essential classes; boundary curves included in the arc-metric setting)
+- [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Simple closed curve (unoriented isotopy classes of essential, non-peripheral simple closed curves on S_g); Non-separating simple closed curve (non-separating classes (connected complement); cutting gives genus g−1 with two boundary components)
+- [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Simple closed curve (images or isotopy classes, essential ones)
+
+### Stable Hamiltonian structure
+
+Also: SHS.  
+On an oriented (2n+1)-manifold Y, a stable Hamiltonian structure is a pair (λ,Ω) of a one-form λ and a closed two-form Ω with λ∧Ω^n>0 everywhere and ker Ω⊂ker dλ. Contact forms (λ,dλ) and mapping tori of symplectomorphisms (dt,ω_φ) are examples.
+
+Needed by 4 papers (not checked):
+
+- [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Stable Hamiltonian structure (closed three-manifolds; mapping tori with α=dt and Ω the descended area form)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Stable Hamiltonian structure (three-manifolds; (dt,ω_Σ) on [0,1]×Σ)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Stable Hamiltonian structure (mapping torus of a bordered-surface map, (dt, page area form))
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Stable Hamiltonian structure (page mapping torus with λ=C dt and monodromy-invariant area form)
+
+### Stable nodal pseudoholomorphic map
+
+Also: Stable map.  
+A stable nodal pseudoholomorphic map consists of a connected nodal marked Riemann surface and J-holomorphic maps on its normalized components agreeing at the two branches of every node. Its automorphism group preserving the map and markings must be finite, equivalently each constant genus-h component with s special points satisfies 2h-2+s>0.
+
+Built on: Arithmetic genus of a nodal curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [StableReduction §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower).  
+Needed by 4 papers (not checked):
+
+- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Stable nodal pseudoholomorphic map (closed connected domains with ordered markings and constant components allowed)
+- [Aleksander Doan, Eleny--Nicoleta Ionel, Thomas Walpuski, *The Gopakumar–Vafa finiteness conjecture*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.1): as Stable pseudoholomorphic map (unmarked, connected domain, fixed class A and arithmetic genus g)
+- [Tobias Ekholm, Vivek Shende, *Skeins on branes*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.30): as Stable map (bordered nodal domains with Lagrangian boundary, boundary and elliptic nodes; disc with one marked point unstable)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Stable pseudoholomorphic map (no marked points; connected nodal domains, multiply covered nonconstant components allowed); Automorphism group of a map (its automorphism group (no markings), whose finiteness is the stability condition; deck groups for smooth branched covers)
+
+### Symplectic area
+
+The symplectic area of a map u from a closed oriented surface to (M,ω) is ∫_Σu*ω. Since ω is closed, this is the pairing ⟨[ω],u_*[Σ]⟩ and therefore depends only on the represented homology class.
+
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GromovWittenTheory §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (same).  
+Needed by 4 papers (not checked):
+
+- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Symplectic area (closed pseudoholomorphic curves and stable-map classes)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Symplectic area (pairing of [ω] with classes in H₂(X;Z)/torsion of a closed symplectic six-manifold; ∫_C ω for smooth curves)
+- [Gao Chen, Jeff Viaclovsky, Ruobing Zhang, *Torelli-type theorems for gravitational instantons with quadratic volume growth*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0020): as Pairing of de Rham cohomology with singular homology (periods ω[C]=(∫_Cω₁,∫_Cω₂,∫_Cω₃) of the hyperkähler triple on H₂ classes; stated for closed k-forms in general)
+- [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Symplectic area homomorphism (discs and relative 2-cycles with boundary on a Lagrangian (or a union of Lagrangians): homomorphisms on π₂(M,L) and H₂(M,∪L_i;Z); energy of holomorphic discs)
+
+### Tangent flow
+
+Also: Tangent flow of a Brakke flow.  
+A tangent flow of a Brakke flow M at a spacetime point X₀=(x₀,t₀) is a subsequential limit, in the sense of Brakke flow convergence, of the parabolic rescalings of M about X₀ by factors λ_j→∞. By Huisken's monotonicity (a theorem) backward tangent flows are self-similarly shrinking, with Gaussian density equal to that of M at X₀.
+
+Built on: Brakke flow; Parabolic rescaling; Convergence of Brakke flows; Self-shrinker for mean curvature flow.  
+Needed by 4 papers (not checked):
+
+- [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Tangent flow (integral Brakke flows in R^(n+1))
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Tangent flow (Brakke-flow tangent flows at space-time points, and tangent flows at minus infinity of ancient flows (blow-down))
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0034): as Tangent flow (integral Brakke flows in R^(n+1))
+- [Tang-Kai Lee, Jingze Zhu, *Arnold–Thom conjecture for the arrival time of surfaces*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0039): as Tangent flow (fixed-centre blow-up limits at singular points of level-set/Brakke flows)
+
+### Teichmüller space
+
+Also: Quasiconformal Teichmüller space.  
+The Teichmüller space T(X) of a hyperbolic Riemann surface X is the set of quasiconformal markings f:X→Y modulo the relation f~f₁ if f₁∘f⁻¹ is homotopic to a conformal map through a bounded homotopy. Equivalently, suitable lifts f̃,f̃₁ to H satisfy A∘f̃=f̃₁ on ∂H for a real Möbius map A. For surfaces of finite type, bounded homotopy can be replaced by homotopy (rel ideal boundary).
+
+Built on: Quasiconformal map; Hyperbolic Riemann surface; Bounded homotopy.  
+Needed by 4 papers (not checked):
+
+- [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Teichmüller space (possibly infinite-type surfaces, boundary-value lift convention)
+- [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Teichmüller space (closed genus-g surfaces and cut surfaces with geodesic boundary, boundary twists not recorded)
+- [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Teichmüller space (closed surfaces, and surfaces with variable geodesic boundary lengths; real-analytic structure via Hopf-differential coordinates)
+- [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Teichmueller space (closed S_g (dimension 6g−6) and S_{g,b} with geodesic boundary, including the slices T_{g,b}(L) of fixed boundary lengths)
+
+### Uniform lattice
+
+Also: Cocompact lattice; Cocompact discrete subgroup.  
+A lattice in a locally compact group G is a discrete subgroup Γ such that G/Γ carries a finite G-invariant measure; Γ is uniform (cocompact) if G/Γ is compact, which for discrete Γ already gives finite covolume. In G=PSL₂(R) the uniform lattices are the cocompact Fuchsian groups, and the torsion-free ones are the fundamental groups of closed hyperbolic surfaces Γ\H².
+
+Built on: Homogeneous space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BallQuotientsAndComplexHyperbolicLattices §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower); [VonNeumannAlgebras §Layer 9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Needed by 4 papers (not checked):
+
+- [Jeremy Kahn, François Labourie, Shahar Mozes, *Surface groups in uniform lattices of some semi-simple groups*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a2): as Uniform lattice (in a connected semisimple Lie group); Cocompact Fuchsian group (G=PSL₂(R); torsion-free in the surface version)
+- [Konstantinos Tsouvalas, *ROBUST QUASI-ISOMETRIC EMBEDDINGS INAPPROXIMABLE BY ANOSOV REPRESENTATIONS*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0064): as Uniform lattice (cocompact lattices in the Lie group Sp(n,1))
+- [Claudio Llosa Isenrich, Pierre Py, *Subgroups of hyperbolic groups, finiteness properties and complex hyperbolic lattices*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01223-3): as Lattice in a Lie group (lattices in PU(m,1); only cocompact ones are used)
+- [Stefan Wenger, Robert Young, *Constructing Hölder maps to Carnot groups*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1007): as Integer Heisenberg lattice (the integer points H_Z of the 3-dimensional Heisenberg group in polynomial coordinates, acting by left multiplication)
+
+### Vacuum Einstein equation
+
+Also: Einstein vacuum equation; Ricci-flat Lorentzian metric.  
+The vacuum Einstein equation in dimension d>2 is Ric(g)-(R(g)/2)g+Λg=0, with a specified cosmological constant Λ. For Λ=0 this is Ric(g)=0; the classical equation requires sufficient metric regularity, while a weak formulation specifies distributional curvature and its integrability.
+
+Built on: Lorentzian metric; Ricci tensor; Scalar curvature.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [SemiRiemannianFoundations §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
+Needed by 4 papers (checked):
+
+- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Einstein vacuum equation (Λ=0, classical interior and distributional characteristic trace)
+- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Einstein vacuum equation (smooth four-dimensional interior, Λ=0)
+- [Stefanos Aretakis, Stefan Czimek, Igor Rodnianski, *The characteristic gluing problem for the Einstein equations and applications*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0030): as Einstein vacuum equations (four-dimensional, Λ=0)
+- [Xuantao Chen, Sergiu Klainerman, *Regularity of the future event horizon in perturbations of Kerr*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0052): as Vacuum Einstein equation (Ric(g)=0, zero cosmological constant, four dimensions)
+
+### Weight measure of a varifold
+
+Also: Mass measure of a varifold; Weight measure.  
+The weight measure of a varifold V on G_k(M) is ||V||=π_#V under π(x,P)=x. Its mass in a region A is ||V||(A), and for an integral representation (S,θ) it equals θH^k restricted to S.
+
+Built on: Varifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider); [Varifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
+Needed by 4 papers (not checked):
+
+- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Mass measure of a varifold (locally finite Euclidean n-varifolds)
+- [Mikhail Karpukhin, Daniel Stern, *From Steklov to Laplace: free boundary minimal surfaces with many boundary components*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0041): as Area measure of an immersed surface (weight of the varifold of an immersion u (u_* of the induced area measure, with multiplicity), and the analogous pushforward of the induced boundary length measure)
+- [Jason D. Lotay, Felix Schulze, Gábor Székelyhidi, *Ancient solutions and translators of Lagrangian mean curvature flow*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-023-00143-5): as Area measure (area measure of an immersed submanifold counted with sheets, and weight of an integral varifold)
+- [Paul Minter, Neshan Wickramasekera, *A structure theory for stable codimension 1 integral varifolds with applications to area minimising hypersurfaces mod 𝑝*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1032): as Weight measure (Euclidean n-varifolds in R^{n+1})
+
+### Weinstein manifold
+
+Also: Weinstein structure.  
+A Weinstein manifold is a Liouville manifold (X,λ) together with an exhausting Morse (or generalized Morse) function φ for which the Liouville vector field is gradient-like: dφ(Z)≥c(|Z|²+|dφ|²) for some complete metric and c>0, with nondegenerate local models at critical points.
+
+Built on: Liouville manifold.  
+Needed by 4 papers (not checked):
+
+- [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Weinstein manifold (Morse exhausting function)
+- [Jakob Hedicke, Egor Shelukhin, *Nonorderability and the contact Hofer norm*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0001): as Weinstein manifold (finite type: exhausting Morse function with finitely many critical points)
+- [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Weinstein manifold (Morse exhaustion; Weinstein deformations changing λ by df)
+- [D. Pomerleano, P. Seidel, *The quantum connection, Fourier-Laplace transform, and families of \(A_{\infty }\)-categories*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01435-3): as Weinstein manifold (finite type, Morse function)
+
+### Whitney disk in Lagrangian Floer theory
+
+Also: Whitney disk.  
+A Whitney disk between intersection points x,y of two Lagrangian or totally real submanifolds is a disk map with two marked boundary points sent to x,y and its two boundary arcs on the prescribed submanifolds, considered up to relative homotopy when a disk class is meant. In a pointed Heegaard diagram the ambient space is a symmetric product and n_z is intersection with the basepoint divisor.
+
+Built on: Heegaard diagram.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [HeegaardFloer §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [HeegaardFloer §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
+Needed by 4 papers (not checked):
+
+- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Whitney disk (Heegaard attaching tori, π₂(x,y) and basepoint multiplicities)
+- [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Whitney disk (classes π₂(x,y) in Sym^g(Σ) between Heegaard tori, with domains and basepoint multiplicity n_w)
+- [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Whitney disc (Whitney discs in Sym^g Σ with boundary on T_α,T_β, classes π₂(x,y), n_z)
+- [Nathan Dowlin, *A Spectral Sequence from Khovanov Homology to Knot Floer Homology*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1039): as Whitney disk (Heegaard attaching tori in Sym^r(Σ); classes π₂(x,y) and concatenation)
+
+### Achronal set
+
+A subset A of a time-oriented Lorentzian manifold is achronal if no timelike curve joins two of its points. Equivalently A∩I⁺(A) is empty, which also excludes timelike loops through A.
+
+Built on: Causal future; Spacetime.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [LorentzianGeometry §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
+Needed by 3 papers (checked):
+
+- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Achronal set (marginally outer trapped tube)
+- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Achronal set (Cauchy horizon)
+- [Xuantao Chen, Sergiu Klainerman, *Regularity of the future event horizon in perturbations of Kerr*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0052): as Achronal set (general)
+
+### Adapted almost complex structure on a symplectization
+
+Also: Cylindrical almost complex structure; Symplectization-admissible almost complex structure; Adapted almost complex structure; Admissible almost complex structure on a symplectization; Admissible almost complex structure.  
+For a contact form α on Y, an almost complex structure J on R×Y is adapted (cylindrical) if it is invariant under R-translation, sends ∂_s to the Reeb vector field R_α, preserves ξ=ker α and is compatible with dα on ξ (dα(v,Jv)>0). For a stable Hamiltonian structure (λ,ω) one requires the same with the associated Reeb field, ker λ in place of ξ and compatibility with ω on ker λ.
+
+Built on: Stable Hamiltonian structure.  
+Needed by 3 papers (not checked):
+
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Adapted almost complex structure (contact symplectizations and page mapping tori with a stable Hamiltonian structure)
+- [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Admissible almost complex structure (mapping tori of area-preserving surface maps)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Adapted almost complex structure (contact symplectizations and the Heegaard Floer product ℝ×[0,1]×Σ with holomorphic projection to the strip)
+
+### Alexander grading
+
+Also: Alexander filtration; a-grading.  
+For a doubly pointed Heegaard diagram of a knot, the Alexander grading A on intersection generators is the integer function with A(x)−A(y)=n_z(φ)−n_w(φ) for every Whitney disk φ from x to y, normalized so that knot Floer homology is symmetric under A↦−A. On the full knot complex it is a filtration.
+
+Built on: Heegaard diagram; Domain of a Whitney polygon; Alexander polynomial.  
+Needed by 3 papers (not checked):
+
+- [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Alexander grading (knots in S³; on grids A=(M_O−M_X−(n−1))/2)
+- [Irving Dai, Sungkyung Kang, Abhishek Mallick, JungHwan Park, Matthew Stoffregen, *The \((2,1)\)-cable of the figure-eight knot is not smoothly slice*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01286-w): as Maslov and Alexander gradings (Alexander grading together with the Maslov grading M and δ=A−M on CFK-hat)
+- [Nathan Dowlin, *A Spectral Sequence from Khovanov Homology to Knot Floer Homology*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1039): as Alexander grading (single collapsed grading, relative version only)
+
+### Ancient solution
+
+A solution of an evolution equation is ancient if its time interval contains every t<T for some finite T. The definition does not require the terminal time to be maximal; an extinction-time normalization is additional data.
+
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [Poincare3D §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Poincare3D) (narrower); [HeatEquationOnTheLineAndWidder §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeatEquationOnTheLineAndWidder) (narrower).  
+Needed by 3 papers (not checked):
+
+- [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Ancient solution (smooth mean curvature flow)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Ancient solution (ancient integral unit-regular Brakke flows and smooth MCF; eternal flows included)
+- [Jason D. Lotay, Felix Schulze, Gábor Székelyhidi, *Ancient solutions and translators of Lagrangian mean curvature flow*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-023-00143-5): as Ancient solution (smooth or integral Brakke mean curvature flows on (−∞,0))
+
+### Arc basis
+
+Also: Basis of arcs; Cut system of arcs.  
+For a compact oriented surface S of genus g with r≥1 boundary components, an arc basis is a family of 2g+r−1 pairwise disjoint properly embedded arcs such that cutting S along them yields a single disc. Small push-offs of the arcs moved along ∂S in the direction of its orientation, together with images under the monodromy, give the Heegaard diagram of an open book used for the contact class.
+
+Built on: Open book decomposition.  
+Needed by 3 papers (not checked):
+
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Arc basis (one boundary component, 2g arcs with boundary-directed push-offs)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Arc basis (one boundary circle, 2g arcs (cut polygon an 8g-gon); h-images transverse)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Arc basis (genus-g page with one boundary component)
+
+### Area radius
+
+Also: Areal radius.  
+For a closed n-dimensional Riemannian manifold with n≥1 and volume A, define its area radius by r=(A/vol(S^n))^(1/n), using the unit round n-sphere. For a spacelike two-sphere with its induced Riemannian metric this is r=√(A/(4π)), without any roundness assumption.
+
+Built on: Induced metric.  
+Tau Ceti roadmaps: no roadmap defines it.  
+Needed by 3 papers (checked and corrected):
+
+- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Area radius (arbitrary spacelike two-sphere)
+- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Areal radius (spherical symmetry with r(u,0)=-u)
+- [Michael Eichmair, Thomas Koerber, Jan Metzger, Felix Schulze, *Huisken–Yau-type uniqueness for area-constrained Willmore spheres*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0045): as Area radius (closed surfaces in Riemannian 3-manifolds, λ(Σ)=√(|Σ|/4π))
+
+### Arithmetic genus of a nodal curve
+
+For a connected complete nodal curve C, its arithmetic genus is p_a(C)=1-χ(O_C). Equivalently it is the sum of the genera of the normalized components plus the first Betti number of the dual graph; this formula also defines it for nodal Riemann surfaces.
+
+Built on: Genus of a surface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexCurveModuli §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli) (narrower); [StableReduction §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (same).  
+Needed by 3 papers (not checked):
+
+- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Arithmetic genus of a nodal curve (connected domains of stable pseudoholomorphic maps)
+- [Aleksander Doan, Eleny--Nicoleta Ionel, Thomas Walpuski, *The Gopakumar–Vafa finiteness conjecture*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.1): as Arithmetic genus (domains of stable maps: sum of normalization genera plus b₁ of the dual graph)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Genus (g=½b₁ for smooth closed oriented surfaces and the dual-graph formula for connected nodal curves)
+
+### Asymptotically flat initial data set
+
+Also: Asymptotically flat initial data; Strongly asymptotically flat initial data; One-ended asymptotically flat data.  
+A three-dimensional initial data set (Σ,g,k) is asymptotically flat with one end if outside a compact set Σ is diffeomorphic to R³ minus a ball and in these coordinates g_ij−δ_ij=O(|x|^(−q)) and k_ij=O(|x|^(−q−1)) with corresponding decay of derivatives up to a specified order, for a specified rate q. Strong asymptotic flatness (Christodoulou–Klainerman) requires g_ij=(1+2M/|x|)δ_ij+O(|x|^(−3/2)) and k_ij=O(|x|^(−5/2)) with derivatives.
+
+Built on: Vacuum Einstein constraint datum.  
+Needed by 3 papers (not checked):
+
+- [Stefanos Aretakis, Stefan Czimek, Igor Rodnianski, *The characteristic gluing problem for the Einstein equations and applications*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0030): as Asymptotically flat initial data (q=1 with derivatives to a large order); Strongly asymptotically flat initial data (strong decay with mass M≥0)
+- [Xuantao Chen, Sergiu Klainerman, *Regularity of the future event horizon in perturbations of Kerr*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0052): as Asymptotic flatness (unspecified decay rate q, weighted C^l or Sobolev variants, possibly several ends)
+- [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Asymptotically flat end (time-symmetric (k=0) Riemannian ends in dimension n≥3, decay q>(n−2)/2 with integrable scalar curvature)
+
+### Betti number
+
+Also: Betti number with field coefficients; Reduced Betti number; Relative Betti number.  
+For a space X and field F, the i-th Betti number is b_i(X;F)=dim_F H_i(X;F). Reduced Betti numbers use reduced homology, relative Betti numbers of a pair (X,A) use relative homology, and the Betti numbers of a group G are those of a classifying space BG.
+
+Built on: Relative homology.  
+Needed by 3 papers (not checked):
+
+- [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Betti number with field coefficients (spaces, groups and pairs, arbitrary field coefficients)
+- [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as First Betti number (first Betti number of a closed 3-manifold; rational homology spheres have b₁=0)
+- [Sungkyung Kang, JungHwan Park, Masaki Taniguchi, *Exotic Dehn twists and homotopy coherent group actions*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01378-1): as Betti number (rational coefficients, b₁ of 4-manifolds)
+
+### Bumpy metric
+
+A Riemannian metric is bumpy for minimal hypersurfaces if every closed immersed minimal hypersurface has no nonzero normal Jacobi field. This quantifies over immersed multiple covers as well as embeddings, with the Jacobi operator acting on normal sections.
+
+Built on: Jacobi field on a minimal hypersurface; Minimal hypersurface.  
+Tau Ceti roadmaps: no roadmap defines it.  
+Needed by 3 papers (checked):
+
+- [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Bumpy metric (closed ambient Riemannian manifolds)
+- [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Bumpy metric (closed ambient Riemannian manifolds)
+- [Yangyang Li, Zhihan Wang, *Minimal hypersurfaces for generic metrics in dimension 8*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01333-0): as Bumpy metric (closed immersed minimal hypersurfaces including finite covers)
+
+### Canonical orientation of a Cauchy–Riemann operator
+
+For a real Cauchy–Riemann operator D on a complex bundle over a closed Riemann surface, its real determinant line is Λ^max_R ker D⊗(Λ^max_R coker D)*. Its canonical orientation is transported from the complex orientation of a complex-linear operator through the affine space of operators with the same symbol.
+
+Built on: Real Cauchy–Riemann operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
+Needed by 3 papers (not checked):
+
+- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Canonical orientation of a Cauchy–Riemann operator (closed and nodal curve deformation operators)
+- [Tobias Ekholm, Vivek Shende, *Skeins on branes*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.30): as Orientation of the moduli space of curves with Lagrangian boundary (determinant-line orientation for Lagrangian boundary from an orientation and spin structure on L; signs w(u) of rigid curves)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Sign of a rigid curve (sign ±1 of an invertible normal operator: canonical orientation of det D compared with det(0)⊗det(0)*=R)
+
+### Causal future
+
+Also: Causal future set.  
+For a subset A of a spacetime, J⁺(A) consists of A and the endpoints of future-directed causal curves starting in A; I⁺(A) uses timelike curves. Past sets reverse the time direction, and a causal diamond is J⁺(p)∩J⁻(q).
+
+Built on: Causal curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
+Needed by 3 papers (not checked):
+
+- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Causal future (smooth vacuum spacetime)
+- [Peter Hintz, *Horizons of some asymptotically stationary space-times*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0058): as Causal past (causal past J⁻(S), including sets S in the conformal boundary (future null infinity) reached by curves tending to S)
+- [Xuantao Chen, Sergiu Klainerman, *Regularity of the future event horizon in perturbations of Kerr*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0052): as Causal past (causal past J⁻ of a set, reflexive convention; J⁻(ℐ⁺) replaced operationally by J⁻(M_ext))
+
+### Characteristic initial datum
+
+Also: Characteristic initial data.  
+For a hyperbolic system, characteristic initial data prescribe the allowed fields on one or more characteristic hypersurfaces, satisfying all constraints intrinsic to those hypersurfaces. At their intersections the prescribed data must agree and obey the relevant compatibility conditions; gauge choices specify which components are freely prescribed.
+
+Built on: Null hypersurface.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CompressibleEulerEquationsPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Needed by 3 papers (not checked):
+
+- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Characteristic initial data (metric and massless scalar on two transverse null hypersurfaces)
+- [Yannis Angelopoulos, Christoph Kehle, Ryan Unger, *Nonlinear stability of extremal Reissner–Nordström black holes in spherical symmetry*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10017): as Bifurcate characteristic initial data set (spherically symmetric Einstein–Maxwell–scalar data (r,Ω²,φ,e) on a bifurcate pair of null segments, with Raychaudhuri constraints)
+- [Stefanos Aretakis, Stefan Czimek, Igor Rodnianski, *The characteristic gluing problem for the Einstein equations and applications*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0030): as Characteristic initial data (vacuum Einstein data on a null hypersurface: seed (Ω, conformal class) plus initial-sphere data solving the null constraints)
+
+### Compact factor of a semisimple Lie group
+
+Also: Compact factor; Compact simple factor; Semisimple Lie group without compact factors; Lie group without compact factors; Semisimple Lie group of noncompact type; No compact factors.  
+The Lie algebra of a connected semisimple Lie group G is the direct sum of its simple ideals g=g₁⊕…⊕g_r. A compact factor is a simple ideal of compact type (negative-definite Killing form), or the corresponding connected normal subgroup of G, which is compact; G has no compact factors if no g_i is of compact type.
+
+Built on: Semisimple Lie group.  
+Needed by 3 papers (not checked):
+
+- [Jeremy Kahn, François Labourie, Shahar Mozes, *Surface groups in uniform lattices of some semi-simple groups*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a2): as Compact factor (nontrivial compact simple factor; the theorems assume none occur)
+- [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Lie group without compact factors (connected semisimple groups attached to noncompact symmetric spaces)
+- [Zhenqi Wang, *Local rigidity of weak or no hyperbolicity algebraic actions*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1058): as Compact factor of a semisimple Lie group (connected semisimple with finite centre)
+
+### Compact operator on a Hilbert C*-module
+
+Also: Generalized compact operator; K_A(E); A-compact operator; Compact Hilbert-module operator; Compact module operator; Hilbert-module compact operator.  
+For Hilbert A-modules E and F, K_A(E,F) is the operator-norm closure of the span of the rank-one operators θ_{x,y}:z↦x⟨y,z⟩ (x∈F, y∈E). K_A(E) is a closed two-sided ideal of L_A(E); its elements need not be compact as Banach-space operators when A is infinite-dimensional.
+
+Built on: Adjointable operator; Hilbert C*-module.  
+Needed by 3 papers (not checked):
+
+- [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Compact Hilbert module operator (general)
+- [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Compact module operator (general)
+- [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Compact-operator algebra (B=C and E=F a separable infinite-dimensional Hilbert space: the C*-algebra K of compact operators); Compact endomorphism of a Hilbert module (E=F: compact endomorphisms K_B(E))
+
+### Contact structure supported by an open book
+
+Also: Supported contact structure; Adapted contact form; Contact form supported by an open book; Giroux compatibility.  
+A positive contact form λ on a closed oriented three-manifold is supported by (adapted to) an open book decomposition if λ is positive on the oriented binding and dλ is a positive area form on the interior of every page; a cooriented contact structure is supported if it is the kernel of such a form. Equivalently the Reeb field is positively transverse to the pages and tangent to the binding; supported contact structures exist and are unique up to isotopy.
+
+Built on: Open book decomposition; Reeb vector field.  
+Needed by 3 papers (not checked):
+
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Contact form supported by an open book (contact forms adapted to (S,h))
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Supported contact structure (contact structures supported by (S,h))
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Supported contact structure (positive cooriented contact structures on closed 3-manifolds, ξ_(S,h))
+
+### Convergence of Brakke flows
+
+Also: Brakke convergence; Weak convergence of Brakke flows; Brakke flow convergence.  
+A sequence of integral Brakke flows (μ^i_t) converges to (μ_t) if μ^i_t→μ_t weakly as Radon measures for every t, and for almost every t some subsequence (depending on t) of the associated integral varifolds converges as varifolds to the varifold associated with μ_t. Brakke's compactness theorem provides such subsequential limits under local mass bounds.
+
+Built on: Brakke flow; Varifold.  
+Needed by 3 papers (not checked):
+
+- [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Brakke convergence (integral Brakke flows, with representative and exceptional-time conventions delegated to the paper's source)
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Convergence of Brakke flows (weak convergence at every time, varifold convergence along t-dependent subsequences for a.e. t)
+- [Jason D. Lotay, Felix Schulze, Gábor Székelyhidi, *Ancient solutions and translators of Lagrangian mean curvature flow*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-023-00143-5): as Brakke flow convergence (blow-downs and approximating sequences of local flows on expanding domains)
+
+### Covariant derivative of a tensor field
+
+A tangent-bundle connection induces connections on all tensor bundles by the Leibniz rule and compatibility with contractions; for a covariant tensor T, (∇_X T)(Y₁,…,Y_r)=X(T(Y₁,…,Y_r))−Σ_j T(Y₁,…,∇_X Y_j,…,Y_r). For a smooth subbundle S with a specified smooth projection π onto S, its projected connection is ∇^S_X s=π(∇_X s), with the corresponding induced connection on tensors of S. In the metric setting orthogonal projection supplies this choice when S is nondegenerate, as for spacelike sphere cuts.
 
 Built on: Levi-Civita connection.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
-Needed by 1 paper (not checked):
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [SmoothBundlesConnections §B3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider); [SemiRiemannianFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider); [SemiRiemannianFoundations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
+Needed by 3 papers (checked and corrected):
 
-- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Maximal geodesic (future null geodesics used in an incompleteness criterion)
+- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Covariant derivative of a tensor field (angular tensors and projected null derivatives on sphere cuts)
+- [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Covariant derivative of a tensor field (angular tensors and projected null derivatives on sphere cuts)
+- [Gao Chen, Jeff Viaclovsky, Ruobing Zhang, *Torelli-type theorems for gravitational instantons with quadratic volume growth*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0020): as Covariant derivative of a tensor field (Levi-Civita connection on symmetric 2-tensors and 2-forms, iterated ∇^k and metric-induced pointwise norm)
+
+### Dehn surgery
+
+Also: Integral Dehn surgery; Integer surgery.  
+Dehn surgery on a link in an oriented three-manifold removes tubular solid-torus neighborhoods and glues solid tori back so that each new meridian maps to a specified primitive slope on the boundary torus. An integral framing relative to a chosen longitude λ gives slope λ+nμ, where μ is the meridian and n is the framing integer.
+
+Built on: Link framing.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
+Needed by 3 papers (not checked):
+
+- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Integral Dehn surgery (integrally framed links in S³, preferred zero-linking longitudes)
+- [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Dehn filling (Dehn filling of selected torus cusps of a hyperbolic 3-manifold after cusp truncation, along unoriented slopes; partial or empty selections)
+- [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Dehn filling (Dehn filling M(α) of a 3-manifold with torus boundary along a slope α; nontrivial means non-meridional)
+
+### Density of a measure
+
+Also: m-dimensional density; Upper density Θ^{*m}(μ,x); Lower density Θ_*^m(μ,x).  
+For a measure μ on R^n (or a metric space), a point x and m≥0, the upper and lower m-dimensional densities are Θ^{*m}(μ,x)=limsup_{r→0+}μ(B(x,r))/(α(m)r^m) and Θ_*^m(μ,x)=liminf_{r→0+}μ(B(x,r))/(α(m)r^m), where α(m) is the Lebesgue measure of the unit ball of R^m; Θ^m(μ,x) is their common value when they agree. For a set A one takes μ=H^m⌞A.
+
+Needed by 3 papers (not checked):
+
+- [Ulrich Menne, Christian Scharrer, *A priori bounds for geodesic diameter. Part III. A Sobolev–Poincaré inequality and applications to a variety of geometric variational problems*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0051): as Density of a measure (Radon measures on R^n, in particular varifold weights)
+- [Jonas Hirsch, Luca Spolaor, *Dimension of the singular set for 2-valued stationary Lipschitz graphs*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0060): as Density of a varifold (varifolds and currents of graphs of 2-valued functions, densities 1 and 2)
+- [Camillo De Lellis, Stefano Nardulli, Simone Steinbrüchel, *An Allard-type boundary regularity theorem for \(2d\) minimizing currents at smooth curves with arbitrary multiplicity*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00144-y): as Density of a current (2-dimensional density of the mass measure of an area-minimizing current, at boundary points (e.g. Q/2))
+
+### Dirichlet energy
+
+Also: Energy of a map; Energy density; e(u); Dirichlet energy of a map.  
+For a W^{1,2} (or smooth) map u:(M,g)→(N,h) the energy density is |du|²_{g,h}=Σ_ih(du(e_i),du(e_i)) for a g-orthonormal frame (e_i), and the Dirichlet energy is E(u)=½∫_M|du|²dv_g. Many sources (Eells–Sampson) put the factor ½ into the density, e(u)=½|du|².
+
+Built on: Sobolev space of maps into a manifold; Pointwise norm of a tensor.  
+Needed by 3 papers (not checked):
+
+- [Mikhail Karpukhin, Daniel Stern, *Existence of harmonic maps and eigenvalue optimization in higher dimensions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01247-3): as Dirichlet energy (E(u)=½∫|du|² on Sobolev maps); Energy density (e(u)=|du|² without the factor ½)
+- [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Dirichlet energy (maps between surfaces, locally finite energy on noncompact domains)
+- [Nathaniel Sagman, Peter Smillie, *Unstable minimal surfaces in symmetric spaces of non-compact type*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.4): as Dirichlet energy (ρ-equivariant maps from the universal cover of a closed Riemann surface; invariant density integrated over the quotient)
+
+### ECH U-map
+
+Also: U-map; U map in embedded contact homology; U_ECH.  
+For a generic point z of ℝ×M not on a trivial cylinder, U_z:ECC(M,λ,J)→ECC(M,λ,J) counts ECH-index-two J-holomorphic currents from α to β passing through z, with no further quotient by translation. It is a chain map of degree −2 whose action on ECH is independent of z within a component of M and of the other choices.
+
+Built on: Embedded contact homology; ECH index; Pseudoholomorphic current.  
+Needed by 3 papers (not checked):
+
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Embedded contact homology U-map (mod-two counts)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as U-map (point (0,z) away from closed orbits, degree −2, used for hat ECH)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as ECH U-map (degree −2 chain map on the class-A complex)
+
+### Elliptic surface
+
+Also: Elliptic fibration; Relatively minimal elliptic surface.  
+An elliptic surface is a compact complex surface X with a proper surjective holomorphic map π:X→C onto a compact Riemann surface whose general fibre is a smooth connected curve of genus one; singular and multiple fibres are allowed. It is relatively minimal if no fibre contains a smooth rational curve of self-intersection −1.
+
+Built on: Genus of a surface.  
+Needed by 3 papers (not checked):
+
+- [David Baraglia, Hokuto Konno, *Irreducible 4-manifolds can admit exotic diffeomorphisms*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0040): as Elliptic surface (relatively minimal, over a compact complex curve)
+- [Gao Chen, Jeff Viaclovsky, Ruobing Zhang, *Torelli-type theorems for gravitational instantons with quadratic volume growth*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0020): as Elliptic surface (elliptic K3 surfaces over P¹)
+- [Hokuto Konno, *The homology of moduli spaces of 4-manifolds may be infinitely generated*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.26): as Relatively minimal elliptic fibration (relatively minimal elliptic fibrations over ℂP¹ with connected fibres; singular fibres allowed)
+
+### Embedded contact homology
+
+Also: ECH; Embedded contact chain complex; ECC; Hat embedded contact homology; ECH chain complex.  
+For a closed oriented three-manifold with nondegenerate contact form λ and generic admissible J on ℝ×M, ECC(M,λ,J) is the free F₂-module on admissible orbit sets, with ⟨∂α,β⟩ the count of ECH-index-one J-holomorphic currents from α to β modulo ℝ-translation; its homology ECH(M,ξ) depends only on ξ=ker λ and splits over H₁(M). The hat version is the homology of the mapping cone of the U-map on ECC.
+
+Built on: Orbit set; ECH index; Pseudoholomorphic current; Admissible almost complex structure on a symplectization; Nondegenerate periodic orbit; ECH U-map.  
+Needed by 3 papers (not checked):
+
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Embedded contact chain complex (chain complex, summed over all orbit homology classes, F₂); Embedded contact homology (homology ECH(M,ξ), all classes)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Embedded contact chain complex (chain complex, with a negative Morse–Bott boundary-torus variant (e any multiplicity, h_b at most once)); Hat embedded contact homology (hat version: mapping cone of U, summed over homology classes)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Embedded contact homology (F₂ coefficients, positive nondegenerate α, independence via Taubes); Embedded contact chain complex (F₂ coefficients, fixed class A)
+
+### Euler characteristic
+
+Also: Euler characteristic of a finite CW complex; χ(Y).  
+For a finite CW complex, the Euler characteristic is the alternating sum of its numbers of cells in each dimension. Equivalently it is the alternating sum of the dimensions of rational homology when these are finite and vanish outside finitely many degrees.
+
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicTopology §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [AlgebraicTopology §8.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [HeegaardFloer §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
+Needed by 3 papers (not checked):
+
+- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Euler characteristic (compact smooth four-manifolds)
+- [Tobias Ekholm, Vivek Shende, *Skeins on branes*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.30): as Euler characteristic of a compact surface (compact, possibly disconnected surfaces with boundary)
+- [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Euler characteristic (finite 2-complexes)
+
+### Euler class of an orbifold vector bundle
+
+Also: Orbifold Euler class.  
+For an oriented rank-r real orbifold vector bundle, its Euler class is the pullback of its Thom class by the zero section in orbifold cohomology. Rational coefficients permit the usual pairing with orbifold or virtual fundamental cycles, incorporating inverse stabilizer orders in integration.
+
+Built on: Orbifold vector bundle; Virtual fundamental cycle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
+Needed by 3 papers (not checked):
+
+- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Orbifold Euler class (oriented obstruction orbibundle paired with a virtual cycle)
+- [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Orbifold degree (rational degree of a complex orbifold line bundle over a closed 2-orbifold: the Euler class paired with the orbifold fundamental class, deg N=e(|N|)+Σβ_i/α_i)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Euler class (oriented real bundles over manifolds (Thom class pulled back by the zero section), rational orbifold cohomology for orbibundles)
+
+### Finite total extrinsic curvature
+
+Also: Finite total curvature.  
+A smooth immersed surface has finite total extrinsic curvature if ∫|II|²dA is finite. For a minimal surface in hyperbolic three-space this equals twice ∫|K+1|dA, so finiteness is equivalent to finiteness of the squared principal-curvature integral.
+
+Built on: Mean curvature; Minimal surface; Second fundamental form.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MinimalSurfaces §Layer 9 (MS9)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [MinimalSurfaces §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
+Needed by 3 papers (not checked):
+
+- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Finite total curvature (minimal surfaces in hyperbolic space, including higher codimension)
+- [Otis Chodosh, Chao Li, *Stable minimal hypersurfaces in $\mathbf{R}^4$*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a1): as Total curvature (scale-invariant ∫|A|^n for n-dimensional hypersurfaces, n=3)
+- [Otis Chodosh, Chao Li, Paul Minter, Douglas Stryker, *Stable minimal hypersurfaces in $\mathbf {R}^5$*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.5): as Finite total curvature (four-dimensional minimal immersions, ∫_M|A|^4dμ<∞)
+
+### Flag complex
+
+Also: Clique complex; Flag simplicial complex; Flag completion of a graph.  
+A simplicial complex is a flag complex if every finite set of pairwise adjacent vertices spans a simplex. It is then the clique complex of its 1-skeleton.
+
+Needed by 3 papers (not checked):
+
+- [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Flag complex (general)
+- [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Flag complex (flag completions of graphs and flag complexes)
+- [Zachary Munro, *Random groups are not n-cubulated*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0031): as Flag simplicial complex (vertex links of cube complexes)
+
+### Flat cylinder
+
+Also: Cylinder in a flat surface; Euclidean cylinder; Cylinder in a half-translation surface; Maximal cylinder; Ring domain of closed trajectories; Cylinder of a quadratic differential; Characteristic ring domain.  
+A flat cylinder is the Euclidean surface (R/cZ)×(0,h) of circumference c and height h. In a translation or half-translation surface a cylinder is an isometrically embedded flat cylinder foliated by parallel closed geodesics; a maximal cylinder has boundary made of saddle connections, and its modulus is h/c.
+
+Built on: Half-translation surface; Saddle connection.  
+Needed by 3 papers (not checked):
+
+- [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Flat cylinder (horizontal core curves)
+- [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Flat cylinder (with class in the charge lattice, counted once per cylinder)
+- [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Flat cylinder (holomorphic differentials)
+
+### Flux homomorphism
+
+Also: Symplectic flux; Flux; Flux of a symplectomorphism; Zero-flux condition.  
+For a symplectic isotopy (ψ_t) from the identity of (M,ω), generated by X_t, Flux(ψ)=[∫_0^1ι_{X_t}ω dt]∈H¹(M;R); it depends only on the homotopy class of the path and defines a homomorphism from the universal cover of Symp_0(M). For a single symplectomorphism h of a surface one also uses the map on ker(h_*−1)⊂H₁(S;Z), [ζ]↦∫_Dω for a 2-chain D with ∂D=ζ−h(ζ).
+
+Built on: Integral of a differential form.  
+Needed by 3 papers (not checked):
+
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Symplectic flux (single-map flux of a page symplectomorphism on ker(h_*−1))
+- [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Flux of a symplectic isotopy (isotopy flux ∫₀¹[ι_{X_t}ω]dt∈H¹(M;R) with sign ω(·,X_α)=α; reduction of ϕ∈Symp₀ to a time-one map ϕ¹_α up to Hamiltonian isotopy)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions II*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00146-w): as Flux (single area-preserving map of a bordered surface, on ker(h_*−id); zero flux required)
+
+### Fredholm regular pseudoholomorphic curve
+
+Also: Fredholm regular curve; Regular pseudoholomorphic curve.  
+A pseudoholomorphic curve is Fredholm regular for an unparametrized moduli problem if the full linearized equation, including permitted variations of the domain complex structure and modulo reparametrizations, is surjective. For closed nonconstant curves this is expressed by surjectivity of the normal Cauchy–Riemann operator on the corresponding Sobolev completions.
+
+Built on: Moduli space of pseudoholomorphic curves; Normal Cauchy–Riemann operator; Sobolev space of sections.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §2.24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
+Needed by 3 papers (not checked):
+
+- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Fredholm regular curve (closed curves with varying domain complex structure)
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Regular holomorphic curve (punctured curves and multisections with asymptotic and Lagrangian boundary conditions)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Rigid pseudoholomorphic curve (rigid curves: embedded, index zero, normal operator injective (hence bijective))
+
+### Gaussian density of a Brakke flow
+
+Also: Gaussian density; Huisken density.  
+For a Brakke flow (μ_t) in R^N and a spacetime point X=(x,t), Θ(X,r)=F_(x,r²)(μ_(t−r²)) is the Gaussian area of the slice at time t−r² with centre x and scale r². By Huisken's monotonicity formula (a theorem) Θ(X,r) is monotone in r, and the Gaussian density is Θ(X)=lim_(r↓0)Θ(X,r).
+
+Built on: Gaussian area; Brakke flow.  
+Needed by 3 papers (not checked):
+
+- [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Gaussian density (Brakke flows in R^(n+1))
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Gaussian density (Brakke flows in R^(n+1); also the density at minus infinity of ancient flows (r→∞))
+- [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0034): as Gaussian density (integral Brakke flows)
+
+### Geodesic lamination
+
+A geodesic lamination on a complete hyperbolic surface is a closed subset that is a disjoint union of complete simple geodesics, its leaves. Equivalently, its lift to H is a Γ-invariant closed family of pairwise noncrossing complete geodesics, each determined by its two ideal endpoints.
+
+Built on: Hyperbolic Riemann surface.  
+Needed by 3 papers (not checked):
+
+- [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Geodesic lamination (possibly infinite-type hyperbolic surfaces)
+- [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Geodesic lamination (closed hyperbolic surfaces)
+- [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Geodesic lamination (closed hyperbolic surfaces, Hausdorff topology)
+
+### Grassmannian
+
+Also: Grassmann manifold; Gr_k(V); Real Grassmann manifold; real analytic structure on Gr(l,d)(R); X_l(R).  
+For a real vector space V of dimension n and 0≤k≤n, the Grassmannian Gr_k(V) is the set of k-dimensional linear subspaces, a compact smooth manifold of dimension k(n−k) with charts given by graphs of linear maps E→E′ into a complement E′ of E. It carries the tautological rank-k bundle with fibre E over E.
+
+Needed by 3 papers (not checked):
+
+- [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Grassmannian (real Grassmannians of a finite-dimensional Euclidean space)
+- [Omar Mohsen, *Tangent groupoid and tangent cones in sub-Riemannian geometry*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0013): as Grassmannian (subspaces of fixed codimension dim M in a finite-dimensional graded Lie algebra; convergence of subspaces)
+- [Nicolas de Saxcé, *Rational approximations to linear subspaces*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.2): as Smooth manifold structure on the real Grassmannian (real analytic structure; also as P\SL_d(R))
+
+### Grid diagram
+
+Also: Toroidal grid diagram.  
+A toroidal grid diagram specifies an oriented link by O and X markings, horizontal O-to-X segments, and vertical X-to-O segments crossing above horizontal ones. In the free-marking variant there is one O in each row and column, at most one X in each, no doubly marked square, and each X-less row and X-less column meet at a free O whose segments are omitted.
+
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CombinatorialHeegaardFloer §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer); [CombinatorialHeegaardFloer §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer); [CombinatorialHeegaardFloer §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer).  
+Needed by 3 papers (not checked):
+
+- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Grid diagram (grid diagrams with at least one free O)
+- [Irving Dai, Sungkyung Kang, Abhishek Mallick, JungHwan Park, Matthew Stoffregen, *The \((2,1)\)-cable of the figure-eight knot is not smoothly slice*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01286-w): as Grid diagram of a knot (knot grids with one X and one O in each row and column)
+- [Mark Brittenham, Susan Hermiller, *Unknotting number is not additive under connected sum*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.7): as Link of a grid diagram (ordinary grid diagrams and the link in S^3 they present; Cromwell's grid-move theorem is a theorem, not part of the definition)
+
+### Gromov–Witten invariant
+
+Also: GW invariant.  
+For a smooth projective complex variety X, the rational descendant Gromov–Witten invariant is the degree of the product of the evaluation pullbacks and cotangent-line powers against the standard stable-map virtual fundamental class on M̄_{g,n}(X,β), and is zero unless degrees match its virtual dimension. For a closed symplectic target, use the corresponding compactified moduli of stable pseudoholomorphic maps and its symplectic virtual class. A reduced or otherwise modified obstruction theory defines a different invariant and must be specified.
+
+Built on: Virtual fundamental cycle; Stable nodal pseudoholomorphic map; Gromov compactification.  
+Tau Ceti roadmaps: two readers disagree on whether a roadmap covers it. Places: [GromovWittenTheory §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [GromovWittenTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
+Needed by 3 papers (checked and corrected):
+
+- [Aleksander Doan, Eleny--Nicoleta Ionel, Thomas Walpuski, *The Gopakumar–Vafa finiteness conjecture*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.1): as Gromov–Witten invariant (unmarked, no insertions, Calabi–Yau classes in dimension six, rational values)
+- [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Gromov–Witten invariant (symplectic Calabi–Yau threefolds, no markings, connected domains, nonzero A)
+- [D. Pomerleano, P. Seidel, *The quantum connection, Fourier-Laplace transform, and families of \(A_{\infty }\)-categories*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01435-3): as Genus-zero Gromov–Witten invariant (genus zero, k-pointed (mainly three-point), monotone M, pseudocycle definition)
+
+### Handle attachment
+
+An n-dimensional k-handle is D^k×D^(n-k), attached to the boundary of an n-manifold along a framed embedding S^(k-1)×D^(n-k). The resulting manifold is smoothed along the corners, and the attaching framing is part of the data.
+
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same); [MorseTheory §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory) (narrower).  
+Needed by 3 papers (not checked):
+
+- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Handle attachment (one-, two- and three-handles in four-dimensional cobordisms)
+- [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Smooth handle attachment (smooth handles in dimension 4 and handle decompositions)
+- [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Handle attachment (a 3-handle attached to a 4-manifold along a framed 2-sphere in its boundary)
+
+### Holonomy representation of a flat connection
+
+Also: Holonomy representation; Monodromy representation; Monodromy representation of a flat connection; Monodromy of a local system.  
+For a flat connection on a principal H-bundle (or a vector bundle) over a connected manifold X, with a basepoint x₀ and a chosen point of the fibre over it, parallel transport around based loops depends only on their based homotopy classes and defines a homomorphism π₁(X,x₀)→H. Changing the chosen point conjugates it, so its conjugacy class is well defined. This inverts the flat associated bundle construction.
+
+Built on: Connection on a principal bundle; Flat connection; Flat associated vector bundle.  
+Needed by 3 papers (not checked):
+
+- [Nathaniel Sagman, Peter Smillie, *Unstable minimal surfaces in symmetric spaces of non-compact type*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.4): as Holonomy representation (flat connections over a closed surface, representation π₁(S)→G)
+- [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as Special Kähler monodromy (linear monodromy in SL(2,R) of the special Kähler flat connection, read off from continuation of special coordinates (z,w))
+- [Siqi He, Richard Wentworth, Boyu Zhang, *\(\mathbb{Z}/2\) harmonic 1-forms, ℝ-trees, and the Morgan-Shalen compactification*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01425-5): as Riemann–Hilbert correspondence (holonomy map sending (A,φ) to the conjugacy class of the holonomy of the flat SL(2,C) connection A+iφ; that it is a homeomorphism onto the character variety is the Donaldson–Corlette theorem)
+
+### Horosphere
+
+Also: Horosphere in hyperbolic space.  
+A horosphere in H^n is the boundary of a horoball, a level set of a Busemann function; with its induced metric it is isometric to Euclidean R^(n−1). In the upper half-space model it is a horizontal hyperplane or a Euclidean sphere tangent to the boundary with the tangency point removed.
+
+Built on: Horoball.  
+Needed by 3 papers (not checked):
+
+- [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Horosphere (horospheres in H³)
+- [Alexander B. Goncharov, Zhe Sun, *Exponential volumes of moduli spaces of hyperbolic surfaces*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01434-4): as Horocycle (horocycles in H² and their images (horoarcs) at cusps of hyperbolic surfaces)
+- [Martin Bridgeman, Kenneth Bromberg, Franco Vargas Pallete, Yilin Wang, *Universal Liouville action as a renormalized volume and its gradient flow*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0007): as Horosphere (H³; H(z,ρ)={x:ν_x(z)=ρ(z)} selects the horosphere at z determined by a conformal metric ρ)
+
+### Hyperbolic length function
+
+Also: Hyperbolic length; Geodesic length function.  
+For a hyperbolic surface X and a free homotopy class α of essential closed curves, ℓ_X(α) is the length of the unique closed geodesic in α. It extends by homogeneity and continuity to measured laminations (ℓ_X(λ) integrates arclength against the transverse measure), and on surfaces with geodesic boundary an essential arc class has the length of its unique geodesic representative orthogonal to the boundary; for marked surfaces these are functions on Teichmüller space.
+
+Built on: Surface; Simple closed curve on a surface; Measured lamination; Essential arc; Marked surface.  
+Needed by 3 papers (not checked):
+
+- [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Hyperbolic length (closed curves, boundary arcs and measured laminations)
+- [Colin Guillarmou, Thibault Lefeuvre, Gabriel P. Paternain, *Marked length spectrum rigidity for Anosov surfaces*, Duke Mathematical Journal 174 (2025), no. 1](https://doi.org/10.1215/00127094-2024-0022): as Marked length spectrum (marked length spectrum of an Anosov metric on a closed manifold of any dimension, on all free homotopy classes)
+- [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Hyperbolic length of a closed curve (geodesic length ℓ_α(X) of simple closed curves (and multicurves, additively) as functions on Teichmüller space); Hyperbolic length of a measured lamination (continuous homogeneous extension ℓ_λ(X) to ML_g)
+
+### Hyperbolic Riemann surface
+
+Also: Hyperbolic surface.  
+A Riemann surface is hyperbolic if its universal cover is conformally equivalent to the upper half-plane H. Equivalently it is H/Γ for a torsion-free Fuchsian group Γ, and equivalently its conformal class contains a complete metric of constant curvature -1, which is then unique.
+
+Needed by 3 papers (not checked):
+
+- [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Hyperbolic Riemann surface (general, possibly of infinite type)
+- [Inhyeok Choi, *Counting pseudo-Anosovs as weakly contracting isometries*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01358-5): as Complete hyperbolic surface (complete finite-area hyperbolic surfaces of finite type, thrice-punctured sphere excluded)
+- [Alexander B. Goncharov, Zhe Sun, *Exponential volumes of moduli spaces of hyperbolic surfaces*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01434-4): as Hyperbolic metric (metrics of curvature −1 on decorated surfaces, with geodesic boundary circles and crown ends)
+
+### Ideal contact boundary of a Liouville manifold
+
+Also: Contact boundary at infinity; Boundary at infinity; ∂∞X.  
+For a Liouville manifold (or sector) X, its ideal boundary ∂∞X is the space of positive Liouville trajectories in the cylindrical end, i.e. the quotient of the complement of a compact Liouville domain by the Liouville flow, identified with any hypersurface transverse to Z; it carries the co-oriented contact structure ker λ. A subset of X that is conical near infinity determines a subset of ∂∞X; for T*M with its canonical form, ∂∞T*M is the cosphere bundle S*M.
+
+Built on: Liouville manifold.  
+Needed by 3 papers (not checked):
+
+- [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Contact boundary at infinity (general, cotangent bundles giving S*M)
+- [Jakob Hedicke, Egor Shelukhin, *Nonorderability and the contact Hofer norm*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0001): as Ideal contact boundary (Liouville manifolds: quotient of the complement of the skeleton by the Liouville R-action)
+- [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Contact boundary at infinity (Liouville sectors: quotient of the cylindrical end by the Liouville flow, with convex boundary for sectors)
+
+### Integral current homology
+
+Also: Homology via integral currents; Homology of integral currents; Integral-current homology; Federer–Fleming homology; Homologous integral currents.  
+For a complete metric space X (or a manifold, with compact supports where appropriate), H_k^IC(X) is the homology of the chain complex of integral currents (I_k(X),∂). For Lipschitz neighbourhood retracts in Euclidean space it agrees with integral singular homology (Federer–Fleming).
+
+Built on: Integral current; Boundary of a current.  
+Needed by 3 papers (not checked):
+
+- [Giuliano Basso, Denis Marti, Stefan Wenger, *Geometric and analytic structures on metric spaces homeomorphic to a manifold*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0064): as Integral current homology (metric spaces of finite H^n; top-dimensional classes are integral cycles)
+- [Zhenhua Liu, *AREA-MINIMIZING SUBMANIFOLDS ARE NOT GENERICALLY SMOOTH*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0037): as Homology class of an integral cycle (closed manifolds; class of an integral cycle via the Federer–Fleming isomorphism with integral singular homology)
+- [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Generic regularity for minimizing hypersurfaces in dimensions $9$ and $10$*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.25): as Integral-current homology (integral homology classes on closed smooth N, identified with H_k(N;Z))
+
+### Kasparov module
+
+Also: Kasparov cycle; Kasparov (A,B)-module; Clifford–Fredholm cycle; Real Kasparov cycle with Clifford coefficients.  
+For Z/2-graded real or complex C*-algebras A and B, a Kasparov (A,B)-module is a triple (E,φ,F) of a countably generated graded Hilbert B-module E, a graded *-homomorphism φ:A→L_B(E) and an odd adjointable F with φ(a)(F−F*), φ(a)(F²−1) and [F,φ(a)] (graded commutator) compact for all a. KK(A,B) is the set of these modulo unitary equivalence, operator homotopy and addition of degenerate modules; with A a real Clifford algebra Cl_n and B unital real one obtains KO_n(B).
+
+Built on: Hilbert C*-module; Adjointable operator; Compact operator on a Hilbert C*-module.  
+Needed by 3 papers (not checked):
+
+- [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Clifford–Fredholm cycle (A=Cl_n with n odd self-adjoint anticommuting generators e_j²=1, unital real B)
+- [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Kasparov cycle (general)
+- [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Equivariant Kasparov cycle (G-equivariant even cycle: graded module with compatible G-action, equivariant representation, and compact (U_gFU_g^{-1}−F)φ(a))
+
+### Knot Floer homology
+
+Also: HFK-hat; Hat knot Floer homology; ĤFK(K).  
+For a knot K in a closed oriented three-manifold (here S³), ĤFK(K) is the homology of the complex CFK-hat of a doubly pointed Heegaard diagram (Σ,α,β,w,z) of K: generators are intersection points of T_α and T_β in Sym^g(Σ), and the differential counts Maslov-index-one pseudoholomorphic Whitney disks with n_w=n_z=0. Over a field it is a finite-dimensional bigraded vector space ⊕ĤFK_m(K,a) in Maslov grading m and Alexander grading a, whose isomorphism type is a knot invariant with graded Euler characteristic the symmetrized Alexander polynomial.
+
+Built on: Heegaard diagram; Heegaard Floer chain complex; Heegaard Floer grading; Alexander grading; Whitney disk in Lagrangian Floer theory.  
+Needed by 3 papers (not checked):
+
+- [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Knot Floer homology (knots in S³, rational coefficients)
+- [Irving Dai, Sungkyung Kang, Abhishek Mallick, JungHwan Park, Matthew Stoffregen, *The \((2,1)\)-cable of the figure-eight knot is not smoothly slice*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01286-w): as Knot Floer homology (knots in S³ over F=Z/2, bigraded; computable from grid diagrams)
+- [Nathan Dowlin, *A Spectral Sequence from Khovanov Homology to Knot Floer Homology*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1039): as Minus knot Floer homology (minus version for links from unpunctured multipointed diagrams, over Q); Knot Floer homology (hat version, collapsed Alexander grading for links, over Q)
+
+### Kähler potential
+
+A Kähler potential for a Kähler form ω on an open set is a real smooth function F with ω=i∂∂̄F, up to a fixed conventional positive factor such as 1/2 or dd^c.
+
+Built on: Kähler manifold.  
+Needed by 3 papers (not checked):
+
+- [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Kähler potential (general)
+- [Hans-Joachim Hein, Man-Chun Lee, Valentino Tosatti, *Collapsing immortal Kähler-Ricci flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10): as Kähler potential (time-dependent potential relative to a collapsing reference form, fixed by the paper’s parabolic Monge–Ampère equation)
+- [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Locally bounded Kähler potential (closed positive (1,1)-currents on a Kähler space, potentials bounded on relatively compact neighbourhoods)
+
+### Lagrangian brane
+
+Also: Brane structure.  
+A Lagrangian brane is an exact (cylindrical) Lagrangian equipped with the data making it an object of a Z-graded Fukaya category over Z: a grading relative to the ambient background and a relative Pin structure relative to the ambient w₂ background, equivalently a lift of its tangent section L→LGr(TX) to the homotopy fibre bundle LGr(TX)^# of the fibrewise Maslov and twisted w₂ classes.
+
+Built on: Cylindrical Lagrangian submanifold; Grading of a Lagrangian submanifold; Relative Pin structure; Stable polarization; Lagrangian Grassmannian.  
+Needed by 3 papers (not checked):
+
+- [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Lagrangian brane (exact conical Lagrangians, ambient data from a stable polarization)
+- [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Lagrangian brane (admissible exact cylindrical Lagrangians avoiding the stop, with general grading data)
+- [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Lagrangian brane (orientation and Spin structure (Z/2-graded, characteristic 0), plus grading in the Z-graded case)
+
+### Lagrangian Grassmannian
+
+Also: Λ(W); Λ₀(C^m); U(m)/O(m).  
+For a symplectic vector space (W,ω) of dimension 2m, the Lagrangian Grassmannian is the space of Lagrangian subspaces, a compact submanifold of Gr_m(W) of dimension m(m+1)/2. For W=C^m with its standard form it is diffeomorphic to U(m)/O(m).
+
+Built on: Grassmannian.  
+Needed by 3 papers (not checked):
+
+- [Mohammed Abouzaid, Sylvain Courte, Stéphane Guillermou, Thomas Kragh, *Twisted generating functions and the nearby Lagrangian conjecture*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0052): as Lagrangian Grassmannian (C^m with standard symplectic form)
+- [Thomas Kragh, *Generating functions in \(\mathbb{R}^{2n}\) and the Hatcher–Waldhausen map*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01428-2): as Lagrangian Grassmannian (C^n with standard form, Λ(n)≅U(n)/O(n))
+- [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Lagrangian Grassmannian (symplectic vector spaces and the fibre bundle LGr(TX))
+
+### Lawson product cone
+
+Also: Quadratic minimal cone; Generalized Simons cone.  
+For integers p,q≥1, the Lawson product cone C^(p,q)⊂R^(p+1)×R^(q+1) is q|x|²=p|y|², with link S^p(√(p/(p+q)))×S^q(√(q/(p+q))). It is a minimal hypercone; stability, area minimization and taking a cylinder C^(p,q)×R^ℓ are additional qualifications.
+
+Built on: Geometric cone; Minimal hypersurface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (same); [Varifolds §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [GeometricCurrents §G7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
+Needed by 3 papers (checked):
+
+- [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Lawson product cone and its cylindrical extension (p=n-1, q=m-1, |ξ|=√((m-1)/(n-1))|x| and cylindrical extension)
+- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Quadratic cone (smooth-link quadratic cones, assumed area minimizing)
+- [Gábor Székelyhidi, *Uniqueness of certain cylindrical tangent cones*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01445-1): as Simons cone (Simons cone p=q=3, C(S^3(1/√2)×S^3(1/√2))⊂R^8)
+
+### Levi-Civita connection
+
+For a nondegenerate C¹ pseudo-Riemannian metric, the Levi-Civita connection is the unique torsion-free metric-compatible connection, with coefficients Γ^λ_(μν)=½g^(λρ)(∂μg_(νρ)+∂νg_(μρ)-∂ρg_(μν)). It has one fewer derivative than the metric, so continuous metrics alone do not generally determine it.
+
+Built on: Lorentzian metric.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
+Needed by 3 papers (not checked):
+
+- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Levi-Civita connection (Lorentzian C^N interior and C^(1,α) characteristic boundary)
+- [Yannis Angelopoulos, Christoph Kehle, Ryan Unger, *Nonlinear stability of extremal Reissner–Nordström black holes in spherical symmetry*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10017): as Levi-Civita connection of a pseudo-Riemannian metric (smooth pseudo-Riemannian (Lorentzian) metrics)
+- [Jan Sbierski, *Lipschitz inextendibility of weak null singularities from curvature blow-up*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01387-0): as Levi-Civita connection (C² (and C¹) Lorentzian metrics)
+
+### Linearized return map of a closed orbit
+
+Also: Linearized Poincaré map; Monodromy matrix; Floquet multipliers.  
+For a closed orbit γ of period T of a vector field with flow φ^t and x∈γ, the linearized return map is dφ^T(x):T_xM→T_xM; it fixes X(x), and changing x conjugates it, so its eigenvalues (Floquet multipliers) depend only on γ. The induced map on T_xM/RX(x), or the derivative of a Poincaré return map, carries the nontrivial multipliers; for a Hamiltonian flow it is symplectic and has eigenvalue 1 with multiplicity at least two.
+
+Built on: Closed orbit.  
+Needed by 3 papers (not checked):
+
+- [Rohil Prasad, *High-dimensional families of holomorphic curves and three-dimensional energy surfaces*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.5): as Linearized return map of a closed orbit (full linearized flow on T_xR⁴ for a Hamiltonian, spectrum {1,1,μ,1/μ})
+- [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Linearized return map (Reeb flow on a contact 3-manifold: time-T derivative restricted to ξ, a path in Sp(2,R) after trivializing ξ)
+- [Dan Cristofaro-Gardiner, Umberto Hryniewicz, Michael Hutchings, Hui Liu, *Proof of Hofer-Wysocki-Zehnder’s two or infinity conjecture*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1072): as Linearized return map (Reeb orbits: time-T derivative of the Reeb flow restricted to ξ, symplectic for dλ; closed geodesics: linearized Poincaré map of the geodesic flow)
+
+### Link diagram
+
+Also: Knot diagram; Knot presented by a diagram; Planar diagram; PD code; Regular projection with crossing information.  
+A link diagram is a regular projection of a link in R³⊂S³ to a plane (closed curves meeting only in transverse double points) with over/under data at each crossing; it presents the link obtained by lifting the curves to R³ according to the crossing data. Every link has a diagram, and two diagrams present isotopic links iff they are related by planar isotopy and Reidemeister moves; PD codes, braid words and grid diagrams present links through such diagrams.
+
+Built on: Grid diagram; Closed braid.  
+Needed by 3 papers (not checked):
+
+- [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Knot presented by a diagram (PD codes, grid diagrams and braid words presenting smooth knots in S³)
+- [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Link diagram (generic planar projections with crossing data, oriented when gradings are normalized)
+- [Mark Brittenham, Susan Hermiller, *Unknotting number is not additive under connected sum*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.7): as Knot diagram (knots)
+
+### Manifold with balls removed
+
+Also: M minus k open disks; Holed sphere; S^3 with k balls removed; Compact surface N_k with k boundary components.  
+For a closed connected smooth n-manifold M and k≥0, M minus the interiors of k pairwise disjoint smoothly embedded closed n-balls; it is a compact n-manifold whose boundary consists of k disjoint (n−1)-spheres and is well defined up to diffeomorphism by the disc theorem. For n=2 every compact connected surface with boundary is diffeomorphic to such an N_k obtained from a closed surface of the same orientability and genus.
+
+Built on: Genus of a compact surface.  
+Needed by 3 papers (not checked):
+
+- [Mikhail Karpukhin, Daniel Stern, *From Steklov to Laplace: free boundary minimal surfaces with many boundary components*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0041): as Compact surface with boundary (n=2: compact connected surfaces N_k with k boundary circles (k=0 closed))
+- [Kai Xu, *A topological gap theorem for the π2-systole of positive scalar curvature 3-manifolds*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0061): as Sphere with balls removed (M=S^3, k≥1 (k≥3 called non-cylindrical pieces))
+- [Hokuto Konno, *The homology of moduli spaces of 4-manifolds may be infinitely generated*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.26): as Punctured manifold (k=1: closed smooth 4-manifold minus the interior of one smooth 4-ball, keeping its S³ boundary)
 
 ### Maximal globally hyperbolic development
 
@@ -757,282 +1201,56 @@ A globally hyperbolic development of gravitational initial data is a solution sp
 
 Built on: Cauchy hypersurface; Global hyperbolicity; Induced metric; Isometric embedding; Second fundamental form; Vacuum Einstein constraint datum.  
 Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LorentzianGeometry §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry).  
-Needed by 1 paper (not checked):
+Needed by 3 papers (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Maximal globally hyperbolic development (vacuum data, smooth four-dimensional spacetime)
+- [Yannis Angelopoulos, Christoph Kehle, Ryan Unger, *Nonlinear stability of extremal Reissner–Nordström black holes in spherical symmetry*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10017): as Maximal globally hyperbolic development (spherically symmetric characteristic data; reduced development Q_max in the (u,v)-plane)
+- [Xuantao Chen, Sergiu Klainerman, *Regularity of the future event horizon in perturbations of Kerr*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0052): as Globally hyperbolic development (vacuum globally hyperbolic (future) development; maximality optional)
 
-### Mean curvature flow
+### Minimal surface equation
 
-A mean curvature flow is a one-parameter family of immersions whose normal velocity equals the unaveraged mean curvature vector. In normal parametrization a Euclidean hypersurface satisfies ∂tF=-Hν with the outward-normal convention; time-dependent tangential reparametrizations do not change the geometric flow.
-
-Built on: Mean curvature.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [HamiltonJacobiAndConservationLaws §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws).  
-Needed by 1 paper (not checked):
-
-- [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Mean curvature flow (compact embedded hypersurfaces in R^(n+1), n≥2)
-
-### Mean curvature operator on normal graphs
-
-For an oriented reference hypersurface N, the normal-graph mean curvature operator sends a small section uν to the scalar mean curvature of graph_N(u), pulled back to N. Its sign is chosen explicitly; using the negative outward scalar mean curvature gives derivative Δ_N+|A_N|²+Ric(ν,ν) at a minimal reference hypersurface.
-
-Built on: Jacobi operator of a minimal hypersurface; Mean curvature; Normal graph.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MinimalSurfaces §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Mean curvature operator on normal graphs (Euclidean minimal reference hypersurfaces)
-
-### Mean-convex hypersurface
-
-An oriented hypersurface bounding a region is mean-convex if its scalar mean curvature with the outward-positive sphere convention is nonnegative. Strict mean convexity requires H>0, and a flow is mean-convex when each time slice is.
+Also: Nonparametric minimal surface equation; Lagrange's equation.  
+For a C² function f on a domain Ω⊂R^n, the minimal surface equation is div(∇f/√(1+|∇f|²))=0, i.e. (1+|∇f|²)Δf−Σ_{i,j}f_if_jf_{ij}=0; for n=2 this reads (1+f_v²)f_uu−2f_uf_vf_uv+(1+f_u²)f_vv=0. It says that the graph of f in R^(n+1) has zero mean curvature.
 
 Built on: Mean curvature.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianManifoldsWithConvexBoundary §Examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary); [RiemannianManifoldsWithConvexBoundary §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary); [RiemannianManifoldsWithConvexBoundary §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary).  
-Needed by 1 paper (not checked):
+Needed by 3 papers (not checked):
 
-- [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Mean-convex hypersurface (noncollapsed ancient hypersurface flows; positive H except the halfspace limit)
+- [David Kalaj, Petar Melentijević, *Gaussian Curvature Conjecture For Minimal Graphs*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0034): as Minimal surface equation (n=2)
+- [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Minimal surface equation (graphs over domains of the hyperbolic plane (curvature −1))
+- [Paul Minter, Neshan Wickramasekera, *A structure theory for stable codimension 1 integral varifolds with applications to area minimising hypersurfaces mod 𝑝*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1032): as Minimal surface equation (scalar graphs over Euclidean domains Ω⊂R^n, including weak solutions)
 
-### Mechanical entropy pair for isentropic Euler
+### Monotone symplectic manifold
 
-Also: Mechanical entropy pair; Mechanical energy-energy flux pair.  
-For a barotropic pressure p(ρ), choose specific internal energy e with e′(ρ)=p(ρ)/ρ² and define η=ρ|v|²/2+ρe(ρ) and q=(η+p)v. This energy and flux form the mechanical entropy pair; adding a constant to e adds a conserved multiple of mass.
+Also: Monotone symplectic form; Monotonicity constant.  
+A symplectic manifold (M,ω) is monotone if [ω]=λc₁(M) in H²(M;R) for some λ>0, the monotonicity constant.
 
-Built on: Isentropic Euler equation; Specific enthalpy.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Built on: First Chern class.  
+Needed by 3 papers (not checked):
 
-- [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Mechanical entropy pair (p=k₀ρ^γ, e=k₀ρ^(γ-1)/(γ-1))
+- [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Monotone symplectic manifold (normalised to λ=1)
+- [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Monotone symplectic manifold (cohomological condition, λ≠0 of either sign (both monotone and negatively monotone called monotone))
+- [D. Pomerleano, P. Seidel, *The quantum connection, Fourier-Laplace transform, and families of \(A_{\infty }\)-categories*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01435-3): as Monotone symplectic manifold (cohomological condition normalized to [ω]=c₁(M), λ=1)
 
-### Menger curvature
+### Multicurve
 
-For three distinct noncollinear points x,y,z in Euclidean space, Menger curvature is the reciprocal of their circumradius, equivalently 4 times their triangle area divided by |x-y||y-z||z-x|. It is set to zero for collinear or repeated points.
+Also: Curve system; Weighted multicurve.  
+A multicurve on a surface is a finite collection of pairwise disjoint, pairwise non-isotopic essential simple closed curves. A weighted multicurve Σh_iγ_i assigns positive real weights h_i and defines a measured lamination with atomic transverse measure.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Built on: Simple closed curve.  
+Needed by 3 papers (not checked):
 
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Menger curvature (curvature integrals of rectifiable curves)
+- [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Multicurve (with positive weight vectors)
+- [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Multicurve (essential multicurves on ∂M with one separating curve on each boundary component)
+- [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Simple closed multi-curve (ordered k-tuples on closed S_g, 1≤k≤3g−3, total hyperbolic length)
 
-### Min-max minimal hypersurface
+### Neat embedding
 
-A min-max minimal hypersurface is the smooth minimal support, with positive integer multiplicities, of a stationary integral varifold arising as a critical varifold limit of slices of a minimizing sequence of sweepout families. The slice masses approach the corresponding min-max width; merely having that numerical area is not sufficient.
+Also: Proper embedding; Properly embedded submanifold; Proper disk embedding; Neat submanifold.  
+An embedding f:N→M of manifolds with boundary is neat if f(∂N)=f(N)∩∂M and f(N) is transverse to ∂M along f(∂N), so that near the boundary f is locally modelled on a linear inclusion of half-spaces. For neatly embedded disks D²→W⁴, relative isotopies fix the boundary circle, and the exterior is W minus an open tubular neighbourhood of the disk.
 
-Built on: Cohomological sweepout; Integral varifold; Minimal hypersurface; Stationary varifold; Volume spectrum.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
+Built on: Tubular neighbourhood.  
+Needed by 3 papers (not checked):
 
-- [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Min-max minimal hypersurface (volume-spectrum realization in a closed manifold)
-
-### Minimal disk
-
-A minimal disk is a minimal immersed surface with disk topology; embeddedness, properness, and whether a boundary circle is included must be specified. In the asymptotic Plateau setting it is usually a properly embedded surface homeomorphic to the open disk with prescribed ideal boundary.
-
-Built on: Asymptotic boundary; Minimal surface.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MinimalSurfaces §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Minimal disk (embedded hyperbolic disk with quasicircle boundary and finite extrinsic curvature)
-
-### Minimal surface
-
-A minimal surface is a two-dimensional immersion into a Riemannian manifold with zero mean curvature vector. The definition allows arbitrary codimension; embedding, properness and area minimization are additional requirements.
-
-Built on: Mean curvature.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianGeometry §R5a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (wider); [MinimalSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (wider).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Minimal surface (properly embedded surfaces in hyperbolic space)
-
-### Mixed Heegaard Floer cobordism map
-
-Also: Mixed cobordism map.  
-For a Spinᶜ cobordism with b₂⁺>1 and an admissible cut, the mixed map from HF^- of the incoming boundary to HF⁺ of the outgoing boundary is formed from the first minus map, the inverse connecting isomorphism between reduced groups, and the second plus map. The factorization through reduced homology and the grading shift of the connecting morphism are part of this construction.
-
-Built on: Admissible cut in Heegaard Floer theory; Heegaard Floer cobordism map; Reduced Heegaard Floer homology.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Mixed cobordism map (twice-punctured closed four-manifold, S³ at both ends)
-
-### Moduli space of pseudoholomorphic curves
-
-For an almost complex target (M,J), the genus-g, m-marked moduli space in class A consists of J-holomorphic maps from closed connected Riemann surfaces with m ordered distinct marked points, modulo biholomorphisms preserving the markings and map. Its smooth-curve topology is C∞ convergence after appropriate reparametrization, with stability imposed when a finite-automorphism moduli problem is required.
-
-Built on: Genus of a surface.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Moduli space of pseudoholomorphic curves (closed curves with variable domain complex structure)
-
-### Monodromy group of a covering
-
-Also: Covering monodromy group.  
-For a connected degree-d covering X→Y, its monodromy group is the image of π₁(Y) in the permutation group of a fibre. Equivalently it is π₁(Y) modulo the normal core of the subgroup defining the covering; a branched covering uses the complement of the branch values.
-
-Built on: Branched covering of surfaces.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BelyiMaps §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [BelyiMaps §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [NoncongruenceModularForms §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncongruenceModularForms) (narrower); [GroupActionsOnRiemannSurfaces §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupActionsOnRiemannSurfaces) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Monodromy group (finite holomorphic covers after deleting precisely the critical values)
-
-### Multiple cover of a pseudoholomorphic curve
-
-Also: Multiple cover.  
-A pseudoholomorphic map ũ is a d-fold cover of u if ũ=u∘φ for a degree-d holomorphic map of their connected closed Riemann-surface domains. A multiple cover has d≥2, although statements about all covers may include degree one and branched maps.
-
-Built on: Branched covering of surfaces.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §2.24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [HeegaardFloer §4.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Multiple cover (all positive-degree closed covers in super-rigidity)
-
-### Multiresolution family
-
-Also: Multiresolution covering.  
-A multiresolution family on a metric space X is a collection of subsets with constants N<∞ and M>1 such that, at each relevant scale r>0, the members with diameter between r and Mr cover X, and every bounded positive-diameter set meets at most N members with diameters comparable to its own within the factor M. Every positive finite-diameter subset of X must also be contained in a member of diameter at most M times its own; on bounded X the scales are restricted to r≤diam(X).
-
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Multiresolution family (subarc families on chord-arc curves; scales up to total diameter)
-
-### Möbius energy of a curve
-
-Also: Möbius energy; O’Hara energy E^(2).  
-For a rectifiable simple closed curve γ, its Möbius energy is the extended integral ∫_(γ×γ)(|x-y|⁻²-d_int(x,y)⁻²)ds_x ds_y. The intrinsic distance is the shorter arclength distance, and the diagonal may be assigned value zero since it has product arclength measure zero.
-
-Built on: Intrinsic length distance.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Möbius energy (rectifiable Jordan curves, finiteness without an extra chord-arc hypothesis)
-
-### Naked singularity
-
-A singular boundary endpoint is locally naked if a future-directed causal curve from it enters a regular spacetime region, understood through a specified boundary or limiting description. Global nakedness strengthens visibility to a designated distant observer or future null infinity, and therefore requires the corresponding global spacetime structure.
-
-Built on: Causal curve; Spacetime.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Naked singularity (local visibility of the central r=0 background vertex)
-
-### Noncollapsed mean-convex hypersurface
-
-Also: Noncollapsed hypersurface; α-noncollapsed hypersurface; Andrews noncollapsing condition.  
-For α>0, a smooth mean-convex boundary with H>0 is α-noncollapsed if at each point there are interior and exterior tangent balls of radii at least α/H contained on the respective sides. A flow is noncollapsed if one positive α works at every point and time; the flat halfspace is admitted as the zero-curvature limiting model.
-
-Built on: Mean curvature; Mean-convex hypersurface.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Noncollapsed hypersurface (compact ancient Euclidean flows, uniform α for all past times)
-
-### Normal Cauchy–Riemann operator
-
-For a nonconstant J-holomorphic curve u, its normal Cauchy–Riemann operator is the operator induced by D_u on the quotient u*TM/T_u. Using a chosen generalized normal complement N_u it is π_N∘D_u restricted to Γ(N_u), with real kernel and cokernel and the same normalization as D_u.
-
-Built on: Generalized normal bundle of a pseudoholomorphic curve; Linearized Cauchy–Riemann operator; Real Cauchy–Riemann operator.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [TaubesGromov §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Normal Cauchy–Riemann operator (closed curves and all positive-degree covers)
-
-### Null second fundamental form
-
-Also: Null extrinsic curvature; Null deformation form.  
-For a spacelike submanifold S and a chosen null normal L, its null second fundamental form is χ_L(X,Y)=g(∇_X L,Y) for tangent X,Y. It is symmetric and equals -g(II(X,Y),L); for a deformation of cuts along L it is half the Lie derivative of their induced metric.
-
-Built on: Induced metric; Levi-Civita connection; Lie derivative; Second fundamental form; Spacelike submanifold.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LorentzianGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [LorentzianGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null second fundamental form (outgoing and incoming forms on spacelike two-spheres)
-
-### Obstruction bundle
-
-Also: Normal obstruction bundle.  
-For a family of Fredholm deformation operators whose cokernels have constant dimension and glue compatibly, the obstruction bundle has fibre coker D at each parameter. In an orbifold moduli problem it is an orbibundle, and its extension across nodal strata requires the specified matching and gluing structure.
-
-Built on: Normal Cauchy–Riemann operator; Orbifold vector bundle.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GromovWittenTheory §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [GromovWittenTheory §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Obstruction bundle (normal operators over stable covers of a super-rigid curve in dimension six)
-
-### Orbifold vector bundle
-
-Also: Orbibundle.  
-An orbifold vector bundle is given on each orbifold chart by a vector bundle with a compatible action of the chart’s finite group that is linear on fibres. Equivariant transition maps identify these bundles under chart changes, and an orientation requires all these actions and maps to preserve fibre orientations.
-
-Built on: Oriented orbifold.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Orbibundle (real oriented cokernel bundles over stable-cover moduli)
-
-### Orientation-preserving homeomorphism
-
-A homeomorphism between oriented topological manifolds preserves orientation if its induced maps on local top-dimensional homology carry the chosen orientation generators to the chosen generators. Conditions of preserving a marked set or fixing individual markings are imposed separately.
-
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometricTopology §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Orientation-preserving homeomorphism (oriented punctured surfaces with the puncture set preserved)
-
-### Oriented orbifold
-
-An oriented smooth orbifold is a space presented by compatible charts U/G with finite smooth group actions, together with chart orientations preserved by the groups and changes of charts. Ineffective finite actions may be allowed and retained as isotropy data, affecting integration weights even when the underlying quotient space is unchanged.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same); [Orbifolds §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower); [Orbifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower); [Orbifolds §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
-Needed by 1 paper (not checked):
-
-- [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Oriented orbifold (stable-map moduli with possibly ineffective finite isotropy)
-
-### Outer action on representation classes
-
-An outer automorphism class [α] of a group G acts on conjugacy classes of representations by [ρ]↦[ρ∘α⁻¹] for a left action. Inner changes of α alter ρ only by conjugacy, so a group acting on G through Out(G) acts on its representation classes.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SurfaceGroupCharacterVarieties §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (same); [SurfaceGroupCharacterVarieties §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower); [SurfaceGroupCharacterVarieties §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Outer action on representation classes (mapping class and arithmetic Galois actions on surface-group representations)
-
-### Ozsváth–Szabó four-manifold invariant
-
-Also: Ozsváth–Szabó mixed invariant; Heegaard Floer four-manifold invariant.  
-For a closed oriented smooth four-manifold X with b₂⁺>1 and Spinᶜ structure s, the Ozsváth–Szabó invariant is obtained by evaluating its mixed Heegaard Floer cobordism map with the prescribed U and exterior-homology insertions. In the scalar F₂ convention set d(s)=(c₁(s)²-2χ(X)-3σ(X))/4 and take the coefficient of the degree-zero generator in U^(d(s)/2)F_mix(Θ⁻) when d(s) is nonnegative and even, and zero otherwise.
-
-Built on: Euler characteristic; First Chern class; Heegaard Floer grading; Intersection form; Mixed Heegaard Floer cobordism map; Positive index of the intersection form; Spinᶜ structure.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 1 paper (not checked):
-
-- [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Ozsváth–Szabó mixed invariant (scalar mod-two invariant without H₁ insertions)
-
-### Parabolic rescaling
-
-Also: Parabolic dilation.  
-A parabolic rescaling transforms space by x↦a+λRx and time by t↦b+λ²t, where λ>0 and R is orthogonal. For a geometric flow this gives M̃_t=a+λR M_((t-b)/λ²), on the transformed time interval.
-
-Built on: Mean curvature flow.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RicciFlow §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Parabolic rescaling (mean curvature flow modulo scale, rigid motion and time shift)
-
-### Piecewise smooth solution
-
-Also: Piecewise C^N solution.  
-A piecewise C^k solution of a PDE is a field satisfying the equation classically in each region of a specified decomposition and extending with C^k regularity from each side to the indicated interfaces. Matching conditions, continuity across interfaces and the distributional equation are additional requirements determined by the PDE and chosen solution class.
-
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HamiltonJacobiAndConservationLaws §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws); [HamiltonJacobiAndConservationLaws §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws); [HamiltonJacobiAndConservationLaws §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws).  
-Needed by 1 paper (not checked):
-
-- [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Piecewise smooth solution (continuous Euler solution, finitely many characteristic fronts, jumps in first derivatives)
-
-### Polyhedral chain
-
-A polyhedral k-chain is a finite linear combination of oriented k-dimensional polyhedra or simplices with coefficients in a specified abelian group, modulo subdivision and orientation relations. Its boundary is the signed sum of oriented faces, and locally finite chains are defined by requiring finite contributions on compact subsets.
-
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricCurrents §G4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
-Needed by 1 paper (not checked):
-
-- [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Polyhedral chain (integer or mod-two chains completed in a flat norm)
+- [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Proper disk embedding (smooth neatly embedded 2-disks in a 4-manifold; relative smooth and topological isotopy)
+- [Michelle Daher, Mark Powell, *Smoothing 3-manifolds in 5-manifolds*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01413-9): as Proper embedding (topological embeddings with f⁻¹(∂N)=∂Y (locally flat), no transversality condition)
+- [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Neat embedding (disks and arcs with boundary on ∂Y)

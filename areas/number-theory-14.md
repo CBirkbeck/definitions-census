@@ -1,1013 +1,1015 @@
-# Number theory: definitions 1301 to 1400 of 1838
+# Number theory: definitions 1301 to 1400 of 2013
 
 Ordered by the number of papers that need the definition. [All areas](README.md) · [searchable version](https://cbirkbeck.github.io/definitions-census/)
 
-### LF-space
+### Hecke orbit
 
-Also: LF space.  
-An LF-space over a complete valued field is a countable inductive limit of Fréchet spaces in the category of locally convex vector spaces. A strict LF-space additionally requires the transition maps to identify each term topologically with a closed subspace of the next; strictness is not implicit here.
+For a point of an arithmetic or Shimura level space with its Hecke correspondences, the Hecke orbit is the set of points obtainable by finite chains of the allowed correspondences. Equivalently, where a compatible level tower exists, it is the projection of the orbit of a lift under the specified adelic group; the full finite-adelic orbit and the prime-to-p orbit use different acting groups and may meet multiple connected components.
 
-Built on: Fréchet space; Locally convex nonarchimedean vector space.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AutomorphicSpectralTheory §0.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
+Built on: Hecke correspondence action; PEL Shimura variety.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ShimuraVarieties §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Cohomology of p-adic Stein spaces*, Inventiones Mathematicae (2020)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as LF space (nonarchimedean inductive limits, especially dagger-algebra Banach presentations)
+- [Davesh Maulik, Ananth N. Shankar, Yunqing Tang, *Picard ranks of K3 surfaces over function fields and the Hecke orbit conjecture*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/228-3): as Hecke orbit (all prime-to-p correspondences on a hyperspecial special fiber)
 
-### Lie algebra homology
+### Heegner–Drinfeld cycle
 
-For a Lie algebra g over a field and a left g-module M, Lie algebra homology is H_i(g,M)=Tor_i^(U(g))(k,M), where k is the trivial right module. It is computed by the Chevalley–Eilenberg chain complex with term M tensor wedge^i g in homological degree i, or cohomological degree −i; the dual derived construction RHom_(U(g))(k,M) gives cohomology. For a specified completed enveloping algebra and solid coefficients, use the corresponding continuous completed derived tensor and Hom rather than the algebraic ones.
+For a finite flat quadratic cover of smooth projective curves over a finite field, put T=(Res G_m)/G_m; pushforward of line bundles on the cover induces a morphism from the corresponding torus-shtuka stack to a PGL_2-shtuka stack, after matching the legs and any level and boundary data. A Heegner–Drinfeld cycle is the proper pushforward of the fundamental cycle of that torus-shtuka stack, with the leg signs and level choices specified as part of the cycle datum. When the source is proper it defines a Chow class with proper support, and its étale realization uses the cycle class map with its usual Tate twist.
 
-Built on: Arens–Michael envelope; Solid vector space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PadicFamiliesPartII §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamiliesPartII) (narrower).  
-Needed by 1 paper (not checked):
-
-- [George Boxer, Frank Calegari, Toby Gee and Vincent Pilloni, *Modularity theorems for abelian surfaces*, arXiv:2502.20645](https://arxiv.org/abs/2502.20645): as Lie algebra homology (Algebraic and solid completed homology for p-adic Lie algebras)
-
-### Lie group exponential map
-
-Also: Exponential map of a Lie group.  
-For a finite-dimensional real Lie group G, exp(X) is the value at time one of the one-parameter subgroup with tangent vector X at the identity. Near zero it is a smooth local diffeomorphism; after matching tangent Lebesgue and Haar normalizations, the pulled-back Haar measure is j(X)dX with j(0)=1.
-
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LieGroups §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups); [QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups §Cutoffs and densities.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups).  
-Needed by 1 paper (not checked):
-
-- [Paul D. Nelson, Akshay Venkatesh, *The orbit method and analysis of automorphic forms*, Acta Mathematica 226 (2021)](https://archive.ymsc.tsinghua.edu.cn/pacm_journal?journal=Acta+Mathematica&volume=226&year=2021): as Exponential map (real reductive group and a local identity chart with Haar Jacobian)
-
-### Lie module of an Anderson module
-
-For an Anderson A-module E over R, its Lie module is Lie(E)=R^d with A acting through the constant coefficient ∂E_a of E_a. After scalar extension to an R-algebra S this gives Lie_E(S); over the completion at infinity in generic characteristic, the differential action extends to the completed fraction field.
-
-Built on: Anderson module.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DrinfeldModulesAndTModulesPartII §Anderson t-modules and logarithmic subspaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DrinfeldModulesAndTModulesPartII).  
-Needed by 1 paper (not checked):
-
-- [Bruno Anglès, Tuan Ngo Dac, Floric Tavares Ribeiro, *A class formula for admissible Anderson modules*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/229-2): as Lie module (general)
-
-### Lisse derived category of a v-stack
-
-For a small v-stack in the Fargues–Scholze sheaf formalism and ell invertible on the base, its lisse derived category is the category of coefficient complexes obtained by the lisse descent construction using smooth charts and the associated étale coefficient categories. Integral ell-adic coefficients are imposed by derived completion and rational coefficients by inverting ell, with any extension to Qbar_ell specified. On a classifying stack of a locally profinite group this gives the derived category of smooth representations in the coefficient convention.
-
-Built on: v-stack; Adic coefficient complex; Smooth representation.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VStackSheavesAndLisseCategories §VS3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (narrower); [VStackSheavesAndLisseCategories §VS3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (narrower).  
-Needed by 1 paper (not checked):
-
-- [David Hansen, *Excursion operators and the stable Bernstein center*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Lisse derived category (Fargues–Scholze D_lis(Bun_G,Qbar_ell))
-
-### Local Bessel period
-
-For local Bessel data, the matrix-coefficient period is obtained from the functional f↦integral_B f(b)psi_B(b)db on compactly supported smooth functions. In the tempered setting define its regularized value on matrix coefficients through the canonical continuous extension to the weak Harish-Chandra Schwartz space, whenever the local Bessel extension theorem applies, using the specified Haar measures.
-
-Built on: Bessel subgroup; Bessel character; Weak Harish-Chandra Schwartz space; Matrix coefficient.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GanGrossPrasadUnitaryGroups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower); [GanGrossPrasadUnitaryGroups §3.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (wider); [GanGrossPrasadUnitaryGroups §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Raphaël Beuzart-Plessis and Pierre-Henri Chaudouard, *The global Gan-Gross-Prasad conjecture for unitary groups. II. From Eisenstein series to Bessel periods*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as Local Bessel period (continuous regularization on tempered matrix coefficients)
-
-### Local Brauer invariant
-
-Also: Hasse invariant of a central simple algebra.  
-For a nonarchimedean local field K, the local Brauer invariant is the isomorphism inv_K:Br(K)→Q/Z, normalized so that the cyclic algebra for the unramified degree-n extension, arithmetic Frobenius σ and parameter π^a has invariant a/n modulo Z. This algebra has a generator u with ux=σ(x)u and u^n=π^a; the invariant is attached to its central-simple-algebra Brauer class.
-
-Built on: Local field.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassFieldTheory §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (same); [ClassFieldTheory §C.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (same).  
-Needed by 1 paper (not checked):
-
-- [Peter Scholze and Jared Weinstein, *Berkeley lectures on p-adic geometry*, Annals of Mathematics Studies 207, Princeton University Press (2020)](https://people.mpim-bonn.mpg.de/scholze/Berkeley.pdf): as Hasse invariant (division algebra with invariant 1/n and arithmetic Frobenius)
-
-### Local EL datum
-
-Also: EL Rapoport–Zink datum; EL datum.  
-A local EL datum consists of a semisimple finite-dimensional algebra B over Q_p, a faithful finite B-module V, a minuscule cocharacter class for G=GL_B(V) with weights 0 and 1, and an acceptable isocrystal class in B(G,{μ}) in the bσ convention. An integral datum additionally fixes an order O_B and a periodic O_B-lattice chain whose automorphism model is specified, usually required to be parahoric; the reflex field is that of {μ}.
-
-Built on: Local Shimura datum; Periodic lattice chain; Parahoric group scheme.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PELModuliPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower); [HeckeStacksAndLocalShtukas §HS3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Peter Scholze and Jared Weinstein, *Berkeley lectures on p-adic geometry*, Annals of Mathematics Studies 207, Princeton University Press (2020)](https://people.mpim-bonn.mpg.de/scholze/Berkeley.pdf): as EL datum (semisimple Q_p-algebra, maximal order and periodic lattice chain; inverse μ convention)
-
-### Local Euler factor of a Hecke character
-
-For a Hecke character χ unramified at a prime q, its local Euler factor is (1−χ(q)N(q)⁻ˢ)⁻¹. At conductor primes the ideal-character convention sets it to 1, and an imprimitive L-function also deletes specified additional factors.
-
-Built on: Hecke L-function.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticNumberTheoryPartI §2.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (same); [IntegralIwasawaTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Guido Kings, Johannes Sprang, *Eisenstein–Kronecker classes, integrality of critical values of Hecke L-functions and p-adic interpolation*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.1): as Euler factor (ramified-prime omission and interpolation corrections)
-
-### Local field
-
-A local field is a nondiscrete locally compact topological field, including R, C, finite extensions of Q_p and finite extensions of F_q((t)). For an affine algebraic variety over it, the topology on rational points is induced by affine coordinates and is independent of the chosen embedding.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ProfiniteCohomologyPartII §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomologyPartII) (same); [ReductiveGroupsPartII §RG2.0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider).  
-Needed by 1 paper (not checked):
-
-- [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Local field and topology on rational points (all nondiscrete locally compact fields and rational-point topology)
-
-### Local fundamental class
-
-For a finite Galois extension E/F of nonarchimedean local fields, its fundamental class is the element of H^2(Gal(E/F),E^×) whose Brauer invariant is 1/[E:F] in Q/Z. The same convention for C/R selects its nonzero order-two class; normalize the invariant so that the unramified cyclic algebra for arithmetic Frobenius and a uniformizer has positive invariant 1/[E:F].
-
-Built on: Local field.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassFieldTheory §C.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (wider); [ClassFieldTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (same); [ClassFieldTheory §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Tasho Kaletha, *Rigid inner forms of real and p-adic groups*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p06): as Local fundamental class (general)
-
-### Local fundamental gerbe
-
-Also: Local fundamental gerb.  
-For a nonarchimedean local field F, the local fundamental gerbe is the compatible proalgebraic Galois extension assembled from relative local class-field fundamental classes over finite Galois extensions L/F, with kernel given by the slope protorus after passage to the limit. In the convention with local uniformizers corresponding to geometric Frobenius, the unramified degree-n cyclic presentation has a Frobenius lift d with d^n=pi^(-1); over R the corresponding extension of Gal(C/R) by C^times has a conjugation lift w with w^2=-1.
-
-Built on: Galois gerbe; Protorus; Artin reciprocity map; Maximal unramified extension.  
+Built on: Global G-shtuka; Picard stack; Fundamental cycle; Chow group; Proper pushforward of algebraic cycles; Étale cycle class map.  
 Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
-- [Mark Kisin, *Mod p points on Shimura varieties of abelian type*, Journal of the American Mathematical Society (2017)](https://people.math.harvard.edu/~kisin/preprints.html): as Local fundamental gerb (p-adic inverse-limit gerbe, real gerbe, and trivial auxiliary localizations)
+- [Zhiwei Yun, Wei Zhang, *Shtukas and the Taylor expansion of L-functions (II)*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p02): as Heegner–Drinfeld cycle (Rank-one source with Iwahori and infinity data, chosen geometric infinity component xi, and rational proper-support pushforward; also its cohomological realization)
 
-### Local intersection multiplicity
+### Height of a rational subspace
 
-For subvarieties or analytic subspaces meeting properly at an isolated point in a smooth ambient space, the local intersection multiplicity is the coefficient of that point in their intersection cycle. In the algebraic regular-local formulation it is the alternating sum of lengths of Tor groups, and for a complete intersection cut out on a smooth n-dimensional germ by f₁,…,f_n it is length O/(f₁,…,f_n).
+Also: Schmidt height; H(v); covolume of the integer points of a rational subspace.  
+For a k-dimensional rational subspace v⊂R^d (k≥1), H(v)=covol(v∩Z^d)=|v_1∧…∧v_k| for any Z-basis of v∩Z^d, with the Euclidean norm on Λ^k R^d; it is independent of the basis and equals the norm of the primitive integral Plücker vector of v. One has H(v)=H(v^⊥), and conventionally H({0})=1; more generally H_L(W)=covol(W∩L) for a lattice L.
 
-Built on: Analytic germ; Complete intersection subscheme.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchemeAndStackFoundations §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [EtaleDualityAndPerverseSheaves §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [SchemeAndStackFoundations §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Built on: Rational linear subspace.  
 Needed by 1 paper (not checked):
 
-- [Gal Binyamini, *Point counting for foliations over number fields*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Local intersection multiplicity (isolated intersections with a smooth leaf, including non-complete-intersections)
+- [Nicolas de Saxcé, *Rational approximations to linear subspaces*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.2): as Height of a rational subspace (Euclidean norm; other norms give comparable heights)
 
-### Local logarithmic norm
+### Height of a Weierstrass equation
 
-For a finite extension K/Q_p, its logarithmic norm is the homomorphism ell_K:K^times→Q_p given by ell_K(x)=log_p(Norm_(K/Q_p)(x)), using log_p(p)=0. When such maps are assembled into a regulator one must specify any minus sign and whether the valuation is normalized by a uniformizer or by p.
+A coefficient height of a Weierstrass equation is a specified size function on its coefficient tuple, formed from chosen local absolute values or an absolute projective Weil height and a specified parameter set. Common conventions are H(1:a1:a2:a3:a4:a6) and, for integral short equations y²=x³+Ax+B, max(|A|³,|B|²); the convention, scaling, and any minimality or isomorphism identification must be stated. A counting height is required to have finite bounded-height sets on the chosen parameter space.
 
-Built on: Iwasawa logarithm.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegralIwasawaTheoryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheoryPartII) (narrower); [IntegralIwasawaTheoryPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheoryPartII) (narrower).  
+Built on: Weighted coefficient height; Weil height for a line bundle; Density with respect to a height.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EllipticCurves §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Samit Dasgupta, Mahesh Kakde, Kevin Ventullo, *On the Gross–Stark Conjecture*, Annals of Mathematics 188 (2018), no. 3](https://annals.math.princeton.edu/2018/188-3/p03): as Local logarithmic norm (completion H_P; regulator coordinates use -ell_(H_P))
+- [Ana Caraiani and James Newton, *On the modularity of elliptic curves over imaginary quadratic fields*, arXiv:2301.10509](https://arxiv.org/abs/2301.10509): as Height of a Weierstrass equation (Height ordering of Weierstrass equations; the paper does not specify which convention)
 
-### Local model datum
+### Height regulator
 
-Also: Local model triple.  
-A local model datum consists of a connected reductive group G over a nonarchimedean local field F, a geometric conjugacy class {mu} of cocharacters, and a parahoric group scheme Gcal over O_F with generic fiber G. In the minuscule mixed-characteristic setting one takes F of characteristic zero and mu minuscule; a quasi-parahoric version allows a specified smooth stabilizer model between the connected parahoric and the full fixer.
+For two rank-r lattices or locally free modules M,N equipped with a height pairing h:M×N→L, its regulator is the determinant pairing wedge^r M tensor wedge^r N→Sym^r L obtained by the signed sum of products of matrix entries. For a scalar-valued pairing this is a determinant up to units after choosing bases, or intrinsically the image ideal/module of the determinant pairing. On torsion-free Selmer sheaves use their locally free locus and the specified extension of this determinant module; rank one gives the height of two generators.
 
-Built on: Reductive group scheme; Cocharacter; Parahoric group scheme; Bruhat–Tits stabilizer group scheme.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricSatakeAndFusionPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusionPartII) (narrower).  
+Built on: Nekovář p-adic height pairing.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ModularIwasawaMainConjectures §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularIwasawaMainConjectures) (narrower); [NoncommutativeAndEquivariantIwasawa §7.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [HeightsRationalPointsAndObstructions §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Mark Kisin, Georgios Pappas, Rong Zhou, *Integral models of Shimura varieties with parahoric level structure, II*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Local model triple (minuscule class and quasi-parahoric model over a p-adic field)
+- [Daniel Disegni, *The universal p-adic Gross–Zagier formula*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-2): as Height regulator (integral and family p-adic Selmer regulators with Gamma_F-valued heights)
 
-### Local monodromy of a differential equation
+### Hermitian matrix
 
-For a linear analytic differential equation or flat connection on a punctured complex disk, its local monodromy is the automorphism of a solution fiber obtained by analytic continuation around a positively oriented generator of the punctured disk’s fundamental group. It is defined up to conjugacy after changing the base point or basis, and finite local monodromy means that this automorphism has finite order.
+Also: Herm_m; Hermitian form matrix.  
+For a commutative ring R with involution σ, a matrix T∈M_m(R) is Hermitian if σ(T)^t=T; Herm_m(R) is the module of such matrices, functorial in R (for a quadratic algebra R/R_0 a subfunctor of the Weil restriction of M_m). Over C, Herm_m(C)_{>0} denotes the positive definite ones; Gram matrices of Hermitian forms are Hermitian.
 
-Built on: Integrable connection; Algebraic differential operator.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider); [ComplexComparisonPartII §C5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [ConformalMappingPartII §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (narrower).  
+Built on: Quadratic étale algebra.  
 Needed by 1 paper (not checked):
 
-- [Frank Calegari, Vesselin Dimitrov, Yunqing Tang, *The unbounded denominators conjecture*, Journal of the American Mathematical Society (2025)](https://math.uchicago.edu/~fcale/research.html): as Local monodromy of a differential equation (Rational equations with specified punctures and finite local monodromy)
+- [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Hermitian matrix (m×m over F, O_F, C and F_0⊗F for imaginary quadratic or local quadratic F; positive definite complex ones)
 
-### Local monodromy representation of a p-adic differential equation
+### Hermitian modular form
 
-Also: p-adic differential local monodromy representation.  
-For a differential module with Frobenius over a Robba ring in the p-adic local-monodromy setting, pass to a finite local extension on which it becomes unipotent and take its horizontal realization with a logarithmic variable adjoined. Descent gives a finite-image inertia representation and a nilpotent monodromy operator commuting with inertia; the latter records logarithmic monodromy, with its sign fixed by the logarithmic-derivation convention. This construction is tensor-functorial and therefore applies to group-valued differential equations representation by representation.
+Fix an arithmetic subgroup Γ of U(n,n), its matrix upper-half-space domain and an integer weight k. A smooth scalar Hermitian modular form in the smooth convention is a function f with f((az+b)(cz+d)^(−1))=det(cz+d)^k f(z) and the stipulated growth condition at every cusp; a character or vector-valued automorphy factor can be included as additional data. Holomorphic Hermitian modular forms additionally require holomorphy on the domain and at cusps, while smooth nonholomorphic forms need not satisfy that restriction.
 
-Built on: Robba ring; Integrable connection; Frobenius structure; Group-valued coefficient object.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.2.34](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same); [PadicDifferentialEquationsAndRigidCohomology §RD.2.37](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (same).  
+Built on: Hermitian symmetric domain; Unitary group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AutomorphicCongruences §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences); [HermitianFormsAndLattices §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices); [ThetaLiftsForDefiniteUnitaryGroups §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/ThetaLiftsForDefiniteUnitaryGroups).  
 Needed by 1 paper (not checked):
 
-- [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Local monodromy representation (Robba-ring restriction at infinity and its inertia/monodromy package)
+- [Chao Li, Wei Zhang, *Kudla–Rapoport cycles and derivatives of local densities*, Journal of the American Mathematical Society (2022)](https://www.math.columbia.edu/~chaoli/): as Hermitian modular form (possibly nonholomorphic scalar-weight n form for U(n,n))
 
-### Local ring class field
+### Hermitian space
 
-For a quadratic extension K/F of nonarchimedean local fields and an O_F-order O in K, its local ring class extension is the finite abelian extension of K corresponding by local class field theory to the subgroup F^× O^×⊂K^×. When K/F is unramified and O=O_F+pi_F^s O_K, its Galois group is O_K^×/O^×, equivalently (O_K/pi_F^s O_K)^×/(O_F/pi_F^s O_F)^× for s≥1. This convention removes the valuation direction; specifying only the unit norm subgroup would leave an unramified extension ambiguity.
+Also: Hermitian form; Non-degenerate Hermitian module.  
+For a quadratic étale algebra F/F_0 with nontrivial involution σ, a Hermitian space is a finite free F-module V with an F_0-bilinear pairing (·,·) that is F-linear in one variable, σ-semilinear in the other, and satisfies (y,x)=σ(x,y); it is nondegenerate if a Gram matrix is invertible. When F/F_0 is C/R (or at a real place of a CM extension) it has a signature (p,q).
 
-Built on: Local field; Order.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LubinTateFormalModulesAndQuasiCanonicalLifts §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower).  
+Built on: Quadratic étale algebra; Gram matrix.  
 Needed by 1 paper (not checked):
 
-- [Ashay A. Burungale, Shinichi Kobayashi, Kazuto Ota, *Rubin's conjecture on local units in the anticyclotomic tower at inert primes*, Annals of Mathematics 194 (2021), no. 3](https://annals.math.princeton.edu/2021/194-3/p08): as Local ring class field (K=Phi unramified quadratic over Q_p, order Z_p+p^s O, degree p^(s−1)(p+1))
+- [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Hermitian space over a quadratic extension (σ-linear in the first variable, imaginary quadratic F/Q of signature (n−1,1) containing a self-dual O_F-lattice, and local quadratic étale F/F_0)
 
-### Local Shimura correspondence
+### Higgs complex
 
-Also: Theta correspondence for Mp and odd SO.  
-For a local field of characteristic zero and a fixed nontrivial additive character psi, the local Shimura correspondence assigns to an irreducible genuine representation of Mp_(2n) its nonzero small theta lift to the appropriate special orthogonal group of dimension 2n+1 and trivial discriminant. The target runs over the relevant quadratic spaces, and the correspondence includes this target form as well as the representation; its normalization depends on psi.
+For an L-twisted Higgs bundle (E,theta), its Higgs complex has degree-j term E tensor Omega_X^j tensor L^j and differential e tensor omega mapping to theta(e) wedge omega. It starts in degree zero, and integrability of theta makes the differential square zero; take L=O_X for the ordinary untwisted complex.
 
-Built on: Local theta lift; Metaplectic group; Genuine representation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MetaplecticAutomorphicForms §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [MetaplecticAutomorphicForms §3.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [MetaplecticAutomorphicForms §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
+Built on: Higgs bundle; Kähler differential.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HodgeTateAndCanonicalSubgroups §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower); [HodgeTateAndCanonicalSubgroups §7.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Wee Teck Gan and Atsushi Ichino, *The Shimura–Waldspurger correspondence for Mp_2n*, Annals of Mathematics 188 (2018), no. 3](https://annals.math.princeton.edu/2018/188-3/p05): as Local Shimura correspondence (Mp_(2n) and all odd SO forms of dimension 2n+1 with trivial discriminant)
+- [Ben Heuer, *A p-adic Simpson correspondence for smooth proper rigid varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Higgs complex (degree-j term E tensor Omega^j(-j))
 
-### Localization of an Arthur parameter
+### Higher Chow group
 
-For a formal global Arthur parameter sum_i tau_i ⊠ S_(b_i), its localization at a place v is obtained by replacing each tau_i by the local Langlands parameter of tau_(i,v) and retaining the auxiliary Arthur SL_2 representation S_(b_i). The standard L-embedding and the self-duality, sign and determinant constraints identify this sum with a local Arthur parameter of the classical group, with the required outer-orbit convention in even orthogonal type. In the generic case the auxiliary factor is trivial and the result is a local Langlands parameter, which need not be tempered.
+Also: Bloch's higher Chow group; CH^q(X,p).  
+For X equidimensional of finite type over a field k, z^q(X,p) is the free abelian group on integral closed subvarieties of codimension q in X×Δ^p that meet all faces properly, with Δ^p=Spec k[t_0,…,t_p]/(Σt_j−1). Alternating sums of face restrictions make z^q(X,•) a complex, and CH^q(X,p;A)=H_p(z^q(X,•)⊗A). CH^q(X,0)=CH^q(X), and CH_i(X,p)=CH^{dim X−i}(X,p).
 
-Built on: Global Arthur parameter; Local Langlands correspondence; L-homomorphism; Local Langlands parameter.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularityAndLanglandsExtensions §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensions) (same).  
+Built on: Chow group; Algebraic cycle.  
 Needed by 1 paper (not checked):
 
-- [Dihua Jiang, Lei Zhang, *Arthur parameters and cuspidal automorphic modules of classical groups*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p02): as Localization of an Arthur parameter (generic global parameter, so every Arthur SL_2 block has dimension one)
+- [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Higher Chow group with coefficients (with coefficients A, codimension and dimension indexing)
 
-### Locally algebraic character
+### Higher cycle class map
 
-Also: Q_p-algebraic character.  
-A character of the points of an algebraic group over a p-adic field is locally algebraic if on an open neighborhood of the identity it equals an algebraic character (using restriction of scalars when appropriate). For K× with a splitting coefficient field this means δ(z)=prod_tau tau(z)^{k_tau} times a locally constant character, with all k_tau integral.
+Also: Geisser–Levine cycle map; Étale cycle map on higher Chow groups.  
+For X of finite type over a field k and m invertible in k, the higher cycle class map CH^q(X,p;Z/m)→H^{2q−p}_et(X,μ_m^{⊗q}) (X smooth), or CH_i(X,p;Z/m)→H^BM_{2i+p}(X,Z/m(i)) in general, compares motivic and étale cohomology; for p=0 it is the étale cycle class map. Over smooth X it is the map of Geisser–Levine obtained from comparing Zariski and étale motivic complexes.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PhiGammaModulesAndIwasawaCohomology §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PhiGammaModulesAndIwasawaCohomology) (narrower).  
+Built on: Higher Chow group; Étale Borel–Moore homology; Étale Tate twist; Étale cycle class map.  
 Needed by 1 paper (not checked):
 
-- [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Locally algebraic character (characters of K×; generic parameter ratios and pairwise distinct embedding weights)
+- [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Higher cycle class map (algebraically closed field, Z/m coefficients, Borel–Moore target)
 
-### Locally algebraic representation
+### Higher Heegner cycle
 
-For the local points of an algebraic group, a locally algebraic representation is generated by images of representations L⊗W, with L finite-dimensional algebraic and W smooth. In a given representation V, its locally algebraic vectors are the sum of the images of all equivariant maps L⊗W→V; the algebraic ground field and any restriction of scalars must be specified.
+A higher Heegner cycle on a Kuga–Sato variety is a cycle in a CM fiber obtained from graphs of CM endomorphisms, with horizontal and vertical corrections removing the nonprimitive cohomology, followed by the alternating projector on the fiber factors. In codimension κ, the conventional cycle is built from κ−1 corrected graph divisors, with normalization, orientation and level pushforward factors specified separately.
 
-Built on: Smooth representation; Highest weight.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [PadicLocalLanglandsForGL2Qp §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Yiwen Ding, *p-Adic Hodge parameters in the crystabelline representations of GL_n*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__142_/): as Locally algebraic representation (smooth generic GL_n principal series tensored with an algebraic highest-weight representation)
-
-### Locally analytic character
-
-A locally analytic character is a locally analytic group homomorphism from a p-adic analytic group to the additive or multiplicative group of the coefficient field, with the choice of target stated. For a K-analytic group and embedding σ:K→E, a character is locally σ-analytic when its differential is σ-linear; a smooth character is locally constant.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (wider); [PadicHodgeParametersInLocallyAnalyticRepresentations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeParametersInLocallyAnalyticRepresentations) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Yiwen Ding, *p-Adic Hodge parameters in the crystabelline representations of GL_n*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__142_/): as Locally analytic character (additive Q_p-analytic characters of T(K), with σ-analytic subclasses)
-
-### Locally analytic function
-
-A function between analytic manifolds over a complete valued field is locally analytic if around each point it is represented in coordinates by a convergent power series. For locally convex vector-valued functions one specifies the coefficient-space convergence topology, and Q_p-analyticity on a K-manifold uses its underlying Q_p charts.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicLocalLanglandsForGL2Qp §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [CompletedCohomologyPartII §F.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyPartII) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Locally analytic function (locally Q_p-analytic functions on p-adic manifolds with locally convex coefficients)
-
-### Locally analytic Jacquet module
-
-Also: Emerton Jacquet module.  
-For an essentially admissible locally analytic representation V and a parabolic P=MN, the locally analytic Jacquet module is obtained from V^{N_0}, for a suitable compact open N_0⊂N, by taking the finite-slope part for the contracting positive center monoid of M. The monoid acts by translation followed by the normalized averaging operator, and its finite-slope action extends to the full relevant Levi action; in the Borel case this is a T-representation.
-
-Built on: Locally analytic vector; Dominant torus monoid.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OverconvergentAutomorphicForms §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OverconvergentAutomorphicForms) (same).  
-Needed by 1 paper (not checked):
-
-- [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Locally analytic Jacquet module (Emerton J_B for B=TN, with averaging-normalized Hecke action)
-
-### Locally analytic representation
-
-A locally analytic representation of a p-adic Lie group G over a coefficient field E is a continuous action on a Hausdorff locally convex E-space for which every orbit map is locally analytic over a specified ground field. In the compact-type convention used for admissible representations, its strong dual is required to be coadmissible over D(H,E) for a compact open subgroup H; this is the additional condition called admissibility.
-
-Built on: LB-space; Distribution algebra; Coadmissible module; Locally analytic vector.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (same); [PadicLocalLanglandsForGL2Qp §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (same); [LocallyAnalyticRepresentationsOfLocalGroups §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (same).  
-Needed by 1 paper (not checked):
-
-- [Yiwen Ding, *p-Adic Hodge parameters in the crystabelline representations of GL_n*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__142_/): as Locally analytic representation (locally Q_p-analytic representations on spaces of compact type); Admissible locally analytic representation (admissible: coadmissible strong dual over compact-open distribution algebras)
-
-### Locally closed subdiamond
-
-Let Y be a locally spatial diamond and D a locally closed subset of its underlying space stable under generalization. The associated locally closed subdiamond is the sub-v-sheaf sending a perfectoid test object S to maps S to Y whose underlying topological image is contained in D; the subset and its induced v-sheaf structure are part of the construction.
-
-Built on: Diamond; Locally spatial diamond; v-stack.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondsAndVStacks §D5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (same).  
-Needed by 1 paper (not checked):
-
-- [Sean Howe, Christian Klevdal, *Admissible pairs and p-adic Hodge structures II: the bi-analytic Ax-Lindemann theorem*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-2): as Locally closed subdiamond (locally closed generalizing subsets of a locally spatial diamond)
-
-### Locally constant function
-
-A function f:X→A is locally constant if every point has an open neighborhood on which f is constant. On a profinite X it factors through a finite discrete quotient; when A is a topological coefficient module, LC(X,A) can be equipped with the locally convex direct-limit topology of these finite-level function modules, which is not generally the uniform topology.
-
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Integral p-adic étale cohomology of Drinfeld symmetric spaces*, Duke Mathematical Journal (2021)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Locally constant function (profinite flag spaces and finite-level direct-limit coefficient topology)
-
-### Locally integral scheme
-
-A scheme is locally integral if each point has an open neighborhood that is an integral scheme. For locally noetherian schemes this is equivalent to being reduced and locally irreducible; the definition is by integral open neighborhoods, not merely by asking for domain local rings without further hypotheses.
-
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ShimuraVarietiesPartII §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII); [ShimuraVarietiesPartII §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII); [ShimuraVarietiesPartII §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII).  
-Needed by 1 paper (not checked):
-
-- [Mark Kisin, Keerthi Madapusi Pera, Sug Woo Shin, *Honda-Tate theory for Shimura varieties*, Duke Mathematical Journal (2022)](https://people.math.harvard.edu/~kisin/preprints.html): as Locally integral scheme (locally noetherian Shimura special fibers)
-
-### Log fiber product
-
-The fiber product of log schemes is the ordinary scheme fiber product with the log structure associated to the pushout of the two pulled-back log structures over the base log structure. In the integral or fine saturated category apply the corresponding integralization or saturation, including any induced change of underlying scheme; formal versions use completed underlying fiber products.
-
-Built on: Log structure.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomology §CR.5:log-algebra.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [HodgeTateAndCanonicalSubgroups §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Federico Binda, Hiroki Kato, Alberto Vezzani, *On the p-adic weight-monodromy conjecture for complete intersections in toric varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Log fiber product (integral log (formal) fiber products)
-
-### Log-crystalline equivariant vector bundle
-
-For a G_K-equivariant vector bundle E on the Fargues–Fontaine curve with its chosen untilt point infinity, let M be its sections away from infinity over B_e=(B[1/t])^(Phi=1). It is log-crystalline if D_log(E)=(M tensor_(B_e) B_log[1/t])^G_K has K_0-dimension equal to rank E; it is potentially log-crystalline if this holds after restriction to G_L for some finite extension L/K, with the corresponding Hodge base.
-
-Built on: Equivariant vector bundle; Fargues–Fontaine curve; Logarithmic Fargues–Fontaine period ring; Cyclotomic period.  
+Built on: Kuga–Sato variety; Small CM cycle.  
 Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
-- [Laurent Fargues and Jean-Marc Fontaine, *Courbes et fibrés vectoriels en théorie de Hodge p-adique*, Astérisque 406 (2018)](https://www.imo.universite-paris-saclay.fr/~fontaine/courbe.pdf): as Log-crystalline equivariant vector bundle (continuous G_K-equivariant bundles, condition on restriction away from infinity); Potentially log-crystalline equivariant vector bundle (potential condition after a finite extension L/K)
+- [Jan Hendrik Bruinier, Stephan Ehlen, Tonghai Yang, *CM values of higher automorphic Green functions for orthogonal groups*, Inventiones Mathematicae (2021)](https://link.springer.com/journal/222/volumes-and-issues/225-3): as Higher Heegner cycle (codimension κ normalized CM cycles with self-intersection (−1)^(κ−1), level descent and m^((κ−1)/2) weights)
 
-### Logarithmic capacity
+### Higman invariant
 
-Also: Logarithmic inner capacity.  
-For a compact set E⊂C, its logarithmic capacity is cap(E)=exp(-inf_(μ∈Prob(E)) I(μ)), with exp(-∞)=0 and cap(∅)=0. For a general set under the inner-capacity convention, set cap(E)=sup_(K⊂E compact)cap(K), allowing +∞; in particular cap(E)>1 means some compact subset has capacity greater than one.
+Also: Local monodromy conjugacy class; Nielsen type.  
+For a tame G-cover and a marked branch point, choose a point above it with cyclic inertia I of order e and its faithful cotangent character χ:I→μ_e. After choosing compatible primitive roots of unity, the Higman invariant is the conjugacy class in G of χ^(−1)(ζ_e), independent of the chosen point above the marking.
 
-Built on: Logarithmic energy.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RandomMatrices §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices); [ClassicalArithmeticCompletion §6.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion); [DiophantineApproximationAndTranscendencePartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendencePartII).  
+Built on: Admissible G-cover; Stabilizer character of a line bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NonabelianLevelStructures §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Alexander Smith, *Algebraic integers with conjugates in a prescribed distribution*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p02): as Logarithmic capacity (compact plane sets and extension to unbounded closed sets by inner exhaustion)
+- [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Higman invariant (monodromy conjugacy class at the sole marking of a genus-one G-cover)
 
-### Logarithmic differential boundary map
+### Hilbert modular newform
 
-Also: Differential boundary map.  
-For a smooth characteristic-p algebra, use the étale exact sequence 0→W_sΩ^r_log→W_sΩ^r→W_sΩ^r/dV^{s−1}Ω^{r−1}→0, with final map C^{−1}−1 in the chosen Cartier convention. Projection of a Witt differential to the last quotient followed by the connecting homomorphism gives δ_s:W_sΩ^r→H^1_et(W_sΩ^r_log)=H_{p^s}^{r+1}.
+A Hilbert modular newform over a totally real field is a normalized cuspidal holomorphic Hilbert modular form of specified weight and central character which is a simultaneous Hecke eigenvector in the new subspace at its conductor level. The new subspace is the Petersson-orthogonal complement of the oldforms obtained from lower levels, and normalization fixes the first Fourier coefficient to one; in weight notation (k,r), k_tau>=2 and k_tau congruent to r modulo 2 fix the archimedean lowest weights and norm twist.
 
-Built on: Logarithmic Hodge–Witt sheaf; de Rham–Witt complex; Cartier operator; Kato cohomology.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [QuadraticFormInvariantsPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuadraticFormInvariantsPartII) (narrower).  
+Built on: Cuspidal automorphic form; Petersson inner product; Central character; Newvector.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModularForms §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms).  
 Needed by 1 paper (not checked):
 
-- [Martin Bright, Rachel Newton, *Evaluating the wild Brauer group*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-2): as Differential boundary map (length-s de Rham–Witt boundary; s=1 for the refined conductor)
+- [Atsushi Ichino, Kartik Prasanna, *Hodge classes and the Jacquet–Langlands correspondence*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as Hilbert modular newform (holomorphic cuspidal eigenform of weight (k,r), even k and r=0 in the main case)
 
-### Logarithmic energy
+### Hilbert p-class field
 
-For a compactly supported finite positive Borel measure μ on C, its logarithmic energy is I(μ)=∫U^μ(z)dμ(z)=∫∫-log|z-w|dμ(z)dμ(w). It is permitted to equal +∞, including for nonzero atomic measures, and uses the same negative-log convention as the potential.
+Also: Maximal unramified abelian p-extension.  
+For a number field K and prime p, the Hilbert p-class field is the maximal abelian extension of K of p-power degree unramified at every place, inside a fixed algebraic closure. Under the ordinary class-field convention its Galois group is the p-primary quotient of the ideal class group; if only finite-place unramifiedness is required the convention at real places must instead be specified.
 
-Built on: Logarithmic potential.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DiophantineApproximationAndTranscendencePartII §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendencePartII) (narrower); [RandomMatrices §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegralIwasawaTheory §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory).  
 Needed by 1 paper (not checked):
 
-- [Alexander Smith, *Algebraic integers with conjugates in a prescribed distribution*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p02): as Logarithmic energy (extended-real energy of compactly supported positive measures)
+- [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Maximal unramified abelian p-extension (maximal everywhere-unramified abelian p-extension of a cyclotomic number field)
 
-### Logarithmic Fargues–Fontaine period ring
+### Hilbert scheme
 
-Also: B_log.  
-For a mixed-characteristic Hodge datum with tilt F and period ring B, let L on O_F^times be the logarithm of Teichmüller representatives, extended by zero on the constant-field Teichmüller units. Its logarithmic period ring is B tensor_(Sym_Z O_F^times) Sym_Z F^times; with a chosen valuation-one element x it is B[u], where u=L(x), Phi(u)=pu, N(u)=1 and g(u)=u+L(g(x)/x).
+For a projective morphism X→S with a chosen relatively ample line bundle and polynomial P, the Hilbert functor assigns to T→S the closed subschemes Z of X_T that are flat over T and have fiberwise Hilbert polynomial P. Its representing scheme, when it exists, is Hilb^P_(X/S); for a quasi-projective space one uses the corresponding locus of families in a projective compactification satisfying the required containment and properness conditions.
 
-Built on: Fargues–Fontaine annulus period ring.  
+Built on: Hilbert polynomial; Projective morphism; Flat family of coherent sheaves.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry); [SchemeAndStackFoundations §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations).  
+Needed by 1 paper (not checked):
+
+- [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Hilbert scheme (fixed-Hilbert-polynomial projective families; open/quasi-projective restrictions)
+
+### Hilbert subset
+
+A Hilbert subset of an integral k-variety Y is specified by a dense open Y_0 and finitely many integral finite etale covers W_i to Y_0. It consists of the scheme points y of Y_0 for which every fiber (W_i)_y is irreducible; restricting to k-rational points gives the rational-point version.
+
+Built on: Étale site.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups).  
+Needed by 1 paper (not checked):
+
+- [Yonatan Harpaz and Olivier Wittenberg, *On the fibration method for zero-cycles and rational points*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p05): as Hilbert subset (scheme points, including nonrational closed points and generic points)
+
+### Hilbert symbol
+
+Also: Norm residue symbol; Hilbert symbol of order m; (a,b)_m.  
+For a local field L containing m distinct m-th roots of unity, the Hilbert symbol of order m is the pairing L^××L^×→μ_m, (a,b)=rec(a)(β)/β for any β with β^m=b, where rec is the local Artin reciprocity map. It is bimultiplicative, satisfies (a,1−a)=1 and (a,b)(b,a)=1, induces a perfect pairing on L^×/L^{×m}, and equals the cup product of Kummer classes followed by the local invariant; conventions differ by inversion or by swapping the arguments, and by the normalisation of rec.
+
+Built on: Artin reciprocity map; Root-of-unity group scheme; Kummer symbol; Local Brauer invariant.  
+Needed by 1 paper (not checked):
+
+- [Alexander Smith, *The distribution of ℓ^{∞}-Selmer groups in degree ℓ twist families I*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1062): as Hilbert symbol of order m (μ_m-valued symbol on local fields with Neukirch's conventions)
+
+### Hilbert's tenth problem
+
+For an effectively presented ring R with a fixed effective coefficient encoding, Hilbert’s tenth problem over R asks for an algorithm deciding whether an input polynomial in finitely many variables has a zero in R. A negative solution means that this solvability predicate is not computable; the problem over a general R is a definition, not an assertion of undecidability.
+
+Built on: Diophantine set.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §4.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory); [LogicAndDefinabilityInNumberTheory §4.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Levent Alpöge, Manjul Bhargava, Wei Ho, Ari Shnidman, *Rank stability in quadratic extensions and Hilbert's tenth problem for the ring of integers of a number field*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-3): as Hilbert's tenth problem (general)
+
+### Hochschild–Serre filtration
+
+For X over a field k and a coefficient sheaf with descent, the Hochschild–Serre spectral sequence E_2^(a,b)=H^a(G_k,H^b_et(X_kbar,F))⇒H^(a+b)_et(X,F) supplies its abutment with a decreasing filtration by Galois degree. Its associated graded pieces are E_∞^(a,b); the edge morphism from the first filtered piece has values in the appropriate surviving part of H^1(G_k,H^(n−1)_et), subject to the spectral-sequence differentials.
+
+Built on: Galois action on étale cohomology; Étale cohomology of an adic space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GaloisActionOnEtaleCohomology §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisActionOnEtaleCohomology); [SchemeAndStackFoundations §2.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [TopologicalMirrorSymmetryForHitchinSystems §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems).  
+Needed by 1 paper (not checked):
+
+- [Daniel Disegni, Yifeng Liu, *A p-adic arithmetic inner product formula*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/236-1): as Hochschild–Serre filtration (geometrically trivial absolute cycle classes projected to H^1(E,V_π))
+
+### Hodge and Newton number
+
+Also: Hodge number and Newton number.  
+For a filtered Frobenius–monodromy module D over K_0 with filtered extension D_K, its Hodge number is t_H(D)=sum_i i dim_K gr^i(D_K) and its Newton number is t_N(D)=v_p(det Phi), computed from a matrix of the semilinear Frobenius with v_p(p)=1. Use degree t_H-t_N; for an f-fold Frobenius normalize its determinant valuation by dividing by f if retaining the one-step convention.
+
+Built on: Filtered Frobenius–monodromy module.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory).  
+Needed by 1 paper (not checked):
+
+- [Laurent Fargues and Jean-Marc Fontaine, *Courbes et fibrés vectoriels en théorie de Hodge p-adique*, Astérisque 406 (2018)](https://www.imo.universite-paris-saclay.fr/~fontaine/courbe.pdf): as Hodge and Newton numbers (filtered Frobenius module with N=0, one-step Witt Frobenius)
+
+### Hodge bundle
+
+For an abelian scheme π:A→S with zero section e, its Hodge bundle is ω_A=e*Ω¹_(A/S), equivalently π_*Ω¹_(A/S), the locally free sheaf of invariant differentials of rank dim(A/S). On the moduli stack it is the bundle obtained from the universal abelian scheme; its determinant is the Hodge determinant line bundle.
+
+Built on: Abelian scheme; Kähler differential.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AbelianSchemesAndArithmeticModuli §A1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli); [PELModuli §M6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower); [ShimuraCompactifications §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications).  
+Needed by 1 paper (not checked):
+
+- [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Hodge bundle (rank-g invariant cotangent bundle on an abelian scheme and on A_g)
+
+### Hodge cohomology
+
+For a smooth algebraic or analytic space, ordinary Hodge cohomology is H^q(X,Omega^p). More generally, for a filtered flat bundle E satisfying Griffiths transversality, define the Hodge cohomology of bidegree (q,p) to be the degree-(p+q) hypercohomology of gr_F^p DR(E), where the degree-j filtration term in DR(E) is F^(p-j)E tensor Omega^j. With the trivial coefficient filtration this reduces to H^q(X,Omega^p).
+
+Built on: Filtered vector bundle with connection; de Rham complex; Hypercohomology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HodgeTateAndCanonicalSubgroups §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower); [CohomologyOfFunctorsOnTestRings §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/CohomologyOfFunctorsOnTestRings) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Peter Scholze, *p-adic Hodge theory for rigid-analytic varieties*, Forum of Mathematics, Pi 1 (2013), e1](https://people.mpim-bonn.mpg.de/scholze/pAdicHodgeTheory.pdf): as Hodge cohomology (graded filtered de Rham hypercohomology with flat coefficients)
+
+### Hodge conjecture
+
+Also: Hodge conjecture for endomorphisms; algebraicity of Hodge classes.  
+A smooth projective complex variety X satisfies the Hodge conjecture in codimension k if every rational Hodge class in H^{2k}(X^an,Q) is a Q-linear combination of cycle classes of codimension-k algebraic subvarieties. For a sub-Hodge structure V⊂H^w(X,Q) the endomorphism version requires every endomorphism of the Hodge structure V (a Hodge class in V^∨⊗V⊂H^{2n}(X×X,Q)(n), n=dim X, via Künneth and Poincaré duality) to be induced by an algebraic correspondence on X×X.
+
+Built on: Hodge class; Cycle class map; Algebraic correspondence; Hodge realization of cohomology.  
+Needed by 1 paper (not checked):
+
+- [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Hodge conjecture for endomorphisms (endomorphisms of the Hodge structure on primitive H^w of a fibre X_x, used as a hypothesis on x)
+
+### Hodge filtration on a Dieudonné crystal
+
+Also: Dieudonné Hodge filtration.  
+The Hodge filtration of the contravariant Dieudonné crystal of a p-divisible group X evaluated on its base S is Fil^0=D(X)_S, Fil^1=ω_X and Fil^2=0, with quotient D(X)_S/Fil^1=Lie(X^∨). For an abelian scheme it identifies with the degree-one de Rham Hodge filtration. With specified tensors, being of type μ means that locally under tensor-preserving trivializations this filtration is the one induced by μ, with the weight convention fixed.
+
+Built on: Dieudonné crystal; Algebraic de Rham cohomology; Cocharacter.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AbelianSchemesAndArithmeticModuli §A4.CR.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Chao Li, Wei Zhang, *On the arithmetic Siegel–Weil formula for GSpin Shimura varieties*, Inventiones Mathematicae (2022)](https://www.math.columbia.edu/~chaoli/): as Hodge filtration (contravariant Fil^1=ω_X, quotient Lie(X^∨), and μ-type condition)
+
+### Hodge filtration splitting
+
+A splitting at degree zero of a filtered vector space D is a linear section s:D/Fil⁰D→D of the quotient map, equivalently a complement D=Fil⁰D⊕im(s). For a de Rham realization it is called a Hodge filtration splitting, and an equivariant splitting is required to commute with the stated endomorphism algebra.
+
+Built on: Algebraic de Rham cohomology.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AnabelianGeometryAndNonabelianChabauty §Nekovář's local heights](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower); [AnabelianGeometryAndNonabelianChabauty §Specialized local height formula](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Jennifer S. Balakrishnan, Netan Dogra, J. Steffen Müller, Jan Tuitman and Jan Vonk, *Explicit Chabauty–Kim for the split Cartan modular curve of level 13*, Annals of Mathematics 189 (2019)](https://arxiv.org/abs/1711.05846): as Hodge filtration splitting (general)
+
+### Hodge homomorphism
+
+A Hodge homomorphism on a finite-dimensional real vector space V is a real algebraic group homomorphism h:Res_(C/R)G_m→GL(V). With the cohomological convention V_C=⊕V^(p,q), h(z) acts on V^(p,q) as z^(−p) z̄^(−q), with complex conjugation interchanging (p,q) and (q,p); a specified G-structure requires h to factor through G_R. Pure weight w requires p+q=w for every nonzero summand.
+
+Built on: Deligne torus; Algebraic representation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need. Places: [ShimuraVarieties §P.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (same).  
+Needed by 1 paper (checked):
+
+- [Jacob Tsimerman, *The André-Oort conjecture for A_g*, Annals of Mathematics 187 (2018), no. 2](https://annals.math.princeton.edu/2018/187-2/p02): as Hodge homomorphism (Siegel complex structures on real symplectic spaces)
+
+### Hodge locus
+
+Also: Noether–Lefschetz locus; positive-dimensional Hodge locus.  
+For a polarizable integral variation of Hodge structure V on a connected complex manifold or smooth variety S, the Hodge locus is the set of s∈S at which some tensor space V_s^{⊗a}⊗(V_s^∨)^{⊗b} contains more Hodge classes than at a very general point, equivalently at which the Mumford–Tate group of V_s is strictly smaller than the generic one. It is a countable union of closed irreducible algebraic subvarieties (Cattani–Deligne–Kaplan), the strict special subvarieties; the positive-dimensional Hodge locus is the union of those of positive dimension.
+
+Built on: Variation of Hodge structure; Mumford–Tate group; Hodge class.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [K3Surfaces §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces) (narrower).  
+Needed by 1 paper (not checked):
+
+- [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Hodge locus (general, and its positive-dimensional part)
+
+### Hodge structure with coefficients
+
+Also: L-Hodge structure.  
+Fix a coefficient field L embedded in C, a finite-dimensional L-vector space V, and a specified real structure on V_C=V tensor_L C when it is not canonically supplied by L contained in R. A pure Hodge structure of weight n in this selected-embedding sense is a finite decreasing filtration F on V_C with V_C=F^p direct-sum conjugate(F^q) whenever p+q=n+1; the morphisms in the filtration convention are L-linear maps whose complexifications preserve F.
+
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HodgeClassesForJacquetLanglands §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeClassesForJacquetLanglands) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Atsushi Ichino, Kartik Prasanna, *Hodge classes and the Jacquet–Langlands correspondence*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as Hodge structure with coefficients (selected-embedding L-filtration convention)
+
+### Hodge–Newton decomposability
+
+Also: Hodge–Newton indecomposability; HN-decomposable.  
+Let G be connected reductive over a p-adic field with quasi-split inner form H. For [b]∈B(G) and a dominant rational cocharacter δ≥ν_b, the pair is Hodge–Newton decomposable if there is a proper standard Levi subgroup M of H containing the centralizer of ν_b such that δ−ν_b lies in the Q-span of the relative coroots of M; it is Hodge–Newton indecomposable if no such M exists. For acceptable sets B(G,μ) one takes δ=μ^♢.
+
+Built on: Newton point; Dominance order; Levi quotient; Galois average of a cocharacter; Acceptable σ-conjugacy class.  
+Needed by 1 paper (not checked):
+
+- [Eva Viehmann, *On Newton strata in the BdR+-Grassmannian*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0005): as Hodge–Newton decomposability (pairs ([b′],δ) with δ=ν_b+(−μ^♢)^dom for B(G,μ,b))
+
+### Hodge–Pink realization of a dual t-motive
+
+For a pure uniformizable dual t-motive M, its Hodge–Pink realization has underlying k-space H^M=Hom_{A_t}(H_B(M),k), where k=F_q(t), and its weight filtration has a single jump at -w(M). Under the Betti comparison, its Hodge–Pink lattice is q^M=Hom_{C_infinity[t]}(sigma M_C,C_infinity[[t-theta]]) inside C_infinity((t-theta)) tensor_k H^M, where M_C is the scalar extension of M to C_infinity[t]. Together these data define H(M).
+
+Built on: Hodge–Pink structure; Pure dual t-motive; Uniformizable dual t-motive; Betti realization of a dual t-motive.  
 Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
-- [Laurent Fargues and Jean-Marc Fontaine, *Courbes et fibrés vectoriels en théorie de Hodge p-adique*, Astérisque 406 (2018)](https://www.imo.universite-paris-saclay.fr/~fontaine/courbe.pdf): as Logarithmic period ring (Chapter 10 logarithmic ring over B for a discretely valued Hodge base)
+- [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Hodge–Pink realization (pure uniformizable effective dual t-motives)
 
-### Logarithmic Hodge–Witt residue-kernel sheaf
+### Hodge–Pink structure
 
-For a pure-dimensional characteristic-p scheme Y with the required residue maps, ν^r_(Y,n) is the kernel of the boundary from the direct sum of W_nΩ^r_log at generic points to the direct sum of W_nΩ^(r−1)_log at codimension-one points, pushed to Y. Residues include normalization branches and traces; negative-degree sheaves are zero, and this is distinct from simply taking logarithmic differential forms on a singular Y.
+Put k=F_q(t), k_infinity=F_q((1/t)), C=C_infinity, and z=t-theta; a Hodge–Pink structure is a finite-dimensional k-space H with an exhaustive separated increasing rational weight filtration W and a full C[[z]]-lattice q in C((z)) tensor_k H, using t mapped to theta+z. For every k_infinity-subspace V of H tensor_k k_infinity, set q_V=q intersect (C((z)) tensor_{k_infinity} V) and p_V=C[[z]] tensor_{k_infinity} V, using the continuous Taylor-expansion embedding k_infinity into C[[z]] at theta; require dim_C(q_V/(q_V intersect p_V))-dim_C(p_V/(q_V intersect p_V)) <= sum_mu mu dim_{k_infinity} gr_mu^W V, with equality for V=(W_mu H) tensor_k k_infinity. Morphisms are k-linear maps preserving W and carrying q into the target lattice; a structure is pure when W has a single jump.
 
-Built on: Logarithmic Hodge–Witt sheaf; Residue map in Milnor K-theory.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomology §CR.6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Logarithmic Hodge–Witt residue-kernel sheaf (normal-crossing special fiber, generic-to-codimension-one residues)
-
-### Logarithmic potential
-
-For a compactly supported finite positive Borel measure μ on C, its logarithmic potential in the negative-log convention is U^μ(z)=∫-log|z-w|dμ(w), with -log 0=+∞. The kernel is bounded below on the support for each fixed z, so the value is well defined in R∪{+∞}; noncompact or signed variants require explicit integrability conditions.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RandomMatrices §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower); [ArithmeticDynamics §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Alexander Smith, *Algebraic integers with conjugates in a prescribed distribution*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p02): as Logarithmic potential (compactly supported finite positive measures in C)
-
-### Lubin–Tate extension
-
-For a Lubin–Tate formal module F for a uniformizer pi of K, the Lubin–Tate extension is the union K_pi=union_(m≥1) K(F[pi^m]) inside a fixed algebraic closure. Its Galois group acts on the rank-one O_K Tate module through the Lubin–Tate character chi_pi:Gal(K_pi/K)≅O_K^×, with finite quotients (O_K/pi^m)^×. The uniformizer fixes the totally ramified abelian tower and the reciprocity normalization.
-
-Built on: Lubin–Tate formal module; Tate module.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LubinTateFormalModulesAndQuasiCanonicalLifts §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (same); [LubinTateFormalModulesAndQuasiCanonicalLifts §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower); [RelativeFarguesFontaine §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativeFarguesFontaine) (same).  
-Needed by 1 paper (not checked):
-
-- [Ashay A. Burungale, Shinichi Kobayashi, Kazuto Ota, *Rubin's conjecture on local units in the anticyclotomic tower at inert primes*, Annals of Mathematics 194 (2021), no. 3](https://annals.math.princeton.edu/2021/194-3/p08): as Lubin–Tate extension (Phi_n=Phi(F[pi^(n+1)]), with Phi_(−1)=Phi)
-
-### Lubin–Tate tower
-
-Fix a one-dimensional formal O_F-module of finite height h over an algebraic closure of the residue field. The Lubin–Tate tower consists of rigid generic fibres of its deformation spaces with a framing quasi-isogeny and full Drinfeld uniformizer-power level structures, over the completed maximal unramified field. Changing the level and the framing gives the commuting GL_h(F) and division-algebra actions, together with Weil descent.
-
-Built on: Formal module; Quasi-isogeny; Drinfeld level structure; Rigid analytic space.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §12.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same); [EndoscopicTransferAndUnitaryTraceComparison §12.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same).  
-Needed by 1 paper (not checked):
-
-- [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Cohomologie p-adique de la tour de Drinfeld: le cas de la dimension 1*, Journal of the American Mathematical Society (2020)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Lubin–Tate tower (one-dimensional formal O_F-modules of height two, framed, with full level)
-
-### Maass cusp form
-
-Also: Half-integral weight Maass cusp form.  
-For a cofinite Fuchsian group with a compatible unitary weight-k multiplier, a Maass cusp form is a smooth automorphic eigenfunction of Delta_k that is square-integrable and has zero constant Fourier term at every cusp where such a term is allowed. The transformation factor has the form v(gamma)((cz+d)/|cz+d|)^k with a fixed branch/multiplier convention; weight zero and v=1 give the usual invariant definition. A Hecke–Maass form is additionally a simultaneous eigenfunction for the relevant Hecke operators.
-
-Built on: Weight-k hyperbolic Laplacian; Hecke correspondence action.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicFormsOnReductiveGroups §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower); [MetaplecticAutomorphicForms §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [MaassForms §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms) (narrower).  
-Needed by 1 paper (not checked):
-
-- [W. Duke, Ö. Imamoḡlu, Á. Tóth, *Geometric invariants for real quadratic fields*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p08): as Maass cusp form (even level-one weight-zero form, nonzero and Hecke-normalized); Half-integral weight Maass form (weight 1/2 on Gamma_0(4) with unitary theta multiplier)
-
-### Maass raising operator
-
-For τ=u+iv the Maass raising operator on weight-k functions is R_k=2i∂/∂τ+k/v. It raises the weight by two, and R_k^j means R_{k+2j−2} composed through R_k, acting componentwise for vector-valued functions.
-
-Built on: Vector-valued modular form; Dolbeault operator.  
+Built on: Completed algebraic closure.  
 Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
-- [Jan Hendrik Bruinier, Stephan Ehlen, Tonghai Yang, *CM values of higher automorphic Green functions for orthogonal groups*, Inventiones Mathematicae (2021)](https://link.springer.com/journal/222/volumes-and-issues/225-3): as Maass raising operator (iterated operator R_k^j on representation-valued forms)
+- [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Hodge–Pink structure (locally semistable global function-field Hodge–Pink structures)
 
-### Mapping torus
+### Hodge–Pink structure with complex multiplication
 
-For a self-homeomorphism f:X→X, the mapping torus is (X×[0,1])/((x,1)∼(f(x),0)), with its map to the circle. An isomorphism f*L≅L glues a local system L over X to one on the mapping torus; orientations are induced from those of X and the interval when f preserves orientation.
+Also: Full complex multiplication of a Hodge–Pink structure.  
+A Hodge–Pink structure H over k=F_q(t) has full complex multiplication by a CM function field K/k when it is equipped with an injective unital k-algebra map K to End_HP(H) and dim_k H=[K:k]. The endomorphisms preserve both its weight filtration and its Hodge–Pink lattice, so the underlying k-space is one-dimensional over K.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SymplecticGeometry §S0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry) (narrower); [TangentialBordism §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Amina Abdurrahman, Akshay Venkatesh, *Symplectic L-functions and symplectic Reidemeister torsion (mod squares)*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-3): as Mapping torus (general)
-
-### Markoff graph
-
-For a commutative ring R and a fixed Markoff equation, the Markoff graph has its chosen solution set as vertices and an undirected edge for each coordinate Vieta involution. Keep one generator-labelled edge per involution, including loops at fixed points and parallel edges if different moves agree, unless the simple-graph convention is explicitly requested.
-
-Built on: Markoff–Hurwitz variety; Vieta involution.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamicsPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamicsPartII) (narrower); [ClassicalArithmeticCompletion §4.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Daniel E. Martin, *A new proof of Chen's theorem for Markoff graphs*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Markoff graph (nonzero solutions over F_p, coordinate-labelled moves and loops)
-
-### Markoff group
-
-For the Markoff family x²+y²+z²−a xyz=c, the Markoff group in the Vieta convention is the subgroup of polynomial automorphisms of affine three-space generated by coordinate permutations and the involution (x,y,z)↦(x,y,a xy−z). It preserves each parameter fiber; optional even sign-change generators define a larger variant and are not included here.
-
-Built on: Markoff surface.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamicsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamicsPartII) (narrower); [NonabelianLevelStructures §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures) (narrower).  
-Needed by 1 paper (not checked):
-
-- [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Markoff group (coordinate permutations and Vieta moves only, no extra sign changes)
-
-### Markoff surface
-
-Also: Generalized Markoff surface; Markoff-type cubic surface.  
-For a coefficient ring R and parameters a,c∈R, a Markoff-type cubic surface is the affine R-scheme x²+y²+z²−a xyz=c. The normalized Markoff surface has a=1,c=0 and the generalized normalized family has a=1 with arbitrary c; the classical Markoff equation uses a=3,c=0.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalArithmeticCompletion §4.38](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (wider); [ClassicalArithmeticCompletion §4.58](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [ClassicalArithmeticCompletion §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
-Needed by 1 paper (not checked):
-
-- [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Markoff surface (integral equation x²+y²+z²−xyz=0; punctured F_p points omit only (0,0,0)); Generalized Markoff surface (general parameter c=t+2 over a field)
-
-### Massey product
-
-Also: Higher cohomology product.  
-In a differential graded algebra, an n-fold Massey defining system for classes alpha_0,...,alpha_(n−1) consists of cochains a_ij for 0≤i<j≤n except (0,n), representing adjacent classes, of degree sum_(k=i)^(j−1)deg(alpha_k)−(j−i−1), and satisfying d a_ij=sum_(i<k<j) (−1)^deg(a_ik) a_ik a_kj. The Massey product is the set of cohomology classes of sum_(0<k<n)(−1)^deg(a_0k) a_0k a_kn over all such systems; it is defined if this set is nonempty and vanishes if it contains zero. The same definition applies to complexes of coefficient systems A_ij with associative degree-preserving pairings A_ik tensor A_kj→A_ij and the Leibniz rule, including group cochains with paired Galois modules.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ProfiniteCohomologyPartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomologyPartII) (narrower); [ProfiniteCohomologyPartII §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomologyPartII) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Yonatan Harpaz and Olivier Wittenberg, *The Massey vanishing conjecture for number fields*, Duke Mathematical Journal (2023)](https://www.math.univ-paris13.fr/~wittenberg/): as Massey defining system (defining systems for degree-one cohomology classes, Kraines signs); Massey product (n-fold degree-one product in H²); Massey product with coefficient systems (paired coefficient systems, especially Hom modules with composition)
-
-### Maximal Cohen–Macaulay module
-
-A nonzero finite module M over a Noetherian local ring A is maximal Cohen–Macaulay if depth_A(M)=dim(A). Being Cohen–Macaulay on its support instead means depth_A(M)=dim(A/Ann_A(M)); this is a weaker condition when the support has smaller dimension.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DeformationAndDerivedPatchingAlgebra §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (same); [StablePeriodicCurved §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StablePeriodicCurved) (narrower); [DirectSummandsAndBigCohenMacaulay §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DirectSummandsAndBigCohenMacaulay) (wider).  
-Needed by 1 paper (not checked):
-
-- [Daniel Le, Bao V. Le Hung, Brandon Levin, Stefano Morra, *Serre weights and Breuil’s lattice conjecture in dimension three*, Forum of Mathematics, Pi (2020)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/85BC64C1D182D4DE7F91091602ED00B0): as Maximal Cohen–Macaulay module (general)
-
-### Maximal extension unramified outside a set of places
-
-Also: Maximal S-ramified extension.  
-For a global field K, a set S of nonarchimedean places and a fixed separable closure, K_S is the compositum of all finite extensions unramified at finite places outside S. Its Galois group G_(K,S) has the Krull topology; conditions at archimedean places are additional and are not implicit in this finite-place convention.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticGaloisDuality §R02.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisDuality) (narrower); [ArithmeticGaloisDuality §R02.3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisDuality) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Maximal extension unramified outside p (Q with S={p}; no imposed condition at the real place)
-
-### Maximal pro-p quotient
-
-For a profinite group G and prime p, its maximal pro-p quotient is G divided by the intersection of kernels of all continuous homomorphisms from G to finite p-groups. It carries the quotient topology and is universal for continuous maps from G to pro-p groups; for an absolute Galois group its fixed field is the compositum of finite Galois extensions of p-power degree.
-
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FilteredLocalGaloisGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FilteredLocalGaloisGroups); [ProfiniteCohomology §11.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomology); [TorsionCohomologyInfrastructure §3b.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TorsionCohomologyInfrastructure).  
-Needed by 1 paper (not checked):
-
-- [Peter Koymans, Carlo Pagano, *On Stevenhagen's conjecture*, Acta Mathematica](https://webspace.science.uu.nl/~koyma001/publications.html): as Maximal pro-2 quotient (maximal pro-2 quotient of the absolute Galois group of Q)
-
-### Maximal slope quotient
-
-For a nonzero Frobenius isocrystal possessing a slope filtration with fixed ordered slopes, its maximal slope quotient is the quotient by the filtration term containing all slopes strictly below the largest one. It is isoclinic of that largest slope; for a decreasing-index filtration M=M^0⊋M^1⊋⋯ with quotient slopes strictly decreasing it is M/M^1.
-
-Built on: Slope filtration of an isocrystal; Newton slope.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomologyPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomologyPartII) (same).  
-Needed by 1 paper (not checked):
-
-- [Nobuo Tsuzuki, *Minimal slope conjecture of F-isocrystals*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-1): as Maximal slope quotient (largest-slope quotient of a convergent F-isocrystal with decreasing-index slope filtration)
-
-### Maximal torus
-
-A maximal torus of a reductive algebraic group is a torus subgroup whose geometric fibers are maximal torus subgroups. A split maximal torus is isomorphic to a product of copies of G_m; its characters and cocharacters define the weight and coweight lattices after choosing this torus.
-
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GroupSchemesOverABase §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (wider); [ClassicalGroupsPartII §CG.0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalGroupsPartII) (narrower).  
-Needed by 1 paper (not checked):
-
-- [George Boxer, Vincent Pilloni, *Higher Hida theory for Siegel modular forms*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-1): as Weight torus (diagonal split torus of GSp_2g including the similitude coordinate)
-
-### Maximal totally geodesic subspace
-
-A proper totally geodesic subspace is maximal if it is not properly contained in any other proper totally geodesic subspace of the ambient space. In the immersed setting specify whether containment is of images; the input counts distinct images, so multiple covers do not give new subspaces.
-
-Built on: Properly immersed totally geodesic subspace.  
+Built on: Hodge–Pink structure; CM function field.  
 Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
-- [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Maximal totally geodesic subspace (proper immersed hyperbolic suborbifolds, counted by image)
+- [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Full complex multiplication (full multiplication by a specified CM function field)
 
-### Maximal variation
+### Hodge–Pink substructure
 
-Also: Maximal variation of moduli.  
-A family with a coarse moduli map has maximal variation if the dimension of its moduli image equals the dimension of its base, componentwise as appropriate. For a finite-type family over an integral base this is equivalent to its moduli map being generically finite onto its image.
+A Hodge–Pink substructure of (H,W,q) is a k-subspace Hprime endowed with W_mu Hprime=Hprime intersect W_mu H and qprime=q intersect (C_infinity((z)) tensor_k Hprime), such that (Hprime,W,qprime) satisfies the local semistability condition for a Hodge–Pink structure. Thus the inclusion is strict for the induced filtration and lattice; an arbitrary subspace is not automatically a substructure.
 
-Built on: Coarse moduli space of curves; Generically finite morphism; Smooth projective relative curve.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableReductionPartII §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Xinyi Yuan, *Arithmetic bigness and a uniform Bogomolov-type result*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.2): as Maximal variation of a family of curves (families of smooth curves)
-
-### Mean value ordered by a height
-
-Also: Limiting arithmetic mean; Average ordered by height.  
-For a set A with finite nonempty height balls A(X) and a scalar statistic a, its height-ordered mean is lim_(X→∞)(1/#A(X))Σ_(x∈A(X))a(x), when the limit exists. The height, ambient objects and counting multiplicities are specified; weighted means replace both sums by sums with the chosen positive weights.
-
-Built on: Density with respect to a height.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticStatisticsPartVI §Average over a height ordered family](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVI) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Robert Lemke Oliver, Jiuya Wang, Melanie Matchett Wood, *The average size of 3-torsion in class groups of 2-extensions*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as Average ordered by discriminant (unweighted arithmetic means of class-group statistics ordered by discriminant)
-
-### Meromorphic function
-
-The sheaf of meromorphic functions on a reduced complex analytic space is the sheaf of total quotient rings of its holomorphic structure sheaf, obtained locally by inverting holomorphic non-zero-divisors. Thus a meromorphic function is locally a quotient of holomorphic functions, with two fractions identified when they agree where both denominators are invertible; on an irreducible reduced open set a denominator must be nonzero.
-
-Built on: Complex analytic space.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ComplexComparisonPartII §C1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII); [ComplexKahlerGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry); [QDifferenceIsomonodromy §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QDifferenceIsomonodromy).  
-Needed by 1 paper (not checked):
-
-- [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Meromorphic function (several variables on a reduced irreducible analytic space)
-
-### Meromorphy at a cusp
-
-For a modular transformation law and a cusp, choose a scaling matrix taking infinity to that cusp and a local exponential coordinate q_c=exp(2 pi i tau/h) using the cusp width h. The form is meromorphic at that cusp when its transformed function has a convergent Laurent expansion in q_c with only finitely many negative powers, after accounting for the specified cusp multiplier. This condition is independent of compatible choices of scaling and local parameter.
-
-Built on: Modular curve.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularFormsPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularFormsPartII) (narrower); [QSeriesPartitionsAndMockModularForms §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QSeriesPartitionsAndMockModularForms) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Frank Calegari, Vesselin Dimitrov, Yunqing Tang, *The unbounded denominators conjecture*, Journal of the American Mathematical Society (2025)](https://math.uchicago.edu/~fcale/research.html): as Meromorphy at a cusp (Scalar weight-k slash action for finite-index subgroups)
-
-### Metaplectic L-packet
-
-Fix a nontrivial additive character psi and a symplectic local parameter phi of dimension 2n. Its metaplectic L-packet is the inverse image under the psi-local Shimura correspondence of the Vogan packet for phi on the odd special orthogonal groups. The internal component-group labeling is transported from the specified normalized orthogonal correspondence and thus depends on psi.
-
-Built on: Local Shimura correspondence; Local Vogan packet; Component group of an Arthur parameter.  
+Built on: Hodge–Pink structure.  
 Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
-- [Wee Teck Gan and Atsushi Ichino, *The Shimura–Waldspurger correspondence for Mp_2n*, Annals of Mathematics 188 (2018), no. 3](https://annals.math.princeton.edu/2018/188-3/p05): as Metaplectic L-packet (general)
+- [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Hodge–Pink substructure (substructures of Hodge–Pink realizations of pure uniformizable CM dual t-motives)
 
-### Milnor K-group
+### Hodge–Pink type
 
-For a field F, its Milnor K-ring is the graded tensor algebra over Z of the multiplicative abelian group F× placed in degree one, modulo the ideal generated by a⊗(1−a) for a≠0,1. Its degree-r component is K^M_r(F), generated by symbols {a₁,…,a_r}, and K^M_0(F)=Z.
+Also: CM Hodge–Pink type.  
+For a Hodge–Pink structure H with full complex multiplication by K, split the standard lattice p=C_infinity[[z]] tensor_k H and its Hodge–Pink lattice q into rank-one components indexed by embeddings xi:K to C_infinity extending the base embedding. Write q_xi=z^(-w_xi)p_xi with integers w_xi; the Hodge–Pink type is the formal embedding sum Phi_H=sum_xi w_xi xi. This convention permits negative coefficients and fixes the sign by the negative exponent in the lattice equation.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [K2SymbolsBrauer §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K2SymbolsBrauer) (same).  
-Needed by 1 paper (not checked):
-
-- [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Milnor K-group (field Milnor K-groups and their symbols)
-
-### Minimal representation
-
-For a reductive local group in a setting where the minimal representation terminology applies, a minimal representation is an irreducible admissible representation attached to the minimal nonzero nilpotent coadjoint orbit. In the nonarchimedean characteristic-zero wavefront convention, its maximal geometric nilpotent support is that orbit; additional central-character or realization data may distinguish different representations with this property.
-
-Built on: Nilpotent orbit; Wavefront set of a representation; Admissible representation.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower).  
-Needed by 1 paper (not checked):
-
-- [Wee Teck Gan, Gordan Savin, *The Local Langlands Conjecture for G_2*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as Minimal representation (fixed minimal representations of exceptional ambient groups E_6^D and E_7)
-
-### Minimum height of a primitive element
-
-For a finite extension K/k and a specified height H on its elements, the minimum generator height is the infimum of H(θ) over primitive elements θ with k(θ)=K; an integral version restricts θ to O_K or to a specified order. If the chosen height has finite sublevel sets on the allowed generators, this infimum is attained and is a minimum.
-
-Built on: Order.  
+Built on: Hodge–Pink structure with complex multiplication.  
 Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
-- [Manjul Bhargava, Arul Shankar, Xiaoheng Wang, *Squarefree values of polynomial discriminants I*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/228-3): as Minimum length of an integral primitive element (integral generators; Euclidean embedding norm with complex places counted once)
+- [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Hodge–Pink type (types of CM substructures of realizations of effective dual t-motives)
 
-### Minimum rational-point height
+### Hodge–Tate cocharacter
 
-Given a height H on X(K) with finite bounded-height subsets, the minimum rational-point height is min_{P∈X(K)}H(P) if X(K) is nonempty, and +infinity otherwise. The height function and its normalization are part of the data, since changing a metric changes this minimum.
+For a de Rham representation with values in a reductive group, a labelled Hodge–Tate cocharacter is the conjugacy class of a homomorphism mu_tau:G_m→G over the coefficient closure whose weight decomposition in every algebraic representation records the Hodge–Tate grading at the embedding tau. Choose the sign so that the cyclotomic character has weight +1; the opposite cocharacter gives the opposite common weight convention. The cocharacter is regular when its centralizer is a maximal torus, equivalently no root pairs to zero with it.
 
-Built on: Weil height for a line bundle.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Built on: de Rham representation; Hodge–Tate representation; Cyclotomic character; Reductive group scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GlobalGaloisDeformationsPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalGaloisDeformationsPartII); [GaloisRepresentationsOfUnitaryEigenforms §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/GaloisRepresentationsOfUnitaryEigenforms); [PotentialModularityAndCompatibleSystems §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialModularityAndCompatibleSystems).  
 Needed by 1 paper (not checked):
 
-- [Tim Browning, Pierre Le Boudec, Will Sawin, *The Hasse principle for random Fano hypersurfaces*, Annals of Mathematics 197 (2023), no. 3](https://annals.math.princeton.edu/2023/197-3/p03): as Minimum rational-point height (Euclidean anticanonical height on projective hypersurfaces)
+- [Najmuddin Fakhruddin, Chandrashekhar Khare, Stefan Patrikis, *Lifting and automorphy of reducible mod p Galois representations over global fields*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/228-1): as Hodge–Tate cocharacter (labelled regular cocharacters of reductive-group de Rham lifts)
 
-### Minus continued fraction
+### Hodge–Tate cohomology
 
-Also: Negative continued fraction; Hirzebruch–Jung continued fraction.  
-For a real irrational x, its minus continued fraction is generated by x_0=x, a_i=ceil(x_i) and x_(i+1)=1/(a_i-x_i). It gives x=a_0-1/(a_1-1/(...)), with a_i≥2 for i≥1; the floor-based regular continued fraction is a different convention.
+Prismatic Hodge–Tate cohomology is the reduced prismatic complex, obtained by deriving reduction of the prismatic structure sheaf modulo its invertible prism ideal and taking derived sections. For a quasiregular semiperfectoid ring it is Δ̄_R=Δ_R/I; twists are derived reductions of Δ_R{i}, with Δ̄_R{1}=I/I², extended to other rings by descent and animation.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModularSurfaces §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularSurfaces) (narrower); [HilbertModularSurfaces §Hirzebruch–Jung continued fractions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularSurfaces) (narrower); [HilbertModularSurfaces §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularSurfaces) (narrower).  
+Built on: Absolute prismatic cohomology; Breuil–Kisin twist; Derived tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomologyPartII §4.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (same); [PrismaticCohomology §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
-- [W. Duke, Ö. Imamoḡlu, Á. Tóth, *Geometric invariants for real quadratic fields*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p08): as Minus continued fraction (eventually periodic expansions of real quadratic irrationals)
+- [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Hodge–Tate cohomology (reduced Δ and Breuil–Kisin twists for p-quasisyntomic rings)
 
-### Minus part
+### Hodge–Tate spectral sequence
 
-For a module M with a central involution c over a ring in which 2 is invertible, its minus part is e-minus M with e-minus=(1-c)/2, equivalently the quotient M/(c+1)M or the -1 eigenspace of c. Over an integral coefficient ring one must specify whether to invert 2 first or instead use the integral eigensubmodule, since the quotient and eigensubmodule need not agree before inverting 2.
+For a smooth proper p-adic analytic space X over C, the Hodge–Tate spectral sequence is obtained from the truncation filtration on Rν_*Ô_X for the map from the pro-étale to the analytic site. With the standard Hodge–Tate identifications its E₂^(i,j)=H^i(X,Ω^j)(−j) abuts to H_et^(i+j)(X,Q_p)⊗C.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegralIwasawaTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (same); [IntegralIwasawaTheory §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (narrower); [IntegralIwasawaTheoryPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheoryPartII) (narrower); [SelmerIwasawaCohomology §4.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SelmerIwasawaCohomology) (narrower).  
+Built on: Pro-étale site; Integral pro-étale period sheaf; Derived direct image; Tate twist of a realization.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CohomologyComparisons §2.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CohomologyComparisons); [PadicHodgeTheory §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheory).  
 Needed by 1 paper (not checked):
 
-- [Samit Dasgupta, Mahesh Kakde, *On the Brumer–Stark conjecture*, Annals of Mathematics 197 (2023), no. 1](https://annals.math.princeton.edu/2023/197-1/p05): as Minus part (complex-conjugation minus part over Z[1/2] or Z_p with p odd)
+- [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2018)](https://www.numdam.org/volume/PMIHES_2018__128_/): as Hodge–Tate spectral sequence (smooth proper X/C, E₂ page with cyclotomic twists)
 
-### Minuscule representation
+### Hodge–Tate stack
 
-An irreducible algebraic representation of a connected reductive group in characteristic zero is minuscule if all its weights belong to a single Weyl-group orbit. Equivalently its dominant highest weight lambda satisfies <lambda,alpha-coroot> in {0,1} for every positive root; its weights then have multiplicity one.
+For a p-adic formal scheme X, its Hodge–Tate stack assigns to a p-nilpotent test ring S the groupoid of Hodge–Tate Cartier–Witt divisors I→W(S) together with a map Spec(W(S)//I)→X in the formal animated sense. The canonical quotient map to S defines its projection to X, and prismatic twists descend to invertible sheaves O{i} on this stack.
 
-Built on: Highest weight; Algebraic representation; Abstract root datum of a reductive group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieHighestWeight §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieHighestWeight) (narrower); [ReductiveGroupsPartII §Minuscule coweights and the dominance order](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Built on: Cartier–Witt divisor; Adic formal scheme; Breuil–Kisin twist.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PrismaticCohomologyPartII §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (narrower); [PrismaticCohomologyPartII §4.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Zhengyu Mao, Chen Wan, Lei Zhang, *Relative Langlands duality for some strongly tempered spherical varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-3): as Minuscule representation (56-dimensional symplectic representation of split E_7, highest weight omega_7)
+- [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Hodge–Tate stack (relative Hodge–Tate stack of Spf R with its twist line bundles)
 
-### Mixed adic sheaf
+### Holomorphic function with values in a locally convex space
 
-Also: Mixed sheaf.  
-An adic or Weil sheaf is mixed if it admits a finite filtration with pointwise pure successive quotients. In the Weil-weight convention the pure quotients have integer weights defined using all complex conjugates of algebraic eigenvalues, while in the ι-mixed convention they have real weights defined by one fixed embedding; weights ≤w means such a filtration uses only weights ≤w.
+Also: vector-valued holomorphic function; weakly holomorphic vector-valued function; holomorphic family; analytic family.  
+Let M be a complex manifold and E a Hausdorff locally convex complex topological vector space. A map f:M→E is weakly holomorphic if ℓ∘f is holomorphic for every continuous linear functional ℓ on E, and strongly holomorphic if near each point it is given by a convergent E-valued power series (equivalently, complex-differentiable in the topology of E). Strongly holomorphic maps are weakly holomorphic, and the two notions agree when E is quasi-complete (e.g. Fréchet or LF).
 
-Built on: Constructible adic sheaf; Frobenius purity; Iota-weight.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DeligneWeightsAndPurity §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (same).  
 Needed by 1 paper (not checked):
 
-- [Pierre Deligne, *La conjecture de Weil. II*, Publications mathématiques de l'IHÉS 52 (1980), 137–252](https://www.numdam.org/article/PMIHES_1980__52__137_0.pdf): as Mixed sheaf (mixed and ι-mixed constructible sheaves, including Weil descent)
+- [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Holomorphic vector-valued function (weak definition, E Hausdorff locally convex (the growth spaces and their stages))
 
-### Mixed extension
+### Holomorphic line bundle
 
-Also: Blended extension.  
-In an abelian category, a mixed extension of objects A,B,C is an object M with a filtration M=M₀⊃M₁⊃M₂⊃M₃=0 and fixed identifications gr₀M=A, gr₁M=B and gr₂M=C. Isomorphisms must preserve both the filtration and these identifications; local conditions such as crystallinity are extra restrictions.
+A holomorphic line bundle on a complex analytic space is a locally free rank-one module over its sheaf of holomorphic functions. Equivalently it is given by nowhere-zero holomorphic transition functions satisfying the cocycle rule; algebraicity is an additional condition outside the proper algebraic comparison setting.
 
-Built on: Galois representation.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnabelianGeometryAndNonabelianChabauty §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same); [ComplexManifolds §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Jennifer S. Balakrishnan, Netan Dogra, J. Steffen Müller, Jan Tuitman and Jan Vonk, *Explicit Chabauty–Kim for the split Cartan modular curve of level 13*, Annals of Mathematics 189 (2019)](https://arxiv.org/abs/1711.05846): as Mixed extension (Galois representations with graded pieces Q_p,V,Q_p(1))
+- [François Charles, *Birational boundedness for holomorphic symplectic varieties, Zarhin’s trick for K3 surfaces, and the Tate conjecture*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p04): as Holomorphic line bundle (general)
 
-### Mod-p local Langlands correspondence
+### Holonomic arithmetic D-module
 
-For Q_p, the mod-p local Langlands correspondence assigns to an absolutely irreducible two-dimensional residual Galois representation its supersingular smooth GL₂(Q_p)-representation, with central character det(ρbar)ω^(−1), where ω is the mod-p cyclotomic character. For semisimple reducible Galois representations specify the associated semisimplified smooth representation or block convention; these do not select arbitrary nonsplit extensions.
+In the Frobenius-generated arithmetic coefficient theory, a holonomic arithmetic D-module on X is an object of the holonomic heart of the overholonomic arithmetic D-module category. Locally it is represented on a smooth formal frame by a coherent module over the overconvergent arithmetic differential operators with the prescribed support and boundary localization, in the subcategory generated by objects admitting a power of Frobenius. This uses the arithmetic holonomic convention and is distinct from ordinary algebraic D-module holonomicity.
 
-Built on: Supercuspidal representation; Block of representations; Central character.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicLocalLanglandsForGL2Qp §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (same); [PadicLocalLanglandsForGL2Qp §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (same); [CompletedCohomologyAndLocalGlobalCompatibility §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyAndLocalGlobalCompatibility) (same).  
+Built on: Overholonomic arithmetic D-module; Holonomic t-structure; Arithmetic differential operator; Frame in rigid cohomology.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [KloostermanSheavesAndBesselIsocrystals §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals); [KloostermanSheavesAndBesselIsocrystals §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals); [KloostermanSheavesAndBesselIsocrystals §From TauCetiRoadmap.PadicDifferentialEquationsAndRigidCohomology](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals).  
 Needed by 1 paper (not checked):
 
-- [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Factorisation de la cohomologie étale p-adique de la tour de Drinfeld*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Mod-p local Langlands correspondence (GL₂(Q_p), absolutely irreducible residual Galois representations and semisimple/block extension)
+- [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Holonomic arithmetic D-module (general)
 
-### Modified adelic Chow group
+### Holonomic t-structure
 
-For a proper variety X over a number field K, put CH_0prime(X_(K_v))=CH_0(X_(K_v)) at finite places and the cokernel of the norm from CH_0(X_(Kbar_v)) at archimedean places. The modified adelic Chow group is the product over all v of these groups, so complex factors vanish and real factors are quotients by the complex-to-real norm.
+The holonomic t-structure in arithmetic D-module theory is the t-structure locally induced by ordinary cohomological truncation on coherent arithmetic D-module realizations, with support and overconvergent boundary localization imposed. It descends across frames, and its heart is the holonomic arithmetic coefficient category; extension to ind-schemes uses compatible closed-immersion direct images. Under comparison with sheaf-like realizations, smooth isocrystals require the dimension shift of the chosen convention, so this is not the constructible cohomological t-structure.
 
-Built on: Chow group; Proper pushforward of cycles; Flat pullback of cycles.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Built on: Overholonomic arithmetic D-module; Derived category; Ind-scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [KloostermanSheavesAndBesselIsocrystals §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals); [KloostermanSheavesAndBesselIsocrystals §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals); [KloostermanSheavesAndBesselIsocrystals §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals).  
 Needed by 1 paper (not checked):
 
-- [Yonatan Harpaz and Olivier Wittenberg, *On the fibration method for zero-cycles and rational points*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p05): as Modified adelic Chow group (CH_0 of a proper number-field variety)
+- [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Holonomic t-structure (Abe–Caro holonomic convention on schemes and ind-schemes)
 
-### Modified adelic point
+### Homogeneous escape-rate function
 
-A modified adelic point of a variety over a number field is an adelic point with its archimedean coordinates replaced by connected components of the local analytic point spaces. Thus for a proper variety its set is ∏_{v finite}X(K_v)×∏_{v infinite}π₀(X(K_v)); for a nonproper variety the finite part retains the restricted-product integrality condition.
+Also: Homogeneous Green function.  
+Let F:K^(N+1)→K^(N+1) be a homogeneous lift of degree d>1 of an endomorphism of P^N over a complete valued field, with no common nonzero zero of its coordinates. Its escape-rate function is G_F(z)=lim_(n→infinity) d^(-n) log ||F^n(z)|| for z nonzero, using a fixed norm, and it satisfies G_F(cz)=log|c|+G_F(z). Replacing F by aF adds log|a|/(d-1), so the lift normalization is part of the local datum.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GaloisSectionsPadicPeriodMaps §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisSectionsPadicPeriodMaps) (narrower); [ArithmeticGaloisDuality §Local torus evaluation and modified adelic points](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisDuality) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamics §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
-- [L. Alexander Betts, Jakob Stix, *Galois sections and p-adic period mappings*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.2): as Modified adelic point (proper curves over number fields)
+- [Laura DeMarco, Holly Krieger, Hexi Ye, *Uniform Manin-Mumford for a family of genus 2 curves*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p05): as Homogeneous escape-rate function (max norm, N=1 and the specified degree-four homogeneous Legendre lift)
 
-### Modified Bessel function of the second kind
+### Homotopy category of pro-spaces
 
-Also: Macdonald function; Bessel K-function.  
-For x>0 and complex nu, the modified Bessel function K_nu(x) is the integral from 0 to infinity of exp(-x cosh t) cosh(nu t) dt. It is the solution of x^2 u-double-prime+x u-prime-(x^2+nu^2)u=0 with asymptotic sqrt(pi/(2x)) exp(-x) on the positive real axis, extended in x by the standard principal-branch analytic continuation.
+Fix a category of pro-spaces and a specified class of weak equivalences. Its homotopy category is the localization obtained by formally inverting those weak equivalences; here use pro-simplicial sets and Isaksen homotopy-group weak equivalences. Its slice over a fixed pro-homotopy type is a slice after localization and must not be identified without justification with the homotopy category of the strict slice.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsBessel §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsBessel) (wider); [AnalyticNumberTheoryPartI §2.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (narrower).  
+Built on: Pro-object; Weak equivalence of pro-spaces.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleHomotopyTypes §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same); [EtaleHomotopyTypes §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same).  
 Needed by 1 paper (not checked):
 
-- [W. Duke, Ö. Imamoḡlu, Á. Tóth, *Geometric invariants for real quadratic fields*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p08): as Modified Bessel function of the second kind (nu=ir and x positive)
+- [Alexander Schmidt, Jakob Stix, *Anabelian geometry with étale homotopy types*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p05): as Homotopy category of pro-spaces (slice over the étale homotopy type of the base field)
 
-### Modular abelian variety attached to a newform
+### Homotopy coherent group action
 
-Also: Eichler–Shimura abelian variety; A_f.  
-For a weight-two normalized newform f, its modular abelian variety is the quotient of the appropriate modular Jacobian by the subvariety generated by the kernel of its Hecke eigencharacter. For trivial nebentypus take A_f=J₀(N)/I_fJ₀(N); its Q-isogeny class has L-function ∏_σ L(f^σ,s) and coefficient-field action.
+Also: Coherent group action.  
+An action of a topological group G on an object of an infinity-category C is a functor BG→C, where BG is its classifying infinity-groupoid. The underlying object is its value at the basepoint, and functoriality records the action with all coherence data; restriction along subgroup inclusions gives subgroup actions.
 
-Built on: Galois conjugate modular form; Hasse–Weil L-function of an abelian variety; Isogeny of abelian schemes; Jacobian scheme; Modular curve.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularCurvesPartII §16.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (narrower); [CyclotomicClassGroupsAndStickelberger §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CyclotomicClassGroupsAndStickelberger) (same); [ModularCurvesPartII §16.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (same).  
+Built on: Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [EnhancedDerivedSheaves §E5:presentability.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Christopher Skinner, *A converse to a theorem of Gross, Zagier, and Kolyvagin*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.1): as Modular abelian variety attached to a newform (weight-two Γ₀(N) newforms with trivial character)
+- [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Topological Hochschild homology and integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__129_/): as Circle action on a spectrum (circle action on THH and restriction to finite subgroups)
 
-### Modular elliptic curve
+### Homotopy fixed point
 
-An elliptic curve over a number field is modular, in the GL_2 sense, if its two-dimensional ℓ-adic H^1 representation and local L-factors correspond to a cuspidal automorphic representation of GL_2 over that field, with the cohomological and unitary normalizations matched. Over a totally real field the representation is associated with a Hilbert cuspidal eigenform of parallel weight two.
+Also: Homotopy fixed points; Homotopy orbit.  
+For a homotopy coherent action X:BG→C, its homotopy fixed-point object is lim_BG X and its homotopy-orbit object is colim_BG X, whenever these exist. In spectra they are denoted X^{hG} and X_{hG}; these are derived invariants and coinvariants, not fixed points of an underlying set.
 
-Built on: Cuspidal automorphic representation; Tate-module Galois representation; Automorphic L-function.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EllipticCurveModularityTotallyReal §Modular](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurveModularityTotallyReal) (narrower).  
+Built on: Homotopy coherent group action; Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [AInfCohomology §AI.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [EnhancedDerivedSheaves §E5:presentability.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Daniel Disegni, Yifeng Liu, *A p-adic arithmetic inner product formula*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/236-1): as Modular elliptic curve (modular elliptic curves over a totally real field)
+- [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Topological Hochschild homology and integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__129_/): as Homotopy fixed point (homotopy fixed points and homotopy orbits of a spectrum)
 
-### Modular function
+### Homotopy pro-local system
 
-For an arithmetic Hermitian quotient S=Gamma\D with its algebraic structure, a modular function in the algebraic convention is the pullback of an element of the rational function field of S. It is a Gamma-invariant meromorphic function on D satisfying the algebraic boundary-extension condition; for a classical modular curve this is the usual meromorphic modular function with meromorphic behavior at the cusps.
+For a space or simplicial set X, its nth homotopy local system records pi_n(X,x) at every base point together with transport along paths; for n=1 this is interpreted through the fundamental groupoid and its conjugation action. For a pro-space (X_i), the compatible systems of these groupoids and local systems form its homotopy pro-local systems. Their isomorphisms are understood in the pro-category of local systems over the varying base groupoids, rather than at one selected compatible base point.
 
-Built on: Shimura uniformization; Meromorphic function.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ComplexMultiplicationAndExplicitReciprocity §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexMultiplicationAndExplicitReciprocity) (narrower); [ImaginaryQuadraticClassNumber §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ImaginaryQuadraticClassNumber) (narrower).  
+Built on: Pro-object; Local system.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleHomotopyTypes §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same).  
 Needed by 1 paper (not checked):
 
-- [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Modular function (rational function on a general connected Shimura variety pulled back to its domain)
+- [Alexander Schmidt, Jakob Stix, *Anabelian geometry with étale homotopy types*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p05): as Homotopy pro-local system (Isaksen homotopy local systems of pro-simplicial sets)
 
-### Modular lambda function
+### Homotopy-invariant presheaf
 
-Also: Elliptic modular lambda function.  
-The modular lambda function is the normalized Hauptmodul of Gamma(2) given by lambda(tau)=theta_2(tau)^4/theta_3(tau)^4, equivalently the cross-ratio parameter in the ordered Legendre family y²=x(x−1)(x−lambda). With q=exp(pi i tau), its expansion begins lambda=16q−128q²+704q³+…, so lambda/16=q−8q²+44q³+…. Permuting the ordered two-torsion points gives the six usual fractional-linear transforms of lambda.
+Also: Homotopy invariance.  
+Fix a site with products and an interval object I. A presheaf or hypersheaf F is I-homotopy-invariant if pullback along X×I→X gives an equivalence F(X)→F(X×I) for every object X; the motivic interval is A¹ in algebraic geometry and the closed unit disc B¹ in the rigid convention here.
 
-Built on: Modular curve.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsTheta §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsTheta) (same); [ModularFormsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularFormsPartII) (same).  
+Built on: Hypersheaf.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MotivesAndAlgebraicCycles §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [MotivesAndAlgebraicCyclesPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower); [MotivesAndAlgebraicCyclesPartII §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Frank Calegari, Vesselin Dimitrov, Yunqing Tang, *The unbounded denominators conjecture*, Journal of the American Mathematical Society (2025)](https://math.uchicago.edu/~fcale/research.html): as Modular lambda function (Normalization lambda/16 and q=exp(pi i tau))
+- [Federico Binda, Hiroki Kato, Alberto Vezzani, *On the p-adic weight-monodromy conjecture for complete intersections in toric varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Homotopy invariance (A¹-invariance for schemes/formal schemes and B¹-invariance for rigid spaces)
 
-### Modular polynomial
+### Horizontal morphism
 
-For N>1, the classical modular polynomial Φ_N(X,Y)∈Z[X,Y] is the standard symmetric primitive polynomial, monic in each variable, whose zero locus parametrizes pairs of elliptic j-invariants linked by a cyclic N-isogeny. It is characterized with this normalization by Φ_N(j(τ),j(Nτ))=0; for N=1 set Φ_1(X,Y)=X−Y.
+A morphism f between modules or bundles with connection is horizontal if (f tensor 1) composed with the source connection equals the target connection composed with f. Horizontal morphisms between principal-group connections are the morphisms inducing horizontal maps in every algebraic representation. A horizontal isomorphism to a Frobenius pullback can thus serve as a Frobenius structure.
 
-Built on: Cyclic isogeny.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularCurvesPartII §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (same).  
+Built on: Integrable connection; Algebraic representation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomology §CR.1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Gal Binyamini, *Point counting for foliations over number fields*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Modular polynomial (cyclic-isogeny polynomial Φ_N in characteristic zero)
+- [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Horizontal morphism (general)
 
-### Modular Serre weight
+### Hyperbolic distance
 
-Fix a residual global Galois representation, a reductive automorphic group and a mod-p Hecke eigensystem matching the representation at almost all unramified places. A Serre weight is an irreducible representation over the residual coefficient field of the chosen product of reductive residue groups at p, inflated to their compact subgroups. It is modular for the representation when its Hom space into the corresponding localized space of mod-p automorphic forms is nonzero at some tame level.
+Also: hyperbolic metric distance; d(P_1,P_2).  
+The hyperbolic distance on hyperbolic n-space is the Riemannian distance of its complete simply connected metric of constant curvature −1. In the upper half-space model H^3={z+rj: z∈C, r>0} with metric (|dz|^2+dr^2)/r^2 it satisfies cosh d(P_1,P_2)=(|z_1−z_2|^2+r_1^2+r_2^2)/(2r_1r_2); in the upper half-plane cosh d(z,w)=1+|z−w|^2/(2 Im z Im w).
 
-Built on: Algebraic modular form; Automorphic Galois representation; Spherical Hecke algebra.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CompletedCohomologyAndLocalGlobalCompatibility §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyAndLocalGlobalCompatibility) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Daniel Le, Bao V. Le Hung, Brandon Levin, Stefano Morra, *Local models for Galois deformation rings and applications*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-3): as Modular Serre weight (global tensor product of mod-p GL_n residue-group weights on a definite unitary group)
+- [S. Herrero, Ö. Imamoḡlu, A.-M. von Pippich, M. Schwagenscheidt, *Special values of Green’s functions on hyperbolic 3-space*, Duke Mathematical Journal 174 (2025), no. 15](https://doi.org/10.1215/00127094-2025-0019): as Hyperbolic distance (hyperbolic 3-space, upper half-space model)
 
-### Moduli space of stable sheaves
+### Hyperbolic hermitian lattice
 
-For a projective scheme with polarization and fixed discrete sheaf invariants, the moduli space of stable sheaves is the coarse space of the stack of flat families of geometrically Gieseker-stable coherent sheaves with those invariants. Its geometric points are sheaf isomorphism classes, and tensoring a family by a line bundle from its parameter scheme does not change its coarse moduli map; a universal sheaf on the coarse space is not part of this definition.
+A hyperbolic hermitian plane over a quadratic extension with involution has a basis e,f with h(e,e)=h(f,f)=0 and h(e,f)=a nonzero, h(f,e)=bar(a). The lattice O_E e plus O_E f is specified together with the scale a; orthogonal sums give hyperbolic lattices, and different scales need not be isometric as lattices.
 
-Built on: Gieseker stability; Flat family of coherent sheaves; Coarse moduli space of curves; Mukai vector.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Built on: Hermitian lattice.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HermitianFormsAndLattices §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices); [HermitianFormsAndLattices §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices); [HermitianFormsAndLattices §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices).  
 Needed by 1 paper (not checked):
 
-- [François Charles, *Birational boundedness for holomorphic symplectic varieties, Zarhin’s trick for K3 surfaces, and the Tate conjecture*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p04): as Moduli space of stable sheaves (coarse moduli with fixed Mukai vector on a polarized K3 surface)
+- [Qiao He, Chao Li, Yousheng Shi, Tonghai Yang, *A proof of the Kudla–Rapoport conjecture for Krämer models*, Invent. Math. 234 (2023), no. 2, 721–817](https://doi.org/10.1007/s00222-023-01209-1): as Hyperbolic hermitian lattice (ramified hyperbolic plane scaled by pi^(-1), not integral)
 
-### Moduli stack of elliptic curves
+### Hyperbolic plane
 
-The moduli stack M_{1,1} assigns to a scheme the groupoid of elliptic curves with their identity sections and origin-preserving isomorphisms. Its Deligne–Mumford compactification Mbar_{1,1} classifies stable one-pointed genus-one curves, equivalently generalized elliptic curves with only one-gon singular fibers; their coarse moduli schemes are the j-line and its projective compactification.
+For epsilon-Hermitian forms over a field with involution, a hyperbolic plane is the two-dimensional space with basis e,f satisfying h(e,e)=h(f,f)=0, h(e,f)=1 and h(f,e)=epsilon. This uses semilinearity in the first variable; a hyperbolic space is an orthogonal sum of such planes.
 
-Built on: Deligne–Mumford stack; Generalized elliptic curve; Coarse moduli space of curves.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §4.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider); [ModularCurvesPartII §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (same); [ModularCurvesPartII §3.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (narrower).  
+Built on: Skew-Hermitian form.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HermitianFormsAndLattices §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (narrower); [SiegelWeilAndRallisFormulasOnUnitaryGroups §Spaces and groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/SiegelWeilAndRallisFormulasOnUnitaryGroups) (narrower); [DeterminantsOfThetaLiftChains §Conventions and notation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/DeterminantsOfThetaLiftChains) (narrower).  
 Needed by 1 paper (not checked):
 
-- [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Moduli stack of elliptic curves (M_{1,1} and its stable one-pointed compactification)
+- [Jaime Lust and Shaun Stevens, *On depth zero L-packets for classical groups*, Proceedings of the London Mathematical Society 121 (2020), 1083–1120](https://arxiv.org/abs/1611.08421): as Hyperbolic plane (general)
 
-### Moduli stack of principally polarized abelian varieties
+### Hyperelliptic involution
 
-Also: Siegel moduli stack.  
-The moduli stack A_g over a specified base assigns to S the groupoid of abelian schemes A/S of relative dimension g with a principal polarization, with morphisms the isomorphisms preserving that polarization. Product of abelian schemes with product polarizations gives A_g×A_h→A_(g+h); an added level structure changes the moduli problem and is not implicit.
+For a smooth hyperelliptic curve of genus at least two with separable degree-two map to P^1, the hyperelliptic involution is the nonidentity automorphism over P^1. It is the deck involution of the quadratic function-field extension and is independent of the chosen hyperelliptic map.
 
-Built on: Algebraic stack; Abelian scheme; Principal polarization.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PELModuli §M6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower); [ArithmeticKTheoryPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticKTheoryPartII) (narrower); [PELModuli §M5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower); [PELModuli §M3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower).  
+Built on: Hyperelliptic curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HyperellipticCurves §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperellipticCurves) (same); [HyperellipticCurves §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperellipticCurves) (same).  
 Needed by 1 paper (not checked):
 
-- [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Moduli stack of principally polarized abelian varieties (A_g over Q, with product maps and complex realization)
+- [Laura DeMarco, Holly Krieger, Hexi Ye, *Uniform Manin-Mumford for a family of genus 2 curves*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p05): as Hyperelliptic involution (genus-two characteristic-zero curves)
 
-### Monodromy filtration
+### Hyperelliptic linear series
 
-For a nilpotent endomorphism N of a finite-dimensional vector space, the monodromy filtration centered at zero is the increasing finite exhaustive separated filtration M with N(M_j)⊂M_(j−2) and N^r:gr_r^M→gr_(−r)^M an isomorphism for r≥0. Center c shifts the indices so that the isomorphisms are gr_(c+r)^M→gr_(c−r)^M.
+Also: Hyperelliptic class; g¹₂.  
+For a specified degree-two map π:C→P¹, the hyperelliptic linear series is the base-point-free degree-two pencil obtained by pulling back O_(P¹)(1) and its two-dimensional section space. Its underlying Picard class is the hyperelliptic class; the same pullback construction applies to a singular curve equipped with such a map.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticGaloisRepresentations §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same); [LefschetzPencilsAndVanishingCycles §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (wider).  
+Built on: Hyperelliptic curve; Picard scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HyperellipticCurves §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperellipticCurves); [NeronModelsAndSemistableAbelianVarieties §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties); [ArithmeticStatisticsPartVI §Degree one arithmetic comparison](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVI).  
 Needed by 1 paper (not checked):
 
-- [Federico Binda, Hiroki Kato, Alberto Vezzani, *On the p-adic weight-monodromy conjecture for complete intersections in toric varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Monodromy filtration (nilpotent monodromy, centered at zero)
+- [Manjul Bhargava, Benedict H. Gross, Xiaoheng Wang, appendix by Tim Dokchitser and Vladimir Dokchitser, *A positive proportion of locally soluble hyperelliptic curves over Q have no point over any odd degree extension*, Journal of the American Mathematical Society (2017)](https://collaborate.princeton.edu/en/publications/a-positive-proportion-of-locally-soluble-hyperelliptic-curves-ove/): as Hyperelliptic class (degree-two class also pulled back to a nodal model)
 
-### Moore spectrum
+### Ichino–Yamana truncation
 
-Also: Mod-q Moore spectrum.  
-The Moore spectrum S/q is the homotopy cofiber of multiplication by the integer q on the sphere spectrum. For any spectrum E, smashing with S/q gives the finite-coefficient spectrum E/q≃cofib(q:E→E), with its cofiber connecting map and Bockstein sequence.
+For the standard Rankin–Selberg pair G=GL_n×GL_(n+1), H=GL_n, relative truncation restricts an automorphic function to H and subtracts its parabolic constant terms by an alternating sum over compatible standard parabolics and P_H(F)\H(F). The term for P has coefficient (-1)^(dim a_P-dim a_G) and the obtuse-cone indicator evaluated at the second-factor Harish-Chandra map minus the projected truncation parameter, applied to the corresponding second-factor constant term.
 
-Built on: Spectrum; Homotopy cofiber; Derived tensor product.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableHomotopyKTheory §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same); [StableHomotopyKTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same).  
+Built on: Constant term of an automorphic function; Harish-Chandra map; Positive Weyl chamber.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GanGrossPrasadUnitaryGroups §6.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups); [AutomorphicSpectralTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory).  
 Needed by 1 paper (not checked):
 
-- [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Moore spectrum (sphere cofiber S/q for q=p^n)
+- [Raphaël Beuzart-Plessis, Pierre-Henri Chaudouard, Michał Zydor, *The global Gan-Gross-Prasad conjecture for unitary groups: the endoscopic case*, Publications Mathématiques de l'IHÉS (2022)](https://pmihes.centre-mersenne.org/volume/PMIHES_2022__135_/): as Ichino–Yamana truncation (Rankin–Selberg restriction GL_n×GL_(n+1) to diagonal GL_n)
 
-### Motive of a modular eigenform
+### Idele norm
 
-Also: Motivic realization of a newform.  
-For a cuspidal normalized eigenform f of weight k≥2, its modular motive is the rank-two coefficient-field realization cut out by the f-Hecke eigensystem in parabolic cohomology of the modular curve with its weight-(k-2) symmetric-power local system. Its Betti, de Rham, and étale realizations retain their comparison maps, and a chosen quotient rather than subspace convention may replace this realization by its dual or a Tate twist. When a full Chow motive is required it is realized through the corresponding Kuga–Sato projector.
+Also: idelic norm; idelic absolute value; adelic absolute value; content of an idele; |·|_A.  
+For a global field F and an idele a=(a_v)∈A_F^×, its norm is |a|_A=∏_v|a_v|_v over all places, with normalized absolute values (|ϖ_v|_v=q_v^{-1} at finite places, the square of the usual absolute value at complex places). The product is finite since almost all a_v are units; |·|_A is a continuous homomorphism A_F^×→R_{>0} trivial on F^× (product formula), and composing it with rational characters gives the absolute values |χ(m)|_A on adelic points of algebraic groups.
 
-Built on: Modular curve; Automorphic local system; Hecke correspondence action; Parabolic cohomology; Tate twist of a realization.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PeriodsAndSpecialValues §PS.1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodsAndSpecialValues) (same); [AutomorphicGaloisRepresentations §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicGaloisRepresentations) (same); [AutomorphicGaloisRepresentations §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicGaloisRepresentations) (narrower).  
+Built on: Adèle ring.  
 Needed by 1 paper (not checked):
 
-- [Kentaro Nakamura, *Zeta morphisms for rank two universal deformations*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Motivic realization of a newform (specified Betti and étale Hecke quotients V₁(f), with dual realization)
+- [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Idelic norm (general global field, including function fields)
 
-### Motivic weight of an algebraic automorphic representation
+### Identity component of the Lorentz group
 
-For a pure algebraic GL_n automorphic representation in unitary normalization with infinitesimal weights w_i, the motivic weight in the effective normalization is max_i w_i-min_i w_i. For the centered self-dual or pure symmetric weight multiset w_(n+1-i)=-w_i this equals 2 max_i w_i; this integer is defined from the weights without assuming the existence of an attached motive.
+Also: SO₀(n,1); Proper orthochronous Lorentz group.  
+For q(x)=x₁²+⋯+x_n²−x_{n+1}², SO₀(n,1) is the identity component of the real determinant-one linear isometries of q. It preserves a chosen time orientation and acts as the connected orientation-preserving isometry group of real hyperbolic n-space.
 
-Built on: Infinitesimal character.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LevelOneAutomorphicFormsForClassicalGroups §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LevelOneAutomorphicFormsForClassicalGroups) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsRankOneSymmetricSpaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsRankOneSymmetricSpaces) (same); [SpecialFunctionsRankOneSymmetricSpaces §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsRankOneSymmetricSpaces) (same).  
 Needed by 1 paper (not checked):
 
-- [Gaëtan Chenevier, Olivier Taïbi, *Discrete series multiplicities for classical groups over Z and level 1 algebraic cusp forms*, Publications Mathématiques de l'IHÉS (2020)](https://pmihes.centre-mersenne.org/volume/PMIHES_2020__131_/): as Motivic weight (pure unitary level-one PGL representation: 2 max w_i)
+- [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as SO_0(n,1) (SO₀(n,1) acting on real hyperbolic space)
 
-### Mu-ordinary sigma-conjugacy class
+### Igusa curve
 
-Also: μ-ordinary σ-conjugacy class.  
-For a reductive group G over a local field and a geometric cocharacter class {mu}, a class in B(G,{mu}) is mu-ordinary if its dominant Newton point equals the Galois average mu^diamond. The Kottwitz invariant is therefore also required to be mu^natural; when such a class exists it is the distinguished class with these invariants, but existence is not part of the definition.
+An Igusa curve parametrizes ordinary elliptic curves with tame level and a trivialization of the chosen étale or multiplicative p-power part of their p-divisible group. Varying that level forms the Igusa tower over the ordinary locus, with the compatible finite-level automorphism actions.
 
-Built on: Acceptable σ-conjugacy class; Newton point; Kottwitz invariant.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BunGAndNewtonStrata §1.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (same); [ShimuraVarietiesPartII §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower).  
+Built on: Elliptic curve with level structure; Modular curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularCurvesPartII §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (same); [HodgeTateAndCanonicalSubgroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (wider).  
 Needed by 1 paper (not checked):
 
-- [Mark Kisin, Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://annals.math.princeton.edu/2025/202-3/p03): as Mu-ordinary sigma-conjugacy class (distinguished class for the inverse Hodge cocharacter)
+- [Lue Pan, *On locally analytic vectors of the completed cohomology of modular curves II*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.3): as Igusa curve at tame level (ordinary components of integral modular curves at p-power level)
 
-### Mukai vector
+### Imaginary function field
 
-For a coherent sheaf F on a smooth projective variety, the Mukai vector is ch(F) sqrt(td(X)) in rational cohomology or the rational Chow ring, with the characteristic-class realization specified. On a K3 surface it is the integral triple (r,c,s)=(rank F,c1(F),χ(F)−rank F) in Z⊕NS(X)⊕Z, with Mukai pairing (r,c,s)·(r′,c′,s′)=c·c′−rs′−r′s.
+For a global function field F with a specified place infinity, a finite extension K/F is imaginary relative to infinity when exactly one place of K lies above infinity. The condition refers to the number of places, so it allows ramification and does not require the extension at infinity to be unramified or inert.
 
-Built on: Rank of a coherent sheaf; First Chern class; Néron–Severi group; Intersection number of line bundles.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticStatisticsPartI §0.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartI) (narrower).  
 Needed by 1 paper (not checked):
 
-- [François Charles, *Birational boundedness for holomorphic symplectic varieties, Zarhin’s trick for K3 surfaces, and the Tate conjecture*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p04): as Mukai vector (integral triple (r,c,χ−r) on a K3 surface and its Mukai pairing)
+- [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Imaginary function field (separable abelian subextensions of the Carlitz cyclotomic and constant-field compositum)
 
-### Multiaffine polynomial
+### Indecomposable vector bundle
 
-Also: Multi-affine polynomial.  
-A multiaffine polynomial over a commutative coefficient ring is a polynomial of degree at most one separately in each variable. Equivalently every monomial with nonzero coefficient has each exponent zero or one; any smaller total-degree bound is an additional condition.
+Also: Geometrically indecomposable vector bundle.  
+A nonzero vector bundle E is indecomposable if no isomorphism E≅E₁⊕E₂ exists with both summands nonzero. For a bundle on a scheme over a field k, geometric indecomposability means that its pullback to an algebraic closure of k is indecomposable.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticLocallySymmetricSpacesPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpacesPartII) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CountingBundlesAndHallAlgebrasOfCurves §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves) (same).  
 Needed by 1 paper (not checked):
 
-- [Weibo Fu, *Sharp bounds for multiplicities of Bianchi modular forms*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p03): as Multiaffine polynomial (r variables with the extra total-degree bound r−1)
+- [Hongjie Yu, *Comptage des systèmes locaux ℓ-adiques sur une courbe*, Annals of Mathematics 197 (2023), no. 2](https://annals.math.princeton.edu/2023/197-2/p01): as Indecomposable vector bundle (algebraic vector bundles over the stated finite field); Geometrically indecomposable vector bundle (geometrically indecomposable bundles counted by base-field isomorphism classes)
 
-### Multiplicative p-divisible group
+### Index of a permutation
 
-Also: p-divisible group of multiplicative type.  
-A p-divisible group is of multiplicative type if its Cartier dual is an étale p-divisible group, equivalently if every finite level is of multiplicative type. Its geometric fibers are products of μ_{p∞}; over a general base its character Z_p-local system may have monodromy, so a single étale cover need not trivialize the entire infinite system.
+The index of a permutation g of an n-element set is n minus the number of cycles of g, including cycles of length one. Equivalently it is the sum of length−1 over all cycles; the underlying permutation action is part of the data.
 
-Built on: p-divisible group; Étale p-divisible group; Cartier dual.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticStatisticsPartV §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartV) (same).  
 Needed by 1 paper (not checked):
 
-- [Stéphane Bijakowski, Vincent Pilloni, Benoît Stroh, *Classicité de formes modulaires surconvergentes*, Annals of Mathematics 183 (2016), no. 3](https://annals.math.princeton.edu/2016/183-3/p05): as Multiplicative p-divisible group (general)
+- [Manjul Bhargava, *Galois groups of random integer polynomials and van der Waerden's Conjecture*, Annals of Mathematics 201 (2025), no. 2](https://annals.math.princeton.edu/2025/201-2/p01): as Index of a permutation (general)
 
-### Multiplier of a Galois representation
+### Index of a permutation group
 
-Also: Multiplier character.  
-For a representation rho:Gamma→G(A) and a fixed quotient map m:G→D, its multiplier is m composed with rho, and a fixed-multiplier lift prescribes this composite over the lifting coefficient ring. In the reductive deformation convention D=G/(G^0)^der; for GL_n this is the determinant, and for similitude groups one often instead uses the specified similitude character. For disconnected G the quotient D need not be commutative, so the multiplier need not be a scalar-valued character.
+For a nontrivial subgroup G of the symmetric group on an n-element set, its permutation index is min_{g∈G, g≠1} ind(g). It depends on the specified permutation action, and is undefined for the trivial subgroup unless an extra convention is imposed.
 
-Built on: Galois representation; Derived subgroup of an algebraic group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocalGaloisDeformationRings §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalGaloisDeformationRings) (narrower); [GlobalGaloisDeformationsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalGaloisDeformationsPartII) (narrower).  
+Built on: Index of a permutation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticStatisticsPartV §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartV) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Najmuddin Fakhruddin, Chandrashekhar Khare, Stefan Patrikis, *Lifting and automorphy of reducible mod p Galois representations over global fields*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/228-1): as Multiplier character (projection to G/G^der, with G^der=(G^0)^der)
+- [Manjul Bhargava, *Galois groups of random integer polynomials and van der Waerden's Conjecture*, Annals of Mathematics 201 (2025), no. 2](https://annals.math.princeton.edu/2025/201-2/p01): as Index of a permutation group (general)
 
-### Nahm equation
+### Index of a variety
 
-For a matrix A and parameters x_i, the Nahm equations are 1−z_j=x_j product_i z_i^(A_ji), with nonzero z_i and a specified interpretation of any nonintegral powers. For integral A these are algebraic equations on a torus, and the formal branch at x=0 has z_j=1; the standard undeformed system takes x_j=1. For a symmetric integral matrix the signed convention replaces x_j by (−1)^(A_jj)t_j.
+The index of a nonempty finite-type variety over a field is the positive generator of the subgroup of Z generated by the degrees of its closed points. Equivalently it is the gcd of degrees of finite field extensions over which the variety has a point; it is the least positive degree of a zero-cycle with integer coefficients, not necessarily an effective one.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HabiroNahmSeries §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HabiroNahmSeries) (narrower); [HabiroNahmSeries §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HabiroNahmSeries) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CanonicalModelsAndGonality §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower); [KTheoryLowDegrees §12.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryLowDegrees) (narrower); [MotivesAndAlgebraicCycles §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Stavros Garoufalidis, Peter Scholze, Campbell Wheeler and Don Zagier, *The Habiro ring of a number field*, arXiv:2412.04241](https://arxiv.org/abs/2412.04241): as Nahm equation (signed integral matrix and formal deformation from z_i=1)
+- [Manjul Bhargava, Benedict H. Gross, Xiaoheng Wang, appendix by Tim Dokchitser and Vladimir Dokchitser, *A positive proportion of locally soluble hyperelliptic curves over Q have no point over any odd degree extension*, Journal of the American Mathematical Society (2017)](https://collaborate.princeton.edu/en/publications/a-positive-proportion-of-locally-soluble-hyperelliptic-curves-ove/): as Index (gcd of closed-point degrees for curves over Q)
 
-### Nahm sum
+### Induced representation
 
-A Nahm sum is a q-hypergeometric series sum_(n∈N^r) q^(n^t A n/2+B^t n+C) x^n / product_i(q;q)_(n_i), with symmetric rational A and specified B,C, interpreted analytically under convergence hypotheses or formally in the variables x. The usual one-variable analytic version takes x_i=1 and A positive definite, whereas the multivariate formal version permits arbitrary symmetric integral A when the displayed exponents are meaningful. The signed integral convention is obtained by B=diag(A)/2, C=0 and x_i=(−1)^(A_ii)t_i.
+For a subgroup H of G and an H-module V, algebraic induction is the G-module k[G] tensor_(k[H]) V. Equivalently it is realized by functions f:G→V with f(hg)=h f(g), supported on finitely many left H-cosets, with G acting by right translation; for topological groups impose the specified continuity or smoothness and use compact induction when support modulo H is compact. When H has finite index, the usual induction and coinduction function models coincide.
 
-Built on: q-Pochhammer symbol.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HabiroNahmSeries §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HabiroNahmSeries) (narrower); [HabiroNahmSeries §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HabiroNahmSeries) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [ArithmeticGaloisRepresentations §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Stavros Garoufalidis, Peter Scholze, Campbell Wheeler and Don Zagier, *The Habiro ring of a number field*, arXiv:2412.04241](https://arxiv.org/abs/2412.04241): as Nahm sum (multivariate t-adic signed sum with integral symmetric A and no positivity condition)
+- [Laurent Clozel and Jack A. Thorne, *Level-raising and symmetric power functoriality, III*, Duke Mathematical Journal (2017)](https://www.maths.cam.ac.uk/person/jat58?page=3): as Induced representation (finite-index local Weil subgroup, hence no support ambiguity)
 
-### Naive local model
+### Infinite-level modular curve
 
-For integral EL or PEL data, the naive local model is the projective functor over the reflex valuation ring of compatible locally free quotients of the fixed lattice chain satisfying its periodicities and the characteristic-polynomial rule of the chosen Hodge subspace. In the PEL case it also imposes duality/isotropy, namely that the dual of the quotient at Λ maps to zero in the quotient at Λ* through the lattice pairing; the flat closure of the generic fiber may be smaller and is not included in the word naive.
+Also: Perfectoid modular curve.  
+The infinite-level modular curve at tame level K^p is the perfectoid tilde-limit of modular curves X_{K^pK_p} as the p-level shrinks. Its underlying topological space is the inverse limit of the finite-level spaces, and on compatible affinoids the finite-level coordinate rings have dense image in the limiting ring, with compatible projections and p-adic group action.
 
-Built on: Local EL datum; PEL datum; Periodic lattice chain; Kottwitz determinant condition; Projective morphism.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricSatakeAndFusionPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusionPartII) (same); [HilbertModularVarietiesAndShimuraCurves §H2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower).  
+Built on: Modular curve; Perfectoid space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PerfectoidShimuraVarieties §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidShimuraVarieties) (narrower); [PerfectoidShimuraVarieties §1.28](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidShimuraVarieties) (narrower); [PerfectoidShimuraVarieties §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidShimuraVarieties) (wider); [HodgeTateAndCanonicalSubgroups §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Peter Scholze and Jared Weinstein, *Berkeley lectures on p-adic geometry*, Annals of Mathematics Studies 207, Princeton University Press (2020)](https://people.mpim-bonn.mpg.de/scholze/Berkeley.pdf): as Naive local model (EL/PEL quotient diagrams with determinant and isotropy conditions)
+- [Lue Pan, *On locally analytic vectors of the completed cohomology of modular curves II*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.3): as Perfectoid space and infinite-level modular curve (fixed tame level K^p, compactified p-level tower)
 
-### Nash Schwartz function
+### Infinite-level Shimura variety
 
-Also: Schwartz function on a real algebraic group.  
-On a smooth affine real algebraic manifold, a Nash Schwartz function is a smooth function f such that Df is bounded for every algebraic differential operator D. The seminorms sup|Df| define the Schwartz Fréchet topology; the general Nash-manifold version is defined compatibly by charts and extension.
+Also: Shimura variety of infinite level at p; Sh_{K^p}.  
+For a Shimura datum (G,X) with reflex field E and fixed tame level K^p⊂G(A_f^p), the infinite-level Shimura variety is Sh_{K^p}=lim_{K_p}Sh_{K^pK_p}, the inverse limit over compact open (neat) K_p⊂G(Q_p) along the finite étale affine transition maps, an E-scheme with G(Q_p)-action. Over a complete algebraically closed extension of Q_p one also uses the tilde-limit of the adic analytifications, which for Hodge- and abelian-type data is perfectoid; compactified variants fix a smooth toroidal (or minimal) compactification at one level and take normalizations in the deeper-level covers before passing to the limit.
 
-Built on: Algebraic differential operator.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicSpectralTheoryPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheoryPartII) (narrower); [AutomorphicFormsOnReductiveGroups §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower).  
+Built on: Shimura variety; Toroidal compactification; Tilde-limit of adic spaces; Adic analytification; Infinite-level modular curve.  
 Needed by 1 paper (not checked):
 
-- [Raphaël Beuzart-Plessis, Yifeng Liu, Wei Zhang, Xinwen Zhu, *Isolation of cuspidal spectrum, with application to the Gan–Gross–Prasad conjecture*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.5): as Schwartz function on a real algebraic group (real points of a reductive algebraic group)
+- [Tongmu He, *Perfectoidness via Sen theory and applications to Shimura varieties*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1060): as Infinite-level Shimura variety (scheme-theoretic limit over E, base changed to C or Q̄_p; normalized toroidal compactifications)
 
-### Nearby cycle complex
+### Infinitesimal disk
 
-Also: p-adic nearby cycles.  
-For a family over a trait or a formal scheme with generic-fiber morphism of sites, the nearby-cycle complex is the derived direct image of a generic-fiber sheaf on the special or formal site, with geometric base change and inertia action specified when used. In the classical trait convention it is i^*Rj_* from the geometric generic fiber, while for a formal generic-fiber site map nu the corresponding formal nearby-cycle object is Rnu_*.
+Also: Truncated formal disk.  
+The order-m infinitesimal disk of dimension r over a base ring A is Spec(A[t_1,...,t_r]/(t_1,...,t_r)^(m+1)), with its distinguished zero section. It is the mth infinitesimal neighborhood of the origin in affine r-space; all monomials of total degree above m vanish, and the quotient is not obtained by killing only the separate powers t_i^(m+1).
 
-Built on: Pro-étale site; Adic generic fiber; Sheaf hypercohomology.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AInfCohomology §AI.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [ClassicalAdicEtaleCohomologyPartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomologyPartII) (narrower); [LefschetzPencilsAndVanishingCycles §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (narrower); [PrismaticCohomologyPartIII §6.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StackPointsAndResidualGerbes §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StackPointsAndResidualGerbes) (wider); [StackPointsAndResidualGerbes §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StackPointsAndResidualGerbes) (wider); [SchemeAndStackFoundations §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
 Needed by 1 paper (not checked):
 
-- [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Topological Hochschild homology and integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__129_/): as p-adic nearby cycles (p-adic generic-to-formal pro-étale nearby cycles)
+- [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Infinitesimal disk (order-k, g-variable complex disk with total-degree truncation)
 
-### Nearly faithful module
+### Infinitesimal symmetric space
 
-An R-module M is nearly faithful if its annihilator ideal Ann_R(M) is nilpotent. For Noetherian R this is equivalent to Ann_R(M) being contained in the nilradical; for finite M it is also equivalent to Supp(M)=Spec R.
+Also: Isotropy representation of a symmetric pair.  
+For an algebraic group G with involution theta over a field of characteristic different from two, its infinitesimal symmetric space is the (-1)-eigenspace of d(theta) on Lie(G). The fixed group, or its specified identity component, acts on this space by the adjoint action. For an orthogonal decomposition of a Hermitian space it is the off-diagonal block space, identified with Hom between the two summands.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DeformationAndDerivedPatchingAlgebra §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (wider).  
+Built on: Lie algebra of a group scheme; Unitary group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparisonPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparisonPartII) (narrower); [RealSemisimpleLieGroups §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Frank Calegari, David Geraghty, *Modularity lifting beyond the Taylor–Wiles method*, Inventiones Mathematicae (2018)](https://math.uchicago.edu/~fcale/research.html): as Nearly faithful module (Modules over patched or deformation rings)
+- [Spencer Leslie, *The endoscopic fundamental lemma for unitary Friedberg–Jacquet periods*, Annals of Mathematics 201 (2025), no. 3](https://annals.math.princeton.edu/2025/201-3/p01): as Infinitesimal symmetric space (unitary off-diagonal blocks [[0,X],[-X^tau,0]])
 
-### Nebentypus
+### Infinitesimal weight of a character
 
-Also: Diamond character.  
-A nebentypus is a finite-order character of the relevant level or diamond-operator quotient specifying the transformation law of a modular or automorphic form. With right diamond action the χ-subspace consists of vectors satisfying ⟨t⟩f=χ(t)f, and coefficients are extended to contain the character values; a sheaf twist is obtained by descent with this character.
+Also: Weight of a character.  
+For a locally analytic character δ of a p-adic Lie group with values in a coefficient algebra, its infinitesimal weight is its differential at the identity, a linear functional on the Lie algebra. For K× and a splitting coefficient field it is written dδ(x)=sum_tau wt_tau(δ) tau(x), with dδ(x)=d/dt δ(exp(tx)) at t=0 and no extra minus sign.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HalfIntegralWeightModularForms §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HalfIntegralWeightModularForms) (narrower); [HilbertModularForms §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower).  
+Built on: Locally analytic function.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PhiGammaModulesAndIwasawaCohomology §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PhiGammaModulesAndIwasawaCohomology) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
-- [George Boxer, Vincent Pilloni, *Higher Hida theory for Siegel modular forms*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-1): as Nebentypus (finite-order character of T(Z_p)/T_K and coefficient extension)
+- [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Weight of a character (embedding-indexed weights of characters K×→L×)
 
-### Nef adelic line bundle
+### Integral Apollonian circle packing
 
-A strongly nef adelic line bundle is a boundary-topology limit of nef model line bundles with their metrics. In the extended convention an adelic L is nef if some strongly nef M makes aL+M strongly nef for every positive integer a, and an integrable bundle is a difference of two strongly nef bundles.
+Also: Primitive integral Apollonian circle packing; Primitive packing; Root quadruple.  
+An Apollonian circle packing is integral if one (equivalently every) of its Descartes quadruples is integral, in which case all its curvatures are integers; it is primitive if moreover the gcd of the entries of a quadruple, which does not depend on the quadruple, is 1. The root quadruple of an integral packing is its Descartes quadruple consisting of the four smallest curvatures.
 
-Built on: Adelic line bundle; Boundary topology; Nef hermitian line bundle.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (same).  
+Built on: Apollonian circle packing; Descartes quadruple; Apollonian group.  
 Needed by 1 paper (not checked):
 
-- [Xinyi Yuan, *Arithmetic bigness and a uniform Bogomolov-type result*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.2): as Nef adelic line bundle (boundary-completed adelic bundles and integrable differences)
+- [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Primitive integral Apollonian circle packing (primitive packings and their root quadruples)
 
-### Negligible cohomology class
+### Integral Hasse principle
 
-Let H be a finite group and A an H-module. A class alpha in H^n(H,A) is negligible over a field F if for every extension K/F and every continuous homomorphism rho:G_K→H, its pullback in continuous H^n(G_K,A_rho) is zero. Such classes form a subgroup, with the quantifier over all extensions essential.
+An integral model X over the ring of integers O_K satisfies the integral Hasse principle if the existence of points in X(O_(K_v)) at every finite place and in X(K_v) at every archimedean place implies X(O_K) is nonempty. An integral Hasse failure is a model with all those local points but no global integral point; this property depends on the chosen integral model.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Built on: Local solubility.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalArithmeticCompletion §4.73](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Alexander Merkurjev, Federico Scavia, *Galois representations modulo p that do not lift modulo p^2*, Journal of the American Mathematical Society (2026)](https://www.math.univ-paris13.fr/~scavia/): as Negligible cohomology class (degree two and lifting-obstruction coefficient modules)
+- [Amit Ghosh, Peter Sarnak, *Integral points on Markoff type cubic surfaces*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/229-2): as Integral Hasse principle (Markoff surfaces over Z; admissible parameters with empty integral locus are failures)
 
-### Nekovář local height
+### Integral point group
 
-For an admissible mixed extension with graded pieces E,V,E(1), the local p-adic height is the scalar obtained from a chosen local character χ_v and the comparison of the canonical local splitting with the chosen Hodge-filtration splitting. Away from p this applies χ_v to the residual E(1)-extension via Kummer theory after splitting off V; at p it compares the Frobenius and Hodge splittings of the filtered period module under the hypotheses ensuring the canonical splittings exist.
+Also: Integral points of an algebraic group.  
+Given an affine group model H over a ring R, its integral point group is H(R). For an algebraic group over a number field with a chosen faithful matrix realization this is H(K)∩GL_N(O_K); its commensurability class is independent of the realization.
 
-Built on: Mixed extension; Kummer map; Filtered Frobenius module; Hodge filtration splitting.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AnabelianGeometryAndNonabelianChabauty §Nekovář's local heights](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower); [AnabelianGeometryAndNonabelianChabauty §The local height on semistable mixed extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdelicAlgebraicGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [AdelicAlgebraicGroups §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Jennifer S. Balakrishnan, Netan Dogra, J. Steffen Müller, Jan Tuitman and Jan Vonk, *Explicit Chabauty–Kim for the split Cartan modular curve of level 13*, Annals of Mathematics 189 (2019)](https://arxiv.org/abs/1711.05846): as Nekovář local height (general)
+- [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Integral points of an algebraic group (faithful matrix models over number fields)
 
-### Newvector
+### Intermediate extension
 
-Also: Essential vector; Local newform.  
-For an irreducible generic smooth representation pi of GL_n(F), where F is nonarchimedean, put K_1(p^c)={g in GL_n(O_F): the last row is congruent to (0,...,0,1) modulo p^c}. The conductor exponent is the least c with pi^(K_1(p^c)) nonzero, and a newvector is a nonzero vector in that minimal-level fixed space; when the newform theorem makes this space a line, normalize its Whittaker function by W(1)=1.
+Also: Goresky–MacPherson extension; middle extension; j_!*.  
+For an open immersion j:U→X, in a setting with a perverse t-structure, and a perverse sheaf A on U, j_!*A is the image of the natural map ᵖH⁰(j_!A)→ᵖH⁰(j_*A) in the abelian category of perverse sheaves on X. It is the unique perverse extension of A with no nonzero subobject or quotient supported on X∖U.
 
-Built on: Smooth representation; Generic representation.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicLFunctionsAndLocalFactors §AL.3.3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (same); [AutomorphicLFunctionsAndLocalFactors §AL.2.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.2.2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower).  
+Built on: Perverse sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleDualityAndPerverseSheaves §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (wider); [EtaleDualityAndPerverseSheaves §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (same); [MixedHodgeModulesAndIrregularHodgeTheory §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (same); [SpringerResolutionAndCharacteristicCycles §9.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (same); [MixedHodgeModulesAndIrregularHodgeTheory §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
-- [Atsushi Ichino, Kartik Prasanna, *Hodge classes and the Jacquet–Langlands correspondence*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as Newvector (GL_2 local newvector and normalized global tensor)
+- [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Intermediate extension (open Schubert strata in v-sheaf Schubert varieties)
 
-### Nielsen equivalence
+### Intertwining of representations
 
-Two ordered generating n-tuples of a group G are Nielsen equivalent if the corresponding epimorphisms F_n→G differ by precomposition with an automorphism of F_n. Equivalently they are related by elementary Nielsen moves; after passing to exterior epimorphisms this is the Out(F_n)-orbit relation, and the oriented variant restricts to Out^+(F_n).
+Also: Intertwining of characters.  
+For representations rho_i of subgroups H_i⊂G, an element g intertwines them if Hom_(H_1∩gH_2g^(-1))(rho_1,rho_2 composed with Ad(g^(-1))) is nonzero. The representations intertwine if such a g exists; for one-dimensional characters this says their restrictions agree on the intersection.
 
-Built on: Exterior epimorphism; Outer automorphism group; Orientation-preserving outer automorphism.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (same); [NonabelianLevelStructures §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.3a.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
-- [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Nielsen equivalence (generating pairs, with the Out^+ oriented refinement)
+- [Colin J. Bushnell and Guy Henniart, *Higher ramification and the local Langlands correspondence*, Annals of Mathematics 185 (2017), no. 3](https://annals.math.princeton.edu/2017/185-3/p05): as Intertwining of characters (characters of compact open subgroups of GL(V))
+
+### Intertwining period
+
+For a distinguished pair (G,H) and a normalized representation induced from P=MN, an intertwining period integrates an inducing section, with the chosen character, over (H∩M)(F)(H∩N)(A)\H(A), removing split central directions as required. Weyl-translated versions compose this integral with a standard intertwining operator, and use meromorphic continuation when the defining integral does not converge.
+
+Built on: Normalized parabolic induction; Normalized intertwining operator; Flicker–Rallis period.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GanGrossPrasadUnitaryGroups §6.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Raphaël Beuzart-Plessis, Pierre-Henri Chaudouard, Michał Zydor, *The global Gan-Gross-Prasad conjecture for unitary groups: the endoscopic case*, Publications Mathématiques de l'IHÉS (2022)](https://pmihes.centre-mersenne.org/volume/PMIHES_2022__135_/): as Flicker–Rallis intertwining period (Flicker–Rallis induced-model period and Weyl translates)
+
+### Intrinsic normal cone
+
+For a Deligne–Mumford stack X locally of finite type over a field, the intrinsic normal cone C_X is the cone stack over X given étale-locally, for an étale U→X and a closed embedding U→M into a smooth scheme, by the quotient [C_{U/M}/T_M|_U] of the normal cone by the tangent bundle; these local quotients glue canonically. It is pure of dimension 0, and a perfect obstruction theory E induces a closed embedding of C_X into the vector bundle stack h^1/h^0(E^∨).
+
+Built on: Normal cone; Deligne–Mumford stack; Quotient stack; Tangent bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VirtualFundamentalClass §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass) (same); [VirtualFundamentalClass §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass) (same).  
+Needed by 1 paper (not checked):
+
+- [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Intrinsic normal cone (Deligne–Mumford special-cycle stacks of Hermitian shtukas)
+
+### Invariant distribution
+
+Also: Conjugation-invariant distribution.  
+A distribution on a locally compact group is a continuous linear functional on its chosen test-function space. It is conjugation invariant if D(f∘Ad(g))=D(f) for every group element g, equivalently if it factors through test functions modulo the span of conjugation differences; over a p-adic field the test functions are locally constant with compact support.
+
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GanGrossPrasadUnitaryGroups §2.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower); [GanGrossPrasadUnitaryGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower); [AdelicUnitaryGroupsAndAlgebraicModularForms §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/AdelicUnitaryGroupsAndAlgebraicModularForms) (narrower).  
+Needed by 1 paper (not checked):
+
+- [David Hansen, *Excursion operators and the stable Bernstein center*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Invariant distribution (general)
+
+### Invariant regular function
+
+For an affine group scheme G acting on an affine scheme X over R with coaction δ:R[X]→R[X]⊗R R[G], an invariant regular function is an f with δ(f)=f⊗1. The invariant ring R[X]^G is thus defined scheme-theoretically; for simultaneous conjugation on G^n it consists of regular functions unchanged under that action on every test algebra.
+
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegralHeckeAndGaloisDeterminants §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralHeckeAndGaloisDeterminants) (narrower); [ReductiveGroups §10D](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Gebhard Böckle, Michael Harris, Chandrashekhar Khare, Jack A. Thorne, *Ĝ-local systems on smooth projective curves are potentially automorphic*, Acta Mathematica (2019)](https://www.maths.cam.ac.uk/person/jat58?page=2): as Invariant regular function (simultaneous-conjugation invariants on G^n over integral coefficients)
+
+### Invariant Riemannian metric on a Lie group
+
+Also: right-invariant Riemannian metric; left-invariant Riemannian metric; invariant distance on a Lie group; quotient metric on G/Λ.  
+Given an inner product on the Lie algebra g=T_eG of a real Lie group G, transporting it by right (resp. left) translations gives a right- (resp. left-) invariant Riemannian metric, whose distance satisfies d(gh,g'h)=d(g,g') (resp. d(hg,hg')=d(g,g')). For a discrete subgroup Λ, a right-invariant distance induces on G/Λ the distance d(gΛ,hΛ)=inf_{λ∈Λ}d(g,hλ), the Riemannian distance of the induced metric (with left-invariant metrics one uses Λ\G instead).
+
+Built on: Arithmetic homogeneous space.  
+Needed by 1 paper (not checked):
+
+- [Timothée Bénard, Weikun He, Han Zhang, *Khintchine dichotomy for self-similar measures*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1070): as Right-invariant Riemannian metric on a Lie group (SL_2(R), inner product making (e_-,e_0,e_+) orthonormal; balls B_ρ about the identity); Quotient metric on a homogeneous space (induced distance on X=G/Λ for a lattice Λ⊂SL_2(R))
+
+### Invariant ring
+
+Also: Invariant coordinate ring; Ring of invariants.  
+For an affine group scheme H acting on an affine scheme Spec A over R, the invariant ring A^H is the subalgebra of elements whose coaction is a↦a tensor 1. If R is a domain, A embeds in A_K and only a generic-fiber action is specified, the integral invariant algebra is A intersect (A_K)^(H_K) inside A_K. This integral-intersection construction does not assert that taking invariants commutes with reduction modulo a prime.
+
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroups §10D](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [IntegralHeckeAndGaloisDeterminants §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralHeckeAndGaloisDeterminants) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Rodolphe Richard, Andrei Yafaev, *Generalised André-Pink-Zannier conjecture for Shimura varieties of Abelian type*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__141_/): as Invariant coordinate ring (right-translation invariants on G and their saturated integral subring)
+
+### Inverse Tate twist of a set
+
+Also: Tate twist of a set.  
+Let T=Zhat^(p-prime)(1) be the prime-to-p Tate module of roots of unity, U=(Zhat^(p-prime))^times, and P its U-torsor of topological generators under exponentiation. For a set X with a U-action, its inverse Tate twist is X<-1>=Hom_U(P,X), consisting of maps satisfying f(u.p)=u.f(p); no additive or group structure on X is required. If a Galois group acts on T and on X compatibly with U, the induced action is (g.f)(p)=g(f(g^(-1).p)).
+
+Built on: Cyclotomic character.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AnticyclotomicLocalUnits §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnticyclotomicLocalUnits) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Melanie Matchett Wood (appendix with Philip Matchett Wood), *Nonabelian Cohen–Lenstra moments*, Duke Mathematical Journal (2019)](https://people.math.harvard.edu/~mmwood/Publications/): as Inverse Tate twist of a set (prime-to-p power actions on sets, possibly underlying nonabelian groups)
+
+### Inversion of an invertible ideal
+
+For an invertible ideal I⊂A, localization away from I is M[1/I]=colim_n(M⊗_A I^{−n}), with transition maps induced by I⊂A. Locally where I=(d), this is M[1/d], and these localizations glue independently of the generator.
+
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PrismaticCohomologyPartIII §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Inversion of an invertible ideal (localization of modules and complexes)
+
+### Invertible sheaf on an algebraic stack
+
+Also: Line bundle on an algebraic stack.  
+An invertible sheaf on an algebraic stack is an O-module on its smooth-étale site which pulls back to a locally free rank-one sheaf on every smooth scheme over the stack. Equivalently it is a line bundle on a smooth atlas with descent isomorphisms satisfying the cocycle condition.
+
+Built on: Algebraic stack.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EquivariantIntersectionTheory §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower); [EquivariantIntersectionTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower).  
+Needed by 1 paper (not checked):
+
+- [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Invertible sheaf on an algebraic stack (general)
+
+### Irreducible compatible system
+
+A compatible system is irreducible in the density-one convention if there is a Dirichlet-density-one set of rational primes ℓ such that every member r_λ above each such ℓ is irreducible. This quantifier is part of the convention; other literature may impose irreducibility at every λ.
+
+Built on: Compatible system of Galois representations.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PotentialModularityAndCompatibleSystems §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialModularityAndCompatibleSystems) (same).  
+Needed by 1 paper (not checked):
+
+- [George Boxer, Frank Calegari, Toby Gee, James Newton and Jack A. Thorne, *The Ramanujan and Sato–Tate Conjectures for Bianchi modular forms*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as Irreducible compatible system (general)
+
+### Irreducible component
+
+An irreducible component of a topological space is a maximal irreducible subset, necessarily closed. For a scheme or algebraic stack, use its underlying topological space and equip a component with its reduced induced closed structure when this exists in the chosen category; for locally Noetherian stacks the construction is local on smooth atlases.
+
+Built on: Algebraic stack.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VirtualFundamentalClassPartII §1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Daniel Le, Bao V. Le Hung, Brandon Levin, Stefano Morra, *Local models for Galois deformation rings and applications*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-3): as Irreducible component (scheme and algebraic-stack components with reduced induced structure)
+
+### Irreducible component of a complex analytic space
+
+A nonempty complex analytic space is irreducible if its reduced space cannot be written as the union of two proper closed analytic subspaces. An irreducible component is a maximal irreducible closed analytic subspace, taken with its reduced structure; irreducibility here concerns analytic subsets, not the closed subsets of the ordinary Hausdorff topology.
+
+Built on: Complex analytic space; Complex analytic set.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [ComplexKahlerGeometry §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Irreducible complex-analytic component (maximal irreducible reduced analytic subset)
+
+### Irreducible holomorphic symplectic manifold
+
+Also: Compact irreducible hyperkähler manifold.  
+An irreducible holomorphic symplectic manifold is a compact simply connected Kähler manifold whose space of holomorphic two-forms is one-dimensional and generated by an everywhere nondegenerate form. It has even complex dimension, and projectivity is not required.
+
+Built on: Kähler manifold; Differential form.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [K3Surfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces) (narrower).  
+Needed by 1 paper (not checked):
+
+- [François Charles, *Birational boundedness for holomorphic symplectic varieties, Zarhin’s trick for K3 surfaces, and the Tate conjecture*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p04): as Irreducible holomorphic symplectic manifold (general)
+
+### Irreducible rigid analytic space
+
+Also: Rigid analytic irreducibility.  
+A rigid analytic space is irreducible if it is nonempty and cannot be expressed as the union of two proper closed analytic subsets. It is geometrically irreducible if this remains true after complete scalar extension to an algebraically closed field, with the equivalent all-extension formulation when applicable; these conditions use the analytic Zariski topology.
+
+Built on: Rigid analytic space; Zariski closure.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartV §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartV) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Sean Howe, Christian Klevdal, *Admissible pairs and p-adic Hodge structures II: the bi-analytic Ax-Lindemann theorem*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-2): as Rigid analytic irreducibility (reduced rigid variety and geometric irreducibility)
+
+### Isogeny class with tensors
+
+Also: Isogeny class with G-structure; G-isogeny class.  
+For abelian varieties equipped with specified compatible tensors in their rational realizations, tensor-preserving isogeny equivalence means the existence of a quasi-isogeny carrying every marked tensor to its counterpart. An isogeny class with tensors is an equivalence class for this relation, with realizations, variance and retained level identifications specified as part of the moduli problem.
+
+Built on: Abelian scheme; Quasi-isogeny; Tate module; Rational Dieudonné module.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §8.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Pol van Hoften, appendix by Rong Zhou, *Mod p points on Shimura varieties of parahoric level*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Isogeny class with G-structure (Hodge-type Shimura points with all prime-to-p étale and crystalline G-tensors)
+
+### Isogeny Selmer group
+
+Also: n-Selmer group.  
+For an isogeny φ:A→B of abelian varieties over a global field K, Sel_φ(A/K) is the subgroup of H¹(K,ker φ) whose image in H¹(K_v,A) is zero at every place v. Equivalently its local restrictions lie in the images of B(K_v)/φA(K_v) under the Kummer connecting maps; fppf cohomology is used when the kernel is not étale.
+
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SelmerIwasawaCohomology §2.12a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SelmerIwasawaCohomology) (narrower); [ArithmeticStatisticsPartII §1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartII) (narrower); [EllipticCurves §Layer 7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Manjul Bhargava, Benedict H. Gross, Xiaoheng Wang, appendix by Tim Dokchitser and Vladimir Dokchitser, *A positive proportion of locally soluble hyperelliptic curves over Q have no point over any odd degree extension*, Journal of the American Mathematical Society (2017)](https://collaborate.princeton.edu/en/publications/a-positive-proportion-of-locally-soluble-hyperelliptic-curves-ove/): as 2-Selmer group (multiplication by 2 on a Jacobian over Q)
+
+### Isotopy of an immersion
+
+An isotopy through immersions of a fixed manifold M into N is a smooth family f_t:M→N, t∈[0,1], with each f_t an immersion and with the chosen endpoint maps. Properness may be required throughout; ambient isotopy instead requires a family of diffeomorphisms of N carrying one map to the other.
+
+Built on: Dehn filling; Proper smooth immersion.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds); [RiemannianGeometry §R5a.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry).  
+Needed by 1 paper (not checked):
+
+- [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Isotopy of the immersed surfaces under filling (immersed totally geodesic surfaces compared after filling)
+
+### Isotypic decomposition of an abelian variety
+
+Also: Isotypic decomposition.  
+An isotypic decomposition of an abelian variety A over k is an isogeny A∼∏_i A_i^(n_i), where the A_i are nonzero k-simple abelian varieties, pairwise non-isogenous over k, and n_i are positive integers. The factors A_i^(n_i) are its isotypic factors; the simple isogeny classes and multiplicities are taken up to permutation, without a chosen canonical product isomorphism. Simplicity and isogeny are over k rather than an algebraic closure.
+
+Built on: Isogeny factor of an abelian variety; Geometrically simple abelian variety.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AbelianVarietiesOverFiniteFields §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianVarietiesOverFiniteFields) (narrower); [SatoTateGroups §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatoTateGroups) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Michael Lipnowski and Jacob Tsimerman, *How large is A_g(F_q)?*, Duke Mathematical Journal (2018)](https://www.math.toronto.edu/jacobt/): as Isotypic decomposition (decomposition up to ground-field isogeny, with multiplicities)
+
+### Iwahori decomposition
+
+Also: Iwahori factorization.  
+For a reductive group over a nonarchimedean local field, choose opposite parabolics with common Levi M and unipotent radicals U and U⁻. A compact open subgroup K admits an Iwahori decomposition in the specified order if multiplication (K∩U)×(K∩M)×(K∩U⁻)→K is a homeomorphism; for a Borel, M=T.
+
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (same).  
+Needed by 1 paper (not checked):
+
+- [George Boxer, Vincent Pilloni, *Higher Hida theory for Siegel modular forms*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-1): as Iwahori decomposition (Borel and opposite Borel decomposition, with Levi T)
+
+### Iwahori level structure
+
+For a polarized abelian scheme or p-divisible group with endomorphisms, an Iwahori level structure is a full flag of finite locally free subgroups in its p-torsion of the prescribed module ranks, stable under those endomorphisms and self-dual where a polarization is present. In a symplectic description it is enough to specify the isotropic half flag ending in a maximal isotropic subgroup; the ranks are fixed by the chosen local PEL datum.
+
+Built on: p-divisible group; Weil pairing; PEL datum.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HilbertModularVarietiesAndShimuraCurves §H4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Stéphane Bijakowski, Vincent Pilloni, Benoît Stroh, *Classicité de formes modulaires surconvergentes*, Annals of Mathematics 183 (2016), no. 3](https://annals.math.princeton.edu/2016/183-3/p05): as Iwahori level structure (O_B-stable full flags and isotropic half flags of prescribed ranks)
+
+### Iwasawa algebra
+
+Also: Completed group algebra; Rational Iwasawa algebra.  
+For a profinite group G and a complete discrete valuation ring O, its completed group algebra is O[[G]]=lim_(n,U)(O/ϖ^n)[G/U], over open normal subgroups U and coefficient exponents n. The rational Iwasawa algebra over K=Frac(O) is K⊗_O O[[G]], inverting the coefficient uniformizer after the integral completion.
+
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [NoncommutativeAndEquivariantIwasawa §0.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [NoncommutativeAndEquivariantIwasawa §3.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [KatoEulerSystems §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KatoEulerSystems) (narrower); [PadicHodgeRegulators §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeRegulators) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Weibo Fu, *Sharp bounds for multiplicities of Bianchi modular forms*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p03): as Rational Iwasawa algebra (rational Iwasawa algebra K⊗_O O[[G]], with uniformly bounded denominators)
+
+### Iwasawa Galois module
+
+Let K_infinity/K be a Galois p-adic tower with group Γ, and let M/K_infinity be the maximal abelian pro-p extension satisfying a Γ-stable ramification condition. The Iwasawa Galois module is X=Gal(M/K_infinity), viewed as a compact Z_p[[Γ]]-module using conjugation by lifts of Γ; the action is independent of the lifts because X is abelian. Common variants are everywhere-unramified and unramified-outside-p modules, and they must not be identified.
+
+Built on: Restricted-ramification Galois group; Cyclotomic tower.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegralIwasawaTheory §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (same); [SelmerIwasawaCohomology §4.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SelmerIwasawaCohomology) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Joaquín Rodrigues Jacinto and Chris Williams, *An introduction to p-adic L-functions*, arXiv:2309.15692](https://arxiv.org/abs/2309.15692): as Iwasawa Galois module (abelian pro-p extension unramified outside p over the plus cyclotomic tower)
+
+### Iwasawa module of cyclotomic units
+
+Also: Completed cyclotomic-unit module.  
+In a cyclotomic tower, embed the global cyclotomic-unit groups in the corresponding local or semilocal unit groups and take their p-adic closures C_n. Their inverse limit under norms is the Iwasawa module of completed cyclotomic units, with the inherited continuous Galois action; specified principal-unit and plus-part conditions may be imposed at each level before taking the limit.
+
+Built on: Cyclotomic unit; Cyclotomic tower; Norm-compatible unit.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegralIwasawaTheory §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (narrower); [ColemanPowerSeries §4.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ColemanPowerSeries) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Joaquín Rodrigues Jacinto and Chris Williams, *An introduction to p-adic L-functions*, arXiv:2309.15692](https://arxiv.org/abs/2309.15692): as Completed cyclotomic-unit module (norm limit of local closures of plus principal cyclotomic units)
+
+### Iwasawa μ-invariant
+
+Also: Iwasawa mu-invariant.  
+For a finitely generated torsion module M over Λ=O[[T]], where O is a complete discrete valuation ring with uniformizer ϖ, its μ-invariant is the multiplicity of the height-one prime (ϖ) in its characteristic divisor. Equivalently it is the length of M_(ϖ) over Λ_(ϖ), or the exponent of ϖ in a characteristic power series; finite-character components are treated separately.
+
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PadicMeasuresIwasawaAlgebras §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicMeasuresIwasawaAlgebras) (narrower).  
+Needed by 1 paper (not checked):
+
+- [Kentaro Nakamura, *Zeta morphisms for rank two universal deformations*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Iwasawa μ-invariant (torsion O[[T]]-modules, componentwise for finite characters)
+
+### Jacobi cusp form
+
+Also: Siegel–Jacobi cusp form.  
+A Jacobi form is a Jacobi cusp form if at every cusp its Fourier coefficients c(T,R) vanish unless the block matrix ((T/ν,R/2),(R^t/2,m)) is positive definite rather than merely semidefinite; for g=1 and level one this reads c(n,r)=0 unless 4nm−r²>0.
+
+Built on: Jacobi form.  
+Needed by 1 paper (not checked):
+
+- [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Siegel–Jacobi cusp form (degree g, scalar index m)
