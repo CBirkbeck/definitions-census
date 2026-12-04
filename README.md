@@ -20,7 +20,7 @@ In this repository: [`areas/`](areas/README.md) has the list by area, [`papers.m
 
 ## What is in the list
 
-- **The papers.** 872 papers (853 of them from 2016 or later; the oldest is from 1974): Inventiones Mathematicae (257), Duke Mathematical Journal (188), Annals of Mathematics (182), Forum of Mathematics, Pi (95), Journal of the American Mathematical Society (74), Acta Mathematica (25), Publications mathématiques de l'IHÉS (24), Publications Mathématiques de l'IHÉS (15), preprints (arXiv) (7), and 5 from other journals or preprints.
+- **The papers.** 872 papers (853 of them from 2016 or later; the oldest is from 1974): Inventiones mathematicae (257), Duke Mathematical Journal (188), Annals of Mathematics (182), Forum of Mathematics, Pi (95), Journal of the American Mathematical Society (74), Publications mathématiques de l'IHÉS (39), Acta Mathematica (25), preprints (arXiv) (7), and 5 from other journals or preprints.
   582 of them are articles of 2024 to 2026 from seven journals (Acta Mathematica, Annals of Mathematics, Duke Mathematical Journal, Forum of Mathematics Pi, Inventiones Mathematicae, Journal of the American Mathematical Society, Publications mathématiques de l'IHÉS), taken from the journals' tables of contents and read in an open copy, in all areas of mathematics. The others are 70 Annals papers of 2020 to 2026 read earlier and 220 papers chosen for their bearing on number theory and arithmetic geometry. [`papers.md`](papers.md) lists them all with links.
 - **The definitions.** For each paper the main theorems were identified, and every notion needed to state them was
   recorded when the Lean library Mathlib, together with the Tau Ceti library, lacks it or has it only in part, according
