@@ -272,6 +272,7 @@ Needed by 1 paper (not checked):
 Using the noetherian-stack convention, an Artinian algebraic stack is a noetherian algebraic stack whose topological space is discrete. It is local Artinian if this space consists of a single point; more generally the input calls a quasi-compact quasi-separated stack local when it has a unique closed point.
 
 Built on: Noetherian algebraic stack; Point of an algebraic stack; Quasi-compact morphism; Quasi-separated algebraic stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Local artinian stack (one-point Artinian stacks)
@@ -280,6 +281,7 @@ Needed by 1 paper (not checked):
 
 A finite group scheme over a field is local if its finite-dimensional coordinate algebra is a local Artinian ring. Equivalently its underlying finite scheme has one point; for a group scheme its unique residue field is the ground field because of the identity section.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Local finite group scheme (finite local group schemes in characteristic two)
@@ -290,6 +292,7 @@ Also: Picard groupoid with p inverted.
 For a Picard groupoid P and an integer p>0, P[1/p] is the filtered 2-colimit of P under the p-fold tensor-power functor. It has objects (L,n), n≥0, and morphisms colim_{N≥n,m} Isom(L^{⊗p^{N−n}},M^{⊗p^{N−m}}), with transition maps given by p-fold tensor power and the induced composition and monoidal structure.
 
 Built on: Strictly commutative Picard stack; Limit in an infinity category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jakub Witaszek, *Keel's base point free theorem and quotients in mixed characteristic*, Annals of Mathematics 195 (2022), no. 2](https://annals.math.princeton.edu/2022/195-2/p04): as Picard groupoid with p inverted (invert multiplication by p in the Picard groupoid of line bundles)
@@ -298,6 +301,7 @@ Needed by 1 paper (not checked):
 
 A locally noetherian scheme X is locally equidimensional if every local spectrum Spec O_X,x has all its irreducible components of the same dimension. This local condition is not replaced by requiring only equality of dimensions of the global irreducible components.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EtaleDualityAndPerverseSheavesPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheavesPartII); [DeformationAndDerivedPatchingAlgebra §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra); [CrystallineLocalGlobalCompatibilityCM §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineLocalGlobalCompatibilityCM).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, *Macaulayfication of Noetherian schemes*, Duke Mathematical Journal (2021)](https://webusers.imj-prg.fr/~kestutis.cesnavicius/): as Locally equidimensional scheme (equidimensionality of every local spectrum)
@@ -306,6 +310,7 @@ Needed by 1 paper (not checked):
 
 A field is locally finite if every finitely generated subfield is finite. Equivalently it is algebraic over a finite prime field F_p, and hence is isomorphic to a subfield of an algebraic closure of F_p.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII).  
 Needed by 1 paper (not checked):
 
 - [Jakub Witaszek, *Keel's base point free theorem and quotients in mixed characteristic*, Annals of Mathematics 195 (2022), no. 2](https://annals.math.princeton.edu/2022/195-2/p04): as Locally finite field (general)
@@ -315,6 +320,7 @@ Needed by 1 paper (not checked):
 Let C be a stable category with sequential colimits and an invertible tensor object L. A twisted endomorphism N:M→M⊗L is locally nilpotent in the telescope convention if the colimit of M→M⊗L→M⊗L²→⋯, using the iterates of N, is zero; if N is defined only after rationalization, impose this condition on M_Q.
 
 Built on: Stable infinity-category; Tensor-invertible object; Rationalization; Limit in an infinity category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivesAndAlgebraicCyclesPartII §11.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Locally nilpotent monodromy operator (rational Tate-twisted monodromy N:M→M⊗Q(−1))
@@ -325,6 +331,7 @@ Also: Lc pair.
 An effective pair (X,Δ) with K_X+Δ R-Cartier is log canonical if A(E,X,Δ)≥0 for every prime divisor over X. Testing divisors on X already forces every boundary coefficient to be at most one.
 
 Built on: Log pair; Log discrepancy.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MultiplierIdealsOfPairsAndPointSeparation §9.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Log canonical pair (effective R-boundaries with nonnegative log discrepancies)
@@ -334,6 +341,7 @@ Needed by 1 paper (not checked):
 For a smooth variety or DM stack X with a normal-crossing divisor D, Ω¹_X(log D) is locally generated by dz₁/z₁,…,dz_r/z_r,dz_{r+1},…,dz_d where D has equation z₁⋯z_r=0. Its exterior algebra with exterior derivative is Ω•_X(log D), with decreasing filtration F by form degree and increasing filtration W_r by at most r logarithmic factors; for D=0 it is the ordinary de Rham complex.
 
 Built on: Normal-crossing divisor.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometry §9.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower); [CrystallineCohomology §CR.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (wider); [AdicSpacesPartIV §F1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [ComplexComparisonPartII §C5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider); [MotivicEtaleKTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicEtaleKTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Samir Canning, Hannah Larson, Sam Payne, *Extensions of tautological rings and motivic structures in the cohomology of the moduli spaces of stable curves*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Logarithmic de Rham complex (smooth complex varieties and DM stacks, normal-crossing boundary)
@@ -342,6 +350,7 @@ Needed by 1 paper (not checked):
 
 For a local ring (R,m) with injective hull E of its residue field, the Matlis dual of an R-module M is Hom_R(M,E). A graded version uses the graded injective hull and graded Hom, retaining the chosen grading and degree convention.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DerivedModuleAlgebra §1.M.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower); [DerivedModuleAlgebra §1.M.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Matlis dual (ordinary and graded local duality)
@@ -351,6 +360,7 @@ Needed by 1 paper (not checked):
 A smooth proper geometrically connected variety has maximal Albanese dimension if the image of its Albanese morphism has dimension equal to that of the variety. Changing the base point translates the image and does not change this condition.
 
 Built on: Albanese morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Benson Farb, Mark Kisin and Jesse Wolfson, *Essential dimension via prismatic cohomology*, Duke Mathematical Journal (2024)](https://people.math.harvard.edu/~kisin/preprints.html): as Maximal Albanese dimension (smooth proper connected varieties)
@@ -360,6 +370,7 @@ Needed by 1 paper (not checked):
 A maximal proper totally geodesic subvariety of a ball quotient S is a positive-dimensional totally geodesic closed irreducible subvariety W≠S not strictly contained in any other proper totally geodesic subvariety. Maximality is under inclusion of closed subvarieties and does not count parametrizations or immersions separately.
 
 Built on: Complex ball quotient; Totally geodesic subvariety.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [BallQuotientsAndComplexHyperbolicLattices §12.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices); [BallQuotientsAndComplexHyperbolicLattices §12.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Maximal proper totally geodesic subvariety (maximal positive-dimensional proper subvarieties)
@@ -369,6 +380,7 @@ Needed by 1 paper (not checked):
 Also: Excision datum; Excision square.  
 A Milnor square is a cartesian square of rings A→A/I, B→B/J with the horizontal arrows surjective and a map A→B identifying I with J as nonunital rings. Equivalently it is the pullback along a surjective ring map B→B/J, with A/I mapping to B/J; the square is also a pushout.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicKTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicKTheory) (wider); [RefinedTraceMethodsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethodsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *The arc-topology*, Duke Mathematical Journal (2021)](https://math.uchicago.edu/~amathew/): as Excision datum (general)
@@ -379,6 +391,7 @@ Also: MMP with scaling.
 Fix a log pair and a divisor A with K_X+Δ+A nef over S. A minimal model program with scaling uses at each step λ=inf{t≥0:K+Δ+tA is nef over S} and a (K+Δ)-negative extremal ray on which K+Δ+λA has degree zero, then transforms A along the contraction or flip.
 
 Built on: Minimal model program; Nef divisor; Cone of curves.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Minimal model program with scaling (scaling by an ample effective R-Cartier divisor)
@@ -388,6 +401,7 @@ Needed by 1 paper (not checked):
 A coweight µ of a reduced root datum is minuscule if ⟨α,µ⟩∈{−1,0,1} for every root α. When a positive system is fixed one normally chooses the dominant representative; the condition is invariant under the Weyl group and allows central coweights with all pairings zero.
 
 Built on: Based root datum; Dominant coweight.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §Minuscule coweights and the dominance order](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Xinwen Zhu, *Affine Grassmannians and the geometric Satake in mixed characteristic*, Annals of Mathematics 185 (2017), no. 2](https://annals.math.princeton.edu/2017/185-2/p02): as Minuscule coweight (general)
@@ -397,6 +411,7 @@ Needed by 1 paper (not checked):
 Near a large-complex-structure point, a mirror map is the formal or analytic change from a parameter q to a flat coordinate Q=exp(Π₁/Π₀), with a normalized holomorphic period Π₀ and logarithmic period Π₁. In one parameter, writing Π₁=Π₀ log q+I₁ and Π₀=I₀ with I₀(0)=1 and I₁(0)=0 gives Q=q exp(I₁/I₀) and an invertible formal coordinate change.
 
 Built on: Quintic I-function.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PeriodsAndSpecialValues §PS.8.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodsAndSpecialValues) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Mirror map (one-parameter quintic mirror map)
@@ -406,6 +421,7 @@ Needed by 1 paper (not checked):
 A graded-polarizable rational mixed Hodge module on a complex algebraic variety consists locally on smooth ambient embeddings of a regular holonomic D-module with good Hodge filtration F, a rational perverse sheaf identified with its de Rham realization, and a finite weight filtration W whose graded objects are polarizable pure Hodge modules. It satisfies Saito’s local admissibility conditions: on a dense smooth locus it is an admissible variation, and along local functions the F,W,V filtrations are compatible, nearby cycles admit the relative monodromy filtration, and nearby and vanishing cycles satisfy the same conditions inductively on support dimension. Pure pieces have strict-support decompositions into intermediate extensions of polarizable pure variations, with a weight-w variation on a smooth d-dimensional support giving Hodge-module weight w+d.
 
 Built on: Regular holonomic D-module; Good filtration; Perverse sheaf; Polarized variation of Hodge structure; Kashiwara–Malgrange filtration; Relative monodromy filtration; Intermediate extension; Nearby cycle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Mixed Hodge module (graded-polarizable rational algebraic mixed Hodge modules)
@@ -416,6 +432,7 @@ Also: Mod p homology cover.
 For a connected locally path-connected semilocally simply connected space X with finite-dimensional H₁(X,F_p), its mod-p homology cover is the connected cover associated to ker(π₁(X)→H₁(X,F_p)). It is a finite Galois cover with deck group H₁(X,F_p), the maximal elementary abelian p-quotient of π₁(X); for smooth proper complex varieties use the corresponding finite étale algebraic cover.
 
 Built on: Galois cover; Complex analytification.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Benson Farb, Mark Kisin and Jesse Wolfson, *Essential dimension via prismatic cohomology*, Duke Mathematical Journal (2024)](https://people.math.harvard.edu/~kisin/preprints.html): as Mod p homology cover (smooth proper complex varieties and their algebraic finite étale covers)
@@ -426,6 +443,7 @@ Also: Local shtuka space; Moduli space of p-adic shtukas.
 For a local shtuka datum (G,b,{μ}), the infinite-level local shtuka v-sheaf over the completed reflex field classifies an untilt divisor and a modification of the b-associated G-bundle on the relative Fargues–Fontaine curve of relative position bounded by μ, together with a trivialization of the resulting fiberwise trivial bundle. Equivalently it is the torsor of trivializations of the universal G(Q_p)-local system on the b-admissible de Rham Grassmannian. For compact open K⊂G(Q_p), level K is the quotient by K; μ need not be minuscule.
 
 Built on: Local shtuka datum; de Rham affine Grassmannian; Fargues–Fontaine curve; Torsor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeckeStacksAndLocalShtukas §HS2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (same); [HeckeStacksAndLocalShtukas §HS2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (wider); [HeckeStacksAndLocalShtukas §HS2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (same); [HeckeStacksAndLocalShtukas §HS2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (wider).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, Dong Gyu Lim, Yujie Xu, *The connected components of affine Deligne–Lusztig varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-2): as Moduli space of p-adic shtukas (one-leg p-adic shtukas of arbitrary cocharacter bound and all compact-open levels)
@@ -435,6 +453,7 @@ Needed by 1 paper (not checked):
 For a projective target X and a fixed curve class β, M̄_{g,n}(X,β) is the stack of families of n-pointed stable maps of genus g and class β, with cartesian isomorphisms of pointed sources commuting with the target map. Fixing only the degree relative to a chosen ample line bundle gives the union over curve classes of that degree.
 
 Built on: Degree of a line bundle; Deligne–Mumford stack; Stable map.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [VirtualFundamentalClassPartII §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII); [StableReduction §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction); [AnalyticStableMaps §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Moduli stack of stable maps (degree-d stable maps to a smooth quintic over C)
@@ -445,6 +464,7 @@ Also: Monodromy operator.
 Let V be a continuous l-adic representation of a local Galois group, l different from the residue characteristic, whose inertia action is quasi-unipotent. Its monodromy operator is the nilpotent map N:V→V(−1) characterized on a sufficiently small open inertia subgroup by ρ(σ)=exp(t_l(σ)N), where t_l:I→Z_l(1) is the tame character defined from compatible l-power roots of a uniformizer. It is independent of the chosen small subgroup; choosing a generator of Z_l(1) turns it into a scalar-normalized nilpotent endomorphism.
 
 Built on: Tate twist.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LefschetzPencilsAndVanishingCycles §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Perfectoid spaces*, Publications mathématiques de l'IHÉS 116 (2012), 245–313](https://arxiv.org/abs/1111.4914): as Monodromy operator (l-adic inertia logarithm N:V→V(−1) for l distinct from residue characteristic)
@@ -454,6 +474,7 @@ Needed by 1 paper (not checked):
 A scheme morphism is locally of finite type if locally on affine source and target its coordinate algebra is finitely generated over the target algebra. For algebraic spaces and stacks the property is tested on smooth presentations, and finite type means locally of finite type and quasi-compact.
 
 Built on: Algebraic stack; Quasi-compact morphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [SchemeAndStackFoundations §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Locally finite type morphism (possibly nonrepresentable morphisms of algebraic stacks)
@@ -462,6 +483,7 @@ Needed by 1 paper (not checked):
 
 A morphism of algebraic spaces is a morphism between their underlying fppf sheaves. Properties such as flatness, smoothness and finite presentation are tested on étale scheme charts, while proper means separated, of finite type and universally closed.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [SchemeAndStackFoundations §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [SchemeAndStackFoundations §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Morphism of algebraic spaces (families whose total space is an algebraic space)
@@ -471,6 +493,7 @@ Needed by 1 paper (not checked):
 In the rational Nori category over a field embedded in C, the motivic weight filtration is the functorial finite increasing filtration W by submotives whose Betti Hodge realizations are Deligne’s weight filtration. Its graded pieces are pure of the indexed weights, and the l-adic realization has the corresponding geometric weight filtration. This is a structure in this specified motivic category, not an asserted filtration in an arbitrary conjectural category of mixed motives.
 
 Built on: Mixed Hodge structure on algebraic cohomology.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [KloostermanMomentsAndPotentialAutomorphy §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy); [KloostermanMomentsAndPotentialAutomorphy §From TauCetiRoadmap.MotivesAndAlgebraicCycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Motivic weight filtration (canonical weights in the rational Nori category, compatible with realizations)
@@ -480,6 +503,7 @@ Needed by 1 paper (not checked):
 For an abelian variety A over a subfield E⊂C, use Betti–étale comparison to identify H¹_et(A_Ē,Q_ℓ) with H¹_B(A(C),Q)⊗Q_ℓ. If the Galois action preserves the Hodge tensors defining G=MT(A), its factorization ρ_ℓ^G:Gal(Ē/E)→G(Q_ℓ) is the Mumford–Tate-valued representation.
 
 Built on: Hodge structure of an abelian variety; Hodge tensor; Mumford–Tate group; ℓ-adic cohomological realization of an abelian variety.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §7.0i.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Betti–etale comparison and Mumford–Tate-valued Galois representation (number-field abelian varieties after fixing absolute Hodge tensors)
@@ -490,6 +514,7 @@ Also: Nash modification; Semple–Nash modification; Nash transformation.
 For a reduced pure d-dimensional variety X with dense smooth locus, its Nash blowup is the reduced closure of the rank-d identity cotangent quotient over X_sm inside Grass_d(Ω¹_X), projected to X. Under an affine embedding it is the closure of the graph of the Gauss map, and this intrinsic construction can be iterated.
 
 Built on: Gauss map.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NashBlowups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups) (wider); [NashBlowups §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups) (wider); [NashBlowups §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups) (same).  
 Needed by 1 paper (not checked):
 
 - [Federico Castillo, Daniel Duarte, Maximiliano Leyton-Álvarez, Alvaro Liendo, *Nash blowup fails to resolve singularities in dimensions four and higher*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.7): as Nash blowup (integral affine varieties and iterated Nash modifications)

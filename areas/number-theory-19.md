@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 For an irreducible subset Y of a pure Shimura variety or of its uniformizing domain, its weakly special closure, when defined, is the smallest weakly special subvariety containing Y. Containment is ordered by inclusion, and upstairs one uses the corresponding irreducible domain lifts; in the usual irreducible analytic setting the minimal closure is uniquely determined.
 
 Built on: Weakly special subvariety of a Shimura variety.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AbelianSchemesAndArithmeticModuliPartII §B3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII); [AbelianSchemesAndArithmeticModuliPartII §B3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII).  
 Needed by 1 paper (not checked):
 
 - [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Weakly special closure (irreducible analytic subset of a Shimura domain)
@@ -16,6 +17,7 @@ Needed by 1 paper (not checked):
 On a smooth projective curve of genus g≥2 over an algebraically closed field of characteristic zero, a point is Weierstrass if its sequence of pole-order gaps differs from 1,2,...,g, equivalently some nonconstant rational function has its only pole there of order at most g. On a hyperelliptic curve these points are exactly the ramification points of the degree-two map to P^1.
 
 Built on: Hyperelliptic curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicCurves §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicCurves) (same); [HyperellipticCurves §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperellipticCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laura DeMarco, Holly Krieger, Hexi Ye, *Uniform Manin-Mumford for a family of genus 2 curves*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p05): as Weierstrass point (the six ramification points of a genus-two hyperelliptic curve)
@@ -25,6 +27,7 @@ Needed by 1 paper (not checked):
 For a pure m-dimensional analytic set X in a neighborhood of a closed polydisc Δ_z×Δ_w with dim z=m, a Weierstrass polydisc is one for which X avoids the vertical boundary closure(Δ_z)×∂Δ_w. The induced projection X∩(Δ_z×Δ_w)→Δ_z is finite proper; its degree counts fibers with analytic multiplicity.
 
 Built on: Complex analytic set; Finite holomorphic map.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ComplexKahlerGeometry §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry).  
 Needed by 1 paper (not checked):
 
 - [Gal Binyamini, *Point counting for foliations over number fields*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Weierstrass polydisc (leaf-ball polydiscs with unitary changes of the chosen coordinates)
@@ -35,6 +38,7 @@ Also: Weight filtration of an ℓ-adic sheaf.
 For a mixed adic sheaf with integral weights, a weight filtration is a finite increasing filtration W by subsheaves such that Gr_i^W is pointwise pure of weight i. In the lisse setting the filtration is required to have lisse terms and graded pieces; a morphism is strict for W if its image of W_i equals its image intersected with W_i of the target.
 
 Built on: Mixed adic sheaf; Lisse ℓ-adic sheaf; Frobenius purity.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DeligneWeightsAndPurity §8.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pierre Deligne, *La conjecture de Weil. II*, Publications mathématiques de l'IHÉS 52 (1980), 137–252](https://www.numdam.org/article/PMIHES_1980__52__137_0.pdf): as Weight filtration (lisse ι-mixed sheaves with integer weights)
@@ -43,6 +47,7 @@ Needed by 1 paper (not checked):
 
 A rational mixed Hodge structure on H consists of an increasing rational filtration W and a decreasing filtration F on H⊗C such that Gr_n^W with its induced F is a pure Hodge structure of weight n. Its weight filtration is W; for an algebraic variety the canonical mixed Hodge structure on singular cohomology supplies this filtration, with purity meaning a decomposition into types (p,q) satisfying p+q=n.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MotivicEtaleKTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicEtaleKTheory) (narrower); [MixedHodgeModulesAndIrregularHodgeTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Pierre Deligne, *La conjecture de Weil. II*, Publications mathématiques de l'IHÉS 52 (1980), 137–252](https://www.numdam.org/article/PMIHES_1980__52__137_0.pdf): as Weight filtration on singular cohomology (canonical rational W on H^i(X(C),Q), characterized through good finite-field specializations)

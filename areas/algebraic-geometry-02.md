@@ -390,6 +390,7 @@ Needed by 2 papers (not checked):
 
 For a domain R with fraction field K and a chosen algebraic closure K̄, its absolute integral closure R⁺ is the integral closure of R in K̄. For an integral scheme use its normalization in K̄, obtained as the inverse limit of finite integral models inside this fixed field; choices of K̄ yield noncanonically isomorphic objects.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §0.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [DirectSummandsAndBigCohenMacaulay §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DirectSummandsAndBigCohenMacaulay) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Absolute integral closure (domains and normalizations of integral schemes in an algebraic closure)
@@ -399,6 +400,7 @@ Needed by 1 paper (not checked):
 For a smooth group scheme G→X, its Lie algebra is the pullback of the relative tangent bundle to the identity, with bracket induced by invariant vector fields and the conjugation action of G. For a G-torsor P, the adjoint Lie algebra bundle is ad(P)=P×^G Lie(G/X). The bracket descends through the contracted product.
 
 Built on: Reductive group scheme; Tangent space; Contracted product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss and Paul Ziegler, *Geometric stabilisation via p-adic integration*, Journal of the American Mathematical Society (2020)](https://www.ams.org/journals/jams/2020-33-03/S0894-0347-2020-00948-1/viewer/): as Adjoint Lie algebra bundle (adjoint bundle of a G-torsor for a reductive curve-group scheme)
@@ -409,6 +411,7 @@ Also: adjoint quotient; variety of semisimple conjugacy classes.
 For a reductive group G over a characteristic-zero field F, its adjoint quotient is Conj(G)=Spec O(G)^G for the conjugation action, with quotient morphism χ_G:G→Conj(G). Over an algebraic closure its points classify semisimple conjugacy classes, and χ_G sends an element to the class of its semisimple part.
 
 Built on: Invariant ring.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartIII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartIII) (wider); [ReductiveGroupsPartIII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartIII) (wider); [ReductiveGroupsPartIII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartIII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Semisimple conjugacy-class quotient (rational and ℓ-adic semisimple Frobenius classes)
@@ -417,6 +420,7 @@ Needed by 1 paper (not checked):
 
 For a subgroup Γ of a linear algebraic group over a characteristic-zero field, its adjoint trace field is Q(tr(Ad γ):γ∈Γ) inside that field. This uses the adjoint representation on the Lie algebra, and does not by itself assert that the field is a number field.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticFuchsianGroups §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticFuchsianGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Adjoint trace field (lattices in PU(1,n))
@@ -426,6 +430,7 @@ Needed by 1 paper (not checked):
 A morphism of algebraic stacks is affine if it is representable by schemes and its base change along every affine scheme mapping to the target is an affine scheme. An affine diagonal means that the diagonal morphism has this property.
 
 Built on: Algebraic stack; Fiber product of stacks; Representable morphism of stacks.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.22a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [SchemeAndStackFoundations §1.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Affine morphism (stack morphisms and affine diagonals)
@@ -435,6 +440,7 @@ Needed by 1 paper (not checked):
 Also: A¹-homotopy invariance.  
 A presheaf F on smooth schemes over S is A¹-invariant if pullback along X×_S A¹_S→X gives an equivalence F(X)→F(X×_S A¹_S) for every X. For ordinary set- or group-valued functors equivalence means isomorphism; for derived or space-valued functors it means equivalence in the target category.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MotivesAndAlgebraicCycles §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Affine-line invariance (general)
@@ -445,6 +451,7 @@ Also: Fermionic shift.
 Let g have finite order r invertible in the ground field and act on a finite-dimensional vector space; after fixing a primitive r-th root ζ write its eigenvalues as ζ^{a_j} with 0≤a_j<r. Its age is Σ_j a_j/r, applied on a smooth stack sector to the stabilizer action on the tangent bundle. It is locally constant on a connected sector; choosing representatives 0<a_j≤r instead adds the dimension of the fixed subspace.
 
 Built on: Tangent space; Inertia stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TopologicalMirrorSymmetryForHitchinSystems §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (same); [TopologicalMirrorSymmetryForHitchinSystems §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Fermionic shift (age using eigenvalue exponents in [0,1); alternate w adds sector dimension)
@@ -455,6 +462,7 @@ Also: Albanese map.
 For a pointed smooth proper geometrically connected variety (X,x₀), the Albanese morphism a:X→Alb(X) sends x₀ to zero and is universal for pointed maps to abelian varieties. Every such map factors uniquely through a homomorphism from Alb(X); without a rational base point one uses the corresponding Albanese torsor.
 
 Built on: Abelian scheme; Torsor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheoryPartII §0.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheoryPartII) (wider); [ColemanIntegrationPartII §4.0b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ColemanIntegrationPartII) (narrower); [JacobianChallenge §F.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benson Farb, Mark Kisin and Jesse Wolfson, *Essential dimension via prismatic cohomology*, Duke Mathematical Journal (2024)](https://people.math.harvard.edu/~kisin/preprints.html): as Albanese morphism (pointed smooth proper complex varieties)
@@ -464,6 +472,7 @@ Needed by 1 paper (not checked):
 Given a specified cycle class map from a Chow group to a cohomology group, the algebraic cohomology subgroup is its image. For a real smooth variety in degree k with F₂ coefficients it means im(CH^k(X)→H^k(X(R),F₂)) for the Borel–Haefliger map, while complex cycle classes have degree 2k.
 
 Built on: Borel–Haefliger cycle class map; Cycle class map.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MotivesAndAlgebraicCycles §7.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [MotivesAndAlgebraicCycles §7.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [RealSurfacePeriodIndex §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, Olivier Wittenberg, *On the integral Hodge conjecture for real varieties, I*, Inventiones Mathematicae (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Algebraic cohomology subgroup (image of the real Borel–Haefliger map with F₂ coefficients)
@@ -473,6 +482,7 @@ Needed by 1 paper (not checked):
 Also: Codimension-one algebraic subvariety.  
 A hypersurface in a variety X is a closed subvariety of pure codimension one. In a smooth ambient variety this has the associated effective Cartier divisor structure locally; in singular ambient spaces pure codimension one alone need not imply local principality.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MotivesAndAlgebraicCycles §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [NashBlowups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups); [KloostermanMomentsAndPotentialAutomorphy §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy).  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Algebraic hypersurface (possibly reducible codimension-one closed subset of A_g)
@@ -482,6 +492,7 @@ Needed by 1 paper (not checked):
 For a unital ring A, connective algebraic K-theory is the spectrum obtained by group completion of the E-infinity space of finite projective A-modules and their isomorphisms under direct sum. Nonconnective K-theory is the standard delooping extension with Bass negative groups, where K_{−r}(A) is the cokernel of K_{1−r}(A[t])⊕K_{1−r}(A[t^{-1}])→K_{1−r}(A[t,t^{-1}]) for r≥1; equivalently use nonconnective K-theory of perfect A-complexes.
 
 Built on: E-infinity monoid; Spectrum; Perfect complex.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralAlgebraicKTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheory) (same); [GeneralAlgebraicKTheory §10.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheory) (same); [GeneralAlgebraicKTheory §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheory) (same); [GeneralAlgebraicKTheory §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheory) (wider); [SchemeKTheoryOperations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (wider); [RefinedTraceMethods §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (wider).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Algebraic K-theory (connective and nonconnective algebraic K-theory of abstract unital rings)
@@ -490,6 +501,7 @@ Needed by 1 paper (not checked):
 
 An algebraic stratification of a variety is a locally finite partition into smooth locally closed algebraic subvarieties satisfying the frontier condition that the closure of each stratum is a union of strata. For finite-type varieties in the present convention the partition is finite; Whitney conditions are additional when required. Constructibility with respect to the stratification means local constancy with finite-type stalks on every stratum.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (same); [MixedHodgeModulesAndIrregularHodgeTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (same); [AlgebraicTopologyPartII §16.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Algebraic stratification (finite algebraic stratifications for rational constructible complexes)
@@ -499,6 +511,7 @@ Needed by 1 paper (not checked):
 Let D be an open complex domain in an algebraic variety V; an irreducible algebraic subset of D means an irreducible analytic component of D∩Z for a closed algebraic subvariety Z⊂V. The ambient algebraic realization is part of the data, and the same definition applies to a product of D with an algebraic variety.
 
 Built on: Complex analytic subset; Complex analytification.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BallQuotientsAndComplexHyperbolicLattices §12.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Algebraic subvariety in the ball realization (ball realization and its product with the ball quotient)
@@ -507,6 +520,7 @@ Needed by 1 paper (not checked):
 
 An algebraic surface over a field k is a finite-type k-scheme of pure dimension two. Reducedness, integrality, smoothness and properness are stated separately in this scheme-theoretic convention.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [EnriquesSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfaces) (narrower); [EnriquesSurfacesAndIntegralNonexistence §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Surface (smooth proper surfaces and their singular covers)
@@ -517,6 +531,7 @@ Also: Generalized Cartier divisor.
 On an S₂ scheme that is Gorenstein in codimension one, an almost Cartier divisor is a rank-one reflexive fractional O_X-module that is invertible off a closed subset of codimension at least two. The group operation is tensor product followed by reflexive hull, and it is Q-Cartier when a positive reflexive tensor power is invertible.
 
 Built on: Serre condition; Reflexive sheaf.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Almost Cartier divisor (canonical fractional sheaves on S₂, G₁ schemes and their Q-Cartier powers)
@@ -527,6 +542,7 @@ Also: Almost finitely generated projective module.
 Over an almost algebra A in a fixed almost setup (V,m), a module P is almost finite projective if for every η∈m there are a finite n and maps P→Aⁿ→P whose composite is η times the identity. Thus finite free factorizations are required only up to arbitrarily small scalar multiples in the distinguished ideal.
 
 Built on: Almost algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PerfectoidSpaces §P0.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (same).  
 Needed by 1 paper (not checked):
 
 - [Yves André, *Le lemme d’Abhyankar perfectoïde*, Publications Mathématiques de l'IHÉS (2018)](https://pmihes.centre-mersenne.org/volume/PMIHES_2018__127_/): as Almost finite projective module (almost modules over the algebras in almost purity)
@@ -536,6 +552,7 @@ Needed by 1 paper (not checked):
 Fix an almost setup (V,m) and an almost algebra A represented by an ordinary algebra R. In the approximation convention, an almost A-module M represented by N is almost finitely presented if for every ε∈m there is a finitely presented R-module P_ε and a map P_ε→N whose kernel and cokernel are annihilated by ε. This condition is interpreted modulo almost-zero modules and is independent of the representative in the usual almost setup.
 
 Built on: Almost algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PerfectoidSpaces §P0.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Perfectoid spaces*, Publications mathématiques de l'IHÉS 116 (2012), 245–313](https://arxiv.org/abs/1111.4914): as Almost finitely presented module (almost finite presentation via arbitrarily small kernel and cokernel errors)
@@ -545,6 +562,7 @@ Needed by 1 paper (not checked):
 For an almost algebra A, an almost A-module M is almost flat if the functor M⊗_A− on almost modules is exact. Equivalently its higher Tor objects vanish in the almost category. For ordinary representatives this means the corresponding Tor groups are annihilated by the defining almost ideal.
 
 Built on: Almost algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PerfectoidSpaces §P0.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Perfectoid spaces*, Publications mathématiques de l'IHÉS 116 (2012), 245–313](https://arxiv.org/abs/1111.4914): as Almost flat module (flatness internal to the almost module category)
