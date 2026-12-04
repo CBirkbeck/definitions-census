@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Definitions needed to state recent theorems</title>
+<style>
+  :root { --bg:#fbfbf9; --fg:#1c1c1a; --muted:#5f5f58; --line:#d9d9d2; --card:#ffffff; --accent:#1a5fb4; --tag:#eeeee8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161614; --fg:#e8e8e3; --muted:#a3a39a; --line:#3a3a35; --card:#1f1f1c; --accent:#8ab4f8; --tag:#2b2b27; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header, main { max-width: 60rem; margin: 0 auto; padding: 0 1rem; }
+  header { padding-top: 1.5rem; }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  p.lead { margin: .25rem 0 1rem; color: var(--muted); }
+  a { color: var(--accent); }
+  nav { display:flex; gap:.5rem; margin: .75rem 0; }
+  nav button { font: inherit; padding:.35rem .8rem; border:1px solid var(--line); background:var(--card); color:var(--fg); border-radius:.4rem; cursor:pointer; }
+  nav button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  form { display:grid; grid-template-columns: 1fr auto auto; gap:.5rem; margin:.5rem 0 1rem; }
+  @media (max-width: 40rem) { form { grid-template-columns: 1fr; } }
+  input, select { font: inherit; padding:.45rem .6rem; border:1px solid var(--line); border-radius:.4rem; background:var(--card); color:var(--fg); width:100%; }
+  label { font-size:.8rem; color:var(--muted); display:block; }
+  #status { color: var(--muted); margin:.25rem 0 .75rem; }
+  #status button { font: inherit; color: var(--accent); background:none; border:none; cursor:pointer; padding:0; text-decoration: underline; }
+  article { background:var(--card); border:1px solid var(--line); border-radius:.5rem; padding:.8rem 1rem; margin:.6rem 0; }
+  article h2 { font-size:1.1rem; margin:0 0 .2rem; }
+  .meta { font-size:.85rem; color:var(--muted); margin:.1rem 0 .4rem; }
+  .tag { display:inline-block; background:var(--tag); border-radius:.3rem; padding:0 .4rem; margin-right:.3rem; }
+  .def { margin:.3rem 0; }
+  details { margin-top:.4rem; }
+  summary { cursor:pointer; color:var(--accent); }
+  ul.papers { margin:.4rem 0 0; padding-left:1.2rem; }
+  ul.papers li { margin:.25rem 0; font-size:.93rem; }
+  .form { color:var(--muted); }
+  button.more { font: inherit; display:block; margin:1rem auto 2rem; padding:.5rem 1.2rem; border:1px solid var(--line); border-radius:.4rem; background:var(--card); color:var(--fg); cursor:pointer; }
+  footer { max-width:60rem; margin: 1rem auto 3rem; padding:0 1rem; color:var(--muted); font-size:.9rem; }
+  button.link { font: inherit; color: var(--accent); background:none; border:none; cursor:pointer; padding:0; text-align:left; text-decoration: underline; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Definitions needed to state recent theorems</h1>
+  <p class="lead" id="lead">Loading…</p>
+  <nav aria-label="View">
+    <button type="button" id="tab-defs" aria-pressed="true">Definitions</button>
+    <button type="button" id="tab-papers" aria-pressed="false">Papers</button>
+  </nav>
+  <form id="controls" onsubmit="return false">
+    <div><label for="q">Search names and definitions</label><input id="q" type="search" autocomplete="off" placeholder="for example: Selmer, perfectoid, mean curvature"></div>
+    <div><label for="area">Area</label><select id="area"><option value="">All areas</option></select></div>
+    <div><label for="min">Needed by</label><select id="min">
+      <option value="1">any number of papers</option><option value="2">2 or more papers</option>
+      <option value="5">5 or more papers</option><option value="10">10 or more papers</option></select></div>
+  </form>
+  <div id="status" role="status"></div>
+</header>
+<main id="list"></main>
+<footer>
+  The list was compiled with AI models from open copies of the papers; most entries have not been checked by a second
+  reader, and each entry says whether it has. Definitions are restatements, not quotations. See the
+  <a href="https://github.com/CBirkbeck/definitions-census#readme">notes on how it was made</a>; corrections are welcome
+  as <a href="https://github.com/CBirkbeck/definitions-census/issues">issues</a>.
+</footer>
+<script>
+"use strict";
+const PAGE = 60;
+let DEFS = [], PAPERS = [], BYID = new Map(), view = "defs", shown = PAGE, paper = "";
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+
+function paperLine(p) {
+  const frag = document.createDocumentFragment();
+  const text = p.authors + ", " + p.title + ", " + p.venue;
+  if (p.link) { const a = el("a", "", text); a.href = p.link; a.rel = "noopener"; frag.append(a); } else frag.append(text);
+  return frag;
+}
+
+function card(d) {
+  const a = el("article"); a.id = d.id;
+  a.append(el("h2", "", d.name));
+  const m = el("div", "meta");
+  m.append(el("span", "tag", d.area));
+  m.append(document.createTextNode("needed by " + d.papers.length + (d.papers.length === 1 ? " paper" : " papers") + " · " + d.check));
+  a.append(m);
+  if (d.aka.length) a.append(el("div", "meta", "Also: " + d.aka.join("; ")));
+  a.append(el("div", "def", d.definition));
+  if (d.built_on.length) a.append(el("div", "meta", "Built on: " + d.built_on.join("; ")));
+  const det = el("details"); det.append(el("summary", "", "Papers that need it (" + d.papers.length + ")"));
+  det.addEventListener("toggle", () => {
+    if (!det.open || det.dataset.done) return;
+    det.dataset.done = "1";
+    const ul = el("ul", "papers");
+    for (const u of d.papers) {
+      const p = BYID.get(u.paper); if (!p) continue;
+      const li = el("li"); li.append(paperLine(p));
+      const forms = u.forms.map(f => f.as + (f.case ? " (" + f.case + ")" : "")).join("; ");
+      if (forms) li.append(el("span", "form", " — as " + forms));
+      ul.append(li);
+    }
+    det.append(ul);
+  });
+  a.append(det);
+  return a;
+}
+
+function paperCard(p) {
+  const a = el("article");
+  const h = el("div", "def"); h.append(paperLine(p)); a.append(h);
+  const b = el("button", "link", p.definitions + " definitions of the list"); b.type = "button";
+  b.addEventListener("click", () => { paper = p.id; view = "defs"; $("q").value = ""; $("area").value = ""; $("min").value = "1"; shown = PAGE; render(); window.scrollTo(0, 0); });
+  a.append(b);
+  return a;
+}
+
+function render() {
+  $("tab-defs").setAttribute("aria-pressed", view === "defs"); $("tab-papers").setAttribute("aria-pressed", view === "papers");
+  $("area").disabled = $("min").disabled = view !== "defs";
+  const q = norm($("q").value.trim()), list = $("list"), status = $("status");
+  list.replaceChildren(); status.replaceChildren();
+  let rows;
+  if (view === "defs") {
+    const area = $("area").value, min = +$("min").value;
+    rows = DEFS.filter(d => (!area || d.area === area) && d.papers.length >= min && (!paper || d.papers.some(u => u.paper === paper)) && (!q || d._s.includes(q)));
+    status.append(rows.length + " of " + DEFS.length + " definitions");
+    if (paper) {
+      const p = BYID.get(paper);
+      status.append(" needed by: " + p.authors + ", " + p.title + ". ");
+      const b = el("button", "", "Show all papers"); b.type = "button"; b.addEventListener("click", () => { paper = ""; shown = PAGE; render(); }); status.append(b);
+    }
+    for (const d of rows.slice(0, shown)) list.append(card(d));
+  } else {
+    rows = PAPERS.filter(p => !q || p._s.includes(q));
+    status.append(rows.length + " of " + PAPERS.length + " papers");
+    for (const p of rows.slice(0, shown)) list.append(paperCard(p));
+  }
+  if (rows.length > shown) {
+    const b = el("button", "more", "Show more (" + (rows.length - shown) + " left)"); b.type = "button";
+    b.addEventListener("click", () => { shown += PAGE * 2; render(); });
+    list.append(b);
+  }
+}
+
+async function main() {
+  try {
+    const [d, p] = await Promise.all([fetch("data/definitions.json").then(r => r.json()), fetch("data/papers.json").then(r => r.json())]);
+    DEFS = d; PAPERS = p;
+  } catch (e) { $("lead").textContent = "The data could not be loaded."; return; }
+  for (const p of PAPERS) { BYID.set(p.id, p); p._s = norm(p.authors + " " + p.title + " " + p.venue); }
+  const areas = new Map();
+  for (const d of DEFS) { d._s = norm(d.name + " " + d.aka.join(" ") + " " + d.definition); areas.set(d.area, (areas.get(d.area) || 0) + 1); }
+  DEFS.sort((a, b) => b.papers.length - a.papers.length || a.name.localeCompare(b.name));
+  for (const [a, n] of [...areas].sort((x, y) => y[1] - x[1])) { const o = el("option", "", a + " (" + n + ")"); o.value = a; $("area").append(o); }
+  $("lead").textContent = DEFS.length.toLocaleString("en") + " definitions needed to state the main theorems of " + PAPERS.length + " research papers, with the papers that need each.";
+  for (const id of ["q", "area", "min"]) $(id).addEventListener("input", () => { shown = PAGE; render(); });
+  $("tab-defs").addEventListener("click", () => { view = "defs"; shown = PAGE; render(); });
+  $("tab-papers").addEventListener("click", () => { view = "papers"; paper = ""; shown = PAGE; render(); });
+  render();
+  if (location.hash) { const t = DEFS.findIndex(d => "#" + d.id === location.hash); if (t >= 0) { shown = Math.max(shown, t + 1); render(); const e = document.getElementById(DEFS[t].id); if (e) e.scrollIntoView(); } }
+}
+main();
+</script>
+</body>
+</html>
