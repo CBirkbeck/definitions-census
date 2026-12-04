@@ -1043,6 +1043,7 @@ Needed by 2 papers (not checked):
 An Enriques surface over an algebraically closed field is a smooth proper connected surface with numerically trivial canonical bundle and second ℓ-adic Betti number 10, for ℓ different from the characteristic. Over an arbitrary field the condition is imposed after algebraic closure, and in characteristic two it includes classical, ordinary, and supersingular types.
 
 Built on: Algebraic surface; Canonical bundle; Numerically trivial line bundle; Smooth morphism; ℓ-adic Betti number.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [WeilConjectures §7.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (same); [EnriquesSurfacesAndIntegralNonexistence §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence) (same); [RealSurfacePeriodIndex §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower); [EnriquesSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfaces) (same).  
 Needed by 2 papers (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Enriques surface (arbitrary characteristic, especially characteristic two)
@@ -1053,6 +1054,7 @@ Needed by 2 papers (not checked):
 A noetherian ring is excellent if it is universally catenary, is a G-ring (the maps from its local rings to their completions have geometrically regular fibers), and satisfies J₂ (every finite-type algebra has open regular locus). A locally noetherian scheme is excellent if its affine coordinate rings are excellent.
 
 Built on: Universally catenary scheme; Formal fiber.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §0.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 2 papers (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Excellent ring (excellent noetherian bases in mixed-characteristic birational geometry)
@@ -1063,6 +1065,7 @@ Needed by 2 papers (not checked):
 For a field extension L/K and an algebraic group G over L, a K-form of G is a K-group G₀ with an isomorphism G₀×_K L≅G. A form containing a given subgroup Γ in G₀(K) is additional descent data, and its existence or uniqueness from adjoint traces is a separate theorem.
 
 Built on: Adjoint trace field.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeAndStackFoundations §1.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [ReductiveGroups §Layer 9D](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as K-form determined by a lattice (real PU(1,n) with K its adjoint trace field)
@@ -1074,6 +1077,7 @@ Also: Finite type algebraic stack.
 A morphism of algebraic stacks is of finite type if it is locally of finite type and quasi-compact. Local finite type is tested using smooth presentations of source and target, and an algebraic stack is of finite type over a base when its structure morphism is.
 
 Built on: Morphism locally of finite type; Quasi-compact morphism; Algebraic stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 2 papers (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Finite type algebraic stack (stable-surface moduli stacks and algebraic spaces)
@@ -1084,6 +1088,7 @@ Needed by 2 papers (not checked):
 For a projective small birational contraction f:X→Z and an R-Cartier divisor D with -D relatively ample, a D-flip is a projective small birational morphism f⁺:X⁺→Z whose strict transform D⁺ is relatively ample. The induced birational map identifies X and X⁺ in codimension one; in the log setting D=K_X+Δ and the boundary is transported by strict transform.
 
 Built on: Small birational morphism; Contraction morphism; Log pair.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Flip (log flips, with no relative-Picard-number-one requirement)
@@ -1095,6 +1100,7 @@ Also: Finite étale G-cover.
 A finite étale Galois cover with group G is a surjective finite étale map Y→X with a finite group G acting over X and making G×Y→Y×_X Y an isomorphism. It is equivalently a torsor under the constant finite group scheme G; connectedness of Y is an additional condition.
 
 Built on: Torsor; Constant group scheme; Étale morphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CohomologyOfFunctorsOnTestRings §8.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/CohomologyOfFunctorsOnTestRings) (narrower); [AdicCoefficientsAndComparisonsPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Benson Farb, Mark Kisin and Jesse Wolfson, *Essential dimension via prismatic cohomology*, Duke Mathematical Journal (2024)](https://people.math.harvard.edu/~kisin/preprints.html): as Galois cover (finite étale G-torsors, permitting disconnected pullbacks)
@@ -1105,6 +1111,7 @@ Needed by 2 papers (not checked):
 Also: Finite rational map.  
 A dominant rational map f:X⇢Y of integral varieties is generically finite if the induced extension k(X)/f*k(Y) is finite. Its degree is that field-extension degree, including inseparable degree, and no everywhere-defined finite morphism is required.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicCoefficientsAndComparisonsPartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower); [AdicCoefficientsAndComparisonsPartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Generically finite map (rational covers of A_g)
@@ -1115,6 +1122,7 @@ Needed by 2 papers (not checked):
 A gerbe on a site is a stack in groupoids that is locally nonempty and in which every two objects are locally isomorphic. For an abelian sheaf A, an A-banding identifies the automorphism sheaf of each object with A compatibly with pullback and conjugation. A banded gerbe is neutral if it has a global object, equivalently a band-preserving equivalence with BA; its equivalence class lies in H^2 of A.
 
 Built on: Classifying stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (same); [AlgebraicModuliForArithmeticGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (same).  
 Needed by 2 papers (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Gerbe (etale μ_r- and G_m-banded gerbes and splittings)
@@ -1125,6 +1133,7 @@ Needed by 2 papers (not checked):
 Given a stable graph with labeled legs and vertex genera, the gluing morphism ∏_v M̄_{g_v,n_v}→M̄_{g,n} identifies the two marked sections assigned to each edge to form a node. Permutations preserving the graph data act on this product, and graph-sum formulas divide by the order of that automorphism group.
 
 Built on: Moduli stack of stable curves; Stable pointed curve.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StableReductionPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [StableReductionPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Gluing morphism (boundary gluing in CohFT graph sums)
@@ -1135,6 +1144,7 @@ Needed by 2 papers (not checked):
 A local system L on a complex manifold gives a holomorphic bundle L⊗O with flat connection ∇(s⊗f)=s⊗df for locally constant s. A decreasing holomorphic filtration F is Griffiths transverse if ∇F^p⊂F^{p−1}⊗Ω¹ for every p.
 
 Built on: Holomorphic differential form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraData §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (same); [ShimuraData §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (same).  
 Needed by 2 papers (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Flat holomorphic connection and Griffiths transversality (flat bundles underlying variations of Hodge structure)
@@ -1157,6 +1167,7 @@ Also: Duality trace.
 For a proper morphism f in Grothendieck duality, the trace is the counit Rf_*f^!→id. After identifying compatible dualizing complexes and taking the canonical cohomology sheaves it gives the dualizing-sheaf trace, with tensor and divisor twists where defined; this includes finite inseparable morphisms.
 
 Built on: Exceptional inverse image; Dualizing complex; Dualizing sheaf.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeAndStackFoundations §2.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 2 papers (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Grothendieck trace (proper generically finite maps and divisor-twisted canonical traces)
@@ -1166,6 +1177,7 @@ Needed by 2 papers (not checked):
 
 The cardinality of a groupoid with finitely many isomorphism classes and finite automorphism groups is the rational number Σ_[x]1/|Aut(x)|. The sum is over isomorphism classes, so it is invariant under equivalence of groupoids.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [WeilConjectures §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (same); [TopologicalMirrorSymmetryForHitchinSystems §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jonas Bergström, Carel Faber, Sam Payne, *Polynomial point counts and odd cohomology vanishing on moduli spaces of stable curves*, Annals of Mathematics 199 (2024), no. 3](https://annals.math.princeton.edu/2024/199-3/p07): as Groupoid cardinality (general)
@@ -1188,6 +1200,7 @@ Needed by 2 papers (checked):
 For Γ acting on a homogeneous domain D and g in its commensurator, the Hecke correspondence is Γ\D←(Γ∩g⁻¹Γg)\D→Γ\D, with maps [x]↦[x] and [x]↦[gx]. On algebraic arithmetic quotients use the induced algebraic correspondence, and on a specified compactification take its closure; modular-curve versions describe isogenies with compatible level structure.
 
 Built on: Arithmetic quotient.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdelicAlgebraicGroups §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (same); [ShimuraVarieties §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (same); [ShimuraVarieties §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (same); [ModularCurvesPartII §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (narrower); [ShimuraCompactifications §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Hecke correspondence (double-coset correspondence on arithmetic quotients)
@@ -1220,6 +1233,7 @@ Needed by 2 papers (checked):
 Also: type-(0,0) Hodge cycle.  
 A Hodge tensor in a rational Hodge structure V is a rational element of a tensor construction in V, V∨ and specified Tate twists whose complexification has type (0,0). Tensor stabilizers must include all needed constructions; restricting to equal numbers of V and V∨ alone can forget the scalar/weight information.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §7.0i](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower); [MotivesAndAlgebraicCycles §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Hodge tensor (tensors defining Mumford–Tate groups and their ℓ-adic/crystalline realizations)
@@ -1230,6 +1244,7 @@ Needed by 2 papers (not checked):
 For a stack X, its inertia is I_X=X×_{X×X}X, using the diagonal twice, with objects (x,g) where g is an automorphism of x. A morphism f:(x,g)→(y,h) satisfies fg=hf. For a finite constant group Γ acting on Y, it decomposes as the disjoint union of [Y^γ/C_Γ(γ)] over conjugacy classes.
 
 Built on: Algebraic stack; Fiber product of stacks; Quotient stack; Fixed-point subscheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [AlgebraicModuliForArithmeticGeometry §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (same); [VStackSheavesAndLisseCategoriesPartII §8.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Inertia stack (inertia of finite quotient stacks and its fixed-locus sectors)
@@ -1240,6 +1255,7 @@ Needed by 2 papers (not checked):
 Also: J2 ring.  
 A ring R satisfies J-2 if the regular locus of Spec A is open for every finitely generated R-algebra A. In the usual excellence theory R is assumed noetherian; the displayed predicate itself can also be stated without that extra assumption.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §0.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Michael Temkin, *Tame distillation and desingularization by p-alterations*, Annals of Mathematics 186 (2017), no. 1](https://annals.math.princeton.edu/2017/186-1/p03): as J-2 ring (general)
@@ -1250,6 +1266,7 @@ Needed by 2 papers (not checked):
 Also: Infinity-categorical limit; Homotopy coherent limit.  
 A limit of a diagram D:I→C in an infinity category is an object L with a coherent cone such that Map_C(T,L)≃lim_i Map_C(T,D(i)) naturally for every T. This universal property determines the cone up to a contractible space of choices; colimits are defined dually.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 2 papers (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *The arc-topology*, Duke Mathematical Journal (2021)](https://math.uchicago.edu/~amathew/): as Limit in an ∞-category (coherent limits and colimits in descent statements)
@@ -1260,6 +1277,7 @@ Needed by 2 papers (not checked):
 A local shtuka datum consists of a connected reductive group G over a p-adic field, an element b∈G(L) up to σ-conjugacy, and a geometric conjugacy class {μ} of cocharacters. The acceptable variant imposes [b]∈B(G,{μ}). A local Shimura datum is the acceptable minuscule case, while local shtuka data need not be minuscule.
 
 Built on: Isocrystal with G-structure; Acceptable σ-conjugacy class.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeckeStacksAndLocalShtukas §HS2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas); [AutomorphicGaloisRepresentationsPartII §Minuscule local Shimura spaces and their Hecke realization](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicGaloisRepresentationsPartII); [IgusaVarietiesAndTorsionConcentration §3.0g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentration).  
 Needed by 2 papers (not checked):
 
 - [Ian Gleason, Dong Gyu Lim, Yujie Xu, *The connected components of affine Deligne–Lusztig varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-2): as Local shtuka datum (local shtuka data with arbitrary μ; minuscule case is local Shimura data)
@@ -1270,6 +1288,7 @@ Needed by 2 papers (not checked):
 For an effective pair (X,Δ) over S, a log minimal model is a Q-factorial dlt birational model (Y,Δ_Y) with K_Y+Δ_Y nef over S and A(E,Y,Δ_Y)>A(E,X,Δ) for every prime divisor on X contracted by X⇢Y. In the birational-contraction convention the inverse map contracts no divisor and Δ_Y is the strict transform; conventions allowing extraction add reduced exceptional divisors to Δ_Y and must be stated separately.
 
 Built on: Log pair; Q-factorial scheme; Divisorially log terminal pair; Nef divisor; Log discrepancy.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Log minimal model (Q-factorial dlt models with no inverse divisorial contractions)

@@ -698,6 +698,7 @@ Needed by 2 papers (not checked):
 A Levi subgroup of a parabolic subgroup P of a reductive algebraic group is a reductive complement L to its unipotent radical, so multiplication gives P=L⋉R_u(P). For a cocharacter parabolic P(λ), its standard Levi is C_G(λ); rational split Levis are centralizers of split tori.
 
 Built on: Algebraic centralizer; Cocharacter; Parabolic subgroup of a reductive algebraic group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroups §Layer 7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same); [LanglandsParameterStacks §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (wider); [RealSemisimpleLieGroups §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Levi subgroup (cocharacter centralizer in a connected reductive group)
@@ -709,6 +710,7 @@ Also: X-orbifold; Locally symmetric space.
 A locally symmetric orbifold of noncompact type is a quotient Λ\X of a simply connected Riemannian symmetric space of noncompact type by a discrete effective group of isometries. Local charts are finite-stabilizer quotients, and its volume is the quotient Riemannian measure weighted locally by reciprocal stabilizer orders.
 
 Built on: Riemannian symmetric space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticLocallySymmetricSpaces §ALS.0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [RealSemisimpleLieGroups §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.0.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Mikolaj Fraczyk, Tsachik Gelander, *Infinite volume and infinite injectivity radius*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.6): as Locally symmetric orbifold (discrete subgroups, with torsion allowed)
@@ -720,6 +722,7 @@ Also: Function spectrum.
 For X,Y in a stable infinity-category, the mapping spectrum Map^Sp(X,Y) has nth space Map(X,Σ^nY), with the loop equivalences supplied by stability. Its π_k is Hom_{hC}(Σ^kX,Y), and for derived module categories it is the spectrum associated to derived Hom.
 
 Built on: Stable infinity-category; Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same).  
 Needed by 2 papers (not checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as Mapping spectrum (general)
@@ -742,6 +745,7 @@ Needed by 2 papers (checked):
 For an associative algebra A in a monoidal infinity-category, a left A-module is an object M with an action A⊗M→M satisfying associative and unit identities with all higher coherences. For A a ring spectrum this is a module spectrum, and for sheaves the tensor product is sheafified so the same definition gives modules over a sheaf of ring spectra.
 
 Built on: Associative ring spectrum; Monoidal infinity-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:abstract.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [EnhancedDerivedSheaves §E5:spectra-comparison](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Module spectrum (modules over ring spectra and spectral ring sheaves)
@@ -753,6 +757,7 @@ Also: Spectral monoid ring; Spectral group ring; Spherical polynomial algebra.
 For an associative ring spectrum A and a topological monoid M, the monoid ring spectrum is A[M]=A∧Σ∞_+M, with multiplication induced by those of A and M. If A is commutative and M is a commutative monoid, this is a commutative A-algebra; polynomial notation A[z₁,…,z_r] denotes the case M=N^r. This monoid polynomial algebra is not in general the free E∞-algebra on r degree-zero classes.
 
 Built on: Associative ring spectrum; Suspension spectrum; Smash product of spectra; E-n ring spectrum.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeneralAlgebraicKTheoryPartII §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower); [RefinedTraceMethodsPartII §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethodsPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Markus Land, Akhil Mathew, Lennart Meier, Georg Tamme, *Purity in chromatically localized algebraic K-theory*, Journal of the American Mathematical Society (2024)](https://math.uchicago.edu/~amathew/): as Spectral group ring (A[G] for an E₁-ring A and a discrete group G)
@@ -763,6 +768,7 @@ Needed by 2 papers (not checked):
 For a prime p and height n≥1, Morava K-theory K(n) is the p-typical periodic homology theory with coefficients F_p[v_n,v_n^{-1}], |v_n|=2(p^n−1), realized by the standard BP-module quotient killing p and all v_i for i≠n and then inverting v_n. Set K(0)=HQ; chromatic detection uses the resulting homology theories rather than a choice of multiplicative structure on this quotient.
 
 Built on: Brown–Peterson spectrum; Eilenberg–Mac Lane spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same); [ChromaticHomotopyTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChromaticHomotopyTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Morava K-theory (chromatic type and finite localization)
@@ -773,6 +779,7 @@ Needed by 2 papers (not checked):
 For a point x in the Bruhat–Tits building, Moy–Prasad filtrations consist of subgroups G_{x,r} for r≥0 and Lie lattices g_{x,r} for real r, assembled from torus filtrations and root terms at thresholds r−α(x). Set G_{x,r+}=⋃_{s>r}G_{x,s}, similarly for Lie lattices, take G_{x,0} to be the connected parahoric, and define the dual filtration by g*_{x,r}={λ:λ(g_{x,(-r)+})⊂m_F}.
 
 Built on: Bruhat–Tits building; Root subgroup filtration; Parahoric group scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same).  
 Needed by 2 papers (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Moy–Prasad filtration (group, Lie and dual filtrations with tame descent)
@@ -784,6 +791,7 @@ Also: Non-connective K-theory.
 Nonconnective algebraic K-theory of a small idempotent-complete stable category C is the localizing extension of connective K-theory obtained by stabilizing the iterated suspension deloopings: K(C)=colim_m Ω^m K^cn(Σ^m C). Its nonnegative groups agree with connective K-theory and its negative groups are retained; for a ring or space one applies it to the category of perfect modules.
 
 Built on: Connective algebraic K-theory; Categorical suspension; Perfect complex.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [GeneralAlgebraicKTheory §10.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheory) (narrower); [GeneralAlgebraicKTheoryPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Nonconnective algebraic K-theory (small stable categories and Perf(X))
@@ -794,6 +802,7 @@ Needed by 2 papers (not checked):
 For a prime p, the p-localization of a spectrum E is E_(p)=E∧S_(p), where multiplication by every integer prime to p has been inverted on the sphere. Its homotopy groups are π_i(E)⊗Z Z_(p), and it is distinct from derived p-completion.
 
 Built on: Spectrum; Smash product of spectra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 2 papers (not checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as p-localization of a spectrum (general)
@@ -805,6 +814,7 @@ Also: p-typicality.
 Over a torsion-free Z_(p)-algebra, a one-dimensional commutative formal group law is p-typical if its normalized logarithm over the rationalization is Σ_{i≥0}l_i x^{p^i}, with l₀=1. Over a general Z_(p)-algebra the same convention is given by base change of the universal p-typical law over the polynomial ring Z_(p)[v₁,v₂,…] in a chosen standard coordinate.
 
 Built on: Complex orientation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same); [BordismFormalGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as p-typical formal group law (torsion-free BP coefficients and Quillen p-typicalization)
@@ -827,6 +837,7 @@ Also: Projective multiplicative group; PGL₁ of a central simple algebra.
 For a central simple algebra A of degree n over a field F, PGL_1(A) is the algebraic quotient GL_1(A)/G_m by scalar units, an inner form of PGL_n. When A=M_n(F) this gives the usual PGL_n, and on local-field points the quotient A×/F× carries the quotient topology.
 
 Built on: Central quotient of an algebraic group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2); [ArithmeticLocallySymmetricSpaces §ALS.0.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces); [ArithmeticDynamics §0.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics).  
 Needed by 2 papers (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Projective multiplicative group (PGL_1(D) for a degree-three division algebra)
@@ -838,6 +849,7 @@ Also: Relative K-theory; K-theory of a pair.
 For a map of rings, schemes or stable categories inducing K(X)→K(Y), relative algebraic K-theory is the fiber K(X,Y)=fib(K(X)→K(Y)). For an ideal I⊂R this means K(R,I)=fib(K(R)→K(R/I)), with the connective or nonconnective convention specified before taking the fiber.
 
 Built on: Connective algebraic K-theory; Homotopy fiber.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralAlgebraicKTheory §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheory) (same); [RefinedTraceMethods §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same).  
 Needed by 2 papers (not checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Relative K-theory (connective K-theory of (R,(p)), completed or rationalized)
@@ -872,6 +884,7 @@ Needed by 2 papers (checked and corrected):
 For a split connected reductive algebraic group with split maximal torus T, the root subgroup U_α is the one-dimensional connected unipotent subgroup normalized by T on which T acts through the root α. A parametrization x_α:G_a→U_α satisfies t x_α(c)t⁻¹=x_α(α(t)c); over an algebraic closure this supplies the geometric root subgroup for any reductive group.
 
 Built on: Root datum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroups §Layer 7C](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same); [ReductiveGroupsPartII §RG2.1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider); [ChevalleyGroups §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (narrower); [ReductiveGroups §9B](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Root subgroup (geometric root subgroups used in cocharacter filtrations)
@@ -883,6 +896,7 @@ Also: Self-dual simple character.
 Over a nonarchimedean local field of odd residual characteristic, let a self-dual semisimple stratum define σ(g)=(g*)⁻¹ on GL(V). A self-dual semisimple character is the restriction to H^{r+1}∩U(h) of a σ-invariant semisimple character of H^{r+1}; the invariant lift is unique by the coprime-action correspondence. A skew semisimple character has a skew supporting stratum, and the simple case has one field block.
 
 Built on: Self-dual stratum; Semisimple character; Glauberman correspondence; Classical group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Self-dual semisimple character (general self-dual characters, including the simple and skew cases)
@@ -893,6 +907,7 @@ Needed by 2 papers (not checked):
 A stratum [Λ,n,r,β] in a nondegenerate ε-hermitian space is self-dual when Λ is a self-dual lattice sequence and the adjoint anti-involution satisfies β*=−β. For a semisimple stratum this involution permutes the field blocks; the stratum is called skew semisimple when every block is fixed, equivalently its splitting is orthogonal.
 
 Built on: Stratum; Semisimple stratum; Dual lattice; Symmetric form.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Self-dual stratum (self-dual semisimple strata with both fixed and exchanged field blocks)
@@ -903,6 +918,7 @@ Needed by 2 papers (not checked):
 For a semisimple stratum and a fixed additive character ψ_F of conductor p_F, a semisimple character is a character θ of H^{r+1}(β,Λ) whose diagonal-block restrictions are simple characters, whose restrictions to the two off-diagonal unipotent factors are trivial, and which satisfies the approximation recursion. The order defining H^m=H(β,Λ)^×∩P^m is H(β,Λ)=b₀+(H(γ,Λ)∩a_{⌊q/2⌋+1}) at q=−k₀, with minimal base b₀+a_{⌊n/2⌋+1}; at level zero the recursive condition is θ=θ₀ψ_{β−γ} on H^{⌊q/2⌋+1}, for θ₀∈C(Λ,0,γ) and ψ_b(1+x)=ψ_F(Tr_F(bx)), where Tr_F is the ordinary matrix trace on End_F(V). Higher-level families are restrictions of level-zero families, and the null family contains only the trivial character.
 
 Built on: Semisimple stratum; Simple character; Stratum approximation; Endomorphism filtration of a lattice sequence.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups).  
 Needed by 2 papers (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Semisimple character (general semisimple lattice-sequence characters)
@@ -934,6 +950,7 @@ Needed by 2 papers (checked):
 A non-null stratum [Λ,n,r,β] is semisimple if ν_Λ(β)=−n and there is a decomposition V=⊕_iV_i splitting Λ and β such that each [Λ_i,n_i,r,β_i] is simple, where n_i=max(−ν_{Λ_i}(β_i),r). For distinct i,j, the combined stratum [Λ_i⊕Λ_j,max(n_i,n_j),r,β_i⊕β_j] must not be equivalent to a simple stratum; include the null stratum as well. The resulting coefficient algebra F[β] is a product of the fields F[β_i].
 
 Built on: Stratum; Simple stratum.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups).  
 Needed by 2 papers (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Semisimple stratum (general direct-sum field blocks, possibly inseparable)
@@ -945,6 +962,7 @@ Also: Spectrum-valued sheaf; Spectral sheaf.
 A sheaf of spectra on a site is a functor from its opposite category to spectra satisfying descent for every covering sieve, equivalently covering Čech descent with products for covering families. The sheafification functor is the left adjoint imposing this condition; hyperdescent is a separate stronger requirement.
 
 Built on: Presheaf of spectra; Homotopy limit.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SolidAnalyticRings §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolidAnalyticRings) (narrower); [StableHomotopyKTheory §7.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Sheaf of spectra (spectra or derived modules on the quasisyntomic site)
@@ -955,6 +973,7 @@ Needed by 2 papers (not checked):
 Also: Smooth dual.  
 For a smooth representation V of a locally profinite group G, its smooth contragredient V∨ is the subspace of Hom(V,C) consisting of functionals with open stabilizer under (gℓ)(v)=ℓ(g^{-1}v). Evaluation gives the canonical G-invariant pairing V∨×V→C.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (wider).  
 Needed by 2 papers (not checked):
 
 - [Hiraku Atobe, Satoshi Kondo, Seidai Yasuda, *Local newforms for the general linear groups over a non-archimedean local field*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70?pageNum=2): as Smooth contragredient (smooth GL_n(F) representations)
@@ -988,6 +1007,7 @@ Also: Lattice stratum.
 Over a nonarchimedean local field, a lattice stratum is a quadruple [Λ,n,r,β] with Λ a lattice sequence, integers n≥r≥0 and β∈a_{−n}(Λ). Strata with the same Λ,n,r are equivalent when their final entries differ by a_{−r}(Λ); a null stratum is [Λ,r,r,0].
 
 Built on: Endomorphism filtration of a lattice sequence.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups).  
 Needed by 2 papers (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Stratum (lattice sequences in End_F(V), including null strata)
@@ -999,6 +1019,7 @@ Also: Simple approximation; Semisimple approximation.
 For a nonminimal simple or semisimple stratum with q=−k₀(β,Λ), an approximation at critical depth is a simple or semisimple stratum [Λ,n,q,γ] equivalent to [Λ,n,q,β], so β−γ∈a_{−q}(Λ). In the semisimple case γ is chosen block diagonal for the original splitting, although its own splitting may be coarser; the approximation has smaller critical exponent, allowing recursive descent. At the minimal base q=n use the null approximation γ=0.
 
 Built on: Simple stratum; Semisimple stratum; Critical exponent of a stratum; Minimal element of a local field extension.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Stratum approximation (simple and semisimple block-compatible approximations)
@@ -1010,6 +1031,7 @@ Also: Infinite suspension.
 The suspension spectrum Σ∞X of a pointed space X is the image of X under the left adjoint to the infinite-loop-space functor Ω∞:Sp→Spaces_*. It is represented by the prespectrum with nth space S^n∧X and the canonical structure maps; for an unpointed space write Σ∞_+X=Σ∞(X⊔{*}).
 
 Built on: Spectrum; Smash product of pointed spaces.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:presentability.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [GeneralizedCohomology §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 2 papers (not checked):
 
 - [Markus Land, Akhil Mathew, Lennart Meier, Georg Tamme, *Purity in chromatically localized algebraic K-theory*, Journal of the American Mathematical Society (2024)](https://math.uchicago.edu/~amathew/): as Suspension spectrum (pointed suspension spectra and Σ∞_+ of unpointed spaces)
@@ -1020,6 +1042,7 @@ Needed by 2 papers (not checked):
 A t-structure on a stable infinity-category C consists of full subcategories C_≥0 and C_≤0 closed under suspension and desuspension respectively, with Map(X,Y) contractible for X∈C_≥0 and Y∈C_≤−1, and a fiber sequence τ_≥0 Z→Z→τ_≤−1 Z for every Z. Shifts define all other truncations, and C_≥0∩C_≤0 is its abelian heart; these are homological indexing conventions.
 
 Built on: Stable infinity-category.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeneralAlgebraicKTheoryPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower); [SolidAnalyticRings §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolidAnalyticRings) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as t-structure (left-complete spectral and cyclotomic t-structures)
@@ -1031,6 +1054,7 @@ Also: Canonical transfer of characters.
 For realizations of the same semisimple coefficient element β with floor(r/e(Λ_E))=floor(r′/e(Λ′_E)), transfer is the canonical bijection C(Λ,r,β)→C(Λ′,r′,β). On a common underlying space it pairs a character with the unique target character intertwined by the identity, equivalently by the β-centralizer; across spaces it is defined by compatible transfers of the corresponding simple blocks. Transfer commutes with the adjoint involution and therefore restricts to self-dual character families.
 
 Built on: Semisimple character; Self-dual semisimple character; Intertwining of subgroup representations; Lattice sequence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Transfer of semisimple characters (ordinary and self-dual transfer with E-period-normalized levels)
@@ -1053,6 +1077,7 @@ Needed by 2 papers (checked):
 Also: Geometric unipotent class; Unipotent orbit.  
 A unipotent conjugacy class of an algebraic group over an algebraically closed field is an orbit of a unipotent element under the group’s conjugation action. Its closure order is O₁≤O₂ when O₁⊂closure(O₂) in the Zariski topology.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [NilpotentOrbits §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower); [NilpotentOrbits §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Unipotent conjugacy class (geometric unipotent classes and strict closure comparisons)

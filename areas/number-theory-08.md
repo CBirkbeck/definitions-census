@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 For a reductive group and an affine Grassmannian, the Satake category consists of positive-loop-equivariant middle-perverse coefficient complexes with bounded Schubert support, with coefficient-flatness imposed when tensor products are to remain perverse. In a relative or diamond setting require universal local acyclicity over the base; the monoidal product is convolution through the twisted product Grassmannian, and fusion supplies the symmetric constraint with its chosen normalization.
 
 Built on: de Rham affine Grassmannian; Loop group; Relative perverse sheaf; Convolution of sheaves; Fusion product; Universally locally acyclic complex.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricSatakeAndFusion §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (same); [GlobalShtukasAndFunctionFieldLanglands §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower); [GeometricSatakeAndFusion §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower).  
 Needed by 2 papers (not checked):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Satake category (B_dR local Hecke stack, bounded Schubert support, torsion-flat ULA coefficients)
@@ -16,6 +17,7 @@ Needed by 2 papers (not checked):
 
 For a global Galois representation V unramified outside a finite set S and maps of local-condition complexes U_v^+→C^•(G_v,V), the Selmer complex is Cone(C^•(G_(F,S),V)⊕⊕_(v∈S)U_v^+→⊕_(v∈S)C^•(G_v,V))[−1]. The arrow is restriction minus the local-condition maps; its cohomology gives extended Selmer groups, with any archimedean modifications and topological coefficient formalism specified as part of the data.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SelmerIwasawaCohomology §2.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SelmerIwasawaCohomology) (same); [NoncommutativeAndEquivariantIwasawa §7.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [HeegnerPointEulerSystems §8.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegnerPointEulerSystems) (narrower); [PadicFamilies §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamilies) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Daniel Disegni, Yifeng Liu, *A p-adic arithmetic inner product formula*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/236-1): as Selmer complex (local finite/Panchishkin conditions and universal-character coefficient deformation)
@@ -26,6 +28,7 @@ Needed by 2 papers (not checked):
 A Weil L-parameter is semisimple in the complete-reducibility sense if whenever its image lies in a parabolic of the L-group that surjects to the Weil group, it lies in a Levi subgroup of that parabolic. Over algebraically closed coefficients in the usual parameter setting this is the closed dual-group-orbit condition; it does not assert only semisimplicity of a Frobenius matrix.
 
 Built on: Local Langlands parameter; Parabolic subgroup; Levi quotient.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LanglandsParameterStacks §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (same); [ArithmeticGaloisRepresentations §Complete reducibility and closed tuples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [LanglandsParameterStacks §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (wider).  
 Needed by 2 papers (not checked):
 
 - [Laurent Fargues and Peter Scholze, *Geometrization of the local Langlands correspondence*, arXiv:2102.13459](https://arxiv.org/abs/2102.13459): as Semisimple L-parameter (semisimple continuous Weil parameters in the Fargues–Scholze convention)
@@ -37,6 +40,7 @@ Also: Separated analytic morphism.
 A morphism f:X→Y of analytic spaces is separated if its diagonal X→X×_Y X is a closed immersion. A space over a valued field is separated when its structure morphism is separated, with fiber products and closed immersions interpreted in the rigid, adic or dagger category in use.
 
 Built on: Rigid analytic space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicSpacesPartII §R0.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (same); [RigidAnalyticGeometry §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RigidAnalyticGeometry) (narrower); [AdicSpacesPartIV §F1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [DiamondsAndVStacks §D3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Pierre Colmez, Wiesława Nizioł, *On the cohomology of p-adic analytic spaces, II: The C_st-conjecture*, Duke Mathematical Journal (2025)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Separated analytic morphism (rigid/dagger varieties in p-adic cohomology)
@@ -47,6 +51,7 @@ Needed by 2 papers (not checked):
 On a site or locale with a sheaf of analytic rings, a sheaf of solid modules is a sheaf valued locally in the associated categories of complete solid modules, with restriction maps compatible with scalar extension. Its derived version satisfies descent in the derived categories and retains the chosen analytic-ring completeness structure.
 
 Built on: Solid module; Hypersheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VStackSheavesAndLisseCategories §VS2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (narrower); [AutomorphicBundlesPartII §3.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundlesPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [George Boxer, Vincent Pilloni, *Higher Hida theory for Siegel modular forms*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-1): as Solid sheaf (derived solid sheaves on locales, including hatted closed support locales)
