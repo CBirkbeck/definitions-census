@@ -33,17 +33,17 @@ In this repository: [`areas/`](areas/README.md) has the list by area, [`papers.m
 ## Which definitions the Tau Ceti roadmaps already contain
 
 The [Tau Ceti roadmaps](https://github.com/TauCetiProject/TauCetiRoadmap) are plans for formalising areas of
-mathematics, and many of them define notions of this list. For 2,737 entries the list says whether a roadmap
+mathematics, and many of them define notions of this list. For 3,212 entries the list says whether a roadmap
 defines the notion and where, with a link to the roadmap and the section number. 485 of these comparisons were
-read twice; the other 2,252 rest on a single reading, and say so:
+read twice; the other 2,727 rest on a single reading, and say so:
 
 | Outcome | Entries |
 |---|---|
-| A roadmap defines it, in the generality or for the cases these papers need | 1,683 |
-| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 493 |
+| A roadmap defines it, in the generality or for the cases these papers need | 1,958 |
+| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 572 |
 | Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 100 |
-| No roadmap defines it | 461 |
-| Not compared with the roadmaps | 600 |
+| No roadmap defines it | 582 |
+| Not compared with the roadmaps | 125 |
 
 Beside each place the list says whether the roadmap's notion is the same as, narrower than or wider than the entry.
 A single reading is less reliable than two: among the entries read twice, the second reader changed the first
@@ -62,4 +62,11 @@ from the papers, and a paper's own definition may differ in conventions or gener
   which paper needs what. The list is a map for finding what a body of recent work relies on, not a reference to cite.
 - The six areas are coarse, and an entry sits in one area although it may be used in several.
 
-Corrections are welcome: please open an issue.
+## Feedback
+
+Corrections and comments are welcome, as issues on this repository (a GitHub account is needed):
+
+- On the [website](https://cbirkbeck.github.io/definitions-census/), each entry has a link "Report a problem with this entry", which opens an issue with the
+  entry's name and link filled in.
+- For anything else (a definition, a paper or an area that is missing; a comment on the list as a whole), open a
+  [new issue](https://github.com/CBirkbeck/definitions-census/issues/new/choose).

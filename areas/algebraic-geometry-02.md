@@ -828,6 +828,7 @@ Needed by 1 paper (not checked):
 For a coherent D_X-module M on a smooth characteristic-zero variety, choose a good filtration and identify Gr D_X with Sym T_X. Its characteristic variety is Supp(Gr M)⊂T^*X, independent of the chosen good filtration, with the reduced closed support convention. The zero module has empty characteristic variety; multiplicities belong to the separate characteristic-cycle construction.
 
 Built on: D-module; Good filtration; Cotangent bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpringerResolutionAndCharacteristicCycles §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (same).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Characteristic variety (characteristic support for coherent algebraic D-modules)
@@ -838,6 +839,7 @@ Also: Adjoint quotient of a Lie algebra.
 For a reductive group G with Lie algebra g, the Chevalley morphism is the invariant quotient χ:g→c=Spec O(g)^G. In characteristic zero or a characteristic where Chevalley restriction holds, a maximal torus gives c≅t/W. The scalar action on g induces the weighted action on c, so outer forms and line-bundle twists of the quotient map descend compatibly.
 
 Built on: Reductive group scheme; Invariant ring; Adjoint Lie algebra bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [ReductiveGroups §11C](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss and Paul Ziegler, *Geometric stabilisation via p-adic integration*, Journal of the American Mathematical Society (2020)](https://www.ams.org/journals/jams/2020-33-03/S0894-0347-2020-00948-1/viewer/): as Chevalley morphism (Lie-algebra invariant quotient and its outer and line-bundle twists)
@@ -848,6 +850,7 @@ Also: External product of Chow classes.
 The exterior product of cycles induces CH_i(X)⊗CH_j(Y)→CH_{i+j}(X×Y), using the fundamental cycle of each product with its generic multiplicities. It descends modulo rational equivalence and extends to algebraic stacks in their equivariant or intersection-theoretic Chow theory.
 
 Built on: Chow group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VirtualFundamentalClassPartII §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower); [SchemeAndStackFoundations §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [VirtualFundamentalClass §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Samir Canning, Hannah Larson, Sam Payne, *Extensions of tautological rings and motivic structures in the cohomology of the moduli spaces of stable curves*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Chow exterior product (rational exterior products for schemes and quotient-stratified stacks)
@@ -857,6 +860,7 @@ Needed by 1 paper (not checked):
 For a proper variety X, the group CH_i(X) is supported in dimension at most r if there is a closed subvariety Z⊂X of dimension at most r such that CH_i(Z)→CH_i(X) is surjective. A universal support condition requires the indicated surjectivity after every extension of the base field; the quantifier over Z and extensions must be specified.
 
 Built on: Chow group; Chow functoriality.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivesAndAlgebraicCycles §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, Olivier Wittenberg, *On the integral Hodge conjecture for real varieties, I*, Inventiones Mathematicae (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Chow group supported in dimension two (CH₀ supported in dimension at most two, sometimes after every algebraically closed extension)
@@ -866,6 +870,7 @@ Needed by 1 paper (not checked):
 For a smooth pure d-dimensional scheme or algebraic stack admitting intersection theory, its Chow ring has A^i(X)=A_{d-i}(X), with multiplication given by refined intersection along the diagonal. Stack versions use the corresponding intersection-theoretic Chow groups, with rational coefficients when stipulated.
 
 Built on: Chow group; Refined Gysin map; Chow exterior product.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VirtualFundamentalClassPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower); [SchemeAndStackFoundations §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [EquivariantIntersectionTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Samir Canning, Hannah Larson, Sam Payne, *Extensions of tautological rings and motivic structures in the cohomology of the moduli spaces of stable curves*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Chow ring (rational Chow rings of smooth algebraic stacks)
@@ -875,6 +880,7 @@ Needed by 1 paper (not checked):
 For an irreducible closed subset Z of a locally noetherian scheme X, its codimension is the dimension of O_{X,η_Z}, equivalently the supremum of lengths of chains of irreducible closed subsets from Z to an irreducible component of X. For a closed subset with several components take the minimum of their codimensions when writing a lower bound. On a locally noetherian algebraic stack compute codimension on a smooth atlas; smooth base change preserves this relative codimension.
 
 Built on: Algebraic stack.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchemeKTheoryOperationsPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Codimension (minimum component codimension of a closed substack in a smooth quotient stack)
@@ -884,6 +890,7 @@ Needed by 1 paper (not checked):
 For a coherent module M on a locally noetherian scheme X, its Cohen–Macaulay locus is the set of points x for which depth_{O_X,x}(M_x)=dim Supp(M_x). The zero stalk is included by convention; the locus of X means that of O_X, and an open subscheme is obtained only when openness is known.
 
 Built on: Coherent sheaf.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DeformationAndDerivedPatchingAlgebraPartII §K0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebraPartII); [DeformationAndDerivedPatchingAlgebra §3.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra); [SpringerResolutionAndCharacteristicCycles §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, *Macaulayfication of Noetherian schemes*, Duke Mathematical Journal (2021)](https://webusers.imj-prg.fr/~kestutis.cesnavicius/): as Cohen–Macaulay locus (coherent modules, with openness under CM-quasi-excellence)
@@ -894,6 +901,7 @@ Also: Abbes–Saito characteristic class.
 For a separated finite-type morphism f:X→S and a constructible finite-Tor complex F that is ULA over S, the relative cohomological characteristic class is C_X/S(F)=Tr(id_F)∈H⁰(X,K_X/S), using the diagonal as a cohomological correspondence. Over a field this is the absolute Abbes–Saito characteristic class; it is a class on X, not the scalar trace on its global cohomology.
 
 Built on: Lefschetz–Verdier trace; Relative dualizing object; Universal local acyclicity.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VStackSheavesAndLisseCategoriesPartII §8.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower); [EtaleDualityAndPerverseSheaves §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Cohomological characteristic class (general)
@@ -904,6 +912,7 @@ Also: CohFT.
 A cohomological field theory consists of a graded state space H with an even nondegenerate graded-symmetric pairing and classes Ω_{g,n}:H^{⊗n}→H*(M̄_{g,n}) for stable (g,n), equivariant with Koszul signs and satisfying the separating and nonseparating gluing identities by contraction with the inverse pairing. In the flat-unit version an element 1∈H satisfies Ω_{0,3}(1,a,b)=η(a,b) and insertion of 1 is pullback along the forgetting map; versions without a flat unit retain the gluing axioms.
 
 Built on: Gluing morphism of stable curves; Moduli stack of stable curves; Singular cohomology.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GromovWittenTheory §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Cohomological field theory (generalized unit version of the NMSP theory)
@@ -912,6 +921,7 @@ Needed by 1 paper (not checked):
 
 For a vector space with prescribed Hodge numbers and a polarizing bilinear form, the compact dual is the closed flag variety of filtrations of those dimensions satisfying the bilinear orthogonality relations. Opposedness to the conjugate filtration and Hodge positivity are omitted; imposing them selects the period domain as an open subset.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ShimuraData §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Flag variety and compact dual (polarized Hodge filtrations and the ball compact dual)
@@ -921,6 +931,7 @@ Needed by 1 paper (not checked):
 For a cohomology theory over a field with finite-dimensional compact-support groups vanishing outside finitely many degrees, the unsigned compact-support Poincare polynomial is P_c(X,t)=Σ_i dim H_c^i(X)t^i. The signed convention is P_c^sgn(X,t)=Σ_i(−1)^i dim H_c^i(X)t^i=P_c(X,−t). The coefficient field and the signed or unsigned convention must be fixed; the input uses the signed one.
 
 Built on: Derived global sections.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CountingBundlesAndHallAlgebrasOfCurves §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Schiffmann, *Indecomposable vector bundles and stable Higgs bundles over smooth projective curves*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p06): as Compact-support Poincaré polynomial (signed compact-support Poincare polynomial in Betti or l-adic cohomology)
@@ -930,6 +941,7 @@ Needed by 1 paper (not checked):
 A morphism of v-stacks is compactifiable in the partial compactification convention if it factors as an open immersion followed by a partially proper morphism. The second morphism is not required to be quasicompact, so the definition allows a partial rather than a proper compactification.
 
 Built on: Open immersion of v-stacks; Partially proper morphism of v-stacks.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondSixOperations §S0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondSixOperations) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Étale cohomology of diamonds*, arXiv:1709.07343](https://arxiv.org/abs/1709.07343): as Compactifiable morphism of v-stacks (general)
@@ -939,6 +951,7 @@ Needed by 1 paper (not checked):
 For a unit a in a field or ring and a multiplicatively closed set S of positive integers, a compatible system of S-indexed roots consists of a_n with a_1=a and a_{mn}^m=a_n for m,n∈S. Equivalently it is a point above a in the inverse limit of the multiplicative group under the S-power maps.
 
 Built on: Multiplicative group sheaf; Limit in an infinity category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PerfectoidSpaces §P1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower); [PerfectoidSpaces §P0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower); [DirectSummandsAndBigCohenMacaulay §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DirectSummandsAndBigCohenMacaulay) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Compatible root system (prime-to-p roots of a pseudouniformizer)
@@ -948,6 +961,7 @@ Needed by 1 paper (not checked):
 On a pro-étale site, the completed integral coefficient sheaf is Ẑ_ℓ=lim_n Z/ℓ^n and its rational counterpart is Q̂_ℓ=Ẑ_ℓ[1/ℓ]. Completed ℓ-adic cohomology means derived global sections of these sheaves, not cohomology of discrete constant Z_ℓ or Q_ℓ sheaves.
 
 Built on: Derived global sections; Pro-étale site of a rigid-analytic space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalAdicEtaleCohomology §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomology) (narrower); [ClassicalAdicEtaleCohomologyPartII §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomologyPartII) (narrower); [HodgeTateAndCanonicalSubgroups §6.34](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (wider); [EnhancedDerivedSheaves §E4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bogdan Zavyalov, *Mod-p Poincaré Duality in p-adic analytic geometry*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.2): as Completed p-adic coefficient sheaves and cohomology (ℓ=p on rigid spaces)
@@ -958,6 +972,7 @@ Also: S_Γ; locally complex hyperbolic variety.
 For a lattice Γ⊂PU(1,n), a complex ball quotient is the analytic quotient Γ\B^n, equipped with its compatible normal quasi-projective algebraic structure. A torsion-free lattice gives a smooth quotient with universal covering B^n; finite stabilizers are permitted in the general quotient.
 
 Built on: Complex analytification; Lattice in a Lie group; Projective unitary group; Quasi-projective variety.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BallQuotientsAndComplexHyperbolicLattices §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (same); [BallQuotientsAndComplexHyperbolicLattices §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower); [BallQuotientsAndComplexHyperbolicLattices §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Algebraic complex ball quotient and uniformization (torsion-free lattices, n>1)
@@ -967,6 +982,7 @@ Needed by 1 paper (not checked):
 The local complex dimension of a complex analytic space is the Krull dimension of its local analytic ring, and the dimension of the space is the supremum of its local dimensions. For a pure n-dimensional ambient space and a pure d-dimensional analytic subspace, codimension is n−d; algebraic varieties use their local algebraic rings and agree with analytification.
 
 Built on: Complex analytic subset; Complex analytification.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexComparisonPartII §C0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [ComplexKahlerGeometry §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Complex dimension and codimension (algebraic and analytic dimensions in ball-quotient intersections)
@@ -976,6 +992,7 @@ Needed by 1 paper (not checked):
 On a complex n-manifold with positive (1,1)-form ω and real (1,1)-form χ, the complex k-Hessian equation is (χ+i∂∂̄u)^k∧ω^{n−k}=fω^n, with eigenvalues of ω^{-1}(χ+i∂∂̄u) in Γ_k. With σ_k the unnormalized elementary symmetric polynomial, the left-hand ratio is σ_k(λ)/binomial(n,k), which fixes the normalization of f.
 
 Built on: Dolbeault operator; Gårding cone; Hermitian volume form; Real (1,1)-form; Relative Hermitian endomorphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexHessianEquations §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower); [ComplexHessianEquations §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Complex k-Hessian equation (Kähler backgrounds χ+tω and right-hand side c_t^k exp(kF_t))
@@ -985,6 +1002,7 @@ Needed by 1 paper (not checked):
 On B^n⊂C^n the complex hyperbolic metric is the Hermitian metric with coefficients g_{i j̄}=c(δ_ij/(1−|z|²)+z̄_i z_j/(1−|z|²)²), for a fixed c>0. Its real part is a Riemannian metric invariant under PU(1,n), so it descends to torsion-free ball quotients.
 
 Built on: Complex ball quotient; Projective unitary group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BallQuotientsAndComplexHyperbolicLattices §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (same); [RealSemisimpleLieGroups §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [BallQuotientsAndComplexHyperbolicLattices §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Canonical complex hyperbolic metric (metric on ball quotients; curvature scale unrestricted)
@@ -995,6 +1013,7 @@ Also: Hermitian Laplacian; Canonical Laplacian.
 For a Hermitian form ω=i g_{j k̄}dz^j∧dz̄^k, the complex Laplacian is Δ_ωu=tr_ω(i∂∂̄u)=g^{j k̄}∂_j∂_{k̄}u. It equals n(i∂∂̄u∧ω^{n−1})/ω^n; on an almost complex manifold the analogous canonical operator uses the (1,1) part of d acting on ∂̄u.
 
 Built on: Dolbeault operator; Hermitian volume form; Relative Hermitian endomorphism.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexHessianEquations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, *On L^infinity estimates for fully non-linear partial differential equations*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.6): as Complex Laplacian (Hermitian and canonical almost-Hermitian versions)
@@ -1004,6 +1023,7 @@ Needed by 1 paper (not checked):
 For a real (1,1)-form χ on a complex n-manifold, the classical complex Monge–Ampère equation prescribes (χ+i∂∂̄u)^n=fΩ for a positive volume form Ω and a real C² function u. The elliptic branch requires χ+i∂∂̄u>0; relative to Ω=ω^n the equation is det(ω^{-1}(χ+i∂∂̄u))=f.
 
 Built on: Dolbeault operator; Hermitian volume form; Real (1,1)-form; Relative Hermitian endomorphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexHessianEquations §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower); [ComplexHessianEquations §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Complex Monge–Ampère equation (f=c_t^n exp(nF_t), Kähler elliptic branch)
@@ -1013,6 +1033,7 @@ Needed by 1 paper (not checked):
 Also: CM.  
 A g-dimensional abelian variety in characteristic zero has complex multiplication if its geometric rational endomorphism algebra contains a commutative semisimple Q-algebra of dimension 2g. For an elliptic curve over C this is equivalent to its endomorphism ring being larger than Z, with rational endomorphism algebra an imaginary quadratic field.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EllipticCurves §Layer 1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower); [ShimuraVarieties §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Complex multiplication (complex elliptic curves)
@@ -1022,6 +1043,7 @@ Needed by 1 paper (not checked):
 For a simply connected Enriques surface Y in characteristic two, let X̃ be the normalization of its canonical cover and let D be the conductor divisor on X̃. The conductrix is the unique effective divisor C on Y whose pullback to X̃ is D; 2C is the biconductrix.
 
 Built on: Canonical cover of an Enriques surface; Conductor divisor; Enriques surface; Étale simply connected scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnriquesSurfacesAndIntegralNonexistence §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence) (same).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Conductrix (characteristic-two simply connected Enriques surface)
@@ -1032,6 +1054,7 @@ Also: Closed conical subset.
 A subset C of a vector bundle E→X is conical if it is invariant under the fiberwise action of G_m by scalar multiplication. A closed conical subset is additionally Zariski closed, so its closure includes the relevant zero vectors; this is a property of the subset, without multiplicities.
 
 Built on: Vector bundle.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SheafConvolutionOnAbelianVarieties §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties); [SpringerResolutionAndCharacteristicCycles §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles); [LanglandsParameterStacks §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Conical subset (closed conical subsets of an algebraic cotangent bundle)

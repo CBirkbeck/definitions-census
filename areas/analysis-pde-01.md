@@ -295,6 +295,7 @@ Needed by 1 paper (not checked):
 Also: Polyhomogeneous symbol.  
 A classical symbol of order m on a coordinate domain is a smooth a(x,ξ) with an asymptotic expansion ∑_{j≥0}a_{m−j}(x,ξ), whose terms are positively homogeneous of degree m−j for large |ξ|. After subtracting the first N terms, all derivatives satisfy |∂_x^α∂_ξ^β r_N|≤C_{K,α,β,N}⟨ξ⟩^{m−N−|β|} for x in compact K; the leading homogeneous term is the principal symbol.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PseudodifferentialOperators §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (wider).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Classical symbol (order zero, positive one-dimensional frequency, smooth parameters t,s)
@@ -305,6 +306,7 @@ Also: Collision difference.
 For an additive one-particle observable h and a binary collision (v,w)↦(v′,w′), the collision increment is Δh=h(x,v′)+h(x,w′)−h(x,v)−h(x,w). Thus its sign is post-collision minus pre-collision, and for observables depending on time that variable is held fixed.
 
 Built on: Elastic binary collision.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HardSphereDynamicsAndKineticLimits §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Collision increment (local hard-sphere collisions)
@@ -315,6 +317,7 @@ Also: Scattering measure; Hard-sphere collision kernel.
 For a nonnegative measurable collision kernel B, the local binary collision measure is dx dv dw B(v,w,ω)dω, with both particles at the same position x; equivalently the two-position version is supported on x₁=x₂. For equal hard spheres use B=((v−w)·ω)_+ and ordinary surface area on S^{d−1}, while the conditional one-particle measure holds x,v fixed.
 
 Built on: Elastic binary collision.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HardSphereDynamicsAndKineticLimits §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits); [HardSphereDynamicsAndKineticLimits §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Collision measure (positive normal relative speed, full sphere)
@@ -325,6 +328,7 @@ Also: Compact module operator; Hilbert-module compact operator.
 For right Hilbert B-modules E,F, define θ_{η,ξ}(ζ)=η⟨ξ,ζ⟩ for ξ,ζ∈E and η∈F. The compact Hilbert-module operators K_B(E,F) are the operator-norm closure of the linear span of these adjointable rank-one module maps.
 
 Built on: Adjointable operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModules §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Compact module operator (general)
@@ -335,6 +339,7 @@ Also: Completely bounded isomorphism.
 A complete isomorphism of operator spaces is a linear bijection T such that both T and T^{-1} are completely bounded. Its complete distortion is ‖T‖_cb‖T^{-1}‖_cb, so equivalent norms under this convention have constants uniform at every matrix level.
 
 Built on: Completely bounded map.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CStarAlgebras §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras).  
 Needed by 1 paper (not checked):
 
 - [José M. Conde-Alonso, Adrián M. González-Pérez, Javier Parcet, Eduardo Tablate, *Schur multipliers in Schatten-von Neumann classes*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.5): as Complete isomorphism (Schatten-amplified row–column square-function comparison)
@@ -345,6 +350,7 @@ Also: Completely bounded operator; cb map.
 For operator spaces E,F and a linear map T:E→F, let T^{(m)}:M_m(E)→M_m(F) act entrywise. The map is completely bounded if ‖T‖_cb=sup_{m≥1}‖T^{(m)}‖ is finite; for canonical Schatten operator spaces the same norm can be tested using the corresponding S_p matrix amplifications.
 
 Built on: Schatten amplification.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarAlgebras §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (same); [SchattenClassesAndSchurMultipliers §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchattenClassesAndSchurMultipliers) (narrower).  
 Needed by 1 paper (not checked):
 
 - [José M. Conde-Alonso, Adrián M. González-Pérez, Javier Parcet, Eduardo Tablate, *Schur multipliers in Schatten-von Neumann classes*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.5): as Completely bounded map (maps between canonical Schatten p-spaces)
@@ -355,6 +361,7 @@ Also: Gauge potential.
 A connection on a principal G-bundle is represented in each local trivialization by a Lie-algebra-valued one-form A, with the local forms related by the gauge transformation law. On a trivial bundle a chosen global trivialization gives a single A=A_α dx^α, and weak connections use forms of specified Sobolev regularity for which the curvature and transition laws are meaningful.
 
 Built on: Local Sobolev space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [YangMillsConnectionsAndCaloricGauge §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [YangMillsConnectionsAndCaloricGauge §Connections and gauge transformations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [SmoothBundlesConnections §B3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Connection form (global H¹_loc gauge potential on R^{1+4} or R⁴)
@@ -364,6 +371,7 @@ Needed by 1 paper (not checked):
 A connection defines a covariant derivative ∇^A on sections of each associated vector bundle, satisfying the Leibniz rule with scalar functions. For the adjoint bundle in a local trivialization D_α B=∂_α B+[A_α,B]; for bundle-valued tensors one also includes the background tensor connection, and weak coefficients are differentiated distributionally.
 
 Built on: Connection form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [YangMillsConnectionsAndCaloricGauge §Connections and gauge transformations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [SmoothBundlesConnections §B3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Covariant derivative (adjoint-valued fields on flat Minkowski spacetime)
@@ -373,6 +381,7 @@ Needed by 1 paper (not checked):
 Also: Stationary point.  
 A critical point of a differentiable real-valued function on a smooth manifold is a point where its full differential vanishes. At a boundary point one must specify whether this refers to the tangential restriction or to a differentiable extension; here the latter convention is used whenever an extension is prescribed.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MorseTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Critical point (interior and open-edge points of a triangle, using even reflection at edges)
@@ -383,6 +392,7 @@ Also: Log-Laplace functional.
 For a random measure Ξ, the cumulant-generating functional is K(h)=log E exp(∫h dΞ), on test functions for which this expectation is finite. For a point process its expansion in powers of exp(h)−1 uses factorial cumulant measures, and a chosen intensity μ may be used to normalize K by μ^{-1}.
 
 Built on: Factorial cumulant.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Cumulant-generating functional (μ_ε^{-1} log-Laplace functional of the particle-path counting measure)
@@ -393,6 +403,7 @@ Also: Field strength; Curvature tensor.
 The curvature of a connection A is the adjoint-bundle-valued two-form F=dA+(1/2)[A∧A]. In coordinates F_αβ=∂_αA_β−∂_βA_α+[A_α,A_β], with weak derivatives when needed; the connection is flat when F=0.
 
 Built on: Connection form.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [YangMillsConnectionsAndCaloricGauge §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [YangMillsConnectionsAndCaloricGauge §Connections and gauge transformations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Curvature form (weak spatial or spacetime connection)
@@ -403,6 +414,7 @@ Also: Scattering coefficient; Dirac scattering function.
 For a real locally integrable half-line potential f, let G(t,z) solve G′=[[0,e^{−2izt}f(t)],[e^{2izt}f(t),0]]G with G(0,z)=I, and set a(t,z)=G₂₂(t,z), b(t,z)=G₂₁(t,z). Equivalently, for the Dirac fundamental matrix M=[[A,B],[C,D]], put E=A−iC, Ẽ=B−iD and a=e^{itz}(E+iẼ)/2, b=e^{itz}(E−iẼ)/2; G=[[a#,b#],[b,a]] with h#(z)=conjugate(h(conjugate(z))).
 
 Built on: Dirac system; Fundamental matrix.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (wider).  
 Needed by 1 paper (not checked):
 
 - [Alexei Poltoratski, *Pointwise convergence of the non-linear Fourier transform*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.4): as Scattering coefficient (real potential and the a,b normalization used by the half-line transform)
@@ -412,6 +424,7 @@ Needed by 1 paper (not checked):
 Also: One-dimensional Dirac system; Real Dirac system.  
 A one-dimensional Dirac system is a first-order spectral equation JX′+QX=zX, with J=[[0,1],[-1,0]] and a locally integrable self-adjoint 2×2 potential Q on an interval. Solutions are locally absolutely continuous and satisfy the equation almost everywhere; the real scalar-potential convention has Q=[[0,f],[f,0]] with real f.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [UnboundedOperators §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexei Poltoratski, *Pointwise convergence of the non-linear Fourier transform*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.4): as Dirac system (real f on the half-line, integrable up to zero)
@@ -422,6 +435,7 @@ Also: Deformation of a domain.
 A deformation of a smooth domain is a family of boundary embeddings γ_t of a fixed manifold, with prescribed regularity in t and the boundary variables, whose images bound domains Ω_t. It is trivial up to ambient isometry when Ω_t=I_t(Ω_0) for ambient isometries I_t; spectral rigidity in a class means that every isospectral deformation in that class is trivial.
 
 Built on: Isospectrality; Smooth domain.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Deformation of a domain (C¹ parameter families of smooth planar domains in a C⁸ neighborhood)
@@ -432,6 +446,7 @@ Also: Eccentricity.
 For a nondegenerate ellipse with semiaxes a≥b>0, its eccentricity is e=√(1−b²/a²). Equivalently it is the ratio of the center-to-focus distance to the major semiaxis, and it lies in [0,1), with e=0 for a circle.
 
 Built on: Ellipse.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [IntegrableSystems §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Eccentricity (major semiaxis normalized to one)
@@ -441,6 +456,7 @@ Needed by 1 paper (not checked):
 Also: Hard-sphere scattering law; Specular binary collision.  
 For two smooth hard particles of masses m₁,m₂, contact normal ω, and velocities v,w, an elastic collision sends v to v−(2m₂/(m₁+m₂))((v−w)·ω)ω and w to w+(2m₁/(m₁+m₂))((v−w)·ω)ω. Positions remain fixed at impact; this is the frictionless normal reflection law conserving total momentum and kinetic energy.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Elastic binary collision (equal-mass hard spheres)
@@ -449,6 +465,7 @@ Needed by 1 paper (not checked):
 
 An ellipse is the image of the unit circle under an invertible affine map of the Euclidean plane; in principal coordinates its boundary is x²/a²+y²/b²=1 for a,b>0. The associated elliptical domain is the bounded open interior, and the closed elliptical region includes the boundary.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DifferentialGeometry §Layer 5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry); [EllipticIntegrals §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticIntegrals); [MathematicalBilliards §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Ellipse (open elliptical billiard domain and its parametrized boundary)
@@ -459,6 +476,7 @@ Also: Fluctuation field; Centered empirical fluctuation.
 For a random empirical measure π_a=a^{-1}∑_iδ_{Z_i}, its centered fluctuation field at central-limit scale is ζ_a=√a(π_a−Eπ_a). It acts on a test function h by a^{-1/2}(∑_i h(Z_i)−E∑_i h(Z_i)), with the distribution space and class of tests specified separately.
 
 Built on: Empirical measure.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HardSphereDynamicsAndKineticLimits §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Fluctuation field (time-dependent hard-sphere empirical field with a=μ_ε)
@@ -467,6 +485,7 @@ Needed by 1 paper (not checked):
 
 For a finite configuration z₁,…,z_N and a specified positive scale a, its empirical measure is a^{-1}∑_{i=1}^Nδ_{z_i}. With a=N>0 it is a probability measure; other normalizations give a finite positive measure of mass N/a, and an empty configuration gives the zero measure.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Empirical measure (random N and deterministic scale μ_ε along hard-sphere trajectories)
@@ -476,6 +495,7 @@ Needed by 1 paper (not checked):
 Also: Neumann reflection.  
 For a function u defined on one side of a hyperplane H, its even reflection extension equals u on that side and u∘r_H on the other side, where r_H is orthogonal reflection across H. Boundary values, when needed, are given by the trace or a specified continuous representative; regularity and preservation of a PDE across H require additional hypotheses.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PseudoholomorphicCurveAnalysis §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Even reflection extension (Neumann eigenfunction reflected across an open triangle side)
@@ -485,6 +505,7 @@ Needed by 1 paper (not checked):
 Also: Nonautonomous propagator; Linearized Boltzmann propagator.  
 For a time-dependent family of linear generators L_t on specified spaces, an evolution family U(t,s), t≥s, maps initial data at s to solutions of ∂_t u=L_tu and satisfies U(s,s)=I and U(t,r)U(r,s)=U(t,s). Its dual acts on tests and satisfies ∂_sU*(t,s)ψ+L_s*U*(t,s)ψ=0, wherever the equations have their specified weak or strong meaning.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ExponentialIntegrators §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExponentialIntegrators) (narrower); [DiracScatteringAndNonlinearFourierTransform §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Linearized Boltzmann propagator (linearized Boltzmann evolution in Gaussian-weighted spaces)
@@ -494,6 +515,7 @@ Needed by 1 paper (not checked):
 A C*-algebra A is exact if for every closed two-sided ideal J in a C*-algebra B the sequence 0→A⊗_min J→A⊗_min B→A⊗_min(B/J)→0 is exact. The tensor products and maps are the spatial completions of the algebraic ones.
 
 Built on: Minimal C*-tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarAlgebras §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Exact C*-algebra (general)
@@ -504,6 +526,7 @@ Also: Truncated correlation function; Ursell function; Factorial cumulant measur
 For factorial moment measures α^{(n)}, the nth factorial cumulant measure is κ^{(n)}=∑_π(−1)^{|π|−1}(|π|−1)! ⊗_{B∈π}α^{(|B|)}, where π runs over partitions of {1,…,n} and each factor occupies its block coordinates. If densities exist these are the truncated correlation or Ursell functions, and further powers of an intensity may be used for rescaling.
 
 Built on: Factorial moment measure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Factorial cumulant (μ_ε^{n−1} times the cumulant of rescaled path correlations)
@@ -513,6 +536,7 @@ Needed by 1 paper (not checked):
 Also: Factorial moment measure of a point process; Correlation measure; n-point correlation function.  
 For a random point configuration Ξ=∑_iδ_{Z_i} on a measurable space, its nth factorial moment measure α^{(n)} is characterized by ∫h dα^{(n)}=E∑_{i₁,…,i_n distinct}h(Z_{i₁},…,Z_{i_n}) for nonnegative measurable h. If a reference product measure is fixed, its density when it exists is the n-point correlation function; an intensity scale μ gives the rescaled measure μ^{−n}α^{(n)}.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpatialPointProcessFoundations §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (same); [HardSphereDynamicsAndKineticLimits §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Correlation function (rescaled phase-space correlation densities F_n^ε); Trajectory correlation measure (rescaled factorial moment measures of full particle paths)
@@ -523,6 +547,7 @@ Also: Faithful trace.
 A tracial state τ on a C*-algebra is faithful if τ(a*a)=0 implies a=0. Equivalently, it is strictly positive on every nonzero positive element.
 
 Built on: Tracial state.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AmenableTracesOnCStarAlgebras §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Faithful trace (general)

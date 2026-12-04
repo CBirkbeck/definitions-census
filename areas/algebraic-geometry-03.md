@@ -8,6 +8,7 @@ Also: p-adic Mumford–Tate group (monodromy convention).
 For a representation ρ:Γ→G(E) into an algebraic group over a field E, the algebraic monodromy group is the Zariski closure of ρ(Γ) in G. Its identity component is the connected algebraic monodromy group. A change of trivialization conjugates this subgroup; it need not be the Mumford–Tate group of a Hodge structure.
 
 Built on: Reductive group scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticGaloisRepresentations §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same); [PadicHodgeTheoryPartII §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, Dong Gyu Lim, Yujie Xu, *The connected components of affine Deligne–Lusztig varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-2): as p-adic Mumford–Tate group (identity component of the Zariski closure of a crystalline Galois image)
@@ -18,6 +19,7 @@ Also: Connected Hodge manifold.
 For a connected Mumford–Tate domain D and an arithmetic subgroup Γ of its adjoint rational acting group preserving D, the connected Hodge variety is the complex analytic quotient Γ\D. With torsion-free Γ it is a complex manifold; the terminology does not assert that the quotient is algebraic.
 
 Built on: Mumford–Tate domain; Arithmetic subgroup.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Connected Hodge variety (torsion-free arithmetic quotient of the generic Mumford–Tate domain)

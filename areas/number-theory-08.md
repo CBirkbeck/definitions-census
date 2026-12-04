@@ -589,6 +589,7 @@ Also: Whittaker–Speh–Shalika model.
 For a representation of GL(kc), a (k,c)-functional is a linear functional transforming under the unipotent radical with k blocks of size c by ψ(Σ tr(u_i,i+1)). A representation of type (k,c) has a one-dimensional space of these functionals and no nonzero generalized Whittaker coefficient for a larger or incomparable orbit than (k^c); its (k,c)-model is the image v↦(g↦ℓ(π(g)v)).
 
 Built on: Generalized Speh representation; Unipotent orbit.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicLFunctionsAndLocalFactorsPartII §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactorsPartII) (same); [AutomorphicLFunctionsAndLocalFactorsPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactorsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuanqing Cai, Solomon Friedberg, Eyal Kaplan, *Doubling constructions: Global functoriality for non-generic cuspidal representations*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.2): as (k,c)-model (GL(kc), rectangular orbit and trace character)
@@ -599,6 +600,7 @@ Also: Deligne 1-motive.
 A 1-motive over a base S is a complex [Y→G] in cochain degrees -1 and 0, where Y is an étale locally constant free finite-rank Z-sheaf and G is an extension of an abelian scheme by a torus. Morphisms are compatible morphisms of these two-term complexes, and the dual uses the dual abelian scheme and the lattice/torus duality with the associated biextension data. A polarized variant includes a compatible map to the dual inducing a polarization on the abelian part; lattice rigidification, level and the positivity data for a degeneration are additional structures.
 
 Built on: Algebraic torus; Abelian scheme; Semiabelian scheme; Polarization of an abelian scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraCompactifications §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications) (narrower); [NeronModelsAndSemistableAbelianVarieties §3.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Vincent Pilloni, *Higher coherent cohomology and p-adic modular forms of singular weights*, Duke Mathematical Journal (2020)](https://projecteuclid.org/journals/duke-mathematical-journal/volume-169/issue-9/Higher-coherent-cohomology-and-p--adic-modular-forms-of/10.1215/00127094-2019-0075.full): as 1-motive (polarized and level-rigidified relative 1-motives in toroidal boundary charts)
@@ -608,6 +610,7 @@ Needed by 1 paper (not checked):
 An Anderson A-module is A-finite if its associated dual Anderson motive is finitely generated over A⊗F for a perfect coefficient extension F. It is a finiteness condition on the column-vector dual motive, distinct from the abelian condition on the ordinary motive.
 
 Built on: Anderson module; Dual Anderson motive.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bruno Anglès, Tuan Ngo Dac, Floric Tavares Ribeiro, *A class formula for admissible Anderson modules*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/229-2): as A-finite Anderson module (general)
@@ -617,6 +620,7 @@ Needed by 1 paper (not checked):
 For an abelian variety A over a finite extension K of Q_p, the abelian logarithm log_A:A(K)→Lie(A)(K) is the homomorphism extending the formal-group logarithm near the identity. It is obtained by multiplying a point into that neighborhood and dividing its logarithm by the multiplier, and pairing with an invariant differential gives the corresponding abelian integral.
 
 Built on: Abelian scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnabelianGeometryAndNonabelianChabauty §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (same); [ColemanIntegrationPartII §4.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ColemanIntegrationPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Jennifer S. Balakrishnan, Netan Dogra, J. Steffen Müller, Jan Tuitman and Jan Vonk, *Explicit Chabauty–Kim for the split Cartan modular curve of level 13*, Annals of Mathematics 189 (2019)](https://arxiv.org/abs/1711.05846): as Abelian logarithm (general)
@@ -626,6 +630,7 @@ Needed by 1 paper (not checked):
 An abelian variety A over a number field F is of GL2-type if End_F(A) tensor Q contains a number field E of degree dim(A), with that action retained when specified as part of the datum. The primitive GL2-type convention additionally requires A to be simple over F; it does not require geometric simplicity.
 
 Built on: Abelian scheme; Simple abelian variety.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmallRamificationAndAbelianVarietyBaseCases §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmallRamificationAndAbelianVarietyBaseCases) (same); [EllipticCurveModularityPartIIGL2TypeAbelianVarieties §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurveModularityPartIIGL2TypeAbelianVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chandrashekhar Khare and Jean-Pierre Wintenberger, *Serre’s modularity conjecture (I)*, Inventiones mathematicae 178 (2009), 485–504](https://www.math.ucla.edu/~shekhar/papers/results.pdf): as Abelian variety of GL2-type (simple A/Q, primitive GL2-type in the paper’s convention)
@@ -636,6 +641,7 @@ Also: Absolute rank.
 The absolute rank of a connected reductive group G over k is the dimension of a maximal torus of G over an algebraic closure of k. Equivalently it is the rank of the character lattice of that torus; it is invariant under field extension and includes the central torus directions.
 
 Built on: Reductive group scheme; Maximal torus.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GroupSchemesOverABase §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (wider).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin, Keerthi Madapusi Pera, Sug Woo Shin, *Honda-Tate theory for Shimura varieties*, Duke Mathematical Journal (2022)](https://people.math.harvard.edu/~kisin/preprints.html): as Absolute rank (general)
@@ -645,6 +651,7 @@ Needed by 1 paper (not checked):
 A cuspidal automorphic representation over a global function field with full finite constant field is absolutely cuspidal if its automorphic base change to every finite extension of the constant field remains cuspidal. The base-change objects are taken with the isobaric convention, so being cuspidal excludes any nontrivial isobaric decomposition.
 
 Built on: Cuspidal automorphic representation; Automorphic base change.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hongjie Yu, *Comptage des systèmes locaux ℓ-adiques sur une courbe*, Annals of Mathematics 197 (2023), no. 2](https://annals.math.princeton.edu/2023/197-2/p01): as Absolutely cuspidal automorphic representation (unramified GL_n over global function fields)
@@ -654,6 +661,7 @@ Needed by 1 paper (not checked):
 The intersection number of integrable adelic line bundles is the continuous extension of intersection on projective models, obtained by taking limits along boundary-Cauchy approximations. It uses d factors on an absolute d-dimensional model, or dim(X)+1 over a global field, with finite-extension and base-degree normalizations explicitly fixed.
 
 Built on: Adelic line bundle; Arithmetic intersection number; Intersection number of line bundles; Nef adelic line bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Xinyi Yuan, *Arithmetic bigness and a uniform Bogomolov-type result*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.2): as Intersection number of integrable adelic line bundles (integrable adelic bundles on quasi-projective and global-field varieties)
@@ -663,6 +671,7 @@ Needed by 1 paper (not checked):
 An adelic zero-cycle on a variety X over a global field is a family z_v in Z_0(X_(K_v)) satisfying the integral-support condition at almost all finite places relative to an integral model. At such places every closed point in the support must extend to an integral point over the valuation ring of its residue-field extension; for proper X this condition is automatic, giving the full product of local zero-cycle groups.
 
 Built on: Adelic point group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeightsRationalPointsAndObstructions §2.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions).  
 Needed by 1 paper (not checked):
 
 - [Yonatan Harpaz and Olivier Wittenberg, *On the fibration method for zero-cycles and rational points*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p05): as Adelic zero-cycle (unrestricted product for a proper variety)
@@ -673,6 +682,7 @@ Also: I-completely smooth algebra; p-completely smooth algebra.
 For a finitely generated ideal I⊂A, an A-algebra B is I-completely smooth if it is derived I-complete and B⊗ᴸ_A A/I is a discrete smooth A/I-algebra. Replacing smooth by étale defines the I-completely étale variant.
 
 Built on: Derived adic completion; Derived tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomology §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower); [DerivedDeRhamCohomology §1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Adically completely smooth algebra (p-adically complete algebras)
@@ -683,6 +693,7 @@ Also: Zhang admissible canonical bundle.
 The admissible canonical line bundle is the relative dualizing line equipped with the Arakelov metric at archimedean places and Zhang’s admissible metric at nonarchimedean places. For a smooth genus-g family with g>1, its rational adelic class can be specified by L̄/(4g(g−1))+π*⟨L̄,L̄⟩/(64g²(g−1)⁴), where L̄=i_ω*Θ̄ and Θ̄ is the canonical twice-theta bundle.
 
 Built on: Abel–Jacobi morphism; Adelic line bundle; Canonical adelic metric; Deligne pairing; Rational line bundle; Relative dualizing sheaf of a curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (same); [ArakelovGeometryAndAbelianHeightsPartII §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (same); [ArakelovGeometryAndAbelianHeightsPartII §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xinyi Yuan, *Arithmetic bigness and a uniform Bogomolov-type result*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.2): as Admissible canonical adelic bundle (genus g>1 relative curves and global-field fibers)
@@ -692,6 +703,7 @@ Needed by 1 paper (not checked):
 An admissible cover is a finite morphism between nodal curves, with specified smooth markings on the target, whose node preimage is exactly the source nodes and which is étale off nodes and markings. Étale locally it has the form x=u^e at a marking and (x,y)=(u^r,v^r), uv=a, xy=a^r at a node, with the ramification orders invertible in the tame setting. Connectedness of the source and stability of the pointed target are imposed when required by the moduli problem.
 
 Built on: Stable curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnabelianGeometryAndNonabelianChabauty §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower); [InverseGaloisAndArithmeticFundamentalGroups §IG.5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Admissible cover (connected source curves and stable pointed targets)
@@ -702,6 +714,7 @@ Also: Crystalline-admissible filtered Frobenius module.
 A filtered Frobenius module D is crystalline-admissible if its crystalline realization V_cris(D) has Q_p-dimension equal to dim_(K_0)D. Equivalently under the standard Fontaine comparison hypotheses it is the filtered crystalline period module of a crystalline representation; this is an admissibility condition, rather than a definition by slope inequalities.
 
 Built on: Crystalline realization of a filtered Frobenius module.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Laurent Fargues and Jean-Marc Fontaine, *Courbes et fibrés vectoriels en théorie de Hodge p-adique*, Astérisque 406 (2018)](https://www.imo.universite-paris-saclay.fr/~fontaine/courbe.pdf): as Admissible filtered Frobenius module (dimension criterion for V_cris over a p-adic Hodge base)
@@ -711,6 +724,7 @@ Needed by 1 paper (not checked):
 An action of a finite group on a scheme is admissible if every orbit is contained in an affine open subscheme. For an ind-scheme impose a compatible version on the chosen finite-type invariant stages; this is the geometric quotient convention for admissibility.
 
 Built on: Ind-scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicCoefficientsAndComparisonsPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower); [LefschetzPencilsAndVanishingCycles §0.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Appendix A jointly with Gus Lonergan, *Smith theory and cyclic base change functoriality*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34): as Admissible finite-group action (actions with affine neighborhoods of every orbit, also on bounded ind-quasiprojective stages)
@@ -720,6 +734,7 @@ Needed by 1 paper (not checked):
 An admissible G-cover is an admissible cover equipped with a G-action over the target which makes it a G-torsor away from the nodes and marked branch points and whose node actions are balanced. In the tame version |G| is invertible on the base, and the choice of right or left action and connectedness of the source are specified as part of the moduli convention.
 
 Built on: Admissible cover; Balanced action at a node; Finite étale torsor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Admissible G-cover (right action, |G| invertible, connected source and balanced nodes)
@@ -729,6 +744,7 @@ Needed by 1 paper (not checked):
 Also: Schinzel tuple; Polynomial tuple with no local obstruction; Bouniakowsky polynomial.  
 A finite tuple (P₁,…,P_r) of integer polynomials is admissible if for every rational prime ℓ there exists a residue a∈F_ℓ with ∏_i P_i(a)≠0. Equivalently no prime is a fixed divisor of the product; a prime-producing convention may additionally require positive leading coefficients, while irreducibility and distinctness are separate conditions.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SieveMethodsAndPrimePatterns §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SieveMethodsAndPrimePatterns) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexei N. Skorobogatov, Efthymios Sofos, *Schinzel Hypothesis on average and rational points*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-2): as Bouniakowsky polynomial (one polynomial with positive leading coefficient; no irreducibility requirement); Schinzel tuple (tuple with positive leading coefficients; no irreducibility or distinctness requirement)
@@ -739,6 +755,7 @@ Also: Normalized admissible self-intersection.
 For a curve over a global field, the admissible self-intersection is the intersection ω̄_a² of its admissibly metrized dualizing bundle on an arithmetic or geometric model. Divide by [K:Q] in the number-field normalization; over a function field degrees are relative to the constant field, and a model over an auxiliary finite extension is divided by that extension degree.
 
 Built on: Adelic intersection number; Admissible canonical line bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Xinyi Yuan, *Arithmetic bigness and a uniform Bogomolov-type result*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.2): as Normalized admissible self-intersection (global-field curves, normalized across extensions)
@@ -748,6 +765,7 @@ Needed by 1 paper (not checked):
 For a maximal F-split torus S in a reductive group over a discretely valued field, an enlarged affine apartment is an affine space under X_*(S) tensor R equipped with the affine-root hyperplanes defined by the root-group valuations. The reduced apartment quotients the central split directions, and its facets are the connected strata with prescribed zero and sign sets of affine roots.
 
 Built on: Maximal torus; Cocharacter; Valued root datum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same); [ReductiveGroupsPartII §RG2.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin, Georgios Pappas, Rong Zhou, *Integral models of Shimura varieties with parahoric level structure, II*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Affine apartment (apartments for parahoric integral models)
@@ -757,6 +775,7 @@ Needed by 1 paper (not checked):
 Let F be a nonarchimedean local field, L its completed maximal unramified extension with Frobenius sigma, G a connected reductive F-group, and K a sigma-stable parahoric subgroup of G(L). For b in G(L) and a double coset K w K, the affine Deligne–Lusztig set is X_w(b)={gK : g^(-1)b sigma(g) lies in K w K}; at hyperspecial level w=mu(pi) is specified by a cocharacter and one writes X_mu(b).
 
 Built on: Completed maximal unramified extension; Parahoric subgroup; Cocharacter.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeckeStacksAndLocalShtukasPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (wider); [HeckeStacksAndLocalShtukasPartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin, *Mod p points on Shimura varieties of abelian type*, Journal of the American Mathematical Society (2017)](https://people.math.harvard.edu/~kisin/preprints.html): as Affine Deligne–Lusztig set (unramified G, hyperspecial K, lambda=-mu or sigma(mu inverse))
@@ -766,6 +785,7 @@ Needed by 1 paper (not checked):
 Fix b∈G(L), Frobenius σ and a σ-stable parahoric K, and let Z be a specified union of Schubert strata in LG/L+𝒢_K. The affine Deligne–Lusztig space X_Z(b) is the locus of gL+𝒢_K for which g⁻¹bσ(g) lies in the preimage of Z in LG, using the reduced locally closed or closed structure as appropriate, and the perfect-scheme structure in the Witt-vector setting. For a single relative position write X_w(b), and for Z indexed by Adm({μ})_K write X({μ},b)_K.
 
 Built on: Affine flag variety; Schubert cell; Admissible set; Kottwitz set.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeckeStacksAndLocalShtukasPartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (same); [HeckeStacksAndLocalShtukasPartII §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (narrower); [GeometricSatakeAndFusion §0.37](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pol van Hoften, appendix by Rong Zhou, *Mod p points on Shimura varieties of parahoric level*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Affine Deligne–Lusztig variety (μ-bounded perfect scheme in a mixed-characteristic parahoric affine flag variety)
@@ -776,6 +796,7 @@ Also: Partial affine flag variety; Witt-vector affine flag variety.
 For a parahoric group scheme 𝒢, its affine flag variety is the sheaf quotient LG/L+𝒢 in the topology used for torsor descent. It classifies 𝒢-torsors on the formal local disk with a trivialization on the punctured disk; in equal characteristic use R[[t]]⊂R((t)), and in the mixed-characteristic perfect setting use W(R)⊂W(R)[1/p].
 
 Built on: Parahoric group scheme; Loop group; Principal G-bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricSatakeAndFusion §0.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (same); [GeometricSatakeAndFusion §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (same); [GeometricSatakeAndFusion §0.29](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [SheafTheoreticSmithTheory §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower); [FormalConnectionsOpers §3A.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pol van Hoften, appendix by Rong Zhou, *Mod p points on Shimura varieties of parahoric level*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Affine flag variety (mixed-characteristic perfect Witt-vector affine flag variety at parahoric level)
@@ -785,6 +806,7 @@ Needed by 1 paper (not checked):
 In an affine Grassmannian LG/L+G, the affine Schubert variety associated to a dominant cocharacter mu is the reduced closure of the positive-loop orbit of mu(t). More generally affine flag Schubert varieties are the reduced orbit closures indexed by the appropriate affine Weyl double cosets; choose the fpqc, perfect, or v-sheaf realization to match the loop geometry.
 
 Built on: de Rham affine Grassmannian; Loop group; Cocharacter; Affine Weyl group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SheafTheoreticSmithTheory §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower); [GeometricSatakeAndFusion §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §4.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §0.29](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §0.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §0.37](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin, Georgios Pappas, Rong Zhou, *Integral models of Shimura varieties with parahoric level structure, II*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Affine Schubert variety (minuscule generic Schubert locus and its integral closure)

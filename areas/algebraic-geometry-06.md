@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 In a smooth complex ball quotient, a positive-dimensional irreducible closed algebraic subvariety is totally geodesic if its regular locus is totally geodesic for the complex hyperbolic metric, equivalently its second fundamental form vanishes there. For quotients with finite stabilizers the condition is imposed on the regular loci of analytic components of its inverse image in the ball.
 
 Built on: Complex analytic subset; Complex ball quotient; Complex hyperbolic metric.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BallQuotientsAndComplexHyperbolicLattices §12.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (same).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Complex totally geodesic subvariety (torsion-free ball quotients; singular subvarieties allowed)
@@ -16,6 +17,7 @@ Needed by 1 paper (not checked):
 For a vector bundle E and an O_X-linear field θ:E→E⊗D, contraction End(E)→O_X defines tr(θ)∈H^0(X,D). The field is trace-free if this section is zero. For ordinary Higgs fields D is replaced by Ω_X^1; trace-freeness is separate from the integrability condition.
 
 Built on: Higgs bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TopologicalMirrorSymmetryForHitchinSystems §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Trace-free Higgs field (trace of a line-bundle-valued endomorphism on a curve)
@@ -26,6 +28,7 @@ Also: Transgression of a gerbe.
 For an A-banded gerbe G→X with commutative band, its transgression to I_X is the A-torsor of lifts of the universal automorphism. More explicitly, above (x,g) choose locally an object y of the gerbe over x; the lifts of g to y form an A-torsor, and changing y canonically identifies these torsors so that they descend. A character of A turns this torsor into a rank-one local system on inertia.
 
 Built on: Gerbe; Inertia stack; Torsor; Finite locally constant étale sheaf.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometry §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Transgression of a gerbe (root-of-unity gerbes transgressed to coefficient torsors on inertia sectors)

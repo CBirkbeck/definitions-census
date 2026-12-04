@@ -35,6 +35,7 @@
   ul.papers { margin:.4rem 0 0; padding-left:1.2rem; }
   ul.papers li { margin:.25rem 0; font-size:.93rem; }
   .form { color:var(--muted); }
+  .fb { margin-top:.5rem; }
   button.more { font: inherit; display:block; margin:1rem auto 2rem; padding:.5rem 1.2rem; border:1px solid var(--line); border-radius:.4rem; background:var(--card); color:var(--fg); cursor:pointer; }
   footer { max-width:60rem; margin: 1rem auto 3rem; padding:0 1rem; color:var(--muted); font-size:.9rem; }
   button.link { font: inherit; color: var(--accent); background:none; border:none; cursor:pointer; padding:0; text-align:left; text-decoration: underline; }
@@ -44,6 +45,8 @@
 <header>
   <h1>Definitions needed to state recent theorems</h1>
   <p class="lead" id="lead">Loading…</p>
+  <p class="lead">Found a mistake, or something missing? Each entry has a "Report a problem" link, and general comments go
+  <a href="https://github.com/CBirkbeck/definitions-census/issues/new?title=Feedback">here</a> (both open an issue on GitHub, which needs a GitHub account).</p>
   <nav aria-label="View">
     <button type="button" id="tab-defs" aria-pressed="true">Definitions</button>
     <button type="button" id="tab-papers" aria-pressed="false">Papers</button>
@@ -70,7 +73,7 @@
 </footer>
 <script>
 "use strict";
-const PAGE = 60;
+const PAGE = 60, SITE = "https://cbirkbeck.github.io/definitions-census/", ISSUES = "https://github.com/CBirkbeck/definitions-census/issues";
 let DEFS = [], PAPERS = [], BYID = new Map(), view = "defs", shown = PAGE, paper = "";
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
@@ -122,6 +125,10 @@ function card(d) {
     det.append(ul);
   });
   a.append(det);
+  const fb = el("div", "meta fb"), l = el("a", "", "Report a problem with this entry");
+  l.href = ISSUES + "/new?title=" + encodeURIComponent("Entry: " + d.name) + "&body=" + encodeURIComponent(
+    "Entry: " + d.name + "\n" + SITE + "#" + d.id + "\n\nWhat is wrong? (the definition, the other names, the area, a paper that does or does not need it, or what is said about the Tau Ceti roadmaps)\n\n\nWhat should it say? A reference helps.\n");
+  l.rel = "noopener"; fb.append(l); a.append(fb);
   return a;
 }
 
