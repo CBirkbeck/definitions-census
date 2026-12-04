@@ -8,7 +8,7 @@ Also: Approximate tangent line; Approximate tangent plane.
 For an H^k-measurable set E in Euclidean space with locally finite normalized H^k measure, a k-dimensional linear subspace P is an approximate tangent plane at x in the cone sense if the upper k-density is positive and, for every ε>0, r^(-k) H^k({y∈E∩B(x,r): dist(y-x,P)>ε|y-x|}) tends to zero as r decreases to zero. This condition does not in general require an existing finite density or full-plane measure blow-up. For a countably k-rectifiable E, at H^k-almost every point the density is one and the rescaled restricted measures converge to H^k on P.
 
 Built on: Vague convergence.  
-Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [GeometricMeasureTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (narrower); [Varifolds §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricMeasureTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (same); [Varifolds §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider).  
 Needed by 18 papers (checked and corrected):
 
 - [Fabrice Bethuel, *Asymptotics for 2-dimensional vectorial Allen-Cahn systems*, Acta Mathematica 234 (2025), no. 2](https://doi.org/10.4310/acta.2025.v234.n2.a1): as Approximate tangent line (k=1 in R², finite-length rectifiable set, density-and-cone formulation at regular points)
@@ -36,6 +36,7 @@ Also: Incompressible Euler equations; Euler equations of an ideal fluid; Two-dim
 For a velocity field v and pressure p on a time interval times a spatial domain or flat torus, the incompressible Euler equation is ∂_tv+(v·∇)v+∇p=F, div v=0, v(0)=v_in, with the impermeability condition v·n=0 on any boundary. A weak solution is a locally square-integrable divergence-free v satisfying the conservative form ∂_tv+div(v⊗v)+∇p=F in distributions (against divergence-free test fields, or with a pressure); in two dimensions the scalar vorticity ω satisfies ∂_tω+v·∇ω=curl F, with v recovered from ω by the Biot–Savart law of the domain.
 
 Built on: Divergence-free vector field; Vorticity; Stream function.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IncompressibleFluids §Solution concepts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 13 papers (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Incompressible Euler equation (unforced 2D vorticity form for perturbations of a monotone shear flow in T×[0,1], classical smooth solutions)
@@ -79,6 +80,7 @@ Needed by 12 papers (not checked):
 Also: Global classical solution.  
 A classical solution of a differential equation on a domain (and time interval) is a function whose derivatives occurring in the equation exist classically and are continuous in the open domain, which satisfies the equation pointwise, and which attains prescribed initial or boundary data in a specified sense (e.g. continuously up to t=0). The regularity and decay class (C^k, smooth, rapidly decaying) and the mode of attaining data are part of the specification.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CompressibleEulerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower); [CompressibleEulerEquations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower); [SemilinearWaveEquations §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [IncompressibleFluids §Solution concepts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [SymmetricHyperbolicSystems §Classical solutions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricHyperbolicSystems) (narrower); [PDE §Solution concepts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 11 papers (not checked):
 
 - [Nestor Guillen, Luis Silvestre, *The Landau equation does not blow up*, Acta Mathematica 234 (2025), no. 2](https://doi.org/10.4310/acta.2025.v234.n2.a2): as Classical solution (Landau equation: smooth for t>0 with velocity decay, initial datum attained continuously or weakly)
@@ -117,6 +119,7 @@ Needed by 11 papers (checked):
 
 For a planar divergence-free velocity field (u,v), a stream function is a scalar ψ with (u,v)=(ψ_Y,−ψ_X); its level sets are streamlines, and the difference of its values on two boundary curves is the mass flux between them. For steady water waves one uses the velocity relative to the wave and normalizes ψ=0 on the free surface and ψ=−m on the bed, m being the relative mass flux.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [IncompressibleFluids §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids); [IncompressibleFluids §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids); [IncompressibleFluids §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids).  
 Needed by 11 papers (not checked):
 
 - [Erik Wahlén, Jörg Weber, *Large-amplitude steady gravity water waves with general vorticity and critical layers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0054): as Stream function (relative velocity of a steady water wave, ψ=0 on the surface and −m on the bed)
@@ -155,6 +158,7 @@ Also: Solenoidal vector field; Incompressible vector field; Incompressible veloc
 A vector field u on an open set Ω⊂R^d or on T^d is divergence-free if div u=Σ_j∂_ju_j=0, classically for C¹ fields and in distributions for locally integrable fields: ∫u·∇ψ dx=0 for every ψ∈C_c^∞(Ω) (smooth periodic ψ on T^d). A time-dependent field is divergence-free if this holds at almost every (or every) time.
 
 Built on: Distribution.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IncompressibleFluids §Weak divergence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 9 papers (not checked):
 
 - [Tarek M. Elgindi, Kyle Liss, Jonathan C. Mattingly, *Optimal enhanced dissipation and mixing for a time-periodic, Lipschitz velocity field on T2*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0057): as Divergence-free vector field (time-dependent Lipschitz fields on T², distributional, a.e. t)
@@ -220,6 +224,7 @@ Needed by 7 papers (not checked):
 
 For a velocity field u on a domain in R³ the vorticity is ω=curl u=∇×u; in two dimensions it is the scalar ω=∂₁u₂−∂₂u₁. Derivatives are classical or distributional as appropriate.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IncompressibleFluids §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 7 papers (not checked):
 
 - [Diego Córdoba, Luis Martínez-Zoroa, Wojciech S. Ożański, *Instantaneous gap loss of Sobolev regularity for the 2D incompressible Euler equations*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0052): as Vorticity (scalar planar vorticity)
@@ -235,6 +240,7 @@ Needed by 7 papers (not checked):
 Also: Generalized function; Schwartz distribution; Periodic distribution; Distribution on the torus; Distributional derivative; Weak derivative.  
 A distribution on an open set Ω⊂R^n, or on a smooth manifold M with a fixed smooth positive density, is a continuous linear functional on C_c^∞(Ω) (resp. C_c^∞(M)) with its inductive-limit topology; locally integrable functions act by integration and derivatives are defined by duality, ⟨∂_ju,φ⟩=−⟨u,∂_jφ⟩. On a compact manifold such as T^d this is the dual of C^∞(T^d) (periodic distributions); an identity holds in the sense of distributions if it holds after pairing with every test function.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (wider); [RelativisticQuantumFieldTheory §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (same); [RelativisticQuantumFieldTheory §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (narrower).  
 Needed by 6 papers (not checked):
 
 - [Yu Deng, Andrea R. Nahmod, Haitian Yue, *Invariant Gibbs measures and global strong solutions for nonlinear Schrödinger equations in dimension two*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.1): as Distribution on the torus (complex-valued distributions on T², dual of C^∞(T²))
@@ -250,6 +256,7 @@ Also: Navier–Stokes system; Navier–Stokes equations; Incompressible Navier�
 The incompressible Navier–Stokes equations for a velocity u and pressure p on Ω×(0,T) are ∂_tu−νΔu+(u·∇)u+∇p=f and div u=0 with u(0)=u₀, viscosity ν>0, and on domains with boundary the no-slip condition u=0. Classical, mild and Leray–Hopf weak solutions are separate notions specified with the equations.
 
 Built on: Divergence-free vector field.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IncompressibleFluids §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §Solution concepts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 6 papers (not checked):
 
 - [Xiaoyutao Luo, *Illposedness of incompressible fluids in supercritical Sobolev spaces*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0074): as Incompressible Navier-Stokes equation (R³, ν=1, f=0, smooth Sobolev solutions in C([0,T];H^m))
@@ -311,7 +318,7 @@ Also: Compressible Euler system; Isentropic Euler system; Barotropic Euler equat
 For a density ρ>0 and velocity u on R^d×[0,T) with a barotropic pressure law p(ρ), the isentropic compressible Euler equations are ∂_tρ+div(ρu)=0 and ∂_t(ρu)+div(ρu⊗u)+∇p(ρ)=0, the tensor divergence taken row by row. For smooth solutions with ρ>0 and a polytropic law they are equivalent to ∂_tu+(u·∇)u+ασ∇σ=0, ∂_tσ+u·∇σ+ασ div u=0 with σ the rescaled sound speed.
 
 Built on: Polytropic pressure law; Sound speed.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need. Places: [CompressibleEulerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CompressibleEulerEquations §1.2 The barotropic Euler system](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (same).  
 Needed by 5 papers (checked):
 
 - [Jiajie Chen, Giorgio Cialdea, Steve Shkoller, Vlad Vicol, *Vorticity blowup in 2D compressible Euler equations*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0061): as Isentropic compressible Euler equation (R², polytropic, conservative and sound-speed forms)
@@ -325,6 +332,7 @@ Needed by 5 papers (checked):
 Also: Total kinetic energy; Energy of a fluid.  
 For a velocity field u(·,t)∈L²(Ω;R^n), the total kinetic energy at time t is E(t)=½∫_Ω|u(x,t)|²dx (unit density). Smooth solutions of the incompressible Euler equations conserve it, while weak solutions may dissipate it.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [IncompressibleFluids §4.1 Weak solutions and their basic theory (W12)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids).  
 Needed by 5 papers (not checked):
 
 - [Vikram Giri, Hyunju Kwon, Matthew Novack, *The $L^3$-based strong Onsager theorem*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.4): as Total kinetic energy (T³, u∈C⁰_tL³)
@@ -381,7 +389,7 @@ Also: d'Alembertian; D'Alembert operator; Lorentzian Laplace–Beltrami operator
 On a Lorentzian manifold with signature (−,+,…,+), the wave operator is □_gu=|det g|^{-1/2}∂_μ(|det g|^{1/2}g^{μν}∂_νu)=div_g grad_g u, summed over indices; in Minkowski space □=−∂_t²+Δ.
 
 Built on: Minkowski space.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SemilinearWaveEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [RelativisticQuantumFieldTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SemilinearWaveEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [RelativisticQuantumFieldTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (narrower).  
 Needed by 5 papers (not checked):
 
 - [Yakov Shlapentokh-Rothman, Maxime Van de Moortel, *Polynomial time decay for solutions of the Klein–Gordon equation on a subextremal Reissner–Nordström black hole*, Duke Mathematical Journal 175 (2026), no. 1](https://doi.org/10.1215/00127094-2025-0020): as Wave operator (Reissner–Nordström: −D^{-1}∂_t²+r^{-2}∂_r(r²D∂_r)+r^{-2}Δ_{S²}, extended to the horizon in regular coordinates)
@@ -396,6 +404,7 @@ Also: Convection–diffusion equation; Passive scalar equation.
 For a given velocity field u(t,x), usually divergence-free, and diffusivity ν≥0, the advection–diffusion equation for a scalar f is ∂_tf+u·∇f=νΔf with f(0)=f₀; ν=0 gives the transport equation. For bounded divergence-free u and f₀∈L², weak solutions f∈C([0,∞);L²) satisfy ∫∫f(∂_tψ+u·∇ψ+νΔψ)dxdt+∫f₀ψ(0)dx=0 for all smooth test functions ψ compactly supported in time.
 
 Built on: Divergence-free vector field; Transport operator; Distribution.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PDE §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [HamiltonJacobiAndConservationLaws §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Tarek M. Elgindi, Kyle Liss, Jonathan C. Mattingly, *Optimal enhanced dissipation and mixing for a time-periodic, Lipschitz velocity field on T2*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0057): as Advection–diffusion equation (T², ν>0, time-periodic Lipschitz divergence-free u, L² data)
@@ -422,7 +431,7 @@ Also: Branched covering map; Branched cover; Ramified covering; Branched coverin
 A continuous map f:X→Y between surfaces is a branched covering if every w∈Y has a simply connected neighbourhood U such that each connected component V of f^{−1}(U) is simply connected and f|_V:V→U is proper and topologically equivalent to z↦z^d on the unit disk for some d≥1. Points with d≥2 are branch points, d=1 everywhere gives an unbranched covering, and fibres and degree may be infinite.
 
 Built on: Topological equivalence of maps.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TeichmullerGeometry §0.0g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [BelyiMaps §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [BelyiMaps §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §0.0g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [BelyiMaps §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Christopher J. Bishop, Lasse Rempe, *Non-compact Riemann surfaces are equilaterally triangulable*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01375-4): as Branched covering (maps X→Ĉ from Riemann surfaces, infinite degree allowed)
@@ -436,6 +445,7 @@ Also: Cubic NLS; NLS; Periodic cubic NLS.
 For u:I×M→C with M=R^d or a torus T^d, the cubic NLS is i∂_tu+Δu=σκ|u|²u, u(0)=u₀, with κ>0 a normalising constant and σ=+1 defocusing, σ=−1 focusing. Solutions are classical for smooth (e.g. Schwartz) data and mild (Duhamel) solutions in Sobolev spaces.
 
 Built on: Classical solution; Mild solution; Flat torus.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourierRestrictionSpacesAndKdV §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [NonlinearSchrodingerEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower); [NonlinearSchrodingerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Benjamin Harrop-Griffiths, Rowan Killip, Monica Vişan, *Sharp well-posedness for the cubic NLS and mKdV in $H^s({{\mathbb {R}}})$*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.4): as Cubic nonlinear Schrödinger equation (on R, i∂_tq=−∂_x²q+2ε|q|²q, solution map extended from Schwartz data)
@@ -449,6 +459,7 @@ Also: Lagrangian flow map; Particle trajectory map; Lagrangian flow; Flow map of
 For a time-dependent vector field u(t,x) on a manifold or domain (tangent to any boundary), its flow is the family of maps Φ_t with Φ_0=id and ∂_tΦ_t(x)=u(t,Φ_t(x)). For smooth complete fields the Φ_t are diffeomorphisms, volume-preserving when u is divergence-free; for log-Lipschitz fields, e.g. bounded-vorticity 2D Euler velocities, the flow exists uniquely as a family of continuous measure-preserving maps.
 
 Built on: Divergence-free vector field.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DifferentialGeometry §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [FlowMatching §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FlowMatching) (narrower); [IncompressibleFluids §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [HamiltonJacobiAndConservationLaws §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Theodore D. Drivas, Tarek M. Elgindi, In-Jee Jeong, *Twisting in Hamiltonian flows and perfect fluids*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01285-x): as Lagrangian flow map (smooth boundary-tangent fields, and bounded-vorticity Euler velocities)
@@ -526,6 +537,7 @@ Also: Form operator; Friedrichs–Kato representation; Self-adjoint operator of 
 For a closed, densely defined, lower-bounded Hermitian form q on H, the associated operator T has domain {u∈D(q): there is f∈H with q(v,u)=⟨v,f⟩ for all v∈D(q)} and Tu=f. By Kato's first representation theorem T is self-adjoint and bounded below by the same constant, and by the second D(q)=D((T+c+1)^{1/2}).
 
 Built on: Closed quadratic form; Self-adjoint operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [UnboundedOperators §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (same).  
 Needed by 4 papers (not checked):
 
 - [Søren Fournais, Rupert L. Frank, Magnus Goffeng, Ayman Kachmar, Mikael Sundqvist, *Counting negative eigenvalues for the magnetic Pauli operator*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0029): as Operator associated with a closed form (forms on H¹(Ω;C), inner product linear in the second variable)
@@ -538,6 +550,7 @@ Needed by 4 papers (not checked):
 Also: Parabolic metric; Parabolic distance of order α; Parabolic Hausdorff dimension; parabolic distance; anisotropic distance.  
 For α>0, the parabolic distance of order α on R×R^d is d_α((t,x),(s,y))=|t−s|^{1/α}+|x−y|, adapted to the scaling (t,x)↦(λ^αt,λx) of equations of order α (α=2 for the heat equation, where max or Euclidean combinations are also used). It is a metric for α≥1 and only a quasi-metric for α<1.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PDE §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Parabolic distance of order alpha (α∈(0,2), Hölder estimates for nonlocal parabolic equations)
@@ -551,6 +564,7 @@ Also: Parallel shear flow; Monotone shear flow; Plane parallel flow; Laminar flo
 A shear flow on a planar channel or strip is a velocity field (u(y),0) depending only on the cross-stream coordinate y; for every profile u it is a stationary solution of the incompressible Euler equation with constant pressure. It is monotone when u is strictly monotone, and uniformly monotone when |u′|≥c₀>0.
 
 Built on: Periodic channel.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [IncompressibleFluids §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Shear flow (smooth uniformly increasing profile on [0,1] with u″ vanishing near both walls)
@@ -591,6 +605,7 @@ Also: Strong Sobolev solution; Strong H^s solution; Limit of smooth solutions.
 Take an evolution equation ∂_tu=N(u) with a Banach data space X (e.g. H^s) and an interval I∋t₀. A strong X-solution on I is u∈C(I;X) with u(t₀)=u₀ that satisfies the equation in distributions, or its Duhamel integral form, on I. At regularities where N(u) is undefined for general u∈C(I;X), the solution class is the set of C(I;X)-limits of smooth solutions whose data converge in X, on a common interval. The class used is part of every well-posedness statement.
 
 Built on: Distribution.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ExponentialIntegrators §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExponentialIntegrators) (narrower); [NonlinearSchrodingerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower); [SemilinearWaveEquations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [SolitaryWavesAndBlowUp §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [IncompressibleFluids §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Mihaela Ifrim, Ben Pineau, Daniel Tataru, *Global solutions for cubic quasilinear ultrahyperbolic Schrödinger flow*, Duke Mathematical Journal 175 (2026), no. 15](https://doi.org/10.1215/00127094-2025-0075): as Strong Sobolev solution (C(I;H^s) solutions of quasilinear ultrahyperbolic Schrödinger equations, obtained as limits of smooth-data solutions)

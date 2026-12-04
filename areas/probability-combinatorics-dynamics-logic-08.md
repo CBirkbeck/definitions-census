@@ -347,6 +347,7 @@ Also: J_G; limit dynamical system; asymptotic equivalence; limit space.
 Let (G,B) be a contracting self-similar group with basis X and nucleus N. Two left-infinite sequences …x₂x₁ and …y₂y₁ in X^{−ω} (product topology) are asymptotically equivalent if some g_n∈N satisfy g_n(x_n…x₁)=y_n…y₁ for all n. The limit space J_G is the quotient of X^{−ω} by this relation: a compact metrizable space of finite topological dimension, independent of X up to homeomorphism. The shift …x₂x₁↦…x₃x₂ induces the limit dynamical system s:J_G→J_G.
 
 Built on: Contracting self-similar group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Limit space of a contracting self-similar group (general)
@@ -356,6 +357,7 @@ Needed by 1 paper (not checked):
 Also: Σ×I-indexed line ensemble; ℕ-indexed line ensemble.  
 For an interval Σ of integers (discrete topology) and an interval I⊆ℝ, a Σ×I-indexed line ensemble is a random variable L with values in C(Σ×I,ℝ), carrying the topology of uniform convergence on compact sets and its Borel σ-algebra. Its curves are L_i=L(i,·). It is non-intersecting if almost surely L_i(t)>L_{i+1}(t) for all i and t; this ordering is not part of the definition.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Line ensemble (general; main results use Σ=ℕ_{≥1}, I=ℝ)
@@ -366,6 +368,7 @@ Also: semifocal distance; half focal distance; c.
 For an ellipse with semiaxes a≥b>0, the linear eccentricity is c=√(a²−b²)=ae, half the distance between its foci. In standard position x²/a²+y²/b²=1 the foci are (±c,0), and the distances from any point of the ellipse to the two foci sum to 2a.
 
 Built on: Ellipsoid.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SpecialFunctionsMathieu §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsMathieu).  
 Needed by 1 paper (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Semifocal distance (general; kept as a separate scale parameter)
@@ -375,6 +378,7 @@ Needed by 1 paper (not checked):
 Also: linear extension of a poset.  
 A linear extension of a partial order ≺ on a set X is a linear order on X containing ≺; for a finite n-element poset it is equivalently a bijection f:X→{1,…,n} with f(x)<f(y) whenever x≺y. The number of linear extensions is a basic counting invariant.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SymmetricFunctions §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Swee Hong Chan, Igor Pak, *Equality cases of the Alexandrov–Fenchel inequality are not in the polynomial hierarchy*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.20): as Linear extension (finite posets; the set of all extensions)
@@ -384,6 +388,7 @@ Needed by 1 paper (not checked):
 Also: Total linear momentum; Momentum of a system of particles.  
 For particles of masses m_i > 0 with positions q_i(t) ∈ ℝ^d, the total linear momentum is P = Σ_i m_i q̇_i, the total mass times the velocity of the centre of mass. It is conserved under translation-invariant interactions such as Newtonian gravity, so one may pass to the frame Σ m_i q_i = 0, P = 0.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Richard Moeckel, Richard Montgomery, *No infinite spin for planar total collision*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1044): as Linear momentum (planar n-body problem; translation-reduced frame with P = 0)
@@ -394,6 +399,7 @@ Also: Representable polymatroid; Polymatroid linear over a field; Rank function 
 A polymatroid r on E is linear (representable) over a field F if there are a finite-dimensional F-vector space V and subspaces W_e ⊆ V (e ∈ E) with r(S) = dim_F Σ_{e∈S} W_e for every S ⊆ E. Matroids representable over F are the case dim W_e ≤ 1; some authors also allow positive multiples of such functions.
 
 Built on: Polymatroid; Representable matroid.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Linear polymatroid (general)
@@ -404,6 +410,7 @@ Also: Link.
 The link of a face τ in a simplicial complex X is the subcomplex lk(τ) = {σ ∈ X : σ ∩ τ = ∅, σ ∪ τ ∈ X}, which contains the empty face. For a pure complex with facets of size d, the link of τ is pure with facets of size d − |τ|.
 
 Built on: Abstract simplicial complex.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [GeometricTopology §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [GeometricTopology §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Link (empty face included)
@@ -425,6 +432,7 @@ Also: Liouville n-point function; Insertion at infinity; Vertex insertion at inf
 For distinct points z₁, …, z_n ∈ ℂ and real charges satisfying the Seiberg bounds, the Liouville correlation function is ⟨∏_i V_{α_i}(z_i)⟩_{γ,μ} = lim_{ε→0} ⟨∏_i V_{α_i,ε}(z_i)⟩_{γ,μ}; that the limit is finite, positive and independent of the regularization is needed for well-definedness. An insertion at ∞ is defined by the normalized limit lim_{|u|→∞} |u|^{4Δ_α} ⟨V_α(u)∏_i V_{α_i}(z_i)⟩, which gives for example the four-point function ⟨V_{α₁}(0)V_{α₂}(z)V_{α₃}(1)V_{α₄}(∞)⟩.
 
 Built on: Liouville vertex operator; Liouville path integral; Seiberg bounds; Conformal weight.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Liouville correlation function (distinct finite insertion points); Insertion at infinity (one insertion at ∞ via the |u|^{4Δ_α} normalized limit)
@@ -435,6 +443,7 @@ Also: Liouville field on the Riemann sphere.
 In probabilistic Liouville conformal field theory on the Riemann sphere, the Liouville field is the random generalized function φ = c + X − 2Q log|·|₊, where X is the whole-plane Gaussian free field pinned to zero average on the unit circle, |z|₊ = max(1,|z|) and c ∈ ℝ is the zero mode, integrated in the Liouville path integral rather than drawn from a probability law. The deterministic logarithmic term fixes the behaviour at infinity.
 
 Built on: Gaussian free field; Background charge.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Liouville field (flat coordinate with |z|₊ metric term)
@@ -445,6 +454,7 @@ Also: Hamiltonian of Liouville CFT.
 The Liouville Hamiltonian is the nonnegative self-adjoint operator H on L²(ℝ × Ω_T, dc ⊗ P_T), with Ω_T the probability space of the circle Gaussian free field, whose negative generates the dilation semigroup T_t = e^{−tH} defined by the Liouville path integral on disks; its domain consists of the f for which (T_t f − f)/t converges in L² as t ↓ 0. Formally H = −½∂_c² + Q²/2 + P + μe^{γc}V, with P the free-field number operator and V a multiplicative-chaos potential on the circle, but for γ ≥ √2 this expression is only formal.
 
 Built on: Number operator; Gaussian multiplicative chaos; Gaussian free field; Liouville path integral.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Liouville Hamiltonian (all 0<γ<2 and μ>0, defined through the semigroup generator)
@@ -455,6 +465,7 @@ Also: Liouville expectation; Probabilistic Liouville measure; Liouville function
 For coupling γ ∈ (0, 2) and cosmological constant μ > 0, the Liouville path integral of a nonnegative measurable functional F of the field is ⟨F⟩_{γ,μ} = ∫_ℝ e^{−2Qc} E[F(c + X − 2Q log|·|₊) exp(−μe^{γc}M_γ(ℂ))] dc, with X the pinned whole-plane GFF and M_γ its Gaussian multiplicative chaos with base measure |z|₊^{−4}d²z; it extends linearly to integrable complex F. It is an infinite measure on field configurations (⟨1⟩ = ∞), from which correlation functions are obtained by inserting regularized vertex operators.
 
 Built on: Liouville field; Gaussian multiplicative chaos; Background charge.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Liouville expectation (flat-coordinate convention without an extra factor 2)
@@ -465,6 +476,7 @@ Also: Liouville random walk; trivial Poisson boundary; trivial Poisson–Fursten
 A probability measure μ on a countable group G (or its random walk) has the Liouville property if every bounded μ-harmonic function on G is constant on every left coset xH of the subgroup H generated by supp μ. Equivalently, the random walk on H has only constant bounded harmonic functions. Equivalently again, the Poisson–Furstenberg boundary of (H,μ) is trivial.
 
 Built on: μ-harmonic function; Random matrix product.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Liouville property (countable groups, constant on ⟨supp μ⟩)
@@ -475,6 +487,7 @@ Also: LQG area measure; γ-LQG measure; Gaussian multiplicative chaos; quantum a
 For γ∈(0,2) and a GFF-type field h on a domain D⊆ℂ (a GFF plus a continuous function), the γ-LQG area measure is the almost sure weak limit μ_h=lim_{ε→0}ε^{γ²/2}e^{γh_ε(z)}dz, h_ε the circle average. The boundary length on boundary segments is ν_h=lim ε^{γ²/4}e^{γh_ε(x)/2}dx, using semicircle averages. For a conformal ψ:D→D̃ and h=h̃∘ψ+Q log|ψ′|, Q=2/γ+γ/2, they satisfy μ_h(A)=μ_{h̃}(ψ(A)) (likewise ν), and they are instances of Kahane's Gaussian multiplicative chaos.
 
 Built on: Gaussian free field; Circle average of a distribution.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Liouville quantum gravity area measure (area and boundary measures for GFF-type fields)
@@ -485,6 +498,7 @@ Also: Vertex operator; Regularized vertex operator; Primary field V_α.
 For a charge α and z ∈ ℂ, the regularized Liouville vertex operator is V_{α,ε}(z) = |z|₊^{−4Δ_α} e^{αc} exp(αX_ε(z) − (α²/2)E[X_ε(z)²]), the Wick exponential of the regularized Liouville field up to normalization. V_α(z) itself is not a random variable: it denotes the insertion defined by the ε → 0 limit of path-integral expectations containing V_{α,ε}(z).
 
 Built on: Wick exponential; Liouville field; Conformal weight; Liouville path integral.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Vertex operator (finite insertion points, mollified pinned whole-plane GFF)
@@ -494,6 +508,7 @@ Needed by 1 paper (not checked):
 Also: Lip(f); best Lipschitz constant; Lipschitz seminorm.  
 For a map f between metric spaces, Lip(f)=sup_{x≠y}d(f(x),f(y))/d(x,y)∈[0,∞], taken to be 0 on a space with at most one point. It is the least K for which f is K-Lipschitz, and it is a seminorm on real-valued Lipschitz functions.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CompactQuantumMetricSpaces §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompactQuantumMetricSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Anton Gorodetski, Victor Kleptsyn, Grigorii Monakov, *Hölder regularity of stationary measures*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01389-y): as Lipschitz constant (maps between closed Riemannian manifolds and their diffeomorphisms)
@@ -504,6 +519,7 @@ Also: Baby Mandelbrot set; Renormalization combinatorics; Combinatorial type of 
 For a superattracting parameter s ≠ 0 of period p of the quadratic family, the little Mandelbrot copy M_s is the set of parameters c for which z² + c is renormalizable with period p with the same combinatorics as s, i.e. with its cycle of little Julia sets arranged as the critical cycle of z² + s (encoded by the marked Hubbard tree of s); straightening the renormalization gives a homeomorphism M_s → M (Douady–Hubbard tuning). The renormalization combinatorics of a map is the copy, equivalently its centre s, describing its first renormalization, and successive renormalizations of c give nested copies M_n(c).
 
 Built on: Mandelbrot set; Quadratic-like renormalization; Straightening map; Hubbard tree.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Renormalization combinatorics (renormalization combinatorics: arrangement of the cycle of little filled Julia sets, encoded by the marked Hubbard tree of the superattracting centre); Little Mandelbrot copy (little copy of a given combinatorics and the nested copies M_n(c) of the first n renormalizations)
@@ -514,6 +530,7 @@ Also: Lascoux–Leclerc–Thibon polynomial; G_ν(X; q).
 For a tuple ν of skew diagrams, the LLT polynomial is G_ν(X; q) = Σ_T q^{inv(T)} x^T over semistandard fillings T of ν, inv counting attacking inversions; it is a symmetric function with coefficients in ℤ[q] (Lascoux–Leclerc–Thibon in the ribbon-tableau formulation, Haglund–Haiman–Loehr in this one). At q = 1 it is the product of the skew Schur functions of the components.
 
 Built on: Attacking inversion; Semistandard Young tableau; Ring of symmetric functions.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [J. Blasiak, M. Haiman, J. Morse, A. Pun, G. Seelinger, *Dens, nests and the Loehr-Warrington conjecture*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1057): as LLT polynomial (tuples of skew diagrams; evaluated in l variables at q^{−1})
@@ -522,6 +539,7 @@ Needed by 1 paper (not checked):
 
 For a convex body (or measurable set) K⊆ℝⁿ and δ>0, the local conductance at x∈K is ℓ(x)=vol(K∩B(x,δ))/vol(B(0,δ)): the probability that a uniform proposal from B(x,δ) stays in K, i.e. that a ball-walk step from x is proper.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Local conductance (convex bodies)
@@ -531,6 +549,7 @@ Needed by 1 paper (not checked):
 Also: Locally connected at a point; Connected im kleinen.  
 A topological space X is locally connected at a point x if every neighbourhood of x contains a connected neighbourhood of x, so x has arbitrarily small connected, not necessarily open, neighbourhoods (also called connected im kleinen); requiring the connected neighbourhoods to be open gives a stronger pointwise variant. Both variants holding at every point are equivalent to X being locally connected; for a subspace the neighbourhoods are taken in the subspace topology.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Local connectedness at a point (the Mandelbrot set at a parameter c, in the subspace topology)
@@ -551,6 +570,7 @@ Needed by 1 paper (not checked):
 Also: pointwise dimension; upper local dimension; lower local dimension.  
 For a locally finite Borel measure ν on a metric space and x in its support, the lower and upper local dimensions of ν at x are the liminf and limsup as r↓0 of log ν(B(x,r))/log r; when they agree the common value is the local (pointwise) dimension at x. Open and closed balls give the same values.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ian D. Morris, Cagri Sert, *Projections of self-affine fractals*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01439-z): as Local dimension of a measure (Borel probability measures on ℝ^d, closed balls)
@@ -561,6 +581,7 @@ Also: Local function; Λ-local function; Cylinder function.
 A measurable function G on a configuration space (point configurations, or spin configurations Ω^{ℤ^d}) is Λ-local if G(X) depends only on the restriction of X to the set Λ, and local if it is Λ-local for some bounded Λ; usually G is also required to be bounded. Convergence of expectations of bounded local observables is local convergence of laws.
 
 Built on: Point configuration.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GibbsSpecificationsGeneralSpinAndPseudolikelihood §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsSpecificationsGeneralSpinAndPseudolikelihood); [GibbsMeasuresAndTheIsingModel §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel); [GibbsSpecificationsGeneralSpinAndPseudolikelihood §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsSpecificationsGeneralSpinAndPseudolikelihood).  
 Needed by 1 paper (not checked):
 
 - [Thomas Leblé, *The two-dimensional one-component plasma is hyperuniform*, Duke Mathematical Journal 175 (2026), no. 5](https://doi.org/10.1215/00127094-2025-0036): as Local observable (bounded measurable functions of configurations in ℝ², with Λ and G fixed independently of N)
@@ -570,6 +591,7 @@ Needed by 1 paper (not checked):
 Also: (U,V)-local orbit; O(x,U,V).  
 For a continuous action of a topological group G on a space X, an open U⊆X containing x and an open neighbourhood V of the identity, the local orbit O(x,U,V) is the set of y reachable by a finite chain x=x₀,…,x_n=y of points of U with x_(i+1)=g_i·x_i for some g_i∈V.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Local orbit (actions of homeomorphism groups on spaces of chains)
@@ -580,6 +602,7 @@ Also: λ-local spectral expander; Local spectral expansion.
 A pure weighted simplicial complex with facets of size d and balanced weight w is a (one-sided) λ-local spectral expander if, for every face τ with |τ| ≤ d − 2 including ∅, the non-lazy random walk on the 1-skeleton of the link of τ, with transition probabilities P(i, j) = w(τ ∪ {i, j})/w(τ ∪ {i}), has second largest eigenvalue at most λ. Two-sided versions bound all nontrivial eigenvalues in absolute value.
 
 Built on: Balanced weight function; Link of a face; Pure simplicial complex; Spectral gap of a Markov chain.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Local spectral expander (one-sided, λ=0)
@@ -590,6 +613,7 @@ Also: (q,κ)-tester; Strong local tester; Linear tester.
 A (q, κ)-tester for a code C ⊆ Σ^n is a randomized procedure with oracle access to a word f that reads at most q coordinates, accepts every codeword with probability one, and rejects every f with probability at least κ·dist(f, C). For a linear code one may take it to be a distribution over parity checks of C of weight at most q.
 
 Built on: Distance to a code; Parity check.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Local tester (binary linear codes, distribution on q-sparse linear tests)
@@ -600,6 +624,7 @@ Also: local time at a point; Bessel local time; semimartingale local time; L^a_t
 For a continuous semimartingale X and a∈ℝ, the local time L^a_t is the continuous nondecreasing process, increasing only on {t: X_t=a}, given by Tanaka's formula |X_t−a|=|X₀−a|+∫₀^t sgn(X_s−a)dX_s+L^a_t. Equivalently it is the occupation density: ∫₀^t f(X_s)d⟨X⟩_s=∫f(a)L^a_t da. For a Markov process at a regular recurrent point (e.g. a Bessel process of dimension δ∈(0,2) at 0) one uses the local time of excursion theory, unique up to a constant factor, whose right-continuous inverse indexes the excursions away from the point.
 
 Built on: Brownian motion; Markov process; Bessel process.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StochasticCalculus §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Local time of a process at a point (Bessel process of dimension δ∈(1,2) at 0)

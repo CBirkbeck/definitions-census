@@ -8,7 +8,7 @@ Also: Hermitian line bundle; Chern curvature form; First Chern form.
 A Hermitian metric h on a holomorphic line bundle L is a smooth family of Hermitian inner products on its fibres. Its Chern curvature form is the closed real (1,1)-form given locally by -(i/2π)∂∂̄log|s|_h² for a nonvanishing local holomorphic section s, and it represents c₁(L) in de Rham cohomology.
 
 Built on: Holomorphic line bundle.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (same); [ComplexComparisonPartII §C1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [SingularHermitianMetricsAndL2Methods §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (wider); [ComplexComparisonPartII §C5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SingularHermitianMetricsAndL2Methods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (wider); [ComplexComparisonPartII §C1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider); [ComplexKahlerGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (wider); [ArakelovGeometryAndAbelianHeightsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (wider).  
 Needed by 4 papers (not checked):
 
 - [Tristan C. Collins, Yang Li, *Complete Calabi–Yau metrics in the complement of two divisors*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0020): as Hermitian metric on a line bundle (curvature -dd^c log h^(1/2) with the paper's d^c normalization)
@@ -36,6 +36,7 @@ Also: Rational homology sphere; Integral homology sphere; Q-homology sphere; R-h
 For a coefficient ring R, an R-homology n-sphere is a closed connected oriented n-manifold M with H_*(M;R)≅H_*(S^n;R), i.e. R in degrees 0 and n and zero otherwise. Integral homology spheres take R=Z and rational ones R=Q; a closed oriented 3-manifold is a rational homology sphere exactly when b₁(M)=0.
 
 Built on: Betti number.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FourManifolds §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds); [InstantonFloerTheory §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InstantonFloerTheory); [HeegaardFloer §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
 Needed by 4 papers (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Rational homology sphere (rational coefficients, n=3; for Seifert manifolds equivalently genus-zero base and nonzero orbifold degree)
@@ -49,6 +50,7 @@ Also: Integer-multiplicity rectifiable current.
 A finite-mass k-current is integer rectifiable if it is integration over a countably k-rectifiable set with integer multiplicity and measurable orientation; for metric currents, equivalently T=Σ_iρ_{i#}[[θ_i]] with ρ_i:K_i→X bi-Lipschitz on compact K_i⊂R^k, θ_i∈L¹(R^k;Z), and M(T)=Σ_iM(ρ_{i#}[[θ_i]]). No boundary condition is imposed; integral currents are integer rectifiable currents whose boundary has finite mass.
 
 Built on: Integration current; Pushforward of a current; Mass of a current.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricCurrents §G2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Giuliano Basso, Denis Marti, Stefan Wenger, *Geometric and analytic structures on metric spaces homeomorphic to a manifold*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0064): as Integer rectifiable current (metric currents, bi-Lipschitz parametrizations)
@@ -103,6 +105,7 @@ Also: Biggest flow; Viscosity level-set flow; Level-set flow; Viscosity level-se
 The level set flow of a closed set Γ₀⊂R^N (or of a closed space-time generator) is the largest weak set flow it generates. That a largest one exists is a theorem. For compact Γ₀ it coincides with the zero set of the viscosity solution u of u_t=|∇u|div(∇u/|∇u|) with Γ₀={u(·,0)=0} (Evans–Spruck, Chen–Giga–Goto; Ilmanen).
 
 Built on: Weak set flow.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 4 papers (not checked):
 
 - [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic initial data*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01258-0): as Level set flow (largest weak set flow, built by iterated removal of regions swept by comparison flows)
@@ -142,6 +145,7 @@ Also: Measured geodesic lamination; ML(S).
 A measured (geodesic) lamination on a hyperbolic surface is a geodesic lamination together with a transverse measure of full support; the space ML(S) also contains the zero measure. ML(S) is topologized by λ↦(i(λ,α))_α over essential simple closed curve classes α, and straightening identifies it with the space MF(S) of measured foliations up to Whitehead equivalence.
 
 Built on: Geodesic lamination; Transverse measure; Geometric intersection number; Measured foliation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Measured geodesic lamination (closed surfaces; zero measure included in ML)
@@ -155,6 +159,7 @@ Also: Tangent cone of a metric space; Gromov tangent cone; Blow-up limit of a me
 For a metric space (X,d) and x∈X, a tangent cone at x is a pointed Gromov–Hausdorff limit of (X,d/t_n,x) for some sequence t_n→0⁺; the tangent cone is unique if the limit as t→0⁺ exists. Variants allow base points x_n→x.
 
 Built on: Pointed Gromov–Hausdorff convergence.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [OptimalTransport §15.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport).  
 Needed by 4 papers (not checked):
 
 - [Omar Mohsen, *Tangent groupoid and tangent cones in sub-Riemannian geometry*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0013): as Tangent cone of a metric space (sub-Riemannian manifolds; all tangent cones along sequences with moving base points)
@@ -168,6 +173,7 @@ Also: Riemann moduli space; M_g; M_{g,n}; Moduli space of ideal hyperbolic struc
 For a surface S of fixed topological type, the moduli space is the set of hyperbolic structures on S of a prescribed boundary type up to isometry, equivalently the quotient of the (possibly decorated) Teichmüller space by the mapping class group or a specified subgroup, with the quotient topology. For a closed surface of genus g≥2 this is M_g, which by uniformisation is also the moduli space of compact Riemann surfaces of genus g.
 
 Built on: Teichmüller space; Decorated Teichmüller space; Mapping class group; Pure mapping class group; Hyperbolic Riemann surface.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Thomas Budzinski, Nicolas Curien, Bram Petri, *On Cheeger constants of hyperbolic surfaces*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01361-w): as Moduli space of hyperbolic surfaces (closed genus g≥2, as a set of isometry classes)

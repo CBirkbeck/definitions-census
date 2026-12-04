@@ -21,7 +21,7 @@ Also: Generic character; Whittaker character; Nondegenerate unipotent character;
 For a split reductive group G with Borel B=TU and simple roots Δ, an additive character ψ:U→G_a is nondegenerate if its restriction to every simple root subgroup U_α, α∈Δ, is nonzero. Every such character factors through U/[U,U]≅∏_{α∈Δ}U_α; after a pinning x_α:G_a≅U_α it is Σ_α c_α x_α^{−1} with all c_α≠0, the standard one having c_α=1.
 
 Built on: Based root datum.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [FiniteReductiveGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (narrower); [KloostermanSheavesAndBesselIsocrystals §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanSheavesAndBesselIsocrystals) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Nondegenerate unipotent character (algebraic characters U→G_a of complex groups, standard via a pinning)
@@ -61,6 +61,7 @@ Needed by 4 papers (not checked):
 Also: Reductive algebraic group; Connected reductive group; Possibly disconnected reductive group; Reductive group scheme.  
 A smooth affine algebraic group G over a field k is reductive if the unipotent radical of (G°)_{k̄} (its largest smooth connected normal unipotent subgroup over an algebraic closure) is trivial; many authors also require G to be connected. A reductive group scheme over a base is a smooth affine group scheme whose geometric fibres are connected reductive groups.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroups §From Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [LanglandsParameterStacks §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (wider); [ReductiveGroups §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [ShimuraVarietiesPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Ziquan Zhuang, *Direct summands of klt singularities*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01281-1): as Reductive group (affine algebraic groups over a field, identity component with trivial unipotent radical; connectedness not required)
@@ -214,6 +215,7 @@ Needed by 3 papers (checked):
 An Artin fan is a logarithmic algebraic stack, log étale over the base field, admitting a strict étale cover by a disjoint union of Artin cones; some authors also require faithful monodromy. Artin fans correspond to cone stacks, and their tropicalizations are generalized cone complexes.
 
 Built on: Artin cone; Algebraic stack; Strict morphism of log schemes; Étale morphism; Log étale morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Artin fan (no faithful-monodromy condition imposed; the chosen fans are monodromy free)

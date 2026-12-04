@@ -8,7 +8,7 @@ Also: Jacobi variety; Jacobian of a Riemann surface; J(R); Jacobian scheme; Rela
 The Jacobian of a compact Riemann surface R of genus g is the g-dimensional complex torus J(R)=ℂ^g/(ℤ^g+Bℤ^g), B the period matrix for a chosen canonical homology basis; intrinsically it is the dual of the space of holomorphic differentials modulo the lattice of periods of H₁(R;ℤ). Different markings give isomorphic tori; it is a principally polarized abelian variety.
 
 Built on: Period matrix of a Riemann surface.  
-Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [JacobianChallenge §D.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (narrower); [JacobianChallengePartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallengePartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [JacobianChallenge §D.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (wider); [JacobianChallengePartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallengePartII) (wider).  
 Needed by 19 papers (checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Jacobian variety (marked compact Riemann surfaces)
@@ -36,7 +36,7 @@ Needed by 19 papers (checked):
 Also: smooth boundary; regular domain; smooth domain; Smooth boundary; Smooth domain.  
 An open subset D of a smooth manifold M has smooth boundary if every boundary point has a chart of M taking D to the open half-space {x_n<0} and ∂D to {x_n=0}. Equivalently its closure is a properly embedded codimension-0 submanifold with boundary (a regular domain).
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianGeometry §R5c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [RiemannianManifoldsWithConvexBoundary §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (wider).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RiemannianManifoldsWithConvexBoundary §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (same); [BoundaryIntegralEquationsAndBoundaryElements §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [PDE §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (wider).  
 Needed by 16 papers (not checked):
 
 - [Wooyeon Kim, *Effective equidistribution of expanding translates in the space of affine lattices*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0001): as Smooth boundary (relatively compact identity neighbourhood in a Lie group H≅ℝ^{mn})
@@ -171,6 +171,7 @@ Needed by 6 papers (not checked):
 Also: δ-hyperbolic space; Gromov product; Gromov boundary; boundary at infinity; hyperbolic metric space; Hyperbolic metric space; δ-hyperbolic metric space; Geodesic space with δ-slim triangles; Gromov hyperbolic metric space; Hyperbolic metric space in the sense of Gromov.  
 For a metric space X and a base point o, the Gromov product is (x|y)_o=(d(x,o)+d(y,o)−d(x,y))/2. X is δ-hyperbolic (δ≥0) if (x|z)_o≥min((x|y)_o,(y|z)_o)−δ for all x,y,z,o, and Gromov hyperbolic if it is δ-hyperbolic for some δ; for geodesic spaces this is equivalent, up to changing δ, to geodesic triangles being δ-thin. Its Gromov (sequential) boundary ∂X is the set of sequences converging at infinity ((x_i|x_j)_o→∞) modulo (x_i|y_i)_o→∞, independent of o.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [Polylogarithms §Upper-half-space coordinates and the ideal boundary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Polylogarithms); [CATZeroSpaces §Examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CATZeroSpaces).  
 Needed by 6 papers (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Gromov hyperbolic space (general, with Gromov boundary)
@@ -201,6 +202,7 @@ Also: uniformly hyperbolic set; hyperbolic invariant set.
 For a C¹ diffeomorphism f of a Riemannian manifold M, a compact f-invariant set Λ is hyperbolic if there is a continuous Df-invariant splitting T_ΛM=E^s⊕E^u and constants C≥1, 0<λ<1 with ‖Dfⁿv‖≤Cλⁿ‖v‖ for v∈E^s and ‖Df⁻ⁿv‖≤Cλⁿ‖v‖ for v∈E^u, for all n≥0; the notion does not depend on the metric (only C changes). For a C¹ flow without zeros on Λ one requires T_ΛM=E^s⊕ℝX⊕E^u with the analogous estimates for t≥0. For holomorphic maps of complex manifolds the bundles are complex.
 
 Built on: Tangent distribution; Riemannian metric.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 6 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Hyperbolic set (compact invariant sets of diffeomorphisms and of nonsingular flows (flow direction summand))
@@ -274,6 +276,7 @@ Needed by 6 papers (not checked):
 Also: box dimension; Minkowski dimension; upper box-counting dimension; lower box-counting dimension; Minkowski–Bouligand dimension; Box dimension; Upper and lower Minkowski dimension; Upper box-counting dimension; Upper Minkowski dimension; Upper box dimension; upper dim_M.  
 For a nonempty bounded set F⊆ℝ^d (more generally a totally bounded metric space) let N_δ(F) be the least number of sets of diameter at most δ that cover F; the upper and lower box-counting dimensions are limsup and liminf as δ→0 of log N_δ(F)/(−log δ), and the box dimension is their common value when they agree. Replacing N_δ(F) by the number of δ-mesh cubes meeting F, or by the least number of δ-balls covering F, gives the same values.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FractalGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (wider).  
 Needed by 5 papers (not checked):
 
 - [Ian D. Morris, Cagri Sert, *Projections of self-affine fractals*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01439-z): as Upper box dimension (upper box dimension of bounded subsets of ℝ^d, counted with δ-mesh cubes)
@@ -287,6 +290,7 @@ Needed by 5 papers (not checked):
 Also: polytope; V-polytope; H-polytope.  
 A convex polytope in ℝ^d is the convex hull of a nonempty finite set of points; by the Minkowski–Weyl theorem these are exactly the nonempty bounded intersections of finitely many closed half-spaces. Its dimension is that of its affine hull and may be less than d; in computational settings the point list or inequality system is part of the input.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ConvexAnalysisAndDuality §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConvexAnalysisAndDuality) (same); [IntegerPolyhedraAndTotalUnimodularity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegerPolyhedraAndTotalUnimodularity) (narrower).  
 Needed by 5 papers (not checked):
 
 - [Cosmin Pohoata, Dmitrii Zakharov, *Convex polytopes from fewer points*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0034): as Convex polytope (V-description: convex hull of a finite point set)
@@ -301,6 +305,7 @@ Also: Julia set of a holomorphic automorphism; J = J⁺ ∩ J⁻.
 For a holomorphic self-map f of a complex manifold, the forward Julia set J⁺ is the set of points near which the iterates (fⁿ)_{n≥0} do not form a normal family; its complement is the Fatou set, and for rational maps of the sphere this is the classical Julia set. For a holomorphic automorphism one also defines J⁻ from f⁻¹ and the two-sided Julia set J=J⁺∩J⁻. Several-variable conventions (e.g. Hénon maps) restrict to points with bounded forward and backward orbits.
 
 Built on: Lyapunov stable point.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §2.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 5 papers (not checked):
 
 - [Pierre Berger, *Analytic pseudo-rotations*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.3): as Julia set (automorphism of (ℂ/ℤ)×ℂ: bounded two-sided orbits, forward and backward Lyapunov unstable)
@@ -547,6 +552,7 @@ Also: Strong stable leaf; Strong stable foliation; Strong unstable manifold; sta
 Given a dominated splitting T_ΛM = E^{ss} ⊕ F with E^{ss} uniformly contracting over a compact invariant set Λ of a C¹ diffeomorphism or flow, the strong stable manifold of x ∈ Λ is the unique invariant family of injectively immersed C¹ submanifolds W^{ss}(x) tangent to E^{ss}_x. It consists of the points whose forward orbit approaches that of x at an exponential rate stronger than any rate along F. These leaves form the strong stable foliation (lamination).
 
 Built on: Dominated splitting; Uniformly contracting subbundle.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Strong stable manifold (leaves through points of a sectional-hyperbolic set of a flow)
