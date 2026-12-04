@@ -262,6 +262,7 @@ Also: WO-rational singularity.
 For a normal variety X over a perfect field of characteristic p that admits a resolution f:Y→X, X has Witt-rational singularities if R^i f_*W O_{Y,Q}=0 for every i>0, where W O_{Y,Q}=W O_Y⊗_Z Q. In the standard setting this is independent of the chosen resolution and says that the natural map W O_{X,Q}→Rf_*W O_{Y,Q} is a quasi-isomorphism. Beyond the resolution-admitting setting, a definition using quasi-resolutions is needed and is not replaced here by an assertion that resolutions always exist.
 
 Built on: Resolution of singularities; Witt vector sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomologyPartII §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Witt-rational singularity (normal varieties admitting a resolution, tested by vanishing of higher rational Witt direct images)
@@ -271,6 +272,7 @@ Needed by 1 paper (not checked):
 Also: Hasse–Weil zeta function over a finite field.  
 For a finite-type scheme X over F_q, define Z(X,t)=exp(Σ_{n≥1}#X(F_{q^n})t^n/n) as a formal power series. Equivalently it is the Euler product ∏_{x closed}(1−t^{deg x})^{−1}. Expressions as rational functions or as alternating Frobenius determinants require additional theorems and are not built into the definition.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DeligneWeightsAndPurity §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower); [WeilConjectures §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower); [FunctionFieldArithmetic §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (narrower); [EllipticCurves §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Schiffmann, *Indecomposable vector bundles and stable Higgs bundles over smooth projective curves*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p06): as Zeta function of a variety over a finite field (zeta function of a smooth projective curve and its Frobenius expression)
@@ -280,6 +282,7 @@ Needed by 1 paper (not checked):
 For a small v-stack X and a fixed coefficient ring Λ, D_et(X,Λ) is the full subcategory of the derived category D(X_v,Λ) whose pullback along every locally spatial diamond Y→X lies in the essential image of the left-completed derived category of Y_et. The embedding uses inverse image from the étale to the v-site, and the condition concerns complexes rather than only their degree-zero sheaves.
 
 Built on: Small v-stack; Diamond; Derived category; Left completion of a t-structure; Small étale site of a rigid-analytic space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondEtaleCohomology §C2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondEtaleCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Étale cohomology of diamonds*, arXiv:1709.07343](https://arxiv.org/abs/1709.07343): as Étale derived category of a small v-stack (general)
@@ -290,6 +293,7 @@ Also: Etale morphism.
 For schemes, an étale morphism is locally of finite presentation and formally étale, so compatible infinitesimal lifting problems have unique solutions. For algebraic spaces and stacks use the corresponding formally étale condition with unique compatible 2-isomorphisms and the local finite-presentation condition; stack morphisms are not required to be representable.
 
 Built on: Algebraic stack; Fiber product of stacks.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FunctorOfPoints §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctorOfPoints) (narrower); [SchemeAndStackFoundations §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [SchemeAndStackFoundations §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [SchemeAndStackFoundations §1.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Étale morphism (possibly nonrepresentable étale morphisms of algebraic stacks)
@@ -300,6 +304,7 @@ Also: Voevodsky étale motive.
 In the presentation without transfers, the stable category of étale motives over S with coefficients Λ is obtained from étale Λ-complex hypersheaves on smooth S-schemes by imposing A¹-invariance and tensor-inverting Λ(1)=cofib(Λ(*)→Λ(G_m))[−1]. Voevodsky’s transfer presentation uses sheaves with transfers before these localizations; identifying the two presentations requires the relevant coefficient and base hypotheses.
 
 Built on: Derived category; Affine-line invariance; Tensor inversion; Tate twist.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivesAndAlgebraicCyclesPartII §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower); [MotivesAndAlgebraicCyclesPartII §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Etale motive (integral motives over an algebraically closed discrete field)
@@ -310,6 +315,7 @@ Also: ω-psh.
 For a smooth closed real (1,1)-form ω on a complex manifold, an ω-plurisubharmonic function is locally a plurisubharmonic function minus a smooth local potential of ω, and is not identically −∞ on any component. Equivalently it is the canonical upper-semicontinuous locally integrable representative satisfying ω+i∂∂̄u≥0 as a current; for C² functions this is positivity of the corresponding Hermitian form.
 
 Built on: Dolbeault operator; Positive (1,1)-current; Real (1,1)-form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SingularHermitianMetricsAndL2Methods §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (wider).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as ω-plurisubharmonic potential (classical and current-valued Kähler potentials)
@@ -320,6 +326,7 @@ Also: Étale Betti number.
 For a variety over an algebraically closed field and a prime ℓ invertible in that field, its i-th ℓ-adic Betti number is b_i(X,ℓ)=dim_{Q_ℓ}H^i_et(X,Q_ℓ), when finite. Writing b_i without ℓ assumes an independence result in the given setting, such as the smooth proper varieties used here.
 
 Built on: Étale cohomology.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [WeilConjectures §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower); [DeligneWeightsAndPurity §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as ℓ-adic Betti number (second Betti number of smooth proper surfaces)
@@ -329,6 +336,7 @@ Needed by 1 paper (not checked):
 For a Shimura variety with fixed level away from ℓ, the inverse system obtained by varying the ℓ-component of the level is the ℓ-adic level tower. The associated G(Q_ℓ)-torsor is its canonical ℓ-adic local system; where the prime-to-p tower extends étale over an integral model, its restriction to that model or its special fiber gives the corresponding torsor.
 
 Built on: Shimura variety; Étale fundamental group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarietiesPartII §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Canonical l-adic torsor on an integral Shimura model (ℓ≠p on the specified integral Shimura model)

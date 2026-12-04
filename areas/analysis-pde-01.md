@@ -124,6 +124,7 @@ Also: AC spectrum.
 For a self-adjoint operator T with spectral measure E, let H_ac consist of the vectors f for which the scalar measure B ↦ ⟨f,E(B)f⟩ is absolutely continuous with respect to Lebesgue measure on the real line. The absolutely continuous spectrum is the spectrum of the restriction of T to this reducing subspace, and is empty when H_ac is zero.
 
 Built on: Self-adjoint operator; Spectral measure; Spectrum of an operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchrodingerOperatorsAndSpectralTypes §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (same); [SchrodingerOperatorsAndSpectralTypes §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (same).  
 Needed by 1 paper (not checked):
 
 - [Yulia Karpeshina, Leonid Parnovski, Roman Shterenberg, *Bethe–Sommerfeld Conjecture and absolutely continuous spectrum of multi-dimensional quasi-periodic Schrödinger operators*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.1): as Absolutely continuous spectrum (Schrödinger operator with bounded quasiperiodic potential)
@@ -132,6 +133,7 @@ Needed by 1 paper (not checked):
 
 For right Hilbert B-modules E and F, an adjointable operator is a bounded B-linear map T:E→F with a bounded B-linear map T*:F→E satisfying ⟨Tξ,η⟩=⟨ξ,T*η⟩. The B-valued inner product is linear in its second variable, and the adjoint, when it exists, is unique.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModules §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (same); [HilbertModules §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Adjointable operator (general)
@@ -141,6 +143,7 @@ Needed by 1 paper (not checked):
 Also: Approximately finite-dimensional C*-algebra; AF-algebra.  
 An approximately finite-dimensional C*-algebra is a C*-algebra that is the norm closure of an increasing sequence of finite-dimensional C*-subalgebras. We use the sequential, hence separable, convention, and do not require the algebra or inclusions to be unital.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarClassification §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as AF-algebra (general)
@@ -150,6 +153,7 @@ Needed by 1 paper (not checked):
 A tracial state τ on a C*-algebra A is amenable if there is a net of completely positive contractions φ_i:A→M_{n_i}(C) such that tr_{n_i}(φ_i(a))→τ(a) and ‖φ_i(ab)−φ_i(a)φ_i(b)‖_{2,tr_{n_i}}→0 for every a,b∈A. Here tr_n=Tr/n is normalized; for separable A one may use sequences.
 
 Built on: Tracial 2-norm; Tracial state.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AmenableTracesOnCStarAlgebras §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (same); [AmenableTracesOnCStarAlgebras §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Amenable trace (separable, possibly nonunital C*-algebra)
@@ -158,6 +162,7 @@ Needed by 1 paper (not checked):
 
 Two *-homomorphisms φ,ψ:A→B are approximately unitarily equivalent if a net of unitaries u_i in the unitization of B satisfies ‖φ(a)−u_iψ(a)u_i*‖→0 for every a∈A. If B is unital use its own unitaries, and if A is separable sequences suffice.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarClassification §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Approximate unitary equivalence (separable source and unital target)
@@ -167,6 +172,7 @@ Needed by 1 paper (not checked):
 Also: With high probability; Asymptotically almost surely.  
 For events E_n in probability spaces (Ω_n,P_n), the sequence occurs asymptotically almost surely if P_n(E_n)→1. This is a property of the sequence of probabilities and requires no common probability space or coupling.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RandomGraphs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomGraphs) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Will Hide, Michael Magee, *Near optimal spectral gaps for hyperbolic surfaces*, Annals of Mathematics 198 (2023), no. 2](https://doi.org/10.4007/annals.2023.198.2.6): as Asymptotically almost sure event (degree-n random covering events)
@@ -176,6 +182,7 @@ Needed by 1 paper (not checked):
 Also: Besicovitch space; B^p space.  
 For 1≤p<∞, the Besicovitch space B^p(R^d) is the completion of trigonometric polynomials for the seminorm (limsup_{R→∞}|B_R|^{-1}∫_{B_R}|f|^p)^{1/p}, after identifying elements at zero seminorm distance. In B^2 the inner product is the corresponding mean of f conjugate(g), so distinct characters exp(iξ·x) are orthonormal.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Yulia Karpeshina, Leonid Parnovski, Roman Shterenberg, *Bethe–Sommerfeld Conjecture and absolutely continuous spectrum of multi-dimensional quasi-periodic Schrödinger operators*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.1): as Besicovitch space (B² with a frequency-restricted separable subspace)
@@ -185,6 +192,7 @@ Needed by 1 paper (not checked):
 Also: Inhomogeneous fractional Bessel potential space; Bessel-potential Sobolev space.  
 For s∈R and 1<p<∞, the Bessel potential space H^{s,p}(R^n) consists of tempered distributions u such that F^{-1}[(1+|ξ|²)^{s/2}û] belongs to L^p, with norm equal to that L^p norm. At nonnegative integer s it agrees with W^{s,p} up to equivalent norms, while at fractional s it generally differs from the Slobodeckij space W^{s,p} unless p=2.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PDE §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [PseudodifferentialOperators §Exact supplier contracts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators); [DispersiveHarmonicAnalysis §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis).  
 Needed by 1 paper (not checked):
 
 - [José M. Conde-Alonso, Adrián M. González-Pérez, Javier Parcet, Eduardo Tablate, *Schur multipliers in Schatten-von Neumann classes*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.5): as Sobolev space (inhomogeneous W^q_σ defined with multiplier (1+|ξ|)^σ)
@@ -194,6 +202,7 @@ Needed by 1 paper (not checked):
 A billiard loop is a finite polygonal path in a billiard domain that starts and ends at the same boundary point and obeys the specular reflection law at its intermediate boundary impacts. The closing point is not required to satisfy the reflection law, so the final direction need not match the initial outgoing direction.
 
 Built on: Billiard map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Billiard loop (q chords and one counterclockwise winding in a near-circle table)
@@ -204,6 +213,7 @@ Also: Billiard winding number; Winding number.
 For a planar billiard orbit with boundary length ℓ, lift successive positively oriented boundary coordinates so that each advance lies in (0,ℓ); when the limit exists, its rotation number is lim_{n→∞}(s_n−s_0)/(nℓ). For a q-periodic orbit the total advance is pℓ with integer p, giving rotation number p/q and boundary winding number p.
 
 Built on: Billiard map.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MathematicalBilliards §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Winding number (periodic orbits including two-bounce trajectories)
@@ -213,6 +223,7 @@ Needed by 1 paper (not checked):
 Also: Uniformly almost periodic function; Almost periodic function.  
 A complex function on R^d is Bohr almost periodic if it is a uniform limit on all of R^d of finite sums of characters x ↦ exp(iξ·x), with arbitrary real frequencies ξ. The uniform norm gives the space of these bounded continuous functions; this is distinct from completion in a mean norm.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlmostPeriodicityAndBohrSets §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlmostPeriodicityAndBohrSets) (wider); [AlmostPeriodicityAndBohrSets §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlmostPeriodicityAndBohrSets) (wider).  
 Needed by 1 paper (not checked):
 
 - [Yulia Karpeshina, Leonid Parnovski, Roman Shterenberg, *Bethe–Sommerfeld Conjecture and absolutely continuous spectrum of multi-dimensional quasi-periodic Schrödinger operators*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.1): as Almost periodic function (general)
@@ -223,6 +234,7 @@ Also: Hard-sphere Boltzmann operator.
 For an elastic binary scattering law and a nonnegative collision kernel B, define Q(g,h)(x,v)=∫[g(x,v′)h(x,w′)−g(x,v)h(x,w)]B(v,w,ω)dw dω whenever the integral is meaningful. The nonlinear collision term is Q(f,f); in the equal-mass hard-sphere normal parametrization used here B=((v−w)·ω)_+ and dω is unnormalized surface measure on the full sphere.
 
 Built on: Collision measure; Elastic binary collision.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Boltzmann collision operator (equal-mass hard spheres)
@@ -232,6 +244,7 @@ Needed by 1 paper (not checked):
 The spatially inhomogeneous Boltzmann equation for a one-particle density f(t,x,v) is ∂_t f+v·∇_x f=Q(f,f), supplemented by initial data and any spatial boundary conditions. A mild solution satisfies its integral equation along free-transport characteristics, in a stated integrability or regularity class.
 
 Built on: Boltzmann collision operator; Transport operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Boltzmann equation (hard-sphere gas on T^d×R^d, short-time Gaussian velocity decay)
@@ -241,6 +254,7 @@ Needed by 1 paper (not checked):
 Also: Boltzmann–Grad limit; Low-density kinetic scaling.  
 For hard particles of diameter ε in dimension d≥2, Boltzmann–Grad scaling sends ε→0 and the number or intensity N_ε→∞ while N_ε ε^{d−1} tends to a fixed positive collision-density constant. Then the occupied volume fraction N_ε ε^d tends to zero while the collision-rate scale remains finite.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [HardSphereDynamicsAndKineticLimits §9.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Boltzmann–Grad limit (grand-canonical activity μ_ε=ε^{−(d−1)})
@@ -251,6 +265,7 @@ Also: Fluctuating Boltzmann equation.
 The Boltzmann–Langevin equation is the linear stochastic kinetic equation dζ_t=L_tζ_t dt+dη_t, with L_t the linearization about a specified Boltzmann solution f_t and η Gaussian noise white in time. Given an initial centered Gaussian covariance C₀ independent of the noise and noise covariance rate C_t, its weak Gaussian solution has covariance C₀(U*(t,0)h,U*(s,0)k)+∫₀^{min(t,s)}C_r(U*(t,r)h,U*(s,r)k)dr. For binary collisions use C_t(h,k)=(1/2)∫f_t(x,v)f_t(x,w)ΔhΔk dμ, with dμ the full collision measure.
 
 Built on: Collision increment; Collision measure; Evolution family; Gaussian white noise; Linearized Boltzmann operator.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Fluctuating Boltzmann equation (grand-canonical initial covariance C₀(h,k)=∫f₀hk, nonstationary hard-sphere background)
@@ -260,6 +275,7 @@ Needed by 1 paper (not checked):
 Also: Cⁿ norm.  
 For a C^k function on a compact smooth manifold, choose finitely many coordinate charts with compact sets covering the manifold and take the maximum of the suprema of all coordinate derivatives of orders at most k on these sets. This defines a norm up to equivalence; one may equivalently use a finite sum or covariant derivatives for a fixed smooth metric.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HolderMapsBetweenManifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HolderMapsBetweenManifolds) (wider); [MorseTheory §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Cⁿ norm (integer k=n on the unit circle)
@@ -269,6 +285,7 @@ Needed by 1 paper (not checked):
 For a discrete group G, its canonical trace on the group von Neumann algebra L(G) is τ(T)=⟨δ_e,Tδ_e⟩ on ℓ²(G). Its restriction to the reduced group C*-algebra sends ∑_g c_g λ_g to c_e and is a faithful tracial state.
 
 Built on: Faithful tracial state; Group von Neumann algebra; Reduced group C*-algebra; Tracial state.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 8: Group algebras, actions, and discrete crossed products](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [OperatorAlgebraDynamics §D2.FreeGroups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (same); [AmenableTracesOnCStarAlgebras §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Canonical group trace (discrete group)

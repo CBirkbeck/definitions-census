@@ -26,6 +26,7 @@ Needed by 1 paper (not checked):
 
 For a group Γ and a base scheme S, the constant group scheme Γ_S is the disjoint union of copies of S indexed by Γ, with group operations induced by those of Γ. A group scheme is constant if it is isomorphic to Γ_S; finiteness of Γ is not required.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ModularCurves §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurves) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [ReductiveGroupsPartII §RG2.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.25](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Constant group scheme (including Z^10⊕Z/2 over a field)
@@ -35,6 +36,7 @@ Needed by 1 paper (not checked):
 For a group sheaf L, a subgroup H, and a quotient L/H, the convolution morphism m:L×^H(L/H)→L/H sends [g,x] to gx. When L is a loop group and H its positive loop group, the source parametrizes successive torsor modifications and m composes them; restrictions to Schubert bounds give the usual convolution morphisms.
 
 Built on: Contracted product; Loop group; Witt vector affine Grassmannian.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SheafTheoreticSmithTheory §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower); [GeometricSatakeAndFusion §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [HeckeStacksAndLocalShtukas §HS0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xinwen Zhu, *Affine Grassmannians and the geometric Satake in mixed characteristic*, Annals of Mathematics 185 (2017), no. 2](https://annals.math.princeton.edu/2017/185-2/p02): as Convolution morphism (affine Grassmannian, with perfectly proper restrictions to bounded Schubert factors)
@@ -45,6 +47,7 @@ Also: Cosection localization.
 Given a perfect obstruction theory on a Deligne–Mumford stack X and a cosection σ:Ob_X→O_X, let Z be the locus where σ fails to be surjective. The cosection-localized virtual class is obtained by the localized zero-section Gysin map on the intrinsic normal cone and lies in A_*(Z), with pushforward equal to [X]^vir.
 
 Built on: Chow group; Deligne–Mumford stack; Intrinsic normal cone; Perfect obstruction theory; Refined Gysin map; Virtual fundamental class.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Cosection-localized virtual class (proper degeneracy support of the NMSP cosection)
@@ -55,6 +58,7 @@ Also: Psi class; Descendant class.
 For a family of pointed nodal curves π:C→M with a marking s_i in the smooth locus, the cotangent line bundle is L_i=s_i*ω_{C/M} and its class is ψ_i=c₁(L_i). On a moduli space with maps or fields this uses its own universal source curve, before forgetting data and stabilizing.
 
 Built on: Dualizing sheaf; First Chern class.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StableReductionPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [GromovWittenTheory §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [GromovWittenTheory §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Cotangent line class (descendant classes on stable-map and NMSP stacks)
@@ -65,6 +69,7 @@ Also: C-transversality; Non-characteristic morphism.
 For a closed conical C⊂T*X and h:W→X between smooth schemes, h is C-transversal if (W×_X C)∩ker(dh) lies in the zero section; write h°C=dh(W×_X C). For f:W→Y, say f is h°C-transversal if df^{-1}(h°C) lies in the zero section of W×_Y T*Y, and call (h,f) a C-transversal test pair when both conditions hold.
 
 Built on: Conical subset; Cotangent bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Cotangent transversality (general)
@@ -74,6 +79,7 @@ Needed by 1 paper (not checked):
 Also: Length function.  
 For a Coxeter system (W,S), ℓ(w) is the smallest number of simple reflections whose product is w, with ℓ(1)=0. For an extension W⋊Ω preserving S, extend by ℓ(wω)=ℓ(w). In an affine Weyl group this also counts separating affine-root hyperplanes between the base alcove and its translate.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xuhua He, *Cordial elements and dimensions of affine Deligne–Lusztig varieties*, Forum of Mathematics, Pi (2021)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A0F34FDF4105CBC68BD961812700E85E): as Length function (finite and affine Coxeter length, extended by length zero on Omega)
@@ -83,6 +89,7 @@ Needed by 1 paper (not checked):
 For a tame stack X over characteristic p, the nonfaithful cyclotomic inertia is the filtered colimit of the mapping stacks Hom(Bμ_n,X) over n prime to p, with transitions induced by power quotients of roots-of-unity groups. Its objects are pairs (x,α) with α:hatμ^(p′)→Aut(x), and arrows intertwine α; the maps α need not be injective. The representable or faithful cyclotomic-inertia convention instead requires embeddings μ_n→Aut(x) and is a distinct variant.
 
 Built on: Inertia stack; Classifying stack; Prime-to-characteristic roots-of-unity group; Tame algebraic stack.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss and Paul Ziegler, *Geometric stabilisation via p-adic integration*, Journal of the American Mathematical Society (2020)](https://www.ams.org/journals/jams/2020-33-03/S0894-0347-2020-00948-1/viewer/): as Cyclotomic inertia stack (nonrepresentable maps Bμ_n→X allowed, retaining Frobenius descent)
@@ -92,6 +99,7 @@ Needed by 1 paper (not checked):
 For a smooth variety X over a characteristic-zero field, D_X is the sheaf of differential operators generated by O_X and vector fields, with [v,f]=v(f) and the vector-field Lie relations. A left D-module is a sheaf of left modules over D_X; an integrable connection on a finite-rank vector bundle is equivalently such a module locally free of finite rank over O_X. Left and right D-modules are interchanged by tensoring with the canonical bundle.
 
 Built on: Flat connection; Dualizing sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpringerResolutionAndCharacteristicCycles §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (same); [SpringerResolutionAndCharacteristicCycles §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as D-module (left algebraic D-modules on smooth characteristic-zero varieties)
@@ -101,6 +109,7 @@ Needed by 1 paper (not checked):
 For b∈G(L) with Newton morphism ν_b, an integer s>0 is a decency integer if sν_b is integral and (bσ)^s=(sν_b)(ϖ)σ^s in G(L)⋊⟨σ⟩, for the chosen base-field uniformizer ϖ. The element b is decent if such an s exists. The equation uses the actual slope morphism attached to b, rather than an independently chosen dominant conjugate.
 
 Built on: Newton cocharacter; Isocrystal with G-structure.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BunGAndNewtonStrata §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (same); [PadicHodgeTheoryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, Dong Gyu Lim, Yujie Xu, *The connected components of affine Deligne–Lusztig varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-2): as Decent element (s-decent representatives for p-adic isocrystals with G-structure)
@@ -109,6 +118,7 @@ Needed by 1 paper (not checked):
 
 A finite extension L/K of henselian valued fields is defectless if [L:K]=e(L/K)f(L/K), where e is the index of value groups and f the residue-field degree. An algebraic extension is defectless if every finite intermediate extension is; for nonhenselian finite extensions the usual global convention sums e_w f_w over all prolongations w and must be specified separately.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AdicCoefficientsAndComparisonsPartII §5.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Temkin, *Tame distillation and desingularization by p-alterations*, Annals of Mathematics 186 (2017), no. 1](https://annals.math.princeton.edu/2017/186-1/p03): as Defectless extension (algebraic extensions of henselian valued fields)
@@ -119,6 +129,7 @@ Also: Definable manifold with corners.
 In a fixed expansion of a real closed field, a definable manifold is a Hausdorff space with a finite atlas of definable open subsets of affine space and definable transition homeomorphisms; differentiable or analytic variants require transitions of the stated regularity. The corners variant uses relatively open subsets of [0,∞)^r×R^{n-r}, and maps are definable when their coordinate graphs are definable.
 
 Built on: O-minimal structure.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Definable manifold (finite definable analytic atlases, including corners)
@@ -128,6 +139,7 @@ Needed by 1 paper (not checked):
 For a proper curve C over a field, the degree of a line bundle L is χ(C,L)−χ(C,O_C), equivalently its divisor degree on smooth curves. On a tame twisted curve generically a scheme, deg L is the rational number deg(M)/m whenever L^m descends to a line bundle M on the coarse curve, for a sufficiently divisible positive m.
 
 Built on: Invertible sheaf; Twisted curve.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [JacobianChallenge §A.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Degree of a line bundle (rational degrees on twisted curves)
@@ -137,6 +149,7 @@ Needed by 1 paper (not checked):
 A del Pezzo surface is a smooth projective geometrically integral surface whose anticanonical line bundle is ample. Its degree is the self-intersection K_X².
 
 Built on: Algebraic surface; Canonical divisor; Intersection number.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSurfacePeriodIndex §7.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, *The period-index problem for real surfaces*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Del Pezzo surface (degree-four smooth del Pezzo surfaces)
@@ -146,6 +159,7 @@ Needed by 1 paper (not checked):
 A demi-normal scheme is a reduced locally noetherian pure-dimensional scheme satisfying S₂ whose codimension-one singularities are ordinary double crossings. In the usual finite-type field setting this is equivalently the combination of S₂, Gorenstein in codimension one, and seminormality; geometric demi-normality is imposed after field extension.
 
 Built on: Serre condition.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Demi-normal scheme (geometric demi-normal surface fibers)
@@ -155,6 +169,7 @@ Needed by 1 paper (not checked):
 A map A→B of animated rings is flat if π₀B is flat over π₀A and π_iA⊗_{π₀A}π₀B→π_iB is an isomorphism for all i. The derived fppf topology is generated by jointly faithfully flat families with π₀ maps locally of finite presentation, and the fpqc topology uses faithfully flat quasi-compact covers without the presentation condition.
 
 Built on: Animated ring.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PurityForFlatCohomology §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology); [PrismaticCohomologyPartIII §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII); [LanglandsParameterStacks §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Animated flat topology (animated affine fppf and fpqc sites)
@@ -164,6 +179,7 @@ Needed by 1 paper (not checked):
 For elements a₁,…,a_r of a commutative ring A, the derived quotient A/(a₁,…,a_r)ᴸ is the animated pushout A⊗ᴸ_{Z[x₁,…,x_r]}Z, with x_i sent to a_i in A and to zero in Z. Its underlying complex is the Koszul complex, so higher homotopy may survive even when A is discrete.
 
 Built on: Animated ring; Derived tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomology §0.70](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (wider); [DerivedModuleAlgebra §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower); [HabiroRings §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HabiroRings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Derived quotient (general)
@@ -173,6 +189,7 @@ Needed by 1 paper (not checked):
 For f:X→Y and a vector bundle E on X, a descent of E is a vector bundle F on Y with an isomorphism f^*F≅E. Effective descent of a prescribed datum additionally requires that this isomorphism induce its cocycle isomorphism over X×_Y X, and uniqueness means uniqueness compatible with the specified identification.
 
 Built on: Vector bundle.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricSatakeAndFusion §0.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion); [SchemeAndStackFoundations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [FunctorOfPoints §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctorOfPoints).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Projectivity of the Witt vector affine Grassmannian*, Inventiones Mathematicae (2017)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Descent of a vector bundle (descent along proper maps with uniqueness compatible with pullback)
@@ -182,6 +199,7 @@ Needed by 1 paper (not checked):
 For an elliptic symmetric C¹ function f on an eigenvalue cone, a uniform determinant lower bound means ∏_{i=1}^n f_i(λ)≥γ for every λ in that cone and a fixed γ>0. Equivalently, the positive Hermitian matrix representing the real differential of H↦f(λ(H)) has determinant at least γ.
 
 Built on: Elliptic spectral operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexHessianEquations §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (same).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as Determinant structural condition (uniform positive determinant bound on the full admissible cone)
@@ -192,6 +210,7 @@ Also: D-module pushforward.
 For f:X→Y between smooth characteristic-zero varieties, define f_+M=Rf_*(D_{Y←X}⊗^L_{D_X}M), where D_{Y←X}=ω_X⊗_{O_X}(O_X⊗_{f^{-1}O_Y}f^{-1}D_Y)⊗_{f^{-1}O_Y}f^{-1}ω_Y^{-1} has its transfer bimodule actions. On holonomic complexes put f_!M=𝔻_Y f_+𝔻_X M, with 𝔻_XM=RHom_{D_X}(M,D_X)⊗_{O_X}ω_X^{-1}[dim X]. For the map to a point, a_+E=RΓ_dR(X,E)[dim X], fixing the left-module shift convention.
 
 Built on: D-module; Derived Hom; Derived global sections; Dualizing sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpringerResolutionAndCharacteristicCycles §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (same).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Direct image of a D-module (derived direct and exceptional images with left-module dimension shifts)
@@ -201,6 +220,7 @@ Needed by 1 paper (not checked):
 For a domain Ω with boundary and a prescribed function ρ on ∂Ω, the classical Dirichlet condition is u|_{∂Ω}=ρ with u extending continuously to the closure. In a weak formulation the same terminology uses a specified Sobolev trace instead; that variant requires its own function-space hypotheses.
 
 Built on: Smooth boundary.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OptimalTransport §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower); [BoundaryIntegralEquationsAndBoundaryElements §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [PDE §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, *On L^infinity estimates for fully non-linear partial differential equations*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.6): as Dirichlet boundary condition (continuous classical boundary values for admissible nonlinear solutions)
@@ -210,6 +230,7 @@ Needed by 1 paper (not checked):
 For an open immersion j:U↪X, the divisorial log structure is the submonoid sheaf O_X∩j_*O_U^× of j_*O_U, with its natural map to O_X. Thus its sections are regular functions on X that become invertible on U; when U=X∖D it is called the log structure associated to the boundary D.
 
 Built on: Log structure.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicCoefficientsAndComparisonsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower); [CrystallineCohomology §CR.5:log-algebra.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [AdicCoefficientsAndComparisonsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Temkin, *Tame distillation and desingularization by p-alterations*, Annals of Mathematics 186 (2017), no. 1](https://annals.math.princeton.edu/2017/186-1/p03): as Divisorial log structure (general)
@@ -219,6 +240,7 @@ Needed by 1 paper (not checked):
 For a boundary pair (X,Δ), a nef dlt modification is a projective birational morphism f:Y→X with Y Q-factorial, Δ_Y=f_*^{-1}Δ+Exc(f)_red, (Y,Δ_Y) dlt and K_Y+Δ_Y nef over X. For log canonical input, the usual crepant dlt-modification convention additionally requires K_Y+Δ_Y=f^*(K_X+Δ). These conventions agree under suitable extraction hypotheses but crepancy is not imposed in the general non-log-canonical variant.
 
 Built on: Divisorially log terminal pair; Q-factorial scheme; Strict transform; Nef divisor; Projective morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Dlt modification (nef dlt modification for input pairs not assumed log canonical)
@@ -229,6 +251,7 @@ Also: Dominance order.
 For coweights λ and μ with a fixed set of simple coroots, write λ≤μ if μ−λ is a nonnegative integral linear combination of those coroots. The rational dominance order replaces integral coefficients by nonnegative rational coefficients and applies to rational coweights. Strict positivity of every simple-coroot coefficient is stronger than λ≤μ with λ≠μ.
 
 Built on: Based root datum; Dominant coweight.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [BunGAndNewtonStrata §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (narrower); [RootSystemsPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RootSystemsPartII) (narrower); [GeometricSatakeAndFusionPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusionPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xuhua He, *Cordial elements and dimensions of affine Deligne–Lusztig varieties*, Forum of Mathematics, Pi (2021)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A0F34FDF4105CBC68BD961812700E85E): as Dominance order (rational and integral coroot-cone orders)
@@ -238,6 +261,7 @@ Needed by 1 paper (not checked):
 For a root datum with chosen simple roots Δ, a coweight λ is dominant if ⟨α,λ⟩≥0 for every α∈Δ. Rational dominant coweights satisfy the same inequalities in X_*⊗Q, and relative dominance uses the relative simple roots of a chosen split torus. This convention specifies the chamber independently of where an affine base alcove is chosen.
 
 Built on: Based root datum; Relative root system.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §RG2.4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xuhua He, *Cordial elements and dimensions of affine Deligne–Lusztig varieties*, Forum of Mathematics, Pi (2021)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A0F34FDF4105CBC68BD961812700E85E): as Dominant coweight (integral and rational coweights dominant for relative simple roots)
@@ -246,6 +270,7 @@ Needed by 1 paper (not checked):
 
 The dual graph of a nodal curve has one vertex for each irreducible component and one edge for each node, incident with the vertices containing its two branches. Self-nodes give loops, and markings can be recorded by labeled legs; vertex genera may be attached when needed.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableReduction §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (same); [StableReduction §11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (wider).  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Dual graph (tree condition for compact type)

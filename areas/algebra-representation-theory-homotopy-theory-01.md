@@ -1121,6 +1121,7 @@ Also: A_n b–a bimodule.
 For A-n categories A and B over a commutative ring, an A-n B–A bimodule is a graded family M(B,A) with higher left and right actions having one module input and at most n total inputs. After suspension these actions and the category operations define a degree-one bicomodule coderivation whose square vanishes in every permitted arity; in the strictly unital variant binary unit actions are identities and higher unit insertions vanish.
 
 Built on: A-n category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DGAInfinity §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §Suspended modules and bimodules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alice Rizzardo, Michel Van den Bergh, *A k-linear triangulated category without a model*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.3): as A-n bimodule (strictly unital bimodule over a field; total-input truncation)
@@ -1130,6 +1131,7 @@ Needed by 1 paper (not checked):
 Also: A_n-category; Truncated A-infinity category.  
 For 0 ≤ n ≤ ∞, an A-n category over a commutative ring has graded morphism modules and operations m_r of degree 2−r for 1 ≤ r ≤ n, satisfying the Stasheff identities in input lengths at most n. We fix cohomological suspension s of degree −1, so b_r=s m_r(s⁻¹)^{⊗r} has degree one and the identities say b²=0 on the truncated tensor coalgebra, with Koszul tensor signs. Strict units, when required, are degree-zero two-sided units for m₂ and annihilate the other operations.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DGAInfinity §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §The `A∞` convention](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §Units](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alice Rizzardo, Michel Van den Bergh, *A k-linear triangulated category without a model*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.3): as A-n category (strictly unital Z-graded category over a field)
@@ -1140,6 +1142,7 @@ Also: Truncated induction.
 For a standard parabolic subgroup W_I of a finite Weyl group W and an irreducible representation E of W_I, a-truncated induction is the sum of those constituents E′ of Ind_{W_I}^W E for which a(E′)=a(E), retaining their multiplicities. It is extended additively when needed.
 
 Built on: Lusztig a-invariant of a character; Weyl group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Truncated induction (general)
@@ -1150,6 +1153,7 @@ Also: Additive enlargement; Free(a); Finite additive shift closure; Additive shi
 The additive enlargement of a graded A-n or A-infinity category has objects finite formal direct sums of integer shifts of its objects, including the zero sum. Morphisms are matrices of shifted morphisms, and each higher composition is the matrix extension of the original operation, with the Koszul signs induced by suspension.
 
 Built on: A-n category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DGAInfinity §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alice Rizzardo, Michel Van den Bergh, *A k-linear triangulated category without a model*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.3): as Additive enlargement (finite additive shift closure Free(A))
@@ -1160,6 +1164,7 @@ Also: L-theory spectrum.
 For a stable category C with Poincaré structure Q, its algebraic L-theory spectrum is the bordism-invariant additive theory of nondegenerate Q-objects, with degree shifts of Q giving the successive bordism groups. Equivalently it is the universal bordism-invariant additive approximation to the Poincaré-object space; the chosen quadratic, symmetric or genuine structure is essential input.
 
 Built on: Poincaré object; Bordism of Poincaré objects.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same); [HermitianKTheoryOfPoincareCategories §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as L-theory spectrum (L(C,Q) for stable Poincaré categories)
@@ -1169,6 +1174,7 @@ Needed by 1 paper (not checked):
 For a finite reductive group with Frobenius F and Weyl group W, choose an F-stable irreducible W-representation E and an intertwiner σ satisfying σρ(w)σ⁻¹=ρ(F(w)). Its uniform almost character is R_E=|W|⁻¹Σ_{w∈W}Tr(σρ(w))R_{T_w}^G(1), with the chosen extension of E to W⋊⟨F⟩ determining the normalization.
 
 Built on: Deligne–Lusztig induction; Rational maximal torus of Weyl-group type; Weyl group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FiniteReductiveGroups §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups); [FiniteReductiveGroups §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups).  
 Needed by 1 paper (not checked):
 
 - [Meinolf Geck, *Green functions and Glauberman degree-divisibility*, Annals of Mathematics 192 (2020), no. 1](https://doi.org/10.4007/annals.2020.192.1.4): as Almost character (principal-series uniform almost characters with fixed Frobenius intertwiner)
@@ -1178,6 +1184,7 @@ Needed by 1 paper (not checked):
 Also: Almost elements; Almost saturation.  
 For an almost setup (V,m) with m²=m and m⊗_V m flat, let (−)^a denote localization of V-modules at maps with kernel and cokernel annihilated by m. The module of almost elements of an almost module N is N_*=Hom_{V^a}(V^a,N); for N=M^a this is Hom_V(m⊗_V m,M), and when m⊗m≃m it is Hom_V(m,M).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PerfectoidSpaces §P0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (same); [PerfectoidSpacesPartII §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpacesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, *On the direct summand conjecture and its derived variant*, Inventiones Mathematicae 212 (2018)](https://link.springer.com/article/10.1007/s00222-017-0768-7): as Almost element module (V=K°, m generated by all p-power roots of t; m⊗m≃m)

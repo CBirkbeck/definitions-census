@@ -8,6 +8,7 @@ Also: Domain.
 In a Heegaard multi-diagram, a domain is an integral two-chain in the complementary regions whose boundary along the attaching curves connects the prescribed corner generators. For a represented disk or polygon its coefficients are intersections with point divisors in the symmetric product; a periodic domain has no corner boundary, with basepoint multiplicities normalized as specified.
 
 Built on: Heegaard diagram; Pseudoholomorphic polygon; Whitney disk in Lagrangian Floer theory.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [CombinatorialHeegaardFloer §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer); [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Domain (disks, polygons and periodic domains)
@@ -18,6 +19,7 @@ Also: Double-null metric coefficients.
 In a double-null coordinate gauge with angular coordinates θ, the metric can be written g=-2Ω²(du⊗dv+dv⊗du)+γ_AB(dθ^A-b^A dv)(dθ^B-b^B dv), where Ω>0 and γ is positive definite. The null generators L=∂v+b^A∂A and L̄=∂u then satisfy g(L,L̄)=-2Ω²; putting the shift on du instead is the exchanged gauge.
 
 Built on: Double-null foliation; Double-null shift vector; Induced metric; Null lapse.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SemiRiemannianFoundations §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations); [LorentzianGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Double-null metric coefficients (vacuum gauge with e₃=L̄ and e₄=Ω⁻²L)
@@ -28,6 +30,7 @@ Also: Double-null shift; Angular shift.
 In a double-null coordinate gauge, the angular shift b is the vector tangent to the cuts that corrects one coordinate vector to be orthogonal to the cuts, such as L̄=∂u+b when the metric contains dθ^A-b^Adu. Its covector is b_A=h_AB b^B, and the coordinate side carrying the shift is a gauge choice.
 
 Built on: Double-null foliation; Induced metric.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SemiRiemannianFoundations §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations).  
 Needed by 1 paper (not checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Shift vector (shift in u direction, b_A=u b̃_A and h=u²h̃)
@@ -36,6 +39,7 @@ Needed by 1 paper (not checked):
 
 A double-well potential is a real function W with two distinguished equal-depth minima, usually shifted so their value is zero and W≥0. In the nondegenerate smooth variant W is smooth, vanishes only at the two wells and has positive second derivative there; symmetry, well locations and curvature normalization are additional choices.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Double-well potential (even wells ±1; W″(±1)=2; unique interior maximum at zero)
@@ -46,6 +50,7 @@ Also: Einstein–scalar field system; Einstein–massless-scalar system.
 For a Lorentzian metric and a real massless scalar φ, the zero-cosmological-constant system with coupling κ is Ric-(R/2)g=κ(dφ⊗dφ-(1/2)|dφ|_g²g) and □_gφ=0. In dimension greater than two its metric equation is equivalently Ric=κ dφ⊗dφ.
 
 Built on: Lorentzian metric; Ricci tensor; Scalar curvature; Scalar-field stress-energy tensor; Wave operator of a Lorentzian metric.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Einstein–scalar field system (four-dimensional massless field, κ=1)
@@ -56,6 +61,7 @@ Also: Entropy solution; Admissible bounded weak solution.
 For a conservation law and a specified collection of entropy–flux pairs (η,q), an entropy solution is a weak solution satisfying ∂tη(U)+div q(U)≤0 in distributions for every pair in that collection. Initial data are imposed through a trace or the corresponding initial term in the integrated inequality.
 
 Built on: Distributional inequality; Mechanical entropy pair for isentropic Euler; Weak solution of a conservation law.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HamiltonJacobiAndConservationLaws §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower); [HamiltonJacobiAndConservationLaws §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Entropy solution (bounded isentropic Euler weak solution with only mechanical entropy required)
@@ -64,6 +70,7 @@ Needed by 1 paper (not checked):
 
 For a finite CW complex, the Euler characteristic is the alternating sum of its numbers of cells in each dimension. Equivalently it is the alternating sum of the dimensions of rational homology when these are finite and vanish outside finitely many degrees.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicTopology §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [AlgebraicTopology §8.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [HeegaardFloer §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Euler characteristic (compact smooth four-manifolds)
@@ -74,6 +81,7 @@ Also: Orbifold Euler class.
 For an oriented rank-r real orbifold vector bundle, its Euler class is the pullback of its Thom class by the zero section in orbifold cohomology. Rational coefficients permit the usual pairing with orbifold or virtual fundamental cycles, incorporating inverse stabilizer orders in integration.
 
 Built on: Orbifold vector bundle; Virtual fundamental cycle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Orbifold Euler class (oriented obstruction orbibundle paired with a virtual cycle)
@@ -83,6 +91,7 @@ Needed by 1 paper (not checked):
 Also: Excess length.  
 For a rectifiable arc γ from x to y in a metric space, its excess length is length(γ)-d(x,y). The normalized excess divides this by length(γ) when that length is positive.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Excess length (Euclidean chord distance; sums over subarcs of a chord-arc curve)
@@ -93,6 +102,7 @@ Also: Exponentially weighted Sobolev space of sections.
 On a manifold with cylindrical ends and a vector bundle E, W^(k,p,δ)(E) consists of sections η such that e^(δ_j s)η belongs to W^(k,p) on the jth end and η is Sobolev on compact subsets. End coordinates, bundle trivializations and the weight vector δ are fixed; the resulting norm combines an interior Sobolev norm with these weighted end norms.
 
 Built on: Sobolev space of sections.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [AnalyticStableMaps §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps); [SymplecticFieldTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Exponentially weighted Sobolev space of sections (punctured Riemann surfaces, small negative weights, z=e^(-2π(s+it)))
@@ -103,6 +113,7 @@ Also: F-metric; Flat-plus-varifold metric.
 On finite varifolds over a compact Riemannian manifold, the bounded-Lipschitz distance is sup{|∫f dV-∫f dW|:||f||∞≤1, Lip(f)≤1}, for a chosen Grassmann-bundle metric. The F-distance on rectifiable currents is their flat distance plus this distance between associated varifolds; on finite-perimeter sets it is the volume of the symmetric difference plus this distance between their boundary varifolds.
 
 Built on: Flat norm; Set of finite perimeter; Varifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as F-metric (compact ambient manifold, integral mod-two cycles and sets)
@@ -111,6 +122,7 @@ Needed by 1 paper (not checked):
 
 A facet of a convex polyhedron is a face of codimension one in its affine hull. It is the intersection with a supporting hyperplane that gives a maximal proper face.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MixedAndNonconformingFiniteElements §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedAndNonconformingFiniteElements) (narrower); [TensorProductCombinatorics §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TensorProductCombinatorics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Facet (full-dimensional cells in R^n with at most q-1 facets)
@@ -121,6 +133,7 @@ Also: Normal coordinate about a hypersurface.
 Fermi coordinates near an embedded submanifold are obtained by applying the ambient exponential map to its normal bundle on a domain where this map is injective. For a cooriented hypersurface they take the form (y,z)↦exp_y(zν_y), with z signed distance and metric g_z+dz².
 
 Built on: Normal bundle; Signed distance function.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianManifoldsWithConvexBoundary §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, *Minimal surfaces and the Allen–Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.4): as Fermi coordinate (normal tubes of hypersurfaces in Allen–Cahn sheet estimates)
@@ -131,6 +144,7 @@ Also: Finite total curvature.
 A smooth immersed surface has finite total extrinsic curvature if ∫|II|²dA is finite. For a minimal surface in hyperbolic three-space this equals twice ∫|K+1|dA, so finiteness is equivalent to finiteness of the squared principal-curvature integral.
 
 Built on: Mean curvature; Minimal surface; Second fundamental form.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MinimalSurfaces §Layer 9 (MS9)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [MinimalSurfaces §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Finite total curvature (minimal surfaces in hyperbolic space, including higher codimension)
@@ -140,6 +154,7 @@ Needed by 1 paper (not checked):
 For a complex vector bundle E on X and an integral two-dimensional homology class A, its first Chern number on A is ⟨c₁(E),A⟩. For a map from a closed oriented surface this is the evaluation on its pushed-forward fundamental class.
 
 Built on: First Chern class.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GromovWittenTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [DGFloer §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower); [HeegaardFloer §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as First Chern number (E=(TM,J), symplectic homology classes)
@@ -149,6 +164,7 @@ Needed by 1 paper (not checked):
 The first variation of a k-varifold V is the functional δV(X)=∫_{G_k(M)}div_P X(x)dV(x,P) on compactly supported C¹ ambient vector fields. This is the infinitesimal change of mass under the local flow of X, with compact support used when total mass is infinite.
 
 Built on: Tangential divergence; Varifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider).  
 Needed by 1 paper (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as First variation of a varifold (Euclidean integral hypersurface varifolds)
@@ -159,6 +175,7 @@ Also: Associated flat vector bundle.
 For a principal covering P→X with discrete structure group G and a representation ρ:G→GL(V), the flat associated bundle is (P×V)/G with its locally constant transition functions. Equivalently a representation of π₁(X) gives (X̃×V)/π₁(X), with the quotient action fixed to realize the chosen monodromy convention.
 
 Built on: Regular covering.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same); [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Flat associated vector bundle (real finite-group representations twisted with a complex normal bundle)
@@ -168,6 +185,7 @@ Needed by 1 paper (not checked):
 For a specified normed coefficient group, a flat k-chain is an element of the completion of polyhedral or appropriately rectifiable k-chains in the flat norm. Local flat chains use the corresponding local completion, with boundary extended continuously.
 
 Built on: Flat norm; Polyhedral chain.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Flat chain (two-chains in hyperbolic space via local Euclidean models)
@@ -177,6 +195,7 @@ Needed by 1 paper (not checked):
 Also: Flat smooth defining function for a closed set.  
 A flat defining function for a closed subset K of a smooth manifold is a nonnegative smooth function h with zero set exactly K and every derivative vanishing on K. Quantitative versions prescribe bounds for derivatives by arbitrary powers of distance to K and may impose an overall smallness parameter.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Flat smooth defining function for a closed set (h on R^ℓ, positive on its complement, all-order distance estimates and C³ smallness)
@@ -187,6 +206,7 @@ Also: Index of a pseudoholomorphic curve; Expected dimension of the curve moduli
 The index of an unparametrized closed pseudoholomorphic curve is the real Fredholm index of its full deformation problem, including variation of the domain complex structure. In real target dimension 2n it is (n-3)χ(Σ)+2⟨c₁(TM,J),u_*[Σ]⟩, and m marked points add 2m.
 
 Built on: Euler characteristic; First Chern number; Linearized Cauchy–Riemann operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Index of a pseudoholomorphic curve (unmarked closed curves)
@@ -197,6 +217,7 @@ Also: Fredholm regular curve; Regular pseudoholomorphic curve.
 A pseudoholomorphic curve is Fredholm regular for an unparametrized moduli problem if the full linearized equation, including permitted variations of the domain complex structure and modulo reparametrizations, is surjective. For closed nonconstant curves this is expressed by surjectivity of the normal Cauchy–Riemann operator on the corresponding Sobolev completions.
 
 Built on: Moduli space of pseudoholomorphic curves; Normal Cauchy–Riemann operator; Sobolev space of sections.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §2.24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Fredholm regular curve (closed curves with varying domain complex structure)
@@ -206,6 +227,7 @@ Needed by 1 paper (not checked):
 Also: Homogeneous fractional Sobolev seminorm; Slobodeckij seminorm.  
 For 0<s<1 and 1≤p<∞ on a domain Ω⊂R^n, the homogeneous fractional Sobolev seminorm is [f]_(s,p)^p=∫_Ω∫_Ω |f(x)-f(y)|^p/|x-y|^(n+sp) dxdy. Manifold versions use distance and volume locally, with equivalent chart constructions and a fixed multiplicative normalization.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorsOnBochnerSpaces §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorsOnBochnerSpaces) (wider); [BoundaryIntegralEquationsAndBoundaryElements §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [ClassicalApproximationSpaces §CA-D07](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalApproximationSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xinliang An, *Naked singularity censoring with anisotropic apparent horizon*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.3): as Homogeneous fractional Sobolev seminorm (s=1/2, p=2, null-direction and angular mixed seminorms)
@@ -215,6 +237,7 @@ Needed by 1 paper (not checked):
 Also: Galois outer action.  
 For a geometrically connected variety X over K, the geometric-to-arithmetic étale fundamental-group exact sequence induces Gal(K̄/K)→Out(π₁^ét(X_K̄)). An element acts by conjugation by any lift to π₁^ét(X), and changing the lift changes this automorphism by an inner one.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleCohomologyFoundations §F.0.A2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (wider); [BelyiMaps §12.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (wider); [BelyiMaps §12.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [InverseGaloisAndArithmeticFundamentalGroups §IG.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Galois outer action (geometric groups of punctured curves)
@@ -225,6 +248,7 @@ Also: Generalized mean curvature; Weak mean curvature.
 A varifold with locally bounded first variation has generalized mean curvature H if the absolutely continuous part of δV relative to its weight is -H times that weight. In the no-generalized-boundary variant, δV(X)=-∫g(H,X)d||V|| for all compactly supported C¹ X, with H locally integrable and no singular remainder.
 
 Built on: First variation of a varifold; Weight measure of a varifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Generalized mean curvature (integral varifolds with no singular first-variation part, H in L^p)
@@ -234,6 +258,7 @@ Needed by 1 paper (not checked):
 Also: Generalized normal bundle; Generalized complex normal bundle.  
 For a nonconstant pseudoholomorphic map u from a Riemann surface, extend im du across its isolated critical points to the complex tangent line subbundle T_u⊂u*TM. Its generalized normal bundle is the quotient u*TM/T_u, or a chosen complex complement N_u representing that quotient.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Generalized normal bundle (branched covers of immersed curves, N_(v∘φ)=φ*N_v)
