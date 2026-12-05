@@ -135,6 +135,7 @@ Also: Ω; Based loop space; ΩA.
 For a pointed space (A,a), its loop space ΩA is the space of loops based at a, equivalently the homotopy pullback *×_A*; concatenation makes it a grouplike E₁-space, and π_kΩA≅π_{k+1}(A,a). In a pointed ∞-category with pullbacks, ΩX=0×_X0.
 
 Built on: Homotopy cartesian square.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicTopology §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (same); [EnhancedDerivedSheaves §E0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [EnhancedDerivedSheaves §E5:presentability.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Loop space (based loop spaces, including Ω(Ω^∞M))
@@ -145,6 +146,7 @@ Also: Lower central series; Descending central series.
 For a Lie algebra g (or a graded or dg Lie algebra), the lower central series is L¹g=g and L^{n+1}g=[g,L^n g], the span of brackets. Each term is an ideal (a dg ideal in the dg case), and the series is descending.
 
 Built on: Differential graded Lie algebra.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ZagierConjecturePolylogarithms §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZagierConjecturePolylogarithms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Lower central series (ordinary and dg Lie algebras, indexed from L¹g=g)
@@ -176,6 +178,7 @@ Also: Canonical basis of V^λ; Lower global basis; Global crystal basis; V^λ(R)
 For a symmetrizable Kac–Moody datum, Lusztig's canonical basis (equivalently Kashiwara's lower global basis) is a distinguished Z[q^{±1}]-basis of the integral form of U_q^−(g), characterized by bar-invariance and a triangularity (crystal) condition, whose non-zero images u↦u·v_λ form a basis of the integral form of each irreducible integrable highest weight module V_q(λ). Specializing at q=1 gives a basis of V^λ, whose real span V^λ(R) is a real form.
 
 Built on: Quantized enveloping algebra; Integrable highest weight module.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [KacMoodyPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower); [KacMoodyPartII §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower); [KacMoodyPartII §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huanchen Bao, Xuhua He, *Product structure and regularity theorem for totally nonnegative flag varieties*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01256-2): as Canonical basis (specialization at q=1 in V^λ, used for a real form and a Euclidean norm)
@@ -218,6 +221,7 @@ Also: Lusztig–Vogan correspondence; Θ_LV.
 For a connected reductive group G over an algebraically closed field of characteristic zero (or of good positive characteristic), the Lusztig–Vogan bijection matches dominant weights λ with pairs (O,V) of a nilpotent orbit O and an irreducible representation V of the reductive part of the centralizer of a point of O. Following Bezrukavnikov, λ corresponds to (O,V) when the image of the canonical map Δ_λ→∇_λ in the perverse-coherent heart on the nilpotent cone is IC(O,V).
 
 Built on: Perverse-coherent t-structure; Perverse-coherent intersection cohomology complex; Nilpotent orbit; Springer resolution; Associated bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Lusztig–Vogan bijection (normalization with no grading shift; tilting-bundle labels)
@@ -227,6 +231,7 @@ Needed by 1 paper (not checked):
 Also: Lyndon–Shirshov word; Standard word.  
 Over a totally ordered alphabet, a Lyndon word is a nonempty word strictly smaller in lexicographic order than each of its nontrivial cyclic rotations (equivalently, than each of its proper suffixes); in particular it is primitive. Lyndon words with prescribed letter multiplicities index a basis of the corresponding multigraded part of the free Lie algebra.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CombinatoricsOfWords §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatoricsOfWords) (same).  
 Needed by 1 paper (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Lyndon word (words in x₁<⋯<x_m with prescribed multiplicities (n₁,…,n_m))
@@ -257,6 +262,7 @@ Needed by 1 paper (not checked):
 Also: Local logarithm; p-adic matrix logarithm; Exponential chart; Cayley chart.  
 For a p-adic field F and a linear algebraic group G⊆GL_n, the series log g=Σ_{m≥1}(−1)^{m+1}(g−1)^m/m converges for g sufficiently close to 1 and gives a G-equivariant analytic isomorphism from a neighbourhood of 1 in G(F) onto a neighbourhood of 0 in g(F), inverse to the exponential. In character-expansion arguments it may be replaced by other equivariant charts such as the inverse Cayley transform g↦2(g−1)(g+1)^{−1}.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticGaloisRepresentations §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [ArithmeticGaloisRepresentations §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [HermitianFormsAndLattices §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Local logarithm (inverse of the p-adic exponential on U_7 near 1, or the inverse Cayley chart)
@@ -267,6 +273,7 @@ Also: Maximal extendibility with respect to X ⊴ A; Extension map.
 For finite groups X ⊴ A and an A-stable subset T ⊆ Irr(X), maximal extendibility holds for T with respect to X ⊴ A if every χ ∈ T extends to its stabilizer A_χ. An extension map is a choice of such extensions, often required to be equivariant under a further group of automorphisms.
 
 Built on: Extension of a character; Automorphism action on characters and blocks.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Marc Cabanes, Britta Späth, *The McKay Conjecture on character degrees*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.5): as Maximal extendibility (general)
@@ -315,6 +322,7 @@ Needed by 1 paper (not checked):
 Also: Measurable family of Hilbert spaces.  
 A measurable field of Hilbert spaces over a measure space X is a family (H_x) of separable Hilbert spaces with a vector space M of sections such that x↦⟨s(x),t(x)⟩ is measurable for s,t∈M, any section whose inner products with all elements of M are measurable lies in M, and a countable subset of M is fibrewise dense. A field of bounded operators is measurable if it preserves measurable sections.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VonNeumannAlgebras §V4.0.Fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Harris, Yoshiki Oshima, *On the asymptotic support of Plancherel measures for homogeneous spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0061): as Measurable field of Hilbert spaces (general)
@@ -334,6 +342,7 @@ Also: Quadratic differential; GMN differential.
 On a Riemann surface S, a meromorphic quadratic differential is a meromorphic section φ of K_S^{⊗2}; locally φ = f(z)dz² with f meromorphic, and under a coordinate change f(z) = g(w(z))·w′(z)². Its zeros and poles have orders. The input's case has only simple zeros and simple poles.
 
 Built on: Canonical bundle.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §3.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Meromorphic quadratic differential (simple zeros and simple poles)
@@ -344,6 +353,7 @@ Also: Metaplectic cover; Brylinski–Deligne cover; n-fold cover of a p-adic gro
 Let G be a split simply connected semisimple group over a local field F containing μ_n, and Q a Weyl-invariant integer-valued quadratic form on the cocharacter lattice with associated bilinear form B. The n-fold metaplectic cover is the central extension 1 → μ_n → G~ → G(F) → 1 obtained by pushing Matsumoto's universal (K_2-valued Steinberg) central extension of G(F) out along the n-th Hilbert symbol raised to the powers dictated by Q; in Steinberg generators the root-subgroup lifts satisfy the Chevalley relations and the torus lifts satisfy h_α(s)h_α(t) = h_α(st)(s,t)_n^{Q(α∨)}, with torus commutators given by B. Brylinski–Deligne extend this to reductive groups via central extensions by K_2.
 
 Built on: Hilbert symbol; Simply connected almost simple algebraic group; Chevalley generators; Root datum.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MetaplecticAutomorphicForms §2.4b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [MetaplecticAutomorphicForms §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Valentin Buciumas, Manish M. Patnaik, *Metaplectic covers of p-adic groups and quantum groups at roots of unity*, Duke Mathematical Journal 174 (2025), no. 16](https://doi.org/10.1215/00127094-2025-0022): as Metaplectic cover (n-fold cover of a split simply connected simple group over a nonarchimedean local field with q ≡ 1 mod 2n, via the tame Hilbert symbol, with tame splittings over G(O))
@@ -365,6 +375,7 @@ Also: K^MW_*(F); Milnor–Witt K-theory of a field.
 For a field F, K^MW_*(F) is the Z-graded associative ring generated by symbols [a] (a ∈ F^×) in degree 1 and η in degree −1, subject to [a][1−a] = 0 (a ≠ 0,1), [ab] = [a]+[b]+η[a][b], η[a] = [a]η and η(2+η[−1]) = 0. By Morel's theorem K^MW_n(F) ≅ [1, Σ^{n,n}1]_{SH(F)}, so the 0-line of the motivic sphere is Milnor–Witt K-theory, and every π_{*,*}E is a K^MW-module.
 
 Built on: Milnor K-theory; Motivic stable homotopy group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Milnor–Witt K-theory of a field (fields; module structure on the lines of the sphere and kq)
@@ -375,6 +386,7 @@ Also: Minimal étale groupoid.
 A topological groupoid G is minimal if every orbit G·x = r(s⁻¹(x)) is dense in G^(0), equivalently G^(0) has no closed invariant subsets other than ∅ and G^(0). For a transformation groupoid Γ ⋉ X this is minimality of the action.
 
 Built on: Topological groupoid.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [OperatorAlgebraDynamics §D6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics).  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Minimal groupoid (general)
@@ -385,6 +397,7 @@ Also: Split minimal Kac–Moody group; Tits' constructive functor; Kac–Peterso
 For a Kac–Moody root datum D and a field k, Tits' (split, minimal) Kac–Moody group G_D(k) is the group generated by the torus T(k)=Y⊗k^× and root subgroups U_{±α_i}≅(k,+), i∈I, subject to Tits' relations, equivalently the value at k of Tits' constructive functor. It comes with a pinning x_i:k→U_{α_i}, y_i:k→U_{−α_i} such that upper and lower unitriangular matrices and diag(b,b^{−1})↦α_i^∨(b) define homomorphisms SL_2(k)→G, and with subgroups U^± generated by the positive (resp. negative) real root subgroups; for a finite-type datum that is the based root datum of a split reductive group it recovers the k-points of that group.
 
 Built on: Kac–Moody root datum.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [KacMoody §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huanchen Bao, Xuhua He, *Product structure and regularity theorem for totally nonnegative flag varieties*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01256-2): as Minimal Kac–Moody group (over R (with complex points also used), pinned; U^± and an adjoint-type auxiliary group)
@@ -395,6 +408,7 @@ Also: Minimal double-coset representative; Shortest double coset representative;
 For a Coxeter group (or an extended affine Weyl group) W with standard parabolic subgroups W_I and W_J, each double coset W_I w W_J contains a unique element of minimal length, characterized as the element that is minimal in both W_I w and w W_J. For the extended affine Weyl group with I=J the finite Weyl group, the double coset W t_λ W depends only on the W-orbit of λ and its minimal element is written w_λ.
 
 Built on: Extended affine Weyl group; Weyl group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [CrystallineLocalGlobalCompatibilityCM §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineLocalGlobalCompatibilityCM) (narrower); [SmoothRepresentationsOfLocalGroups §SR.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Minimal double-coset representative (double cosets W t_λ W in the extended affine Weyl group)
@@ -404,6 +418,7 @@ Needed by 1 paper (not checked):
 Also: Rank of a group; d(G).  
 The rank d(G) of a group G is the least cardinality of a generating set. It is a nonnegative integer for finitely generated groups and an infinite cardinal otherwise.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [IntegralLattices §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralLattices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Rank of a group (finitely generated subgroups, with extended values for infinite generation)
@@ -435,6 +450,7 @@ Needed by 1 paper (not checked):
 Also: Minimal vectors M_Q; Shortest lattice vectors.  
 For a positive definite real quadratic form Q on R^g, the minimal vectors are the nonzero λ∈Z^g at which Q attains its minimum over Z^g∖0; they form a finite set M_Q, closed under λ↦−λ.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LatticePackingsAndPerfectForms §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (same).  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Minimal vector of a quadratic form (standard lattice Z^g)
@@ -456,6 +472,7 @@ Also: C-extended modular functor; Modular functor (Bakalov–Kirillov).
 For a finite semisimple k-linear category C of labels, a C-extended modular functor assigns to each compact oriented extended surface Σ with boundary circles labelled by objects of C a finite-dimensional vector space τ(Σ;X_1,…,X_n), functorial in the labels and under homeomorphisms (hence carrying mapping class group actions), multiplicative under disjoint union, normalized on the sphere and discs, and with gluing isomorphisms τ(glued Σ)≅⊕_X τ(Σ;…,X,X^*,…) along boundary circles satisfying coherence axioms. Modular tensor categories give modular functors by the Reshetikhin–Turaev construction.
 
 Built on: Fusion category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as Modular functor (Bakalov–Kirillov extended modular functors on a finite split semisimple category)
@@ -487,6 +504,7 @@ Needed by 1 paper (not checked):
 Also: R-linear functor category; Mod-B; Hom_R(B^op, R-Mod); R-linear presheaf.  
 For a commutative ring R and a small (or essentially small) R-linear category B, a right B-module is an R-linear functor B^op → R-Mod and a left B-module is an R-linear functor B → R-Mod; with natural transformations they form the abelian Grothendieck category Mod-B (resp. B-Mod), a full subcategory of the functor category. For B with one object this is the category of modules over its endomorphism ring.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NoncommutativeFlatness §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeFlatness) (wider); [ArtinAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ArtinAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amnon Neeman, *Triangulated categories with a single compact generator, and two Brown representability theorems*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01401-5): as Category of R-linear functors (Hom_R([T^c]^op, R-Mod) and Hom_R(T^b_c, R-Mod) for subcategories of an R-linear triangulated category)
@@ -497,6 +515,7 @@ Also: Scheme of L-parameters; Langlands parameter scheme; Z^1(W_F^0/P_F^e,Ĝ); C
 For a p-adic field F, a pinned dual group Ĝ over Z[1/p] with W_F acting through a finite quotient, a discretization W_F^0 of the Weil group and an open subgroup P_F^e of wild inertia, Z^1(W_F^0/P_F^e,Ĝ) is the affine Z[1/p]-scheme representing R↦{1-cocycles W_F^0/P_F^e→Ĝ(R)}, with Ĝ acting by twisted conjugation. The same functor for a finitely generated group Γ with a map to the Weil quotient (e.g. a free group F_n, giving noncanonically Ĝ^n) is also representable.
 
 Built on: Langlands dual group; Weil–Deligne representation; Twisted conjugation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (same); [LanglandsParameterStacks §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jean-François Dat, David Helm, Robert Kurinczuk, Gilbert Moss, *Finiteness for Hecke algebras of 𝑝-adic groups*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1034): as Langlands parameter scheme (finite wild level e over Z[1/p], and cocycle schemes of free groups)
@@ -507,6 +526,7 @@ Also: Kontsevich moduli space; \bar M_{0,n}(X,β); Graph space; Evaluation map.
 For a smooth projective variety X, β ∈ H_2(X,Z) and n ≥ 0, the moduli space \bar M_{0,n}(X,β) parametrizes isomorphism classes of n-pointed genus-zero nodal curves with a map to X of class β having finite automorphism group (stability). It is a proper Deligne–Mumford stack with evaluation maps ev_j at the marked points (for homogeneous X such as G/B its coarse space is a normal projective variety with quotient singularities); graph spaces are \bar M_{0,n}(P^1×X,(1,β)).
 
 Built on: Flag variety.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AnalyticStableMaps §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [AnalyticStableMaps §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [StableReduction §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Syu Kato, *Loop structure on equivariant $K$-theory of semi-infinite flag manifolds*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.2): as Moduli space of genus zero stable maps (X = G/B, β ∈ Q^∨_+, coarse spaces and graph spaces with (G_m×H)-actions)
@@ -517,6 +537,7 @@ Also: A^trop_g; Perfect cone compactification (tropical); LA^trop_g; D^perf_g.
 The moduli space of tropical principally polarized abelian varieties of dimension g is the generalized cone complex A^trop_g=P^rt_g/GL_g(Z) obtained by gluing the cones σ/Stab(σ) of an admissible decomposition (here the perfect cone decomposition), i.e. positive semi-definite forms with rational kernel up to GL_g(Z). Its link LA^trop_g is the quotient of the link of P^rt_g, the cone point removed and scaling divided out.
 
 Built on: Perfect cone decomposition; Voronoi cone of a quadratic form; Rational closure of the positive definite cone.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Moduli space of tropical abelian varieties (perfect cone decomposition, presented as a functor from the category D^perf_g of perfect-cone classes to polyhedral linear configurations)
@@ -527,6 +548,7 @@ Also: Vect_n; BGL_n; Pic; Vect_∞; Stack of vector bundles.
 Vect_n is the (pre)stack on schemes sending X to the groupoid (∞-groupoid) of rank-n finite locally free O_X-modules and their isomorphisms; Vect = ⊔_n Vect_n and Pic = Vect_1. Vect_n ≃ BGL_n = [*/GL_n] and Pic ≃ BG_m; the stabilization Vect_∞ = colim(Vect_0 → Vect_1 → ⋯) along E ↦ E ⊕ O carries a direct-sum multiplication and maps to rank-zero K-theory by E ↦ [E] − [O^n].
 
 Built on: Finite locally free sheaf; Quotient stack; Presheaf of spaces; Core of an ∞-category.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometry §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower); [ComplexComparisonPartII §C3.2c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [SchemeAndStackFoundations §1.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Toni Annala, Marc Hoyois, Ryomei Iwasa, *Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1045): as Stack of vector bundles (presheaves of anima on schemes, with Pic under tensor product and Vect_∞ under direct sum)
@@ -537,6 +559,7 @@ Also: Momentum map; Cotangent moment map; Moment map of a cotangent lift.
 For a Lie group G acting on a symplectic manifold (M,ω) by symplectomorphisms, a moment map is a G-equivariant smooth map μ:M→g^* with d⟨μ,Y⟩=ι_{Y_M}ω for every Y∈g (sign conventions vary). For the cotangent lift of an action on a manifold X it is μ(x,η)(Y)=η(Y_X(x)) on T^*X; for X=G/H this identifies T^*_xX with (g/g_x)^*⊂g^*.
 
 Built on: Cotangent bundle; Coadjoint orbit; Homogeneous space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HamiltonianReduction §R1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction) (same); [HamiltonianReduction §R1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction) (same); [SpringerResolutionAndCharacteristicCycles §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Harris, Yoshiki Oshima, *On the asymptotic support of Plancherel measures for homogeneous spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0061): as Cotangent moment map (cotangent lift for homogeneous spaces, real and complex)
@@ -547,6 +570,7 @@ Also: Homotopy-coherent monad; ∞-monad.
 A monad on an ∞-category C is an associative algebra object in the monoidal ∞-category End(C) of endofunctors under composition: an endofunctor T with unit id→T and multiplication TT→T together with all higher coherence data.
 
 Built on: Functor of infinity-categories; Monoidal infinity-category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EnhancedDerivedSheaves §E5:abstract.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [MotivesAndAlgebraicCyclesPartII §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII).  
 Needed by 1 paper (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Homotopy-coherent monad (monads on module ∞-categories)
@@ -557,6 +581,7 @@ Also: G(d); hAut(S^{d−1}); SG(d); BSG(d); Classifying space of spherical fibra
 G(d) is the topological monoid, with the compact-open topology, of self-homotopy equivalences of S^{d−1}, and SG(d) its submonoid of degree-one maps; BG(d) (resp. BSG(d)) classifies (oriented) fibrations with fibre homotopy equivalent to S^{d−1}. Unreduced suspension gives G(d)→G(d+1), taking sphere bundles gives BSTop(d)→BSG(d), and a model with better functoriality is the monoid of proper homotopy self-equivalences of R^d.
 
 Built on: Classifying space of a topological group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FourManifolds §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds); [EllipticCohomology §E5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCohomology).  
 Needed by 1 paper (not checked):
 
 - [Manuel Krannich, Oscar Randal-Williams, *Diffeomorphisms of discs and the second Weiss derivative of BTop(–)*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01436-2): as Monoid of homotopy self-equivalences of a sphere (G(d), SG(d), BSG(d) and the maps from BSTop(d))

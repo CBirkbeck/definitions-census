@@ -577,6 +577,7 @@ Also: Module indecomposables; Minimal generators; k⊗_A M.
 For an augmented algebra K over a field k, with augmentation ideal K_+ (e.g. a connected graded algebra with K_0 = k), and a K-module N, the indecomposables of N are k⊗_K N = N/K_+N. For connected graded K and bounded-below graded N, a homogeneous basis of k⊗_K N lifts to a minimal generating set of N (graded Nakayama lemma).
 
 Built on: Augmented algebra; Tor functor.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroupsPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower); [InverseGaloisAndArithmeticFundamentalGroupsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Søren Galatius, Alexander Kupers, Oscar Randal-Williams, *E∞-cells and general linear groups of infinite fields*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0005): as Indecomposables of a graded module (connected graded Q-algebras and graded modules)
@@ -587,6 +588,7 @@ Also: Induced building set; Restriction of a building set to an interval; Ind_{[
 For a building set G of a geometric lattice L and a ≤ b in L, the interval [a,b] is a geometric lattice and Ind_{[a,b]}(G) = {a∨g : g ∈ G} ∩ (a,b] is a building set of it; for a = 0̂ this is G ∩ (0̂,b]. Iterating restriction to nested intervals agrees with restricting directly.
 
 Built on: Building set; Geometric lattice.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Basile Coron, *MATROIDS, FEYNMAN CATEGORIES, AND KOSZUL DUALITY*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0077): as Induced building set (general)
@@ -597,6 +599,7 @@ Also: Induced Lie algebra representation; Induced representation of a Lie algebr
 For a Lie algebra g over k, a subalgebra h and an h-module V, the induced g-module is Ind_h^g V=U(g)⊗_{U(h)}V, left adjoint to restriction. For a central extension ĝ_κ of a loop algebra and a subalgebra h⊂g((t)) on which it splits, one induces from h⊕k·1 with 1 acting as the identity; with h the Lie algebra of a compact open subgroup and V trivial this gives vacuum-type modules, regarded as smooth modules.
 
 Built on: Critical level; Compact open subgroup of a loop group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineLieAlgebras §A6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower); [AffineLieAlgebras §A2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Induced Lie algebra representation (trivial module of a compact open subalgebra induced to ĝ_crit, in smooth modules)
@@ -618,6 +621,7 @@ Also: iMK; McKay-good simple group; Inductive McKay condition for a prime ℓ.
 A finite group X (usually the universal covering of a nonabelian simple group) satisfies the inductive McKay condition for a prime ℓ if, for a Sylow ℓ-subgroup S and Γ = Aut(X)_S, there is a Γ-stable subgroup N with N_X(S) ≤ N ≤ X (and N ≠ X if N_X(S) ≠ X) and a Γ-equivariant bijection Ω: Irr_{ℓ′}(X) → Irr_{ℓ′}(N) such that (X⋊Γ_χ, X, χ) ≥_c (N⋊Γ_χ, N, Ω(χ)) for all χ. By the Isaacs–Malle–Navarro reduction, the condition for all simple groups implies the McKay conjecture.
 
 Built on: Character of p′-degree; Central isomorphism of character triples; Automorphism action on characters and blocks.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Marc Cabanes, Britta Späth, *The McKay Conjecture on character degrees*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.5): as Inductive McKay condition (Späth's character-triple formulation via ≥_c, for arbitrary finite X)
@@ -628,6 +632,7 @@ Also: A^∞; A^∞ − 0.
 A^∞ = colim_n A^n is the colimit of affine spaces along the standard coordinate inclusions, taken in presheaves or ind-schemes, and A^∞ − 0 = colim_n (A^n − 0). In A^1-homotopy theory A^∞ − 0 is contractible and its G_m-quotient P^∞ models BG_m.
 
 Built on: Affine space over a scheme; Ind-scheme.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Toni Annala, Marc Hoyois, Ryomei Iwasa, *Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1045): as Infinite affine space (presheaves on schemes over a base, no A^1-invariance assumed)
@@ -638,6 +643,7 @@ Also: Infinitesimal P-bimodule; Weak bimodule over an operad.
 For an operad P, an infinitesimal P-bimodule is a symmetric sequence M with a right P-action (substituting P-operations into the inputs of M) and a left infinitesimal action inserting exactly one element of M among the inputs of a P-operation, both equivariant, unital and associative, and commuting with each other. An operad map f:P→Q makes Q an infinitesimal P-bimodule by substitution.
 
 Built on: Operad; Symmetric sequence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Infinitesimal operadic bimodule (dg operads; Q as an infinitesimal P-bimodule via f:P→Q, with a retraction s of bimodules)
@@ -648,6 +654,7 @@ Also: Cat_perf; Cat_∞^perf; Category of perfect stable categories; ∞-categor
 Cat_perf is the ∞-category whose objects are small, stable, idempotent-complete ∞-categories and whose morphisms are exact functors. It has all small limits and colimits and the Lurie tensor product, under which exact functors C⊗D→E correspond to functors C×D→E exact in each variable, with unit the finite spectra.
 
 Built on: Stable infinity-category; Idempotent completion; Exact functor of stable infinity-categories; Monoidal infinity-category; Presentable infinity-category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RefinedTraceMethods §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods); [RefinedTraceMethods §4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods); [GeneralAlgebraicKTheoryPartII §8.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII).  
 Needed by 1 paper (not checked):
 
 - [Shay Ben-Moshe, Shachar Carmeli, Tomer Schlank, Lior Yanovski, *Descent and cyclotomic redshift for chromatically localized algebraic 𝐾-theory*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1052): as Category of perfect stable categories (general; limits and colimits over BG giving C^{hG} and C_{hG})
@@ -657,6 +664,7 @@ Needed by 1 paper (not checked):
 Also: Character inner product; [α,β]_G; Scalar product of characters.  
 For a finite group G and complex class functions α,β, [α,β]_G=|G|^{−1}Σ_{g∈G}α(g)·conj(β(g)). The irreducible characters form an orthonormal basis of class functions, so [χ,ψ] is the multiplicity of the irreducible ψ in a character χ; for characters, β(g^{−1}) may replace the complex conjugate.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CharacterTheory §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/CharacterTheory) (narrower); [CompactGroups §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/CompactGroups) (wider).  
 Needed by 1 paper (not checked):
 
 - [Robert M. Guralnick, Michael Larsen, Pham Huu Tiep, *Character levels and character bounds for finite classical groups*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01221-5): as Character inner product (complex class functions of finite groups)
@@ -667,6 +675,7 @@ Also: Type-one integrable module; Integrable type-one quantum group module; Rep(
 For the modified divided-power quantum group U̇ of a root datum specialized at q = ζ, an integrable module of type one is a U̇_ζ-module M = ⊕_λ 1_λ M (weights λ in the character lattice, so the torus acts without extra sign characters) on which the divided powers E_i^(r) and F_i^(r) act locally nilpotently. Finite-dimensional such modules, with U̇_ζ-linear maps and tensor products via the coproduct, form a rigid monoidal abelian category, the quantum analogue of rational representations of the algebraic group.
 
 Built on: Lusztig divided-power form; Quantized enveloping algebra.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [QuantumEnvelopingAlgebras §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [KacMoodyPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Valentin Buciumas, Manish M. Patnaik, *Metaplectic covers of p-adic groups and quantum groups at roots of unity*, Duke Mathematical Journal 174 (2025), no. 16](https://doi.org/10.1215/00127094-2025-0022): as Integrable type-one quantum group module (finite-dimensional complex U̇_ζ-modules at a root of unity, full subcategory closed under direct sums)
@@ -677,6 +686,7 @@ Also: Integrable representation; Integrable g-module; O^int.
 A module V over a Kac–Moody algebra g is integrable if it is a weight module on which all Chevalley generators e_i, f_i act locally nilpotently. Then λ(h_i)∈Z for all weights λ, V is a direct sum of finite-dimensional modules over each sl_2 spanned by e_i,f_i,h_i, and the set of weights and their multiplicities are Weyl-group invariant.
 
 Built on: Weight module; Kac–Moody algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KacMoody §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [KacMoody §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Integrable module (integrable modules in category O and O_∞)
@@ -687,6 +697,7 @@ Also: Integral representation; ℓ-integral representation.
 An irreducible (or admissible) smooth representation of a locally profinite group over Q̄_ℓ is integral if it admits an admissible G-stable Z̄_ℓ-lattice. Integral representations admit reduction modulo ℓ.
 
 Built on: Stable lattice in a smooth representation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jean-François Dat, David Helm, Robert Kurinczuk, Gilbert Moss, *Finiteness for Hecke algebras of 𝑝-adic groups*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1034): as Integral representation (irreducible Q̄_ℓ-representations; integrality of supercuspidal pairs (M,σ))
@@ -697,6 +708,7 @@ Also: Interval group of a labelled poset; Group of a positive partial multiplica
 Given a poset P with an edge labelling λ that is compatible with composition along chains (a group-like labelling), the interval group is the group generated by the labels subject to λ(x,y)λ(y,z)=λ(x,z) for x≤y≤z, equivalently the fundamental group of the interval complex of P. The basic case is the interval [1,g] of an element g of a group with generating set S under the prefix order, giving the group generated by [1,g] with relations ab=c whenever a,c∈[1,g], a≤c and b=a^{-1}c; when the interval is a lattice this is a Garside group (e.g. dual Artin groups).
 
 Built on: Divisibility order in a monoid; Garside group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Interval group (interval-labelled posets and positive partial multiplications G_U=⟨U | uv=w if u·v=w⟩)
@@ -707,6 +719,7 @@ Also: Equivariant category; C^H; Invariants of a categorical action.
 For a strong action of H on a DG category C, the invariant (equivariant) category C^H is the category of D(H)-module functors Vect→C, where Vect carries the trivial D(H)-module structure; equivalently it is the totalization of the cosimplicial category C⇉D(H)⊗C⇛⋯ built from the coaction. For H of finite type and C=D(X) it recovers the H-equivariant derived category of D-modules on X; coinvariants C_H are defined dually.
 
 Built on: Strong group action on a DG category; Homotopy colimit; Module category over a monoidal category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:presentability.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Equivariant category (H=G[[t]])
@@ -717,6 +730,7 @@ Also: (g_R,K_R)-invariant Hermitian form; Hermitian (g,K)-module; Unitary (g,K)-
 For a real reductive group G_R with complexified Lie algebra g and maximal compact K_R, an invariant Hermitian form on a (g,K)-module M is a Hermitian form ⟨,⟩ with ⟨Xv,w⟩=−⟨v,X̄w⟩ for X∈g (bar the conjugation fixing g_R, so g_R acts skew-Hermitian) and ⟨kv,kw⟩=⟨v,w⟩ for k∈K_R. An irreducible M is Hermitian if it admits a nonzero, hence nondegenerate, invariant Hermitian form, and unitary (unitarizable) if it admits a positive-definite one, in which case its completion is an irreducible unitary representation of G_R.
 
 Built on: Harish-Chandra module; Real reductive group; Maximal compact subgroup; Unitary globalization.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AutomorphicFormsOnReductiveGroups §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups); [AutomorphicFormsOnReductiveGroups §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups); [QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups).  
 Needed by 1 paper (not checked):
 
 - [Dougal Davis, Lucas Mason-Brown, *The fundamental parallelepiped conjecture for real reductive groups*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2025-0088): as Invariant Hermitian form ((g_R,K_R)-invariant Hermitian forms on (g,K)-modules); Unitary (g, K)-module (irreducible modules with a positive-definite invariant form); Hermitian (g, K)-module (irreducible modules with a nondegenerate invariant form)
@@ -727,6 +741,7 @@ Also: G-invariant measure on the unit space; M(G).
 For an étale groupoid G, a Radon measure μ on G^(0) is invariant if μ(r(U)) = μ(s(U)) for every open bisection U (for ample G it suffices to test compact open bisections); M(G) commonly denotes the set of nonzero invariant Radon measures, or the invariant probability measures when G^(0) is compact. For a transformation groupoid these are the Γ-invariant measures.
 
 Built on: Étale groupoid; Open bisection.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FoliationCStarAlgebras §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Invariant Radon measure of an étale groupoid (nonzero invariant Radon measures, M(G))
@@ -748,6 +763,7 @@ Also: Constituent; Irreducible component of a representation.
 An irreducible constituent of a finite-length representation V of a group (or module over an algebra) is a simple module occurring as a composition factor of V. For finite groups over ℂ constituents are direct summands, and the irreducible ψ is a constituent of the character χ iff [χ,ψ]>0; in characteristic ℓ one uses composition factors, detected by Brauer characters.
 
 Built on: Object of finite length; Inner product of class functions; Brauer character.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticGaloisRepresentations §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (wider); [FiniteReductiveGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (narrower); [ModularInduction §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularInduction) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Robert M. Guralnick, Michael Larsen, Pham Huu Tiep, *Character levels and character bounds for finite classical groups*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01221-5): as Irreducible constituent (complex and characteristic-ℓ representations of finite groups)
@@ -758,6 +774,7 @@ Also: X_n; Haiman's isospectral Hilbert scheme.
 For n ≥ 1, the isospectral Hilbert scheme X_n is the reduced fiber product (Hilb^n(C^2) ×_{Sym^n(C^2)} (C^2)^n)_red, with S_n acting on the second factor and a finite map ρ: X_n → Hilb^n(C^2). Haiman proved that X_n is normal, Cohen–Macaulay and Gorenstein, so ρ is flat and ρ_*O_{X_n} is a rank n! vector bundle with S_n-action and commutative algebra structure (the Procesi bundle). A centred version uses the centred Hilbert scheme.
 
 Built on: Hilbert scheme of points.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Isospectral Hilbert scheme (general, with centred variant and Haiman's Procesi bundle π_*O)
@@ -778,6 +795,7 @@ Needed by 1 paper (not checked):
 Also: Graph join Γ1*Γ2; Reducible Coxeter presentation graph.  
 A Coxeter presentation graph Γ (edges labelled by m_st≥2, non-edges meaning m_st=∞) is the join of induced subgraphs Γ_1 and Γ_2 if its vertex set is the disjoint union of theirs and every vertex of Γ_1 is joined to every vertex of Γ_2 by an edge labelled 2. Then W_Γ=W_{Γ_1}×W_{Γ_2} and A_Γ=A_{Γ_1}×A_{Γ_2}; in the Coxeter-diagram convention (label-2 edges omitted) this means the diagram is disconnected.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RootSystems §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Join of Coxeter presentation graphs (joins with all new edges labelled 2)
@@ -787,6 +805,7 @@ Needed by 1 paper (not checked):
 Also: Collectively conservative family; Family detecting vanishing of objects.  
 A family of functors F_i:C→C_i is jointly conservative if a morphism f of C is an isomorphism whenever every F_i(f) is. For exact functors of triangulated or stable categories this is equivalent to detecting zero objects: F_i(X)≃0 for all i implies X≃0.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AdicEtaleGeometry §A1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry); [EnhancedDerivedSheaves §E5:descent](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [ClassicalGroupsPartII §CG.1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalGroupsPartII).  
 Needed by 1 paper (not checked):
 
 - [Paul Balmer, Martin Gallauer, *The geometry of permutation modules*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01350-z): as Jointly conservative family of functors (triangulated functors detecting vanishing of objects)
@@ -797,6 +816,7 @@ Also: Lusztig's Jordan decomposition; Jordan decomposition bijection.
 For a connected reductive G with Frobenius F, dual (G*,F*) and semisimple s∈G*^{F*}, a Jordan decomposition is a bijection J_s from the rational Lusztig series E(G^F,s) onto the unipotent characters of the possibly disconnected centralizer C_{G*}(s)^{F*}, compatible up to the sign ε_Gε_{C°(s)} with Deligne–Lusztig induction from maximal tori containing s and satisfying χ(1)=[G^F:C_{G*}(s)^{F*}]_{p′}J_s(χ)(1). Such bijections exist by Lusztig's theorem and are unique only under extra conditions.
 
 Built on: Rational Lusztig series; Unipotent character; Dual finite reductive group; Deligne–Lusztig induction; Centralizer component group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Britta Späth, *Extensions of characters in type D and the inductive McKay condition, II*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01354-9): as Jordan decomposition of characters (G simple simply connected, bijections equivariant for Out(G^F))
@@ -807,6 +827,7 @@ Also: 6-large complex; k-largeness; Locally k-large complex.
 For k≥4, a flag simplicial complex is k-large if every cycle of length ℓ with 4≤ℓ<k in its 1-skeleton has a chord (diagonal), equivalently it has no full subcomplex that is a cycle of such length. It is locally k-large if all vertex links are k-large.
 
 Built on: Flag simplicial complex; Chord of a cycle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as k-large simplicial complex (k=6: every 4- and 5-cycle has a diagonal)
@@ -817,6 +838,7 @@ Also: K-theoretic GW correlator; Equivariant K-theoretic Gromov–Witten invaria
 For a smooth projective variety X with a torus action and classes ξ_1,…,ξ_n in K_H(X), the genus-zero K-theoretic Gromov–Witten invariant of degree β is the equivariant Euler characteristic χ(\bar M_{0,n}(X,β), O^{vir} ⊗ ⊗_j ev_j^*ξ_j). Here O^{vir} is the virtual structure sheaf, equal to the structure sheaf for homogeneous X. The correlator ⟨ξ_1,…,ξ_n⟩ is the generating series Σ_β Q^β of these over effective classes, in Novikov variables.
 
 Built on: Moduli space of stable maps; Equivariant Grothendieck group of coherent sheaves.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Syu Kato, *Loop structure on equivariant $K$-theory of semi-infinite flag manifolds*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.2): as K-theoretic Gromov-Witten invariant (X = G/B, H-equivariant, obtained as the q=1 specialization of graph-space invariants with conventions for β=0, n<3)
@@ -827,6 +849,7 @@ Also: Segal K-theory spectrum; K(𝔅); Algebraic K-theory spectrum of a permuta
 For a small permutative category 𝔅 (or a symmetric monoidal category after strictification), its K-theory spectrum K(𝔅) is the connective spectrum produced by Segal's machine from the special Γ-space A ↦ N𝔅(A): its n-th space is the diagonal of the bisimplicial set (p,q) ↦ N_p 𝔅(S^n_q) for the simplicial n-sphere, with structure maps induced by S^n_q ∧ S¹ → S^{n+1}_q. Its infinite loop space is the group completion ΩB|N𝔅| of the E_∞-space |N𝔅|, and K is functorial for strict symmetric monoidal functors.
 
 Built on: Permutative category; Segal's Γ-category of a permutative category; Γ-space; Spectrum; Group completion of an E-infinity space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [StableHomotopyKTheory §4.25](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower); [StableHomotopyKTheory §4.24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Algebraic K-theory spectrum of a permutative category (point-set sequential spectrum of simplicial sets X_n = N𝔅(S^n))
@@ -846,6 +869,7 @@ Also: Karoubi U-spectrum; U-theory; U(C,Q).
 For a Poincaré ∞-category (C,Q), the Karoubi U-theory spectrum is U(C,Q)=fib(hyp:K(C)→GW(C,Q)), the fiber of the hyperbolic map. For rings with involution one uses the classical (genuine) Grothendieck–Witt spectra; Karoubi's fundamental theorem relates U and V up to a shift of the form parameter.
 
 Built on: Grothendieck–Witt spectrum of a Poincaré infinity-category; Hyperbolic map in hermitian K-theory; Connective algebraic K-theory; Fiber sequence.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianKTheoryOfPoincareCategories §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (same); [HermitianKTheoryOfPoincareCategories §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §6.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Karoubi U-spectrum (Poincaré ∞-categories and rings with genuine r-form parameters)
@@ -856,6 +880,7 @@ Also: Karoubi V-spectrum; V-theory; V(C,Q).
 For a Poincaré ∞-category (C,Q), the Karoubi V-theory spectrum is V(C,Q)=fib(fgt:GW(C,Q)→K(C)), the fiber of the forgetful map. For rings with involution one uses the classical (genuine) Grothendieck–Witt spectra.
 
 Built on: Grothendieck–Witt spectrum of a Poincaré infinity-category; Connective algebraic K-theory; Fiber sequence.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianKTheoryOfPoincareCategories §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (same); [HermitianKTheoryOfPoincareCategories §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §6.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Karoubi V-spectrum (Poincaré ∞-categories and rings with genuine r-form parameters)
