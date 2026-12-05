@@ -79,6 +79,7 @@ Also: Wedge condition; Spin condition; Exotic smooth conditions.
 For an abelian scheme or p-divisible group with an action ι of O_F (F/F_0 quadratic, ramified at the relevant prime) and signature (n−r,r), the wedge condition requires ∧^{r+1}(ι(a)−a)=0 and ∧^{n−r+1}(ι(a)−σ(a))=0 on Lie for all a∈O_F. In signature (n−1,1) the spin condition additionally requires that at every geometric point ι(a)−a acts nontrivially on Lie for some a∈O_F; together they cut out the flat closure of the generic fibre in the Kottwitz moduli problem.
 
 Built on: Kottwitz determinant condition; Unitary abelian scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PELModuliPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower); [PELModuliPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower); [PELModuliPartII §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Pappas wedge condition and spin condition (signature (n−1,1): ∧²(ι(a)−a)=0, ∧^n(ι(a)−a^σ)=0, plus the spin condition)
@@ -140,6 +141,7 @@ Also: partial zeta function of a ray class; ζ_S(σ,s); S-depleted T-smoothed pa
 For a finite abelian extension H/F of number fields with group G, a finite set S of places containing the infinite and ramified ones, and σ∈G, ζ_S(σ,s)=Σ N(a)^{−s} over nonzero integral ideals a prime to S with Artin symbol σ_a=σ, for Re s>1, continued meromorphically; then L_S(χ,s)=Σ_σ χ(σ)ζ_S(σ,s). The T-smoothed version ζ_{S,T}(σ,s) is characterised by Θ_{S,T}(s)=Σ_σ ζ_{S,T}(σ,s)σ^{−1}.
 
 Built on: Depleted and smoothed Artin L-function; Artin reciprocity map; Frobenius element; Stickelberger element.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LFunctions §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LFunctions) (narrower); [NoncommutativeAndEquivariantIwasawa §6.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [IntegralIwasawaTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Samit Dasgupta, Mahesh Kakde, *Brumer–Stark units and explicit class field theory*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0039): as Partial zeta function (ray classes modulo n (H=F(n)) and Galois elements; S-depleted and T-smoothed)
@@ -221,6 +223,7 @@ Also: Completion at a place; K_v.
 A place of a global field K is an equivalence class of nontrivial absolute values on K. Archimedean places correspond to real embeddings and conjugate pairs of complex embeddings; nonarchimedean places correspond to nonzero primes of O_K for a number field, or to discrete valuations trivial on the constant field (closed points of the smooth projective model curve) for a function field. The completion K_v is a local field.
 
 Built on: Local field.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicCurves §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicCurves) (narrower); [AlgebraicCurves §12B](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicCurves) (narrower); [ArithmeticGaloisDuality §R02.3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisDuality) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Place of a global field and completion at a place (global function field; places as closed points of the model curve B)
@@ -241,6 +244,7 @@ Also: Toroidal plurisubharmonic metric; Psh metric with toroidal singularities.
 Let X be a smooth complex variety with a simple normal crossings divisor D. A psh metric on a line bundle, locally bounded on X∖D, has toroidal singularities along D if near each point, in a polydisc where D={z_1⋯z_r=0}, some local frame satisfies −log‖s‖=γ(z)+g(−log|z_1|,…,−log|z_r|) with γ bounded and g convex and Lipschitz on [c,∞)^r, subject to the growth condition fixed in the source.
 
 Built on: Singular Hermitian metric; Simple normal crossings divisor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Toroidal plurisubharmonic metric (g convex, Lipschitz and bounded above on [c,∞)^r as stated in the instance)
@@ -251,6 +255,7 @@ Also: S_k^+(Γ_0(|D|),χ_D); Bruinier–Bundschuh plus space; Hecke plus space.
 For a fundamental discriminant D, the quadratic character χ_D=(D/·) and an integer weight k with χ_D(−1)=(−1)^k, the plus space M_k^+(Γ_0(|D|),χ_D) (resp. S_k^+) is the subspace of forms f=Σa(n)q^n in M_k(Γ_0(|D|),χ_D) (resp. cusp forms) with a(n)=0 whenever χ_D(n)=−1; the minus space uses χ_D(n)=+1. It is mainly used for prime discriminants D.
 
 Built on: Nebentypus; Quadratic character of a global field extension.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [S. Herrero, Ö. Imamoḡlu, A.-M. von Pippich, M. Schwagenscheidt, *Special values of Green’s functions on hyperbolic 3-space*, Duke Mathematical Journal 174 (2025), no. 15](https://doi.org/10.1215/00127094-2025-0019): as Plus space (cusp forms of odd weight k on Γ_0(|D|) for a prime discriminant D<0)
@@ -271,6 +276,7 @@ Also: Poissonian gap statistics; Poisson spacing statistics; Poissonian nearest-
 A sequence of growing finite configurations has Poissonian (one-)gap statistics if its empirical spacing distributions converge to the exponential law e^{-s}ds on [0,∞), i.e. the mass of every fixed interval converges; it has Poissonian ℓ-gap statistics if the ℓ-consecutive spacing distributions converge on rectangles to the product law e^{-(s_1+⋯+s_ℓ)}ds for every ℓ. These are the spacing statistics of a rate-one Poisson point process.
 
 Built on: Empirical spacing distribution.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pär Kurlberg, Stephen Lester, *Poisson spacing statistics for lattice points on circles*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01324-1): as Poisson spacing statistics (one-gap and all joint ℓ-gap versions, along a density-one subsequence of radii)
@@ -281,6 +287,7 @@ Also: polarized dynamical system; split polarized endomorphism.
 A polarized endomorphism is a triple (X,f,L) of a projective variety X over a field, a (surjective) endomorphism f: X→X and an ample line bundle L with f^*L≅L^{⊗d} for an integer d>1. Example: a split map (f_1,…,f_ℓ) on (P^1)^ℓ with all f_i rational maps of the same degree d≥2, polarized by O(1,…,1)=⊗_i pr_i^*O(1).
 
 Built on: Ample line bundle; Projective morphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (wider); [ArithmeticDynamics §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Niki Myrto Mavraki, Harry Schmidt, *On the dynamical Bogomolov conjecture for families of split rational maps*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0041): as Polarized endomorphism (general); Split polarized endomorphism (split maps (f_1,…,f_ℓ) on (P^1)^ℓ of common degree d≥2 with O(1,…,1))
@@ -301,6 +308,7 @@ Also: isogeny of polarized abelian varieties; prime-to-p polarized isogeny.
 For polarized abelian varieties (A,λ_A),(B,λ_B) over a field (or abelian schemes), a polarized isogeny is an isogeny φ: A→B with φ^∨∘λ_B∘φ=n·λ_A for some positive integer n. It is prime-to-p if its degree is prime to p; prime-to-p polarized isogenies of principally polarized abelian varieties give the prime-to-p Hecke correspondences on A_g.
 
 Built on: Isogeny of abelian schemes; Polarization of an abelian scheme; Dual abelian scheme; Principal polarization.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PELModuli §M1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ananth N. Shankar, Jacob Tsimerman, *Abelian varieties not isogenous to Jacobians over global fields*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0016): as Polarized isogeny (principally polarized abelian varieties; prime-to-p degree)
@@ -321,6 +329,7 @@ Also: Poly(Z,G_•); Leibman polynomial sequence; Polynomial map Z→G.
 For a filtered group G_•, a map g:Z→G is a polynomial sequence if ∂_{h_1}⋯∂_{h_i}g takes values in G_i for all i≥0 and h_1,…,h_i∈Z, where ∂_hg(n)=g(n+h)g(n)^{-1}. When the filtration has degree ≤d this is equivalent to a Taylor expansion g(n)=g_0g_1^{\binom n1}⋯g_d^{\binom nd} with g_i∈G_i; the set Poly(Z,G_•) is a group under pointwise multiplication (Lazard–Leibman).
 
 Built on: Filtered group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NilpotentLieHeightsAndFiltrations §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations); [NilpotentLieHeightsAndFiltrations §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations); [ProbabilisticAndMetricNumberTheory §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory).  
 Needed by 1 paper (not checked):
 
 - [Kaisa Matomäki, Maksym Radziwiłł, Xuancheng Shao, Terence Tao, Joni Teräväinen, *Higher uniformity of arithmetic functions in short intervals II. Almost all intervals*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01408-6): as Polynomial sequence in a filtered group (Taylor-coefficient form g_0g_1^{binom(n,1)}⋯g_d^{binom(n,d)})
@@ -340,6 +349,7 @@ Also: Poonen–Stoll obstruction class.
 For a principally polarized abelian variety over a global field, or more generally a Galois module with an alternating (polarization-type) structure and Selmer local conditions, the Poonen–Stoll class is the canonical class c, killed by 2 and lying in the relevant Selmer (or Tate–Shafarevich) group, such that the Cassels–Tate self-pairing satisfies ⟨x,x⟩=⟨x,c⟩ for all x. Hence the Cassels–Tate pairing is alternating exactly when c pairs trivially with everything, in particular when c=0.
 
 Built on: Cassels–Tate pairing.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HeightsRationalPointsAndObstructions §3.18c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Smith, *The distribution of ℓ^{∞}-Selmer groups in degree ℓ twist families I*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1062): as Poonen-Stoll class (Morgan–Smith generalization for modules with alternating structure, class in an N[2]-type Selmer group; required to vanish)
@@ -350,6 +360,7 @@ Also: Λ^pos_{G,P}; Λ_{G,P}.
 For a connected reductive group G with parabolic P and Levi quotient M, let Λ_{G,P} be the lattice indexing components of Bun_M: the coweight lattice modulo the coroots of M (π_1(M)), or in the Galois-twisted setting X_*(M^ab)_Γ or π_1(M)_Γ. Λ^pos_{G,P}⊂Λ_{G,P} is the submonoid generated by the images of the simple coroots of G not in M (in the non-split case, by their Galois orbits).
 
 Built on: Levi quotient; Abstract root datum of a reductive group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linus Hamann, David Hansen, Peter Scholze, *Geometric Eisenstein series I: finiteness theorems*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01433-5): as Positive coroot monoid Lambda^pos_{G,P} (X_*(M^ab)_Γ, free monoid on Galois orbits of fundamental coroots)
@@ -409,6 +420,7 @@ Needed by 1 paper (not checked):
 Also: n-th power residue symbol; Quartic residue symbol; Biquadratic residue symbol; [α/β].  
 Let K be a number field containing the n-th roots of unity. For a prime ideal p of O_K not dividing n and α∈O_K prime to p, (α/p)_n is the unique n-th root of unity ζ with α^((Np−1)/n)≡ζ mod p; for an ideal b prime to nα, (α/b)_n is the product of (α/p_j)_n over the prime factorization b=∏p_j. For n=4, K=Q(i) and odd β∈Z[i] one writes [α/β]=(α/(β))_4 (quartic or biquadratic residue symbol); n=2 gives the quadratic residue symbol.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalArithmeticCompletion §1.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (same); [ClassicalArithmeticCompletion §1.33](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (same).  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Quartic residue symbol (n=4 over Z[i]; odd β, the symbol of a unit set to 1)
@@ -419,6 +431,7 @@ Also: Preperfectoid field.
 A pre-perfectoid field is a field K with a nondiscrete rank-one (real-valued) valuation, residue characteristic p and |p|<1, such that Frobenius x↦x^p is surjective on O_K/pO_K. Completeness is not assumed; since O_K/p equals O_K̂/p, K is pre-perfectoid exactly when its completion K̂ is a perfectoid field.
 
 Built on: Perfectoid space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PerfectoidSpaces §P7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (wider).  
 Needed by 1 paper (not checked):
 
 - [Tongmu He, *Perfectoidness via Sen theory and applications to Shimura varieties*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1060): as Pre-perfectoid field (general; residue characteristic p, completion perfectoid)
@@ -428,6 +441,7 @@ Needed by 1 paper (not checked):
 A prekimberlite is a specializing small v-sheaf X over Spd Z_p whose reduction X^red is represented by a perfect scheme Z and for which the counit Z^⋄→X is a closed immersion. Its analytic locus is the open sub-v-sheaf X^an = X ∖ Z^⋄, and it carries a continuous specialization map sp: |X^an|→|Z|.
 
 Built on: Specializing v-sheaf; Reduction of a v-sheaf; Perfection of a scheme; Associated diamond.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondsAndVStacksPartII §D9.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacksPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, João Lourenço, *Tubular neighborhoods of local models*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0028): as Prekimberlite (general)
@@ -437,6 +451,7 @@ Needed by 1 paper (not checked):
 Also: Granville–Soundararajan distance; D(f,g;x).  
 For arithmetic functions f,g with |f|,|g|≤1 (typically multiplicative) and x≥2, D(f,g;x)=(Σ_{p≤x}(1−Re(f(p)ḡ(p)))/p)^{1/2}, summed over primes. It satisfies the triangle inequality and is a pseudometric that sees only prime values; f is said to pretend to be g when D(f,g;x) stays bounded.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticNumberTheoryPartI §3.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (same).  
 Needed by 1 paper (not checked):
 
 - [Miguel N. Walsh, *Stability under scaling in the local phases of multiplicative functions*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01343-y): as Pretentious distance (1-bounded multiplicative f,h with cutoff Y≥2)
@@ -446,6 +461,7 @@ Needed by 1 paper (not checked):
 Also: element ≡ 1 (mod 3); normalised element; primary element of Z[ω].  
 In Z[ω], ω a primitive cube root of unity, an element c prime to 3 is primary (in the convention used here) if c≡1 modulo 3Z[ω]. The six units are pairwise incongruent modulo 3 and represent (Z[ω]/3)^×, so every ideal prime to 3 has exactly one primary generator.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QuasiRiemannHypothesis §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuasiRiemannHypothesis) (same); [ClassicalArithmeticCompletion §1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Dunn, Maksym Radziwiłł, *Bias in cubic Gauss sums: Patterson’s conjecture*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.3): as Primary Eisenstein integer (c≡1 (mod 3))
@@ -474,6 +490,7 @@ Needed by 1 paper (not checked):
 Also: Primitive character; Conductor of a Dirichlet character.  
 A Dirichlet character modulo g, i.e. a homomorphism (A/gA)^×→C^× for A=Z or F_q[T] extended by zero to non-units, is primitive if it does not factor through the reduction map to (A/hA)^× for any proper divisor h of g (taken monic over F_q[T]). Its conductor is the smallest such modulus through which it factors, and χ is primitive iff its conductor is g.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannHypothesisStatementsAndConsequences §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/RiemannHypothesisStatementsAndConsequences); [ExplicitZetaBounds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitZetaBounds); [ColemanIntegration §L3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ColemanIntegration).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Primitive character (characters modulo a polynomial g in F_q[t]; monic proper divisors)
@@ -534,6 +551,7 @@ Also: Pro-finite-étale morphism; Profinite étale cover.
 A morphism X→Y of schemes is pro-finite étale if X is isomorphic over Y to the limit of a cofiltered inverse system of finite étale Y-schemes, equivalently X is the relative spectrum of a filtered colimit of finite étale O_Y-algebras. It is stronger than being pro-étale (limits of arbitrary étale maps) or weakly étale; the analogue for adic spaces is used in the pro-étale site.
 
 Built on: Pro-étale site.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AdicEtaleGeometry §A1.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tongmu He, *Perfectoidness via Sen theory and applications to Shimura varieties*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1060): as Pro-finite étale morphism (general (schemes))
@@ -544,6 +562,7 @@ Also: X_prokét; Pro-Kummer-étale torsor.
 For a locally Noetherian fs log adic space X, the pro-Kummer-étale site X_prokét has as objects pro-systems lim U_i in X_két whose transition maps are eventually finite Kummer étale surjective (over a Kummer étale U_0→X), with coverings defined as in Scholze's pro-étale site, and ν:X_prokét→X_két is the projection. For trivial log structure it is the pro-étale site; a pro-Kummer-étale G-torsor for a profinite group G is an inverse limit of finite Kummer étale Galois covers with groups the finite quotients of G.
 
 Built on: Kummer étale site; Pro-étale site; Pro-object.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HodgeTateAndCanonicalSubgroups §6.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (same); [HodgeTateAndCanonicalSubgroups §6.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (same); [HodgeTateAndCanonicalSubgroups §6.25](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (same); [AutomorphicBundles §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Juan Rodríguez Camargo, *Locally analytic completed cohomology*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1077): as Pro-Kummer-etale site (general, with pro-Kummer-étale torsors)
@@ -623,6 +642,7 @@ Also: Quasicyclic group; Z(ℓ^∞); Q_ℓ/Z_ℓ.
 For a prime ℓ, the Prüfer ℓ-group is Z(ℓ^∞)=Z[1/ℓ]/Z≅Q_ℓ/Z_ℓ≅colim_n Z/ℓ^n, the union of cyclic groups of order ℓ^n (abstractly isomorphic to μ_{ℓ^∞}). It is the unique indecomposable divisible ℓ-primary abelian group, every divisible ℓ-primary group of finite corank is a finite power of it, and it is the Pontryagin dual of Z_ℓ.
 
 Built on: Pontryagin dual; Corank of a discrete module.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SelmerIwasawaCohomology §2.12a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SelmerIwasawaCohomology); [SelmerIwasawaCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SelmerIwasawaCohomology); [K2SymbolsBrauerPartII §5.0c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K2SymbolsBrauerPartII).  
 Needed by 1 paper (not checked):
 
 - [Alexander Smith, *The distribution of ℓ^{∞}-Selmer groups in degree ℓ twist families II*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1063): as Prüfer group (discrete group Q_ℓ/Z_ℓ; underlying groups of twistable modules are finite powers)
@@ -798,6 +818,7 @@ Needed by 1 paper (not checked):
 Also: Étale quadratic algebra; Quadratic étale extension; Degree-2 étale algebra with involution.  
 A quadratic étale algebra over a field F_0 is a finite étale F_0-algebra F of dimension 2: either a separable quadratic field extension (over a local field, unramified or ramified) or the split algebra F_0×F_0. It carries a unique nontrivial F_0-automorphism σ, with trace and norm; over a local or global field its ring of integers O_F is the integral closure of O_{F_0}.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianFormsAndLattices §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (same).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Quadratic etale algebra over a local field (non-archimedean local F_0: inert, ramified (odd residue characteristic) or split)
@@ -808,6 +829,7 @@ Also: Van der Corput constant; γ_H(N).
 For a set H of positive integers and N≥1, consider the real cosine polynomials T(x)=a_0+Σ_{h∈H,h≤N}a_h cos(2πhx) with T≥0 on R and T(0)=1; γ_H(N) is the infimum of their constant terms a_0. It lies in [0,1], is nonincreasing in N, and H is a van der Corput set exactly when γ_H(N)→0.
 
 Built on: Shifted prime.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Green, *On Sárközy’s theorem for shifted primes*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1036): as Van der Corput extremal function (H = shifted primes p−1, p≤N)
@@ -818,6 +840,7 @@ Also: Z(M♭)°; Primitive horizontal cycle.
 On a unitary Rapoport–Zink space N of signature (n−1,1), for an integral O_F-lattice M♭ of rank n−1 in the space of special quasi-homomorphisms with type t(M♭)≤1, the quasi-canonical lifting cycle Z(M♭)° is the closed formal subscheme isomorphic to Spf O_{breve E_s} (s determined by the valuation of M♭; two copies when F/Q_p is ramified) over which the universal p-divisible group is X_0^{n−2}×(X_s⊗O_F), X_s the level-s quasi-canonical lift. The flat part of Z(L♭) is the union of Z(M♭)° over integral M♭⊇L♭ with t(M♭)≤1.
 
 Built on: Quasi-canonical lift; Kudla–Rapoport cycle; Rapoport–Zink space; Fundamental invariant of a hermitian lattice; Flat part; Space of special quasi-homomorphisms.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Quasi-canonical lifting cycle (exotic smooth unitary RZ space, s=val'(M♭))
@@ -850,6 +873,7 @@ Also: Quasi-smooth derived morphism; Derived lci morphism.
 A morphism f:X→Y of derived stacks, locally of finite presentation, is quasi-smooth if its relative cotangent complex L_{X/Y} is perfect of Tor-amplitude [−1,0] in cohomological indexing for derived schemes or Deligne–Mumford-type morphisms ([−1,1] for derived Artin stacks). Equivalently, locally X is the derived zero locus of a section of a vector bundle on a smooth Y-scheme. Its virtual dimension is the rank of L_{X/Y}.
 
 Built on: Derived algebraic stack; Cotangent complex; Perfect complex; Morphism locally of finite presentation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Quasi-smooth morphism (derived Deligne–Mumford special cycles, amplitude [−1,0])
@@ -912,6 +936,7 @@ Also: Random multiplicative zeta function; Euler-product measure μ_ep.
 For a random multiplicative function f (for instance Steinhaus), the random Euler product is L_f(s)=∏_p(1−f(p)p^{−s})^{−1}=Σ_n f(n)n^{−s}, a random Dirichlet series; over F_q[t] it is L_ξ(z)=∏_π(1−ξ(π)z^{deg π})^{−1}=Σ_{f monic}ξ(f)z^{deg f}, a random formal power series whose coefficients are finite sums. Its law on a space of Dirichlet or (normalized) power series models the distribution of families of L-functions.
 
 Built on: Steinhaus random multiplicative function.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *A refined random matrix model for function field L-functions*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0049): as Random Euler product (formal power series over F_q[t] and its law μ_ep on the normalized series space)
@@ -961,6 +986,7 @@ Also: Rational boundary component of the Siegel space.
 For Λ=Z^(2g) with its standard symplectic pairing, the rational boundary components of the Siegel upper half-space correspond to Q-subspaces η⊂Λ_Q with η^⊥⊂η, equivalently to isotropic subspaces η^⊥; the associated quotient lattice is X_η=Λ/(Λ∩η). Components of all ranks are included and Sp(2g,Q) permutes them.
 
 Built on: Hermitian symmetric domain.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ShimuraVarieties §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (wider).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Rational boundary component (coisotropic η⊂Q^(2g) with quotient lattice X_η, all ranks)

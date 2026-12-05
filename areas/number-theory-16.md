@@ -19,6 +19,7 @@ Also: vector-valued meromorphic function; meromorphic family; meromorphic contin
 Let M be a connected complex manifold and E a Hausdorff locally convex space. An E-valued map f, defined and holomorphic on a dense open U⊆M, is meromorphic on M if every point has a connected neighbourhood W, a holomorphic scalar function g≢0 on W and a holomorphic h:W→E with g·f=h on U∩W; f is regular (holomorphic) at a point if it extends holomorphically near it. A meromorphic continuation of a family defined on an open region is such an f agreeing with it there.
 
 Built on: Holomorphic function with values in a locally convex space; Meromorphic function.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AutomorphicSpectralTheory §0.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Meromorphic vector-valued function (E-valued, locally a holomorphic map divided by a holomorphic scalar; continuation of Eisenstein series and intertwining operators)
@@ -48,6 +49,7 @@ Needed by 1 paper (not checked):
 Also: minimal nontrivial normal subgroup.  
 A minimal normal subgroup of a group G is a nontrivial normal subgroup N of G containing no normal subgroup of G other than 1 and N. In a finite group every minimal normal subgroup is a direct product of isomorphic simple groups.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteGroupInvariants §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteGroupInvariants) (same).  
 Needed by 1 paper (not checked):
 
 - [Robert J. Lemke Oliver, Jesse Thorner, Asif Zaman, *An approximate form of Artin’s holomorphy conjecture and non-vanishing of Artin \(L\)-functions*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01232-2): as Minimal normal subgroup (finite (Galois) groups; uniqueness of the minimal normal subgroup)
@@ -117,6 +119,7 @@ Also: Missing curvature; Exceptional curvature; Local-global conjecture for Apol
 For a primitive integral Apollonian packing A, a positive integer c is admissible if it is congruent modulo 24 to the curvature of some circle of A, and missing if it is admissible but is not the curvature of any circle of A. The local-global conjecture for A asserted that the set of missing curvatures is finite.
 
 Built on: Integral Apollonian circle packing.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Missing curvature (primitive packings; admissibility by residues modulo 24)
@@ -230,6 +233,7 @@ Also: Modular integral; Period integral λ(f,P;a,m); Plus/minus modular symbols.
 For a cusp form f of weight k≥2 on a congruence subgroup and a polynomial P of degree at most k−2, the modular symbol between cusps r,s is 2πi∫_r^s f(z)P(z)dz along a path in the upper half-plane (convergent by cuspidality). In the Mazur–Tate–Teitelbaum style normalization used here, for integers a,m with m>0 and 0≤j≤k−2, λ(f,z^j;a,m)=2πi∫_{i∞}^{−a/m}f(z)(mz+a)^j dz, and λ^±(f,z^j;a,m)=λ(f,z^j;a,m)±λ(f,z^j;−a,m).
 
 Built on: Cuspidal automorphic form; Cusp of a modular curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularSymbolsPadicLFunctions §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularSymbolsPadicLFunctions) (wider); [ModularSymbolsPadicLFunctions §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularSymbolsPadicLFunctions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Matthew Emerton, Robert Pollack, Tom Weston, *EXPLICIT RECIPROCITY LAWS AND IWASAWA THEORY FOR MODULAR FORMS*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0073): as Modular integral (λ(f,z^j;a,m) and λ^± for a newform, 0≤j≤k−2)
@@ -240,6 +244,7 @@ Also: Div^1; Mirror curve; Div^(d).
 For a nonarchimedean local field E with residue field F_q, Div^1=Spd(Ĕ)/φ^Z is the quotient of the diamond of the completed maximal unramified extension by Frobenius. For S perfectoid over F_q, maps S→Div^1 classify degree-one relative Cartier divisors on the relative Fargues–Fontaine curve X_S (untilts of S up to Frobenius); Div^d=(Div^1)^d/S_d classifies relative effective Cartier divisors of degree d.
 
 Built on: Completed maximal unramified extension; Diamond; Relative Fargues–Fontaine curve; Cartier divisor; Untilt of a perfectoid space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VectorBundlesAndIsocrystals §Marked untilt Cartier divisors and Cartier descent](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VectorBundlesAndIsocrystals) (same); [VectorBundlesAndIsocrystals §Effective divisors and projective sections](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VectorBundlesAndIsocrystals) (same); [RelativeFarguesFontaine §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativeFarguesFontaine) (same).  
 Needed by 1 paper (not checked):
 
 - [Linus Hamann, David Hansen, Peter Scholze, *Geometric Eisenstein series I: finiteness theorems*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01433-5): as Mirror curve Div^1 (Div^1, products Div^I and symmetric powers Div^(n))
@@ -260,6 +265,7 @@ Also: M_0; M_(1,0); Elliptic curves with O_F-action of signature (1,0).
 For an imaginary quadratic field F, M_(1,0) is the Deligne–Mumford stack over Spec O_F classifying elliptic curves E/S with an action ι:O_F→End(E) such that O_F acts on Lie E through the structure map O_F→O_S, together with the (Rosati-compatible) principal polarization. It is proper, quasi-finite and étale over Spec O_F.
 
 Built on: Deligne–Mumford stack; Unitary abelian scheme; Kottwitz determinant condition.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PELModuliPartII §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Moduli stack of CM elliptic curves (signature (1,0) Hermitian abelian schemes of relative dimension 1 with principal polarization)
@@ -270,6 +276,7 @@ Also: M_g; moduli stack of smooth curves.
 For g≥2, M_g is the stack whose objects over a scheme T are smooth proper morphisms C→T whose geometric fibres are connected curves of genus g, with isomorphisms of families as morphisms (pointed variants M_{g,n} for 2g−2+n>0). It is a smooth Deligne–Mumford stack of finite type over Z with a coarse moduli space.
 
 Built on: Deligne–Mumford stack; Genus of a curve; Coarse moduli space of curves.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §4.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
 Needed by 1 paper (not checked):
 
 - [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Moduli stack of curves (smooth genus-g curves over C; curves and Q̄-Zariski closures taken in M_{g,C})
@@ -321,6 +328,7 @@ Also: Rank of an abelian variety; Algebraic rank.
 For an abelian variety A over a field K for which A(K) is finitely generated (e.g. K a number field, or K finitely generated over its prime field by the Mordell–Weil and Lang–Néron theorems), the Mordell–Weil rank is rank_Z A(K)=dim_Q(A(K)⊗_Z Q). Finite generation is what makes it a finite nonnegative integer.
 
 Built on: Abelian scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeightsRationalPointsAndObstructions §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions); [RankZeroOneBSDPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RankZeroOneBSDPartII); [EllipticCurveModularityPartII §6.0e](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurveModularityPartII).  
 Needed by 1 paper (not checked):
 
 - [Alexander Smith, *The distribution of ℓ^{∞}-Selmer groups in degree ℓ twist families II*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1063): as Mordell–Weil rank (abelian varieties over number fields)
@@ -331,6 +339,7 @@ Also: Locally finitely presented morphism; Homotopically finitely presented morp
 A morphism of schemes f:X→Y is locally of finite presentation if for all affine opens Spec A⊂Y and Spec B⊂f^{−1}(Spec A), B is a finitely presented A-algebra; equivalently B is a compact object of the category of A-algebras. For algebraic stacks the condition is checked on smooth atlases; for derived stacks one requires B to be compact in the ∞-category of animated A-algebras.
 
 Built on: Compact object; Animated ring.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FunctorOfPoints §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctorOfPoints) (narrower); [AnalyticStacks §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Morphism locally of finite presentation (derived morphisms: compactness among animated algebras)
@@ -382,6 +391,7 @@ Needed by 1 paper (not checked):
 Also: Multiplicative exponent; ω^×(ξ).  
 For ξ∈R^n, the (simultaneous) multiplicative Diophantine exponent ω^×(ξ)∈[0,∞] is the supremum of w such that ∏_{i=1}^n‖qξ_i‖≤q^{-w} for infinitely many positive integers q, ‖·‖ the distance to the nearest integer. Dirichlet's theorem gives ω^×(ξ)≥1; ξ is very well multiplicatively approximable when ω^×(ξ)>1, and any rational coordinate makes ω^×(ξ) infinite. The dual multiplicative variant replaces q by ∏_i max(1,|q_i|) for linear forms q·ξ.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Chow, Lei Yang, *Effective equidistribution for multiplicative Diophantine approximation on lines*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01233-1): as Multiplicative Diophantine exponent (simultaneous version for (a,b)∈R^2; zero factors allowed)
@@ -392,6 +402,7 @@ Also: p-adic multiplicative integral; ×-integral of x dν(x).
 For a compact open subset O of F_p^× (or a profinite space with a continuous map t to F_p^×) and a Z-valued measure ν on O, ×∫_O t dν(t)=lim ∏_{U∈𝒰} t_U^{ν(U)}, the limit over finer and finer finite covers 𝒰 of O by disjoint compact opens with sample points t_U∈U. The limit exists in F_p^× because refining changes the product by factors in 1+p^k O_p with k→∞.
 
 Built on: Distribution on a profinite space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Samit Dasgupta, Mahesh Kakde, *Brumer–Stark units and explicit class field theory*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0039): as Multiplicative integral (Z-valued measures on compact opens of F_p^×)
@@ -412,6 +423,7 @@ Needed by 1 paper (not checked):
 Also: Multiplicative independence.  
 Elements x_1,…,x_r of a multiplicatively written abelian group, e.g. C^×, are multiplicatively independent if ∏x_i^{n_i}=1 with n_i∈Z forces every n_i=0, i.e. they are Z-linearly independent in the additive Z-module. Pairwise multiplicative independence asks this only for each pair, which is weaker.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DiophantineApproximationAndTranscendence §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower); [ClassicalArithmeticCompletion §2.81](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Boris Adamczewski, Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.1): as Multiplicative independence (nonzero complex numbers (including positive real spectral radii))
@@ -444,6 +456,7 @@ Also: action of PSL_2(C) on H^3; Poincaré extension; quaternionic fractional li
 Identify H^3 with {P=z+rj: z∈C, r>0} inside the Hamilton quaternions. γ=(a b; c d)∈SL_2(C) acts by γP=(aP+b)(cP+d)^{-1}, explicitly γ(z+rj)=((az+b)\overline{(cz+d)}+a\bar c r^2 + rj)/(|cz+d|^2+|c|^2r^2). ±1 act trivially, and PSL_2(C) acts by orientation-preserving isometries, extending the Möbius action on P^1(C)=∂H^3 and identifying PSL_2(C) with Isom^+(H^3).
 
 Built on: Hyperbolic distance.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KleinianGroups §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KleinianGroups) (same); [KleinianGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KleinianGroups) (same); [Polylogarithms §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Polylogarithms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [S. Herrero, Ö. Imamoḡlu, A.-M. von Pippich, M. Schwagenscheidt, *Special values of Green’s functions on hyperbolic 3-space*, Duke Mathematical Journal 174 (2025), no. 15](https://doi.org/10.1215/00127094-2025-0019): as Action of PSL_2(C) on hyperbolic 3-space (PSL_2(C) and the Bianchi group PSL_2(O_D))
@@ -522,6 +535,7 @@ Needed by 1 paper (not checked):
 A Cartier b-divisor is nef if its incarnation on a determination model is nef (then all higher incarnations are nef). A Weil b-divisor is nef if it lies in the closure, for the weak topology, of the cone of nef Cartier b-divisors.
 
 Built on: Cartier b-divisor; Weil b-divisor; Nef hermitian line bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Nef b-divisor (real Cartier and Weil b-divisors on smooth projective complex varieties)
@@ -591,6 +605,7 @@ Needed by 1 paper (not checked):
 For a real-valued continuous function φ on a space X, a nodal domain is a connected component of X∖Z_φ, the complement of its nodal set; φ has constant sign on each.
 
 Built on: Nodal set.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LaplacianEigenvaluesOfGraphs §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LaplacianEigenvaluesOfGraphs) (narrower); [LaplacianSpectraAndSpanningTrees §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LaplacianSpectraAndSpanningTrees) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Haseo Ki, *$L^4$-norms and sign changes of Maass forms*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.5): as Nodal domain (components of the complement of the nodal set in the modular surface)
@@ -600,6 +615,7 @@ Needed by 1 paper (not checked):
 Also: nodal line; zero set of an eigenfunction; Z_φ.  
 For a real-valued continuous function φ on a topological space X, typically a Laplace eigenfunction on a Riemannian manifold or orbifold, the nodal set is Z_φ=φ^{−1}(0).
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Haseo Ki, *$L^4$-norms and sign changes of Maass forms*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.5): as Nodal set (real Maass cusp form on the modular surface)
@@ -640,6 +656,7 @@ Also: Nontrivial zero; Critical zero.
 For an L-function in the analytic normalisation with critical strip 0<Re s<1, a nontrivial zero is a zero ρ of its meromorphic continuation in the critical strip, equivalently a zero of the completed L-function, counted with multiplicity. One writes ρ=1/2+iγ; γ is real exactly when ρ lies on the critical line. Trivial zeros are those coming from poles of the gamma factors.
 
 Built on: Artin L-function; Automorphic L-function.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ZerosOfLFunctions §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZerosOfLFunctions) (same); [RiemannHypothesisStatementsAndConsequences §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/RiemannHypothesisStatementsAndConsequences) (same); [AnalyticNumberTheoryPartI §1.4d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (narrower); [AnalyticNumberTheoryPartI §2.42](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Arul Shankar, Anders Södergren, Nicolas Templier, *Central values of zeta functions of non-Galois cubic fields*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01373-6): as Nontrivial zero (zeros of the entire Artin L-function L(s,ρ_K); γ possibly complex)
@@ -650,6 +667,7 @@ Also: Norm map of a torus; N_{E/F}.
 For a finite separable extension E/F (more generally a finite étale F-algebra) and a commutative algebraic group T over F, typically a torus, the norm N_{E/F}:R_{E/F}(T_E)→T is the morphism which over F̄, where R_{E/F}(T_E)≅∏_{σ:E→F̄}T, multiplies the factors. It is Galois-equivariant, hence defined over F; for T=G_m it is the field norm.
 
 Built on: Weil restriction; Algebraic torus.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower); [ReductiveGroupsPartII §RG2.0a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christian Klevdal, Stefan Patrikis, *Compatibility of canonical \(\ell \)-adic local systems on adjoint Shimura varieties*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01357-6): as Norm morphism of a torus (Q-torus T and a number field E)
@@ -678,6 +696,7 @@ Needed by 1 paper (not checked):
 Also: Unfolded gap; Normalized gap; Nearest-neighbour gap.  
 For N ordered points θ_1≤⋯≤θ_N in an interval (or circle) of length L, the normalized consecutive spacings are g_j=(N/L)(θ_{j+1}−θ_j), 1≤j<N, scaled to have mean about one; on a circle one may add the wrap-around gap. For non-uniform densities one unfolds by the mean counting function instead of the constant N/L.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticStatisticsPartVIII §5.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pär Kurlberg, Stephen Lester, *Poisson spacing statistics for lattice points on circles*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01324-1): as Normalized consecutive spacing (L=π/2 angles of lattice points, forward gaps only, no wrap-around gap)
@@ -737,6 +756,7 @@ Needed by 1 paper (not checked):
 Also: K_β(φ); number of sign changes of a real function on an interval.  
 For a real function f on an interval I (or along a parametrised arc), the supremum in N∪{∞} of the integers m for which there are points x_0<x_1<…<x_m in I with f(x_{j−1})f(x_j)<0 for all j. Zeros without a change of sign are not counted.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Haseo Ki, *$L^4$-norms and sign changes of Maass forms*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.5): as Number of sign changes along an arc (continuous φ restricted to a parametrised simple arc β; also N(f) on [a,b])
@@ -807,6 +827,7 @@ Also: Order of vanishing at a character; Mazur–Tate order of vanishing.
 Let G be a finite abelian group, O a complete discrete valuation ring, χ:G→O′^× a character with O′=O[χ], and I_χ the kernel of the ring map O′[G]→O′, g↦χ(g) (the augmentation ideal when χ is trivial). The order of vanishing of θ∈O[G] at χ is the largest r≥0 with θ∈I_χ^r (or ∞ if θ lies in all powers), i.e. the position of θ in the χ-twisted augmentation filtration.
 
 Built on: Augmentation ideal; Augmentation filtration.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Matthew Emerton, Robert Pollack, Tom Weston, *EXPLICIT RECIPROCITY LAWS AND IWASAWA THEORY FOR MODULAR FORMS*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0073): as Order of vanishing of a group-ring element at a character (Mazur–Tate elements in O[G_n] at characters of G_n=Gal(Q(μ_{p^n})/Q))
@@ -868,6 +889,7 @@ Needed by 1 paper (not checked):
 Also: Bend; Signed curvature; Generalized circle.  
 A generalized circle is a circle or a line in the plane together with a choice of one complementary component as its interior. Its oriented curvature is 1/r if the interior is the bounded disc of radius r, −1/r if the interior is the unbounded component, and 0 for a line; two generalized circles are tangent with disjoint interiors when they meet in exactly one point of the extended plane and their interiors are disjoint.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Oriented curvature of a circle (general)
@@ -1003,6 +1025,7 @@ Also: Locally Q_p-analytic group; Compact p-adic Lie group; p-adic analytic grou
 A p-adic Lie group is a group object in finite-dimensional locally Q_p-analytic manifolds, i.e. a group with a locally Q_p-analytic manifold structure making multiplication and inversion analytic, e.g. G(Q_p) for a linear algebraic Q_p-group and its compact open subgroups. Its Lie algebra Lie G is the tangent space at the identity with the bracket induced by the commutator and depends only on an open subgroup; by Lazard a topological group is a p-adic Lie group iff it has an open uniform pro-p subgroup.
 
 Built on: Locally analytic function.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NoncommutativeAndEquivariantIwasawa §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [NoncommutativeAndEquivariantIwasawa §0.13a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [ReductiveGroupsPartII §RG2.0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Juan Rodríguez Camargo, *Locally analytic completed cohomology*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1077): as p-adic Lie group (compact open subgroups of G(Q_p), their quotients, and Lie algebras)

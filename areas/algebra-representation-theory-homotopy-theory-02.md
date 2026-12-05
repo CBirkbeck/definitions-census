@@ -432,6 +432,7 @@ Also: Abstract Cartan; Universal Cartan; H=B/N; Abstract Cartan subalgebra; Abst
 For a connected reductive group G over an algebraically closed field (e.g. C), the abstract Cartan is H=B/N for a Borel subgroup B with unipotent radical N; since Borel subgroups are conjugate and B/N is commutative, conjugation induces identifications B/N≅B′/N′ that do not depend on the conjugating element, so H is well defined up to unique isomorphism. For every maximal torus T⊂B the composite T→B→H is an isomorphism, so the character lattice X^*(H), roots, positive roots (determined by B), coroots and Weyl group are independent of choices; h=Lie(H) is the abstract Cartan subalgebra.
 
 Built on: Root datum; Weyl group; Flag variety.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocalGaloisDeformationRings §1.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalGaloisDeformationRings) (wider); [GroupSchemesOverABase §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Dougal Davis, Lucas Mason-Brown, *The fundamental parallelepiped conjecture for real reductive groups*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2025-0088): as Abstract Cartan (complex connected reductive group, with h=Lie(H))
@@ -454,6 +455,7 @@ Also: Anti-spherical module; Antispherical representation of the affine Hecke al
 For an (extended) affine Hecke algebra H with finite Hecke subalgebra H_f, the antispherical module is H⊗_{H_f}sgn, where sgn is the one-dimensional H_f-module on which each finite simple T_s acts by −1 for the normalization (T_s+1)(T_s−q)=0 (by −v for (H_s+v)(H_s−v^{−1})=0). It has a standard basis indexed by the cosets W_ext/W_f, and its Kazhdan–Lusztig basis governs tilting characters (Soergel); the spherical module uses T_s↦q instead.
 
 Built on: Iwahori–Hecke algebra; Extended affine Weyl group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [David Ben-Zvi, Harrison Chen, David Helm, David Nadler, *Coherent Springer theory and the categorical Deligne-Langlands correspondence*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01224-2): as Anti-spherical module (affine Hecke algebra over k[q^{±1}] and its q-specializations)
@@ -488,6 +490,7 @@ Also: Base affine space; G/U; Framed flag; Decorated flag; Principal affine spac
 For a connected reductive group G with Borel subgroup B and unipotent radical U = R_u(B), the basic affine space is the quasi-affine homogeneous variety G/U, whose points xU are framed (decorated) flags. The projection G/U → G/B, xU ↦ xB, is a principal bundle for the right action of the torus T = B/U; over C the ring of regular functions C[G/U] is ⊕_{λ dominant} V(λ)^*, so it contains each irreducible representation exactly once.
 
 Built on: Unipotent radical; Borel subgroup; Flag variety; Abstract Cartan subgroup.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FiniteReductiveGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups); [ZagierConjecturePolylogarithms §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZagierConjecturePolylogarithms); [Polylogarithms §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Polylogarithms).  
 Needed by 2 papers (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Framed flag (complex simple group; G/U → G/B with fibres T-torsors)
@@ -523,7 +526,7 @@ Also: Borel–Serre compactification; X^BS; Manifold with corners X^BS; Boundary
 For a reductive group G over Q with symmetric space X, each rational parabolic subgroup P defines a geodesic action of A_P on X, and the boundary face e(P)=A_P\X; the Borel–Serre bordification X^BS is X with all e(P) attached, topologized as a manifold with corners via the corners X×_{A_P}Ā_P. Arithmetic subgroups act properly on X^BS with compact quotient, a compactification of Γ\X homotopy equivalent to it.
 
 Built on: Parabolic subgroup of a reductive algebraic group; Riemannian symmetric space; Locally symmetric orbifold.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticLocallySymmetricSpaces §ALS.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticLocallySymmetricSpaces §ALS.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (same); [ArithmeticLocallySymmetricSpaces §ALS.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (same); [ArithmeticLocallySymmetricSpaces §ALS.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (same).  
 Needed by 2 papers (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Borel-Serre compactification (G=GL_g, X the space of positive definite forms up to scaling, Γ=GL_g(Z))
@@ -535,6 +538,7 @@ Also: X(β); Braid variety of a positive braid; X(β; w).
 Let G be a connected reductive group over an algebraically closed field (typically C) with Borel subgroup B ⊇ T and Weyl group W. For a positive braid word β = σ_{i_1}⋯σ_{i_r} in the Artin generators, the braid variety X(β) is the closed subvariety of (G/B)^{r+1} of tuples (B_1,…,B_{r+1}) with B_1 = B, B_k and B_{k+1} in relative position s_{i_k} for each k, and B_{r+1} = δ(β)B, where δ is the Demazure product. Up to canonical isomorphism it depends only on the class of β in the Artin monoid; given a pinning it is identified with {z ∈ A^r : δ(β)^{-1}B_{i_1}(z_1)⋯B_{i_r}(z_r) ∈ B}, with the braid matrices B_i(z) = x_i(z)ṡ_i.
 
 Built on: Flag variety; Relative position of a pair of flags; Demazure product; Artin monoid; Pinning of a reductive group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Braid variety (complex simple group, end flag δ(β)B)
@@ -546,6 +550,7 @@ Also: Tensor category (EGNO); Braided multitensor category.
 A tensor category over a field k (Etingof–Gelaki–Nikshych–Ostrik) is a locally finite k-linear abelian rigid monoidal category with bilinear tensor product and End(1)=k; locally finite means finite-dimensional Hom spaces and objects of finite length. A braided tensor category is one with a braiding, natural isomorphisms c_{X,Y}:X⊗Y→Y⊗X satisfying the two hexagon axioms; the symmetric case c_{Y,X}c_{X,Y}=id underlies pre-Tannakian categories.
 
 Built on: Object of finite length.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [OcneanuRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OcneanuRigidity) (narrower); [PivotalSpherical §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PivotalSpherical) (narrower); [CategoricalOperatorAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (narrower); [MotivesAndAlgebraicCycles §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as Braided tensor category (general)
@@ -604,6 +609,7 @@ Also: Weight structure; Bounded weight structure; Exhaustive weight structure; W
 A co-t-structure (weight structure) on a triangulated category T is a pair (T_{≥0},T_{≤0}) of summand-closed full subcategories with T_{≥0}[−1]⊂T_{≥0}, T_{≤0}[1]⊂T_{≤0} and Hom(T_{≥0},T_{≤0}[1])=0, such that every X sits in a triangle A→X→B→A[1] with A∈T_{≥0} and B∈T_{≤0}[1]. Its coheart is T_{≥0}∩T_{≤0}, and it is bounded if every object lies in a finite range of shifts of both halves.
 
 Built on: t-structure.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Co-t-structure (bounded co-t-structure generated by a silting subcategory)
@@ -626,6 +632,7 @@ Needed by 2 papers (checked):
 Also: Group coherence.  
 A group is coherent if every finitely generated subgroup of it is finitely presented.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Coherent group (general)
@@ -637,6 +644,7 @@ Also: Derived functor module; Vogan–Zuckerman induction; A_q(λ) construction.
 For a θ-stable parabolic subalgebra q=l⊕u of g and an (l,L∩K)-module Z, extended to q by letting u act trivially, the cohomologically induced modules are obtained by applying the derived Zuckerman functors Γ^j to the L∩K-finite part of Hom_{U(q)}(U(g),Z), possibly after a twist by ∧^{top}u depending on the normalization; the left version uses Bernstein functors and tensor induction instead. In the good range they vanish outside degree dim(u∩k) and yield irreducible modules such as A_q(λ).
 
 Built on: Zuckerman functor; Harish-Chandra module; Parabolic subalgebra of a real semisimple Lie algebra.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AutomorphicFormsOnReductiveGroups §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups); [HodgeClassesForJacquetLanglands §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeClassesForJacquetLanglands); [ThetaKernelsForUnitaryDualPairs §3.47b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/ThetaKernelsForUnitaryDualPairs).  
 Needed by 2 papers (not checked):
 
 - [Benjamin Harris, Yoshiki Oshima, *On the asymptotic support of Plancherel measures for homogeneous spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0061): as Cohomological induction (unnormalized right cohomological induction)
@@ -648,6 +656,7 @@ Also: Compact generator; Single compact generator; Compactly generated; Compactl
 A triangulated category T with small coproducts is compactly generated if there is a set G of compact objects such that Hom(Σ^iG, X) = 0 for all G ∈ G and all i ∈ Z forces X = 0; equivalently the smallest localizing subcategory containing G is T. A compact generator is a single such object G; then T^c is the thick subcategory generated by G.
 
 Built on: Compact object; Subcategory generated in finitely many steps.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DGAInfinity §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [EnhancedDerivedSheaves §E5:presentability.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Amnon Neeman, *Triangulated categories with a single compact generator, and two Brown representability theorems*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01401-5): as Compact generator (triangulated category with coproducts compactly generated by a single object G, with T^c = ⟨G⟩)
@@ -669,6 +678,7 @@ Also: M(Γ); Artin hyperplane complement; Complexified Tits cone complement; Com
 Let W act on V=R^n by a linear reflection representation with invariant open cone Ω, and let H_r be the fixed hyperplane of each reflection r∈W. The complexified hyperplane complement is M(W)={x+iy: x∈Ω, y∈V}∖⋃_r(H_r⊗C)⊂V⊗C, i.e. (Ω×V) minus the sets H_r×H_r; W acts freely and properly on it, and by van der Lek π_1(M(W)/W) is the Artin group A_W.
 
 Built on: Linear reflection representation of a Coxeter group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ReductiveGroups §11B](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Complexified hyperplane complement of a Coxeter group (complement attached to a linear reflection realization of W_Γ)
@@ -704,6 +714,7 @@ Also: Cotangent fibre; cot(B).
 For an augmented algebra A→B→k, its cotangent fiber is cot_A(B)=k⊗^L_B L_{B/A}, using the algebraic cotangent complex in the simplicial setting and the spectral one in the E∞ setting. It is left adjoint to the trivial square-zero functor V↦k⊕V from k-modules to augmented A-algebras over k.
 
 Built on: Cotangent complex; Augmented algebra; Trivial square-zero extension; Derived tensor product.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Cotangent fiber (simplicial commutative and E∞ augmented algebras)
@@ -738,6 +749,7 @@ Needed by 2 papers (not checked):
 Also: Dickson pseudodeterminant; Quasideterminant.  
 For a nondegenerate quadratic form Q on an even-dimensional vector space over a field of characteristic two, the Dickson invariant of g∈O(Q) is D(g)=rank(1−g) mod 2 in Z/2Z. It is a surjective group homomorphism, whose kernel is the characteristic-two special orthogonal group (equal to Ω(Q) over a finite field); over general rings it is defined through the action of g on the centre of the even Clifford algebra.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Michael Larsen, Pham Huu Tiep, *Uniform character bounds for finite classical groups*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.1): as Dickson invariant (nonsingular even-dimensional quadratic spaces over finite fields of characteristic two)
@@ -749,6 +761,7 @@ Also: ρ-shifted action; Affine dot action; w•λ = w(λ+ρ)−ρ; Dot action o
 For a finite or affine Weyl group W acting linearly or affinely on a real weight (or coweight) space and a Weyl vector ρ (half the sum of the positive roots, or any vector with ⟨ρ, α_i^∨⟩ = 1 for all simple coroots), the dot action is w•λ = w(λ+ρ) − ρ, the given action conjugated by translation by ρ. The right-action form λ•w = (λ+ρ)·w − ρ differs only by w ↦ w⁻¹; for affine Weyl groups with dilated translations (ℓ times a root or coroot lattice, or metaplectic twists) it is the action governing linkage.
 
 Built on: Affine Weyl group; Weyl group; Root datum.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [KacMoody §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [HigherHidaAndColemanTheory §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HigherHidaAndColemanTheory) (narrower); [AutomorphicSpectralTheory §5.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Valentin Buciumas, Manish M. Patnaik, *Metaplectic covers of p-adic groups and quantum groups at roots of unity*, Duke Mathematical Journal 174 (2025), no. 16](https://doi.org/10.1215/00127094-2025-0022): as Affine dot action (right action of the metaplectic-twisted affine Weyl group on Y⊗R, shifted by the untwisted ρ∨)
@@ -760,6 +773,7 @@ Also: Drinfeld center; Z(C); Drinfeld centre of a monoidal bicategory; Drinfel'd
 For a monoidal category C, the Drinfeld centre Z(C) is the braided monoidal category of pairs (A,γ) with γ_X:X⊗A→A⊗X a natural isomorphism (half-braiding) compatible with the tensor product and unit. For a monoidal bicategory C, objects are A with a pseudonatural equivalence h_X:X⊠A→A⊠X, an invertible modification relating h_{X⊠Y} to the composite of h_X and h_Y, and unit coherence; 1-morphisms carry coherent intertwining 2-cells and 2-morphisms respect them, giving a braided monoidal bicategory.
 
 Built on: Monoidal bicategory; Braided monoidal bicategory.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [OcneanuRigidity §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OcneanuRigidity) (narrower); [OcneanuRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OcneanuRigidity) (narrower); [CategoricalOperatorAlgebras §CA6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Drinfeld centre of a monoidal bicategory (monoidal bicategory version, for fusion 2-categories)
@@ -771,6 +785,7 @@ Also: Cartan matrix of a root system; Dynkin diagram; Type F_4, C_r, BC_r.
 For a finite root system with base Δ, its Cartan matrix has entries 2(α|β)/(α|α) or the transpose 2(α|β)/(β|β) (conventions differ), and its Dynkin diagram records these integers; the Dynkin type is the isomorphism class of the root system, which the Cartan matrix determines up to reordering. Irreducible reduced root systems have types A_n, B_n, C_n, D_n, E_6, E_7, E_8, F_4, G_2, and irreducible nonreduced ones type BC_n.
 
 Built on: Simple root; Positive root system.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RootSystems §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower); [RootSystems §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Olivier Guichard, Anna Wienhard, *Generalizing Lusztig’s total positivity*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01303-y): as Dynkin type of a root system (restricted root systems; type F_4, C_r, BC_r)
@@ -781,6 +796,7 @@ Needed by 2 papers (not checked):
 Also: (C_p)^r; Elementary abelian group; Elementary abelian 2-group; (ℤ/2ℤ)^k; Boolean group.  
 For a prime p, an elementary abelian p-group is an abelian group in which every element x satisfies x^p=1, equivalently a vector space over F_p; a finite one is isomorphic to (Z/p)^r, r its rank.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrimitiveGroupSocles §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrimitiveGroupSocles) (same).  
 Needed by 2 papers (not checked):
 
 - [Paul Balmer, Martin Gallauer, *The geometry of permutation modules*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01350-z): as Elementary abelian p-group (finite)
@@ -804,6 +820,7 @@ Also: Equivariant K-group; K^H(X); G_0^H(X); Equivariant K-homology.
 For an algebraic group H acting on a variety X, K^H(X) is the Grothendieck group of the abelian category of H-equivariant coherent sheaves on X, often with complex coefficients. For smooth X it equals the Grothendieck group of equivariant vector bundles and is a ring under tensor product, a module over R(H) = K^H(pt), with equivariant Euler characteristic χ: K^H(X) → R(H) for proper X. For ind-schemes such as affine Grassmannians one takes the colimit over the finite-dimensional closed pieces (sheaves with finite-dimensional support).
 
 Built on: Grothendieck group; Flag variety; Schubert variety; Ind-scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchubertGeometry §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry); [SchubertGeometry §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry); [SmoothRepresentationsOfLocalGroupsPartII §From TauCetiRoadmap.SpringerResolutionAndCharacteristicCycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII).  
 Needed by 2 papers (not checked):
 
 - [Syu Kato, *Loop structure on equivariant $K$-theory of semi-infinite flag manifolds*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.2): as Equivariant K-group of a variety with torus action (torus-equivariant K-group of G/B with C coefficients, Schubert basis and equivariant Euler characteristic); Equivariant K-group of the affine Grassmannian (K-homology of the affine Grassmannian and affine flag variety: sheaves supported on finite-dimensional Schubert varieties, with the nil-DAHA action)
@@ -815,6 +832,7 @@ Also: Schützenberger evacuation; Schützenberger involution; E(T); Evacuation; 
 For a standard Young tableau T with n cells, evacuation applies promotion-type jeu de taquin to successively smaller tableaux: delete the smallest entry and slide, record n in the vacated cell, repeat on the remaining entries recording n−1, and so on; the result is an involution on standard tableaux of a given shape. The same scheme extends to fluctuating tableaux.
 
 Built on: Promotion of tableaux.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchurWeyl §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (same).  
 Needed by 2 papers (not checked):
 
 - [Christian Gaetz, Oliver Pechenik, Stephan Pfannerer, Jessica Striker, Joshua P. Swanson, *Rotation-invariant web bases from hourglass plabic graphs*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01385-2): as Evacuation of tableaux (fluctuating tableaux)
@@ -826,6 +844,7 @@ Also: Exact ∞-functor; Exact functor.
 A functor between stable ∞-categories is exact if it preserves finite limits, equivalently finite colimits; such a functor preserves zero objects and fiber and cofiber sequences.
 
 Built on: Stable infinity-category; Functor of infinity-categories.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same); [EnhancedDerivedSheaves §E0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same).  
 Needed by 2 papers (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Exact ∞-functor (general)
@@ -837,6 +856,7 @@ Also: ep closure; I^ep; Full extended plus closure; I^epf; epf closure; I^{epf}.
 Heitmann's closures of an ideal I in a domain R of mixed characteristic p: x lies in the extended plus closure I^ep if some c≠0 satisfies cx∈(I,p^n)R^+ for all n, and in the full extended plus closure I^epf if some c≠0 satisfies c^εx∈(I,p^n)R^+ for all n and all rational ε>0. Both are ideals containing the plus closure IR^+∩R.
 
 Built on: Absolute integral closure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Extended plus closure (only the containment I·(R^+)^∧∩R⊆I^epf is used)
@@ -848,6 +868,7 @@ Also: Extendible character; χ extends to A; Character extending to an overgroup
 For a subgroup X ≤ A of a finite group and χ ∈ Irr(X), an extension of χ to A is a character ψ of A whose restriction to X equals χ (ψ is then irreducible); χ is extendible to A if one exists. When X ⊴ A, extendibility forces χ to be A-invariant.
 
 Built on: Character triple.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ModularCharactersAndBlocksPartII §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCharactersAndBlocksPartII) (narrower); [ModularCharactersAndBlocksPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCharactersAndBlocksPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Marc Cabanes, Britta Späth, *The McKay Conjecture on character degrees*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.5): as Extension of a character (general)
@@ -859,6 +880,7 @@ Also: κ-filtered ∞-category; Filtered simplicial set; Filtered infinity-categ
 For a regular cardinal κ, an ∞-category J is κ-filtered if every map K→J from a κ-small simplicial set extends to the right cone K^▷→J; it is filtered if this holds for all finite simplicial sets K (κ=ω). For the nerve of a 1-category this is the classical notion that every κ-small diagram has a cocone.
 
 Built on: Functor ∞-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same).  
 Needed by 2 papers (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Filtered ∞-category (filtered and κ-filtered indexing ∞-categories)
@@ -870,6 +892,7 @@ Also: Classical group over a finite field; Projective classical group; PSL, PSU,
 Let V be an n-dimensional vector space over F_q (over F_{q²} in the unitary case) equipped with the zero form, a nondegenerate hermitian form, a nondegenerate alternating form or a nondegenerate quadratic form. The finite classical groups are the isometry groups GL(V), GU(V), Sp(V), O(V), their subgroups SL, SU, SO, Ω, the spin double covers of Ω, and the projective quotients PH=H/Z(H) for H=SL_n(q), SU_n(q), Sp_n(q), Ω_n^ε(q). In the usual parameter ranges PSL_n(q), PSU_n(q), PSp_{2m}(q) and PΩ_n^ε(q) are simple.
 
 Built on: Omega group; Type of an orthogonal space over a finite field; Witt index; Quasisimple group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticGaloisRepresentations §7.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [CFSGStatement §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CFSGStatement) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Michael Larsen, Pham Huu Tiep, *Uniform character bounds for finite classical groups*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.1): as Finite classical group (linear, unitary, symplectic and orthogonal groups with SL, SU, Sp, SO, Ω, Spin and projective versions); Projective classical group (projective quotients PSL, PSU, PSp, PΩ)
@@ -903,6 +926,7 @@ Also: Simple group of Lie type; Simple Chevalley group.
 A finite simple group of Lie type is a nonabelian simple group of the form O^{p′}(G^F)/Z(O^{p′}(G^F)), where G is a connected simple algebraic group over the algebraic closure of F_p, F is a Steinberg endomorphism and O^{p′}(G^F) is the subgroup generated by the p-elements of G^F (equal to G^F when G is simply connected). The families are the Chevalley groups A_n, B_n, C_n, D_n, E_6, E_7, E_8, F_4, G_2, the Steinberg groups ²A_n, ²D_n, ²E_6, ³D_4, and the Suzuki and Ree groups ²B_2, ²G_2, ²F_4, together with the Tits group ²F_4(2)′; finitely many small-parameter members are not simple and are excluded.
 
 Built on: Almost simple algebraic group; Steinberg endomorphism; Finite reductive group; Quasisimple group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CFSGStatement §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CFSGStatement) (same); [CFSGStatement §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CFSGStatement) (same); [CFSGBasicProperties §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CFSGBasicProperties) (same).  
 Needed by 2 papers (not checked):
 
 - [Michael Larsen, Pham Huu Tiep, *Uniform character bounds for finite classical groups*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.1): as Finite simple group of Lie type (membership by family, regardless of exceptional isomorphisms; Tits group included)

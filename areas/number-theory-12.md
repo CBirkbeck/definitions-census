@@ -90,6 +90,7 @@ Also: Homotopy fibre product of derived stacks; Derived intersection.
 For maps X→Z←Y of derived stacks, the derived fibre product X×^h_Z Y is their homotopy pullback in the ∞-category of derived stacks. On affines Spec A×^h_{Spec C} Spec B=Spec(A⊗^L_C B), computed by resolving before tensoring. Its classical truncation is the ordinary fibre product of the truncations, but it generally carries nontrivial derived structure (Tor terms).
 
 Built on: Derived algebraic stack; Derived tensor product; Animated ring.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [EnhancedDerivedSheaves §Derived schemes and base change for Frobenius stages](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Derived fiber product (homotopy fibre products of derived moduli of shtuka data)
@@ -111,6 +112,7 @@ Also: V^{Rla}; Solid locally analytic vectors.
 For a compact p-adic Lie group G and an object V of the derived category of solid Q_p-linear G-representations, V^{Rla}:=RΓ(G,V⊗^L_{Q_p,■}C^{la}(G,Q_p)_{⋆1}), with G acting diagonally (on locally analytic functions by the left regular action) and group cohomology taken in solid modules. For a Banach representation V one has V⊗C^{la}(G,Q_p)=C^{la}(G,V) and H^0(V^{Rla})=V^{la}; V is derived locally analytic when V^{Rla}→V is an isomorphism.
 
 Built on: Locally analytic vector; Solid vector space; Continuous group cohomology; Locally analytic function; p-adic Lie group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [CompletedCohomologyPartII §F.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyPartII) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Juan Rodríguez Camargo, *Locally analytic completed cohomology*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1077): as Derived locally analytic vectors (functor on the derived category of solid G-representations, Rep^la_K(G))
@@ -121,6 +123,7 @@ Also: Central derivative of an orbital integral; ∂Orb.
 For the weighted relative orbital integral Orb(x,f′,s)=ω(x)∫_H f′(h·x)η(det h)|det h|^s dh at a regular semisimple point x (for compactly supported f′ a Laurent polynomial in q^{−s}), the derived orbital integral is ∂Orb(x,f′)=d/ds|_{s=0}Orb(x,f′,s). Its normalization depends on the transfer factor ω, the character η and the Haar measure on H; it is the relevant term when Orb(x,f′,0) vanishes, as for orbits matching the non-split hermitian space.
 
 Built on: Orbital integral; Jacquet–Rallis transfer factor; Quadratic character of a global field extension.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Zhang, *Maximal parahoric arithmetic transfers, resolutions and modularity*, Duke Mathematical Journal 174 (2025), no. 1](https://doi.org/10.1215/00127094-2024-0023): as Derived orbital integral (s-derivative at s=0 of the Jacquet–Rallis weighted orbital integral, semi-Lie and group versions)
@@ -131,6 +134,7 @@ Also: ^LZ(x); Derived Kudla–Rapoport cycle; Derived tensor product of special 
 For special quasi-homomorphisms x_1,…,x_m on a regular unitary Rapoport–Zink space (or integral unitary Shimura variety) N, the derived special cycle ^LZ(x) is the class in K'_0 of Z(x) of O_{Z(x_1)}⊗^L⋯⊗^L O_{Z(x_m)}, where for x_i=0 one uses the complex [E→O_N] of the tautological bundle instead of O_{Z(x_i)}. Its class lies in the codimension-m filtration piece and depends only on span(x).
 
 Built on: Kudla–Rapoport cycle; Derived tensor product; Grothendieck group of coherent sheaves; Tautological bundle on a unitary moduli space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchemeKTheoryOperationsPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII); [MotivesAndAlgebraicCycles §7.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Derived local special cycle (nonsplit unitary RZ space, x∈W^m)
@@ -151,6 +155,7 @@ Also: Descartes configuration curvatures; Integral Descartes quadruple; Primitiv
 A Descartes quadruple is (a,b,c,d)∈R^4 with (a+b+c+d)^2=2(a^2+b^2+c^2+d^2) and a+b+c+d>0; these are exactly the oriented curvatures of four mutually tangent generalized circles in the plane with disjoint interiors (Descartes circle theorem). It is integral if its entries are integers and primitive if moreover gcd(a,b,c,d)=1.
 
 Built on: Oriented curvature of a generalized circle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Descartes quadruple (general, with integral and primitive variants)
@@ -235,6 +240,7 @@ Also: β_k(x); exponent of approximation by k-dimensional rational subspaces; ap
 For a linear subspace x⊂R^d and 1≤k≤d−1, β_k(x)=inf{β>0 : there is c>0 with d(v,x) ≥ c·H(v)^{−β} for every k-dimensional rational subspace v} ∈ [0,∞], where d is the distance between subspaces, H the height, and inf ∅=∞. For d=2, k=1 it is the irrationality exponent of a slope (up to normalisation).
 
 Built on: Distance between linear subspaces; Height of a rational subspace; Rational linear subspace.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nicolas de Saxcé, *Rational approximations to linear subspaces*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.2): as Diophantine exponent of a linear subspace (l-dimensional x, all k; rational v comparable with x make β_k(x) infinite)
@@ -263,6 +269,7 @@ Needed by 1 paper (not checked):
 Also: Finite Dirichlet series.  
 A Dirichlet polynomial is a finite sum D(t)=Σ_(n∈I)b_n n^(−it) (or with n^(it)), equivalently a finite Dirichlet series Σb_n n^(−s) on a vertical line, with complex coefficients b_n over the integers n in a prescribed interval I; it has length N when I is a dyadic interval such as (N,2N]. Mean-value and large-value estimates usually normalize |b_n|≤1.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AnalyticNumberTheoryPartI §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI); [ExplicitZetaBounds §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitZetaBounds).  
 Needed by 1 paper (not checked):
 
 - [Larry Guth, James Maynard, *New large value estimates for Dirichlet polynomials*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.6): as Dirichlet polynomial (coefficients |b_n|≤1; n in [N,2N] or (N,2N]; phase n^(it))
@@ -302,6 +309,7 @@ Needed by 1 paper (not checked):
 Also: projective distance; sine of the largest principal angle; gap between subspaces; d(x,v).  
 On Euclidean R^d, for lines Ru, Rw put d(Ru,Rw)=|u∧w|/(|u||w|), the sine of their angle. For subspaces x, y with dim x ≤ dim y, d(x,y)=d(y,x)=max over lines x′⊂x of min over lines y′⊂y of d(x′,y′), which equals ‖P_{y^⊥}|_x‖, the sine of the largest principal angle between x and y. It vanishes exactly when x⊂y, and restricted to one Grassmannian it is a metric (the gap ‖P_x−P_y‖).
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PrincipalAngles §PA-C09](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/PrincipalAngles) (narrower); [PrincipalAngles §PA-C08](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/PrincipalAngles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nicolas de Saxcé, *Rational approximations to linear subspaces*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.2): as Distance between linear subspaces (subspaces of R^d of arbitrary dimensions, via exterior-product norms)
@@ -332,6 +340,7 @@ Also: Compactified Bun_P; Bun~_P.
 For a reductive G (derived group simply connected) with parabolic P=MU, the Drinfeld compactification classifies a G-bundle F_G, an M-bundle F_M and, for every G-representation V, a map κ_V:(V^U)_{F_M}→V_{F_G} that is injective as a map of coherent sheaves (fibrewise injective over the base on a relative curve), subject to the Plücker relations (unit, naturality, tensor compatibility). Bun_P is the open locus where all κ_V are subbundle embeddings, and Bun~_P→Bun_G is proper in the classical setting.
 
 Built on: Moduli stack of principal bundles; Principal G-bundle; Levi quotient; Algebraic representation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linus Hamann, David Hansen, Peter Scholze, *Geometric Eisenstein series I: finiteness theorems*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01433-5): as Drinfeld compactification (relative Fargues–Fontaine curve, maps injective on every fibre over S)
@@ -351,6 +360,7 @@ Needed by 1 paper (not checked):
 Also: Linear-form Diophantine exponent; Dual exponent; ω*(ξ).  
 For ξ=(ξ_1,…,ξ_n)∈R^n, the dual (linear-form) Diophantine exponent ω*(ξ)∈[0,∞] is the supremum of the real w such that ‖q_1ξ_1+⋯+q_nξ_n‖≤|q|^{-w} for infinitely many nonzero q∈Z^n, where ‖·‖ is the distance to the nearest integer and |q| a fixed norm (sup or ℓ^1; the exponent does not depend on the choice). Dirichlet's theorem gives ω*(ξ)≥n, and ω*(ξ)=∞ whenever 1,ξ_1,…,ξ_n are Q-linearly dependent.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DiophantineApproximationAndTranscendence §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence); [SubspaceTheorem §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubspaceTheorem).  
 Needed by 1 paper (not checked):
 
 - [Sam Chow, Lei Yang, *Effective equidistribution for multiplicative Diophantine approximation on lines*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01233-1): as Dual Diophantine exponent ((a,b)∈R^2 with |x|+|y| as height; exact integer relations allowed)
@@ -392,6 +402,7 @@ Needed by 1 paper (not checked):
 Also: effective Vinogradov bound; effectively computable implied constant.  
 For functions f,g on a common domain and parameters ν, f≪_ν g (f=O_ν(g)) holds effectively if there is a constant C_ν>0, depending only on ν and effectively computable (an algorithm produces a valid bound for C_ν from ν), with |f|≤C_ν|g| on the stated range; f≍_ν g means f≪_ν g and g≪_ν f. Effectivity is a property of the constant, formalized for instance by a computable function from (discrete or rational) parameters to rational bounds.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EffectiveClassNumbers §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EffectiveClassNumbers) (narrower); [ConformalMappingPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Robert J. Lemke Oliver, Jesse Thorner, Asif Zaman, *An approximate form of Artin’s holomorphy conjecture and non-vanishing of Artin \(L\)-functions*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01232-2): as Effective asymptotic bound (implied constants and exceptional-set bounds depending on parameters ν)
@@ -402,6 +413,7 @@ Also: Level of an Eichler order.
 An Eichler order in a quaternion algebra B over a number field is the intersection of two maximal orders. Over Q with reduced discriminant d_B, its level N is coprime to d_B and is determined locally: for p∤d_B, under B_p≅M_2(Q_p) the completion is conjugate to the matrices in M_2(Z_p) with lower-left entry in NZ_p, while for p|d_B it is the maximal order; its reduced discriminant is d_B·N.
 
 Built on: Order; Quaternion algebra with maximal order.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModularVarietiesAndShimuraCurves §R18.5.16a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (wider); [QuaternionArithmetic §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuaternionArithmetic) (same); [QuaternionArithmetic §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuaternionArithmetic) (same).  
 Needed by 1 paper (not checked):
 
 - [Ilya Khayutin, Paul D. Nelson, Raphael S. Steiner, *Theta functions, fourth moments of eigenforms and the sup-norm problem II*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.9): as Eichler order (squarefree level coprime to d_B in a rational quaternion algebra); Level of an Eichler order (the level N via local normal forms)
@@ -495,6 +507,7 @@ Also: Nearest-neighbour spacing measure; Empirical gap distribution; Joint conse
 For a finite ordered configuration with normalized consecutive spacings g_1,…,g_{N−1} and a fixed integer ℓ≥1 with N>ℓ, the ℓ-consecutive spacing distribution is the empirical probability measure (N−ℓ)^{-1}Σ_{j=1}^{N−ℓ}δ_{(g_j,…,g_{j+ℓ−1})} on [0,∞)^ℓ (overlapping windows). The case ℓ=1 is the nearest-neighbour (level) spacing distribution.
 
 Built on: Normalized consecutive spacing.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticStatisticsPartVIII §Normalized eigenangle spacing measure](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pär Kurlberg, Stephen Lester, *Poisson spacing statistics for lattice points on circles*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01324-1): as Nearest-neighbor spacing measure (ℓ=1, measure μ_n=(N−1)^{-1}Σδ_{g_j}); Joint consecutive-spacing measure (general ℓ, overlapping windows, common scale N/(π/2))
@@ -526,6 +539,7 @@ Needed by 1 paper (not checked):
 An entire curve in a complex analytic space Y is a nonconstant holomorphic map C→Y.
 
 Built on: Holomorphic map of complex analytic spaces.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, Xinyi Yuan, *Partial heights, entire curves, and the geometric Bombieri-Lang conjecture*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n2): as Entire curve (general)
@@ -536,6 +550,7 @@ Also: action of PSL_2(O_K) on binary Hermitian forms; Γ-classes of Hermitian fo
 SL_2(O_K) acts on binary Hermitian matrices by γ.X=γX\bar γ^t (in the other convention X↦\bar γ^tXγ), preserving determinant, definiteness and integrality; ±1 act trivially, so PSL_2(O_K) acts. Two forms are equivalent if they lie in one orbit; for fixed positive determinant there are finitely many classes of positive definite integral forms, each with finite stabilizer Γ_X. A positive definite X determines a point P_X of hyperbolic 3-space with P_{γ.X}=γP_X.
 
 Built on: Binary Hermitian form; Möbius action on hyperbolic 3-space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [S. Herrero, Ö. Imamoḡlu, A.-M. von Pippich, M. Schwagenscheidt, *Special values of Green’s functions on hyperbolic 3-space*, Duke Mathematical Journal 174 (2025), no. 15](https://doi.org/10.1215/00127094-2025-0019): as Action of PSL_2(O_D) on binary Hermitian forms (Γ=PSL_2(O_D) acting on L^+_m; classes Γ\L^+_m and stabilizers Γ_X)
@@ -604,6 +619,7 @@ Needed by 1 paper (not checked):
 Also: Euler phi function; Polynomial totient.  
 For a nonzero element g of a ring A with finite residue rings, φ(g)=#(A/gA)^×. For A=Z this is the classical totient; for A=F_q[T] it equals |g|∏_(π|g)(1−|π|^(−1)) over the distinct monic irreducible divisors π of g, where |g|=q^(deg g).
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ExplicitMultiplicativeFunctions §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitMultiplicativeFunctions); [AnalyticNumberTheoryPartI §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Euler totient function (polynomial totient over F_q[t])
@@ -623,6 +639,7 @@ Needed by 1 paper (not checked):
 Also: Odd Dirichlet character; Parity of a Dirichlet character.  
 Over Z, a Dirichlet character χ modulo q is even if χ(−1)=1 and odd if χ(−1)=−1. Over F_q[T], a character modulo a nonconstant g is even if it is trivial on the image of the constants F_q^× in (F_q[T]/g)^×, and odd otherwise; this is the analogue of the sign at the infinite place.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ExplicitCharacterSumsAndSieves §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitCharacterSumsAndSieves); [ExplicitZetaBounds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitZetaBounds).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Even character (characters modulo g in F_q[t]; even = trivial on F_q^×, odd = nontrivial on constants)
@@ -664,6 +681,7 @@ Also: non-ordinary rational map; ordinary map (negation).
 Over an algebraically closed field of characteristic 0, a rational map f of P^1 of degree ≥2 is exceptional if there are a one-dimensional algebraic group G (G_m or an elliptic curve), a surjective endomorphism φ of G and a nonconstant morphism q: G→P^1 with q∘φ=f∘q; otherwise f is ordinary. Up to conjugacy the exceptional maps are the power maps z^{±d}, the Chebyshev maps ±T_d and the Lattès maps.
 
 Built on: Rational self-map of the projective line; Lattès map; Isogeny of abelian schemes.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Niki Myrto Mavraki, Harry Schmidt, *On the dynamical Bogomolov conjecture for families of split rational maps*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0041): as Exceptional rational map (G a elliptic curve or G_m, φ an isogeny)
@@ -723,6 +741,7 @@ Needed by 1 paper (not checked):
 Also: EFT; ω_f.  
 For a monic polynomial f=∏π_i^(e_i) over F_q with distinct monic irreducible π_i, its extended factorization type ω_f is the multiset of pairs (deg π_i, e_i). EFT_n is the set of finite multisets of pairs of positive integers (b,e) with Σ b·e=n, and ω_1 is the empty multiset; forgetting multiplicities gives the ordinary factorization type.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Extended factorization type (general)
@@ -774,6 +793,7 @@ Needed by 1 paper (not checked):
 A factorization function is an arithmetic function on monic polynomials over F_q whose value at f depends only on the extended factorization type ω_f, i.e. on the degrees and multiplicities of the distinct prime factors of f. The Möbius, von Mangoldt and divisor functions are examples.
 
 Built on: Extended factorization type.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Factorization function (general, including representation functions F_ρ and bounded functions of the type)
@@ -784,6 +804,7 @@ Also: Geometric Faltings extension; Faltings extension at a geometric valuative 
 Let K be a complete discretely valued field of characteristic 0 with perfect residue field of characteristic p, and let Ā be the integral closure of a (log) smooth O_K-algebra A (or the valuation ring of an algebraically closed valued extension of K) in an algebraic closure, with p-adic completion Â. The Faltings extension is E=V_p(Ω¹_{Ā/O_K}), the rational Tate module of the p-power-torsion differentials (log differentials in the log setting), with its Galois action, sitting in the canonical exact sequence 0→Â[1/p](1)→E→Â[1/p]⊗_A Ω¹_{A/K}→0, where a compatible system of p-power roots of unity maps to its dlog and (dlog s^{1/p^n})_n maps to dlog s. Stalks at geometric points are formed as filtered colimits over neighbourhoods after completed base change.
 
 Built on: Kähler differential; Logarithmic differential module; Tate module; Étale Tate twist; Logarithmic structure.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PadicHodgeTheory §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheory) (narrower); [AInfCohomology §AI.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [HodgeTateAndCanonicalSubgroups §7.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower); [CohomologyComparisons §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CohomologyComparisons) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tongmu He, *Perfectoidness via Sen theory and applications to Shimura varieties*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1060): as Faltings extension (algebraically closed rank-one valued field of finite transcendence degree over K, colimit over finitely generated O_L-subalgebras); Geometric Faltings extension (logarithmic version at a geometric valuative point of a log smooth K-variety with compactifying log structure, colimit over adequate neighbourhoods)
@@ -887,6 +908,7 @@ Needed by 1 paper (not checked):
 Also: Filtration of a group; N-filtration; Prefiltration; G_•.  
 A filtration of a group G is a decreasing sequence of subgroups G=G_0⊇G_1⊇G_2⊇⋯ with [G_i,G_j]⊆G_{i+j} for all i,j≥0; it has degree ≤d if G_{d+1} (hence every G_i, i>d) is trivial. The lower central series (with G_0=G_1=G) is the basic example; for Lie groups the G_i are taken closed and connected.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NilpotentLieHeightsAndFiltrations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations); [NilpotentLieHeightsAndFiltrations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations).  
 Needed by 1 paper (not checked):
 
 - [Kaisa Matomäki, Maksym Radziwiłł, Xuancheng Shao, Terence Tao, Joni Teräväinen, *Higher uniformity of arithmetic functions in short intervals II. Almost all intervals*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01408-6): as Filtered group (degree-d filtration; in nilmanifolds G_0=G_1=G with closed connected G_i)
@@ -897,6 +919,7 @@ Also: Nilmanifold of degree d, dimension D and complexity M; Filtered nilmanifol
 A filtered nilmanifold consists of a connected simply connected nilpotent Lie group G, a filtration G_• of degree ≤d by closed connected subgroups with G_0=G_1=G, a cocompact lattice Γ with each Γ∩G_i cocompact in G_i, and a Mal'cev basis adapted to G_•; it has dimension D=dim G and complexity ≤M if the structure constants of the basis have height ≤M. The quotient G/Γ is a compact D-dimensional manifold.
 
 Built on: Filtered group; Lattice in a locally compact group; Mal'cev basis.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NilpotentLieHeightsAndFiltrations §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations); [ArithmeticLocallySymmetricSpaces §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces).  
 Needed by 1 paper (not checked):
 
 - [Kaisa Matomäki, Maksym Radziwiłł, Xuancheng Shao, Terence Tao, Joni Teräväinen, *Higher uniformity of arithmetic functions in short intervals II. Almost all intervals*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01408-6): as Filtered nilmanifold (complexity ≤1/δ)
@@ -906,6 +929,7 @@ Needed by 1 paper (not checked):
 Also: fs monoid; Integral monoid; Fine monoid; Saturated monoid.  
 A commutative monoid P is integral if the canonical map P→P^gp to its group completion is injective, fine if it is integral and finitely generated, and saturated if it is integral and every x∈P^gp with nx∈P for some n≥1 lies in P; an fs monoid is one that is fine and saturated. Units are allowed (P need not be sharp) and P^gp may have torsion, so saturation is not the same as torsion-freeness.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.5:log-algebra.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Tongmu He, *Perfectoidness via Sen theory and applications to Shimura varieties*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1060): as Fine saturated monoid (general; charts of fs log schemes)
@@ -927,6 +951,7 @@ Also: exponential moment condition.
 A probability measure μ on a linear group G has a finite exponential moment if ∫‖g‖^ε dμ(g)<∞ for some ε>0, for a fixed operator norm (for general linear groups usually with max(‖g‖,‖g^{-1}‖)). On the affine group Aff(R), writing φ(t)=r_φt+b_φ, the condition is ∫(|r_φ|^ε+|r_φ|^{-ε}+|b_φ|^ε)dμ(φ)<∞ for some ε>0.
 
 Built on: Affine group of the real line.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Timothée Bénard, Weikun He, Han Zhang, *Khintchine dichotomy for self-similar measures*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1070): as Finite exponential moment (measures on SL_2(R) (operator norm) and on Aff(R))

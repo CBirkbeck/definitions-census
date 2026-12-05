@@ -28,6 +28,7 @@ Also: Schmidt height; H(v); covolume of the integer points of a rational subspac
 For a k-dimensional rational subspace v⊂R^d (k≥1), H(v)=covol(v∩Z^d)=|v_1∧…∧v_k| for any Z-basis of v∩Z^d, with the Euclidean norm on Λ^k R^d; it is independent of the basis and equals the norm of the primitive integral Plücker vector of v. One has H(v)=H(v^⊥), and conventionally H({0})=1; more generally H_L(W)=covol(W∩L) for a lattice L.
 
 Built on: Rational linear subspace.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DiophantineApproximationAndTranscendence §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence); [SubspaceTheorem §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubspaceTheorem); [GeometryOfNumbersAndQuadraticArithmetic §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic).  
 Needed by 1 paper (not checked):
 
 - [Nicolas de Saxcé, *Rational approximations to linear subspaces*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.2): as Height of a rational subspace (Euclidean norm; other norms give comparable heights)
@@ -58,6 +59,7 @@ Also: Herm_m; Hermitian form matrix.
 For a commutative ring R with involution σ, a matrix T∈M_m(R) is Hermitian if σ(T)^t=T; Herm_m(R) is the module of such matrices, functorial in R (for a quadratic algebra R/R_0 a subfunctor of the Weil restriction of M_m). Over C, Herm_m(C)_{>0} denotes the positive definite ones; Gram matrices of Hermitian forms are Hermitian.
 
 Built on: Quadratic étale algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdelicUnitaryGroupsAndAlgebraicModularForms §Conventions and notation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/AdelicUnitaryGroupsAndAlgebraicModularForms) (narrower); [EuclideanJordanAlgebras §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EuclideanJordanAlgebras) (narrower); [EndoscopicTransferAndUnitaryTraceComparisonPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparisonPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Hermitian matrix (m×m over F, O_F, C and F_0⊗F for imaginary quadratic or local quadratic F; positive definite complex ones)
@@ -78,6 +80,7 @@ Also: Hermitian form; Non-degenerate Hermitian module.
 For a quadratic étale algebra F/F_0 with nontrivial involution σ, a Hermitian space is a finite free F-module V with an F_0-bilinear pairing (·,·) that is F-linear in one variable, σ-semilinear in the other, and satisfies (y,x)=σ(x,y); it is nondegenerate if a Gram matrix is invertible. When F/F_0 is C/R (or at a real place of a CM extension) it has a signature (p,q).
 
 Built on: Quadratic étale algebra; Gram matrix.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianFormsAndLattices §Spaces.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (same); [HermitianFormsAndLattices §Invariants of a space.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower); [PELModuli §M0.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Hermitian space over a quadratic extension (σ-linear in the first variable, imaginary quadratic F/Q of signature (n−1,1) containing a self-dual O_F-lattice, and local quadratic étale F/F_0)
@@ -98,6 +101,7 @@ Also: Bloch's higher Chow group; CH^q(X,p).
 For X equidimensional of finite type over a field k, z^q(X,p) is the free abelian group on integral closed subvarieties of codimension q in X×Δ^p that meet all faces properly, with Δ^p=Spec k[t_0,…,t_p]/(Σt_j−1). Alternating sums of face restrictions make z^q(X,•) a complex, and CH^q(X,p;A)=H_p(z^q(X,•)⊗A). CH^q(X,0)=CH^q(X), and CH_i(X,p)=CH^{dim X−i}(X,p).
 
 Built on: Chow group; Algebraic cycle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KTheoryFiniteLocalFields §3.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryFiniteLocalFields) (wider); [MotivicEtaleKTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicEtaleKTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Higher Chow group with coefficients (with coefficients A, codimension and dimension indexing)
@@ -108,6 +112,7 @@ Also: Geisser–Levine cycle map; Étale cycle map on higher Chow groups.
 For X of finite type over a field k and m invertible in k, the higher cycle class map CH^q(X,p;Z/m)→H^{2q−p}_et(X,μ_m^{⊗q}) (X smooth), or CH_i(X,p;Z/m)→H^BM_{2i+p}(X,Z/m(i)) in general, compares motivic and étale cohomology; for p=0 it is the étale cycle class map. Over smooth X it is the map of Geisser–Levine obtained from comparing Zariski and étale motivic complexes.
 
 Built on: Higher Chow group; Étale Borel–Moore homology; Étale Tate twist; Étale cycle class map.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [KTheoryFiniteLocalFields §3.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryFiniteLocalFields); [K3BlochGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3BlochGroups).  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Higher cycle class map (algebraically closed field, Z/m coefficients, Borel–Moore target)
@@ -179,6 +184,7 @@ Also: Norm residue symbol; Hilbert symbol of order m; (a,b)_m.
 For a local field L containing m distinct m-th roots of unity, the Hilbert symbol of order m is the pairing L^××L^×→μ_m, (a,b)=rec(a)(β)/β for any β with β^m=b, where rec is the local Artin reciprocity map. It is bimultiplicative, satisfies (a,1−a)=1 and (a,b)(b,a)=1, induces a perfect pairing on L^×/L^{×m}, and equals the cup product of Kummer classes followed by the local invariant; conventions differ by inversion or by swapping the arguments, and by the normalisation of rec.
 
 Built on: Artin reciprocity map; Root-of-unity group scheme; Kummer symbol; Local Brauer invariant.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalArithmeticCompletion §1.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [ClassicalArithmeticCompletion §1.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [K2SymbolsBrauerPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K2SymbolsBrauerPartII) (narrower); [QuadraticFormInvariants §6C](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuadraticFormInvariants) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Smith, *The distribution of ℓ^{∞}-Selmer groups in degree ℓ twist families I*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1062): as Hilbert symbol of order m (μ_m-valued symbol on local fields with Neukirch's conventions)
@@ -240,6 +246,7 @@ Also: Hodge conjecture for endomorphisms; algebraicity of Hodge classes.
 A smooth projective complex variety X satisfies the Hodge conjecture in codimension k if every rational Hodge class in H^{2k}(X^an,Q) is a Q-linear combination of cycle classes of codimension-k algebraic subvarieties. For a sub-Hodge structure V⊂H^w(X,Q) the endomorphism version requires every endomorphism of the Hodge structure V (a Hodge class in V^∨⊗V⊂H^{2n}(X×X,Q)(n), n=dim X, via Künneth and Poincaré duality) to be induced by an algebraic correspondence on X×X.
 
 Built on: Hodge class; Cycle class map; Algebraic correspondence; Hodge realization of cohomology.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MotivesAndAlgebraicCycles §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Hodge conjecture for endomorphisms (endomorphisms of the Hodge structure on primitive H^w of a fibre X_x, used as a hypothesis on x)
@@ -302,6 +309,7 @@ Also: Hodge–Newton indecomposability; HN-decomposable.
 Let G be connected reductive over a p-adic field with quasi-split inner form H. For [b]∈B(G) and a dominant rational cocharacter δ≥ν_b, the pair is Hodge–Newton decomposable if there is a proper standard Levi subgroup M of H containing the centralizer of ν_b such that δ−ν_b lies in the Q-span of the relative coroots of M; it is Hodge–Newton indecomposable if no such M exists. For acceptable sets B(G,μ) one takes δ=μ^♢.
 
 Built on: Newton point; Dominance order; Levi quotient; Galois average of a cocharacter; Acceptable σ-conjugacy class.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Eva Viehmann, *On Newton strata in the BdR+-Grassmannian*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0005): as Hodge–Newton decomposability (pairs ([b′],δ) with δ=ν_b+(−μ^♢)^dom for B(G,μ,b))
@@ -403,6 +411,7 @@ Needed by 1 paper (not checked):
 Also: vector-valued holomorphic function; weakly holomorphic vector-valued function; holomorphic family; analytic family.  
 Let M be a complex manifold and E a Hausdorff locally convex complex topological vector space. A map f:M→E is weakly holomorphic if ℓ∘f is holomorphic for every continuous linear functional ℓ on E, and strongly holomorphic if near each point it is given by a convergent E-valued power series (equivalently, complex-differentiable in the topology of E). Strongly holomorphic maps are weakly holomorphic, and the two notions agree when E is quasi-complete (e.g. Fréchet or LF).
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AutomorphicSpectralTheory §0.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory); [BanachAlgebras §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachAlgebras); [AutomorphicLFunctionsAndLocalFactorsPartII §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactorsPartII).  
 Needed by 1 paper (not checked):
 
 - [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Holomorphic vector-valued function (weak definition, E Hausdorff locally convex (the growth spaces and their stages))
@@ -514,6 +523,7 @@ Needed by 1 paper (not checked):
 Also: hyperbolic metric distance; d(P_1,P_2).  
 The hyperbolic distance on hyperbolic n-space is the Riemannian distance of its complete simply connected metric of constant curvature −1. In the upper half-space model H^3={z+rj: z∈C, r>0} with metric (|dz|^2+dr^2)/r^2 it satisfies cosh d(P_1,P_2)=(|z_1−z_2|^2+r_1^2+r_2^2)/(2r_1r_2); in the upper half-plane cosh d(z,w)=1+|z−w|^2/(2 Im z Im w).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KleinianGroups §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KleinianGroups) (narrower); [SpecialFunctionsRankOneSymmetricSpaces §Real hyperbolic space.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsRankOneSymmetricSpaces) (same).  
 Needed by 1 paper (not checked):
 
 - [S. Herrero, Ö. Imamoḡlu, A.-M. von Pippich, M. Schwagenscheidt, *Special values of Green’s functions on hyperbolic 3-space*, Duke Mathematical Journal 174 (2025), no. 15](https://doi.org/10.1215/00127094-2025-0019): as Hyperbolic distance (hyperbolic 3-space, upper half-space model)
@@ -575,6 +585,7 @@ Also: idelic norm; idelic absolute value; adelic absolute value; content of an i
 For a global field F and an idele a=(a_v)∈A_F^×, its norm is |a|_A=∏_v|a_v|_v over all places, with normalized absolute values (|ϖ_v|_v=q_v^{-1} at finite places, the square of the usual absolute value at complex places). The product is finite since almost all a_v are units; |·|_A is a continuous homomorphism A_F^×→R_{>0} trivial on F^× (product formula), and composing it with rational characters gives the absolute values |χ(m)|_A on adelic points of algebraic groups.
 
 Built on: Adèle ring.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AutomorphicSpectralTheory §1.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower); [AdelicUnitaryGroupsAndAlgebraicModularForms §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/AdelicUnitaryGroupsAndAlgebraicModularForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Idelic norm (general global field, including function fields)
@@ -672,6 +683,7 @@ Also: Shimura variety of infinite level at p; Sh_{K^p}.
 For a Shimura datum (G,X) with reflex field E and fixed tame level K^p⊂G(A_f^p), the infinite-level Shimura variety is Sh_{K^p}=lim_{K_p}Sh_{K^pK_p}, the inverse limit over compact open (neat) K_p⊂G(Q_p) along the finite étale affine transition maps, an E-scheme with G(Q_p)-action. Over a complete algebraically closed extension of Q_p one also uses the tilde-limit of the adic analytifications, which for Hodge- and abelian-type data is perfectoid; compactified variants fix a smooth toroidal (or minimal) compactification at one level and take normalizations in the deeper-level covers before passing to the limit.
 
 Built on: Shimura variety; Toroidal compactification; Tilde-limit of adic spaces; Adic analytification; Infinite-level modular curve.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HodgeTateAndCanonicalSubgroups §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower); [PerfectoidShimuraVarieties §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidShimuraVarieties) (narrower); [PerfectoidShimuraVarieties §0.general.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidShimuraVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tongmu He, *Perfectoidness via Sen theory and applications to Shimura varieties*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1060): as Infinite-level Shimura variety (scheme-theoretic limit over E, base changed to C or Q̄_p; normalized toroidal compactifications)
@@ -714,6 +726,7 @@ Also: Primitive integral Apollonian circle packing; Primitive packing; Root quad
 An Apollonian circle packing is integral if one (equivalently every) of its Descartes quadruples is integral, in which case all its curvatures are integers; it is primitive if moreover the gcd of the entries of a quadruple, which does not depend on the quadruple, is 1. The root quadruple of an integral packing is its Descartes quadruple consisting of the four smallest curvatures.
 
 Built on: Apollonian circle packing; Descartes quadruple; Apollonian group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Primitive integral Apollonian circle packing (primitive packings and their root quadruples)
@@ -804,6 +817,7 @@ Also: right-invariant Riemannian metric; left-invariant Riemannian metric; invar
 Given an inner product on the Lie algebra g=T_eG of a real Lie group G, transporting it by right (resp. left) translations gives a right- (resp. left-) invariant Riemannian metric, whose distance satisfies d(gh,g'h)=d(g,g') (resp. d(hg,hg')=d(g,g')). For a discrete subgroup Λ, a right-invariant distance induces on G/Λ the distance d(gΛ,hΛ)=inf_{λ∈Λ}d(g,hλ), the Riemannian distance of the induced metric (with left-invariant metrics one uses Λ\G instead).
 
 Built on: Arithmetic homogeneous space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [LieGroups §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups).  
 Needed by 1 paper (not checked):
 
 - [Timothée Bénard, Weikun He, Han Zhang, *Khintchine dichotomy for self-similar measures*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1070): as Right-invariant Riemannian metric on a Lie group (SL_2(R), inner product making (e_-,e_0,e_+) orthonormal; balls B_ρ about the identity); Quotient metric on a homogeneous space (induced distance on X=G/Λ for a lattice Λ⊂SL_2(R))
@@ -1010,6 +1024,7 @@ Also: Siegel–Jacobi cusp form.
 A Jacobi form is a Jacobi cusp form if at every cusp its Fourier coefficients c(T,R) vanish unless the block matrix ((T/ν,R/2),(R^t/2,m)) is positive definite rather than merely semidefinite; for g=1 and level one this reads c(n,r)=0 unless 4nm−r²>0.
 
 Built on: Jacobi form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MetaplecticAutomorphicForms §6.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (wider); [HalfIntegralWeightModularForms §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HalfIntegralWeightModularForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Siegel–Jacobi cusp form (degree g, scalar index m)

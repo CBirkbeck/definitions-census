@@ -99,6 +99,7 @@ Needed by 1 paper (not checked):
 Fix a toroidal embedding on a model of X. A toroidal b-divisor is a Weil b-divisor whose incarnations on toroidal models are supported on the toroidal boundary; it corresponds to a positively homogeneous real function φ on the rational points of the cone complex via ord_E(D)=−φ(v_E) for boundary divisors E with primitive vector v_E, and it extends canonically to all models through the retraction onto the cone complex.
 
 Built on: Weil b-divisor; Toroidal embedding; Toroidal modification.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Toroidal b-divisor (toroidal structure on a smooth projective variety; extension to all models via retraction)
@@ -109,6 +110,7 @@ Also: Allowable modification of a toroidal embedding.
 For a toroidal embedding U⊂X with cone complex Σ, the toroidal modification attached to a rational subdivision Σ′ of Σ is the proper birational morphism X′→X, isomorphic over U, obtained by the local toric construction; X′ is again toroidal with cone complex Σ′ and is smooth when Σ′ is regular. Smooth toroidal models form a directed system under domination.
 
 Built on: Toroidal embedding; Rational polyhedral fan.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ShimuraCompactifications §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications) (narrower); [AdicCoefficientsAndComparisonsPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Toroidal modification (rational subdivisions of the cone complex of a toroidal structure)
@@ -148,6 +150,7 @@ Needed by 1 paper (not checked):
 Also: TV distance.  
 For probability measures P and Q on a measurable space, d_TV(P,Q)=sup_E|P(E)−Q(E)| over measurable sets E. On a countable set it equals (1/2)Σ_x|P{x}−Q{x}|=Σ_x max(Q{x}−P{x},0); it is a metric with values in [0,1].
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GibbsMeasuresAndTheIsingModel §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel) (same); [GibbsSpecificationsGeneralSpinAndPseudolikelihood §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsSpecificationsGeneralSpinAndPseudolikelihood) (same); [RandomWalksOnFiniteGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Total variation distance (probability distributions on the finite set EFT_n)
@@ -251,6 +254,7 @@ Also: triality form; trialitarian form of D₄.
 An absolutely almost simple group of type D₄ over a field k is trialitarian if the *-action of Gal(k^s/k) on its Dynkin diagram has image containing a 3-cycle of the outer vertices (image A_3 or S_3), i.e. it is of type ³D₄ or ⁶D₄.
 
 Built on: Absolutely almost simple group; Adjoint group; Triality automorphism.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII §3.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII); [ReductiveGroupsPartII §RG2.3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII); [GeometricSatakeAndFusionPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusionPartII).  
 Needed by 1 paper (not checked):
 
 - [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Trialitarian group (adjoint factors over Q̆_3 excluded at p=3, possibly restrictions of scalars)
@@ -321,6 +325,7 @@ Also: twisted trace; θ-twisted distribution character; Whittaker-normalised twi
 For a twisted space G⋊θ over a p-adic field and an admissible representation σ of G with σ∘θ≅σ, choose an intertwiner I with Iσ(g)=σ(θ(g))I. The twisted character is Θ_{σ,θ}(f)=tr∫_G f(g⋊θ)σ(g)I dg for f∈C_c^∞(G⋊θ). It depends on I up to a scalar, fixed by normalisations such as I^{ord θ}=1 together with I fixing a θ-stable Whittaker functional.
 
 Built on: Twisted space; Distribution character; Whittaker datum; Trace of a trace-class operator.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [AutomorphicSpectralTheory §7.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hiraku Atobe, Masao Oi, Seidai Yasuda, *Local newforms for generic representations of unramified odd unitary groups and the Fundamental Lemma*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0057): as Whittaker-normalized twisted character (conjugate-self-dual tempered GL_N(E) representations, Whittaker-normalised I with I²=1)
@@ -351,6 +356,7 @@ Needed by 1 paper (not checked):
 Also: twisted group; non-identity component G⋊θ; G̃.  
 For a group G (algebraic, or locally compact) with an automorphism θ of finite order, the twisted space is the coset G⋊θ={δ⋊θ} in G⋊⟨θ⟩. G acts on it by twisted conjugation g·(δ⋊θ)·g^{−1}=(gδθ(g)^{−1})⋊θ, with twisted centralisers G_{δ⋊θ}; for θ an involution, (δ⋊θ)²=δθ(δ). The topology or variety structure is transported from G.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [AutomorphicSpectralTheory §7.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower); [EndoscopicTransferAndUnitaryTraceComparison §6.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hiraku Atobe, Masao Oi, Seidai Yasuda, *Local newforms for generic representations of unramified odd unitary groups and the Fundamental Lemma*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0057): as Twisted space (G=GL_N(E), θ(g)=J_N ᵗḡ^{−1} J_N^{−1})
@@ -403,6 +409,7 @@ Also: topologically normal kimberlite.
 A kimberlite X is unibranch (topologically normal) if for every closed point x of its reduction X^red the tubular neighbourhood X^an ∩ sp^{-1}(x) is connected. For the kimberlite of a flat formal scheme (with weakly normal generic data) this recovers unibranchness of the scheme at the points of its special fibre.
 
 Built on: Kimberlite; Tube.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DiamondsAndVStacksPartII §D11.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacksPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, João Lourenço, *Tubular neighborhoods of local models*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0028): as Unibranch kimberlite (general; applied to v-sheaf local models)
@@ -628,6 +635,7 @@ Also: Locally free sheaf of finite rank on a stack.
 A vector bundle on an algebraic stack X is a quasi-coherent O_X-module whose pullback along every smooth (or flat) morphism U→X from a scheme is a locally free O_U-module of finite rank; equivalently, a compatible family of finite locally free sheaves on the objects of a smooth atlas with pullback isomorphisms satisfying the cocycle condition. Its rank is locally constant and may be checked on an atlas.
 
 Built on: Algebraic stack; Quasicoherent sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VirtualFundamentalClass §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass) (same).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Vector bundle on a stack (finite locally free sheaves on algebraic stacks, rank checked on an atlas)
@@ -698,6 +706,7 @@ Needed by 1 paper (not checked):
 Also: Polynomial von Mangoldt function; Λ.  
 On positive integers, Λ(n)=log p if n=p^k is a prime power with k≥1, and Λ(n)=0 otherwise. On monic polynomials over F_q, Λ(f)=deg π if f=π^k with π monic irreducible and k≥1, and Λ(f)=0 otherwise, so that Σ_(d|f)Λ(d)=deg f. Some authors multiply the polynomial version by log q to match the integer normalization.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AnalyticNumberTheoryPartI §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI); [ExplicitMultiplicativeFunctions §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitMultiplicativeFunctions); [OneSidedPrimeSumBoundsAndAdmissibleData §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/OneSidedPrimeSumBoundsAndAdmissibleData).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Von Mangoldt function (monic polynomials over F_q; value deg π without a factor log q)
@@ -851,6 +860,7 @@ Needed by 1 paper (not checked):
 Also: Holomorphic Whittaker function; Standard archimedean Whittaker function W_ξ^{(k)}.  
 For a real number ξ and an integer k, the weight-k holomorphic Whittaker function on SL_2(R) is W_ξ^{(k)}(g)=a^{k/2}e^{2πiξ(b+ia)}e^{ikθ} for g=n(b)diag(a^{1/2},a^{−1/2})k_θ in Iwasawa coordinates (a>0, k_θ the rotation by θ in a fixed orientation). Over a totally real field one takes the product over the real places. It is the archimedean factor in the Fourier expansion of adelic holomorphic (Hilbert) modular forms of weight k, and decays rapidly exactly when ξ>0.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GrossZagierAndArithmeticHeights §6.61](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeights) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Zhang, *Maximal parahoric arithmetic transfers, resolutions and modularity*, Duke Mathematical Journal 174 (2025), no. 1](https://doi.org/10.1215/00127094-2024-0023): as Whittaker function (parallel weight n over the totally real field F0, product over real places)
@@ -870,6 +880,7 @@ Also: b-divisor; Shokurov b-divisor.
 For a normal variety X (here smooth projective complex), a real Weil b-divisor is a family (D_π) of real Weil divisors on all birational models π:X_π→X (here all smooth models) that is compatible under pushforward: μ_*D_(π′)=D_π whenever π′=π∘μ. The space of Weil b-divisors is the inverse limit of the divisor groups, with the inverse-limit (weak) topology.
 
 Built on: Birational morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Weil b-divisor (real coefficients, smooth models, weak topology)

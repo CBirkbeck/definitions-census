@@ -8,6 +8,7 @@ Also: Siegel–Jacobi form; Siegel–Jacobi modular form; Jacobi form of degree 
 For g≥1, a finite-index subgroup Γ⊂Sp(2g,Z), an integral weight k and an integral index m≥0, a Jacobi form is a holomorphic f:H_g×C^(1×g)→C invariant under the slash actions |_(k,m) of Γ and of H_Z^(g,1), such that after slashing by every M∈Sp(2g,Z) its Fourier expansion Σc(T,R)e(tr(TZ)/ν)e(WR) has c(T,R)=0 unless the block matrix ((T/ν,R/2),(R^t/2,m)) is positive semidefinite, where ν>0 depends on Γ, T is half-integral and R∈Z^(g×1). J_(k,m)(Γ) is the complex vector space of Jacobi forms; for g=1 and Γ=SL_2(Z) the condition reads c(n,r)=0 unless 4nm−r²≥0.
 
 Built on: Jacobi slash operator; Half-integral symmetric matrix; Jacobi group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MetaplecticAutomorphicForms §6.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (wider); [MetaplecticAutomorphicForms §8.21a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [HalfIntegralWeightModularForms §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HalfIntegralWeightModularForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Siegel–Jacobi form (degree g, scalar index m, finite-index Γ⊂Sp(2g,Z); cusp condition at all cusps)
@@ -18,6 +19,7 @@ Also: Siegel–Jacobi group; G^J.
 For g≥1 and R=Z or R, the Jacobi group of degree g is the semidirect product Sp(2g,R)⋉H_R^(g,1) of the symplectic group with the Heisenberg group of triples (λ,μ,x), λ,μ∈R^(1×g), x∈R, embedded in Sp(2g+2,R). It acts on H_g×C^(1×g) by (M,(λ,μ,x))·(Z,W)=((AZ+B)(CZ+D)^(−1),(W+λZ+μ)(CZ+D)^(−1)); for Γ⊂Sp(2g,Z) the discrete group is Γ⋉H_Z^(g,1).
 
 Built on: Heisenberg group; Hermitian symmetric domain.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MetaplecticAutomorphicForms §6.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [MetaplecticAutomorphicForms §8.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Jacobi group (degree g, scalar index; real and integral versions)
@@ -28,6 +30,7 @@ Also: Slash operator |_(k,m).
 For a weight k and index m, the Jacobi slash action on functions f:H_g×C^(1×g)→C is (f|_(k,m)M)(Z,W)=det(CZ+D)^(−k) e(−mW(CZ+D)^(−1)CW^t) f(M·Z,W(CZ+D)^(−1)) for M=(A B;C D)∈Sp(2g,R), and (f|_m(λ,μ,x))(Z,W)=e(m(λZλ^t+2λW^t+x+μλ^t)) f(Z,W+λZ+μ) for Heisenberg elements, with e(z)=exp(2πiz). Together they give a right action of the Jacobi group.
 
 Built on: Jacobi group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MetaplecticAutomorphicForms §8.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower); [MetaplecticAutomorphicForms §8.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Jacobi slash operator (degree g, scalar index m)
@@ -38,6 +41,7 @@ Also: Jacquet–Whittaker function; class-one Whittaker function for GL_n(R); W_
 For GL_n(R) and a spectral parameter μ (Σμ_j=0; ν_j=(μ_j−μ_{j+1})/n), Jacquet's Whittaker function is W(g)=∫_{U(R)} I_ν(w_l u g) \overline{ψ(u)} du, where U is the upper triangular unipotent group, w_l the long Weyl element, ψ a nondegenerate character of U(R) and I_ν the K-fixed power function in Iwasawa coordinates; the integral converges in a cone and is analytically continued. It is, up to scalar, the unique moderate-growth K-fixed function with W(ug)=ψ(u)W(g) that is a joint eigenfunction of the invariant differential operators with the eigencharacter of I_ν.
 
 Built on: Iwasawa decomposition; Generic character; Invariant differential operator; Infinitesimal character.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Edgar Assing, Valentin Blomer, *The density conjecture for principal congruence subgroups*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0040): as Jacquet-Whittaker function (uncompleted W_μ on R_{>0}^{n−1} (differs from the completed one by a product of Gamma factors))
@@ -58,6 +62,7 @@ Also: Transfer factor (Jacquet–Rallis); ω_L.
 Let F/F0 be a quadratic extension of local fields with quadratic character η of F0^×. On regular semisimple points (γ,u1,u2) of the Jacquet–Rallis symmetric-space side (or the linear side), the transfer factor is the sign ω(γ,u1,u2)=η(det[u1,γu1,…,γ^{n−1}u1]), the determinant being taken in a fixed basis; in the group version u1 is replaced by the distinguished vector e. It is nonzero exactly on the regular semisimple locus and transforms under the acting group by a power of η(det h); to make it well defined one fixes the basis up to changes of unit determinant (e.g. an O-basis of a self-dual lattice when F/F0 is unramified).
 
 Built on: Quadratic character of a global field extension; Relative regular semisimple point; Algebraic symmetric space; Hermitian lattice.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparisonPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparisonPartII); [EndoscopicTransferAndUnitaryTraceComparisonPartII §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparisonPartII); [GanGrossPrasadUnitaryGroups §6.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups).  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Zhang, *Maximal parahoric arithmetic transfers, resolutions and modularity*, Duke Mathematical Journal 174 (2025), no. 1](https://doi.org/10.1215/00127094-2024-0023): as Transfer factor (semi-Lie and group versions for unramified F/F0, basis of a self-dual lattice L)
@@ -98,6 +103,7 @@ Needed by 1 paper (not checked):
 Also: Divisor function; Generalized divisor function; Piltz divisor function; d_k.  
 For an integer k≥1, d_k(n) is the number of ordered k-tuples (n_1,…,n_k) of positive integers with n_1⋯n_k=n; over F_q[T] the same count is taken over ordered k-tuples of monic polynomials with product a given monic f. Factors equal to 1 are allowed, d_1=1, and d_k is multiplicative with generating Dirichlet series ζ^k.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ExplicitMultiplicativeFunctions §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitMultiplicativeFunctions) (narrower); [SieveMethodsAndPrimePatterns §Ordered-divisor harmonic majorant.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SieveMethodsAndPrimePatterns) (narrower); [ExplicitMultiplicativeFunctions §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitMultiplicativeFunctions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Divisor function (ordered k-tuples of monic polynomials over F_q)
@@ -181,6 +187,7 @@ Also: v-sheaf analogue of a formal scheme.
 A kimberlite is a prekimberlite X that is valuative (satisfies the valuative extension property relative to its formal base, i.e. is partially proper in Gleason's sense) and whose analytic locus X^an is a locally spatial diamond with quasicompact specialization map sp: |X^an|→|X^red|. Kimberlites play for v-sheaves the role of formal schemes: they have reductions, analytic loci, tubes and nearby cycles.
 
 Built on: Prekimberlite; Locally spatial diamond.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondsAndVStacksPartII §D11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacksPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, João Lourenço, *Tubular neighborhoods of local models*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0028): as Kimberlite (general)
@@ -220,6 +227,7 @@ Also: Kodaira–Spencer isomorphism; KS.
 For a filtered vector bundle with integrable connection (E,∇,Fil^•) on a smooth (or log smooth) space S satisfying Griffiths transversality, the Kodaira–Spencer map is the O_S-linear map gr^pE→gr^{p−1}E⊗Ω¹_S(log) induced by ∇; for a smooth proper family it recovers the classical map T_S→R¹f_*T_{X/S}, and for an abelian scheme it is ω_A⊗ω_{A^∨}→Ω¹_S. On Shimura varieties of Hodge or abelian type it yields the Kodaira–Spencer isomorphism between the automorphic bundle attached to g/p_μ (or n^∨ via the Killing form) and Ω¹(log), with p-adic forms obtained by pullback along the Hodge–Tate period map.
 
 Built on: Filtered vector bundle with connection; Gauss–Manin connection; Logarithmic differential module; Automorphic vector bundle; Hodge–Tate period map; Tangent bundle.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PELModuli §M2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Juan Rodríguez Camargo, *Locally analytic completed cohomology*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1077): as Kodaira-Spencer isomorphism (K_p-equivariant isomorphism π_HT^{tor,*}(g^{c,0}/p^{c,0}_μ)≅π_{K_p}^*Ω¹_Sh(log)(−1) on the infinite-level toroidal Shimura variety)
@@ -336,6 +344,7 @@ Also: Maximal isotropic subbundle.
 Let G be a vector bundle of rank 2m on a scheme X, equipped with a nondegenerate line-bundle-valued alternating, skew-Hermitian or other ε-Hermitian pairing (for Hermitian types, relative to an involution σ of X). A Lagrangian subbundle is a subbundle E⊂G (locally a direct summand) of rank m on which the pairing vanishes identically; equivalently E equals its own orthogonal, and the form identifies G/E with the twisted dual of σ*E.
 
 Built on: Hermitian form on a vector bundle; Isotropic flag variety.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticStatisticsPartVII §Ogr smooth projective](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Lagrangian subbundle (rank-m subbundle of a rank-2m twisted skew-Hermitian bundle on a curve with étale double cover)
@@ -395,6 +404,7 @@ Needed by 1 paper (not checked):
 Also: smooth measure class; Lebesgue null sets on a manifold; almost every point of a manifold.  
 On a C¹ manifold M of dimension n, a subset is null if its image in every chart has Lebesgue measure zero in R^n. The Lebesgue measure class is the class of measures with exactly these null sets, e.g. the volume of any Riemannian metric or of any smooth positive density; 'almost every x∈M' refers to it.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SobolevMapsBetweenManifolds §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Nicolas de Saxcé, *Rational approximations to linear subspaces*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.2): as Lebesgue measure on the real Grassmannian (the Grassmannian X_l(R), represented by the O(d)-invariant probability measure; only the class matters)
@@ -413,6 +423,7 @@ Needed by 1 paper (not checked):
 For a plurisubharmonic function φ near x∈C^n, ν(φ,x)=sup{γ≥0: φ(z)≤γ log|z−x|+O(1) near x}, equivalently liminf_(z→x)φ(z)/log|z−x|. For a singular metric with psh weights one uses φ=−log‖s‖ in a local frame; along a prime divisor P one takes the generic, equivalently minimal, Lelong number on P, which is independent of coordinates and frames.
 
 Built on: Plurisubharmonic function; Singular Hermitian metric.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SingularHermitianMetricsAndL2Methods §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (same); [SingularHermitianMetricsAndL2Methods §Lelong numbers.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (same).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Lelong number (psh functions and psh metrics; generic value along prime divisors of models)
@@ -423,6 +434,7 @@ Also: Distribution level; Bombieri–Vinogradov exponent.
 An arithmetic function f (on integers, or on monic polynomials in F_q[T]) has level of distribution θ if its sums over residue classes a modulo g are approximated by the expected main term for all moduli up to X^θ, where X is the length of the sum (X=q^n for degree-n polynomials). In the averaged (Bombieri–Vinogradov) form the sum over g≤X^θ of max over (a,g)=1 of the error is ≪X(log X)^(−A); in the individual power-saving form, for every such modulus and every class the error is at most C(X/|g|)^(1−δ) with C,δ uniform.
 
 Built on: Arithmetic progression; Euler totient function.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SieveMethodsAndPrimePatterns §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SieveMethodsAndPrimePatterns) (narrower); [SieveMethodsAndPrimePatterns §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SieveMethodsAndPrimePatterns) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Level of distribution (individual-modulus power-saving form over F_q[t] for squarefree moduli of degree ≤θn, error C q^((n−m)(1−δ)))
@@ -454,6 +466,7 @@ Also: Lie–Rinehart algebra.
 A Lie algebroid on a ringed space or scheme X over a base k is an O_X-module A (usually quasi-coherent or locally free) with a k-bilinear Lie bracket on local sections and an O_X-linear anchor a:A→T_X that is a Lie algebra homomorphism, such that [x,fy]=f[x,y]+a(x)(f)y. Over an affine base this is a Lie–Rinehart algebra; examples are T_X itself and action algebroids O_X⊗g for a Lie algebra g acting on X.
 
 Built on: Tangent bundle.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LieGroupoidsPoisson §G1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Juan Rodríguez Camargo, *Locally analytic completed cohomology*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1077): as Lie algebroid (quasi-coherent Lie algebroids, e.g. equivariant ones on the flag variety)
@@ -474,6 +487,7 @@ Also: Lindelöf hypothesis for L(s,φ); Lindelöf conjecture.
 For an L-function L(s,π) normalised to have critical line Re s=1/2, with analytic conductor C(π,s), the Lindelöf hypothesis is the bound |L(1/2+iτ,π)| ≪_ε C(π,1/2+iτ)^ε for every ε>0, uniformly in the stated aspects (t, level, spectral). For ζ it reads ζ(1/2+it) ≪_ε (1+|t|)^ε; it follows from the generalized Riemann hypothesis.
 
 Built on: Automorphic L-function.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannHypothesisStatementsAndConsequences §9.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/RiemannHypothesisStatementsAndConsequences); [GeneralizedRiemannHypothesisFromWindowBounds §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/GeneralizedRiemannHypothesisFromWindowBounds).  
 Needed by 1 paper (not checked):
 
 - [Haseo Ki, *$L^4$-norms and sign changes of Maass forms*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.5): as Lindelöf hypothesis for an L-function (L(1/2+iτ,φ) ≪_ε ((1+|τ|)(1+t_φ))^ε for level-one Hecke–Maass forms)
@@ -484,6 +498,7 @@ Also: T-Mahler system; Mahler system.
 Let T be an n×n matrix of nonnegative integers acting on z=(z_1,…,z_n) by the monomial map Tz=(z^{t_1},…,z^{t_n}), t_i the rows of T. A vector f of (convergent) power series satisfies the T-Mahler system with matrix A∈GL_m(K(z)) if f(Tz)=A(z)f(z). Multivariate Mahler functions are the coordinates of such solutions; n=1, T=(q) recovers q-Mahler functions.
 
 Built on: Ring of convergent power series; Mahler function.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DiophantineApproximationAndTranscendence §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Boris Adamczewski, Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.1): as Linear Mahler system (convergent series over Q̄, A invertible over Q̄(z))
@@ -493,6 +508,7 @@ Needed by 1 paper (not checked):
 Also: Bounded Lipschitz norm; ‖F‖_Lip.  
 For a complex function F on a metric space (X,d), ‖F‖_Lip=sup_x|F(x)|+sup_{x≠y}|F(x)−F(y)|/d(x,y); F is Lipschitz when this is finite. Some authors take the maximum of the two terms instead of the sum, which gives an equivalent norm.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ClassicalErgodicTheory §8.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kaisa Matomäki, Maksym Radziwiłł, Xuancheng Shao, Terence Tao, Joni Teräväinen, *Higher uniformity of arithmetic functions in short intervals II. Almost all intervals*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01408-6): as Lipschitz norm (functions on a filtered nilmanifold with its Mal'cev metric)
@@ -745,6 +761,7 @@ Also: Log affinoid perfectoid.
 For a locally Noetherian fs log adic space X over a p-adic field, an object U=lim U_i of X_prokét is log affinoid perfectoid if it has a presentation by affinoids U_i=(Spa(R_i,R_i^+),M_i) with compatible global charts P_i such that the completion (R,R^+) of colim(R_i,R_i^+) is a perfectoid affinoid algebra and the colimit monoid colim P_i is n-divisible for every n≥1. Such objects form a basis of X_prokét and are the log analogue of affinoid perfectoid objects of the pro-étale site.
 
 Built on: Pro-Kummer-étale site; Perfectoid space; Fine saturated monoid.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HodgeTateAndCanonicalSubgroups §6.27](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (wider).  
 Needed by 1 paper (not checked):
 
 - [Juan Rodríguez Camargo, *Locally analytic completed cohomology*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1077): as Log affinoid perfectoid (general)
@@ -845,6 +862,7 @@ Needed by 1 paper (not checked):
 Also: q-Mahler function; M-function; Mq-function.  
 For an integer q≥2 and a field K (usually Q̄), a power series f∈K[[z]] is q-Mahler if there are polynomials p_0,…,p_m∈K[z], not all zero, with Σ_{j=0}^m p_j(z) f(z^{q^j})=0; equivalently the series f(z^{q^j}), j≥0, span a finite-dimensional K(z)-space. An M-function is a series that is q-Mahler for some q.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiophantineApproximationAndTranscendence §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Boris Adamczewski, Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.1): as Mahler function (one variable over Q̄; no condition p_0≠0)
@@ -855,6 +873,7 @@ Also: Malcev basis; Mal'cev basis adapted to a filtration.
 For a connected simply connected nilpotent Lie group G of dimension D with a cocompact lattice Γ and a filtration G_•, a Mal'cev basis adapted to G_• is a basis X_1,…,X_D of the Lie algebra such that each span(X_{j+1},…,X_D) is an ideal (so [X_i,X_j]=Σ_{k>max(i,j)}c_{ijk}X_k), the map (t_1,…,t_D)↦exp(t_1X_1)⋯exp(t_DX_D) is a diffeomorphism R^D→G carrying Z^D onto Γ, and each G_i is the image of {0}^{D−dim G_i}×R^{dim G_i}. Its rationality is measured by the heights of the structure constants c_{ijk}.
 
 Built on: Filtered group; Lattice in a locally compact group; Lie group exponential map.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [NilpotentLieHeightsAndFiltrations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations) (narrower); [NilpotentLieHeightsAndFiltrations §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kaisa Matomäki, Maksym Radziwiłł, Xuancheng Shao, Terence Tao, Joni Teräväinen, *Higher uniformity of arithmetic functions in short intervals II. Almost all intervals*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01408-6): as Mal'cev basis (general, with rational structure constants)
@@ -865,6 +884,7 @@ Also: d_G; d_{G/Γ}; Green–Tao metric on a nilmanifold.
 Given a Mal'cev basis of G with coordinate map ψ:G→R^D, d_G is the largest right-invariant metric on G with d_G(g,1)≤|ψ(g)|_∞ for all g; the induced metric on G/Γ is d(xΓ,yΓ)=inf_{γ,γ'∈Γ}d_G(xγ,yγ'). It depends on the Mal'cev basis, but bases of bounded complexity give comparable metrics.
 
 Built on: Mal'cev basis; Filtered nilmanifold.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NilpotentLieHeightsAndFiltrations §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations).  
 Needed by 1 paper (not checked):
 
 - [Kaisa Matomäki, Maksym Radziwiłł, Xuancheng Shao, Terence Tao, Joni Teräväinen, *Higher uniformity of arithmetic functions in short intervals II. Almost all intervals*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01408-6): as Metric on a filtered nilmanifold (general)
@@ -894,6 +914,7 @@ Also: Markov number; Markoff sequence; Markoff numbers with multiplicity; Markof
 A Markoff triple is a solution (x,y,z) in positive integers of x²+y²+z²=3xyz; a Markoff number is a positive integer occurring as a coordinate of some Markoff triple (1, 2, 5, 13, 29, 34, 89, …). The Markoff sequence is the multiset of the maxima max(x,y,z) of Markoff triples taken up to permutation; Frobenius' uniqueness conjecture asserts that it has no repetitions, i.e. that the largest coordinate determines the triple.
 
 Built on: Markoff surface.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ClassicalArithmeticCompletion §4.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jean Bourgain, Alexander Gamburd, Peter Sarnak, *Strong approximation and Diophantine properties of Markoff triples*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1061): as Markoff number (general); Markoff sequence (Markoff numbers counted with multiplicity via maxima of unordered triples)
@@ -1003,6 +1024,7 @@ Also: Theta element; Modular element; θ_{n,j}(f); Stickelberger element of a mo
 Let f be a newform of weight k with canonical periods Ω_f^± and coefficient ring O (via a fixed embedding into Q̄_p). For n≥0 and 0≤j≤k−2 put φ(f,z^j;a,p^n)=λ^+(f,z^j;a,p^n)/Ω_f^+ + λ^−(f,z^j;a,p^n)/Ω_f^−. The Mazur–Tate element is θ_{n,j}(f)=Σ_{a∈(Z/p^n)^×}φ(f,z^j;a,p^n)σ_a^{−1}∈O[Gal(Q(μ_{p^n})/Q)], where σ_a(ζ)=ζ^a; Mazur–Tate allow any modulus m in place of p^n. Using σ_a instead of σ_a^{−1} changes it by the canonical involution of the group ring.
 
 Built on: Modular symbol of a cusp form; Automorphic period.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Matthew Emerton, Robert Pollack, Tom Weston, *EXPLICIT RECIPROCITY LAWS AND IWASAWA THEORY FOR MODULAR FORMS*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0073): as Mazur-Tate element (modulus p^n, twist 0≤j≤k−2, with σ_a^{−1})

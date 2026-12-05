@@ -19,6 +19,7 @@ Also: Weak isomorphism of Hilbert modules.
 A morphism of Hilbert N(G)-modules, that is a bounded G-equivariant operator, is a weak isomorphism if it is injective and has dense image.
 
 Built on: Group von Neumann algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Weak isomorphism (operators ℓ²(G)^n→ℓ²(G)^n)
@@ -28,6 +29,7 @@ Needed by 1 paper (not checked):
 A spacetime has a weak null singularity along a null hypersurface N if its metric extends continuously (as a C⁰ Lorentzian metric) up to N while being singular there in a weak sense: in Luk's formulation the Christoffel symbols in a regular double-null gauge fail to be locally square integrable up to N; in inextendibility formulations no extension of higher regularity (e.g. C^{0,1}_loc or C^{1,1}_loc) exists across N in which timelike geodesics reaching N have limit points.
 
 Built on: Lorentzian extension; Null hypersurface; Spacetime; Geodesic of a connection.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jan Sbierski, *Lipschitz inextendibility of weak null singularities from curvature blow-up*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01387-0): as Weak null singularity (informal: C⁰-extendible across a null boundary but C^{1,1}_loc-inextendible there)

@@ -19,6 +19,7 @@ Also: Shortest-vector length; λ_1(Λ); Logarithmic lattice height Δ(Λ)=−log
 For a lattice Λ (discrete subgroup of full rank) in R^n and a fixed norm, λ_1(Λ)=min{‖v‖ : v∈Λ∖{0}}. Its negative logarithm Δ(Λ)=−log λ_1(Λ)=max_{v≠0}log(1/‖v‖) is the standard cusp-height function on the space of unimodular lattices: by Mahler's criterion a set of unimodular lattices is relatively compact exactly when Δ is bounded above on it.
 
 Built on: Arithmetic homogeneous space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SuccessiveMinima §Layer 1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SuccessiveMinima) (wider); [ProbabilisticAndMetricNumberTheory §4.9b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower); [AdelicUnitaryGroupsAndAlgebraicModularForms §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/AdelicUnitaryGroupsAndAlgebraicModularForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Chow, Lei Yang, *Effective equidistribution for multiplicative Diophantine approximation on lines*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01233-1): as Logarithmic lattice height (Δ=−log λ_1 in the sup norm on unimodular lattices of R^3, no positive-part truncation)
@@ -48,6 +49,7 @@ Also: Horizontal part; Flat closure of the generic fibre; Scheme-theoretic closu
 For an algebraic stack X over a Dedekind scheme S (or a locally Noetherian formal scheme over Spf of a complete DVR), the flat part X_H is the largest closed substack flat over the base; it is cut out by the ideal of local sections killed by nonzero elements of O_S (π-power torsion), equivalently it is the scheme-theoretic closure of the generic fibre.
 
 Built on: Algebraic stack; Adic formal scheme.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [AdicSpacesPartIII §R2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [DeformationAndDerivedPatchingAlgebra §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Flat part of a stack over a Dedekind scheme (DM stacks over O_F and formal schemes over Spf O_{breve F})
@@ -229,6 +231,7 @@ Also: F-semisimplification; r^{F-ss}.
 For a Weil–Deligne representation (r,N) of W_K, fix a Frobenius lift Φ and write r(Φ)=su with s semisimple, u unipotent and su=us (Jordan decomposition). The Frobenius semisimplification (r^{ss},N) is obtained by replacing r(Φ) by s while keeping r on inertia and N; it is again a Weil–Deligne representation, independent of Φ up to isomorphism, and (r,N) is Frobenius-semisimple when r=r^{ss}.
 
 Built on: Weil–Deligne representation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §WD Frobenius semisimplification](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Kojiro Matsumoto, *On the potential automorphy and the local-global compatibility for the monodromy operators at p≠l over CM fields*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0079): as Frobenius semisimplification (general)
@@ -353,6 +356,7 @@ Also: μ^♢; μ^diamond; μ^♯; μ^♮.
 Let G be connected reductive over a field F with Γ=Gal(F̄/F), quasi-split inner form H with a Γ-stable Borel B⊃T, and {μ} a geometric conjugacy class of cocharacters with B-dominant representative μ∈X_*(T). Its Galois average μ^♢ is the average of the finite orbit of μ under the based Γ-action, a Γ-invariant dominant element of X_*(T)_Q; the companion invariant μ^♯ (also written μ^♮) is the image of μ in π_1(G)_Γ, with the rational version in π_1(M)_(Γ,Q) for Levi subgroups M.
 
 Built on: Cocharacter; Abstract root datum of a reductive group; Algebraic fundamental group of a reductive group; Quasi-split reductive group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BunGAndNewtonStrata §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Eva Viehmann, *On Newton strata in the BdR+-Grassmannian*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0005): as Galois average (dominant μ with the based Γ-action; μ^sharp in π_1(G)_Γ and π_1(M)_(Γ,Q))
@@ -469,6 +473,7 @@ Also: cubic Gauss sum; g(c); normalised Gauss sum g̃(c).
 For a finite commutative ring R, a multiplicative character χ of R^× (extended by 0) and an additive character ψ of R, the Gauss sum is g(χ,ψ)=Σ_{x∈R}χ(x)ψ(x). Classical case: a Dirichlet character mod q with ψ(x)=e(x/q). Over Z[ω], for primary c the cubic Gauss sum is g(c)=Σ_{x mod c}(x/c)_3 e(Tr_{C/R}(x/c)), normalised as g̃(c)=g(c)/|c|=g(c)/N(c)^{1/2}.
 
 Built on: Primary Eisenstein integer.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QuasiRiemannHypothesis §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuasiRiemannHypothesis) (narrower); [QuasiRiemannHypothesis §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuasiRiemannHypothesis) (narrower); [LFunctions §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LFunctions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Dunn, Maksym Radziwiłł, *Bias in cubic Gauss sums: Patterson’s conjecture*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.3): as Normalised cubic Gauss sum over the Eisenstein integers (cubic residue symbol modulo primary c∈Z[ω], additive character e(Tr(x/c)), normalised by |c|)
@@ -478,6 +483,7 @@ Needed by 1 paper (not checked):
 Also: Gaussian weight; Gaussian kernel; ρ_s.  
 For s>0 and a finite-dimensional real inner-product space (V,‖·‖), ρ_s(x)=exp(−π‖x‖²/s²). It is unnormalised (ρ_s(0)=1, total integral s^{dim V}), its Fourier transform on R^n is s^n ρ_{1/s}, and for a lattice L one writes ρ_s(L)=Σ_{v∈L}ρ_s(v).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same).  
 Needed by 1 paper (not checked):
 
 - [Oded Regev, Noah Stephens-Davidowitz, *A reverse Minkowski theorem*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.1): as Gaussian weight (unnormalised Gaussian weight on the span of a lattice)
@@ -540,6 +546,7 @@ Also: rank_Betti(X); Generic rank of the Betti map.
 For a complex abelian scheme π:A→S of relative dimension g and an irreducible subvariety X⊆A, choose a simply connected open Δ⊆S^an and a Betti map b_Δ:A_Δ→T^{2g}; rank_Betti(X) is the maximum over smooth points x∈X^{reg,an}∩A_Δ of the real rank of d(b_Δ|_{X∩A_Δ}) at x. It is independent of Δ and b_Δ and at most 2min(dim X,g); X is non-degenerate when it equals 2dim X.
 
 Built on: Betti map; Complex analytification.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AbelianSchemesAndArithmeticModuliPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ziyang Gao, Philipp Habegger, *The relative Manin–Mumford conjecture*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01443-3): as Generic Betti rank (general)
@@ -561,6 +568,7 @@ Also: Mumford–Tate group of a variation of Hodge structure; G_S; G_Y.
 For a polarizable rational (or integral) variation of Hodge structure V on a connected complex manifold or variety S, the generic Mumford–Tate group is the Mumford–Tate group of the fibre V_s at a point s outside the Hodge locus; under parallel transport it is independent of such s and contains the Mumford–Tate group of every fibre. For an irreducible subvariety Y⊂S one takes the generic Mumford–Tate group G_Y of V restricted to (the smooth locus of) Y.
 
 Built on: Mumford–Tate group; Variation of Hodge structure; Hodge locus.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MordellLawrenceVenkateshPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII); [SatoTateGroups §Owned here](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatoTateGroups); [ShimuraData §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData).  
 Needed by 1 paper (not checked):
 
 - [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Generic Mumford–Tate group (VHS on a connected complex variety S and restrictions to irreducible subvarieties)
@@ -571,6 +579,7 @@ Also: Zariski-generic sequence.
 A sequence (x_n) of points of an algebraic variety X (over an algebraically closed field) is generic if every proper Zariski-closed subset of X contains x_n for only finitely many n; equivalently every infinite subsequence is Zariski dense in X.
 
 Built on: Zariski closure.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamics §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
 Needed by 1 paper (not checked):
 
 - [Niki Myrto Mavraki, Harry Schmidt, *On the dynamical Bogomolov conjecture for families of split rational maps*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0041): as Generic sequence (sequences in X(K̄))
@@ -590,6 +599,7 @@ Also: arithmetic genus; geometric genus; genus of a smooth projective curve.
 For a proper curve C over a field k with H^0(C,O_C)=k, the arithmetic genus is p_a(C)=dim_k H^1(C,O_C)=1−χ(C,O_C); the geometric genus is the arithmetic genus of its normalization. For C smooth, projective and geometrically connected both equal g=dim_k H^0(C,Ω^1_{C/k}) (Serre duality), and over C this is the topological genus of C(C).
 
 Built on: Coherent sheaf; Kähler differential; Normalization of a scheme.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ComplexKahlerGeometry §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Genus of a smooth projective curve (smooth projective geometrically connected curves (geometric genus))
@@ -611,6 +621,7 @@ Also: CT_*; CT_!; Geometric Jacquet functor.
 For the correspondence Bun_M ←q Bun_P →p Bun_G attached to a parabolic P with Levi quotient M, the geometric constant term functors are CT_*(A)=q_*(p^!A⊗K_P^{−1}), right adjoint to the !-Eisenstein functor, and CT_!(A)=q_!(p^*A⊗K_P), left adjoint to the *-Eisenstein functor, with the same normalizing sheaf K_P. They are the sheaf-theoretic analogues of the Jacquet module.
 
 Built on: Moduli stack of principal bundles; Six-functor formalism; Levi quotient; Geometric Eisenstein series functor.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HeckeStacksAndLocalShtukas §HS4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Linus Hamann, David Hansen, Peter Scholze, *Geometric Eisenstein series I: finiteness theorems*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01433-5): as Constant term functor (Bun_G on the Fargues–Fontaine curve; CT_P*, CT_P!)
@@ -631,6 +642,7 @@ Also: Eis_!; Eis_*.
 For a reductive G with parabolic P and Levi quotient M, and the correspondence Bun_M ←q Bun_P →p Bun_G, the geometric Eisenstein series functor sends a sheaf A on Bun_M to p_!(q^*A⊗K_P) (the !-version) or p_*(q^*A⊗K_P) (the *-version), where K_P is a fixed normalizing sheaf (a shifted twisted constant sheaf or the IC sheaf of Bun_P). A compactified version uses the Drinfeld compactification in place of Bun_P.
 
 Built on: Moduli stack of principal bundles; Six-functor formalism; Levi quotient; Parabolic modulus character.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linus Hamann, David Hansen, Peter Scholze, *Geometric Eisenstein series I: finiteness theorems*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01433-5): as Geometric Eisenstein series functor (Bun_G on the Fargues–Fontaine curve; Eis_P!, Eis_P* with IC_{Bun_P})
@@ -756,6 +768,7 @@ Also: Algebra of almost integral type.
 A graded linear series is of almost integral type if it is contained in a graded linear series of integral type in the same K(X)[t]. No finite generation of the smaller algebra is required.
 
 Built on: Graded algebra of integral type.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Graded algebra of almost integral type (general)
@@ -766,6 +779,7 @@ Also: Algebra of integral type.
 For a finite-dimensional subspace L⊂K(X), let A_L⊂K(X)[t] be the graded algebra generated by Lt in degree one. A graded linear series A is of integral type if A_L⊂A for some such L and A is a finite A_L-module; in particular A is finitely generated.
 
 Built on: Graded linear series.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Graded algebra of integral type (general)
@@ -776,6 +790,7 @@ Also: Graded subalgebra of K(X)[t].
 For an irreducible variety X with function field K(X), a graded linear series is a graded subalgebra A=⊕_ℓA_ℓt^ℓ of K(X)[t], usually with finite-dimensional pieces A_ℓ⊂K(X) and A_0 the constants. Choosing a line bundle L and a nonzero rational section s identifies graded subalgebras of ⊕_ℓH^0(X,L^ℓ) with graded linear series via f↦(f/s^ℓ)t^ℓ.
 
 Built on: Rational section of a line bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Graded linear series (complex subalgebras of K(X)[t]; Jacobi forms of weight and index (ℓk,ℓm) via a rational section of L_(k,m))
@@ -805,6 +820,7 @@ Also: Greenberg functor; truncated Witt-vector points; jet group.
 For a complete DVR O with perfect residue field k, a finite type (smooth affine group) O-scheme 𝒢 and n≥0, the Greenberg realization Gr_n𝒢 is the k-scheme representing R↦𝒢(W_{O,n+1}(R)) on k-algebras (in mixed characteristic on perfect k-algebras, or up to perfection), with W_{O,n+1} the truncated (ramified) Witt vectors. The limit over n is the positive loop group L⁺𝒢.
 
 Built on: Ramified Witt vector; Loop group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Greenberg realization ((n+1)-truncated O-Witt points; perfection = L^{≤n}𝒢; indexing from n=0)
@@ -846,6 +862,7 @@ Also: K'_0; G_0; G-theory; K_0(Coh); Codimension filtration F^mK'_0.
 For a Noetherian scheme, Noetherian Deligne–Mumford stack or locally Noetherian formal scheme X, K'_0(X) is the Grothendieck group of the abelian category of coherent sheaves (relations from short exact sequences), usually tensored with Q. It is filtered by F_dK'_0, generated by sheaves with support of dimension ≤d (for equidimensional X of dimension n, F^m=F_{n−m}), with graded pieces gr^m; for regular X and closed Y, K'_0(Y) agrees with K_0^Y(X), and derived tensor product with supports gives an intersection product.
 
 Built on: Deligne–Mumford stack; Adic formal scheme; Grothendieck group with support; Derived tensor product.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeKTheoryOperationsPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower); [SchemeKTheoryOperationsPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower); [SchemeKTheoryOperationsPartII §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower); [SchemeKTheoryOperations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Grothendieck group of coherent sheaves with codimension filtration (Q-coefficients on DM stacks and formal schemes, codimension filtration and derived intersection product)
@@ -907,6 +924,7 @@ Also: Grouplessness; Algebraically hyperbolic variety (special-set sense).
 A variety X over a field k is groupless if for every connected algebraic group G over an algebraic closure k̄, every morphism G→X_k̄ is constant. For proper X this is equivalent to the absence of nonconstant rational maps from abelian varieties to X_k̄, i.e. to Sp_alg(X)=∅.
 
 Built on: Algebraic special set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, Xinyi Yuan, *Partial heights, entire curves, and the geometric Bombieri-Lang conjecture*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n2): as Groupless variety (projective X with Sp_alg(X)=∅, called algebraically hyperbolic in the paper)
@@ -916,6 +934,7 @@ Needed by 1 paper (not checked):
 Also: Half-integral matrix; Semi-integral matrix.  
 A symmetric matrix T∈Sym_g(Q) is half-integral if 2T has integer entries and the diagonal entries of T are integers; equivalently x↦x^tTx is an integer-valued quadratic form on Z^g, and 2T is the Gram matrix of an even lattice. These matrices index Fourier expansions of Siegel and Jacobi forms.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SiegelModularForms §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SiegelModularForms) (same).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Half-integral matrix (g×g matrices indexing Fourier coefficients c(T,R))
@@ -926,6 +945,7 @@ Also: Harish-Chandra homomorphism.
 For a complex reductive Lie algebra g with Cartan subalgebra h, Borel b=h⊕n and Weyl group W, the Harish-Chandra homomorphism sends z∈Z(U(g)) to its component in U(h)=S(h) under U(g)=U(h)⊕(n^−U(g)+U(g)n), composed with the ρ-shift; it is an algebra isomorphism Z(U(g))→S(h)^W. For a Riemannian symmetric space G/K the analogous ρ-shifted map identifies the algebra D(G/K) of invariant differential operators with W-invariant polynomials on a_C^*, so their characters are W-orbits of spectral parameters.
 
 Built on: Invariant differential operator.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LieHighestWeight §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieHighestWeight) (same).  
 Needed by 1 paper (not checked):
 
 - [Radu Toma, *The sup-norm problem for newforms of large level on \(\operatorname{PGL}(n)\)*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01409-5): as Harish-Chandra isomorphism (sl_n(C) and SL_n(R)/SO(n): permutation-invariant polynomials on trace-zero diagonal parameters, ρ-shifted)

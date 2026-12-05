@@ -1086,6 +1086,7 @@ Also: #P-hard; #P-completeness; Strong #P-hardness.
 A function g is #P-hard under a class of reductions (parsimonious, or more generally polynomial-time Turing reductions) if every function in #P reduces to g, and #P-complete if moreover g∈#P. Hardness under parsimonious reductions is the strongest common variant, and strong #P-hardness additionally requires numerical inputs to be given in unary.
 
 Built on: #P; Parsimonious reduction; Unary encoding.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as #P-hardness (under parsimonious reductions, strong (unary) version)

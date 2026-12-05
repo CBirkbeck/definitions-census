@@ -409,6 +409,7 @@ Also: Toroidal pair; Toroidal structure; Toroidal model; Quotient-toroidal pair.
 An open dense embedding U⊂X of a normal variety is toroidal if every point of X has a formal (or étale) neighbourhood isomorphic to one of a point of an affine normal toric variety, with U corresponding to the torus; its boundary strata define a conical polyhedral complex. When X is smooth and X∖U is a simple normal crossings divisor the local model is the union of coordinate hyperplanes in affine space, and the cone complex has one orthant for each stratum, spanned by the components through it.
 
 Built on: Torus embedding; Simple normal crossings divisor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ShimuraCompactifications §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications); [ArakelovGeometryAndAbelianHeights §5.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights); [PerfectoidShimuraVarieties §0.general.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidShimuraVarieties).  
 Needed by 2 papers (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Toroidal embedding (general, including simple normal crossings local models); Toroidal structure (SNC pair (X_1,D) on a smooth modification X_1→X with D containing the exceptional locus, with its cone complex of orthants)
@@ -591,6 +592,7 @@ Also: weak normality.
 A reduced scheme X with locally finitely many irreducible components is weakly normal if every finite birational universal homeomorphism Y→X with Y reduced is an isomorphism; equivalently X equals its weak normalisation, the largest scheme between X and its normalisation that is universally homeomorphic to X. In characteristic 0 this is seminormality; in characteristic p it is stronger than seminormality and weaker than normality.
 
 Built on: Normalization of a scheme.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeAndStackFoundations §0.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Weakly normal scheme (noetherian schemes, special fibres of local models)
@@ -916,6 +918,7 @@ Needed by 1 paper (not checked):
 Also: Locally admissible integer; Integer without local obstruction; Congruence obstruction; Local obstruction.  
 Let X⊆Z be a set of integers, for example the values of a primitive linear functional on an orbit of a semigroup of integer matrices. X has a congruence (local) obstruction modulo q if its reduction mod q is a proper subset of Z/qZ. An integer n is admissible for X if for every q≥1 it is congruent mod q to some element of X (the element may depend on q), together with any specified archimedean condition such as positivity; a local–global principle asserts that all sufficiently large admissible integers lie in X.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [James Rickards, Katherine E. Stange, *Reciprocity obstructions in semigroup orbits in SL(2,Z)*, Duke Mathematical Journal 174 (2025), no. 15](https://doi.org/10.1215/00127094-2025-0017): as Congruence obstruction (residue image of a coordinate set of an orbit is a proper subset of Z/nZ; a listed set of obstructions is complete if it gives all residue images); Admissible integer (positivity or lower bound plus all local congruence conditions)
@@ -976,6 +979,7 @@ Needed by 1 paper (not checked):
 Also: Aff(R); ax+b group; Aff(R)^+.  
 Aff(R) is the group of invertible affine maps t↦rt+b of R (r∈R^×, b∈R) under composition, i.e. the semidirect product R⋊R^×; it is a 2-dimensional real Lie group, topologized as the open subset {r≠0} of R², acting on R by evaluation. Aff(R)^+ (r>0) is its identity component, and it is isomorphic to the group of upper triangular matrices in SL_2(R) with positive diagonal entries.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ProbabilisticAndMetricNumberTheory §4.9a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory); [AnalyticNumberTheoryPartII §5.3k](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII); [SmoothBanachRepresentations §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations).  
 Needed by 1 paper (not checked):
 
 - [Timothée Bénard, Weikun He, Han Zhang, *Khintchine dichotomy for self-similar measures*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1070): as Affine group of the real line (Aff(R) and Aff(R)^+ as measurable/Lie groups carrying the measure λ; identification with the upper triangular group of SL_2(R) by an anti-isomorphism)
@@ -1060,6 +1064,7 @@ Also: algebraic power-series germ; convergent algebraic power series; Q̄(z)_α.
 A power series f∈K[[z−a]], or a convergent germ in K{z−a}, is algebraic if it is algebraic over the field K(z) of rational functions. The algebraic convergent germs at α, such as Q̄(z)_α, form a subring of K{z−α}; evaluation at α is the constant term and depends only on the germ.
 
 Built on: Ring of convergent power series.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ClassicalArithmeticCompletion §2.34](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion); [DiophantineApproximationAndTranscendencePartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendencePartII); [DiophantineApproximationAndTranscendence §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence).  
 Needed by 1 paper (not checked):
 
 - [Boris Adamczewski, Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.1): as Algebraic power-series germ (germs at α in Q̄{z−α} algebraic over Q̄(z); poles at α excluded)
@@ -1070,6 +1075,7 @@ Also: Algebraic exceptional set; Lang exceptional set; Sp_alg.
 For a variety X over a field K, Sp_alg(X) is the Zariski closure in X of the union of the images in X of all nonconstant rational maps A⇢X_K̄ from abelian varieties A over an algebraic closure K̄. The maps need not be everywhere defined.
 
 Built on: Zariski closure.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HeightsRationalPointsAndObstructions §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, Xinyi Yuan, *Partial heights, entire curves, and the geometric Bombieri-Lang conjecture*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n2): as Algebraic special set (projective varieties over K/k finitely generated; maps after base change to K̄)

@@ -277,6 +277,7 @@ Also: Borel codes; BC(X); coding of Borel sets.
 A coding of the Borel subsets of a Polish space X is a coanalytic set BC⊆ℕ^ℕ of codes with a surjection c↦B_c onto the Borel subsets of X, such that the relation “c∈BC and x∈B_c” is given on BC×X both by an analytic and by a coanalytic relation. Such codings exist, and every Borel family B⊆P×X (P standard Borel) admits a Borel map p↦c(p)∈BC with B_(c(p))=B_p.
 
 Built on: Coanalytic set.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [Forcing §Measure algebra and random forcing](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Borel code (used to code graph families as subsets of Baire space)
@@ -318,6 +319,7 @@ Needed by 1 paper (not checked):
 
 A Borel graph on a standard Borel space X is a simple graph with vertex set X (a symmetric irreflexive relation) whose edge set is a Borel subset of X×X.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [BorelEquivalenceRelations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations); [BorelEquivalenceRelations §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations); [BorelEquivalenceRelations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations).  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Borel graph (general)
@@ -327,6 +329,7 @@ Needed by 1 paper (not checked):
 Also: Σ⁰_ξ, Π⁰_ξ, Δ⁰_ξ; Boldface Borel classes; Open, closed, F_σ, G_δ sets.  
 In a metrizable space X, Σ⁰₁ is the class of open sets, Π⁰_ξ consists of the complements of Σ⁰_ξ sets, and for 1 < ξ < ω₁, Σ⁰_ξ consists of countable unions of sets in ⋃_{η<ξ} Π⁰_η; Δ⁰_ξ = Σ⁰_ξ ∩ Π⁰_ξ. These boldface classes increase with ξ and their union is the σ-algebra of Borel sets.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RealFunctionsDerivativesAndVariation §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealFunctionsDerivativesAndVariation); [BorelEquivalenceRelations §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations); [CantorSetAndCompactMetricSpaces §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CantorSetAndCompactMetricSpaces).  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Borel hierarchy (Baire space; also the class Σ⁰₃ ∧ Π⁰₃ of intersections of a Σ⁰₃ and a Π⁰₃ set)
@@ -337,6 +340,7 @@ Also: Borel graph homomorphism.
 A Borel homomorphism from a Borel graph G on X to a Borel graph H on Y is a Borel map f:X→Y such that f(x) and f(y) are adjacent in H whenever x and y are adjacent in G. A countable target carries its discrete Borel structure, so Borel proper n-colourings are Borel homomorphisms to the complete graph K_n.
 
 Built on: Borel graph.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BorelEquivalenceRelations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Borel homomorphism (including finite targets)
@@ -346,6 +350,7 @@ Needed by 1 paper (not checked):
 Also: Borel reduction; continuous reducibility; E ≤_B F; E ≤_c F.  
 For equivalence relations E on X and F on Y (Polish or standard Borel spaces), a reduction of E to F is a map f:X→Y with x E x′ ⇔ f(x) F f(x′). E is Borel reducible to F if a Borel reduction exists and continuously reducible if a continuous one exists between Polish spaces.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [BorelEquivalenceRelations §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Continuous reducibility (continuous reductions between orbit equivalence relations on spaces of chains)
@@ -356,6 +361,7 @@ Also: Bott tower.
 A Bott tower of height k is a sequence X_k→X_{k−1}→⋯→X₁→X₀=point in which each X_j=P(O⊕L_j) is the projectivization of the sum of the trivial line bundle and a line bundle L_j on X_{j−1}. Its top stage X_k is a Bott manifold, a smooth projective toric variety of dimension k. Each stage is a P¹-bundle with two distinguished sections coming from O and L_j.
 
 Built on: Projectivization of a vector bundle; Toric variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Bott manifold (complex Bott manifolds with the torus actions and two sections inherited from the construction)
@@ -365,6 +371,7 @@ Needed by 1 paper (not checked):
 Also: non-tangential boundary values; M₊ and M₋; Plemelj boundary values.  
 For an oriented piecewise smooth contour Σ⊆ℂ and a function M analytic on ℂ∖Σ, its boundary values M₊(z) and M₋(z) at a regular point z∈Σ are the limits of M(w) as w→z non-tangentially from the left and from the right of Σ with respect to its orientation. One usually requires them to exist and be continuous on Σ, or to exist in the L² sense.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [SpecialFunctionsLegendre §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsLegendre) (narrower); [SpecialFunctionsHypergeometric §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsHypergeometric) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Manuela Girotti, Tamara Grava, Kenneth D. T.-R. McLaughlin, Joseph Najnudel, *Law of Large Numbers and Central Limit Theorem for random sets of solitons of the focusing nonlinear Schrödinger equation*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0050): as Boundary values on an oriented contour (continuous, smoothly attained boundary values)
@@ -375,6 +382,7 @@ Also: Error-correcting decoder; Unique decoder; Linear-time decoder.
 A decoder for a code C ⊆ Σ^n with decoding radius τ > 0 is an algorithm D mapping each received word to a codeword or a failure symbol, with D(f) = c whenever c ∈ C and d_H(f, c) ≤ τn; for τ < δ(C)/2 such c is unique. A family of codes is decodable in linear time if one uniform algorithm achieves a fixed radius τ > 0 for every member in time O(n_i).
 
 Built on: Relative distance of a code.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Error-correcting decoder (linear-time decoding of a binary family with fixed τ)
@@ -384,6 +392,7 @@ Needed by 1 paper (not checked):
 Also: Dynamical metric; (t,ε)-separated set; Bowen ball.  
 For a continuous flow (f_t) on a metric space (X,d) and t > 0, d_t(x,y) = sup_{0≤s≤t} d(f_s x, f_s y); for a map, d_n(x,y) = max_{0≤k<n} d(f^k x, f^k y). A set E is (t,ε)-separated if d_t(x,y) > ε for distinct x, y ∈ E, and B_t(x,ε) = {y : d_t(x,y) < ε} is a Bowen ball.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same); [HyperbolicDynamicsAndThermodynamicFormalism §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same); [ClassicalErgodicTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Bowen metric (flows; finite separated sets)
@@ -394,6 +403,7 @@ Also: BMS measure; m^BMS; Bowen–Margulis measure; measure of maximal entropy o
 For a non-elementary discrete group Γ of isometries of a rank one symmetric space (or pinched Hadamard manifold) H with Patterson–Sullivan density (μ_x) of dimension δ=δ_Γ, the BMS measure on T¹H is given in Hopf coordinates v↦(v⁺,v⁻,t) by dm(v)=e^{δβ_{v⁺}(o,π(v))+δβ_{v⁻}(o,π(v))}dμ_o(v⁺)dμ_o(v⁻)dt. It is Γ-invariant and geodesic-flow invariant and descends to T¹(H/Γ); when it is finite (e.g. Γ geometrically finite) its normalisation is the unique measure of maximal entropy of the geodesic flow (Otal–Peigné).
 
 Built on: Conformal density; Busemann function; Geodesic flow; Measure of maximal entropy; Geometrically finite discrete group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Bowen-Margulis-Sullivan measure (geometrically finite Γ in rank one, normalised to a probability measure on T¹(H/Γ))
@@ -404,6 +414,7 @@ Also: Brownian Gibbsian line ensemble; Brownian Gibbs line ensemble.
 An ℕ×I-indexed line ensemble L has the Brownian Gibbs property if almost surely L₁(t)>L₂(t)>⋯ for all t, and it satisfies a resampling condition. For every finite block K={k₁,…,k₂} of consecutive indices and every [a,b]⊆I, the conditional law of (L_i|_{[a,b]})_{i∈K} must be, almost surely, the nonintersecting variance-one Brownian bridge ensemble with endpoints L_i(a), L_i(b), lower barrier L_{k₂+1} and upper barrier L_{k₁−1} (L₀≡+∞). The conditioning is on the exterior σ-algebra, generated by the other curves and by these curves outside (a,b). This is a spatial Markov (resampling) property of conditional laws, not an independence statement.
 
 Built on: Line ensemble; Nonintersecting Brownian bridge ensemble; Brownian bridge.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Brownian Gibbs property (ℕ-indexed ensembles on ℝ, variance one)
@@ -424,6 +435,7 @@ Also: Affine building of PGL_n(F); Building of type Ã_{n−1}; Lattice building
 For a nonarchimedean local field F with valuation ring O, uniformizer π and residue field of size q, the Bruhat–Tits building of PGL_n(F) is the simplicial complex whose vertices are homothety classes [L] of O-lattices L ⊂ Fⁿ (free O-submodules of rank n), a set of vertices being a simplex iff it has representatives with πL_0 ⊊ L_r ⊊ ⋯ ⊊ L_1 ⊊ L_0. It is an (n − 1)-dimensional affine building of type Ã_{n−1} with every panel in q + 1 chambers, on which PGL_n(F) acts and SL_n(F) acts strongly transitively by type-preserving automorphisms; the colour of [gOⁿ] is v(det g) mod n.
 
 Built on: Building; Thickness of a chamber complex.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroupsPartII §gl-building-lattice-chains](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §building](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider); [ReductiveGroupsPartII §sl2-tree](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Bruhat–Tits building (vertices homothety classes of lattices, chains between L_0 and πL_0; thickness q + 1)
@@ -445,6 +457,7 @@ Also: Tits building; Spherical building; Affine building; Apartment; Apartment s
 A building is a thick chamber complex Δ with a family of subcomplexes, its apartments, such that every apartment is a thin chamber complex (a Coxeter complex in the standard formulation), any two simplices lie in a common apartment, and for any two apartments Σ, Σ′ sharing a chamber there is a simplicial isomorphism Σ → Σ′ fixing Σ ∩ Σ′ pointwise. It is spherical if its apartments are finite (finite Weyl group) and affine (Euclidean) if they are Euclidean Coxeter complexes.
 
 Built on: Chamber complex; Thickness of a chamber complex; Simplicial isomorphism.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ReductiveGroupsPartII §building-apartment-axioms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII); [ReductiveGroupsPartII §building](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII).  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Building (apartments thin chamber complexes of the same dimension; isomorphism between any two apartments fixing their intersection); Spherical building (spherical (finite) buildings of finite thickness)
@@ -455,6 +468,7 @@ Also: BU(f); set of oscillating points.
 For an entire function f, the bungee set BU(f) is the set of z∈ℂ whose orbit is unbounded but does not escape: limsup_n |fⁿ(z)|=∞ and liminf_n |fⁿ(z)|<∞, i.e. z lies neither in the escaping set nor in the set of points with bounded orbit.
 
 Built on: Escaping set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Bungee set (entire functions)
@@ -476,6 +490,7 @@ Also: Böttcher map; Böttcher chart.
 Near a superattracting fixed point z₀ of a holomorphic map g of local degree d ≥ 2 there is a conformal coordinate φ with φ(z₀) = 0 and φ ∘ g = φ^d, unique up to multiplication by a (d−1)-st root of unity. Applied to the return map of a superattracting cycle and extended over the immediate basin when that basin contains no other critical point (as for postcritically finite maps), it gives a conformal isomorphism φ: U → 𝔻; for a polynomial the analogous coordinate at ∞ is normalized to be tangent to the identity.
 
 Built on: Basin of attraction.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticDynamics §3.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Böttcher coordinate (superattracting cycles of postcritically finite quadratic polynomials, extended over the immediate basin)
@@ -485,6 +500,7 @@ Needed by 1 paper (not checked):
 Also: Ladder system of clubs; Coherent C-sequence; Thread of a C-sequence.  
 For a regular uncountable cardinal κ, a C-sequence is a sequence ⟨C_α : α < κ⟩ with C_α a club subset of α for every limit α (and, by convention, C_{α+1} = {α}). It is coherent if C_β = C_α ∩ β whenever β is an accumulation point of C_α, and a thread through it is a club C ⊆ κ with C ∩ α = C_α for every accumulation point α of C.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Márk Poór, Assaf Rinot, *A Shelah group in ZFC*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.5): as C-sequence (with coherence and threads)
@@ -494,6 +510,7 @@ Needed by 1 paper (not checked):
 Also: C^{1+δ}-conformal map at a point; Hölder-conformal differentiability.  
 A map χ: X → ℂ on a subset X ⊆ ℂ is C^{1+α}-conformal at a point c ∈ X (α > 0) if there is a nonzero a ∈ ℂ with χ(c + h) = χ(c) + a h + O(|h|^{1+α}) as h → 0 with c + h ∈ X. Thus χ is complex differentiable at c relative to X, with nonzero derivative and Hölder-type remainder; uniform versions require the constants to be uniform over a family of points.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as C^{1+δ}-conformality at a point (straightening-type maps on little Mandelbrot copies, constants uniform in bounded type at renormalization scales)
@@ -515,6 +532,7 @@ Also: Liouville form; Hilbert form; Tautological one-form (restricted).
 On the unit tangent bundle S_gM, the canonical one-form is λ_{(x,v)}(ξ) = g_x(v, dπ(ξ)), with π: S_gM → M the projection; it is the pullback by the musical isomorphism of the tautological one-form p dq of T*M. It is a contact form whose Reeb vector field is the geodesic vector field.
 
 Built on: Unit tangent bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CotangentLagrangian §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (same); [CotangentLagrangian §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (wider).  
 Needed by 1 paper (not checked):
 
 - [Gonzalo Contreras, Marco Mazzucchelli, *Proof of the C2-stability conjecture for geodesic flows of closed surfaces*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0010): as Canonical contact form of the unit tangent bundle (unit tangent bundles of closed surfaces)
@@ -525,6 +543,7 @@ Also: symplectic homology basis; canonical basis of H₁; a- and b-cycles.
 On a closed oriented surface of genus g, a canonical homology basis is a basis a₁,…,a_g,b₁,…,b_g of H₁(R;ℤ) with intersection numbers a_i·a_j=b_i·b_j=0 and a_i·b_j=δ_ij, i.e. a symplectic basis for the intersection pairing. Such bases exist and any two differ by an element of Sp(2g,ℤ).
 
 Built on: Algebraic intersection number; Genus of a surface.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MordellLawrenceVenkatesh §5.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Canonical homology basis (compact Riemann surfaces (M-curves))
@@ -534,6 +553,7 @@ Needed by 1 paper (not checked):
 Also: Carathéodory kernel convergence; kernel convergence; Carathéodory topology.  
 Pointed domains (U_n,x_n) in ℂ converge in the sense of Carathéodory to (U,x) if x_n→x and U is the kernel of every subsequence with respect to x. That is, every compact subset of U lies in U_n for all large n, and U is the largest domain containing x with this property. For pointed holomorphic maps f_n:(U_n,x_n)→(V_n,y_n), one also requires Carathéodory convergence of the targets and locally uniform convergence of f_n to f on U.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Willie Rush Lim, *A priori bounds and degeneration of Herman rings with bounded type rotation number*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01369-2): as Carathéodory convergence (pointed simply connected domains and holomorphic maps between them)
@@ -544,6 +564,7 @@ Also: Carrier; Supporting simplex; Open simplex containing a point.
 For a geometric simplicial complex T and a point z of its support |T|, the carrier of z is the unique simplex of T containing z in its relative interior, equivalently the smallest simplex of T containing z.
 
 Built on: Triangulation of a polytope.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicTopologyPartII §16.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII); [RealAnalyticGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry).  
 Needed by 1 paper (not checked):
 
 - [Karim A. Adiprasito, Igor Pak, *All triangulations have a common stellar subdivision*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01423-7): as Carrier of a point (geometric triangulations in ℝ^d)
@@ -554,6 +575,7 @@ Also: Γ(f, g); Squared field operator; Opérateur carré du champ; Iterated ope
 For a Markov semigroup with generator L, Γ(f, g) = ½(L(fg) − fLg − gLf) for f, g in an algebra of functions contained in the domain of L, and Γ(f) = Γ(f, f) ≥ 0. The iterated operator is Γ₂(f, g) = ½(LΓ(f, g) − Γ(f, Lg) − Γ(g, Lf)).
 
 Built on: Markov semigroup.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MarkovDiffusionOperators §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower); [MarkovDiffusionOperators §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower); [MarkovDiffusionOperators §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Justin Salez, *Cutoff for non-negatively curved diffusions*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01431-7): as Carré du champ operator (defined for f, g with f, g, fg in Dom(L))
@@ -564,6 +586,7 @@ Also: Totally Cartan action; Cartan ℝ^k × ℤ^ℓ-action.
 An Anosov action of ℝ^k × ℤ^ℓ is Cartan if all of its coarse Lyapunov foliations are one-dimensional, and totally Cartan if in addition it is totally Anosov. Weyl chamber flows of ℝ-split semisimple Lie groups are examples.
 
 Built on: Anosov action; Coarse Lyapunov foliation; Totally Anosov action.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ralf Spatzier, Kurt Vinhage, *Cartan actions of higher rank abelian groups and their classification*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1033): as Cartan action (one-dimensional coarse Lyapunov foliations; totally Cartan adds totally Anosov)
@@ -574,6 +597,7 @@ Also: nonsymmetric Catalan function; symmetric Catalan function; H(Ψ;γ;w).
 For a root ideal Ψ⊆Δ⁺_ℓ, a weight γ∈ℤ^ℓ and w in the 0-Hecke monoid of S_ℓ, the (nonsymmetric) Catalan function is H(Ψ;γ;w)=π_w(poly(x^γ∏_{(a,b)∈Ψ}(1−q x_a/x_b)^{−1})). Here the product is expanded as a power series in q, 'poly' keeps the monomials with nonnegative exponents, and π_w is the Demazure operator. For w=w₀ this is the symmetric Catalan function H(Ψ;γ), which by Chen–Haiman equals a graded Euler characteristic of a homogeneous vector bundle on the flag variety.
 
 Built on: Root ideal; Demazure operator; 0-Hecke monoid.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Catalan function (nonsymmetric version with Demazure operator π_w; w=w₀ symmetric)
@@ -584,6 +608,7 @@ Also: Multiplication table of a group; M(G).
 The Cayley table of a finite group G is the |G| × |G| array with rows and columns indexed by G whose entry in row g and column h is gh. It is a Latin square, and its subsquares A × B (|A| = |B|) are Latin arrays.
 
 Built on: Latin array.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MathematicalStatisticsFoundations §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alp Müyesser, Alexey Pokrovskiy, *A random Hall-Paige conjecture*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01328-x): as Multiplication table of a group (general)

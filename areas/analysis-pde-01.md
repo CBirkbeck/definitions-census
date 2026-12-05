@@ -1040,6 +1040,7 @@ Also: Standing solitary wave; Bound state; Standing soliton; Nonlinear bound sta
 For a phase-invariant equation such as the nonlinear Schrödinger equation i∂_tψ+Δψ+f(|ψ|²)ψ=0, a standing wave is a solution ψ(t,x)=e^{iγ₀}e^{iωt}φ_ω(x) with frequency ω, constant phase γ₀ and a profile φ_ω solving the stationary equation Δφ−ωφ+f(φ²)φ=0, usually in H¹; the ground state is the positive radial (even, for d=1) decaying solution. Moving solitary waves are obtained by translations and Galilean boosts.
 
 Built on: Nonlinear Schrödinger equation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SolitaryWavesAndBlowUp §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [SolitaryWavesAndBlowUp §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [SolitaryWavesAndBlowUp §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [SolitaryWavesAndBlowUp §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Yvan Martel, *Asymptotic stability of small standing solitary waves of the one-dimensional cubic-quintic Schrödinger equation*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01270-4): as Standing solitary wave (1D cubic–quintic NLS, positive even decaying profile, ω>0, fixed centre, no velocity)
@@ -1052,6 +1053,7 @@ Also: Steady Stokes system; Creeping flow equations; Stokes resistance problem.
 For an open Ω⊂R^d, viscosity μ>0 and force f, the steady Stokes equations for a velocity u and pressure p are −μΔu+∇p=f and div u=0 in Ω, with boundary conditions on ∂Ω and decay at infinity on exterior domains. A weak solution is a divergence-free u in H¹ or Ḣ¹ with μ∫∇u:∇φ=⟨f,φ⟩ for all divergence-free test fields φ, the pressure being recovered up to a constant.
 
 Built on: Homogeneous Sobolev space; Divergence-free vector field; Sobolev space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StokesReciprocity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StokesReciprocity) (narrower); [StokesReciprocity §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StokesReciprocity) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Richard M. Höfer, Richard Schubert, *Sedimentation of particles with very small inertia I: Convergence to the transport-Stokes equation*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0038): as Stokes equations (unit viscosity, exterior of balls or R³ with force ρg, weak Ḣ¹ solutions); Stokes resistance problem for rigid particles (resistance problem: exterior of disjoint balls with rigid-motion Dirichlet data V_i+Ω_i×(x−X_i), Ḣ¹ energy-minimizing solution)
@@ -1063,6 +1065,7 @@ Needed by 3 papers (not checked):
 Also: Strong L^p bound; Strong type (p,p); Bounded on L^p (possibly nonlinear operator); L^p unboundedness (negation); Operator of strong type (p,q); Strong type bound; L^p boundedness.  
 An operator T, not necessarily linear, defined on a class of functions in L^p(μ) and with measurable values is of strong type (p,q) with constant C if ‖Tf‖_{L^q(ν)}≤C‖f‖_{L^p(μ)} for all admissible f. 'Strong type (p,p)' is the case q=p. Failure (unboundedness on L^p) means no finite C works, i.e. inputs with arbitrarily large ratio of output norm to input norm exist, the output norm possibly being infinite.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PDE §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [PDE §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [DiracScatteringAndNonlinearFourierTransform §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform).  
 Needed by 3 papers (not checked):
 
 - [Joshua Zahl, *On maximal functions associated to families of curves in the plane*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0026): as Strong L^p bound (strong type (p,p) with explicit constants δ^{−ε} or C_p, nonlinear maximal operators)
@@ -1100,6 +1103,7 @@ Also: Fixed-weight Sobolev space; Sobolev space with power weight.
 For a domain, curve or manifold X, a positive weight w and an integer k≥0, the weighted Sobolev space consists of functions whose weak derivatives of order ≤k satisfy weighted L^p bounds with the same weight for every order, e.g. ‖u‖²=Σ_{|β|≤k}∫|D^βu|²w dx; a variant requires wu∈W^{k,p} (weight applied before differentiation). The variants are equivalent when the derivatives of w are bounded by multiples of w, e.g. power weights away from their singularity.
 
 Built on: Sobolev space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AnalyticStableMaps §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Yakov Shlapentokh-Rothman, Maxime Van de Moortel, *Polynomial time decay for solutions of the Klein–Gordon equation on a subextremal Reissner–Nordström black hole*, Duke Mathematical Journal 175 (2026), no. 1](https://doi.org/10.1215/00127094-2025-0020): as Weighted Sobolev space (radial polynomial weight r^a on the slice Σ₀, norm ‖r^au‖_{H^N}, weight applied before differentiation)
@@ -1111,6 +1115,7 @@ Needed by 3 papers (not checked):
 Also: Restricted wreath product; Permutational wreath product; Generalized wreath product; Left-right wreath product; Wreath product H ≀ S_n; Wreath recursion; Wreath product of groups; Lamplighter group; F wr H; F≀H.  
 For groups A and G and an action of G on a set I, the restricted permutational wreath product A≀_IG is A^{(I)}⋊G, where A^{(I)} is the group of finitely supported functions I→A and G acts by (g·a)_i=a_{g⁻¹i}; the standard wreath product is I=G with left translation. The left–right wreath product is the case G=Γ×Γ acting on I=Γ by (g,h)·k=gkh⁻¹.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §5.36](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [InductionRestrictionPartII §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InductionRestrictionPartII) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Left-right wreath product (left–right wreath product Λ₀^{(Γ)}⋊(Γ×Γ), restricted base)
@@ -1123,6 +1128,7 @@ Also: (δ,s,C)-set; Frostman (δ,s)-set; δ-discretised s-dimensional set; δ-di
 For δ∈(0,1] (usually dyadic), s≥0 and C>0, a nonempty bounded P⊂R^d is a (δ,s,C)-set if |P∩B(x,r)|_δ≤C r^s |P|_δ for all x∈R^d and all r∈[δ,1], where |·|_δ is the δ-covering number (dyadic δ-cubes, or δ-balls, which changes C only by a dimensional constant); for finite δ-separated P cardinality may replace |·|_δ. It is the single-scale analogue of a Frostman measure of exponent s.
 
 Built on: Dyadic cube.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Tuomas Orponen, Pablo Shmerkin, *Projections, Furstenberg sets, and the 𝐴𝐵𝐶 sum-product problem*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1073): as (δ,s,C)-set (subsets of R and R^d; δ-separated sets in δZ with cardinality and C=δ^{-χ})
@@ -1134,6 +1140,7 @@ Also: Avila's acceleration; κ(α,A); ω(α,A); Acceleration of an analytic cocy
 For an analytic SL(2,C)- or M(2,C)-valued cocycle (α,A), ε↦L(α,A_ε) is convex on the strip of analyticity (theorem). The acceleration is its normalized right derivative κ(α,A_ε)=lim_{δ→0⁺}(L(α,A_{ε+δ})−L(α,A_ε))/(2πδ).
 
 Built on: Lyapunov exponent of a linear cocycle; Space of strip-analytic periodic functions.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Acceleration of a cocycle (SL(2,R) Schrödinger cocycles with complexified phase)
@@ -1145,6 +1152,7 @@ Also: V^p_S space; Y^s space; V²_Δ-based resolution space; Schrödinger-adapte
 Given a unitary group S(t) acting diagonally on Fourier modes, e.g. the free Schrödinger group on T^d, V^p_S consists of u with t↦S(−t)u(t) in V^p. The frequency-localised space Y^s consists of u such that t↦e^{it|ξ|²}û(t,ξ) lies in V² for every ξ∈Z^d and ‖u‖²_{Y^s}=Σ_ξ(1+|ξ|²)^s‖e^{it|ξ|²}û(t,ξ)‖²_{V²}<∞; local-in-time versions Y^s(I) are defined by restriction.
 
 Built on: Space of bounded p-variation; Free Schrödinger propagator; Restriction space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sebastian Herr, Beomjong Kwak, *Strichartz estimates and global well-posedness of the cubic NLS on $\mathbb {T}^{2}$*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.11): as Schrödinger-adapted variation space (Y^s on T² adapted to e^{itΔ})
@@ -1155,6 +1163,7 @@ Needed by 2 papers (not checked):
 Also: Space of affine lines; A(n,1); Affine-line metric.  
 The affine Grassmannian A(n,1) is the set of affine lines in R^n; writing a line uniquely as ℓ=p+Ru with u a unit vector determined up to sign and p⊥u identifies it with a 2(n−1)-dimensional manifold (a vector bundle over RP^{n−1}). A standard metric is d(ℓ,ℓ′)=|p−p′|+arccos|u·u′|; other usual choices are comparable on lines meeting a fixed ball, so dimensions of families of lines do not depend on the choice.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [IntegralGeometryOfConvexBodies §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Hong Wang, Joshua Zahl, *Sticky Kakeya sets and the sticky Kakeya conjecture*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1067): as Affine-line metric (unoriented lines with d=‖p−p′‖+arccos|u·u′|, used for packing dimension of line families)
@@ -1166,6 +1175,7 @@ Also: Harper operator; AMO.
 The almost Mathieu operator is the quasi-periodic Schrödinger operator with potential v(θ)=2λcos(2πθ), λ>0: (Hu)_n=u_{n+1}+u_{n−1}+2λcos(2π(θ+nα))u_n on ℓ²(Z). The case λ=1 is critical (Harper's model).
 
 Built on: Quasi-periodic Schrödinger operator.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Almost Mathieu operator (general coupling)
@@ -1177,6 +1187,7 @@ Also: Amenable C*-dynamical system; Quasicentral approximation property.
 A continuous action α of a locally compact group G on a C*-algebra A is amenable if there is a net ζ_i∈C_c(G,A)⊂L²(G,A) with ‖ζ_i‖₂≤1, ⟨ζ_i,ζ_i⟩a→a and ‖aζ_i−ζ_ia‖₂→0 for every a∈A, and max_{g∈K}‖(ζ_i−ᾱ_gζ_i)a‖₂→0 for every compact K⊂G and a∈A. Anantharaman-Delaroche's original definition, via the centre of the enveloping von Neumann algebra, is equivalent by theorems of Buss–Echterhoff–Willett and Ozawa–Suzuki.
 
 Built on: Hilbert module L²(G,A).  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Amenable action (general, approximation formulation)
@@ -1188,6 +1199,7 @@ Also: Amplification; N^t; t-amplification.
 For a II₁ factor (N,τ) and t>0, N^t=p(M_n(C)⊗N)p for any n≥t and any projection p∈M_n(N) with (Tr_n⊗τ)(p)=t, with trace (Tr_n⊗τ)/t; its isomorphism class does not depend on n and p because projections of equal trace are Murray–von Neumann equivalent. The fundamental group of N is {t>0: N^t≅N}.
 
 Built on: Type II₁ factor; Hereditary C*-subalgebra; Murray–von Neumann equivalence.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FactorRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (same); [FactorRigidity §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (same).  
 Needed by 2 papers (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Amplification (general)
@@ -1199,6 +1211,7 @@ Also: Exponential localization; Exponentially decaying eigenfunctions; Localized
 A self-adjoint operator H on ℓ²(Z^d) exhibits Anderson localization in a Borel set S if it has pure point spectrum in S and every eigenvector with eigenvalue in S decays exponentially: |φ_n|≤C_φe^{−c_φ|n|} for some C_φ,c_φ>0. For families H_θ this is asked for almost every θ or for specified θ.
 
 Built on: Pure point spectrum.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SubadditiveAndMultiplicativeErgodicTheorems §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems).  
 Needed by 2 papers (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Anderson localization (Aubry dual operators on ℓ²(Z), specified non-resonant phases)
@@ -1219,6 +1232,7 @@ Needed by 2 papers (not checked):
 Also: Scalar line integral; Line integral with respect to arclength; ∫_γρ ds.  
 For a rectifiable curve γ:[a,b]→X in a metric space, with length L and arclength parametrization γ̃:[0,L]→X, and a nonnegative Borel (or integrable) function ρ, set ∫_γρ ds=∫_0^Lρ(γ̃(s))ds. For a regular C¹ curve in R^n it equals ∫_a^bρ(γ(t))|γ′(t)|dt and is invariant under regular reparametrization. For a locally rectifiable curve on an open interval, take the supremum over compact subcurves.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §R4.9.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [GeometricMeasureTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory); [DifferentialGeometry §Rectifiable curves and geometric measure theory](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry).  
 Needed by 2 papers (not checked):
 
 - [Joshua Zahl, *On maximal functions associated to families of curves in the plane*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0026): as Arclength integral (regular C¹ graphs t↦(t,h(t)) in R², weight √(1+h′²))

@@ -29,6 +29,7 @@ Also: N(σ,T).
 For 1/2≤σ≤1 and T>0, N(σ,T) is the number of zeros ρ=β+iγ of the Riemann zeta function, counted with multiplicity, with β≥σ and |γ|≤T. Analogous counts N(σ,T,χ) are formed for other L-functions; sources differ on |γ|≤T versus 0<γ≤T and on strict versus non-strict inequalities.
 
 Built on: Dedekind zeta function.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticNumberTheoryPartI §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (wider); [ExplicitZetaBounds §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitZetaBounds) (narrower); [ExplicitPrimeCounting §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitPrimeCounting) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Larry Guth, James Maynard, *New large value estimates for Dirichlet polynomials*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.6): as Zero-density counting function (Riemann zeta; β≥σ and |γ|≤T, both inclusive)
@@ -131,6 +132,7 @@ Needed by 1 paper (not checked):
 Also: psi-approximable number; W(ψ); Khintchine set; ψ-well approximable number.  
 Given an approximation function ψ:N→R_{>0}, a real number s is ψ-approximable if |qs−p|<ψ(q) for infinitely many pairs (p,q)∈Z×N, and W(ψ) denotes the set of such s. By Khintchine's theorem, for nonincreasing ψ the set W(ψ) has Lebesgue measure zero or full according as Σ_q ψ(q) converges or diverges.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ProbabilisticAndMetricNumberTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower); [ProbabilisticAndMetricNumberTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Timothée Bénard, Weikun He, Han Zhang, *Khintchine dichotomy for self-similar measures*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1070): as psi-approximable number (strict inequality |qs−p|<ψ(q), p,q not required coprime; ψ nonincreasing in the theorem)

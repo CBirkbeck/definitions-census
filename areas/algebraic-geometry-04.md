@@ -310,6 +310,7 @@ Also: K_{Y/X}; Discrepancy divisor.
 For a proper birational morphism f:Y→X of normal varieties with K_X Q-Cartier (e.g. X smooth), K_{Y/X}=K_Y−f*K_X, computed with compatible canonical divisors (f_*K_Y=K_X); it is a Q-divisor supported on the exceptional locus. When X and Y are smooth, it is the effective divisor of the Jacobian determinant f*ω_X→ω_Y.
 
 Built on: Canonical divisor; Rational Cartier divisor; Pullback of a Cartier divisor; Exceptional locus of a birational map.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MultiplierIdealsOfPairsAndPointSeparation §9.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Relative canonical divisor (X smooth; coefficient ν_i−1 at E_i on a log resolution)
@@ -356,7 +357,7 @@ Also: Smooth relative adic group; Analytic group; Rigid group; Group object in a
 A rigid-analytic (adic) group over an adic space S is a group object G→S in the category of adic spaces over S, usually required smooth over S; for S=Spa(K) with K a complete non-archimedean field it is a rigid-analytic group over K, e.g. the analytification of an algebraic group. Its Lie algebra is the relative tangent bundle pulled back along the identity section, a vector bundle on S with bracket from invariant derivations.
 
 Built on: Smooth morphism of rigid-analytic spaces; Analytification; Lie algebra of an algebraic group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicSpacesPartII §R1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (same).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartII §R1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as Smooth relative adic group (smooth group objects over an adic base S, notably the regular centralizer J over X×A)
@@ -391,6 +392,7 @@ Also: SRC variety.
 A variety X over k is separably rationally connected if, over an algebraic closure, the two-point evaluation in the definition of rational connectedness can be chosen dominant and separable (its function-field extension separably generated); for smooth proper X this is equivalent to the existence of a very free rational curve. In characteristic zero it coincides with rational connectedness.
 
 Built on: Rationally connected variety.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeightsRationalPointsAndObstructions §2.20a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions).  
 Needed by 2 papers (not checked):
 
 - [Hsueh-Yung Lin, Evgeny Shinder, *Motivic invariants of birational maps*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.6): as Separably rationally connected variety (possibly non-proper, rational-map formulation)
@@ -445,7 +447,7 @@ Also: Smooth formal morphism; Formally smooth morphism of formal schemes.
 A morphism of formal schemes f:X→Y (locally noetherian or of finite ideal type) is smooth if it is locally of formally finite presentation and formally smooth: liftings exist, locally, along nilpotent thickenings of affine schemes mapping continuously to X and Y. For adic morphisms this is equivalent to smoothness of every reduction X×_Y Y_n→Y_n modulo powers of an ideal of definition of Y.
 
 Built on: Formal scheme; Smooth morphism.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartIII §R2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [PrismaticCohomology §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartIII §R2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Smooth formal morphism (smooth frames: formally smooth, locally of formal finite presentation, or adic smooth near the open part T)
@@ -503,7 +505,7 @@ Needed by 2 papers (not checked):
 Also: stack in groupoids; moduli stack; category fibred in groupoids with effective descent; Stack in groupoids; Moduli stack.  
 A stack (in groupoids) over a site C is a category fibred in groupoids X→C such that for every object U and x,y∈X(U) the presheaf Isom(x,y) on C/U is a sheaf, and every descent datum for objects relative to a covering of U is effective. A moduli stack has as objects over U families of geometric objects over U, with pullback as fibred structure; one uses the big étale or fppf site of schemes in the algebraic setting and a site of complex analytic spaces in the analytic setting.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FunctorOfPoints §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctorOfPoints) (same); [SchemeAndStackFoundations §1.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Tom Coates, Alexander Givental, Hsian-Hua Tseng, *Virasoro Constraints for Toric Bundles*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.2): as Moduli stack (moduli stacks of stable maps: Deligne–Mumford in the algebraic case, analytic analogue for compact Kähler targets)
@@ -515,6 +517,7 @@ Also: Olsson's stack of log structures; Log_Z; Log(Z).
 For a fine log scheme Z, Log_Z is the fibered category over Z-schemes whose objects over T are fine log structures M_T on T with a morphism of log structures from the pullback of M_Z, and whose arrows are isomorphisms of such data. It is an algebraic stack locally of finite presentation over Z, and morphisms of fine log schemes Y→Z correspond to morphisms Y→Log_Z (strict over it); fs log structures form an open substack.
 
 Built on: Log structure; Fine saturated log structure; Algebraic stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Stack of log structures (fine log structures with compatible maps from the log structure of Z)
@@ -537,7 +540,7 @@ Also: Vector subbundle; Saturated locally free subsheaf.
 A subbundle of a vector bundle (finite locally free sheaf) E on a scheme, complex space or manifold is a subsheaf F⊂E such that both F and the quotient E/F are locally free; equivalently an injection of vector bundles that stays injective on every fibre F(x)→E(x). A locally free subsheaf whose quotient has torsion is not a subbundle; on a smooth curve every subsheaf has a saturation that is a subbundle of the same rank.
 
 Built on: Vector bundle; Coherent sheaf.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (same); [ArakelovGeometryAndAbelianHeights §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights) (narrower); [VectorBundlesAndIsocrystals §Saturation and torsion degree on the geometric curve](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VectorBundlesAndIsocrystals) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (same); [VectorBundlesAndIsocrystals §Saturation and torsion degree on the geometric curve](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VectorBundlesAndIsocrystals) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jenia Tevelev, Sebastián Torres, *The BGMN conjecture via stable pairs*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0016): as Subbundle (algebraic vector bundles on a smooth projective curve; locally free cokernel)
@@ -549,6 +552,7 @@ Also: Symmetric power of a variety; Sym^n X; X^(n); Symmetric product of a varie
 For a quasi-projective scheme X over a field and n≥0, Sym^nX=X^n/S_n is the quotient of the n-fold fibre product by the symmetric group permuting the factors; it exists because every finite set of points lies in an affine open, is glued from Spec((A^{⊗n})^{S_n}), and is a categorical and geometric quotient. Sym^0X=Spec k. For a smooth curve C, Sym^nC is smooth (projective if C is) and parametrizes effective divisors of degree n.
 
 Built on: Categorical quotient; Invariant ring.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [JacobianChallenge §C.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jenia Tevelev, Sebastián Torres, *The BGMN conjecture via stable pairs*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0016): as Symmetric product (Sym^iC of a smooth projective complex curve, as a scheme)
@@ -583,6 +587,7 @@ Also: Tautological ring of A_g; R*(A_g).
 The tautological ring R*(A_g) (or R*(A_{g,δ})) is the Q-subalgebra of the rational Chow ring of the moduli stack generated by the Chern classes λ_1,…,λ_g of the Hodge bundle. The same definition is used on a toroidal compactification with the canonical extension. The λ_i satisfy (1+λ_1+…+λ_g)(1−λ_1+…+(−1)^gλ_g)=1.
 
 Built on: Hodge bundle; Chern class; Chow ring; Siegel moduli problem.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Aitor Iribar López, *Noether-Lefschetz cycles on the moduli space of abelian varieties*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10018): as Tautological ring (A_{g,δ}: Q[λ_1,…,λ_g]⊂CH*(A_{g,δ})_Q)
@@ -594,6 +599,7 @@ Also: Θ-filtration; filtration of a point of a stack; map from Θ.
 For a field-valued point p∈X(K) of an algebraic stack X over k, a test configuration (in stack language, a filtration of p) is a morphism f:Θ_K=[A^1_K/G_m]→X together with an isomorphism f(1)≅p. When X is a moduli stack of polarized schemes this is Donaldson's notion: a G_m-equivariant flat family over A^1_K with a relatively ample linearized polarization and fibre over 1 identified with the given polarized scheme.
 
 Built on: Quotient stack; Algebraic stack; Point of an algebraic stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Daniel Halpern-Leistner, Andres Fernandez Herrero, Trevor Jones, Ritvik Ramkumar, *Projectivity of the moduli of equidimensional branchvarieties*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0032): as Test configuration (geometric points of the stack Gr_P^r over algebraically closed K; maps from [A^1_K/G_m] with identification at 1)
@@ -615,6 +621,7 @@ Also: Happel–Reiten–Smalø tilt; Tilt of a t-structure; Coh^b(X).
 Given the heart A of a bounded t-structure on a triangulated category D and a torsion pair (T,F) in A, the tilted heart is A^♯={E∈D: H^0_A(E)∈T, H^{−1}_A(E)∈F, H^i_A(E)=0 for i≠−1,0}, again the heart of a bounded t-structure. On a polarized smooth projective variety, tilting Coh(X) at T_b={E: μ_H^−(E)>b}, F_b={E: μ_H^+(E)≤b} gives the heart Coh^b(X) of tilt stability.
 
 Built on: Bounded derived category of coherent sheaves; Harder–Narasimhan filtration; Slope stability.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BridgelandStability §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same); [EtaleDualityAndPerverseSheaves §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (same).  
 Needed by 2 papers (not checked):
 
 - [S. Feyzbakhsh, R. P. Thomas, *Rank r DT theory from rank 0*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0050): as Tilted heart (Coh(X) of a threefold tilted at the slope torsion pair at b∈R)
@@ -626,6 +633,7 @@ Also: Blanc topological K-theory; semi-topological K-theory of a dg category; K^
 For a C-linear dg category A, its semi-topological K-theory K^st(A) is the topological realization of the presheaf of spectra Spec B↦K(A⊗_C B) on affine C-schemes, and its topological K-theory is K^top(A)=K^st(A)[β^{−1}], inverting the Bott element β∈π_2K^st(C). For A=Perf(X), X a separated finite-type C-scheme, it recovers complex topological K-theory of X(C).
 
 Built on: Algebraic K-theory; Spectrum; Topological realization of an algebraic stack; Bott element; Tensor product of dg categories.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Tudor Padurariu, Yukinobu Toda, *Quasi-BPS categories for K3 surfaces*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10021): as Topological K-theory of a dg category (rationalized homotopy groups K_i^top(A)⊗Q, two-periodic)
@@ -637,6 +645,7 @@ Also: Torelli map; Tor.
 The morphism of moduli stacks M_g^ct→A_g sending a compact-type (in particular smooth) curve to its Jacobian with canonical principal polarization, defined on families through the relative Pic^0. On M_{g,n}^ct one first forgets the markings and stabilizes. Torelli's theorem says it is injective on geometric points of M_g.
 
 Built on: Jacobian variety; Moduli stack of stable curves; Stable curve of compact type; Siegel moduli problem; Stabilization morphism.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StableReductionPartII §6.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [StableReductionPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [StableReductionPartII §6.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Aitor Iribar López, *Noether-Lefschetz cycles on the moduli space of abelian varieties*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10018): as Torelli morphism (Tor:M_g^ct→A_g and Tor_1 on M_{g,1}^ct; Tor* on Chow classes)
@@ -680,6 +689,7 @@ Also: Twisted logarithmic de Rham complex; Twisted meromorphic de Rham complex; 
 For a complex manifold or smooth variety X, a sheaf (or module) of forms Ω^•_* stable under d and wedge (holomorphic, meromorphic or logarithmic along a divisor, possibly with coefficients in C((ℏ))) and a closed 1-form ω in it, the twisted de Rham complex is (Ω^•_*, ∇_ω=d+ω∧), the de Rham complex of the rank-one connection d+ω; ∇_ω^2=dω∧=0. Examples: ω=df (exponential twist), ω=ℏ^{−1}df over C((ℏ)), and ω=Σ_kλ_k df_k/f_k on the complement of a hyperplane arrangement, which computes cohomology of the corresponding rank-one local system.
 
 Built on: de Rham complex; Exterior derivative; Logarithmic de Rham complex; Meromorphic differential form with poles along a divisor; Exponential connection.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower); [MixedHodgeModulesAndIrregularHodgeTheory §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower); [MixedHodgeModulesAndIrregularHodgeTheory §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Twisted de Rham complex (holomorphic forms with C((ℏ)) coefficients, ω=ℏ^{−1}df, restricted to f^{−1}(0), shifted by dim U, with operator D=ℏ∂_ℏ−ℏ^{−1}f)
@@ -691,6 +701,7 @@ Also: Universal stable curve; Universal elliptic curve; Universal family over M�
 For 2g−2+n>0, the universal curve π:C_{g,n}→M̄_{g,n} is the flat proper family of n-pointed stable curves corresponding to the identity of the moduli stack, with its n tautological sections. It is identified with the forgetful stabilization morphism M̄_{g,n+1}→M̄_{g,n}. For (g,n)=(1,1) it is the universal generalized elliptic curve Ē→M̄_{1,1} with its zero section.
 
 Built on: Moduli stack of stable curves; Stable pointed curve; Stabilization morphism.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StableReductionPartII §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (same); [ComplexCurveModuli §7.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Aitor Iribar López, *Noether-Lefschetz cycles on the moduli space of abelian varieties*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10018): as Universal elliptic curve (g=1, n=1 including the nodal boundary; the zero section [s] as a codimension-one cycle)
@@ -711,6 +722,7 @@ Needed by 2 papers (not checked):
 Also: vertex superalgebra; graded vertex algebra; state–field correspondence.  
 A vertex (super)algebra is a (super) vector space V with a vacuum vector |0⟩, a translation operator T and a linear state–field map Y(·,z):V→End(V)[[z,z^{−1}]], Y(a,z)=Σ_n a_{(n)}z^{−n−1}, with a_{(n)}b=0 for n≫0, such that Y(|0⟩,z)=id, Y(a,z)|0⟩∈a+zV[[z]], T|0⟩=0, [T,Y(a,z)]=∂_zY(a,z), and locality (z−w)^N[Y(a,z),Y(b,w)]=0 for N≫0 (super-commutator). Graded versions require homogeneous structure maps; in Joyce’s convention V is Z-graded with T of degree 2 and parity the degree mod 2.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineLieAlgebras §A6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Arkadij Bojko, Woonam Lim, Miguel Moreira, *Virasoro constraints for moduli of sheaves and vertex algebras*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01245-5): as Vertex algebra (Z-graded vertex superalgebras with T:V_•→V_{•+2})

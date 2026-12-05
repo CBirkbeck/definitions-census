@@ -596,6 +596,7 @@ Also: Cylindrical almost complex structure; Symplectization-admissible almost co
 For a contact form α on Y, an almost complex structure J on R×Y is adapted (cylindrical) if it is invariant under R-translation, sends ∂_s to the Reeb vector field R_α, preserves ξ=ker α and is compatible with dα on ξ (dα(v,Jv)>0). For a stable Hamiltonian structure (λ,ω) one requires the same with the associated Reeb field, ker λ in place of ξ and compatibility with ω on ker λ.
 
 Built on: Stable Hamiltonian structure.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [SymplecticFieldTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory) (narrower); [HeegaardFloer §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Adapted almost complex structure (contact symplectizations and page mapping tori with a stable Hamiltonian structure)
@@ -608,6 +609,7 @@ Also: Alexander filtration; a-grading.
 For a doubly pointed Heegaard diagram of a knot, the Alexander grading A on intersection generators is the integer function with A(x)−A(y)=n_z(φ)−n_w(φ) for every Whitney disk φ from x to y, normalized so that knot Floer homology is symmetric under A↦−A. On the full knot complex it is a filtration.
 
 Built on: Heegaard diagram; Domain of a Whitney polygon; Alexander polynomial.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (wider); [CombinatorialHeegaardFloer §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer) (narrower); [CombinatorialHeegaardFloer §Gradings](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer) (narrower).  
 Needed by 3 papers (not checked):
 
 - [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Alexander grading (knots in S³; on grids A=(M_O−M_X−(n−1))/2)
@@ -631,6 +633,7 @@ Also: Basis of arcs; Cut system of arcs.
 For a compact oriented surface S of genus g with r≥1 boundary components, an arc basis is a family of 2g+r−1 pairwise disjoint properly embedded arcs such that cutting S along them yields a single disc. Small push-offs of the arcs moved along ∂S in the direction of its orientation, together with images under the monodromy, give the Heegaard diagram of an open book used for the contact class.
 
 Built on: Open book decomposition.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Arc basis (one boundary component, 2g arcs with boundary-directed push-offs)
@@ -668,6 +671,7 @@ Also: Asymptotically flat initial data; Strongly asymptotically flat initial dat
 A three-dimensional initial data set (Σ,g,k) is asymptotically flat with one end if outside a compact set Σ is diffeomorphic to R³ minus a ball and in these coordinates g_ij−δ_ij=O(|x|^(−q)) and k_ij=O(|x|^(−q−1)) with corresponding decay of derivatives up to a specified order, for a specified rate q. Strong asymptotic flatness (Christodoulou–Klainerman) requires g_ij=(1+2M/|x|)δ_ij+O(|x|^(−3/2)) and k_ij=O(|x|^(−5/2)) with derivatives.
 
 Built on: Vacuum Einstein constraint datum.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PositiveMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower); [PositiveMass §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Stefanos Aretakis, Stefan Czimek, Igor Rodnianski, *The characteristic gluing problem for the Einstein equations and applications*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0030): as Asymptotically flat initial data (q=1 with derivatives to a large order); Strongly asymptotically flat initial data (strong decay with mass M≥0)
@@ -680,6 +684,7 @@ Also: Betti number with field coefficients; Reduced Betti number; Relative Betti
 For a space X and field F, the i-th Betti number is b_i(X;F)=dim_F H_i(X;F). Reduced Betti numbers use reduced homology, relative Betti numbers of a pair (X,A) use relative homology, and the Betti numbers of a group G are those of a classifying space BG.
 
 Built on: Relative homology.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MorseTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory) (narrower); [MorseNovikov §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseNovikov) (narrower); [TopologicalDataAnalysis §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalDataAnalysis) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Betti number with field coefficients (spaces, groups and pairs, arbitrary field coefficients)
@@ -742,7 +747,7 @@ Also: Compact factor; Compact simple factor; Semisimple Lie group without compac
 The Lie algebra of a connected semisimple Lie group G is the direct sum of its simple ideals g=g₁⊕…⊕g_r. A compact factor is a simple ideal of compact type (negative-definite Killing form), or the corresponding connected normal subgroup of G, which is compact; G has no compact factors if no g_i is of compact type.
 
 Built on: Semisimple Lie group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [RealSemisimpleLieGroups §The symmetric space](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Jeremy Kahn, François Labourie, Shahar Mozes, *Surface groups in uniform lattices of some semi-simple groups*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a2): as Compact factor (nontrivial compact simple factor; the theorems assume none occur)
@@ -755,7 +760,7 @@ Also: Generalized compact operator; K_A(E); A-compact operator; Compact Hilbert-
 For Hilbert A-modules E and F, K_A(E,F) is the operator-norm closure of the span of the rank-one operators θ_{x,y}:z↦x⟨y,z⟩ (x∈F, y∈E). K_A(E) is a closed two-sided ideal of L_A(E); its elements need not be compact as Banach-space operators when A is infinite-dimensional.
 
 Built on: Adjointable operator; Hilbert C*-module.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModules §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (same).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModules §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (same); [HilbertModules §Operators](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (same).  
 Needed by 3 papers (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Compact Hilbert module operator (general)
@@ -768,6 +773,7 @@ Also: Supported contact structure; Adapted contact form; Contact form supported 
 A positive contact form λ on a closed oriented three-manifold is supported by (adapted to) an open book decomposition if λ is positive on the oriented binding and dλ is a positive area form on the interior of every page; a cooriented contact structure is supported if it is the kernel of such a form. Equivalently the Reeb field is positively transverse to the pages and tangent to the binding; supported contact structures exist and are unique up to isotopy.
 
 Built on: Open book decomposition; Reeb vector field.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Contact form supported by an open book (contact forms adapted to (S,h))
@@ -780,6 +786,7 @@ Also: Brakke convergence; Weak convergence of Brakke flows; Brakke flow converge
 A sequence of integral Brakke flows (μ^i_t) converges to (μ_t) if μ^i_t→μ_t weakly as Radon measures for every t, and for almost every t some subsequence (depending on t) of the associated integral varifolds converges as varifolds to the varifold associated with μ_t. Brakke's compactness theorem provides such subsequential limits under local mass bounds.
 
 Built on: Brakke flow; Varifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Brakke convergence (integral Brakke flows, with representative and exceptional-time conventions delegated to the paper's source)
@@ -816,6 +823,7 @@ Needed by 3 papers (not checked):
 Also: m-dimensional density; Upper density Θ^{*m}(μ,x); Lower density Θ_*^m(μ,x).  
 For a measure μ on R^n (or a metric space), a point x and m≥0, the upper and lower m-dimensional densities are Θ^{*m}(μ,x)=limsup_{r→0+}μ(B(x,r))/(α(m)r^m) and Θ_*^m(μ,x)=liminf_{r→0+}μ(B(x,r))/(α(m)r^m), where α(m) is the Lebesgue measure of the unit ball of R^m; Θ^m(μ,x) is their common value when they agree. For a set A one takes μ=H^m⌞A.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §Balls and densities](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
 Needed by 3 papers (not checked):
 
 - [Ulrich Menne, Christian Scharrer, *A priori bounds for geodesic diameter. Part III. A Sobolev–Poincaré inequality and applications to a variety of geometric variational problems*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0051): as Density of a measure (Radon measures on R^n, in particular varifold weights)
@@ -828,6 +836,7 @@ Also: Energy of a map; Energy density; e(u); Dirichlet energy of a map.
 For a W^{1,2} (or smooth) map u:(M,g)→(N,h) the energy density is |du|²_{g,h}=Σ_ih(du(e_i),du(e_i)) for a g-orthonormal frame (e_i), and the Dirichlet energy is E(u)=½∫_M|du|²dv_g. Many sources (Eells–Sampson) put the factor ½ into the density, e(u)=½|du|².
 
 Built on: Sobolev space of maps into a manifold; Pointwise norm of a tensor.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HeegaardFloer §4.6c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [Surfaces §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/Surfaces) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Mikhail Karpukhin, Daniel Stern, *Existence of harmonic maps and eigenvalue optimization in higher dimensions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01247-3): as Dirichlet energy (E(u)=½∫|du|² on Sobolev maps); Energy density (e(u)=|du|² without the factor ½)
@@ -840,6 +849,7 @@ Also: U-map; U map in embedded contact homology; U_ECH.
 For a generic point z of ℝ×M not on a trivial cylinder, U_z:ECC(M,λ,J)→ECC(M,λ,J) counts ECH-index-two J-holomorphic currents from α to β passing through z, with no further quotient by translation. It is a chain map of degree −2 whose action on ECH is independent of z within a component of M and of the other choices.
 
 Built on: Embedded contact homology; ECH index; Pseudoholomorphic current.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Embedded contact homology U-map (mod-two counts)
@@ -852,6 +862,7 @@ Also: Elliptic fibration; Relatively minimal elliptic surface.
 An elliptic surface is a compact complex surface X with a proper surjective holomorphic map π:X→C onto a compact Riemann surface whose general fibre is a smooth connected curve of genus one; singular and multiple fibres are allowed. It is relatively minimal if no fibre contains a smooth rational curve of self-intersection −1.
 
 Built on: Genus of a surface.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [NeronModelsAndSemistableAbelianVarietiesPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower).  
 Needed by 3 papers (not checked):
 
 - [David Baraglia, Hokuto Konno, *Irreducible 4-manifolds can admit exotic diffeomorphisms*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0040): as Elliptic surface (relatively minimal, over a compact complex curve)
@@ -864,6 +875,7 @@ Also: ECH; Embedded contact chain complex; ECC; Hat embedded contact homology; E
 For a closed oriented three-manifold with nondegenerate contact form λ and generic admissible J on ℝ×M, ECC(M,λ,J) is the free F₂-module on admissible orbit sets, with ⟨∂α,β⟩ the count of ECH-index-one J-holomorphic currents from α to β modulo ℝ-translation; its homology ECH(M,ξ) depends only on ξ=ker λ and splits over H₁(M). The hat version is the homology of the mapping cone of the U-map on ECC.
 
 Built on: Orbit set; ECH index; Pseudoholomorphic current; Admissible almost complex structure on a symplectization; Nondegenerate periodic orbit; ECH U-map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Embedded contact chain complex (chain complex, summed over all orbit homology classes, F₂); Embedded contact homology (homology ECH(M,ξ), all classes)
@@ -913,6 +925,7 @@ Needed by 3 papers (not checked):
 Also: Clique complex; Flag simplicial complex; Flag completion of a graph.  
 A simplicial complex is a flag complex if every finite set of pairwise adjacent vertices spans a simplex. It is then the clique complex of its 1-skeleton.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Flag complex (general)
@@ -925,6 +938,7 @@ Also: Cylinder in a flat surface; Euclidean cylinder; Cylinder in a half-transla
 A flat cylinder is the Euclidean surface (R/cZ)×(0,h) of circumference c and height h. In a translation or half-translation surface a cylinder is an isometrically embedded flat cylinder foliated by parallel closed geodesics; a maximal cylinder has boundary made of saddle connections, and its modulus is h/c.
 
 Built on: Half-translation surface; Saddle connection.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MathematicalBilliards §12.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards); [ComplexCurveModuli §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli).  
 Needed by 3 papers (not checked):
 
 - [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Flat cylinder (horizontal core curves)
@@ -937,6 +951,7 @@ Also: Symplectic flux; Flux; Flux of a symplectomorphism; Zero-flux condition.
 For a symplectic isotopy (ψ_t) from the identity of (M,ω), generated by X_t, Flux(ψ)=[∫_0^1ι_{X_t}ω dt]∈H¹(M;R); it depends only on the homotopy class of the path and defines a homomorphism from the universal cover of Symp_0(M). For a single symplectomorphism h of a surface one also uses the map on ker(h_*−1)⊂H₁(S;Z), [ζ]↦∫_Dω for a 2-chain D with ∂D=ζ−h(ζ).
 
 Built on: Integral of a differential form.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HamiltonianReduction §R1a.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction) (narrower); [HamiltonianReduction §R1a.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Symplectic flux (single-map flux of a page symplectomorphism on ker(h_*−1))
@@ -962,6 +977,7 @@ Also: Gaussian density; Huisken density.
 For a Brakke flow (μ_t) in R^N and a spacetime point X=(x,t), Θ(X,r)=F_(x,r²)(μ_(t−r²)) is the Gaussian area of the slice at time t−r² with centre x and scale r². By Huisken's monotonicity formula (a theorem) Θ(X,r) is monotone in r, and the Gaussian density is Θ(X)=lim_(r↓0)Θ(X,r).
 
 Built on: Gaussian area; Brakke flow.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Gaussian density (Brakke flows in R^(n+1))
@@ -973,6 +989,7 @@ Needed by 3 papers (not checked):
 A geodesic lamination on a complete hyperbolic surface is a closed subset that is a disjoint union of complete simple geodesics, its leaves. Equivalently, its lift to H is a Γ-invariant closed family of pairwise noncrossing complete geodesics, each determined by its two ideal endpoints.
 
 Built on: Hyperbolic Riemann surface.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [TeichmullerGeometry §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry).  
 Needed by 3 papers (not checked):
 
 - [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Geodesic lamination (possibly infinite-type hyperbolic surfaces)
@@ -984,6 +1001,7 @@ Needed by 3 papers (not checked):
 Also: Grassmann manifold; Gr_k(V); Real Grassmann manifold; real analytic structure on Gr(l,d)(R); X_l(R).  
 For a real vector space V of dimension n and 0≤k≤n, the Grassmannian Gr_k(V) is the set of k-dimensional linear subspaces, a compact smooth manifold of dimension k(n−k) with charts given by graphs of linear maps E→E′ into a complement E′ of E. It carries the tautological rank-k bundle with fibre E over E.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TopologicalKTheory §T1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (same); [Varifolds §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Grassmannian (real Grassmannians of a finite-dimensional Euclidean space)

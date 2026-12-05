@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: rational function defined at a point; regular rational function at a point.  
 An element R of the rational function field K(z_1,…,z_n) is regular (defined) at α∈K̄^n if R=p/q with polynomials p,q and q(α)≠0; its value R(α)=p(α)/q(α) does not depend on the representation. Since K[z] is a UFD this holds exactly when the reduced denominator does not vanish at α; for matrices apply it entrywise.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Boris Adamczewski, Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.1): as Rational function regular at a point (n variables over Q̄; entrywise for matrices)
@@ -17,6 +18,7 @@ Also: Rational section; Meromorphic section.
 A rational section of a line bundle L on an integral scheme X is a section of L over a dense open subset, two sections being identified if they agree on a smaller dense open subset; equivalently an element of the stalk of L at the generic point. A nonzero rational section s has a Cartier divisor div(s) computed from the orders of the local functions s/e for nonvanishing local frames e.
 
 Built on: Cartier divisor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchemeAndStackFoundations §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [ComplexComparisonPartII §C5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII); [JacobianChallenge §A.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge).  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Rational section (algebraic line bundles on complex varieties; divisor via local trivializations)
@@ -27,6 +29,7 @@ Also: rational map; rational function as a dynamical system; endomorphism of P^1
 Over a field K, a rational map f: P^1→P^1 is given by a pair (F_0,F_1) of homogeneous polynomials in K[X,Y] of the same degree with no common zero over K̄ (nonzero resultant), modulo simultaneous scaling by K^×, via [x:y]↦[F_0(x,y):F_1(x,y)]; in an affine coordinate it is a reduced fraction p(z)/q(z)∈K(z). The nonconstant ones are exactly the finite morphisms P^1→P^1.
 
 Built on: Projective space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamics §0.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same); [ArithmeticDynamics §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
 Needed by 1 paper (not checked):
 
 - [Niki Myrto Mavraki, Harry Schmidt, *On the dynamical Bogomolov conjecture for families of split rational maps*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0041): as Rational map (self-maps of P^1 over a field)
@@ -37,6 +40,7 @@ Also: Geometrically rational variety; k-rational variety.
 An integral variety X over a field k is rational if it is birational over k to projective space P^n_k with n=dim X; it is geometrically rational if X_{k̄} is rational over an algebraic closure k̄. Stable rationality and unirationality are weaker variants.
 
 Built on: Birational morphism.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §4.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII); [WeilConjectures §7.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures); [EnriquesSurfacesAndIntegralNonexistence §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence).  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Geometrically rational variety (geometric rationality of the geometric generic fibre of a family)
@@ -76,6 +80,7 @@ Also: analytic submanifold; connected analytic submanifold.
 A subset M of a real-analytic manifold X is an embedded analytic submanifold of dimension m if each point of M has an analytic chart of X in which M is an open subset of a coordinate m-plane; equivalently M is locally the image of an open subset of R^m under an analytic embedding. It is itself an analytic manifold and so carries a Lebesgue measure class.
 
 Built on: Lebesgue measure class on a smooth manifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealAnalyticGeometry §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Nicolas de Saxcé, *Rational approximations to linear subspaces*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.2): as Analytic submanifold (connected analytic submanifolds of the real Grassmannian, with 'almost every' in the Lebesgue class)
@@ -86,6 +91,7 @@ Also: a_M; a_P; a_M^*; real character space; Hom_Z(X^*(M)_F,R).
 For a connected reductive group M over a field F, a_M=Hom_Z(X^*(M)_F,R) is the real vector space dual to the lattice X^*(M)_F of F-rational characters of M, and a_M^*=X^*(M)_F⊗_Z R is its dual; for a parabolic P with Levi factor M one writes a_P=a_M. Restriction of characters to the split component A_M identifies a_M^* with X^*(A_M)⊗R, and for standard Levi subgroups M₀⊆M there are canonical decompositions a_{M₀}=a_{M₀}^M⊕a_M (and dually), used to project roots and coroots.
 
 Built on: Parabolic subgroup; Levi quotient; Split component of a reductive group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdelicAlgebraicGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (same); [AdelicAlgebraicGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Real character space (a_P and a_P^* for standard parabolics, with the decompositions relative to a₀)
@@ -177,6 +183,7 @@ Also: reduced special fibre X^red; reduction functor.
 For a small v-sheaf X, its reduction X^red is the sheaf on perfect F_p-schemes (for the scheme-theoretic v-topology) given by X^red(Spec A)=Hom(Spec(A)^⋄, X), where Spec(A)^⋄ sends Spa(R,R^+) to Hom(A,R^+). The functor X↦X^red is right adjoint to Z↦Z^⋄; for the v-sheaf of a formal scheme it recovers the perfection of the reduced special fibre.
 
 Built on: Small v-sheaf; Associated diamond; Perfection of a scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiamondsAndVStacksPartII §D8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacksPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, João Lourenço, *Tubular neighborhoods of local models*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0028): as Reduction of a v-sheaf (general small v-sheaves)
@@ -187,6 +194,7 @@ Also: Reduction of b to a Levi subgroup; Reduction of b to a parabolic subgroup.
 For b∈G(F̆) and a subgroup M of G (a standard Levi or parabolic subgroup), a reduction of b to M is a pair (b_M,g) with g∈G(F̆) and b_M=g^(−1)bσ(g)∈M(F̆), modulo (b_M,g)∼(h^(−1)b_Mσ(h),gh) for h∈M(F̆). Its class [b_M]∈B(M) maps to [b]∈B(G).
 
 Built on: Kottwitz set; Levi quotient; Completed maximal unramified extension.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeckeStacksAndLocalShtukasPartII §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII); [HeckeStacksAndLocalShtukasPartII §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII); [AdmissiblePairsAndPadicHodgeStructures §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdmissiblePairsAndPadicHodgeStructures).  
 Needed by 1 paper (not checked):
 
 - [Eva Viehmann, *On Newton strata in the BdR+-Grassmannian*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0005): as Reduction of a σ-conjugacy class (Levi and parabolic subgroups)
@@ -258,6 +266,7 @@ Needed by 1 paper (not checked):
 Also: Simple continued fraction; Even continued fraction expansion.  
 The regular continued fraction [a_0;a_1,a_2,…] of a real x has a_0=⌊x⌋ and partial quotients a_i≥1 obtained by iterating x_{i+1}=1/(x_i−⌊x_i⌋), so that x=a_0+1/(a_1+1/(a_2+⋯)). Irrationals have a unique infinite expansion; a rational has exactly two finite expansions, [a_0;…,a_k] with a_k≥2 (or k=0) and [a_0;…,a_k−1,1], whose lengths have opposite parity, so one may single out the even-length one.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometricTopology §4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [James Rickards, Katherine E. Stange, *Reciprocity obstructions in semigroup orbits in SL(2,Z)*, Duke Mathematical Journal 174 (2025), no. 15](https://doi.org/10.1215/00127094-2025-0017): as Even continued fraction (finite expansions of rationals with an even number of entries including a_0; formal 1/0=[0;0])
@@ -288,6 +297,7 @@ Also: nonsingular point of a Mahler system.
 For a T-Mahler system f(Tz)=A(z)f(z) over Q̄(z), a point α∈(Q̄^×)^n is regular if, for every k≥0, A is regular at T^kα and det A(T^kα)≠0; equivalently A and A^{−1} are both defined along the forward orbit of α under the monomial map.
 
 Built on: Linear Mahler system; Rational function regular at a point.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DiophantineApproximationAndTranscendence §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Boris Adamczewski, Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.1): as Regular point of a Mahler system (algebraic points with nonzero coordinates)
@@ -422,6 +432,7 @@ Also: W(P,Q); W(a_P,a_Q); Ω(a_P,a_Q); relative Weyl transporter; W(M,M').
 Let G be a connected reductive group over a field F with fixed minimal parabolic P₀⊇M₀, and let P,Q be standard parabolic subgroups with standard Levi factors M_P,M_Q. W(P,Q) is the set of cosets wM_P(F), w∈G(F), with wM_Pw^{-1}=M_Q (equivalently, elements of the relative Weyl group N_{G(F)}(M₀)/M₀(F) conjugating M_P to M_Q, modulo the Weyl group of M_P); each induces a linear isomorphism a_P→a_Q and transports characters of M_P(A) to M_Q(A) by conjugation. W(P₀,P₀) is the relative Weyl group, and composition is given by multiplying representatives.
 
 Built on: Weyl group of a reductive group; Parabolic subgroup; Levi quotient; Real Harish-Chandra space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AutomorphicSpectralTheoryPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Relative Weyl transporter (standard parabolics of a reductive group over a global field; cosets wM_P(F) in G(F))
@@ -627,6 +638,7 @@ Also: convergent power series; K{z−a}.
 For a subfield K⊂C and a∈C^n, K{z−a} is the subring of K[[z−a]] of series converging on some open polydisc about a. For K=C it is the local ring O_{C^n,a} of germs of holomorphic functions; each element defines an analytic germ at a, whose value at a is the constant term.
 
 Built on: Analytic germ.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ComplexKahlerGeometry §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry); [ComplexComparisonPartII §C-1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII); [DiophantineApproximationAndTranscendence §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence).  
 Needed by 1 paper (not checked):
 
 - [Boris Adamczewski, Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.1): as Convergent power series (subfields K⊂C, several variables; Q̄{z} means convergence near 0)
@@ -637,6 +649,7 @@ Also: singular hyperplane; root hypersurface.
 For a standard parabolic P of a reductive group over a global field, a root hyperplane in the complex parameter space a_{P,C}^* is an affine hyperplane {λ:⟨λ,α^∨⟩=c}, c∈C, where α is a (relative) root and α^∨ its coroot. Over a function field, where the unramified parameters form a complex torus, the analogue is the hypersurface {λ: λ(α*)=c}, c∈C^×, for the coroot-direction element α* of M(A)/M(A)¹. A meromorphic family has singularities along root hyperplanes if it is holomorphic off a locally finite (in the torus case, finite) union of such hyperplanes.
 
 Built on: Real Harish-Chandra space; Relative root system; Unramified automorphic character; Meromorphic function with values in a locally convex space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AutomorphicSpectralTheory §1.15a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory); [AutomorphicSpectralTheory §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory); [AutomorphicSpectralTheory §0.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory).  
 Needed by 1 paper (not checked):
 
 - [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Root hyperplane (affine hyperplanes in a_{P,C}^* for number fields; hypersurfaces in the parameter torus for function fields)
@@ -698,6 +711,7 @@ Also: Saturated morphism; Integral morphism of log schemes.
 A homomorphism of integral monoids u:P→Q is integral if for every homomorphism P→P′ to an integral monoid the pushout Q⊕_P P′ is integral, and saturated if it is integral and these pushouts are saturated whenever P′ is saturated. A morphism of fs log schemes f:X→Y is integral (resp. saturated) if for every geometric point x of X the induced map of characteristic monoids M̄_{Y,f(x)}→M̄_{X,x} is integral (resp. saturated); this is a condition on the homomorphism, not only on the monoids.
 
 Built on: Logarithmic structure; Fine saturated monoid.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CrystallineCohomology §CR.5:log-algebra.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tongmu He, *Perfectoidness via Sen theory and applications to Shimura varieties*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1060): as Saturated morphism of log schemes (general, fs log schemes)
@@ -718,6 +732,7 @@ Also: σ_a; Scaling matrix.
 For a cofinite Fuchsian group Γ⊂PSL_2(R) and a cusp a with stabilizer Γ_a, a scaling matrix is σ_a∈PSL_2(R) with σ_a(∞)=a and σ_a^{−1}Γ_aσ_a equal to the group of integer translations z↦z+n. It is unique up to right multiplication by a real translation z↦z+α, which multiplies the n-th Fourier coefficient at a by e(nα).
 
 Built on: Cusp of a modular curve; Hyperbolic orbifold.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FuchsianOrbifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifolds); [MaassForms §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms); [MaassForms §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms).  
 Needed by 1 paper (not checked):
 
 - [Alexandru Pascadi, *Large sieve inequalities for exceptional Maass forms and the greatest prime factor of $n^2+1$*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10025): as Scaling matrix of a cusp (cusps of Γ_0(q))
@@ -788,6 +803,7 @@ Also: n-Selmer rank; ℓ^∞-Selmer corank; ℓ^∞-Selmer rank.
 For an abelian variety A over a global field K and n≥1, the n-Selmer rank r_n(A/K) is the largest r such that (Z/n)^r embeds in Sel_n(A/K)/κ(A(K)_tors), κ the Kummer map; for n=ℓ prime it equals dim_{F_ℓ}Sel_ℓ(A/K)−dim_{F_ℓ}A(K)[ℓ]. The sequence r_{ℓ^k} is nonincreasing and its limit r_{ℓ^∞}(A/K) is the Z_ℓ-corank of the ℓ^∞-Selmer group; each r_n bounds the Mordell–Weil rank from above.
 
 Built on: Selmer group of an abelian variety; Kummer map; Corank of a discrete module; Mordell–Weil rank.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticStatisticsPartVII §Smith selmer rank limit equals corank](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVII) (narrower); [ArithmeticStatisticsPartVII §P infinity selmer corank distribution in twist families](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Smith, *The distribution of ℓ^{∞}-Selmer groups in degree ℓ twist families I*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1062): as Selmer rank (n-Selmer ranks and ℓ^∞-Selmer corank of abelian varieties over number fields)
@@ -938,6 +954,7 @@ Needed by 1 paper (not checked):
 Also: δ-separated set; 1-separated set.  
 A subset S of a metric space (here R) is δ-separated if any two distinct points of S are at distance at least δ.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SieveMethodsAndPrimePatterns §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SieveMethodsAndPrimePatterns) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Larry Guth, James Maynard, *New large value estimates for Dirichlet polynomials*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.6): as Separated set (subsets of R with δ=1, non-strict inequality)
@@ -981,6 +998,7 @@ Also: N(G); Newton set; Rational cocharacter conjugacy space.
 For a connected reductive group G over F, let D be the protorus with character group Q. N(G)=(Hom_F̄(D,G_F̄)/G(F̄))^Γ is the set of Γ-stable G(F̄)-conjugacy classes of rational cocharacters (slope homomorphisms). Through a quasi-split inner form H with maximal split torus A and Borel subgroup B it is identified with the B-dominant elements of X_*(A)_Q, independently of the inner twisting.
 
 Built on: Protorus; Inner form; Cocharacter; Maximal split torus.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BunGAndNewtonStrata §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (same).  
 Needed by 1 paper (not checked):
 
 - [Eva Viehmann, *On Newton strata in the BdR+-Grassmannian*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0005): as Rational cocharacter conjugacy space (general; identified with dominant rational cocharacters of A)
@@ -1010,6 +1028,7 @@ Needed by 1 paper (not checked):
 Also: Prime minus one; Prime plus one.  
 A shifted prime is an integer of the form p+h, where p runs over primes and h is a fixed nonzero integer shift; the standard cases are p−1 and p+1. The set of shifted primes P+h is studied as a set of differences or recurrence times.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Green, *On Sárközy’s theorem for shifted primes*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1036): as Shifted prime (shift −1, including 1=2−1)

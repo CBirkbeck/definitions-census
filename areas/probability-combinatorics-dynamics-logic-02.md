@@ -8,6 +8,7 @@ Also: Curvature measure; Mixed first-Chern measure; c₁(L̄₁)⋯c₁(L̄_q); 
 For a q-dimensional subvariety Y and semipositive metrized line bundles L̄₁,…,L̄_q, the Chambert-Loir measure c₁(L̄₁) ∧ ⋯ ∧ c₁(L̄_q) on Y_v^an is a positive measure of total mass (L₁⋯L_q | Y). At an archimedean place it is the Bedford–Taylor product of the curvature currents dd^c(−log‖e‖) of local frames e; at a non-archimedean place, for model metrics from models ℒ_i of L_i^{e_i}, it is Σ_V m_V (ℒ₁⋯ℒ_q | V)/(e₁⋯e_q) δ_{x_V} over the irreducible components V of the special fibre of the model of Y, with multiplicities m_V and divisorial points x_V, and it extends to semipositive metrics by continuity.
 
 Built on: Semipositive metric; Berkovich analytification; Bedford–Taylor product; Intersection product; Model of a variety.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TropicalAndBerkovichArithmetic §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [TropicalAndBerkovichArithmetic §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArithmeticDynamics §4.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [HeightsRationalPointsAndObstructions §5.17b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [ArithmeticDynamics §4.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Curvature measure (archimedean curvature products and non-archimedean Dirac sums at divisorial points)
@@ -30,6 +31,7 @@ Needed by 2 papers (not checked):
 Also: Closed sesquilinear form; Closed form; Closed semibounded quadratic form; Closed form bounded below.  
 A densely defined Hermitian sesquilinear form q, nonnegative or bounded below, on a Hilbert space is closed if its domain D(q) is complete for the form norm (‖u‖² + q(u, u))^{1/2}. By Kato's representation theorem a closed nonnegative form determines a unique nonnegative self-adjoint operator H with D(H) ⊆ D(q) and q(u, v) = ⟨Hu, v⟩ for u ∈ D(H), v ∈ D(q); conversely each such H has a unique closed form, with domain D(H^{1/2}).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [UnboundedOperators §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (same).  
 Needed by 2 papers (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Closed quadratic form (nonnegative forms and their associated positive self-adjoint operators)
@@ -41,6 +43,7 @@ Also: coarse Lyapunov space E^λ; coarse Lyapunov foliation W^λ; Coarse Lyapuno
 For an ℝᵏ- or ℤᵏ-action with an ergodic invariant measure and a coarse Lyapunov exponent λ, the coarse Lyapunov distribution E^λ(x) is the sum of the Oseledets spaces E_χ(x) over the functionals χ in λ. Equivalently it is the intersection of the stable distributions of the elements a with λ(a)<0. For Anosov or totally partially hyperbolic actions these spaces are Hölder continuous and integrate to Hölder foliations with smooth leaves.
 
 Built on: Coarse Lyapunov exponent; Oseledets splitting; Foliation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Coarse Lyapunov distribution (totally partially hyperbolic ℝᵏ-action, TX=Eᶜ⊕⨁_λE^λ, with foliations W^λ)
@@ -52,6 +55,7 @@ Also: coarse Lyapunov functional; coarse weight; the set Δ of coarse Lyapunov c
 For a C¹ action of ℝᵏ or ℤᵏ preserving an ergodic probability measure, a coarse Lyapunov exponent is a class of nonzero Lyapunov functionals χ: ℝᵏ→ℝ under positive proportionality (χ~cχ′ with c>0). Each class λ has a common kernel hyperplane ker λ and a positive half-space. Δ denotes the finite set of classes.
 
 Built on: Lyapunov exponent.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Coarse Lyapunov functional (ℝᵏ-action preserving volume)
@@ -62,6 +66,7 @@ Needed by 2 papers (not checked):
 Also: conformal removability; CH-removable set; removable set for conformal homeomorphisms.  
 A set K⊆ℂ, usually compact, is conformally removable if every homeomorphism φ:ℂ→ℂ that is conformal on ℂ∖K is conformal on ℂ, and hence complex affine. In the relative version, for a domain D and a relatively closed X⊆D, every homeomorphism of D onto its image that is conformal on D∖X is conformal on D.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Conformally removable set (global and relative versions, for SLE ranges)
@@ -72,6 +77,7 @@ Needed by 2 papers (not checked):
 Also: cone point; cone-angle singularity.  
 A point p of a surface whose punctured neighbourhood has a flat metric isometric to a punctured neighbourhood of the apex of a Euclidean cone of total angle θ>0, the cone angle. On translation surfaces θ=2π(r+1) with integer r≥0, realised by the (r+1)-fold cyclic branched cover of a disc, i.e. the flat structure of z^r dz at 0. r=0 is a regular (marked) point.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MathematicalBilliards §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Conical singularity (translation-surface cone angles 2π(r+1))
@@ -83,6 +89,7 @@ Also: Gödel's L; Constructible hierarchy; L_α.
 The constructible hierarchy is L₀ = ∅, L_{α+1} = Def(L_α) and L_γ = ⋃_{α<γ} L_α for limit γ; the constructible universe L is the class of sets lying in some L_α. It is the smallest inner model of ZF containing all ordinals, and it satisfies ZFC and GCH.
 
 Built on: Definable power set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Márk Poór, Assaf Rinot, *A Shelah group in ZFC*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.5): as Constructible universe (general)
@@ -93,6 +100,7 @@ Needed by 2 papers (not checked):
 Also: metric continuum; nondegenerate continuum.  
 A continuum is a nonempty compact connected metrizable space; it is nondegenerate if it has more than one point. Some authors replace metrizable by Hausdorff, and some include nondegeneracy in the definition.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PDE §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [StochasticCalculus §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus); [PoincareBendixson §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson).  
 Needed by 2 papers (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Continuum (metric continua; the paper does not exclude a one-point space)
@@ -126,6 +134,7 @@ Needed by 2 papers (not checked):
 Also: Hölder differentiability class; C^{k,α} regularity; C^{k+α} regularity; Differentiability class.  
 For real r ≥ 0 write r = k + α with k an integer and 0 ≤ α < 1. A map between open subsets of Euclidean spaces, or between manifolds in charts, is of class Cʳ if it is k times continuously differentiable and, when α > 0, its kth derivative is locally α-Hölder; for integer r this is the usual Cᵏ class, and C^∞ means Cᵏ for every k. On a compact domain the Hölder bounds may be taken uniform after extending to a neighbourhood.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HolderMapsBetweenManifolds §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HolderMapsBetweenManifolds) (same); [HolderMapsBetweenManifolds §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HolderMapsBetweenManifolds) (narrower); [SemiRiemannianFoundations §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Differentiability class (integer and noninteger r on a closed disk; the hypothesis r>1 means C^{1+α} for some α>0)
@@ -136,6 +145,7 @@ Needed by 2 papers (not checked):
 Also: Semialgebraic complexity; Description complexity; Complexity of a semialgebraic set; Semialgebraic set of complexity at most E.  
 A semialgebraic set S ⊆ ℝ^d has description complexity at most D if d ≤ D and S is defined by a Boolean combination of at most D polynomial equations and inequalities, each polynomial of degree at most D. It bounds a presentation, not a canonical invariant, and ignores the size of coefficients.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SieveMethodsAndPrimePatterns §0.11a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SieveMethodsAndPrimePatterns) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Description complexity (bound on a given presentation, including the ambient dimension)
