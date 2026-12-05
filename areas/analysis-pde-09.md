@@ -724,6 +724,7 @@ Also: UMTC.
 A unitary modular tensor category is a modular tensor category that is also a C*-tensor category with unitary braiding, the ribbon structure (twist) being the canonical unitary one determined by the braided C*-structure.
 
 Built on: Modular tensor category; Braided C*-tensor category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Unitary modular tensor category (general)
@@ -734,6 +735,7 @@ Also: Unitary V-module; Unitarizable module.
 A module W over a unitary VOA (V,θ) is unitary if it carries a positive-definite inner product with Y_W(v,z)^†=Y_W(e^{zL_1}(−z^{−2})^{L_0}θv,z^{−1}) for all v∈V (adjoints taken modewise), and unitarizable if such an inner product exists. Then L_n^†=L_{−n}, the L_0-grading is orthogonal and W(s)=0 for s<0.
 
 Built on: Unitary vertex operator algebra; Module over a vertex operator algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Unitary module over a unitary vertex operator algebra (general)
@@ -744,6 +746,7 @@ Also: Unitary VOA; PCT operator.
 A unitary VOA is a VOA V with a positive-definite Hermitian inner product ⟨·|·⟩ normalized by ⟨Ω|Ω⟩=1 and an antilinear VOA automorphism θ (the PCT operator) such that ⟨Y(v,z)u|w⟩=⟨u|Y(e^{zL_1}(−z^{−2})^{L_0}θv,z^{−1})w⟩ for all u,v,w∈V. Then L_n^†=L_{−n} and the L_0-grading is orthogonal.
 
 Built on: Vertex operator algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Unitary vertex operator algebra (general)
@@ -764,6 +767,7 @@ Needed by 1 paper (not checked):
 Also: Universal cover of SL₂(R); SL₂(R)-tilde; Universal covering group of PSL₂(R).  
 The universal covering group of SL(2,R), equivalently of PSL(2,R): a connected, simply connected Lie group with center ≅Z that is not a matrix group. It can be realized as the group of homeomorphisms g of R lifting elements A∈PSL(2,R), i.e. π∘g=A∘π for the universal covering π:R→P¹(R). It acts on R by these homeomorphisms.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (wider); [BridgelandStability §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (wider).  
 Needed by 1 paper (not checked):
 
 - [Javier Parcet, Mikael de la Salle, Eduardo Tablate, *The local geometry of idempotent Schur multipliers*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.6): as Universal covering group of PSL_2(R) (realized by lifts of the projective action; model domain {g: g·0>0})
@@ -784,6 +788,7 @@ Needed by 1 paper (not checked):
 Also: Suspension; Cone CY; SY.  
 For a topological space Y, the cone is CY=Y×[0,1]/(Y×{0}) and the unreduced suspension is SY=CY/(Y×{1}), i.e. Y×[0,1] with Y×{0} and Y×{1} each collapsed to a point.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AlgebraicTopology §8.11b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregory Berkolaiko, Igor Zelenko, *Morse inequalities for ordered eigenvalues of generic self-adjoint families*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01284-y): as Suspension (both the cone CY and the suspension SY)
@@ -793,6 +798,7 @@ Needed by 1 paper (not checked):
 Also: Vacuum set; Set of wells.  
 For a nonnegative potential V:R^k→[0,∞) with inf V=0, the vacuum manifold (set of wells) is Σ=V^{-1}(0), the set of global minimizers of V. In Ginzburg–Landau-type problems it is a smooth compact submanifold (e.g. a circle), while for multi-well potentials it is a finite set.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fabrice Bethuel, *Asymptotics for 2-dimensional vectorial Allen-Cahn systems*, Acta Mathematica 234 (2025), no. 2](https://doi.org/10.4310/acta.2025.v234.n2.a1): as Vacuum set (finite set with at least two points)
@@ -803,6 +809,7 @@ Also: Total variance; Trace of the covariance; Variance of a vector-valued law.
 For a Borel probability measure ρ on R^d (or a Hilbert space) with finite second moment, var(ρ)=∫|x−[ρ]|²dρ(x)=∫|x|²dρ−|[ρ]|², where [ρ] is its barycentre. It is the scalar trace of the covariance matrix, not the covariance matrix itself; for d=1 it is the usual variance of a real random variable with law ρ.
 
 Built on: Barycentre of a probability measure.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DifferentialEntropyAndEntropyPower §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialEntropyAndEntropyPower); [StochasticOrders §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticOrders); [MathematicalStatisticsSemiparametric §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsSemiparametric).  
 Needed by 1 paper (not checked):
 
 - [Karol Bołbotowski, Guy Bouchitté, *KANTOROVICH–RUBINSTEIN DUALITY THEORY FOR THE HESSIAN*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0065): as Variance (laws on R^d, scalar trace-of-covariance convention)
@@ -813,6 +820,7 @@ Also: VOA; Conformal vertex algebra.
 A vertex operator algebra is a Z-graded complex vector space V=⊕_nV(n) with dim V(n)<∞ and V(n)=0 for n≪0, a vacuum Ω∈V(0), a conformal vector ν∈V(2) and a state-field map v↦Y(v,z)=Σ_nv_(n)z^{−n−1}, v_(n)∈End V, such that Y(u,z)v has finitely many negative powers of z, Y(Ω,z)=id, Y(v,z)Ω→v as z→0 and the Jacobi identity holds. The modes L_n=ν_(n+1) satisfy the Virasoro relations with a central charge c, L_0 acts on V(n) by n, and Y(L_{−1}v,z)=d/dz Y(v,z).
 
 Built on: Virasoro algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AffineLieAlgebras §A6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower); [AffineLieAlgebras §A6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Vertex operator algebra (general; the theorems concern unitary, simple (CFT-type), regular VOAs)
@@ -822,6 +830,7 @@ Needed by 1 paper (not checked):
 An action α:G↷A very strongly absorbs an action δ:G↷D on a unital C*-algebra if the equivariant first-factor embedding id_A⊗1_D:(A,α)→(A⊗D,α⊗δ) is strongly asymptotically unitarily equivalent to a cocycle conjugacy. It strengthens tensorial absorption (α cocycle conjugate to α⊗δ).
 
 Built on: Strong asymptotic unitary equivalence; Tensor product action; Cocycle conjugacy; Tensorial absorption.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Very strong absorption (general)
@@ -831,6 +840,7 @@ Needed by 1 paper (not checked):
 Actions α:G↷A and β:G↷B are very strongly cocycle conjugate if there is a cocycle conjugacy (φ,u):(A,α)→(B,β) that is proper (u takes values in U(1+B) and is norm continuous) and whose cocycle is an asymptotic coboundary: a norm-continuous path w:[0,∞)→U(1+B) satisfies max_{g∈K}‖u_g−w_tβ_g(w_t)*‖→0 as t→∞ for every compact K⊂G. No condition w_0=1 is imposed.
 
 Built on: Cocycle conjugacy; Cocycle morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Very strong cocycle conjugacy (general)
@@ -841,6 +851,7 @@ Also: Virtually isomorphic; Existence of a bifinite bimodule.
 Tracial von Neumann algebras M and N are virtually isomorphic if there is a nonzero bifinite Hilbert M–N-bimodule. For II₁ factors this amounts to a finite-index embedding of M into an amplification of N, so it is a stable-isomorphism-up-to-finite-index relation.
 
 Built on: Bifinite bimodule; Amplification of a II₁ factor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Virtual isomorphism of tracial von Neumann algebras (nonzero bifinite bimodule, without requiring the target to be a factor or the bimodule faithful)
@@ -851,6 +862,7 @@ Also: Averaged L^p norm; Underlined norm ‖·‖_{L̲^p(U)}; Normalized integra
 For a measurable U⊂R^d of finite positive measure, ⨍_Uf=|U|^{−1}∫_Uf and the volume-normalized Lebesgue norm is ‖f‖_{L̲^p(U)}=(⨍_U|f|^p)^{1/p} (the essential supremum for p=∞). Volume-normalized Sobolev norms combine these with powers of |U|^{1/d} making them dilation invariant, e.g. ‖f‖_{H̲¹(U)}=|U|^{−1/d}‖f‖_{L̲²(U)}+‖∇f‖_{L̲²(U)}, and averages over finite index sets are written in the same way.
 
 Built on: Sobolev space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PDE §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [PDE §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [SchattenClassesAndSchurMultipliers §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchattenClassesAndSchurMultipliers).  
 Needed by 1 paper (not checked):
 
 - [Scott Armstrong, Tuomo Kuusi, *Renormalization group and elliptic homogenization in high contrast*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01370-9): as Volume-normalized integral and norms (averages, underlined L^p and H^s norms, slashed sums)
@@ -861,6 +873,7 @@ Also: Spatial tensor product of von Neumann algebras; W*-tensor product; M⊗̄N
 For von Neumann algebras M⊂B(H) and N⊂B(K), their tensor product M⊗̄N is the von Neumann algebra on the Hilbert tensor product H⊗K generated by the operators x⊗y, x∈M, y∈N; up to isomorphism it does not depend on the representations.
 
 Built on: Hilbert tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Tensor product of von Neumann algebras (general)
@@ -871,6 +884,7 @@ Also: Vortex ring (circular filament); Γδ_C; Vorticity concentrated on a curve
 For an oriented closed rectifiable curve C⊂R³ and circulation Γ∈R, the vortex filament is the R³-valued measure ω=Γδ_C, ⟨ω,φ⟩=Γ∫_Cφ·dx for continuous vector fields φ: Γ times the 1-current of integration over C. When C is a circle it is a (singular) vortex ring.
 
 Built on: Vorticity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thierry Gallay, Vladimír Šverák, *Vanishing viscosity limit for axisymmetric vortex rings*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01261-5): as Vortex filament (circle of radius r0, initial vorticity of the Navier–Stokes problem)
@@ -881,6 +895,7 @@ Also: Patch solution; Vortex patch solution.
 A vortex patch is a weak solution of the 2D incompressible Euler equation whose vorticity is ω(t)=c1_{Ω(t)} for a bounded domain Ω(t)=Φ_t(Ω_0) transported by the flow (a Yudovich solution); a smooth patch has smooth boundary ∂Ω_0.
 
 Built on: Incompressible Euler equation; Flow of a time-dependent vector field; Vorticity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theodore D. Drivas, Tarek M. Elgindi, In-Jee Jeong, *Twisting in Hamiltonian flows and perfect fluids*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01285-x): as Vortex patch (amplitude c=+1, bounded planar open set)
@@ -891,6 +906,7 @@ Also: Tangential discontinuity; Vortex-sheet solution.
 A vortex sheet is a weakly divergence-free velocity field that is smooth on both sides of a hypersurface Σ and jumps across Σ only in its tangential components, the normal component being continuous; its vorticity is a measure concentrated on Σ. Flat sheets separating constant states, e.g. v=e₁ for x_n>0 and v=−e₁ for x_n<0, are stationary weak solutions of the incompressible Euler equation.
 
 Built on: Divergence-free vector field; Incompressible Euler equation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alberto Enciso, Javier Peñafiel-Tomás, Daniel Peralta-Salas, *An extension theorem for weak solutions of the 3d incompressible Euler equations and applications to singular flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10012): as Vortex sheet (flat periodic sheets between constant states)
@@ -900,6 +916,7 @@ Needed by 1 paper (not checked):
 For a steady planar flow with stream function ψ, a vorticity function is a function γ:R→R with vorticity ω=γ(ψ), i.e. vorticity constant along streamlines; with velocity (ψ_Y,−ψ_X) this means Δψ=−γ(ψ). For steady periodic water waves without stagnation points such a γ exists automatically; with critical layers it is an assumption, usually with regularity such as γ∈C^{1,1}_loc.
 
 Built on: Stream function; Vorticity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Erik Wahlén, Jörg Weber, *Large-amplitude steady gravity water waves with general vorticity and critical layers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0054): as Vorticity function (γ∈C^{1,1}_loc with bounded derivative, no sign restriction)
@@ -910,6 +927,7 @@ Also: Continuous action of a locally compact group on a von Neumann algebra; G-v
 A W*-dynamical system (M,G,α) consists of a von Neumann algebra M, a locally compact group G and a homomorphism α:G→Aut(M) such that g↦α_g(x) is ultraweakly continuous for every x, equivalently g↦φ∘α_g is norm continuous for every φ in the predual. Its fixed-point algebra is M^α and the action is ergodic if M^α=C1.
 
 Built on: Predual of a von Neumann algebra; Ultraweak topology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §V8.LCHRegularNormalBridge](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §V8.CompactErgodicActions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Continuous action of a locally compact group on a von Neumann algebra (general)
@@ -920,6 +938,7 @@ Also: W*-superrigidity; W*-superrigid twisted group.
 A countable group G is W*-superrigid if for every countable group Λ an isomorphism L(G)≅L(Λ) forces Λ≅G. Stronger variants also recover the isomorphism of algebras (up to group isomorphism, a character and unitary conjugacy), or treat twisted algebras L_μ(G)≅L_ω(Λ) and recover (G,μ), or allow amplifications or virtual isomorphisms.
 
 Built on: Group von Neumann algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as W*-superrigid group (twisted version, recovering the pair (G,μ), also up to virtual isomorphism)
@@ -929,6 +948,7 @@ Needed by 1 paper (not checked):
 Also: Wandering neighbourhood; Eventually wandering open set.  
 For a flow or semiflow S_t (or a map f) on a topological space, an open set U is wandering if S_t(U)∩U=∅ for all t≥t₀, some t₀>0 (for maps, f^n(U)∩U=∅ for all n≥1). A point is wandering if it has a wandering neighbourhood. Some authors require disjointness only for all sufficiently large t, as here.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ConesOfRankKAndMonotoneFlows §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConesOfRankKAndMonotoneFlows) (narrower); [MathematicalBilliards §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Theodore D. Drivas, Tarek M. Elgindi, In-Jee Jeong, *Twisting in Hamiltonian flows and perfect fluids*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01285-x): as Wandering neighborhood (eventual version t>C*(ω*), Euler solution map on L^∞ vorticity)
@@ -939,6 +959,7 @@ Also: Gravity water-wave system; Free-boundary incompressible Euler equations; W
 The (gravity) water-wave problem seeks a time-dependent fluid domain Ω(t), velocity v and pressure P with ∂_tv+(v·∇)v=−∇P−g e_d and div v=0 in Ω(t) (and curl v=0 in the irrotational case), P=0 on the free surface, and the kinematic boundary condition there. Variants add a bottom with v·n=0, surface tension (P proportional to curvature), or periodic or infinite-depth geometry.
 
 Built on: Incompressible Euler equations; Kinematic boundary condition; Divergence-free vector field; Irrotational vector field.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Diego Córdoba, Alberto Enciso, Nastasia Grubic, *Finite-time singularity formation for angle-crested water waves*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0063): as Water-wave equation (2D, unit density, irrotational, no surface tension, bounded closed interface or periodic infinite depth, interface with a corner)
@@ -971,6 +992,7 @@ Also: Energy of a wave map; Conserved energy of a wave map.
 For a map φ:I×R^d→(M,h) into a Riemannian manifold, the energy at time t is E(φ(t),∂_tφ(t))=½∫_{R^d}(|∂_tφ|_h²+Σ_j|∂_jφ|_h²)dx. It is the conserved quantity of the Lagrangian ½∫h(∂^μφ,∂_μφ) and is conserved by smooth and by finite-energy strong wave maps. For M=S²⊂R³ and corotational k-equivariant maps with polar angle u it reduces to E(u,∂_tu)=π∫_0^∞(u_t²+u_r²+k²sin²u/r²)r dr.
 
 Built on: Wave map; k-equivariant map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jacek Jendrej, Andrew Lawrie, *Soliton resolution for energy-critical wave maps in the equivariant case*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1012): as Wave-map energy (k-equivariant maps into S²: E(u,v)=π∫(v²+u_r²+k²sin²u/r²)r dr with weak radial derivative u_r)

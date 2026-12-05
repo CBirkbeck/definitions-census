@@ -1244,6 +1244,7 @@ Also: Dual model Ĥ_{α,θ}; Long-range dual operator; Block Jacobi matrix of th
 For the quasi-periodic Schrödinger operator with potential v(θ)=Σ_{0<|k|≤d}v̂_ke^{2πikθ}, its Aubry dual is the long-range operator on ℓ²(Z) given by (Ĥ_{α,θ}φ)_n=Σ_{0<|k|≤d}v̂_kφ_{n−k}+2cos(2π(θ+nα))φ_n. A complexified phase ε of the original operator multiplies the hopping terms by e^{−2πkε}. Grouping d consecutive sites gives a block Jacobi operator on ℓ²(Z,C^d).
 
 Built on: Quasi-periodic Schrödinger operator; Trigonometric polynomial.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Aubry dual operator (trigonometric-polynomial potential of degree d, with complexified phase)
@@ -1255,6 +1256,7 @@ Also: L^p(I;X); Bochner–Lebesgue space; Local Bochner space.
 For an interval I, a Banach space X and 1≤p≤∞, L^p(I;X) consists of strongly measurable u:I→X with t↦‖u(t)‖_X in L^p(I), modulo a.e. equality; L^p_loc(I;X) asks this on every compact subinterval. For non-normed local targets such as L²_loc(Ω) or H^s_loc(Ω) the condition is imposed on the restrictions to every Ω′ compactly contained in Ω.
 
 Built on: Local Sobolev space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IncompressibleFluids §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [PDE §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [BochnerSpaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BochnerSpaces) (narrower); [YangMillsConnectionsAndCaloricGauge §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Locally integrable vector-valued function of time (local in time, targets L²_loc, H^{α/2}_loc and the tail space, p∈{1,2,∞})
@@ -1300,6 +1302,7 @@ Also: Symmetric Fock space; Boson Fock space; Phonon Fock space; F(h).
 For a complex Hilbert space h, the bosonic Fock space is F(h)=⊕_{n≥0}h^{⊗_sn}, the Hilbert direct sum of the symmetric tensor powers, with h^{⊗_s0}=C spanned by the vacuum. For h=L²(X,μ) the n-particle sector is L²_sym(X^n), the permutation-symmetric square-integrable functions of n variables.
 
 Built on: Hilbert tensor product.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorAlgebraDynamics §D8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (same); [QuantumFoundations §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (same).  
 Needed by 2 papers (not checked):
 
 - [Morris Brooks, *Proof of the Landau-Pekar formula for the effective mass of the polaron at strong coupling*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01440-6): as Bosonic Fock space (h=L²(R³), realized inside L² of the disjoint union of the R^{3n})
@@ -1311,6 +1314,7 @@ Also: Vortex strength; Circulation of a vortex.
 For a velocity field u and a positively oriented closed rectifiable curve C, the circulation is Γ=∮_Cu·τ ds. For a planar vortex with integrable compactly supported vorticity ω=∂₁u₂−∂₂u₁, its circulation (strength) is Γ=∫ω dx, which by Stokes' theorem equals the circulation around any positively oriented loop enclosing its support.
 
 Built on: Vorticity; Arclength integral; Induced boundary orientation.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DifferentialGeometry §Layer 5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [IncompressibleFluids §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Zineb Hassainia, Taoufik Hmidi, Nader Masmoudi, *Rigorous derivation of the leapfrogging motion for planar Euler equations*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01368-3): as Circulation (individual planar vortex patches, circulations ±π)
@@ -1321,6 +1325,7 @@ Needed by 2 papers (not checked):
 Also: Contact set; Zero set of the obstacle solution.  
 For an obstacle problem with obstacle ψ and solution u≥ψ on Ω, the coincidence (contact) set is {x∈Ω: u(x)=ψ(x)} and its complement {u>ψ} is the noncoincidence or positivity set. For the zero obstacle it is the zero set {u=0}.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Simon Eberle, Alessio Figalli, Georg S. Weiss, *Complete classification of global solutions to the obstacle problem*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.3): as Coincidence set (classical obstacle problem in all of R^N, zero obstacle)
@@ -1343,6 +1348,7 @@ Needed by 2 papers (not checked):
 Also: Dirichlet restriction; Finite-volume restriction; U*XU; X_E.  
 For a bounded operator T on a Hilbert space H and a closed subspace E with orthogonal projection P_E, the compression of T to E is T_E=P_ET|_E:E→E. For an isometry U:K→H with range E it is represented by U*TU, determined up to unitary conjugation. For lattice operators and E=ℓ²(Θ), Θ⊂Z^d, it is the restriction χ_ΘTχ_Θ with simple (Dirichlet) boundary conditions.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpectralSubspacePerturbation §C.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/SpectralSubspacePerturbation) (same); [ToeplitzOperators §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Restriction of a lattice operator (lattice operators, E=ℓ²(Θ), zero-extended when compared on the whole lattice)
@@ -1354,6 +1360,7 @@ Also: a*(f), a(f); Field operators; Canonical commutation relations; CCR; Creati
 On the bosonic Fock space F(h), for f∈h the creation operator a*(f) maps the (n−1)-particle sector to the n-particle sector by a*(f)Ψ=√n S_n(Ψ⊗f), S_n the symmetrization, and the annihilation operator a(f) is its adjoint. Both are closable on finite-particle vectors, a*(f) is linear and a(f) antilinear in f, and [a(f),a*(g)]=⟨f,g⟩, [a(f),a(g)]=0; models often rescale them, e.g. by α^{−1}, giving [a(f),a*(g)]=α^{−2}⟨f,g⟩.
 
 Built on: Bosonic Fock space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QuantumFoundations §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (same).  
 Needed by 2 papers (not checked):
 
 - [Morris Brooks, *Proof of the Landau-Pekar formula for the effective mass of the polaron at strong coupling*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01440-6): as Creation and annihilation operators (h=L²(R³), rescaled by α^{−1})

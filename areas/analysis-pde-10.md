@@ -8,6 +8,7 @@ Also: Weak time derivative; Distributional time derivative.
 For u∈L¹_loc(I;X), X a Banach space, a function w∈L¹_loc(I;X) is the weak derivative u′ if ∫_Iu(t)η′(t)dt=−∫_Iw(t)η(t)dt in X for every scalar η∈C_c^∞(I). It is unique when it exists; for local spaces such as L²_loc(Ω) the identity is imposed in each L²(Ω′), Ω′ compactly contained in Ω.
 
 Built on: Bochner space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorsOnBochnerSpaces §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorsOnBochnerSpaces) (wider).  
 Needed by 1 paper (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Weak time derivative (X=L²_loc(Ω))
@@ -28,6 +29,7 @@ Also: Weak relative Dixmier property.
 A unital inclusion N⊂M of von Neumann algebras has the weak (relative) Dixmier property if for every x∈M the ultraweakly closed convex hull of the unitary orbit {uxu*: u unitary in N} meets the relative commutant N′∩M. For N=M it is the weak form of Dixmier's averaging theorem, which holds for all von Neumann algebras.
 
 Built on: Relative commutant; Ultraweak topology.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [VonNeumannAlgebras §13.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Weak Dixmier property (general)
@@ -36,6 +38,7 @@ Needed by 1 paper (not checked):
 
 An open set Ω⊂R^{n+1} with surface measure σ on ∂Ω satisfies the weak local John condition if there are λ,θ∈(0,1) and Λ≥2 such that every x∈Ω has a Borel set F⊂∂Ω∩B(x,Λδ(x)), δ(x)=dist(x,∂Ω), with σ(F)≥λσ(∂Ω∩B(x,Λδ(x))), each z∈F being joined to x by a rectifiable path in Ω∪{z} of length ≤θ^{-1}|x−z| with dist(γ(t),∂Ω)≥θ|γ(t)−z|. Only a fixed proportion of the nearby boundary must be reachable by such carrot paths.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Weak local John condition (domains in R^{n+1} with AD-regular boundary)

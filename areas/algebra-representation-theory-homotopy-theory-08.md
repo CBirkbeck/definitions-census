@@ -566,6 +566,7 @@ Needed by 1 paper (not checked):
 Also: Monoidal 2-category; One-object tricategory.  
 A monoidal bicategory is a bicategory C with a tensor pseudofunctor ⊠:C×C→C, a unit object I, pseudonatural adjoint equivalences for associativity and the unit laws, and invertible modifications (the pentagonator and unit modifications) satisfying the coherence axioms of a tricategory with one object. In the k-linear setting ⊠ is bilinear on Hom categories.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [Foams §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Foams) (narrower); [Foams §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Foams) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Monoidal bicategory (k-linear, with bilinear tensor)
@@ -576,6 +577,7 @@ Also: Admissible monoidal seed; Λ-admissible monoidal seed; Cluster variable mo
 In a full subcategory C of C_g (more generally of a monoidal abelian category with exact tensor product) containing 1 and stable under tensor products, subquotients and extensions, a monoidal seed is S=({M_i}_{i∈K},B̃;K,K^ex) with {M_i} pairwise commuting real simple objects and B̃ an exchange matrix. It is admissible if for each k∈K^ex there is a simple M′_k in C with an exact sequence 0→⊗_{b_ik>0}M_i^{⊗b_ik}→M_k⊗M′_k→⊗_{b_ik<0}M_i^{⊗(−b_ik)}→0 and M′_k commuting with all M_i, i≠k; its mutation μ_k(S) replaces M_k by M′_k and B̃ by μ_k(B̃), and [S]=({[M_i]},−Λ^S,B̃) with Λ^S=(Λ(M_i,M_j)) is its class in the Grothendieck ring.
 
 Built on: Real simple object; Exchange matrix; Matrix mutation; Λ-invariant of a pair of modules; Grothendieck group; Seed of a cluster algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Monoidal seed (in subcategories of C_g, with the Λ-invariant)
@@ -586,6 +588,7 @@ Also: H^{p,q}(X;R); Higher Chow groups; Integral motivic cohomology.
 For X smooth over a field and integers p, q, H^{p,q}(X;R) = [Σ^∞X_+, Σ^{p,q}MR]_{SH}. Equivalently it is the Nisnevich hypercohomology H^p(X,R(q)) of Voevodsky's motivic complex, or Bloch's higher Chow group CH^q(X,2q−p;R). H^{p,q} = 0 for q < 0, and H^{n,n}(F) ≅ K^M_n(F) for a field F (Nesterenko–Suslin, Totaro).
 
 Built on: Motivic Eilenberg–MacLane spectrum; Stable motivic homotopy category; Milnor K-theory.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivesAndAlgebraicCycles §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (same); [KTheoryFiniteLocalFields §3.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryFiniteLocalFields) (same); [MotivesAndAlgebraicCycles §4.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (same); [MotivesAndAlgebraicCycles §4.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (same).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic cohomology (X = Spec F; integral groups H^{1−n,2−n}(F) and their quotient by 24 (not mod-24 cohomology))
@@ -596,6 +599,7 @@ Also: Motivic DT weight; A_mot(γ); Motivic DT series.
 For an ind-constructible 3CY category with orientation data and a stability condition, the motivic weight of an object E is w(E) = L^{(Σ_{i≤1}(−1)^i dim Ext^i(E,E) − rk Q_E)/2}·(1 − MF(E))·(1 − MF_0(Q_E)), with MF(E) the motivic Milnor fibre of the minimal potential of E. The motivic DT invariant A_mot(γ) integrates w over the semistable objects of class γ and phase Arg Z(γ); its generating series lives in a completed motivic quantum torus.
 
 Built on: Motivic Milnor fiber; Orientation data; Bridgeland stability condition; Grothendieck ring of varieties; Ind-constructible category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Motivic Donaldson–Thomas weight (weight w(E) and integration over semistable objects of class γ)
@@ -606,6 +610,7 @@ Also: MZ; Motivic HZ; MR; MΛ.
 For a commutative ring R, MR ∈ SH(S) is the motivic spectrum representing motivic cohomology with R-coefficients. Over a field (Voevodsky), its n-th space is the presheaf with transfers R_tr((P^1)^{∧n}), a model of K(R(n),2n). Over Dedekind bases one uses Spitzweck's spectrum. It is a commutative motivic ring spectrum.
 
 Built on: Stable motivic homotopy category; Motivic ring spectrum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic Eilenberg–MacLane spectrum (over a field, integral and Λ-coefficients)
@@ -616,6 +621,7 @@ Also: BMS filtration; Fil^*_BMS; Motivic filtration on TC⁻ and TP.
 For quasisyntomic rings A, the BMS filtrations on THH(A;Z_p), TC⁻(A;Z_p), TP(A;Z_p) (and on HH, HC⁻, HP relative to a perfectoid base) are the unique filtrations by quasisyntomic sheaves restricting on quasiregular semiperfectoid S to the double-speed Postnikov filtration τ_{≥2n} (these theories being even there). The graded pieces are described by Nygaard-completed prismatic cohomology with Breuil–Kisin twists, e.g. gr^n TP(A;Z_p) ≃ \hat Δ_A{n}[2n].
 
 Built on: Topological Hochschild homology; Quasisyntomic ring; Negative cyclic homology; Filtered object in a stable infinity-category; Connective cover; Sheaf of spectra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AInfCohomology §AI.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [PrismaticCohomologyPartIII §7.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower); [RefinedTraceMethods §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [RefinedTraceMethods §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Morin, *Topological Hochschild homology and zeta values*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0067): as BMS filtration (THH, TP, TC⁻ and HH, HP, HC⁻ relative to R, p-completed, with gr^n HH = (LΛ^n L)^∧_p[n])
@@ -626,6 +632,7 @@ Also: η; ν; Second motivic Hopf map; Algebraic Hopf map.
 The first motivic Hopf map η ∈ π_{1,1}(1) is the stable class of the Hopf map A^2∖0 → P^1. The second, ν ∈ π_{3,2}(1), is the stable class of the Hopf construction on SL_2 (the quaternionic Hopf map), and σ ∈ π_{7,4}(1) is the octonionic analogue. Over C their realisations are the classical Hopf maps.
 
 Built on: Motivic stable homotopy group; Motivic sphere; Motivic sphere spectrum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic Hopf map (η and ν over a field; ν and ν^2 generate summands of the 1- and 2-lines as K^MW-modules)
@@ -636,6 +643,7 @@ Also: Motivic Milnor fibre; Motivic nearby fiber; Motivic vanishing cycle.
 For a regular function (or formal power series) f on a smooth variety and a point x of f^{−1}(0), the Denef–Loeser motivic Milnor fibre MF_{f,x} is the element of the monodromic Grothendieck ring obtained as minus the limit T → ∞ of the motivic zeta function of arcs based at x, graded by their order of contact with f^{−1}(0) and their angular component. It realizes the Euler characteristic and Hodge spectrum of the Milnor fibre with its monodromy; 1 − MF is the motivic vanishing cycle.
 
 Built on: Grothendieck ring of varieties.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Motivic Milnor fiber (formal minimal A∞ potential W_E(α) = Σ_{n≥3}⟨m_{n−1}(α,…,α),α⟩ at the origin, plus a quadratic form Q_E for the orientation correction)
@@ -646,6 +654,7 @@ Also: Commutative monoid in SH(S); Homotopy commutative motivic ring spectrum; E
 A motivic ring spectrum over S is a monoid object in the symmetric monoidal category SH(S): a motivic spectrum E with a unit 1 → E and a multiplication E∧E → E that are associative and unital up to homotopy, and commutative if the multiplication commutes with the twist. Highly structured versions are E_1- or E_∞-algebras in the symmetric monoidal ∞-category SH(S).
 
 Built on: Stable motivic homotopy category; Motivic sphere spectrum; E-infinity algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic ring spectrum (homotopy ring spectra; only the unit map 1 → E is used)
@@ -656,6 +665,7 @@ Also: S^{s,t}; Bigraded sphere; Tate circle; Simplicial circle.
 In pointed motivic spaces over S, S^{1,0} is the constant simplicial circle Δ^1/∂Δ^1 and S^{1,1} = (G_m,1) = (A^1∖0,1). For s ≥ t ≥ 0, S^{s,t} = (S^{1,0})^{∧(s−t)} ∧ G_m^{∧t}, with first index the topological degree and second the weight. P^1 pointed at ∞ is equivalent to T = A^1/(A^1∖0) and to S^{2,1}. After stabilisation, S^{s,t} and Σ^{s,t} are defined for all integers s, t.
 
 Built on: Unstable motivic homotopy category; Smash product of pointed spaces.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic sphere (over a field; the paper also writes S^{s,t} = S^{s−t+(t)})
@@ -666,6 +676,7 @@ Also: 1_S; S^{0,0}; Unit of SH(S).
 The motivic sphere spectrum over S is the P^1-suspension spectrum Σ^∞_{P^1}(S_+) of the base with a disjoint basepoint, the unit of the symmetric monoidal structure on SH(S). For a subring Λ ⊆ Q (e.g. Z[1/c]), its Λ-localisation 1_Λ is the unit of Λ-local SH(S), with π_{s,w}(1_Λ) = π_{s,w}(1)⊗Λ.
 
 Built on: Stable motivic homotopy category; Suspension spectrum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic sphere spectrum (over a field F, with its Z[1/c]-localisation)
@@ -676,6 +687,7 @@ Also: Bigraded stable motivic homotopy group; π_{s,w}(E); Motivic stable stem; 
 For a motivic spectrum E over S and integers s, w, π_{s,w}(E) = [Σ^{s,w}1, E]_{SH(S)}, with s the topological degree and w the weight. The homotopy sheaves are the Nisnevich sheafifications of U ↦ [Σ^{s,w}Σ^∞U_+, E]. For the sphere these groups are the motivic stable stems, and the k-line of E is ⊕_n π_{n+k,n}(E).
 
 Built on: Stable motivic homotopy category; Motivic sphere spectrum; Motivic sphere.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Bigraded stable motivic homotopy group (over a field, groups of F-points (not sheaves); the 1- and 2-lines of 1 and kq and maps induced by maps of spectra)
@@ -685,6 +697,7 @@ Needed by 1 paper (not checked):
 Also: Graph; Finite graph with multiple edges and loops; Edge contraction G/e; Subgraph given by an edge set.  
 A finite multigraph G consists of finite sets V_G of vertices and E_G of edges, each edge having one or two endpoints, so multiple edges and self-loops are allowed. A subgraph is determined by a subset of edges, and contracting a set of edges γ gives G/γ, where contracting a self-loop deletes it.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PolynomialMethodInCombinatorics §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolynomialMethodInCombinatorics) (same); [TemperleyLiebOperatorAlgebras §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TemperleyLiebOperatorAlgebras) (narrower); [GraphConnectivityAndFlows §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphConnectivityAndFlows) (same).  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Graph (finite multigraphs with self-edges, subgraphs by edge sets, contractions)
@@ -695,6 +708,7 @@ Also: Cluster type; Mutation class; Mutation-equivalence class of an exchange ma
 The mutation class of a skew-symmetrizable exchange matrix (or quiver) consists of all matrices obtained from it by finite sequences of matrix mutations, up to simultaneous relabelling of indices. A cluster algebra has (cluster or mutation) type X, e.g. a finite Dynkin type or an affine type such as A_2^(1), when the principal part of the exchange matrix of one (hence every) seed is mutation equivalent to an exchange matrix whose Cartan companion is of type X; frozen variables do not enter the type.
 
 Built on: Seed mutation; Skew-symmetrizable matrix; Quiver of an exchange matrix.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ClusterAlgebras §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sabin Cautis, Harold Williams, *Canonical bases for Coulomb branches of 4d \(\mathcal{N} =2\) gauge theories*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01416-6): as Cluster type (affine type A_2^(1) of the principal part, with one frozen variable)
@@ -705,6 +719,7 @@ Also: Centralizer in a braided category; Müger centre; Symmetric centre; Transp
 For a braided monoidal category C with braiding c and a subcategory D (or a fully faithful braided functor i:D→C), the Müger centralizer of D in C is the full subcategory of objects Y with c_{i(X),Y}∘c_{Y,i(X)}=id_{Y⊗i(X)} for all X in D; it is a braided monoidal (fusion, when C is fusion) subcategory. The Müger centre Z_2(C) is the centralizer of C in itself, a symmetric subcategory.
 
 Built on: Braided tensor category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Centralizer (centralizer of a fully faithful braided functor B→C); Müger centre (Müger centre: centralizer of the identity inclusion)
@@ -715,6 +730,7 @@ Also: Goodwillie approximation; P_nF; Taylor tower; Goodwillie tower; Excisive a
 For C with finite colimits and a final object and D with finite limits and sequential colimits commuting with finite limits (e.g. D stable presentable), the n-excisive approximation of F:C→D is a natural transformation F→P_nF to an n-excisive functor that is initial among such, i.e. P_n is left adjoint to the inclusion Exc^n(C,D)⊆Fun(C,D); Goodwillie constructs it as the colimit of F→T_nF→T_n²F→⋯. The induced maps P_nF→P_{n−1}F form the Taylor tower of F.
 
 Built on: n-excisive functor; Functor ∞-category; Homotopy colimit.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RefinedTraceMethods §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Goodwillie approximation (functors from finite spectra to Sp, Sp_(p) or Mod_HZ, with their Taylor towers)
@@ -725,6 +741,7 @@ Also: d-excisive functor; Polynomial functor of degree ≤ n (Goodwillie calculu
 Let C have finite colimits and a final object and D have finite limits. A functor F:C→D is n-excisive if it carries every strongly cocartesian (n+1)-cube in C to a cartesian cube in D; 1-excisive functors are the excisive ones (pushouts to pullbacks) and 0-excisive functors are the essentially constant ones. Exc^n(C,D) is the full subcategory of Fun(C,D) on n-excisive functors, often restricted to reduced ones.
 
 Built on: Cubical diagram; Functor ∞-category; Reduced functor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [GeometryOfNumbersAndQuadraticArithmetic §6.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower); [HermitianKTheoryOfPoincareCategories §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as d-excisive functor (reduced d-excisive functors Sp^c→D with D=Sp, Sp_(p) or Mod_HZ)
@@ -735,6 +752,7 @@ Also: Namikawa Weyl group; W_Y.
 For a conical symplectic singularity Y with Q-factorial terminalization X, the Namikawa–Weyl group W_Y is the finite reflection group acting on H^2(X^reg;C) such that the base of the universal graded Poisson deformation of Y is H^2(X^reg;C)/W_Y. It is a product of Weyl groups attached to the codimension-two symplectic leaves. For Y = (h⊕h^*)/W with W a real reflection group, it is a product of copies of Z/2, one per W-conjugacy class of reflections, acting by sign changes.
 
 Built on: Symplectic singularity; Q-factorial terminalization; Weyl group; First Chern class.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Namikawa–Weyl group (quotient singularity: one Z/2 per conjugacy class of reflections, sign changes in the basis c_1(O(D_s)); classifies normalized Procesi choices)
@@ -745,6 +763,7 @@ Also: Tensor ideal of negligible morphisms; Negligible ideal.
 In a k-linear rigid monoidal category with End(1)=k and a quantum trace Tr (spherical, ribbon, or braided with the Drinfeld isomorphism), a morphism f:X→Y is negligible if Tr(f∘g)=0 for all g:Y→X. Negligible morphisms form a tensor ideal (closed under composition and tensoring with arbitrary morphisms) when the trace is compatible with the monoidal structure; if traces of nilpotent endomorphisms vanish, an indecomposable object is negligible iff its quantum dimension is zero.
 
 Built on: Quantum trace.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [TemperleyLieb §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TemperleyLieb) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as Negligible morphism (rigid braided linear categories)
@@ -755,6 +774,7 @@ Also: Space of composable n-tuples; G^(ν); Simplicial nerve of a groupoid.
 For a topological groupoid G, G^(ν) = {(g_1,…,g_ν) : s(g_μ) = r(g_{μ+1})} ⊆ G^ν (G^(0) for ν = 0) with the subspace topology; with face maps d_0 (drop g_1), d_μ (replace g_μ, g_{μ+1} by g_μ g_{μ+1}, 0 < μ < ν), d_ν (drop g_ν) and degeneracies inserting units, these form a simplicial space, the nerve, whose realization models the classifying space BG. For étale G all face maps are local homeomorphisms.
 
 Built on: Topological groupoid.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [Orbifolds §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower); [LieGroupoidsPoisson §G0.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Space of composable n-tuples of a groupoid (étale/ample groupoids, with the cover by fibre products of open bisections)
@@ -765,6 +785,7 @@ Also: Nil-DAHA; Level zero nil-DAHA; Nil double affine Hecke algebra of level ze
 For a simple simply connected group with weight lattice P and affine Weyl group W_af, the level-zero nil-DAHA is the algebra generated by the group algebra of P (elements e^λ) and Demazure-type operators D_i (i ∈ I ∪ {0}). The relations are D_i² = D_i, the braid relations of W_af, and the Demazure commutation rule D_i e^λ − e^{s_i λ} D_i = (e^λ − e^{s_i λ})/(1 − e^{α_i}), where α_0 acts at level zero as −θ and s_0 acts as s_θ. It embeds in the smash product of the fraction field of C[P] with C[W_af] via D_i ↦ (1−e^{α_i})^{−1}(1−e^{α_i}s_i).
 
 Built on: Affine Weyl group; Root datum; Iwahori–Hecke algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Syu Kato, *Loop structure on equivariant $K$-theory of semi-infinite flag manifolds*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.2): as Level zero nil-DAHA (complex coefficients, acting on equivariant K-groups of affine flag varieties)
@@ -774,6 +795,7 @@ Needed by 1 paper (not checked):
 Also: Nilpotent action; Nilpotent G-module.  
 An action of a group G on an abelian group M is nilpotent if M has a finite filtration M=M₀⊇M₁⊇…⊇M_n=0 by G-stable subgroups such that G acts trivially on each quotient M_i/M_{i+1}; equivalently, a finite power of the augmentation ideal of Z[G] annihilates M.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Nilpotent group action (actions of π₁ on higher homotopy groups)
@@ -784,6 +806,7 @@ Also: Degreewise nilpotent dg Lie algebra; Nilpotent dg Lie algebra.
 A Lie algebra (or dg Lie algebra) g is nilpotent if L^n g=0 for some n, where L^• is the lower central series. A Z-graded dg Lie algebra is degreewise nilpotent if for each degree k there is n(k) with (L^{n(k)}g)_k=0; this is weaker, since no uniform bound is required.
 
 Built on: Lower central series of a Lie algebra; Differential graded Lie algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [NilpotentLieHeightsAndFiltrations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Nilpotent differential graded Lie algebra (degreewise nilpotent dg Lie algebras)
@@ -793,6 +816,7 @@ Needed by 1 paper (not checked):
 A path-connected pointed space X is nilpotent if π₁(X) is a nilpotent group and its natural action on each π_n(X), n≥2, is nilpotent. The length of the filtration may depend on n.
 
 Built on: Nilpotent group action on an abelian group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicTopologyPartII §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Nilpotent space (general)
@@ -803,6 +827,7 @@ Also: Noetherian tt-category; Noetherian R-linear triangulated category.
 A rigidly-compactly generated tensor-triangulated category T is Noetherian if the graded ring End^*(1) is Noetherian and End^*(C) is a finitely generated End^*(1)-module for every compact object C. More generally (Benson–Iyengar–Krause) a compactly generated triangulated category with a central action of a graded-commutative Noetherian ring R is Noetherian if Hom^*(C,D) is finitely generated over R for all compact C, D.
 
 Built on: Rigidly-compactly generated tensor-triangulated category; Graded endomorphism ring of the unit; Compact object.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Noetherian tt-category (R=End^*(1))

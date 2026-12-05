@@ -39,6 +39,7 @@ Needed by 1 paper (not checked):
 For a complex reductive group G with abstract Cartan H, an infinitesimal character χ_λ (λ∈h^*) is real if λ can be chosen in the real form h^*_R=X^*(H)⊗_Z R of h^*. The condition does not depend on the representative of the W-orbit, since W preserves h^*_R.
 
 Built on: Infinitesimal character; Harish-Chandra isomorphism; Abstract Cartan subgroup.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dougal Davis, Lucas Mason-Brown, *The fundamental parallelepiped conjecture for real reductive groups*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2025-0088): as Real infinitesimal character (general)
@@ -49,6 +50,7 @@ Also: Real blow-up; Oriented real blow-up.
 The real oriented blow-up of a surface S at a point p replaces p by the circle of real tangent directions (rays) at p. The result is a surface with boundary with a map to S that is a homeomorphism off the new boundary circle; blowing up a finite set of marked points gives a compact surface with boundary, to which line fields and curves ending at the points extend.
 
 Built on: Line field.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FukayaTheory §1.2b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Real oriented blow-up (at the marked points of a surface with line field)
@@ -59,6 +61,7 @@ Also: G_R; Real reductive Lie group; Nonlinear real reductive group; Group of Ha
 In the convention of Adams–Vogan and Knapp–Vogan, a real reductive group is a Lie group G_R with a homomorphism with finite kernel and open image G_R→G(R) into the real points of a real form σ of a complex connected reductive algebraic group G; nonlinear finite covers such as metaplectic groups are allowed. Narrower conventions take G_R to be an open subgroup of G(R), or a group between G(R)_0 and G(R); Harish-Chandra class and Knapp's axioms for reductive groups are alternative axiomatizations.
 
 Built on: Real form of a complex Lie algebra or group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroups §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (same); [SurfaceGroupCharacterVarieties §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dougal Davis, Lucas Mason-Brown, *The fundamental parallelepiped conjecture for real reductive groups*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2025-0088): as Real reductive group (finite covers of open subgroups of G(R), allowing nonlinear groups)
@@ -69,6 +72,7 @@ Also: Real simple module; Commuting simple modules; Strongly commuting simple mo
 In a monoidal abelian category whose tensor product is exact in each variable, a simple object L is real if L⊗L is simple; simple objects M, N commute if M⊗N≅N⊗M and strongly commute if M⊗N is simple. In C_g and for graded modules over quiver Hecke algebras these are the real and (strongly) commuting simple modules.
 
 Built on: Category of finite-dimensional integrable modules over a quantum affine algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Real simple module (simple modules in C_g)
@@ -79,6 +83,7 @@ Also: Realisation of a generalized Cartan matrix; Cartan realization (h,Π,Π^�
 For an n×n matrix A=(a_ij) over a field k of characteristic 0, a realization is a triple (h,Π,Π^∨) with h a finite-dimensional k-vector space, Π={α_i}⊂h* and Π^∨={h_i}⊂h linearly independent, and α_j(h_i)=a_ij. It is minimal if dim h=2n−rank A, in which case it is unique up to isomorphism; non-minimal realizations add central/derivation directions. Associated are the derived subalgebra h′=span{h_i} and the essential quotient h/Π^⊥.
 
 Built on: Cartan datum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KacMoody §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Realisation of a matrix (non-minimal realizations allowed, over R and its complexification)
@@ -89,6 +94,7 @@ Also: Green-to-red sequence; Maximal green sequence (special case); Framed quive
 Let B be a skew-symmetrizable exchange matrix on the mutable indices (in the skew-symmetric case, a quiver Q without loops or 2-cycles). Its framed matrix or quiver adds a frozen copy i′ of each mutable vertex i with one arrow i → i′ (principal coefficients). After any sequence of mutations at mutable indices, a mutable vertex k is green if no arrows go from frozen vertices to k and red if no arrows go from k to frozen vertices; by sign-coherence of c-vectors, every vertex is one or the other. A reddening sequence is a finite sequence of mutations at mutable vertices after which every mutable vertex is red; it is a maximal green sequence if each step mutates at a green vertex.
 
 Built on: Exchange matrix; Matrix mutation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Reddening sequence (mutable part of the skew-symmetrizable seeds of braid varieties)
@@ -109,6 +115,7 @@ Also: Pointed functor.
 A functor F:C→D between ∞-categories with final objects is reduced if it carries a final object of C to a final object of D; between pointed ∞-categories this means F(0)≃0. In Goodwillie calculus Exc^n_*(C,D) denotes the reduced n-excisive functors.
 
 Built on: Functor ∞-category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Reduced functor (functors from finite spectra to Sp, Sp_(p) or Mod_HZ sending 0 to 0)
@@ -118,6 +125,7 @@ Needed by 1 paper (not checked):
 Also: Reduced simplicial homology; H̃_*.  
 The reduced homology H̃_*(X) of a space, simplicial set or simplicial complex is the homology of its augmented chain complex, with C_{−1} = Z and augmentation summing coefficients. It agrees with ordinary homology in positive degrees, and for nonempty X, H̃_0 is the kernel of H_0 → Z. With the augmented convention, the empty complex has H̃_{−1} = Z. For pointed X it equals homology relative to the basepoint.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AlgebraicTopology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [HomologicalStabilityOfGeneralLinearGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomologicalStabilityOfGeneralLinearGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Søren Galatius, Alexander Kupers, Oscar Randal-Williams, *E∞-cells and general linear groups of infinite fields*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0005): as Reduced homology (simplicial complexes and sets, including the empty complex with H̃_{−1} = Z)
@@ -128,6 +136,7 @@ Also: Stable Kronecker coefficient; k̄(α,β,γ); Extended Littlewood–Richard
 For arbitrary partitions α,β,γ, the reduced Kronecker coefficient ḡ(α,β,γ) is the eventual value of g(α[N],β[N],γ[N]) as N→∞, where α[N]=(N−|α|,α_1,α_2,…) is defined once N−|α|≥α_1. Eventual constancy is Murnaghan's stability theorem; the sizes of α,β,γ may differ, and when |γ|=|α|+|β| the value is the Littlewood–Richardson coefficient c^γ_{αβ}.
 
 Built on: Kronecker coefficient.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as Reduced Kronecker coefficient (general)
@@ -138,6 +147,7 @@ Also: Reducible 2-complex; Reducing edge.
 In a combinatorial 2-complex X, an edge e is a reducing edge if its preimage under the attaching maps lies in the attaching circle of exactly one 2-cell c; it is strictly involved if the attaching loop of c cannot be freely homotoped in X−c into X−(e∪c). X is reducible if every subcomplex containing a 2-cell has a strictly involved reducing edge.
 
 Built on: Combinatorial 2-complex.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Reducing edge (the reducing-edge and strict-involvement notions); Reducible two-complex (general; finiteness imposed separately)
@@ -498,6 +508,7 @@ Also: σ-orientation; Ando–Hopkins–Strickland orientation; String orientatio
 For an elliptic spectrum (E,C,t)—an even periodic homotopy commutative ring spectrum with an elliptic curve C over π_0E and an isomorphism t of its formal group with that of E—the sigma orientation is the canonical multiplicative map σ:MU⟨6⟩→E, MU⟨6⟩ the Thom spectrum of BU⟨6⟩→BU. It corresponds, under the identification of MU⟨6⟩-orientations with cubical structures on the ideal sheaf of the identity of the formal group, to the unique cubical structure on O(−0) given by the theorem of the cube; for K(n)-local elliptic E-theories it refines to an E∞ ring map (Ando–Hopkins–Rezk).
 
 Built on: Complex cobordism spectrum; Connective cover; Lubin–Tate spectrum; J-homomorphism; Complex orientation.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [EllipticCohomology §E5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hood Chatham, Jeremy Hahn, Allen Yuan, *Wilson spaces, snaith constructions, and elliptic orientations*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01239-3): as Sigma-orientation (E∞ map MU⟨6⟩→E for elliptic Morava E-theories)
@@ -508,6 +519,7 @@ Also: Silting object; Silting collection.
 A full additive subcategory S of a triangulated category T, closed under direct summands, is silting if Hom_T(S,S′[n])=0 for all S,S′∈S and n>0, and T is the smallest thick subcategory containing S; an object M is silting if add(M) is a silting subcategory. Silting subcategories are the cohearts of bounded co-t-structures, and tilting objects are the silting objects without negative self-extensions either.
 
 Built on: Co-t-structure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Silting subcategory (general; 'silting object' meaning any member)
@@ -518,6 +530,7 @@ Also: Simple flopping contraction; Contraction with irreducible exceptional curv
 A contraction, i.e. a projective birational morphism f:X→Y with f_*O_X=O_Y, is simple (at a closed point p∈Y) if the reduced fibre f^{-1}(p)_red is a single irreducible curve isomorphic to ℙ¹. In the threefold setting one considers crepant simple contractions from a smooth threefold to a complete local cDV base, either flopping (small) or divisorial.
 
 Built on: Birational morphism; Crepant morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Simple contraction (crepant, smooth threefold X, complete local cDV base R)
@@ -528,6 +541,7 @@ Also: L(ψ); Highest ℓ-weight module; J(ψ).
 For an ℓ-weight ψ, a module over the Borel subalgebra A^≥ is of highest ℓ-weight ψ if it is generated by a vector v with e_i v = 0 (i ∈ I) and φ_i^+(z) v = ψ_i(z) v; L(ψ) is the unique simple quotient of the universal (Verma-type) module W(ψ), i.e. W(ψ) modulo its unique maximal graded submodule. In the shuffle realization this submodule J(ψ) is the radical of the Hopf pairing twisted by ψ.
 
 Built on: ℓ-weight; Borel subalgebra of a quantum loop algebra; Hopf pairing; Feigin–Odesskii shuffle algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrei Neguț, *Category O for quantum loop algebras*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0062): as Simple module of highest ℓ-weight (arbitrary symmetrizable type via shuffle algebras, J(ψ) described by the pairing; agrees with Hernandez–Jimbo's L(ψ) in finite type)
@@ -538,6 +552,7 @@ Also: Simple object in a bicategory; Simple object of a 2-category.
 In a locally semisimple k-linear bicategory, an object X is simple if its identity 1-morphism is a simple object of End(X), so End(X) is fusion rather than multifusion. In a finite semisimple 2-category this is equivalent to X being indecomposable (nonzero and not a direct sum of two nonzero objects).
 
 Built on: Fusion category; Direct sum in a bicategory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Simple object in a bicategory (general)
@@ -558,6 +573,7 @@ Also: Universal cover of a semisimple group; Simply connected central isogeny.
 For a connected semisimple algebraic group H, a simply connected cover is a central isogeny π:H_sc→H with H_sc simply connected (its coroots span the cocharacter lattice). It exists and is unique up to unique isomorphism over H; its kernel is a finite central subgroup, equal to Z(H_sc) when H is adjoint.
 
 Built on: Simply connected almost simple algebraic group; Central quotient of an algebraic group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ChevalleyGroups §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (narrower); [ReductiveGroups §9B.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Britta Späth, *Extensions of characters in type D and the inductive McKay condition, II*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01354-9): as Simply connected covering (H adjoint semisimple, kernel Z(H_0))
@@ -568,6 +584,7 @@ Also: Singer element; Singer cycle element; Singer torus generator.
 Identify F_{q^n} with F_q^n as an F_q-vector space; multiplication by a generator of the cyclic group F_{q^n}^× is a Singer cycle of GL_n(q), an element of order q^n−1 acting irreducibly and transitively on nonzero vectors. In SL_n(q) one uses instead a generator of the norm-one subgroup, of order (q^n−1)/(q−1); in the usual ranges its characteristic polynomial is irreducible.
 
 Built on: Finite classical group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FiniteTwoTransitiveGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteTwoTransitiveGroups).  
 Needed by 1 paper (not checked):
 
 - [Michael Larsen, Pham Huu Tiep, *Uniform character bounds for finite classical groups*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.1): as Singer element (SL_n(q) convention, generator of the norm-one torus)
@@ -588,6 +605,7 @@ Also: Reduced singular locus; Sing(X); Non-smooth locus.
 The singular locus of a variety (or locally Noetherian scheme) X is the set of points whose local ring is not regular, equivalently for varieties over a perfect field the points where X is not smooth; when closed (e.g. for varieties or excellent schemes) it is given the reduced induced subscheme structure. For a hypersurface F=0 in a smooth ambient space over a field of characteristic zero it is cut out set-theoretically by F and all partial derivatives ∂F/∂x_i (Jacobian criterion).
 
 Built on: Smooth variety.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AdicSpacesPartV §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartV) (narrower); [StableReduction §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Reduced singular locus (hypersurface F=0 in characteristic zero, radical of (F, ∂F))
@@ -598,6 +616,7 @@ Also: Skyscraper sheaf at a point; Residue-field module at a point; Point sheaf.
 For a point x of a topological space or scheme X and an abelian group or module A, the skyscraper sheaf at x is i_{x*}A for the inclusion of the point, with sections A over open sets containing x and 0 otherwise; its support is the closure of x. On schemes and stacks one usually pushes forward the residue field k(x), on a stack from the residual gerbe, so that a representation of the stabilizer is part of the data.
 
 Built on: Derived direct image.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EtaleCohomologyFoundations §F.0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations); [FourierDeligneTransform §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierDeligneTransform); [ClassicalAdicEtaleCohomology §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomology).  
 Needed by 1 paper (not checked):
 
 - [David Ben-Zvi, Harrison Chen, David Helm, David Nadler, *Coherent Springer theory and the categorical Deligne-Langlands correspondence*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01224-2): as Skyscraper sheaf (pushforward to the Langlands parameter stack of a point with stabilizer action)
@@ -608,6 +627,7 @@ Also: U_q(sl_r)-web; Web; Tagged r-valent web.
 An sl_n-web is a plane graph in a disk with boundary vertices of degree one, edges labelled by multiplicities in {1,…,n}, and internal vertices obeying a flow condition, taken up to planar isotopy fixing the boundary. In the bipartite tagged model the colouring is proper, the multiplicities at each internal vertex sum to n and each internal vertex carries a tag marking a position in its cyclic order; a boundary vertex has type ±c by colour and multiplicity c. In Cautis–Kamnitzer–Morrison's model webs are oriented trivalent labelled graphs forming the morphisms of the sl_n spider.
 
 Built on: Plane graph.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [Foams §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Foams) (narrower); [Foams §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Foams) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christian Gaetz, Oliver Pechenik, Stephan Pfannerer, Jessica Striker, Joshua P. Swanson, *Rotation-invariant web bases from hourglass plabic graphs*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01385-2): as U_q(sl_r)-web (tagged r-valent bipartite webs, r=4)
@@ -618,6 +638,7 @@ Also: Effective motivic spectrum; SH(S)^eff; Effective cover f_q; Slice s_q; Voe
 SH(S)^eff is the localizing subcategory of SH(S) generated by the Σ^{s,0}Σ^∞X_+ (X ∈ Sm_S, s ∈ Z). The inclusion of Σ^{2q,q}SH(S)^eff has a right adjoint, whose counit f_qE → E is the q-th effective cover. The q-th slice s_qE is the cofibre of f_{q+1}E → f_qE, and these maps form Voevodsky's slice tower of E.
 
 Built on: Stable motivic homotopy category; Motivic sphere.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Effective motivic spectrum and slice filtration (general base; effective covers and slices)
@@ -627,6 +648,7 @@ Needed by 1 paper (not checked):
 Also: Slicing of a triangulated category; Harder–Narasimhan filtration by phases.  
 A slicing of a triangulated category D is a family of full additive subcategories P(φ), φ ∈ R, with three properties: P(φ+1) = P(φ)[1]; Hom(A,B) = 0 for A ∈ P(φ_1), B ∈ P(φ_2) with φ_1 > φ_2; and every nonzero object has a finite Harder–Narasimhan filtration by exact triangles with factors in P(φ_1),…,P(φ_n), φ_1 > ⋯ > φ_n.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BridgelandStability §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Slicing (phase measured in radians, so P(φ+π) = P(φ)[1])
@@ -637,6 +659,7 @@ Also: Super-modular category; Super-modular tensor category; Slightly degenerate
 A braided fusion category is slightly degenerate if its Müger centre is equivalent, as a symmetric fusion category, to sVec (super vector spaces with the Koszul sign symmetry), rather than to Rep(Z/2) with its ordinary symmetry. A super-modular category is a slightly degenerate ribbon (premodular) fusion category, usually also required to be unitary or pseudo-unitary.
 
 Built on: Müger centralizer; Super vector space; Fusion category; Braided tensor category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Slightly degenerate braided fusion category (general); Super-modular category (super-modular: ribbon, over C with the positive ribbon structure of a pseudo-unitary category)
@@ -647,6 +670,7 @@ Also: Restricted quantum group; Frobenius–Lusztig kernel; u_ε(g).
 For a root of unity ε of suitable order (odd, prime to the d_i, in the standard case), the small quantum group u_ε(g) is the finite-dimensional Hopf subalgebra of the specialised divided-power form U_ε generated by the E_i, F_i and the torus elements. In the standard case it is presented by the quantum-group relations together with E_α^{ℓ_α} = F_α^{ℓ_α} = 0 for root vectors and finite-order toral generators, where ℓ_α is the order of ε^{2d_α}. It is the Hopf kernel of the quantum Frobenius morphism.
 
 Built on: Lusztig divided-power form; Quantized enveloping algebra.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [QuantumEnvelopingAlgebras §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras); [QuantumEnvelopingAlgebras §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Small quantum group (u_ε(g^∨) for the Langlands dual, with the paper's root-datum convention)
@@ -677,6 +701,7 @@ Needed by 1 paper (not checked):
 Also: Nonsingular variety; Smooth threefold; Smooth scheme over a field.  
 A variety (or scheme locally of finite type) X over a field k is smooth if X→Spec k is a smooth morphism, i.e. flat and locally of finite presentation with geometrically regular fibres; over a perfect field, e.g. ℂ, this is equivalent to every local ring O_{X,x} being regular, as tested by the Jacobian criterion. A smooth threefold is a smooth variety of pure dimension three; in complete-local or formal settings smoothness is read as regularity of the complete local rings.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchemeAndStackFoundations §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [CohomologyOfFunctorsOnTestRings §8.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/CohomologyOfFunctorsOnTestRings); [ArithmeticDynamics §From Mathlib and Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Smooth threefold (complex threefolds and formal neighbourhoods of exceptional fibres)
@@ -686,6 +711,7 @@ Needed by 1 paper (not checked):
 Also: Decidable word problem; Group with solvable word problem.  
 A finitely generated group G with finite generating set S has solvable word problem if the set of words in S ∪ S⁻¹ representing the identity is recursive (decidable), under a standard coding; this is independent of the finite generating set. For finitely presented groups this is Dehn's word problem.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FourManifolds §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
 Needed by 1 paper (not checked):
 
 - [James Belk, Collin Bleak, Francesco Matucci, Matthew C. B. Zaremsky, *Hyperbolic groups satisfy the Boone–Higman conjecture*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0055): as Solvable word problem (finitely generated groups)
@@ -695,6 +721,7 @@ Needed by 1 paper (not checked):
 Also: Finite rational type; Rationally of finite type.  
 A space X is of finite rational type if H_n(X;Q) is finite-dimensional for every n≥0, equivalently every rational cohomology group is finite-dimensional. No bound on the number of nonzero degrees is imposed.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RationalHomotopyModels §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels); [RationalHomotopyModels §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels); [AlgebraicTopologyPartII §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Finite rational type (general)
@@ -704,6 +731,7 @@ Needed by 1 paper (not checked):
 Also: Inv(M); Tensor invariants; Invariants of a Hopf-algebra module.  
 For a Hopf algebra H over a field k with counit ε and an H-module M, the invariants are M^H={m: h·m=ε(h)m for all h}=Hom_H(k,M), k the trivial module; the invariant forms are Hom_H(M,k), isomorphic to (M^*)^H for finite-dimensional M. In web theory Inv(M) denotes Hom_{U_q(g)}(M,C(q)) for tensor products of fundamental modules.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NonabelianLevelStructures §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures); [SurfaceGroupCharacterVarieties §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties).  
 Needed by 1 paper (not checked):
 
 - [Christian Gaetz, Oliver Pechenik, Stephan Pfannerer, Jessica Striker, Joshua P. Swanson, *Rotation-invariant web bases from hourglass plabic graphs*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01385-2): as Space of invariants (Hom_{U_q(sl_r)}(M,C(q)) for tensor products of quantum exterior powers)
@@ -714,6 +742,7 @@ Also: Stab(D); Stab(C,cl); Bridgeland topology.
 Stab_Γ(D) is the set of stability conditions with support property, topologized by Bridgeland's generalized metric d(σ_1,σ_2) = sup_{E≠0} max(|φ^+_{σ_2}(E) − φ^+_{σ_1}(E)|, |φ^−_{σ_2}(E) − φ^−_{σ_1}(E)|, |log m_{σ_2}(E)/m_{σ_1}(E)|), where m is the mass (sum of |Z| of HN factors). The forgetful map (Z,P) ↦ Z is a local homeomorphism to Hom(Γ,C), making Stab a complex manifold.
 
 Built on: Bridgeland stability condition.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BridgelandStability §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same); [BridgelandStability §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same); [BridgelandStability §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same); [BridgelandStability §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Space of stability conditions (with the generalized metric and central-charge coordinates)
@@ -724,6 +753,7 @@ Also: BFN space of triples; Variety of triples; R_{G,N}; T_{G,N}.
 For a complex reductive group G and a finite-dimensional representation N, let T_{G,N} = G_K ×^{G_O} N_O → Gr_G × N_K, [g,s] ↦ ([g], gs). The space of triples is R_{G,N} = (Gr_G × N_O) ×_{Gr_G × N_K} T_{G,N} = {[g,s] : gs ∈ N_O}, a G_O-invariant closed sub-ind-scheme of T_{G,N} (Braverman–Finkelberg–Nakajima), or the corresponding derived fibre product; equivalently R/G_O ≅ N_O/G_O ×_{N_K/G_K} N_O/G_O.
 
 Built on: Affine Grassmannian; Formal loop group; Arc space; Associated bundle; Derived scheme; Ind-scheme; Quotient stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sabin Cautis, Harold Williams, *Canonical bases for Coulomb branches of 4d \(\mathcal{N} =2\) gauge theories*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01416-6): as Space of triples (derived (dg ind-scheme) fibre product, with maps i_1: R → Gr_G × N_O and i_2: R → T_{G,N})
@@ -734,6 +764,7 @@ Also: Whittaker function space; Gelfand–Graev module; K-invariants of the Gelf
 Let G be a reductive p-adic group, or a finite central cover of one with a genuine character ε, U a maximal unipotent subgroup with generic character ψ, and K a compact open subgroup (split into the cover). The space W_ψ(G,K) consists of the (ε-genuine) functions f with f(ugk) = ψ(u)f(g) for u ∈ U, k ∈ K that are supported on finitely many double cosets UgK (compact support modulo U); it is the space of K-fixed vectors of the compactly induced Gelfand–Graev representation c-Ind_U^G ψ and a right module over the Hecke algebra H(G,K) by convolution.
 
 Built on: Generic character of a maximal unipotent subgroup; Genuine function on a covering group; Convolution Hecke algebra; Hyperspecial maximal compact subgroup; Iwahori subgroup of a p-adic group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [SmoothRepresentationsOfLocalGroupsPartII §5.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Valentin Buciumas, Manish M. Patnaik, *Metaplectic covers of p-adic groups and quantum groups at roots of unity*, Duke Mathematical Journal 174 (2025), no. 16](https://doi.org/10.1215/00127094-2025-0022): as Whittaker function space (genuine functions on a metaplectic cover, K hyperspecial or the opposite Iwahori I⁻, support finite modulo μ_nU, with the paper's modular normalization)
@@ -766,6 +797,7 @@ Also: Cochain algebra R^A; F(Σ^∞_+A,R); R-valued cochains on a space.
 For a space A and a ring spectrum R, the cochain algebra R^A=lim_A R≃F(Σ^∞_+A,R) is the limit of the constant A-shaped diagram at R, with multiplication induced by the diagonal A→A×A; it is an E∞-R-algebra when R is E∞, and π_{−*}R^A is the R-cohomology of A. In a localized setting (e.g. K(n)-local spectra) the limit and tensor products are taken there.
 
 Built on: Mapping spectrum; Suspension spectrum; E-n ring spectrum; Homotopy colimit.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeneralizedCohomology §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Cochain algebra (cochains in E-local categories)
@@ -776,6 +808,7 @@ Also: Affinization M_z; M_x; Evaluation twist T_x; Spectral parameter.
 For a module M over the quantum affine algebra U_q′(g) and an indeterminate z, the affinization M_z=k[z^{±1}]⊗M is the k[z^{±1}]⊗U_q′(g)-module on which e_i, f_i act by z^{δ_{i0}}e_i, z^{−δ_{i0}}f_i and K_i as on M; for x∈k^× the spectral shift M_x=M_z/(z−x)M_z is M twisted by the Hopf algebra automorphism scaling e_0, f_0 by x^{±1}. The functor T_x: M↦M_x is a monoidal autoequivalence of C_g.
 
 Built on: Quantum affine algebra; Category of finite-dimensional integrable modules over a quantum affine algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Spectral parameter shift of a module (general)
@@ -786,6 +819,7 @@ Also: Spectrification of a prespectrum; Ω-spectrum replacement.
 Spectrification is the left adjoint of the inclusion of spectra (Ω-spectra) into prespectra, universally replacing the structure maps by equivalences E_n≃ΩE_{n+1}. For sequential prespectra of spaces its n-th space is colim_kΩ^kE_{n+k}.
 
 Built on: Spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Spectrification (sequential prespectra of spaces, e.g. those built from iterated hermitian Q-constructions)
@@ -796,6 +830,7 @@ Also: Spherical Hecke algebra (abstract); εHε; Satake isomorphism for affine H
 For an affine Hecke algebra H_aff of an (extended) affine Weyl group W ⋉ X and the symmetrizer e of its finite Hecke subalgebra, the spherical subalgebra is eH_aff e, an algebra with unit e. Via the Bernstein presentation it is isomorphic (Satake isomorphism) to the W-invariants Z[v,v⁻¹][X]^W of the lattice group algebra, and it is the abstract model of the spherical (K-biinvariant) convolution Hecke algebra of a split p-adic group.
 
 Built on: Symmetrizer of a finite Hecke algebra; Iwahori–Hecke algebra; Convolution Hecke algebra.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups); [SmoothRepresentationsOfLocalGroups §SR.1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups).  
 Needed by 1 paper (not checked):
 
 - [Valentin Buciumas, Manish M. Patnaik, *Metaplectic covers of p-adic groups and quantum groups at roots of unity*, Duke Mathematical Journal 174 (2025), no. 16](https://doi.org/10.1215/00127094-2025-0022): as Spherical Hecke algebra (metaplectic-twisted affine Hecke algebra over Z[τ,τ⁻¹] (localized so that e exists), identified with Z[τ,τ⁻¹][Y~]^W)

@@ -785,6 +785,7 @@ Also: A_q(n); Quantum coordinate ring of the unipotent group; A_q(n(w)).
 For a symmetrizable Kac–Moody type, A_q(n)=⊕_{β∈Q_−}Hom_{Q(q)}(U_q^+(g)_{−β},Q(q)) is the graded dual of the positive half U_q^+(g), with multiplication dual to the twisted coproduct Δ_n(e_i)=e_i⊗1+1⊗e_i (into U_q^+⊗U_q^+ with q-twisted multiplication); its integral form A_q(n)_{Z[q^{±1}]} consists of the functionals with values in Z[q^{±1}] on the divided-power integral form of U_q^+(g). For a Weyl group element w, A_q(n(w)) denotes the analogous subalgebra attached to w.
 
 Built on: Quantized enveloping algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KLRAlgebras §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KLRAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Quantum unipotent coordinate ring (finite simply-laced g over Q(q), with integral form)
@@ -805,6 +806,7 @@ Also: Quantum Weyl group operator; Lusztig's braid group operators T''_{i,e}; Qu
 On an integrable module 𝒱 over a quantized enveloping algebra, the quantum Weyl group operator of a simple root i acts on 𝒱[μ] by S̃_i v=Σ_{a−b+c=−μ(h_i)}(−1)^b q_i^{b−ac}E_i^{(a)}F_i^{(b)}E_i^{(c)}v with divided powers X^{(a)}=X^a/[a]_i!; it maps 𝒱[μ] to 𝒱[s_iμ] and the S̃_i satisfy the braid relations, giving an action of the generalized braid group that specializes to the triple exponentials at ℏ=0. Renormalized versions S_i=q_i^{h_i²/4}S̃_i satisfy Δ(S_i)=(S_i⊗S_i)R_i.
 
 Built on: Quantized enveloping algebra; BGG category O; q-integer; q-factorial.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [KacMoodyPartII §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Quantum Weyl group operator (integrable U_ℏ g-modules for symmetrizable Kac–Moody g, both normalisations)
@@ -815,6 +817,7 @@ Also: Quasi-cluster automorphism; Quasi-homomorphism of cluster algebras; Quasi-
 For cluster algebras (or cluster varieties) with frozen variables, a quasi-homomorphism (Fraser) is a ring map that sends each seed of the source to a seed of the target up to proportionality: every mutable cluster variable goes to a cluster variable of the target times a Laurent monomial in the frozen variables, and the exchange ratios ŷ_k = ∏_i x_i^{b_ik} of the mutable indices are preserved, compatibly with mutations. A quasi-cluster transformation is an invertible such map, and a quasi-cluster automorphism is one from a cluster algebra to itself.
 
 Built on: Cluster algebra; Seed of a cluster algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Quasi-cluster transformation (isomorphisms between coordinate rings of braid varieties, with cluster variables matched up to frozen monomials)
@@ -856,6 +859,7 @@ Also: Quasi-isomorphic dg algebras; Quasi-isomorphism type; Weak equivalence of 
 A morphism of differential graded algebras of a fixed type (associative, commutative, Lie, or algebras over a dg operad P) is a quasi-isomorphism if its underlying chain map induces an isomorphism on homology. Two such algebras are quasi-isomorphic in that category if they are joined by a finite zigzag of quasi-isomorphisms of that type; this is the relation of having the same quasi-isomorphism type there.
 
 Built on: Algebra over an operad; Commutative differential graded algebra; Differential graded Lie algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RationalHomotopyModels §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower); [RationalHomotopyModels §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower); [DGAInfinity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Quasi-isomorphic differential graded algebras (zigzags of strict quasi-isomorphisms in a specified category (associative, commutative or Lie dg algebras))
@@ -865,6 +869,7 @@ Needed by 1 paper (not checked):
 Also: K-quasirandom group; D-quasirandom group.  
 A finite group G is K-quasirandom if every nontrivial complex representation of G has dimension at least K, equivalently every nontrivial irreducible complex representation has degree at least K. For the trivial group the minimal nontrivial degree is taken to be ∞, so it is K-quasirandom for every K.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sean Eberhard, Brendan Murphy, László Pyber, Endre Szabó, *Growth in linear groups*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0031): as Quasirandom group (general; nontrivial means not the trivial action)
@@ -885,6 +890,7 @@ Also: Quillen's p-typical idempotent; p-typicalization idempotent.
 For a prime p, the Quillen idempotent is the multiplicative idempotent operation ε:MU_(p)→MU_(p) whose effect on the universal formal group law is Cartier p-typicalization: on the rational logarithm Σ_n m_n x^{n+1} it keeps the coefficients of the monomials x^{p^k} and kills the others. Its image is the Brown–Peterson spectrum BP, whose orientation carries the universal p-typical formal group law.
 
 Built on: Complex cobordism spectrum; p-typical formal group law; Complex orientation; p-localization of a spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Quillen idempotent (standard multiplicative idempotent of MU_(p) and its split image BP)
@@ -904,6 +910,7 @@ Also: Khovanov–Lauda–Rouquier algebra; KLR algebra R(β); Symmetric quiver H
 For a Cartan datum on I, a field k, polynomials Q_ij(u,v) (Q_ii=0, Q_ij(u,v)=Q_ji(v,u), with leading terms governed by −(α_i,α_j)) and β∈Q_+ of height n, the quiver Hecke algebra R(β) is the Z-graded k-algebra generated by idempotents e(ν) (ν∈I^β), x_1,…,x_n and τ_1,…,τ_{n−1} subject to the Khovanov–Lauda–Rouquier relations, with deg e(ν)=0, deg x_ke(ν)=(α_{ν_k},α_{ν_k}) and deg τ_me(ν)=−(α_{ν_m},α_{ν_{m+1}}). Finite-dimensional graded modules over all R(β) form a monoidal category R-gmod under convolution M∘N=R(β+γ)e(β,γ)⊗_{R(β)⊗R(γ)}(M⊗N), with grading shift q.
 
 Built on: Kac–Moody root datum; Grading shift.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KLRAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KLRAlgebras) (wider); [KLRAlgebras §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KLRAlgebras) (wider).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Quiver Hecke algebra (simply-laced finite type, symmetric, Q_ij=±δ(i≠j)(u−v)^{−(α_i,α_j)}, deg x_k=2)
@@ -914,6 +921,7 @@ Also: Quiver of a seed; Diagram of a skew-symmetrizable matrix; Mutable part; Fr
 For an extended exchange matrix B̃ on index set [n+m], its quiver has a vertex for each index and an arrow i → j when b_ij > 0 (with b_ij arrows when B̃ is skew-symmetric, or a valued arrow in the skew-symmetrizable case); the mutable part is the induced subquiver on the mutable indices [n]. For skew-symmetric B̃ the quiver, without 2-cycles, determines the matrix and matrix mutation becomes quiver mutation.
 
 Built on: Skew-symmetrizable matrix; Seed of a cluster algebra.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ClusterAlgebras §Ice quivers and amalgamation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras); [ClusterAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, Melissa Sherman-Bennett, *Braid variety cluster structures, II: general type*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01390-5): as Quiver of a seed (unvalued directed graph Γ̃(Σ) of a skew-symmetrizable seed, with sinks and in-neighbourhoods in the mutable part)
@@ -944,6 +952,7 @@ Also: H_{t,c}; H_{ℏ,c}; Symplectic reflection algebra of a reflection group.
 For a finite group W acting on h by reflections, a W-invariant function c on reflections and a parameter t (or ℏ), H_{t,c} is the quotient of T(h⊕h^*)#W by [x,x'] = 0 = [y,y'] (x,x' ∈ h^*, y,y' ∈ h) and [y,x] = t⟨y,x⟩ − Σ_s c(s)⟨α_s,y⟩⟨x,α_s^∨⟩ s, where α_s ∈ h^*, α_s^∨ ∈ h and ⟨α_s,α_s^∨⟩ = 2. At t = 0 and c = 0 it is C[h⊕h^*]#W. It has a PBW basis S(h^*)⊗CW⊗S(h).
 
 Built on: Weyl group; Root datum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Rational Cherednik algebra (Weyl group of a root datum; ℏ-homogenised family with [y,x] = ℏ(⟨y,x⟩ − Σ c(s)…s) and the roles of t and t^* swapped (x ∈ t, y ∈ t^*); ℏ=1 gives H_c, ℏ=0 gives C[t⊕t^*]#W)
@@ -953,6 +962,7 @@ Needed by 1 paper (not checked):
 Also: P^rt_g; Rational closure; Positive semi-definite matrices with rational kernel.  
 The rational closure P^rt_g of the cone P_g of positive definite real symmetric g×g matrices is the set of positive semi-definite matrices whose kernel is defined over Q, equivalently the matrices GL_g(Z)-conjugate to diag(M_0,0) with M_0 positive definite; it is the union of P_g with its rational boundary components. Its link is (P^rt_g∖0)/R_{>0}.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraCompactifications §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications) (wider).  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Rational closure of the cone of positive definite matrices (GL_g(Z) acting on symmetric matrices)
@@ -963,6 +973,7 @@ Also: Frobenius-kernel cohomology; Hochschild cohomology of a group scheme; Coho
 For an affine group scheme G over a field k and a rational G-module M, the rational cohomology H^n(G,M)=Ext^n_{Rep(G)}(k,M) is the right derived functor of fixed points on rational modules, computed by the Hochschild complex M⊗k[G]^{⊗•}; H^•(G,k) is a graded-commutative algebra under cup product and H^•(G,M) a module over it. For the Frobenius kernel G_1 of a reductive group with p>h, H^•(G_1,k) vanishes in odd degrees and its even part is the coordinate ring of the nilpotent cone up to Frobenius twist (Friedlander–Parshall, Andersen–Jantzen), so H^•(G_1,M) defines a coherent sheaf on N.
 
 Built on: Rational representation of an affine group scheme; Frobenius kernel; Nilpotent cone.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ReductiveGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Frobenius-kernel cohomology (Frobenius kernel G_1, as a coherent sheaf on N for p>h)
@@ -984,6 +995,7 @@ Also: R_{Γ,E}; Rational group R_n; Grigorchuk–Nekrashevych–Sushchanskii rat
 For a one-sided edge shift Σ_Γ without isolated points or empty cones and a nonempty clopen E ⊆ Σ_Γ, the rational group R_{Γ,E} is the group under composition of all rational homeomorphisms E → E (R_Γ when E = Σ_Γ); for the full shift on n letters it is the rational group R_n of Grigorchuk–Nekrashevych–Sushchanskii. That this is a group rests on closure of rational maps under composition and inversion.
 
 Built on: Rational homeomorphism; Subshift of finite type.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [James Belk, Collin Bleak, Francesco Matucci, Matthew C. B. Zaremsky, *Hyperbolic groups satisfy the Boone–Higman conjecture*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0055): as Rational group (edge shifts and clopen subsets)
@@ -994,6 +1006,7 @@ Also: Rational map of a shift space; Finite-state map; Asynchronous rational hom
 For a one-sided edge shift Σ_Γ, a nondegenerate map f from a clopen union of cones E into Σ_Γ has, at each finite path α, a local action f|_α (the map on the cone following α obtained after removing the common output prefix determined by α); f is rational if it has only finitely many distinct local actions. A rational homeomorphism is a homeomorphism that is rational; its inverse is then rational, and on the full shift these are exactly the homeomorphisms given by finite asynchronous transducers.
 
 Built on: Subshift of finite type.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [James Belk, Collin Bleak, Francesco Matucci, Matthew C. B. Zaremsky, *Hyperbolic groups satisfy the Boone–Higman conjecture*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0055): as Rational homeomorphism (maps between clopen subsets of edge shifts)
@@ -1004,6 +1017,7 @@ Also: Same rational homotopy type; Rational equivalence.
 A map of spaces is a rational homotopy equivalence if it induces isomorphisms on rational singular homology; two spaces have the same rational homotopy type if they are joined by a zigzag of such maps. For nilpotent spaces this is equivalent to a homotopy equivalence of their rationalizations, and it does not imply an integral homotopy equivalence.
 
 Built on: Nilpotent space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RationalHomotopyModels §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels); [RationalHomotopyModels §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels); [RationalHomotopyModels §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Rational homotopy equivalence (connected nilpotent spaces of finite rational type)
@@ -1013,6 +1027,7 @@ Needed by 1 paper (not checked):
 Also: π_k(X)⊗Q; Rationalised homotopy group.  
 For a pointed space X and k≥1, the rational homotopy group is π_k(X)⊗_Z Q; for k=1 this requires π_1 abelian (otherwise one uses the Malcev completion of a nilpotent π_1). For nilpotent X these are the homotopy groups of the rationalization X_Q.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RationalHomotopyModels §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels); [AlgebraicTopologyPartII §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII); [GeometricTopology §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
 Needed by 1 paper (not checked):
 
 - [Manuel Krannich, Oscar Randal-Williams, *Diffeomorphisms of discs and the second Weiss derivative of BTop(–)*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01436-2): as Rational homotopy group (π_k(B Diff_∂(D^d))⊗Q, a loop space so π_1 is abelian)
