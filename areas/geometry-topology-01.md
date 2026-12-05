@@ -186,8 +186,8 @@ Needed by 14 papers (checked):
 The mapping class group of an oriented surface with marked points or punctures is the group of orientation-preserving homeomorphisms preserving the marked set, modulo isotopies preserving it. Composition gives the group operation; punctures may be permuted, and any boundary-fixing convention is specified separately.
 
 Built on: Orientation-preserving homeomorphism; Punctured surface.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MordellLawrenceVenkatesh §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (same); [GeometricTopology §1.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [TeichmullerGeometry §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
-Needed by 13 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [MordellLawrenceVenkatesh §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (same); [TeichmullerGeometry §0.0h](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (wider); [GeometricTopology §1.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [TeichmullerGeometry §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [InverseGaloisAndArithmeticFundamentalGroupsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower); [SurfaceGroupCharacterVarieties §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (wider).  
+Needed by 13 papers (checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Mapping class group (closed genus-g surface with n punctures, no boundary)
 - [Elia Bruè, Aaron Naber, Daniele Semola, *Fundamental groups and the Milnor conjecture*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.4): as Mapping class group (π₀Diff(M) of a compact smooth manifold (diffeotopy group))
@@ -414,8 +414,8 @@ Needed by 10 papers (not checked):
 Also: Determinant line; Determinant super line; Knudsen–Mumford determinant; Det V; Determinant of a perfect complex; det; Graded determinant line; Determinant of cohomology.  
 For a complex vector bundle E of rank r, its determinant line bundle is det E=Λ^r_C E. Its transition functions are the determinants of the transition matrices of E, with det of a rank-zero bundle the trivial line.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CharacteristicClasses §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower).  
-Needed by 9 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [CharacteristicClasses §3.0 The first Chern class as an Euler class (C3.0)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower); [PadicMeasuresIwasawaAlgebras §5.1 Determinant lines of perfect complexes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicMeasuresIwasawaAlgebras) (narrower); [KTheoryLowDegrees §14.4 Perfect-complex determinants and descent](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryLowDegrees) (narrower); [StableReductionPartII §Graded determinant of cohomology](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
+Needed by 9 papers (checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Determinant line bundle (complex tangent and generalized normal bundles of curves)
 - [David Baraglia, Hokuto Konno, *Irreducible 4-manifolds can admit exotic diffeomorphisms*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0040): as Determinant line bundle (top exterior power of complex bundles; the paper also uses the Spinᶜ determinant line [s,z]↦z² (see Determinant line of a Spinᶜ structure))
@@ -431,8 +431,8 @@ Needed by 9 papers (not checked):
 
 For an oriented compact 4k-manifold W, its intersection form is the symmetric pairing on middle homology defined by oriented intersections, equivalently by the relative cup product under Poincaré–Lefschetz duality. Over R one quotients by the radical to obtain the nondegenerate form used for the signature and positive index; for a closed manifold this is the usual cup-product pairing on H^(2k).
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourManifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [FourManifolds §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [FourManifolds §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
-Needed by 9 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FourManifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [FourManifolds §2.4 Isotropic splitting and the homotopy classification](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [FourManifolds §1.4 Framed-link handlebodies](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
+Needed by 9 papers (checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Intersection form (four-manifolds with or without boundary, rational squares of characteristic classes when defined)
 - [Hongyi Liu, *A compactness theorem for hyperkähler 4-manifolds with boundary*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0037): as Intersection form of a 4-manifold with boundary (compact oriented four-manifold with boundary, integral form on H₂(X;Z) and (−2)-classes)
@@ -469,8 +469,8 @@ Also: Locally area-minimizing current.
 A locally integral k-current T is locally absolutely area minimizing if for every relatively compact open U and every admissible current S with ∂S=∂T and support(S-T) compactly contained in U, M_U(T)≤M_U(S). Restricting competitors to T+∂R defines the homological variant, which agrees locally on contractible regions; coefficient group and ambient metric are fixed.
 
 Built on: Integral current; Mass of a current.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [GeometricCurrents §G5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
+Needed by 8 papers (checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Area-minimizing current (boundaryless two-currents in hyperbolic space)
 - [Zhenhua Liu, *AREA-MINIMIZING SUBMANIFOLDS ARE NOT GENERICALLY SMOOTH*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0037): as Area-minimizing integral current (homologically area-minimizing integral cycles in a closed Riemannian manifold)
@@ -505,8 +505,8 @@ Also: Relative fundamental class; [X,∂X]; Orientation class; Fundamental class
 For a compact R-oriented n-manifold X, possibly with boundary, the fundamental class [X,∂X]∈H_n(X,∂X;R) is the unique class restricting at each interior point x to the chosen local orientation generator of H_n(X,X∖x;R); for closed X it is [X]∈H_n(X;R), and the connecting map sends [X,∂X] to [∂X] with the boundary orientation.
 
 Built on: Relative homology.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicTopology §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (wider); [AlgebraicTopology §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AffineMorseLefschetz §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineMorseLefschetz) (wider); [Orbifolds §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (wider).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicTopology §6.3 Homological orientation and fundamental classes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (wider); [AlgebraicTopology §6.4 Poincaré–Lefschetz duality](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AffineMorseLefschetz §4.3 Locally finite fundamental classes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineMorseLefschetz) (narrower); [Orbifolds §5.4 Compact classes and rational duality (O5-A, O5-P)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower).  
+Needed by 8 papers (checked):
 
 - [Sungkyung Kang, JungHwan Park, Masaki Taniguchi, *Exotic Dehn twists and homotopy coherent group actions*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01378-1): as Fundamental class of a manifold with boundary (compact oriented 4-manifolds with boundary, integer coefficients)
 - [Olivier Benoist, Olivier Wittenberg, *On the integral Hodge conjecture for real varieties, I*, Inventiones Mathematicae (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Fundamental class (mod-two real orientation and equivariant complex orientation classes)
@@ -519,10 +519,10 @@ Needed by 8 papers (not checked):
 
 ### Heegaard diagram
 
-A Heegaard diagram for an oriented three-manifold is a closed oriented surface with two systems of disjoint attaching curves bounding compressing disks in the two handlebodies of a Heegaard splitting. Pointed and multi-pointed variants add basepoints away from the curves and the corresponding extra curves for compression-body or punctured-handlebody presentations.
+A Heegaard diagram of a closed oriented three-manifold is a closed connected oriented genus-g surface with two complete cut systems, each consisting of g disjoint simple closed curves bounding a complete disk system in a handlebody. Each disk system cuts its handlebody into a ball, and gluing the two handlebodies along the surface recovers the represented manifold. Pointed variants add markings off the curves; in the balanced b-pointed convention each family has g+b−1 curves and compression along either family gives b spheres with one marking on each.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [CombinatorialHeegaardFloer §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer) (narrower); [HeegaardFloer §6.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HeegaardFloer §6.1 Geometric pointed diagrams and the represented manifold (F4.A)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.4 Balanced multipointed geometry shared with R1 (§8.1) (F4.M)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
+Needed by 8 papers (checked and corrected):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Heegaard diagram (pointed, multi-pointed and polygon multi-diagrams)
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Heegaard diagram (pointed genus-g diagram (Σ,α,β,w) of a closed oriented 3-manifold)
@@ -538,8 +538,8 @@ Needed by 8 papers (not checked):
 A minimal surface is a two-dimensional immersion into a Riemannian manifold with zero mean curvature vector. The definition allows arbitrary codimension; embedding, properness and area minimization are additional requirements.
 
 Built on: Mean curvature.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianGeometry §R5a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (wider); [MinimalSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (wider).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [RiemannianGeometry §R5a.2. First variation and immersion examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (wider); [MinimalSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (wider).  
+Needed by 8 papers (checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Minimal surface (properly embedded surfaces in hyperbolic space)
 - [David Kalaj, Petar Melentijević, *Gaussian Curvature Conjecture For Minimal Graphs*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0034): as Minimal graph (graph in R³ of a solution of the minimal surface equation over a planar domain)
@@ -589,10 +589,10 @@ Needed by 8 papers (checked):
 ### Pointed Gromov–Hausdorff convergence
 
 Also: Pointed GH convergence; Pointed Gromov–Hausdorff distance; Pointed GH distance.  
-A sequence (X_i,p_i) of pointed proper metric spaces converges to (X,p) in the pointed Gromov–Hausdorff sense if for every r>0 and ε>0, for all large i there is a map from the r-ball about p_i to X sending p_i near p that distorts distances by less than ε and whose image is ε-dense in the r-ball about p; equivalently convergence in a pointed GH metric built from such approximations on balls of radius 1/ε. Limits among proper (complete, locally compact length) spaces are unique up to pointed isometry.
+Proper pointed metric spaces (X_i,p_i) converge to (X,p) in pointed Gromov–Hausdorff sense if for every R>0 and ε>0, for all large i there are isometric embeddings of X_i and X into a common metric space with their basepoints less than ε apart, such that every point of either closed R-ball is less than ε from the other embedded space. The nearby comparison points may lie in the other ball of radius R+2ε; this radius allowance is essential for general proper spaces. Proper limits are unique up to pointed isometry, without a length-space hypothesis.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [OptimalTransport §14.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [OptimalTransport §14.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport).  
+Needed by 8 papers (checked and corrected):
 
 - [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as Pointed Gromov–Hausdorff convergence (proper complete length spaces, via an explicit truncated pointed GH metric)
 - [Gao Chen, Jeff Viaclovsky, Ruobing Zhang, *Torelli-type theorems for gravitational instantons with quadratic volume growth*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0020): as Pointed Gromov-Hausdorff convergence (rescaling limits of hyperkähler families, smooth C^k convergence)
@@ -625,8 +625,8 @@ Needed by 8 papers (checked):
 Also: Spin-c structure.  
 For an oriented rank-n Euclidean vector bundle E, a Spinᶜ structure is a lift of its oriented orthonormal frame bundle through Spinᶜ(n)=(Spin(n)×U(1))/{±(1,1)}→SO(n), up to equivariant isomorphism over the frame bundle. On an oriented manifold one applies this to its tangent bundle, with boundary restrictions using the outward-normal-first convention.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FourManifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (same); [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [FourManifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (same); [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
+Needed by 8 papers (checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Spinᶜ structure (oriented three-manifolds and four-dimensional cobordisms)
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Spin^c structure on a 3-manifold (closed oriented 3-manifolds through Turaev's homology classes of nonvanishing vector fields; for plumbed Y(G) through characteristic vectors)
@@ -657,11 +657,11 @@ Needed by 7 papers (checked):
 ### Diffeomorphism group
 
 Also: Relative diffeomorphism group; Diff(M,∂M); Compactly supported diffeomorphism group; Diff_c(M); Extension by the identity; Diffeomorphism group of a manifold; Diff(M); Diff_∂(M); Diff_K(M,L); Diffeomorphisms fixing the boundary.  
-For a smooth manifold M, Diff(M) is the group of self-diffeomorphisms under composition with the C^∞ (Whitney/weak) topology, and Diff⁺(M) its orientation-preserving subgroup. For compact M with boundary, Diff(M,∂M) consists of the diffeomorphisms equal to the identity on a neighbourhood of ∂M; for noncompact M, Diff_c(M) consists of those equal to the identity outside a compact set, topologized as the direct limit over compact supports. An embedding of a codimension-zero submanifold U into the interior of M induces Diff(U,∂U)→Diff(M,∂M) (or Diff_c(U)→Diff_c(M)) by extension by the identity, and hence maps of mapping class groups.
+For a smooth manifold M, Diff(M) is the group of smooth self-diffeomorphisms under composition; choose the weak compact-open C∞ topology, which agrees with the strong Whitney topology when M is compact, and let Diff⁺(M) preserve a specified orientation. For compact M with boundary, use Diff(M,∂M) for maps equal to the identity on some neighbourhood of the boundary, distinguishing this from pointwise boundary fixing; for open M give Diff_c(M) the direct-limit topology over the groups with support in a fixed compact subset. Extension by the identity is defined for a compact codimension-zero submanifold in the interior with this boundary convention, and for compactly supported diffeomorphisms along an open embedding.
 
 Built on: Mapping class group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricTopology §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [InverseGaloisAndArithmeticFundamentalGroupsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower).  
-Needed by 7 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeometricTopology §3.1 The topological group `Diff(M)`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [InverseGaloisAndArithmeticFundamentalGroupsPartII §2.1 The braid group as the mapping class group of the marked disc](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower); [TeichmullerGeometry §0.2 The diffeomorphism group, paths and smooth isotopies](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
+Needed by 7 papers (checked and corrected):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Relative diffeomorphism group (orientation-preserving, identity near ∂ for compact 4-manifolds; compactly supported for open ones; isotopies of the same type); Extension by identity (extension by the identity Diff(D⁴,∂)→Diff(W,∂) along an interior disk embedding, and the induced map of smooth mapping class groups)
 - [Sungkyung Kang, JungHwan Park, Masaki Taniguchi, *Exotic Dehn twists and homotopy coherent group actions*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01378-1): as Diffeomorphism group with C^∞ topology (Diff⁺(M) of a compact manifold with the C^∞ topology); Relative diffeomorphism group (relative group Diff⁺(X,∂X), identity on ∂X (or near ∂X))
@@ -676,8 +676,8 @@ Needed by 7 papers (not checked):
 The first variation of a k-varifold V is the functional δV(X)=∫_{G_k(M)}div_P X(x)dV(x,P) on compactly supported C¹ ambient vector fields. This is the infinitesimal change of mass under the local flow of X, with compact support used when total mass is infinite.
 
 Built on: Tangential divergence; Varifold.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider).  
-Needed by 7 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [Varifolds §4.1 Tangential divergence and the first variation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider).  
+Needed by 7 papers (checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as First variation of a varifold (Euclidean integral hypersurface varifolds)
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as First variation of a varifold (Euclidean; with stationarity and generalized mean curvature without singular part)
@@ -692,8 +692,8 @@ Needed by 7 papers (not checked):
 A mean curvature flow is a one-parameter family of immersions whose normal velocity equals the unaveraged mean curvature vector. In normal parametrization a Euclidean hypersurface satisfies ∂tF=-Hν with the outward-normal convention; time-dependent tangential reparametrizations do not change the geometric flow.
 
 Built on: Mean curvature.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [HamiltonJacobiAndConservationLaws §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws).  
-Needed by 7 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [RiemannianGeometry §R4.9.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [HamiltonJacobiAndConservationLaws §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws).  
+Needed by 7 papers (checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Mean curvature flow (compact embedded hypersurfaces in R^(n+1), n≥2)
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Mean curvature flow (smooth hypersurface immersions in Euclidean space, (∂t x)^⊥=H⃗, tangential reparametrizations allowed)
@@ -742,8 +742,8 @@ Also: Θ-Anosov representation; P_Θ-Anosov representation; Parabolic Anosov rep
 For a hyperbolic group Γ (e.g. a closed surface group) and a real semisimple Lie group G, a representation ρ:Γ→G is P_Θ-Anosov if there are continuous ρ-equivariant transverse boundary maps ξ:∂Γ→F_Θ and ξ^opp:∂Γ→F_Θ^opp whose induced sections of the flat flag bundles over the geodesic flow space (the unit tangent bundle for surfaces) are contracting, respectively expanding, for the flow lifted by parallel transport. Equivalent formulations use contracting neighbourhoods of the section or uniform gaps α(μ(ρ(γ)))≥c|γ|−C, α∈Θ, of the Cartan projection; Anosov representations are quasi-isometric embeddings and form an open subset of Hom(Γ,G).
 
 Built on: Gromov boundary; Flag variety; Flat associated vector bundle; Geodesic flow; Unit tangent bundle; Representation variety; Quasi-isometric embedding.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 6 papers (checked):
 
 - [Olivier Guichard, François Labourie, Anna Wienhard, *Positivity and representations of surface groups*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10022): as Θ-Anosov representation (surface groups; contracting-neighbourhood formulation with fibre metrics and (Φ_T)*g≤½g)
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as Anosov representation (hyperbolic groups into semisimple G, P-Anosov for some proper parabolic P; singular-value-gap characterization; only existence used)
@@ -773,8 +773,8 @@ Also: Mapping degree; Brouwer degree; Topological degree; Degree of a continuous
 For a continuous map f:M→N between closed connected oriented n-manifolds, deg f is the integer with f_*[M]=(deg f)[N] in H_n(N;ℤ). For smooth f it is the sum over the preimages of a regular value of the signs of det df, and for smooth or Lipschitz f it equals ∫_M f*ω/∫_N ω for any n-form ω on N with nonzero integral. It is a homotopy invariant and multiplicative under composition.
 
 Built on: Pullback of a differential form by a Lipschitz map.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DifferentialGeometry §Layer 10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (same); [AlgebraicTopology §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (same); [SobolevMapsBetweenManifolds §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (wider).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DifferentialGeometry §Layer 10: the Brouwer mapping degree](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (same).  
+Needed by 6 papers (checked):
 
 - [Aleksandr Berdnikov, Larry Guth, Fedor Manin, *Degrees of maps and multiscale geometry*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2023.33): as Degree (general; homological, regular-value and integral characterizations, the last for Lipschitz maps)
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Mapping degree (maps from (possibly noncompact) covers to S^n constant outside a compact set)
@@ -788,8 +788,8 @@ Needed by 6 papers (not checked):
 For a specified normed coefficient group, a flat k-chain is an element of the completion of polyhedral or appropriately rectifiable k-chains in the flat norm. Local flat chains use the corresponding local completion, with boundary extended continuously.
 
 Built on: Flat norm; Polyhedral chain.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [GeometricCurrents §G4a. Weak/flat topology, deformation and local fillings](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
+Needed by 6 papers (checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Flat chain (two-chains in hyperbolic space via local Euclidean models)
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Flat chain modulo two (Z/2 coefficients: local flat completion of locally finite polyhedral chains in Euclidean space; mod-2 chains of integral varifolds)
@@ -804,8 +804,8 @@ Also: Generalized mean curvature; Weak mean curvature.
 A varifold with locally bounded first variation has generalized mean curvature H if the absolutely continuous part of δV relative to its weight is -H times that weight. In the no-generalized-boundary variant, δV(X)=-∫g(H,X)d||V|| for all compactly supported C¹ X, with H locally integrable and no singular remainder.
 
 Built on: First variation of a varifold; Weight measure of a varifold.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [Varifolds §4.4 The Riesz decomposition of the first variation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
+Needed by 6 papers (checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Generalized mean curvature (integral varifolds with no singular first-variation part, H in L^p)
 - [Ulrich Menne, Christian Scharrer, *A priori bounds for geodesic diameter. Part III. A Sobolev–Poincaré inequality and applications to a variety of geometric variational problems*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0051): as Generalised mean curvature vector of a varifold (Euclidean varifolds with ||δV|| Radon, allowing a part of ||δV|| singular to ||V||)
@@ -817,11 +817,11 @@ Needed by 6 papers (not checked):
 ### Hyperkähler manifold
 
 Also: Hyperkähler structure; Hyperkähler triple; Hyperkähler 4-manifold; Hyper-Kähler structure; Hyper-Kähler triple; Hyperkähler metric.  
-A hyperkähler manifold is a Riemannian manifold with three parallel orthogonal complex structures I,J,K satisfying IJ=K, so that each is Kähler and the holonomy lies in Sp(n). In real dimension four it is equivalently given by a triple of closed 2-forms (ω₁,ω₂,ω₃) with ω_i∧ω_j=2δ_ij μ for a volume form μ; these forms are its Kähler forms, and the metric is determined by them.
+A hyperkähler manifold is a Riemannian 4n-manifold with parallel orthogonal complex structures I,J,K satisfying IJ=K=−JI. In dimension four, with ω_I(u,v)=g(Iu,v), it can equivalently be specified by closed two-forms ω_i satisfying ω_i∧ω_j=2δ_ij μ, provided their ordered frame of the resulting self-dual three-plane has the positive quaternionic orientation; the forms determine the metric and its volume μ.
 
 Built on: Kähler manifold.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [K3Surfaces §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces) (narrower).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [K3Surfaces §2.1 Ricci-flat forms and the integral cup lattice](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces) (narrower).  
+Needed by 6 papers (checked and corrected):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Hyperkähler manifold (general)
 - [Hongyi Liu, *A compactness theorem for hyperkähler 4-manifolds with boundary*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0037): as Hyperkähler triple (four-dimensional, via a triple of symplectic forms with ω_i∧ω_j=(1/3)δ_ij Σω_k²)
@@ -868,8 +868,8 @@ Also: Quasi-isometric embedding; (A,B)-quasi-isometry; Quasi-inverse; Quasi-isom
 A map f:X→Y of metric spaces is an (A,B)-quasi-isometric embedding (A≥1, B≥0) if A⁻¹d(x,x′)−B≤d(f(x),f(x′))≤Ad(x,x′)+B for all x,x′. It is a quasi-isometry if moreover every point of Y is within B of f(X); equivalently, f has a quasi-inverse g with g∘f and f∘g close to the identities. Finitely generated groups are quasi-isometric if they are so for word metrics of some, equivalently any, finite generating sets, i.e. if their Cayley graphs are.
 
 Built on: Close maps.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [TeichmullerGeometry §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry); [GeometricCurrents §G3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [GeometricTopology §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [TeichmullerGeometry §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry); [GeometricCurrents §G3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
+Needed by 6 papers (checked):
 
 - [Anthony Genevois, Romain Tessera, *Asymptotic geometry of lamplighters over one-ended groups*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01278-w): as Quasi-isometry (general metric spaces, constants (A,B) with A>0); Quasi-isometric groups (finitely generated groups with word metrics / Cayley graphs; independence of generating sets needed)
 - [Inhyeok Choi, *Counting pseudo-Anosovs as weakly contracting isometries*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01358-5): as Quasi-geodesic (quasi-geodesic: (λ,c)-quasi-isometric embedding of an interval of R or of Z); Quasi-isometry (general metric spaces, and finitely generated groups with word metrics)
@@ -897,10 +897,10 @@ Needed by 6 papers (checked):
 ### Smooth convergence on compact subsets
 
 Also: C^∞_loc convergence; Local smooth convergence; Smooth local convergence; Smooth convergence of tensor fields; C^∞ convergence; Convergence in the C^∞ topology; Local smooth convergence of tensor fields; C^∞_loc convergence of tensors.  
-Smooth tensor fields (or maps) on a manifold converge in C^∞_loc on an open set U if, for every compact K⊂U and every k, all coordinate derivatives of order at most k of their components converge uniformly on K, equivalently all covariant derivatives with respect to a fixed smooth background metric do. This is convergence in the Fréchet topology of C^∞(U).
+Sections s_j of a fixed smooth finite-rank bundle converge to s in C∞_loc if every coordinate derivative of s_j−s converges uniformly to zero on every compact chart set, equivalently for all covariant derivatives of a fixed connection and bundle metric. On a second-countable manifold this is the Fréchet topology of the vector space of smooth sections. For maps into a manifold, use common local source and target charts near the limiting map to define compact-open C∞ convergence; that mapping space is not in general a Fréchet vector space.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexKahlerGeometry §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same); [PositiveScalarCurvature §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveScalarCurvature) (narrower); [MinimalSurfaces §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [GeometricTopology §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexKahlerGeometry §5.3 The smooth-section Fréchet topology and the Montel property (K5a.SmoothSectionMontel)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [PositiveScalarCurvature §1.1 The symmetric-bilinear bundle and the topology of metrics](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveScalarCurvature) (narrower); [MinimalSurfaces §5.2 Compactness with bounded area and curvature](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [GeometricTopology §3.1 The topological group `Diff(M)`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Needed by 6 papers (checked and corrected):
 
 - [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Smooth local convergence (on compact subsets of π⁻¹(X_reg); globally on a compact manifold)
 - [Jason D. Lotay, Felix Schulze, Gábor Székelyhidi, *Ancient solutions and translators of Lagrangian mean curvature flow*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-023-00143-5): as Smooth local convergence (immersed flows after local reparametrization, with spacetime derivatives on compact spacetime sets)
@@ -915,8 +915,8 @@ Also: Spin manifold.
 For an oriented rank-n real vector bundle E with a fibre metric, a spin structure is a principal Spin(n)-bundle P with a two-fold covering map P→SO(E) to the oriented orthonormal frame bundle, equivariant along Spin(n)→SO(n), up to isomorphism (with the usual modification for n≤2). It exists if and only if w₂(E)=0, and spin structures then form a torsor under H¹(B;Z/2); a manifold is spin if TM admits one.
 
 Built on: Oriented orthonormal frame bundle; Stiefel–Whitney class.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpinGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpinGeometry) (same); [GeneralizedCohomology §5.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [SpinGeometry §4.2 Principal spin lifts (G4.2)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpinGeometry) (same); [GeneralizedCohomology §5.0 Stable Spin classifier, before Thom/ABS (G5.0)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Needed by 6 papers (checked):
 
 - [Matthias Kreck, Yang Su, *Mapping class group of manifolds which look like 3-dimensional complete intersections*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0036): as Spin structure (tangent bundles and oriented vector bundles)
 - [David Baraglia, Hokuto Konno, *Irreducible 4-manifolds can admit exotic diffeomorphisms*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0040): as Spin structure (oriented Riemannian four-manifolds; spin manifold = admits a spin structure)
@@ -945,8 +945,8 @@ Needed by 6 papers (checked):
 A pointed Heegaard diagram is weakly admissible for a Spinᶜ structure s if every nonzero periodic domain P with zero basepoint multiplicities and ⟨c₁(s),H(P)⟩=0 has positive and negative coefficients. It is strongly admissible if whenever ⟨c₁(s),H(P)⟩=2n≥0, such a P has a coefficient greater than n; analogous conditions on periodic domains of multi-diagrams use the specified compatible Spinᶜ data.
 
 Built on: Domain of a Whitney polygon; First Chern class; Heegaard diagram; Spinᶜ structure.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
-Needed by 5 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HeegaardFloer §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
+Needed by 5 papers (checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Admissible Heegaard diagram (pointed and multi-pointed diagrams for completed Floer operations)
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Admissible Heegaard diagram (weak and strong admissibility through periodic domains, making CF^- sums finite)
@@ -1133,8 +1133,8 @@ Needed by 5 papers (not checked):
 An isometric embedding of manifolds with metric tensors is a smooth embedding i satisfying i*g_target=g_source. The definition applies to Riemannian or pseudo-Riemannian metrics and also to continuous metric tensors, provided the pullback is defined.
 
 Built on: Induced metric.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §Extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower); [SemiRiemannianFoundations §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
-Needed by 5 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [SemiRiemannianFoundations §Extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
+Needed by 5 papers (checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Isometric embedding (smooth Lorentzian interior embedded into a continuous Lorentzian extension)
 - [Mikhail Karpukhin, Daniel Stern, *Existence of harmonic maps and eigenvalue optimization in higher dimensions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01247-3): as Smooth isometric embedding (closed Riemannian manifold into Euclidean R^L (Nash))
@@ -1249,8 +1249,8 @@ Needed by 5 papers (checked):
 A tangent varifold of V at x is any weak local limit of (η_(x,r_j))_#V as r_j↓0, with η_(x,r)(y)=(y-x)/r in Euclidean space or the corresponding local metric coordinates. When that limit is dilation invariant it is a tangent cone; stationarity and density hypotheses give the usual conical tangent objects.
 
 Built on: Geometric cone; Pushforward of a varifold; Vague convergence of measures.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [Varifolds §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [Varifolds §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
-Needed by 5 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [Varifolds §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [Varifolds §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
+Needed by 5 papers (checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Tangent cone of a varifold (specified multiplicity-one cone at an isolated singular point)
 - [Gábor Székelyhidi, *Uniqueness of certain cylindrical tangent cones*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01445-1): as Tangent cone (blow-ups λM, λ→∞, of area-minimizing boundaries and stationary integral varifolds, convergence as currents/varifolds; uniqueness of the tangent cone); Multiplicity one tangent cone (multiplicity-one tangent cones C×R^k (blow-ups converge as varifolds with multiplicity one))
@@ -1278,8 +1278,8 @@ Needed by 5 papers (not checked):
 Also: Unit normal.  
 A unit normal field along a Riemannian hypersurface is a smooth section ν of the ambient tangent bundle along the immersion, orthogonal to every tangent vector and satisfying g(ν,ν)=1. For the smooth boundary of a region, the outward choice is the one pointing out of that region.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DifferentialGeometry §12.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [RiemannianGeometry §R7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [BoundaryIntegralEquationsAndBoundaryElements §Normals](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower).  
-Needed by 5 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [RiemannianGeometry §R7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [DifferentialGeometry §12.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [BoundaryIntegralEquationsAndBoundaryElements §Normals](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower).  
+Needed by 5 papers (checked):
 
 - [Sigurd Angenent, Panagiota Daskalopoulos, Natasa Sesum, *Uniqueness of two-convex closed ancient solutions to the mean curvature flow*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.2): as Unit normal (outward normal to a Euclidean mean-convex boundary)
 - [David Kalaj, Petar Melentijević, *Gaussian Curvature Conjecture For Minimal Graphs*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0034): as Unit normal vector of a surface (upward unit normal (Gauss map) of a minimal graph or conformal minimal immersion in R³)

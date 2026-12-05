@@ -240,8 +240,8 @@ Needed by 2 papers (not checked):
 Also: Critical probability p_c(F); Median threshold; Threshold.  
 For a finite set X and an increasing (upward-closed) family F ⊆ 2^X other than ∅ and 2^X, μ_p(F) = Σ_{S∈F} p^{|S|}(1 − p)^{|X∖S|} is a continuous strictly increasing function of p ∈ [0, 1] from 0 to 1, and the threshold p_c(F) is the unique p with μ_p(F) = 1/2.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Jinyoung Park, Huy Pham, *A proof of the Kahn–Kalai conjecture*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1028): as Threshold (finite median threshold)
 - [Peter Keevash, Noam Lifshitz, Eoin Long, Dor Minzer, *Hypercontractivity for global functions and sharp thresholds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1027): as Critical probability (monotone Boolean functions on the p-biased cube; p_c = inf{p : μ_p(f) ≥ 1/2}, together with t-quantile thresholds inf{p : μ_p(f) ≥ t})
@@ -327,8 +327,8 @@ Needed by 2 papers (not checked):
 Also: U_{r,n}.  
 For a finite set E and 0 ≤ r ≤ |E|, the uniform matroid U_{r,E} has as bases all r-element subsets of E, so its independent sets are the subsets of size at most r; U_{r,n} denotes the case E = [n].
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [TuttePolynomialAndArrangements §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements); [TuttePolynomialAndArrangements §Examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [TuttePolynomialAndArrangements §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements); [TuttePolynomialAndArrangements §Examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements).  
+Needed by 2 papers (checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Uniform matroid (general)
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Uniform matroid (U_{d,n} on [n], 0 ≤ d ≤ n)
@@ -361,8 +361,8 @@ Also: upper density with respect to Φ; d̄_Φ; Følner density.
 For a Følner sequence Φ=(Φ_K) in a countable cancellative semigroup S and A⊆S, d̄_Φ(A)=limsup_K |A∩Φ_K|/|Φ_K|∈[0,1]; d_Φ(A) denotes the limit when it exists. For Φ_K={1,…,K} in (ℕ,+) this is the usual upper asymptotic density.
 
 Built on: Følner sequence.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ClassicalErgodicTheory §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory); [AmenableGroups §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableGroups).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [ClassicalErgodicTheory §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory); [AmenableGroups §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableGroups).  
+Needed by 2 papers (checked):
 
 - [Nikos Frantzikinakis, Oleksiy Klurman, Joel Moreira, *Partition regularity of Pythagorean pairs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.27): as Upper density along a Følner sequence (multiplicative Følner sequences in (ℕ,×))
 - [Nikos Frantzikinakis, Borys Kuca, *Joint ergodicity for commuting transformations and applications to polynomial sequences*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01313-w): as Upper density (ℤ^d with centred boxes [−N,N]^d (the paper's symbol is undefined; upper Banach density is the alternative reading))
@@ -372,8 +372,8 @@ Needed by 2 papers (not checked):
 Also: row matroid; linear matroid; represented matroid; M[A]; Representable matroid; Linear matroid; Matroid representable over a field; Binary matroid; Ternary matroid.  
 For a matrix A over a field F whose rows (or columns) are indexed by a finite set E, the vector matroid M[A] has ground set E, and I⊆E is independent iff the rows indexed by I are linearly independent. Repeated rows stay distinct elements, and zero rows are loops. A matroid is F-representable if it is isomorphic to some M[A].
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [TuttePolynomialAndArrangements §Examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements); [TuttePolynomialAndArrangements §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [TuttePolynomialAndArrangements §Examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements); [TuttePolynomialAndArrangements §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements).  
+Needed by 2 papers (checked):
 
 - [Dániel Garamvölgyi, Tibor Jordán, Csaba Király, Soma Villányi, *Highly connected orientations from edge-disjoint rigid subgraphs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.4): as Row matroid (row version, repeated and zero rows kept as separate elements)
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Representable matroid (general, with binary and ternary cases)
@@ -383,8 +383,8 @@ Needed by 2 papers (not checked):
 Also: vertex-homogeneous graph.  
 A graph is vertex-transitive if its automorphism group acts transitively on vertices: for all u, v some automorphism maps u to v. Such a graph is regular.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GraphSymmetryAndCayleyGraphs §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphSymmetryAndCayleyGraphs) (same); [GraphSymmetryAndCayleyGraphs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphSymmetryAndCayleyGraphs) (same).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GraphSymmetryAndCayleyGraphs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphSymmetryAndCayleyGraphs) (same); [GraphSymmetryAndCayleyGraphs §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphSymmetryAndCayleyGraphs) (same).  
+Needed by 2 papers (checked):
 
 - [Philip Easo, Tom Hutchcroft, *Supercritical percolation on finite transitive graphs I: Uniqueness of the giant component*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0066): as Vertex-transitive graph (finite simple connected graphs)
 - [Daniel Contreras, Sébastien Martineau, Vincent Tassion, *Supercritical percolation on graphs of polynomial growth*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0032): as Vertex-transitive graph (infinite connected locally finite transitive graphs (of polynomial growth))
@@ -392,11 +392,11 @@ Needed by 2 papers (not checked):
 ### Virasoro conformal block
 
 Also: Spherical conformal block; Four-point conformal block; s-channel conformal block.  
-For central charge c, external weights Δ₁, …, Δ₄ and an internal weight Δ with invertible Shapovalov Gram matrices F_Δ, the normalized spherical four-point s-channel block is the power series F(z) = Σ_{N≥0} β_N z^N with β_N = Σ_{|ν|=|ν′|=N} v(Δ₁, Δ₂, Δ; ν) F_Δ^{−1}(ν, ν′) v(Δ₄, Δ₃, Δ; ν′), where v(…; ν) are the Virasoro three-point descendant coefficients, so β₀ = 1. The full block is often defined with the leading factor z^{Δ−Δ₁−Δ₂}.
+Virasoro conformal blocks are the chiral functions fixed by Virasoro symmetry alone, built from Verma modules of central charge c with invertible Shapovalov forms. The spherical four-point s-channel block is z^{Δ−Δ₁−Δ₂}Σ_N β_N z^N with β_N as in the text. The torus one-point block with external weight Δ_ext and internal weight Δ is q^{Δ−c/24}Σ_N q^N Σ_{|ν|=|ν′|=N} (G_Δ^{(N)})^{-1}(ν,ν′)⟨L_{−ν′}v_Δ, Φ_{Δ_ext}(1)L_{−ν}v_Δ⟩/⟨v_Δ,Φ_{Δ_ext}(1)v_Δ⟩, the normalized trace of q^{L_0−c/24}Φ_{Δ_ext}(1) over the Verma module. Nome conventions vary (q=e^{2πiτ} or e^{iπτ}).
 
 Built on: Shapovalov form; Verma module; Conformal weight; Central charge.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked and corrected):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Virasoro conformal block (Liouville central charge, internal weight Δ_{Q+iP}, leading power excluded; convergence for |z|<1 for almost every P)
 - [Promit Ghosal, Guillaume Remy, Xin Sun, Yi Sun, *Probabilistic conformal blocks for Liouville CFT on the torus*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0031): as 1-point toric conformal block (torus one-point block F^α_{γ,P}(q) of central charge 1+6Q², external weight (α/2)(Q−α/2), internal weight (Q²+P²)/4, nome q=e^{iπτ}; defined in the paper through the AGT formula as an η-power times the Nekrasov partition function)
@@ -407,8 +407,8 @@ Also: Walsh integral; Itô integral against space-time white noise; Integral wit
 Given space-time white noise ξ on ℝ_+ × ℝ^d with filtration ℱ_t generated by ξ on [0,t] × ℝ^d, the Walsh integral ∫∫ G(s,y) ξ(ds,dy) is defined for predictable random fields G with E∫∫G² < ∞. On simple fields Σ g_{ij} 1_{(t_i,t_{i+1}]×A_j}, with g_{ij} bounded and ℱ_{t_i}-measurable, it is Σ g_{ij} ξ((t_i,t_{i+1}] × A_j), and it is extended by the Itô isometry E(∫∫Gξ)² = E∫∫G² ds dy.
 
 Built on: Gaussian white noise.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Jeremy Quastel, Alejandro Ramírez, Bálint Virág, *KPZ fluctuations in the planar stochastic heat equation*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0058): as Walsh stochastic integral (d = 1, simple fields on space-time rectangles; agrees with the Skorokhod integral on such integrands)
 - [Guillaume Barraquand, Ivan Corwin, Zongrui Yang, *Stationary measures for integrable polymers on a strip*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01277-x): as Itô integral (integration against space-time white noise on ℝ_+ × [0,L], with localization to locally square-integrable predictable integrands)
@@ -418,8 +418,8 @@ Needed by 2 papers (not checked):
 Also: wandering open set; wandering domain of a homeomorphism.  
 For a homeomorphism f of a space X, a domain (connected open set) U is wandering if fⁿ(U)∩U=∅ for every n≠0, equivalently its iterates fⁿ(U), n∈ℤ, are pairwise disjoint. In holomorphic dynamics a wandering domain instead means a Fatou component whose forward images are pairwise distinct Fatou components.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Sergei Merenkov, *On a question of Kwakkel and Markovic on existence of wandering domains with bounded geometry*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0072): as Wandering domain (surface homeomorphisms; topological, not holomorphic, sense)
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Wandering domain (holomorphic sense: Fatou component of a transcendental entire function that is not eventually periodic); Escaping wandering domain (escaping wandering domain: holomorphic wandering domain contained in the escaping set I(f)); Oscillating wandering domain (oscillating wandering domain: holomorphic wandering domain contained in the bungee set BU(f))
@@ -429,8 +429,8 @@ Needed by 2 papers (not checked):
 Also: M-warm initial distribution.  
 A probability distribution Q₀ is M-warm with respect to a probability π (typically the stationary law of a Markov chain) if Q₀(S)≤Mπ(S) for every measurable S, equivalently Q₀≪π with ‖dQ₀/dπ‖_∞≤M.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Warm start (general)
 - [Yuansi Chen, Ronen Eldan, *Localization schemes: A framework for proving mixing bounds for Markov chains*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0063): as Warm start (B = exp(O(n)) warm starts)

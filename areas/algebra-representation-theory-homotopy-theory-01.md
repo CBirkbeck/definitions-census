@@ -208,11 +208,11 @@ Needed by 10 papers (checked):
 ### Algebraic Morava K-theory
 
 Also: K(p,n)^*; K(n)^*; Small Morava K-theory; Morava K-theory; K(m); K(p,m).  
-For a prime p and 1≤n≤∞, algebraic Morava K-theory is the free oriented cohomology theory K(n)^*=BP^*⊗_{BP_*}K(n)_*, where K(n)_*=F_p[v_n,v_n^{-1}] receives BP_* by v_n↦v_n and v_i↦0 for i≠n (including v_0=p). For n=∞ one takes K(∞)_*=F_p via the augmentation, so that K(∞)^*=CH^*/p.
+Over a field of characteristic zero, for smooth quasi-projective X let BP^*(X) be the p-typical algebraic cobordism theory Ω^*(X)⊗_L Z_(p)[v₁,v₂,…], with a chosen p-typical orientation. For 1≤n<∞, the mod-p algebraic Morava theory is BP^*(X)⊗_{Z_(p)[v₁,v₂,…]} F_p[v_n,v_n^{-1}], using p↦0 and v_i↦0 for i≠n, with cohomological degree |v_n|=−(p^n−1). At n=∞ the coefficient augmentation to F_p gives CH^*(X)/p.
 
 Built on: Free oriented cohomology theory; Brown–Peterson coefficient ring.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BordismFormalGroups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [BordismFormalGroups §3.3 BP⟨n⟩, E(n), K(n) and the Adams summands (F3.3)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower); [ChromaticHomotopyTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChromaticHomotopyTheory) (narrower).  
+Needed by 8 papers (checked and corrected):
 
 - [Peng Du, Alexander Vishik, *On the Balmer spectrum of the Morel–Voevodsky category*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0051): as Morava K-theory (algebro-geometric) (1≤m≤∞, periodic coefficients F_p[v_m^{±1}], K(p,∞)^*=CH^*/p)
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Morava K-theory (chromatic type and finite localization)
@@ -229,8 +229,8 @@ Also: D(A).
 For a strictly unital uncurved A-infinity algebra A over a field, D(A) is the localization of the category of strictly unital right A-infinity modules at quasi-isomorphisms. Equivalently one may use the homotopy category of the differential graded category of modules with normalized higher module morphisms; modules are unbounded unless a bounded or perfect subcategory is specified.
 
 Built on: A-n category; Cohomology category.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGAInfinity §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (same); [EnhancedDerivedSheaves §E1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [DGAInfinity §5.1 Derived categories of DG and `A∞` modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (wider); [EnhancedDerivedSheaves §E1.3 The enhanced derived category](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [DGAInfinity §5.5 Triangulated closure, perfect modules and compact objects](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [GeneralAlgebraicKTheoryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower).  
+Needed by 8 papers (checked):
 
 - [Alice Rizzardo, Michel Van den Bergh, *A k-linear triangulated category without a model*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.3): as Derived category of an A-infinity algebra (unbounded modules and the graded cohomology version of the derived category)
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Derived category (unbounded derived infinity-category of modules over an ordinary ring)
@@ -264,8 +264,8 @@ Needed by 8 papers (checked):
 Also: Symmetric monoidal infinity-category.  
 A monoidal infinity-category is an infinity-category with a tensor product and unit equipped with coherent associativity and unit data, equivalently an associative algebra object in infinity-categories with their Cartesian product. A symmetric monoidal infinity-category carries the compatible coherent permutation symmetries as well.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:abstract.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
-Needed by 8 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [EnhancedDerivedSheaves §E5:abstract.1 Symmetric monoidal ∞-categories and ∞-operads](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [GeneralizedCohomology §2.11 Enriched, quasicategorical and monoidal foundations (G2.11)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Needed by 8 papers (checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Monoidal infinity-category (monoidal and symmetric monoidal categories of spectra, modules and stable categories)
 - [Markus Land, Akhil Mathew, Lennart Meier, Georg Tamme, *Purity in chromatically localized algebraic K-theory*, Journal of the American Mathematical Society (2024)](https://math.uchicago.edu/~amathew/): as Symmetric monoidal infinity category (symmetric monoidal infinity-categories, including spectra under smash product)
@@ -317,8 +317,8 @@ Also: X-orbifold; Locally symmetric space; Γ\G/K; Riemannian symmetric space of
 A locally symmetric orbifold of noncompact type is a quotient Λ\X of a simply connected Riemannian symmetric space of noncompact type by a discrete effective group of isometries. Local charts are finite-stabilizer quotients, and its volume is the quotient Riemannian measure weighted locally by reciprocal stabilizer orders.
 
 Built on: Riemannian symmetric space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticLocallySymmetricSpaces §ALS.0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [RealSemisimpleLieGroups §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.0.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower).  
-Needed by 7 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticLocallySymmetricSpaces §ALS.0.6 The arithmetic locally symmetric space `X_K`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [RealSemisimpleLieGroups §5.6 Quotients by discrete subgroups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.0.9 At neat level `X_K` is a manifold and each component is a `K(Γ, 1)`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [FuchsianOrbifolds §1.1 Invariant discs and the linearizing coordinate](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifolds) (narrower); [FuchsianOrbifolds §1.2 The cyclic quotient of a disc](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifolds) (narrower); [BallQuotientsAndComplexHyperbolicLattices §7.1 Γ\𝔹ⁿ as a normal complex analytic space](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower).  
+Needed by 7 papers (checked):
 
 - [Mikolaj Fraczyk, Tsachik Gelander, *Infinite volume and infinite injectivity radius*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.6): as Locally symmetric orbifold (discrete subgroups, with torsion allowed)
 - [Srikanth B. Iyengar, Chandrashekhar B. Khare, Jeffrey Manning, *Congruence modules and the Wiles-Lenstra-Diamond numerical criterion in higher codimensions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/238-3): as Arithmetic locally symmetric space (adelic arithmetic PGL_2 quotient, a manifold at sufficiently small level)
@@ -334,8 +334,8 @@ Also: Function spectrum.
 For X,Y in a stable infinity-category, the mapping spectrum Map^Sp(X,Y) has nth space Map(X,Σ^nY), with the loop equivalences supplied by stability. Its π_k is Hom_{hC}(Σ^kX,Y), and for derived module categories it is the spectrum associated to derived Hom.
 
 Built on: Stable infinity-category; Spectrum.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same).  
-Needed by 7 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.1a Stable categories and spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same).  
+Needed by 7 papers (checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as Mapping spectrum (general)
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Mapping spectrum (spectral enrichment of a stable infinity-category)
@@ -351,8 +351,8 @@ Also: Stable sphere.
 The sphere spectrum S is the suspension spectrum Σ∞S⁰ of the pointed zero-sphere, represented by the prespectrum with nth space S^n and the standard suspension maps. It is the unit for smash product of spectra and has its canonical commutative ring-spectrum structure.
 
 Built on: Suspension spectrum; Smash product of spectra.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:presentability.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [RefinedTraceMethods §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same).  
-Needed by 7 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [EnhancedDerivedSheaves §E5:presentability.2 Presentable categories, their limits and spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [RefinedTraceMethods §2.11 Orthogonal and genuine equivariant spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same).  
+Needed by 7 papers (checked):
 
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Sphere spectrum (orthogonal sphere spectrum and monoidal unit of Sp)
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Sphere spectrum (monoidal unit S of Sp, Σ^∞S⁰)
@@ -368,8 +368,8 @@ Also: Infinite suspension.
 The suspension spectrum Σ∞X of a pointed space X is the image of X under the left adjoint to the infinite-loop-space functor Ω∞:Sp→Spaces_*. It is represented by the prespectrum with nth space S^n∧X and the canonical structure maps; for an unpointed space write Σ∞_+X=Σ∞(X⊔{*}).
 
 Built on: Spectrum; Smash product of pointed spaces.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:presentability.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [GeneralizedCohomology §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
-Needed by 7 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [EnhancedDerivedSheaves §E5:presentability.2 Presentable categories, their limits and spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [GeneralizedCohomology §2.5 Sphere/space comparisons (G2.5)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
+Needed by 7 papers (checked):
 
 - [Markus Land, Akhil Mathew, Lennart Meier, Georg Tamme, *Purity in chromatically localized algebraic K-theory*, Journal of the American Mathematical Society (2024)](https://math.uchicago.edu/~amathew/): as Suspension spectrum (pointed suspension spectra and Σ∞_+ of unpointed spaces)
 - [Ruochuan Liu, Guozhen Wang, *Topological cyclic homology of local fields*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-2): as Suspension spectrum (Σ∞_+ of discrete monoids for spherical polynomial algebras)
@@ -385,8 +385,8 @@ Also: E₁-ring spectrum; E₁-ring.
 An associative ring spectrum is a unital algebra object in spectra under smash product, with all associative and unit coherences. Equivalently it is an E_1-algebra in spectra; it is connective when its underlying spectrum has vanishing negative homotopy groups.
 
 Built on: Smash product of spectra.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableHomotopyKTheory §5.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same); [EnhancedDerivedSheaves §E5:abstract.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [HermitianKTheoryOfPoincareCategories §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (narrower).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [StableHomotopyKTheory §5.13 Operads and E∞-algebras in symmetric spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same); [EnhancedDerivedSheaves §E5:abstract.2 Algebras, modules and the monoidal envelope](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [HermitianKTheoryOfPoincareCategories §5.1 Poincaré structures on compact modules over a connective ring spectrum](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (narrower).  
+Needed by 6 papers (checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Associative ring spectrum (general)
 - [Markus Land, Akhil Mathew, Lennart Meier, Georg Tamme, *Purity in chromatically localized algebraic K-theory*, Journal of the American Mathematical Society (2024)](https://math.uchicago.edu/~amathew/): as Ring spectrum (unital E₁-algebras in spectra; connectivity imposed only when stated)
@@ -400,8 +400,8 @@ Needed by 6 papers (not checked):
 For a spectrum E, Bousfield localization L_E is the reflective localization of spectra at maps f for which E∧f is an equivalence. An E-local spectrum receives a contractible mapping space from every E-acyclic spectrum and all its shifts, where E-acyclic means E∧X≃0.
 
 Built on: Smash product of spectra.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §F6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [BordismFormalGroups §6.1 Spectral Bousfield localization (F6.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same).  
+Needed by 6 papers (checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Bousfield localization (integral KU-localization L₁)
 - [Markus Land, Akhil Mathew, Lennart Meier, Georg Tamme, *Purity in chromatically localized algebraic K-theory*, Journal of the American Mathematical Society (2024)](https://math.uchicago.edu/~amathew/): as Bousfield localization (homological localization of spectra, including induced E₁-ring structures); Acyclic spectrum (the explicitly included E-acyclicity condition E∧X≃0); Homological equivalence of spectra (E-equivalences: maps f with E∧f a stable equivalence); Local spectrum (E-local spectra, defined by mapping-space orthogonality to E-acyclics)
@@ -415,8 +415,8 @@ Needed by 6 papers (not checked):
 For a t-structure in homological indexing, the n-connective cover τ_≥n X→X is terminal among maps Y→X with Y∈C_≥n. For spectra it retains π_iX for i≥n and kills the groups below n, so τ_≥n is right adjoint to the inclusion of n-connective objects.
 
 Built on: t-structure; Spectrum.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §G3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [GeneralAlgebraicKTheoryPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (same).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GeneralizedCohomology §3.8 Spectral homotopy limits and Postnikov covers (G3.8)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [GeneralAlgebraicKTheoryPartII §3.1 Bounded t-structures on stable ∞-categories](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (same); [GeneralAlgebraicKTheoryPartII §4.13 Postnikov and connected-cover conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower).  
+Needed by 6 papers (checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as Connective cover (connective and shifted connective covers of spectra and derived modules)
 - [Markus Land, Akhil Mathew, Lennart Meier, Georg Tamme, *Purity in chromatically localized algebraic K-theory*, Journal of the American Mathematical Society (2024)](https://math.uchicago.edu/~amathew/): as Connective cover (τ_≥0 of spectra, with induced associative ring structure)
@@ -430,8 +430,8 @@ Needed by 6 papers (not checked):
 A dual pair of connected reductive groups over finite fields has exchanged character and cocharacter lattices and exchanged roots and coroots, with compatible Frobenius actions. A choice of roots-of-unity identifications realizes the duality between rational torus characters on one side and rational semisimple torus elements on the other.
 
 Built on: Finite reductive group; Root datum.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroupsPartII §RG2.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ExceptionalThetaCorrespondencesForG2 §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ReductiveGroupsPartII §RG2.5.1 the dual group and its Galois action](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ExceptionalThetaCorrespondencesForG2 §0.6 Exceptional inclusions of complex dual groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower).  
+Needed by 6 papers (checked):
 
 - [Lucas Ruhstorfer, *The Alperin–McKay and Brauer’s height zero conjecture for the prime 2*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.2): as Dual finite reductive group (dual groups and rational torus-character parameters)
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Langlands dual group (complex Langlands duals of split PGL_3, G_2 and PGSp_6)
@@ -446,8 +446,8 @@ Also: Fibre sequence; Homotopy fiber sequence; Homotopy fibration sequence; Homo
 A fiber sequence in a pointed infinity-category is a pair of composable maps A→B→C together with a nullhomotopy identifying A with the homotopy fiber of B→C. In a stable infinity-category this is equivalent to being a cofiber sequence, with the same specified maps and coherence.
 
 Built on: Homotopy fiber; Stable infinity-category.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EnhancedDerivedSheaves §E0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [GeneralAlgebraicKTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheory); [StableHomotopyKTheory §2.36](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [EnhancedDerivedSheaves §E0.4 Limits, colimits and stability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [StableHomotopyKTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower); [StableHomotopyKTheory §5.7 Mapping cones and homotopy fibres of spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
+Needed by 6 papers (checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as Fibre sequence (general)
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Fiber sequence (stable infinity-categories, with cofiber and equalizer descriptions)
@@ -459,11 +459,11 @@ Needed by 6 papers (not checked):
 ### Infinite loop space of a spectrum
 
 Also: Ω^∞E; Ω^∞_0 E; Underlying infinite loop space; Infinite loop space; Ω^∞; Infinite loop space functor; Zeroth space of a spectrum; Ω^{∞−n}; Ω-spectrum zeroth space.  
-For a spectrum E, its infinite loop space Ω^∞E is the 0-th space of an Ω-spectrum representing E, i.e. the value of the right adjoint Ω^∞: Sp → S_* of Σ^∞; for a sequential spectrum (X_n) that is an Ω-spectrum from level 1 on one may take Ω|X_1|, and in general colim_n Ω^n|X_n|. Ω^∞_0 E is the base-point component, and π_i Ω^∞E = π_i E for i ≥ 0.
+For a spectrum E, Ω∞E is the zeroth space of a fibrant Ω-spectrum representing E, equivalently the value of the right adjoint to Σ∞: S_*→Sp. For a sequential prespectrum it is computed up to weak equivalence by the homotopy colimit of the derived spaces Ω^n X_n; for a positive Ω-spectrum it is ΩX_1. The basepoint component is Ω∞_0E, and π_i(Ω∞E)=π_i(E) for i≥0.
 
 Built on: Spectrum; Suspension spectrum.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EnhancedDerivedSheaves §E5:presentability.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [GeneralizedCohomology §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EnhancedDerivedSheaves §E5:presentability.2 Presentable categories, their limits and spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [GeneralizedCohomology §2.5 Sphere/space comparisons (G2.5)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
+Needed by 6 papers (checked and corrected):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Infinite loop space of a spectrum (Ω|X_1| for the positive Ω-spectrum K(𝔅) of a permutative category, and its base-point component)
 - [Toni Annala, Marc Hoyois, Ryomei Iwasa, *Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1045): as Infinite-loop-space functor (Ω^∞: Sp(MS_S^un)=MS_S → MS_S^un for P^1-inverted unstable (non-A^1-invariant) motivic spaces)
@@ -478,8 +478,8 @@ Also: Dwyer–Kan localization; ∞-categorical localization; Localization of an
 For an ∞-category (or ordinary category) C and a class W of morphisms, the localization C[W^{-1}] is an ∞-category with a functor C→C[W^{-1}] sending W to equivalences such that, for every ∞-category D, precomposition gives an equivalence from Fun(C[W^{-1}],D) to the full subcategory of Fun(C,D) of functors inverting W.
 
 Built on: Functor of infinity-categories.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [EnhancedDerivedSheaves §E3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GeneralizedCohomology §2.11 Enriched, quasicategorical and monoidal foundations (G2.11)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [EnhancedDerivedSheaves §E3.2 Representability, adjoints and localizations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
+Needed by 6 papers (checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as ∞-categorical localization (categories with weak equivalences)
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Infinity-categorical localization (general)
@@ -494,8 +494,8 @@ Also: Simple simply connected algebraic group; almost simple simply connected gr
 A connected almost simple algebraic group is simply connected if every central isogeny onto it from a connected semisimple algebraic group is an isomorphism. A central isogeny here is a surjective finite faithfully flat homomorphism with central kernel, including possible nonreduced kernels.
 
 Built on: Almost simple algebraic group.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ReductiveGroups §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups); [ReductiveGroupsPartII §RG2.1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII); [OrthogonalTamagawaAndLatticeMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrthogonalTamagawaAndLatticeMass).  
-Needed by 6 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [ReductiveGroupsPartII §RG2.1.5 arithmetic invariants: π₁, z-extensions and the Kottwitz homomorphism](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider).  
+Needed by 6 papers (checked):
 
 - [Lucas Ruhstorfer, *The Alperin–McKay and Brauer’s height zero conjecture for the prime 2*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.2): as Simple simply connected algebraic group (simple simply connected groups with Frobenius)
 - [Britta Späth, *Extensions of characters in type D and the inductive McKay condition, II*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01354-9): as Simple simply connected algebraic group (general)

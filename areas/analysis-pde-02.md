@@ -928,8 +928,8 @@ Needed by 2 papers (not checked):
 Also: Phase-space shift; Translation–modulation operator; π(z); Schrödinger representation operator.  
 For z=(x,ω)∈R^d×R^d, the time-frequency shift π(z)=M_ωT_x acts on functions on R^d by (π(z)g)(y)=e^{2πiω·y}g(y−x). Each π(z) is unitary on L²(R^d), and π(z)π(z′)=e^{−2πix·ω′}π(z+z′), so z↦π(z) is a projective unitary representation of R^{2d} (the Schrödinger representation of the Heisenberg group).
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeisenbergImprimitivity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules/HeisenbergImprimitivity) (wider); [OperatorAlgebraDynamics §D1.CentralTwists](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (wider).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [HeisenbergImprimitivity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules/HeisenbergImprimitivity) (wider); [HeisenbergImprimitivity §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules/HeisenbergImprimitivity) (wider); [OperatorAlgebraDynamics §D1.CentralTwists](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (wider).  
+Needed by 2 papers (checked):
 
 - [Jaime Gómez, André Guerra, João P. G. Ramos, Paolo Tilli, *Stability of the Faber-Krahn inequality for the short-time Fourier transform*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01248-2): as Time-frequency shift (only φ_{z0}=π(z0)φ for the Gaussian φ, with R^{2d} identified with C^d)
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Time-frequency shift (d=1)
@@ -940,8 +940,8 @@ Also: Timelike graph; Timelike embedding; Time-like hypersurface.
 In a Lorentzian manifold of signature (−,+,…,+), an embedded (or immersed) hypersurface is timelike if its induced metric is Lorentzian, equivalently its tangent spaces contain timelike vectors, equivalently its normal vectors are spacelike; an embedding Φ into Minkowski space is timelike when Φ*η is Lorentzian. In R^{1+(n+1)} the graph x_{n+1}=u(t,x) is timelike exactly when 1−u_t²+|∇_xu|²>0.
 
 Built on: Lorentzian metric; Minkowski space.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [LorentzianGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [LorentzianGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider); [LorentzianGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower).  
+Needed by 2 papers (checked):
 
 - [Albert Ai, Mihaela Ifrim, Daniel Tataru, *The time-like minimal surface equation in Minkowski space: low regularity solutions*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01231-3): as Time-like graph (graphs x_{n+1}=u(t,x) in Minkowski space, condition 1−u_t²+|∇u|²>0 on the data and the solution)
 - [Jonas Lührmann, Sung-Jin Oh, Sohrab Shahshahani, *Stability of the catenoid for the hyperbolic vanishing mean curvature equation outside symmetry*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01330-3): as Timelike hypersurface (embedded (n+1)-dimensional hypersurfaces of R^{1+(n+1)}, timelike embeddings Φ)
@@ -952,8 +952,8 @@ Also: Hyperbolic vanishing mean curvature equation; HVMC equation; Hyperbolic mi
 For an (n+1)-manifold M and a timelike embedding Φ:M→R^{1+(n+1)} into Minkowski space, the timelike minimal surface (hyperbolic vanishing mean curvature) equation is □_{Φ*η}Φ=0 componentwise, i.e. the mean curvature vector of Φ(M) vanishes; it is the Euler–Lagrange equation of the area ∫_M|det Φ*η|^{1/2} and is invariant under diffeomorphisms of M, so solutions are unique only up to reparametrization. For a timelike graph x_{n+1}=u(t,x) (1−u_t²+|∇u|²>0) it is the quasilinear wave equation −∂_t(u_t/√(1−u_t²+|∇u|²))+Σ_i∂_i(u_{x_i}/√(1−u_t²+|∇u|²))=0, equivalently g^{αβ}∂_α∂_βu=0 for the induced metric; the Cauchy problem prescribes (Φ,∂_tΦ) or (u,∂_tu) at t=0.
 
 Built on: Minkowski space; Timelike hypersurface; Lorentzian metric; Wave operator; Mean curvature vector.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Albert Ai, Mihaela Ifrim, Daniel Tataru, *The time-like minimal surface equation in Minkowski space: low regularity solutions*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01231-3): as Time-like minimal surface equation (graph form x_{n+1}=u(t,x), low-regularity ℋ^s solutions interpreted as limits of smooth solutions)
 - [Jonas Lührmann, Sung-Jin Oh, Sohrab Shahshahani, *Stability of the catenoid for the hyperbolic vanishing mean curvature equation outside symmetry*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01330-3): as Hyperbolic vanishing mean curvature equation (parametric form for timelike embeddings of an (n+1)-manifold, solutions unique up to diffeomorphism; Cauchy problem near the Lorentzian catenoid)
@@ -1022,8 +1022,8 @@ Also: W*-crossed product; M⋊_αG; Crossed product von Neumann algebra; Group-m
 For a W*-dynamical system (M,G,α) with M⊂B(H), the crossed product M⋊_αG is the von Neumann algebra on L²(G,H) generated by π_α(M), (π_α(x)ξ)(g)=α_{g^{-1}}(x)ξ(g), and the translations (λ_hξ)(g)=ξ(h^{-1}g); up to isomorphism it does not depend on the faithful normal representation. For abelian G it carries the dual action of the Pontryagin dual Ĝ.
 
 Built on: W*-dynamical system; Left regular representation.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §V8.LCHRegularNormalBridge](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [VonNeumannAlgebras §V8.LCHRegularNormalBridge](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 8: Group algebras, actions, and discrete crossed products](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §Layer 11: Weights, Connes invariants, and continuous cores](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Needed by 2 papers (checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Crossed product of a von Neumann algebra (general, dual action for abelian G)
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Crossed product von Neumann algebra (trace-preserving actions of countable groups on tracial von Neumann algebras)
@@ -1034,8 +1034,8 @@ Also: Wave maps equation; Hyperbolic harmonic map; Nonlinear σ-model.
 A map φ:R^{1+d}→(M,h) from Minkowski space into a Riemannian manifold is a wave map if it is a critical point of ∫h(∂^μφ,∂_μφ)dtdx, i.e. its tension field vanishes, (φ*∇)^μ∂_μφ=0, indices raised by the Minkowski metric of signature (−,+,…,+); in local coordinates □φ^k+Γ^k_{ij}(φ)∂^μφ^i∂_μφ^j=0 with □=−∂_t²+Δ. For M a Lie group G with bi-invariant metric and d=1 it reads ∂_t(φ^{−1}∂_tφ)=∂_x(φ^{−1}∂_xφ).
 
 Built on: Minkowski space; Wave operator; Bi-invariant Riemannian metric; Left logarithmic derivative.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Bjoern Bringmann, *Invariant Gibbs measures for \((1+1)\)-dimensional wave maps into Lie groups*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01414-8): as Wave map (d=1, target a compact Lie group with bi-invariant metric, low-regularity (Gibbs/white-noise) data)
 - [Jacek Jendrej, Andrew Lawrie, *Soliton resolution for energy-critical wave maps in the equivariant case*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1012): as Wave map (d=2, target the round S²⊂R³, k-equivariant (corotational) reduction u_tt−u_rr−r^{-1}u_r+k²sin(2u)/(2r²)=0, finite-energy strong solutions; action normalised with a factor ½)
@@ -1046,8 +1046,8 @@ Also: Distributional solution of the Euler equations.
 A weak solution on T^n×(0,T) (or a domain) is a pair (u,p) with u∈L²_loc and p∈L¹_loc such that ∂_tu+div(u⊗u)+∇p=0 and div u=0 in the sense of distributions: ∫∫(u·∂_tφ+(u⊗u):∇φ+p div φ)dxdt=0 for all smooth compactly supported test vector fields φ, and ∫∫u·∇ψ dxdt=0 for all scalar test functions ψ. Initial data, when prescribed, are attained in a weak sense.
 
 Built on: Distribution; Incompressible Euler equations.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Vikram Giri, Hyunju Kwon, Matthew Novack, *The $L^3$-based strong Onsager theorem*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.4): as Weak solution of the incompressible Euler equations (T³, u∈C⁰_tL³, p∈C⁰_tL^{3/2})
 - [Alberto Enciso, Antonio J. Fernández, David Ruiz, Pieralberto Sicbaldi, *A Schiffer-type problem for annuli with applications to stationary planar Euler flows*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0054): as Stationary weak Euler solution (stationary (time-independent) weak solutions on R², (v,p)∈L²_loc×L¹_loc)

@@ -695,8 +695,8 @@ Also: Teichmüller distance.
 The Teichmüller distance between points [f:X→Y] and [g:X→Z] of T(X) is (1/2)inf log K(h), over quasiconformal maps h:Y→Z in the class of g∘f⁻¹ (homotopic through a bounded homotopy).
 
 Built on: Teichmüller space; Maximal dilatation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TeichmullerGeometry §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
+Needed by 2 papers (checked):
 
 - [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Teichmüller metric (possibly infinite-type surfaces)
 - [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Teichmüller metric (closed surfaces; also fixes the topology for locally uniform convergence)
@@ -705,8 +705,8 @@ Needed by 2 papers (not checked):
 
 For an oriented real vector bundle E→B of rank r, the Thom class u∈H^r(E,E∖0;Z) is the unique class whose restriction to each fibre pair (E_b,E_b∖0) is the generator given by the orientation; cup product with u gives the Thom isomorphism. Rational and equivariant local versions are used for orbifold vector bundles.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CharacteristicClasses §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (wider); [Orbifolds §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CharacteristicClasses §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (wider); [Orbifolds §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower).  
+Needed by 2 papers (checked):
 
 - [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Thom class (oriented real bundles and orbibundles)
 - [Alexander Kupers, Oscar Randal-Williams, *On diffeomorphisms of even-dimensional discs*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1040): as Thom class (topological Euclidean bundles, oriented or with local coefficients)
@@ -717,8 +717,8 @@ Also: μ_Th.
 The Thurston measure on ML(S) is the mapping-class-invariant measure in the Lebesgue class which, in the piecewise-linear charts given by weights on maximal train tracks, is Lebesgue measure normalized so that the lattice of integral weighted multicurves has covolume one. It is homogeneous of degree dim ML(S) under scaling.
 
 Built on: Measured geodesic lamination; Train track; Mapping class group.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Thurston measure (closed genus-g surfaces)
 - [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Thurston measure (closed S_g, symplectic normalization)
@@ -729,8 +729,8 @@ Also: Torelli subgroup.
 The Torelli group of a closed oriented manifold M is the kernel of the action of its mapping class group on (co)homology. For a surface it is the kernel of MCG(Σ)→Sp(H₁(Σ;Z)); in higher dimensions one specifies whether the action on the integral cohomology ring, on one degree, or on further structure (such as a quadratic form) is used.
 
 Built on: Mapping class group.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Matthias Kreck, Yang Su, *Mapping class group of manifolds which look like 3-dimensional complete intersections*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0036): as Torelli group (kernel of the action of MCG(M) on H*(M;Z) for #^g(S³×S³)-type 6-manifolds)
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Symplectic Torelli group (symplectic Torelli group: relative symplectomorphisms acting trivially on H_*(M;Z), with its identity component)
@@ -796,8 +796,8 @@ Needed by 2 papers (not checked):
 Also: Outer vertex boundary; Boundary of a finite set of vertices; External neighbourhood of a vertex set; Outer neighbourhood; N_G(X).  
 For a set S of vertices of a graph, its (outer) vertex boundary ∂S is the set of vertices not in S that are adjacent to a vertex of S. Variants use the inner vertex boundary or the edge boundary; for graphs of bounded degree these are comparable up to constants.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GraphConnectivityAndFlows §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphConnectivityAndFlows) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GraphConnectivityAndFlows §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphConnectivityAndFlows) (narrower).  
+Needed by 2 papers (checked):
 
 - [Anthony Genevois, Romain Tessera, *Asymptotic geometry of lamplighters over one-ended groups*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01278-w): as Vertex boundary (finite vertex sets)
 - [Nemanja Draganić, Richard Montgomery, David Munhá Correia, Alexey Pokrovskiy, Benjamin Sudakov, *Hamiltonicity of expanders: optimal bounds and applications*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10039): as External neighbourhood of a vertex set (simple graphs)
@@ -807,8 +807,8 @@ Needed by 2 papers (not checked):
 Also: Area form; Area form on a surface.  
 On an oriented smooth n-manifold, a volume form is a nowhere-vanishing smooth n-form positive on oriented bases; it induces the positive measure A↦∫_Aω. In dimension two it is called an area form and is the same thing as a symplectic form.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DifferentialGeometry §12.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [CotangentLagrangian §2.2 Exact Lagrangians and basic examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower); [DifferentialGeometry §2.2 Preserving maps and top forms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (same); [DifferentialGeometry §12.4 Volume form, density, measure](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower).  
+Needed by 2 papers (checked):
 
 - [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Area form (area forms on the disc (dx∧dy/2π, total area 1/2) and on the sphere (dθ∧dz/4π, total area 1))
 - [Jan Sbierski, *Lipschitz inextendibility of weak null singularities from curvature blow-up*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01387-0): as Lorentzian volume form (metric volume form √|det g| dx⁰∧…∧dxⁿ of an oriented Lorentzian manifold)
@@ -831,8 +831,8 @@ Also: dim_N(G); Murray–von Neumann dimension; von Neumann trace.
 For a finitely generated Hilbert N(G)-module L⊂ℓ²(G)^n (a closed G-invariant subspace), dim_N(G) L=Σ_i⟨p(e_i),e_i⟩, where p is the orthogonal projection onto L and e_i is the unit vector at the identity in the i-th summand. It takes values in [0,n], is additive and is faithful.
 
 Built on: Group von Neumann algebra.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [VonNeumannAlgebras §V7.Dimension](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §V7.AmplificationTrace](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [VonNeumannAlgebras §V7.Dimension](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §V7.AmplificationTrace](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Needed by 2 papers (checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Von Neumann dimension (Hilbert submodules of ℓ²(G)^n)
 - [Claudio Llosa Isenrich, Pierre Py, *Subgroups of hyperbolic groups, finiteness properties and complex hyperbolic lattices*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01223-3): as Von Neumann dimension (closed invariant subspaces of ℓ²(Γ)^r, harmonic L²-homology)
@@ -852,8 +852,8 @@ Needed by 2 papers (not checked):
 Also: Branched conformal immersion; Conformal map with degenerate points.  
 A C¹ map u from a Riemannian surface (M,g) to a Riemannian manifold (P,h) is weakly conformal if u*h=½|du|_g²g, i.e. du is conformal wherever it is nonzero and may vanish. Nonconstant weakly conformal harmonic maps have isolated zeros of du (branch points) and are conformal immersions elsewhere.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [Poincare3D §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Poincare3D); [Poincare3D §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Poincare3D); [MinimalSurfaces §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [Poincare3D §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Poincare3D); [Poincare3D §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Poincare3D); [MinimalSurfaces §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
+Needed by 2 papers (checked):
 
 - [Mikhail Karpukhin, Daniel Stern, *From Steklov to Laplace: free boundary minimal surfaces with many boundary components*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0041): as Weakly conformal map (smooth maps of Riemannian surfaces into spheres or balls)
 - [Nathaniel Sagman, Peter Smillie, *Unstable minimal surfaces in symmetric spaces of non-compact type*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.4): as Weakly conformal map (smooth equivariant maps to symmetric spaces)
