@@ -37,6 +37,7 @@ Needed by 1 paper (not checked):
 Also: Frequency support; Spectrum of a function.  
 The Fourier support of a tempered distribution f on R^d is the support of its Fourier transform, a closed set. For f∈L² the condition 'Fourier support in Y' means that f̂ vanishes almost everywhere outside Y; it does not depend on the representative of f, and for closed Y it is equivalent to supp f̂⊂Y.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SamplingAndDiscreteFourierAnalysis §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SamplingAndDiscreteFourierAnalysis) (narrower); [DiracScatteringAndNonlinearFourierTransform §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alex Cohen, *Fractal uncertainty in higher dimensions*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.4): as Fourier support (L² functions on R^d)
@@ -58,6 +59,7 @@ Also: Fourier Gevrey norm; Gevrey norm with Sobolev correction; Gevrey–Sobolev
 For λ>0, 0<s≤1 and σ∈R, the Fourier–Gevrey space on R^n (or on a product of tori and lines) consists of f with ‖f‖²=∫|f̂(ξ)|²exp(2λ|ξ|^s)⟨ξ⟩^{2σ}dξ finite, the integral becoming a sum over discrete frequencies. Its elements are Gevrey of class 1/s, λ measuring the radius of regularity; s=1 gives functions analytic in a strip.
 
 Built on: Gevrey class; Japanese bracket; Fourier transform on a locally compact abelian group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Fourier Gevrey norm (T×R after zero extension in y, s∈(1/2,1), |k|+|η| as frequency length, σ=0 in the main theorem)
@@ -68,6 +70,7 @@ Also: FUP; Fractal uncertainty estimate.
 Families of sets X_h,Y_h⊂R^d, h∈(0,1], satisfy a fractal uncertainty principle with exponent β>0 if there is C with ‖1_{X_h}f‖_{L²}≤Ch^β‖f‖_{L²} for all h and all f∈L²(R^d) with Fourier support in Y_h. Equivalently ‖1_{X_h}F^{-1}1_{Y_h}‖_{L²→L²}≤Ch^β for the unitary Fourier transform F.
 
 Built on: Fourier support.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alex Cohen, *Fractal uncertainty in higher dimensions*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.4): as Fractal uncertainty principle (X_h⊂[−1,1]^d, Y_h⊂[−h^{-1},h^{-1}]^d with the unscaled Fourier transform)
@@ -78,6 +81,7 @@ Also: Fractional moment condition; Aizenman–Molchanov bound; Fractional-moment
 A random operator H_ω on ℓ²(Z^d) satisfies a fractional moment bound on an energy interval J if there are s∈(0,1) and C,μ>0 with E|⟨δ_x,(H_ω−E−iη)^{−1}δ_y⟩|^s≤Ce^{−μ|x−y|} for all E∈J, η≠0 and all x,y, often required uniformly for all finite-volume restrictions with a suitable distance. It implies spectral and dynamical localization in J.
 
 Built on: Random operator; Compression of an operator.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Fractional-moment localization (uniform over all Θ⊂Z^d with the boundary-collapsed distance |x−y|_Θ)
@@ -88,6 +92,7 @@ Also: H^s_Ω(R^d); Sobolev space with zero exterior condition.
 For an open Ω⊂R^d and 0<s<1, H^s_Ω(R^d)={v∈H^s(R^d): v=0 a.e. on R^d∖Ω}, with the norm of H^s(R^d); it is the test-function space of the weak nonlocal Dirichlet problem. For bounded Lipschitz Ω it is the closure of C_c^∞(Ω) in H^s(R^d).
 
 Built on: Sobolev–Slobodeckij space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Fractional Sobolev space of functions vanishing outside a domain (s=α/2, test functions of the weak formulation)
@@ -97,6 +102,7 @@ Needed by 1 paper (not checked):
 Also: Fraenkel asymmetry index; Asymmetry index.  
 For a measurable Ω⊂R^n with 0<|Ω|<∞, A(Ω)=inf{|Ω△B(x,r)|/|Ω|: x∈R^n, |B(x,r)|=|Ω|}, |·| Lebesgue measure, △ symmetric difference and B(x,r) the Euclidean ball; it vanishes exactly when Ω is a ball up to a null set and measures the L¹ distance from the closest ball of the same volume.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jaime Gómez, André Guerra, João P. G. Ramos, Paolo Tilli, *Stability of the Faber-Krahn inequality for the short-time Fourier transform*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01248-2): as Fraenkel asymmetry (n=2d, sets of finite measure in phase space R^{2d})
@@ -106,6 +112,7 @@ Needed by 1 paper (not checked):
 Also: Hilbert space frame; Frame in a Hilbert space.  
 A family (v_i)_{i∈I} in a Hilbert space H is a frame if there are constants 0<A≤B<∞ with A‖f‖²≤Σ_{i∈I}|⟨f,v_i⟩|²≤B‖f‖² for every f∈H; A and B are frame bounds, and the frame is tight if one can take A=B. The index set may be infinite.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HilbertModules §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (narrower); [DivisibilityOfThetaDerivatives §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/DivisibilityOfThetaDerivatives) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Frame (countable lattice-indexed families in L²(R))
@@ -116,6 +123,7 @@ Also: S_Λ; Gabor frame operator.
 For a frame (v_i) of a Hilbert space H, the frame operator is Sf=Σ_i⟨f,v_i⟩v_i (inner product linear in the first argument; ⟪v_i,f⟫v_i in Mathlib's convention), the series converging unconditionally in H. S is bounded, self-adjoint, positive and invertible, with A·I≤S≤B·I for frame bounds A,B.
 
 Built on: Frame.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Frame operator (Gabor frames (π(λ)g)_{λ∈Λ} in L²(R))
@@ -125,6 +133,7 @@ Needed by 1 paper (not checked):
 For a trace-class operator K on a separable complex Hilbert space, det(I+K)=∏_j(1+λ_j(K)), the absolutely convergent product over the eigenvalues of K repeated with algebraic multiplicity; equivalently Σ_{k≥0}Tr(Λ^kK), the unique trace-norm continuous extension of the determinant from finite-rank operators. I+K is invertible iff det(I+K)≠0.
 
 Built on: Generalized eigenspace.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RandomMatrices §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander Pushnitski, Alexander Sobolev, *Hankel operators with band spectra and elliptic functions*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0043): as Fredholm determinant (det(I−λ^{-1}H(s)) for trace-class fiber operators, and limits of Fourier-truncation determinants)
@@ -135,6 +144,7 @@ Also: Tracial free product; Reduced free product; (M,τ_M)*(Q,τ_Q).
 For tracial von Neumann algebras (M_i,τ_i), their free product (M,τ)=*_i(M_i,τ_i) is the tracial von Neumann algebra, unique up to trace-preserving isomorphism, generated by trace-preserving copies of the M_i that are freely independent: τ(x₁⋯x_n)=0 whenever x_j∈M_{i_j}, τ(x_j)=0 and i_j≠i_{j+1}. It is realized on the free product of the Hilbert spaces (L²(M_i),1̂).
 
 Built on: Tracial von Neumann algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeProbability §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeProbability) (wider); [FreeProbability §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeProbability) (wider).  
 Needed by 1 paper (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Tracial free product (two tracial algebras)
@@ -145,6 +155,7 @@ Also: Admissible frequency envelope; Slowly varying frequency envelope.
 Given a Littlewood–Paley decomposition with geometric base b>1 and u∈H^s, a frequency envelope for u in H^s is a positive sequence (c_k)_{k≥0} with ‖P_ku‖_{H^s}≤c_k and ‖c‖_{ℓ²}≈‖u‖_{H^s}, slowly varying in the sense c_j/c_k≤b^{δ|j−k|} for a fixed small δ>0. Asymmetric variants allow b^{−δ|j−k|}≤c_j/c_k≤b^{A|j−k|} for j<k; envelopes transfer frequency-localized bounds from data to solutions.
 
 Built on: Littlewood–Paley projection; Bessel potential space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [YangMillsConnectionsAndCaloricGauge §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mihaela Ifrim, Daniel Tataru, *Global solutions for 1D cubic dispersive equations, part III: the quasilinear Schrödinger flow*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01356-7): as Frequency envelope (normalized envelope for ε^{-1}u₀ with Σc_k²≈1 and ‖P_ku₀‖_{H^s}≤εc_k; asymmetric variant for higher regularity)
@@ -155,6 +166,7 @@ Also: Infinite rooted binary tree; Dyadic tree; B.
 The infinite rooted binary tree has as vertices the finite words over {0,1}, with the empty word or a fixed root symbol as root; each word is joined to its two one-letter extensions, its children. Its ancestors are its prefixes, and vertices correspond to dyadic subintervals of [0,1]. A subtree is a connected subgraph containing the path from each of its vertices up to its root, and B^N is the truncation at height N.
 
 Built on: Dyadic interval.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ArithmeticDynamics §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Paul Hagelstein, Blanca Radillo-Murguia, Alexander Stokolos, *Probabilistic construction of Kakeya-type sets in R2 associated to separated sets of directions*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0025): as Full binary tree (words 0j₁…j_k rooted at 0; truncations B^N; subtrees encode direction sets)
@@ -165,6 +177,7 @@ Also: Goffman–Serrin integral; Reshetnyak functional; Integral of a positively
 Let σ be a finite measure with values in a finite-dimensional normed space V and f:V→R a Borel function, positively 1-homogeneous (f(tA)=tf(A) for t≥0) and bounded on the unit sphere, typically convex (sublinear) or a norm. Then ∫f(σ):=∫f(dσ/dθ)dθ for any positive measure θ with |σ|≪θ; positive homogeneity makes this independent of θ, and θ=|σ| gives ∫f(dσ/d|σ|)d|σ|.
 
 Built on: Radon–Nikodym derivative of a vector measure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Karol Bołbotowski, Guy Bouchitté, *KANTOROVICH–RUBINSTEIN DUALITY THEORY FOR THE HESSIAN*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0065): as Goffman–Serrin integral (f=ρ⁰ convex and positively 1-homogeneous on symmetric matrices, σ a symmetric-matrix-valued Radon measure on R^d)
@@ -174,6 +187,7 @@ Needed by 1 paper (not checked):
 Also: Variational derivative; L² gradient; δF/δq.  
 For a functional F on a space X of real functions on a measure space (X continuously embedded in L²), differentiable at q, the functional derivative δF/δq is the function, when it exists in a specified class, with dF_q(f)=∫(δF/δq)(x)f(x)dx for all f in X (or all test directions); that is, the L²-representative (gradient) of the derivative.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LocalVariationalFieldTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Rowan Killip, Thierry Laurens, Monica Vişan, *Sharp well-posedness for the Benjamin–Ono equation*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01250-8): as Functional derivative (real functions on R or on the circle)
@@ -184,6 +198,7 @@ Also: F(M); Murray–von Neumann fundamental group.
 For a II₁ factor M, F(M)={t>0 : M^t≅M}; it is a subgroup of the multiplicative group R_{>0}, because (M^s)^t≅M^{st}.
 
 Built on: Amplification of a II₁ factor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FactorRigidity §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (same).  
 Needed by 1 paper (not checked):
 
 - [Ionuţ Chifan, Adrian Ioana, Denis Osin, Bin Sun, *Wreath-like products of groups and their von Neumann algebras II: Outer automorphisms*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0028): as Fundamental group of a II_1 factor (general)
@@ -194,6 +209,7 @@ Also: Weyl–Heisenberg system; Gaussian Gabor system; Gabor frame.
 For a window g∈L²(R^d) and a discrete set Λ⊂R^{2d}, usually a lattice, the Gabor system G(g,Λ) is the family (π(λ)g)_{λ∈Λ} of its time-frequency shifts; it is a Gabor frame if it is a frame for L²(R^d). The Gaussian Gabor system uses g(t)=e^{−πt²}, possibly L²-normalised.
 
 Built on: Time-frequency shift; Frame.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Gabor system (Gaussian window g(t)=e^{−πt²}, lattices Λ⊂R²)
@@ -204,6 +220,7 @@ Also: Gap labelling; Labelled gap; Dry Ten Martini property.
 For a quasi-periodic operator with irrational frequency α, the integrated density of states is constant on each gap of the spectrum, with value in (Zα+Z)∩[0,1] (gap labelling theorem). The label of a gap is the k∈Z with N≡kα mod 1 on it. The dry Ten Martini property ('all gaps are open') holds if every k∈Z∖{0} labels a nonempty gap.
 
 Built on: Integrated density of states; Gap of the spectrum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Gap label (all gaps predicted by gap labelling are open, for the operators of the paper)
@@ -214,6 +231,7 @@ Also: Spectral gap (component of the resolvent set); Open gap; Gap of σ(H).
 For a bounded self-adjoint operator H, a gap of its spectrum is a bounded connected component of R∖σ(H); some authors include the two unbounded components. A gap predicted by gap labelling is open if it is nonempty and closed (collapsed) if empty.
 
 Built on: Spectrum of an operator; Self-adjoint operator.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SpecialFunctionsLame §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsLame); [SelfAdjointSpectralTheory §SA-D23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/SelfAdjointSpectralTheory).  
 Needed by 1 paper (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Spectral gap (bounded components of R∖σ(H_α))
@@ -224,6 +242,7 @@ Also: Gardner bracket; Gardner–Zakharov–Faddeev bracket; Poisson structure �
 On a space of real functions q on R or a circle, for functionals F,G possessing functional derivatives, the Gardner bracket is {F,G}(q)=∫(δF/δq)(x)∂_x(δG/δq)(x)dx. It is a degenerate Poisson bracket (Casimir ∫q); the Hamiltonian flow of H is ∂_tq=∂_x(δH/δq), so that d/dt F(q(t))={F,H}; the KdV and Benjamin–Ono equations are Hamiltonian for it.
 
 Built on: Functional derivative.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Rowan Killip, Thierry Laurens, Monica Vişan, *Sharp well-posedness for the Benjamin–Ono equation*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01250-8): as Gardner Poisson bracket (real functions on R and on T)
@@ -243,6 +262,7 @@ Needed by 1 paper (not checked):
 Also: Dimension function; Hausdorff gauge.  
 A gauge (dimension) function is a nondecreasing h:[0,δ)→[0,∞) with h(0)=0, often also right-continuous and positive on (0,δ). It defines the Hausdorff h-measure H^h(E)=lim_{ε→0}inf{∑h(diam U_i): E⊂⋃U_i, diam U_i<ε}; power gauges s^t give t-dimensional Hausdorff measure, and logarithmic gauges such as (log(1/s))^{−t} measure sets of Hausdorff dimension zero.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ProbabilisticAndMetricNumberTheory §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Artur Avila, Yoram Last, Mira Shamis, Qi Zhou, *On the abominable properties of the almost Mathieu operator with well-approximated frequencies*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0022): as Gauge function (logarithmic gauges ω_t on [0,1] and power gauges s^t, t∈(0,1])
@@ -253,6 +273,7 @@ Also: Gaussian BL constant; Gaussian inverse Brascamp–Lieb constant; I_g.
 For a Brascamp–Lieb datum (B,c,Q), the Gaussian Brascamp–Lieb constant is the supremum of BL(B,c,Q;f) over centered Gaussian inputs f_i with arbitrary positive definite (anisotropic) covariance, and the Gaussian inverse constant is the corresponding infimum; since BL is homogeneous of degree 0 in each f_i, the normalization of the Gaussians is irrelevant. Lieb's theorem and its inverse analogue (Barthe–Wolff) identify them, under nondegeneracy hypotheses, with the constants over all inputs.
 
 Built on: Brascamp–Lieb functional.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shohei Nakamura, Hiroshi Tsuji, *A generalized Legendre duality relation and Gaussian saturation*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01382-5): as Gaussian inverse Brascamp–Lieb constant (inverse (infimum) version I_g(n,c,Q) over anisotropic centered Gaussians, coordinate datum with c_i>0)
@@ -263,6 +284,7 @@ Also: Round circle in the Riemann sphere; Circline; Generalised circle.
 A generalized circle is a subset of the Riemann sphere that is either a Euclidean circle in C or a straight line in C together with ∞; equivalently the image of the unit circle under a Möbius transformation, or the stereographic image of a circle on S². The closed round disks of Ĉ are the closures of the two complementary components of a generalized circle.
 
 Built on: Riemann sphere; Möbius transformation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christina Karafyllia, Dimitrios Ntalampekos, *Uniformization of Gromov hyperbolic domains by circle domains*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0076): as Generalized circle (boundary circles of circle domains)
@@ -272,6 +294,7 @@ Needed by 1 paper (not checked):
 Also: (n−1)-fold vector product; Hodge dual of an (n−1)-fold wedge.  
 For vectors w₁,…,w_{n−1}∈R^n, their generalized cross product is the unique vector v with ⟨u,v⟩=det(u,w₁,…,w_{n−1}) for all u∈R^n, i.e. the Hodge star of w₁∧⋯∧w_{n−1}. It is orthogonal to every w_j, its length is the (n−1)-volume of the parallelepiped they span, it vanishes iff they are linearly dependent, and for n=3 it is the ordinary cross product.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shaoming Guo, Hong Wang, Ruixiang Zhang, *A dichotomy for Hörmander-type oscillatory integral operators*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01288-8): as Generalized cross product (general, written as a wedge product)
@@ -282,6 +305,7 @@ Also: Indefinite string; Krein string; Nonnegative string.
 A generalized indefinite string is a triple (L,ω,υ) with 0<L≤∞, ω a real distribution in H^{-1}_loc[0,L) and υ a positive Borel measure on [0,L) that is finite on compact subsets of [0,L); it is associated with the spectral problem −f″=zωf+z²υf on [0,L). The case υ=0 with ω a positive Borel measure is a Krein string (a classical string with mass distribution ω), whose equation −f″=zωf is linear in z.
 
 Built on: Local Sobolev space of negative order.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jonathan Eckhardt, Aleksey Kostenko, *Trace formulas and inverse spectral theory for generalized indefinite strings*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01287-9): as Generalized indefinite string (general triple (L,ω,υ)); Krein string (Krein string: ω a positive Borel measure and υ=0; the instance writes (L,υ) for the single mass measure)
@@ -292,6 +316,7 @@ Also: Wannier basis; Generalized Wannier functions.
 For an orthogonal projection P on ℓ²(Z^d) (or L²(R^d)), a generalized Wannier basis is an orthonormal basis (ψ_i) of Ran P with centres x_i such that each ψ_i is uniformly localized about x_i, e.g. |ψ_i(x)|≤Ce^{−c|x−x_i|}, with locally finitely many centres. No periodicity is assumed; in the periodic case the classical Wannier functions are translates of finitely many functions.
 
 Built on: Quasi-local operator.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Generalized Wannier basis (finite-rank P, exponential localization, P=∑|ψ_i⟩⟨ψ_i|)
@@ -301,6 +326,7 @@ Needed by 1 paper (not checked):
 Also: Geodesic space.  
 A metric space X is geodesic if any two points x,y are joined by a geodesic segment, an isometric embedding γ:[0,d(x,y)]→X with γ(0)=x and γ(d(x,y))=y. It is uniquely geodesic if this segment is always unique.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeGroupsAndLimitGroups §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as Geodesic metric space (general)
@@ -310,6 +336,7 @@ Needed by 1 paper (not checked):
 Also: Gevrey regularity; Gevrey space G^σ.  
 For σ≥1 and an open set U⊂R^n, the Gevrey class G^σ(U) consists of smooth f such that for each compact K⊂U there are C,R with sup_K|∂^αf|≤CR^{|α|}(α!)^σ for all multi-indices α. σ=1 gives the real-analytic functions and σ>1 contains compactly supported functions; uniform versions require the bound on all of U.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeatEquationOnTheLineAndWidder §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeatEquationOnTheLineAndWidder).  
 Needed by 1 paper (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Gevrey class (order 1/s>1 on [0,1], uniform bound with an extra factor (m+1)^{-2} on the derivatives of u″)
@@ -320,6 +347,7 @@ Also: Conservative weak solution; Conservative Camassa–Holm flow; Global conse
 Write the Camassa–Holm system as u_t+uu_x+P_x=0, µ_t+(uµ)_x=(u³−2Pu)_x with P−P_xx=(u²dx+µ)/2, where u(·,t)∈H¹_loc is real and µ_t is a positive Borel measure with µ_t≥(u²+u_x²)dx; for the scalar equation µ_t=(u²+u_x²)dx for almost every t, the singular part recording energy concentration at wave breaking, while the two-component system allows an arbitrary positive excess. A global conservative weak solution is a curve t↦(u(·,t),µ_t), t∈R, continuous in the phase-space topology, with the prescribed initial pair, satisfying both equations in distributions on R²; the conservative flow maps the initial pair to it.
 
 Built on: Local Sobolev space; Schwartz distribution.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jonathan Eckhardt, Aleksey Kostenko, *Trace formulas and inverse spectral theory for generalized indefinite strings*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01287-9): as Conservative Camassa–Holm flow (flow defined spectrally on the step-like phase space D_κ by dρ_t=exp(−t/(2λ))dρ_0; that it yields weak solutions is a theorem of the paper); Global conservative weak solution (two-component system, global in t∈R, step-like data in D_κ)
@@ -330,6 +358,7 @@ Also: Global obstacle-problem solution; Entire solution of the obstacle problem.
 A global solution of the classical zero-obstacle problem in R^N is a nonnegative u∈C^{1,1}_loc(R^N) with Δu=1_{u>0} in the sense of distributions (equivalently almost everywhere); its coincidence set is {u=0}. Classes of global solutions often also impose a bound on D²u or 0 in the free boundary, and the trivial solution u≡0 is excluded or treated separately.
 
 Built on: Hölder space; Poisson equation; Coincidence set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Simon Eberle, Alessio Figalli, Georg S. Weiss, *Complete classification of global solutions to the obstacle problem*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.3): as Global solution of the obstacle problem (R^N, normalization Δu=1 on {u>0})
@@ -340,6 +369,7 @@ Also: GHD; Development of initial data.
 For initial data on a manifold Σ for a hyperbolic system whose causal structure is determined by the solution (Einstein equations, compressible Euler with its acoustic metric), a globally hyperbolic development is a spacetime M carrying a solution together with an embedding ι:Σ→M such that the solution induces the given data on ι(Σ) and ι(Σ) is a Cauchy hypersurface for the solution's causal structure. Developments are compared by embeddings that preserve the solution and commute with the embeddings of Σ.
 
 Built on: Cauchy hypersurface; Classical solution; Cauchy data.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CompressibleEulerEquations §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower); [CompressibleEulerEquationsPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Steve Shkoller, Vlad Vicol, *The geometry of maximal development and shock formation for the Euler equations in multiple space dimensions*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01269-x): as Globally hyperbolic development (smooth solutions of the 2D isentropic Euler equations on T² with the acoustic causal structure)
@@ -360,6 +390,7 @@ Also: ∇f; Perpendicular gradient ∇^⊥; Distributional gradient.
 For a differentiable function f on an open subset of R^n or on a flat torus, ∇f=(∂_1f,…,∂_nf); on a Riemannian manifold ∇f is the vector field metrically dual to df. For f∈L¹_loc or a distribution, ∇f is the vector of distributional partial derivatives (on a torus the Fourier multiplier ik, ∂_j↔ik_j); in two dimensions the perpendicular gradient is ∇^⊥=(−∂_2,∂_1), some authors using the opposite rotation (∂_2,−∂_1).
 
 Built on: Schwartz distribution.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [IncompressibleFluids §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids); [DifferentialGeometry §12.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry); [OrnsteinUhlenbeckSemigroup §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrnsteinUhlenbeckSemigroup).  
 Needed by 1 paper (not checked):
 
 - [William Cooperman, Keefer Rowan, *Exponential scalar mixing for the 2D Navier–Stokes equations with degenerate stochastic forcing*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01384-3): as Gradient (scalars on T², Fourier multiplier ik, extended to periodic distributions; ∇^⊥=(−∂₂,∂₁))
@@ -370,6 +401,7 @@ Also: Gradient blow-up; Shock formation; Pre-shock; First singularity.
 A classical solution of a hyperbolic system undergoes a gradient catastrophe at a point of the boundary of its domain of classical existence if the solution stays bounded and extends continuously there while some first derivatives become unbounded; for Burgers- and Euler-type flows it comes from the compression of a characteristic family, i.e. the vanishing of the Jacobian of the characteristic map. The pre-shock is the set of first gradient catastrophes (points where that Jacobian first reaches zero), where a shock discontinuity is about to form; it is distinct from amplitude blow-up and from an already formed shock.
 
 Built on: Characteristic hypersurface; Classical solution; Maximal solution.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HamiltonJacobiAndConservationLaws §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws); [CompressibleEulerEquations §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations).  
 Needed by 1 paper (not checked):
 
 - [Steve Shkoller, Vlad Vicol, *The geometry of maximal development and shock formation for the Euler equations in multiple space dimensions*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01269-x): as Pre-shock (pre-shock curve Ξ*={J_g=0}∩{∂₁J_g=0} of the fast acoustic characteristics of 2D Euler, first time and limiting minimizer); Gradient catastrophe (normal derivatives n·∂_nu, div u, ∂_nσ→−∞ while tangential derivatives and curl u stay bounded)
@@ -391,6 +423,7 @@ Also: Green function of the complement of a compact set; Green's function of C�
 For a compact K⊂C of positive logarithmic capacity, the Green function of the unbounded component Ω of Ĉ∖K with pole at ∞ is g(z)=∫log|z−t|dμ_K(t)−log cap(K); equivalently it is the unique function harmonic and positive on Ω with g(z)−log|z| bounded near ∞ and g(z)→0 at quasi-every boundary point. It is often extended by 0 to the rest of C.
 
 Built on: Logarithmic capacity.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ArithmeticDynamics §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics).  
 Needed by 1 paper (not checked):
 
 - [Artur Avila, Yoram Last, Mira Shamis, Qi Zhou, *On the abominable properties of the almost Mathieu operator with well-approximated frequencies*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0022): as Green function of a planar domain with pole at infinity (K⊂R a spectrum, so C∖K is connected)
@@ -401,6 +434,7 @@ Also: Quasihyperbolically Gromov hyperbolic domain.
 A domain Ω with nonempty boundary in R^n or in the Riemann sphere is Gromov hyperbolic if the metric space (Ω,k_Ω), with its quasihyperbolic metric, is Gromov hyperbolic. In the Riemann sphere the quasihyperbolic metric is built from the spherical metric.
 
 Built on: Quasihyperbolic metric; Gromov hyperbolic space; Spherical metric.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christina Karafyllia, Dimitrios Ntalampekos, *Uniformization of Gromov hyperbolic domains by circle domains*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0076): as Gromov hyperbolic domain (domains in the Riemann sphere, spherical quasihyperbolic metric)
@@ -410,6 +444,7 @@ Needed by 1 paper (not checked):
 Also: Scalar 2-cocycle on a groupoid; T-valued 2-cocycle; Normalized 2-cocycle.  
 A (normalized, T-valued) 2-cocycle on a Borel groupoid 𝒢 is a Borel function ω on the composable pairs with values in T such that ω(g,h)ω(gh,k)=ω(h,k)ω(g,hk) for composable triples and ω(g,s(g))=ω(t(g),g)=1; in the measured setting the identities may be required almost everywhere. For a group (one unit) these are the scalar 2-cocycles that serve as multipliers of projective representations.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [OperatorAlgebraDynamics §D1.BorelPrefix](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower); [OperatorAlgebraDynamics §D1.CentralTwists](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Groupoid 2-cocycle (Borel groupoids, values in the circle group)
@@ -420,6 +455,7 @@ Also: Quint's growth indicator; ψ_Γ:a→R∪{−∞}.
 Let Γ<G be discrete. For an open cone C⊂a, let τ_C be the abscissa of convergence of Σ_{γ∈Γ, μ(γ)∈C}e^{−s‖μ(γ)‖}. Set ψ_Γ(u)=‖u‖ inf_{C∋u}τ_C, the infimum over open cones C containing u, and ψ_Γ(0)=0. The following are theorems of Quint: ψ_Γ is positively homogeneous and upper semicontinuous, it does not depend on the chosen norm, and it equals −∞ outside the limit cone.
 
 Built on: Cartan projection.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christopher Lutsko, Tobias Weich, Lasse L. Wolf, *Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2026-0003): as Growth indicator function (general discrete Γ<G)
@@ -430,6 +466,7 @@ Also: Grunsky coefficients; Grunsky matrix; a_{kl}; b_{kl}.
 For a normalized exterior conformal map g of {|z|>1} with g(z)=rz+O(1) at ∞, the Grunsky coefficients a_{kl}, k,l≥1, are defined by log((g(ζ)−g(z))/(ζ−z))=log r−Σ_{k,l≥1}a_{kl}ζ^{−k}z^{−l} for |z|,|ζ|>1, and the Grunsky operator is B=(√(kl)a_{kl})_{k,l≥1} on ℓ²(Z_+). The Grunsky inequality gives ‖B‖≤1; ‖B‖<1 exactly for quasicircles and B is Hilbert–Schmidt exactly for Weil–Petersson quasicircles.
 
 Built on: Riemann map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kurt Johansson, Fredrik Viklund, *Coulomb gas and the Grunsky operator on a Jordan domain with corners*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01417-5): as Grunsky coefficients (normalized exterior map of a Jordan domain; B enters det(I−BB*))
@@ -451,6 +488,7 @@ Also: Dirichlet–Gårding polynomial; Gårding–Dirichlet operator; Gårding�
 A Gårding–Dirichlet polynomial is a homogeneous real polynomial g of positive degree on the space S(n) of real symmetric n×n matrices that is hyperbolic in the direction of the identity I and whose Gårding cone contains the cone of positive definite matrices. It defines the fully nonlinear operator u↦g(D²u) studied by Harvey–Lawson.
 
 Built on: Hyperbolic polynomial; Gårding cone.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [F. Reese Harvey, H. Blaine Lawson, Jr., *A definitive determinant majorization result for nonlinear operators*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0003): as Gårding–Dirichlet polynomial (polynomial on S(n), no function or manifold involved)
@@ -461,6 +499,7 @@ Also: Haar unitary element.
 In a C*-probability space (A,φ), a unitary u is a Haar unitary if φ(u^k)=0 for every nonzero integer k, i.e. its distribution with respect to φ is Haar measure on the circle; when φ is faithful, C*(u) is isomorphic to C*_r(Z)≅C(T) with φ the canonical trace.
 
 Built on: State on a C*-algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeProbability §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeProbability) (same).  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as Haar unitary (general)
@@ -470,6 +509,7 @@ Needed by 1 paper (not checked):
 Also: Hajłasz upper gradient; Generalized gradient in the sense of Hajłasz.  
 For a function f on a metric measure space (X,d,μ), a nonnegative measurable g is a Hajłasz gradient of f if there is a μ-null set N with |f(x)−f(y)|≤d(x,y)(g(x)+g(y)) for all x,y∈X∖N. Unlike an upper gradient it is a pointwise two-point condition, not a condition along curves.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Hajłasz upper gradient (on the boundary (∂Ω,σ) of an AD-regular domain, Borel g)
@@ -480,6 +520,7 @@ Also: Hajłasz Sobolev space; Metric Sobolev space M^{1,p}; M^{1,p}(X).
 For 1≤p<∞ and a metric measure space (X,d,μ), the homogeneous Hajłasz–Sobolev space Ṁ^{1,p}(X) consists of measurable f admitting a Hajłasz gradient in L^p(μ), with seminorm inf‖g‖_{L^p(μ)} over such g; the inhomogeneous space M^{1,p}=Ṁ^{1,p}∩L^p is normed by ‖f‖_p+inf‖g‖_p, modulo μ-a.e. equality. On R^n with p>1 it coincides with W^{1,p}.
 
 Built on: Hajłasz gradient.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Hajłasz Sobolev space (on n-AD-regular boundaries, written Ẇ^{1,p}, W^{1,p}; on bounded Σ the norm diam(Σ)^{-1}‖f‖_p+inf‖g‖_p)
@@ -490,6 +531,7 @@ Also: ρ; Weyl vector; ρ=½Σ_{α∈Σ⁺}m_αα.
 ρ=½Σ_{α∈Σ⁺}m_αα∈a*, the half-sum of the positive restricted roots counted with multiplicity. Its norm is taken in the inner product induced by the Killing form.
 
 Built on: Restricted root system.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AdelicAlgebraicGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Lutsko, Tobias Weich, Lasse L. Wolf, *Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2026-0003): as Half-sum of positive roots (general)
@@ -500,6 +542,7 @@ Also: Kubo–Středa formula; Kubo conductance; Avron–Seiler–Simon formula.
 For a Fermi projection P on ℓ²(Z²) (or L²(R²)) and switch functions Λ_1,Λ_2 in the two coordinate directions, the Hall conductance is σ_H=i tr(P[[P,Λ_1],[P,Λ_2]]) in units e=ħ=1, when the operator inside is trace class (e.g. when E_F is in a spectral or mobility gap); 2πσ_H is then an integer, the Chern number. Factors of ±i and 2π depend on the convention.
 
 Built on: Fermi projection; Switch function; Trace of a trace-class operator.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Kubo–Středa conductance (σ_H=tr(P_F[[P_F,Λ₁],[P_F,Λ₂]]) as printed, possibly missing a factor i)
@@ -509,6 +552,7 @@ Needed by 1 paper (not checked):
 Also: Hamiltonian flow; Symplectic gradient.  
 On a symplectic manifold or symplectic vector space (M,ω), possibly infinite-dimensional (e.g. L²(R;C) with ω(u,v) a multiple of Im∫u v̄), the Hamiltonian vector field of a function H is the vector field X_H determined by dH(u)[v]=ω(v,X_H(u)), sign conventions (ι_{X_H}ω=±dH) varying. In infinite dimensions X_H is usually defined only on a dense domain, e.g. X_H=−iδH/δū on Schwartz functions, and the Hamiltonian flow solves ∂_tu=X_H(u).
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LocalVariationalFieldTheory §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Herbert Koch, Daniel Tataru, *Multisolitons for the cubic NLS in 1-d and their stability*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00148-8): as Hamiltonian vector field (real functionals on Schwartz functions with the L² symplectic form, X_H=(1/i)δH/δū)
@@ -519,6 +563,7 @@ Also: Hankel integral operator; Continuous Hankel operator; Hankel matrix.
 For a kernel h on (0,∞), the Hankel integral operator on L²(0,∞) is (H_hf)(t)=∫_0^∞h(t+s)f(s)ds, understood as the bounded operator (when one exists) whose sesquilinear form on compactly supported functions is ∬h(t+s)f(s)conj(g(t))ds dt; the discrete analogue on ℓ²(Z_{≥0}) is the matrix (a_{j+k}). Via the Fourier–Laplace transform these correspond to Hankel operators P_−M_φ on Hardy space, and a real kernel gives a self-adjoint operator.
 
 Built on: Self-adjoint operator.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ToeplitzOperators §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower); [ToeplitzOperators §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower); [HankelFormsAndRealMomentProblems §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HankelFormsAndRealMomentProblems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Pushnitski, Alexander Sobolev, *Hankel operators with band spectra and elliptic functions*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0043): as Hankel operator (real kernels with |h(t)|≤C/t on L²(0,∞), smooth periodic in log t)
@@ -550,6 +595,7 @@ Also: H^p space; H²(C₊); L²_+; Positive-frequency subspace; H^s_+.
 For 0<p≤∞, the Hardy space H^p(C₊) of the upper half-plane consists of holomorphic F with sup_{y>0}∫|F(x+iy)|^pdx<∞ (sup norm for p=∞), and H^p of the disc is defined with circles. For p=2 the boundary-value map is an isometric isomorphism of H²(C₊) onto L²_+(R)={f∈L²(R): supp f̂⊂[0,∞)}, with inverse F(z)=(2π)^{−1/2}∫_0^∞e^{izξ}f̂(ξ)dξ (unitary Fourier transform), and on the circle H²={f∈L²(T): f̂(k)=0 for k<0}; the Sobolev analogues H^s_+ are the positive-frequency subspaces of H^s.
 
 Built on: Bessel potential space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [ToeplitzOperators §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower); [ToeplitzOperators §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Rowan Killip, Thierry Laurens, Monica Vişan, *Sharp well-posedness for the Benjamin–Ono equation*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01250-8): as Hardy space (p=2: L²_+(R), L²_+(T) and H^s_+); Holomorphic extension of a Hardy function (the holomorphic extension f(z)=(2π)^{−1/2}∫_0^∞e^{iξz}f̂(ξ)dξ of f∈L²_+(R) to the upper half-plane)
@@ -559,6 +605,7 @@ Needed by 1 paper (not checked):
 Also: Conjugate harmonic function.  
 For a real harmonic function u on a planar domain Ω, a real function v is a harmonic conjugate of u if u+iv is holomorphic, i.e. v_x=−u_y and v_y=u_x. On a simply connected domain a harmonic conjugate exists and is unique up to a real additive constant.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [StochasticCalculus §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus); [DiracScatteringAndNonlinearFourierTransform §From Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform); [AnalyticNumberTheoryPartII §5.30u](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII).  
 Needed by 1 paper (not checked):
 
 - [Diego Córdoba, Alberto Enciso, Nastasia Grubic, *Finite-time singularity formation for angle-crested water waves*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0063): as Harmonic conjugate (simply connected water region; the conjugate of v₁ is −v₂ for the holomorphic v₁−iv₂)
@@ -569,6 +616,7 @@ Also: HMHF; Heat flow of harmonic maps; Eells–Sampson flow.
 The harmonic map heat flow is the evolution ∂_tu=τ(u), u(0)=u₀, for maps u(t):M→N, the L²-gradient flow of the Dirichlet energy; for maps into S²⊂R³ it reads ∂_tu=Δu+|∇u|²u. The solution class (classical, or for two-dimensional domains Struwe's energy class) must be specified.
 
 Built on: Tension field; Integral functional; Maximal solution.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jacek Jendrej, Andrew Lawrie, Wilhelm Schlag, *Continuous in time bubble decomposition for the harmonic map heat flow*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.15): as Harmonic map heat flow (maps R²→S², Struwe energy-class solutions)
@@ -587,6 +635,7 @@ Needed by 1 paper (not checked):
 
 An open set Ω⊂R^{n+1} satisfies the Harnack chain condition if there is M≥1 such that any x,x′∈Ω can be joined by balls B_1,…,B_N⊂Ω with x∈B_1, x′∈B_N, B_k∩B_{k+1}≠∅ and M^{-1}diam(B_k)≤dist(B_k,∂Ω)≤M diam(B_k), where N is bounded in terms of M and Λ=|x−x′|/min(dist(x,∂Ω),dist(x′,∂Ω)) only. In Jerison–Kenig's formulation N grows logarithmically in Λ.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Harnack chain condition (bounded domains in R^{n+1}, N depending on M and Λ)
@@ -596,6 +645,7 @@ Needed by 1 paper (not checked):
 Also: Caloric function; Adjoint heat equation; Backward heat equation; Adjoint-caloric function.  
 For u on an open subset of R^n_X×R_t, the heat equation is ∂_tu−Δ_Xu=0, Δ_X acting in the spatial variables; its solutions are caloric functions, classically C^{2,1} and then smooth. The adjoint (backward) heat equation −∂_tu−Δ_Xu=0 is its formal adjoint and is carried to it by t↦−t.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HeatEquationOnTheLineAndWidder §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeatEquationOnTheLineAndWidder) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Simon Bortz, Steve Hofmann, José María Martell, Kaj Nyström, *Solvability of the \(\mathrm{L}^{p}\) Dirichlet problem for the heat equation is equivalent to parabolic uniform rectifiability in the case of a parabolic Lipschitz graph*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01300-1): as Heat equation (forward heat operator L=∂_t−Δ_X in domains of R^n×R); Adjoint heat equation (adjoint operator L*=−∂_t−Δ_X)

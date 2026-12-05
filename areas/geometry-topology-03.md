@@ -806,6 +806,7 @@ Also: Closed leaf of the characteristic foliation.
 A closed characteristic of a hypersurface S in a symplectic manifold is an embedded circle in S tangent to its characteristic line field; equivalently a nonconstant periodic orbit, up to reparametrisation, of the Hamiltonian flow of any defining function of S. Its action is ∫_γλ for a primitive λ of ω near S.
 
 Built on: Characteristic foliation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SymplecticFieldTheory §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Closed characteristic (boundaries of star-shaped domains in C^n, Reeb orbits of λ₀)
@@ -840,6 +841,7 @@ Needed by 2 papers (not checked):
 Also: Homeomorphism with compact support.  
 A homeomorphism φ of a manifold M, possibly with boundary, is compactly supported if the closure of {x:φ(x)≠x} is a compact subset of the interior of M; for compact M this means φ is the identity near ∂M. Such homeomorphisms form a group Homeo_c(M).
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [InverseGaloisAndArithmeticFundamentalGroupsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII); [GeometricTopology §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
 Needed by 2 papers (not checked):
 
 - [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Compactly supported homeomorphism (closed two-disc)
@@ -861,6 +863,7 @@ Needed by 2 papers (not checked):
 Also: Conformal structure; Conformal automorphism; Conformal class of a Riemannian metric; [g].  
 The conformal class of a Riemannian metric g on M is [g]={e^{2ω}g: ω∈C^∞(M)}; a diffeomorphism f is conformal from (M,[g]) to (M′,[g′]) if f^*g′∈[g], and the conformal automorphisms of (M,[g]) form a group. In dimension two an oriented conformal class is the same as a complex structure.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [Yamabe §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Yamabe); [Surfaces §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/Surfaces); [ComplexCurveModuli §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli).  
 Needed by 2 papers (not checked):
 
 - [Mikhail Karpukhin, Daniel Stern, *Existence of harmonic maps and eigenvalue optimization in higher dimensions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01247-3): as Conformal class (smooth conformal factors on closed manifolds; conformal automorphisms)
@@ -871,6 +874,7 @@ Needed by 2 papers (not checked):
 Also: Knot sum; K₁#K₂.  
 The connected sum K₁#K₂ of oriented knots in S³ is obtained by placing them in disjoint balls, removing a small unknotted arc from each and joining the four endpoints by two arcs so that the orientations match. It is well defined on oriented isotopy classes, commutative and associative, with the unknot as unit; the same construction applies to knots in oriented 3-manifolds M₁,M₂, giving a knot in M₁#M₂.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Irving Dai, Sungkyung Kang, Abhishek Mallick, JungHwan Park, Matthew Stoffregen, *The \((2,1)\)-cable of the figure-eight knot is not smoothly slice*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01286-w): as Connected sum of knots (oriented knots in S³)
@@ -882,6 +886,7 @@ Also: Circle connection; U(1)-connection.
 A connection on a principal S¹-bundle is an S¹-invariant real one-form θ equal to 1 on the infinitesimal generator of the action (equivalently an iR-valued form). Its curvature dθ is basic and descends to a closed two-form whose class is a fixed multiple of the first Chern class, the factor depending on the fibre-period normalization.
 
 Built on: Principal circle bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider); [SmoothBundlesConnections §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same); [SmoothBundlesConnections §B4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider).  
 Needed by 2 papers (not checked):
 
 - [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as Circle connection (fibre period 2π)
@@ -893,6 +898,7 @@ Also: Co-oriented contact structure; Contact distribution.
 A contact structure on a (2n+1)-manifold M is a hyperplane field ξ that is maximally non-integrable: locally ξ=ker α with α∧(dα)^n nowhere zero. It is co-oriented if TM/ξ is oriented, equivalently ξ=ker α for a global contact form α positive on the co-orientation, determined up to multiplication by a positive function.
 
 Built on: Contact form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ContactGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (wider); [ContactGeometry §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (same); [ContactGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (same).  
 Needed by 2 papers (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Co-oriented contact structure (co-oriented contact structures on closed manifolds)
@@ -904,6 +910,7 @@ Also: Contactomorphism group; Cont₀(M,ξ); Contact isotopy.
 A contactomorphism of a contact manifold (M,ξ) is a diffeomorphism φ with dφ(ξ)=ξ, equivalently φ*α=e^fα for a defining form α (co-orientation preserving). A contact isotopy is a smooth path of contactomorphisms starting at the identity, and Cont₀(M,ξ) is the group of contactomorphisms reachable by contact isotopies.
 
 Built on: Contact structure; Contact form.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ContactGeometry §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Identity component of the contactomorphism group (identity component Cont₀(M,ξ) and paths ψ_t, t∈[0,1])
@@ -915,6 +922,7 @@ Also: Convex cocompact action; Convex-cocompact action; Convex cocompact subgrou
 A discrete subgroup Γ of Isom(H^n), or of Aut(Ω) for a properly convex domain Ω⊂RP^d, acts convex cocompactly if its convex core is nonempty and compact. In hyperbolic space this is equivalent to Γ acting cocompactly on some nonempty Γ-invariant closed convex set; in the projective setting (Danciger–Guéritaud–Kassel) the full orbital limit set must be used, and that weaker condition is not equivalent.
 
 Built on: Convex core; Cocompact group action; Full orbital limit set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Convex-cocompact action (discrete projective groups preserving properly convex Ω, full orbital limit set convention)
@@ -926,6 +934,7 @@ Also: Polygon in R²; Rational convex polygon.
 A convex polygon is the convex hull of finitely many points of R² with nonempty interior; its edges are its one-dimensional faces and its vertices its zero-dimensional faces, traversed cyclically in a fixed orientation. It is rational if each edge has rational slope, hence a primitive integral direction vector.
 
 Built on: Facet.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ConvexityToric §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ConvexityToric) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Convex polygon (rational polygons with primitive integral edge directions)
@@ -936,6 +945,7 @@ Needed by 2 papers (not checked):
 Also: CD(K,N); Lott–Sturm–Villani condition; Reduced curvature-dimension condition CD*(K,N).  
 For K∈R and N∈[1,∞), a metric measure space (X,d,m) satisfies CD(K,N) if any μ₀=ρ₀m, μ₁=ρ₁m in P₂(X) with bounded support are joined by a W₂-geodesic (μ_t) and an optimal coupling π with S_{N′}(μ_t|m)≤−∫[τ^{(1−t)}_{K,N′}(d(x,y))ρ₀(x)^{−1/N′}+τ^{(t)}_{K,N′}(d(x,y))ρ₁(y)^{−1/N′}]dπ(x,y) for all t∈[0,1] and N′≥N, where S_{N′}(ρm|m)=−∫ρ^{1−1/N′}dm is the Rényi entropy and τ are the distortion coefficients. CD*(K,N) uses σ^{(t)}_{K,N′} in place of τ; a Riemannian manifold with its volume satisfies CD(K,N) iff Ric≥K and dim≤N.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OptimalTransport §14.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (same).  
 Needed by 2 papers (not checked):
 
 - [Elia Bruè, Alessandro Pigati, Daniele Semola, *Topological regularity and stability of noncollapsed spaces with Ricci curvature bounded below*, Duke Mathematical Journal 175 (2026), no. 15](https://doi.org/10.1215/00127094-2025-0078): as Curvature-dimension condition CD(K, N) (N∈[1,∞), with the CD* variant)
@@ -947,6 +957,7 @@ Also: Cyclic mod 2 Brakke flow.
 An integral Brakke flow is cyclic (mod 2) if for almost every time t the mod-2 flat chain associated with the integral varifold slice V_t, obtained by reducing its multiplicity modulo two, has zero boundary.
 
 Built on: Brakke flow; Flat chain; Integral current modulo two.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Cyclic Brakke flow (integral Brakke flows in a Euclidean domain)
@@ -958,6 +969,7 @@ Also: Conical Lagrangian; Exact Lagrangian cylindrical at infinity.
 In a Liouville manifold or sector, a cylindrical (conical) Lagrangian is a properly embedded exact Lagrangian submanifold L that is invariant under the Liouville flow outside a compact set (λ|_L=0 there); it is asymptotic to a Legendrian ∂∞L⊂∂∞X. In a stopped Liouville manifold ∂∞L is required to avoid the stop.
 
 Built on: Liouville manifold; Ideal contact boundary of a Liouville manifold; Legendrian submanifold; Stopped Liouville manifold.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Conical Lagrangian (conical at infinity or in prescribed sector ends, asymptotic Legendrian avoiding the stop)
@@ -968,6 +980,7 @@ Needed by 2 papers (not checked):
 Also: Strong deformation retract; Weak deformation retraction; Deformation retract; Deformation retraction in the strong sense.  
 A subspace A⊆X is a (strong) deformation retract if there is a homotopy H:X×[0,1]→X from id_X to a retraction X→A with H(a,t)=a for all a∈A and t; in the weak version H only maps A into A at all times. Either implies that the inclusion A↪X is a homotopy equivalence; conversely, if (X,A) has the homotopy extension property (e.g. a CW pair) and the inclusion is a homotopy equivalence, A is a strong deformation retract.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicTopology §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [MorseTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory); [TropicalAndBerkovichArithmetic §2.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic).  
 Needed by 2 papers (not checked):
 
 - [Daniel Ketover, Yevgeny Liokumovich, *The Smale conjecture and min-max theory*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01334-z): as Deformation retraction (made precise as the inclusion of Clifford tori into Heegaard tori being a homotopy equivalence)
@@ -978,6 +991,7 @@ Needed by 2 papers (not checked):
 Also: Orientation line; Fredholm determinant line; Determinant line bundle of a Fredholm family; Orientation module.  
 For a real Fredholm operator D, det(D)=Λ^max ker D⊗(Λ^max coker D)^* is a real line; for a continuous family of Fredholm operators these lines form a locally trivial line bundle (Quillen's construction). An orientation of D is an orientation of det(D), and the orientation module is the free abelian group of rank one generated by the two orientations modulo the relation that they sum to zero.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [InstantonFloerTheory §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InstantonFloerTheory) (same); [SymplecticFieldTheory §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Orientation line (linearized gauge-fixed Seiberg–Witten operators along Floer trajectories, glued coherently to sign the integral differential)
@@ -989,6 +1003,7 @@ Also: Graded dilation; Anisotropic dilation; Homogeneous dilation.
 For a graded Lie algebra g=⊕_(i≥1)g_i with [g_i,g_j]⊂g_(i+j) and t>0, the dilation α_t (or δ_t) acts on g_i as multiplication by t^i. It is a Lie algebra automorphism with α_sα_t=α_(st), hence an automorphism of the Baker–Campbell–Hausdorff group, and it acts on Grassmannians of g.
 
 Built on: Baker–Campbell–Hausdorff group of a nilpotent Lie algebra; Grassmannian.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Omar Mohsen, *Tangent groupoid and tangent cones in sub-Riemannian geometry*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0013): as Dilation of a graded Lie algebra (graded nilpotent Lie algebras, action on subspaces)
@@ -1024,6 +1039,7 @@ Also: Earthquake deformation; Earthquake flow; Earthquake map; Thurston earthqua
 For a measured lamination λ on a hyperbolic surface X, the earthquake E_λ(X) is defined for a weighted simple closed geodesic tα by cutting along α and regluing after a left twist by distance t, and extends uniquely and continuously to all measured laminations, shearing complementary pieces along the leaves by the transverse measure. The earthquake flow is s↦E_(sλ)(X), s∈R, with negative s giving right earthquakes.
 
 Built on: Measured lamination; Teichmüller space; Hyperbolic length function.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Earthquake (signed time-s earthquakes E^s_λ on closed surfaces)
@@ -1035,6 +1051,7 @@ Also: ECH contact class; [∅]; Contact class in embedded contact homology.
 For a closed contact three-manifold (M,ξ), the ECH contact invariant is the class in ECH(M,ξ) of the empty orbit set, a cycle because a holomorphic current with empty positive end is empty. It lies in the summand of the zero class of H₁(M) and is preserved by the invariance isomorphisms.
 
 Built on: Embedded contact homology; Orbit set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Embedded contact homology contact invariant (F₂, zero orbit homology class)
@@ -1046,6 +1063,7 @@ Also: E(n); Simply connected minimal elliptic surface of degree n.
 For n≥1, E(n) is the simply connected relatively minimal elliptic surface over CP¹ without multiple fibres and with holomorphic Euler characteristic χ(O_X)=n, so that its topological Euler characteristic is 12n; all such surfaces are deformation equivalent (Kodaira), so its oriented diffeomorphism type is well defined. E(1)≅CP²#9(−CP²), E(2) is the K3 surface, and E(n) is the fibre sum of n copies of E(1).
 
 Built on: Elliptic surface; K3 surface; Euler characteristic.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FourManifolds §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [TangentialBordism §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (narrower).  
 Needed by 2 papers (not checked):
 
 - [David Baraglia, Hokuto Konno, *Irreducible 4-manifolds can admit exotic diffeomorphisms*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0040): as Elliptic surface of degree n (degree n (n=4m in the theorems), as an oriented diffeomorphism type)
@@ -1056,6 +1074,7 @@ Needed by 2 papers (not checked):
 Also: Submanifold of class k; C^k submanifold; C^k embedded submanifold of R^n.  
 A subset B⊂R^n (or of a C^k manifold) is an m-dimensional C^k submanifold if every b∈B has an open neighbourhood U and a C^k diffeomorphism φ of U onto an open subset of R^n with φ(B∩U)=φ(U)∩(R^m×{0}). Equivalently B is the image of a C^k embedding (an injective immersion that is a homeomorphism onto its image) of an m-dimensional C^k manifold; compactness or closedness are additional conditions.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ContactGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (narrower); [CotangentLagrangian §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower); [YangMillsConnectionsAndCaloricGauge §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [RealAnalyticGeometry §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ulrich Menne, Christian Scharrer, *A priori bounds for geodesic diameter. Part III. A Sobolev–Poincaré inequality and applications to a variety of geometric variational problems*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0051): as Submanifold of class k (k=2, compact nonempty (m−1)-dimensional submanifolds of R^n)
@@ -1067,6 +1086,7 @@ Also: Incompressible surface; Essential disk; Essential annulus; Essential Möbi
 A compact surface F in a compact 3-manifold M is properly embedded if F∩∂M=∂F. A properly embedded surface other than a disk or sphere is incompressible if every disk D⊂M with D∩F=∂D has ∂D bounding a disk in F, and essential if it is incompressible, boundary-incompressible and not boundary-parallel (not isotopic rel ∂ into ∂M); a properly embedded disk is essential if its boundary is essential in ∂M.
 
 Built on: Simple closed curve on a surface; Möbius band.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricTopology §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Essential properly embedded surface (essential disks, and incompressible non-boundary-parallel annuli and Möbius bands)
@@ -1078,6 +1098,7 @@ Also: Affine building; Metric Euclidean building; Non-discrete Euclidean buildin
 A Euclidean building modelled on a Euclidean Coxeter complex (E,W_aff) is a metric space X with an atlas of isometric embeddings E→X (charts), closed under precomposition with W_aff, such that: any two points lie in a common apartment (chart image); chart overlaps are convex and transition maps are restrictions of elements of W_aff; any two Weyl sectors contain subsectors lying in a common apartment; and for each apartment A and point p∈A there is a 1-Lipschitz retraction X→A fixing A pointwise with preimage of p equal to {p}. The translation part of W_aff need not be discrete.
 
 Built on: Euclidean Coxeter complex.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroupsPartII §RG2.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Stephan Stadler, *CAT(0) spaces of higher rank II*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01230-4): as Euclidean building (metric, possibly non-discrete Euclidean buildings)
@@ -1088,6 +1109,7 @@ Needed by 2 papers (not checked):
 Also: Metric cone; Flat metric cone.  
 For a metric space (Z,d_Z), the Euclidean cone C(Z) is [0,∞)×Z with {0}×Z collapsed to the vertex and d((r,z),(s,w))²=r²+s²-2rs cos(min(π,d_Z(z,w))). It is called flat when it is locally isometric to Euclidean space away from its singular set, e.g. R^n/Γ for finite Γ⊂O(n), two-dimensional cones of angle 2πβ, or the half-line.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as Flat metric cone (flat cones: Euclidean finite quotients in dimensions 3 and 4, two-dimensional flat cones, and the half-line)
@@ -1099,6 +1121,7 @@ Also: Topologically trivial diffeomorphism; Exotic mapping class.
 A diffeomorphism f of a compact smooth manifold X equal to the identity on ∂X (or near ∂X) is exotic if it is topologically isotopic to the identity rel ∂X but not smoothly isotopic to the identity rel ∂X; equivalently its class is a nontrivial element of the kernel of π₀Diff(X,∂X)→π₀Homeo(X,∂X).
 
 Built on: Diffeomorphism group; Homeomorphism group; Mapping class group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sungkyung Kang, JungHwan Park, Masaki Taniguchi, *Exotic Dehn twists and homotopy coherent group actions*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01378-1): as Exotic diffeomorphism (orientation-preserving, rel boundary; the entry imposes only the topological isotopy, smooth nontriviality being shown separately)
@@ -1122,6 +1145,7 @@ Also: Fattening; Non-fattening; Instant fattening; Nonfattening level-set flow; 
 The level set flow F_t(Γ) of a closed set Γ fattens at time T if F_T(Γ) has nonempty interior, and is non-fattening if F_t(Γ) has empty interior for all t≥0. It fattens instantly if F_t(Γ) has nonempty interior for all small t>0; for a dilation-invariant cone this is equivalent, by parabolic scaling, to fattening at t=1.
 
 Built on: Level set flow.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §R4.9.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry).  
 Needed by 2 papers (not checked):
 
 - [Otis Chodosh, J. M. Daniels-Holgate, Felix Schulze, *Mean curvature flow from conical singularities*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01296-8): as Fattening of the level set flow (instant fattening for cones and hypersurfaces with conical singularities)
@@ -1133,6 +1157,7 @@ Also: Length–twist coordinates.
 For a pants decomposition of a finite-type hyperbolic surface by simple closed geodesics γ₁,…,γ_N, the Fenchel–Nielsen coordinates of a marked hyperbolic structure are the lengths ℓ_i>0 of the γ_i and twist parameters θ_i∈R measuring the relative rotation of the gluing along γ_i against fixed seams; they identify Teichmüller space with (R_{>0}×R)^N.
 
 Built on: Pants decomposition; Closed geodesic; Teichmüller space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [TeichmullerGeometry §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Alexander B. Goncharov, Zhe Sun, *Exponential volumes of moduli spaces of hyperbolic surfaces*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01434-4): as Fenchel–Nielsen coordinates (simple closed geodesics in decorated surfaces)

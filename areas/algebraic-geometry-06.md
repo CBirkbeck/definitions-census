@@ -545,6 +545,7 @@ Needed by 1 paper (not checked):
 Also: solvable length; solvability length; len(G).  
 The derived length of a group G is the least n≥0 with G^{(n)}=1, where G^{(0)}=G and G^{(i+1)}=[G^{(i)},G^{(i)}] is the derived series, and ∞ if there is none. G is solvable iff its derived length is finite; nontrivial abelian groups have derived length 1.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FiniteGroupInvariants §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteGroupInvariants) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andriy Regeta, Christian Urech, Immanuel van Santen, *Group theoretical characterizations of rationality*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01348-7): as Derived length (values in N_0∪{∞})
@@ -555,6 +556,7 @@ Also: dg scheme.
 A derived scheme is a topological space X with a sheaf of connective simplicial commutative rings (in characteristic 0 equivalently connective cdgas) O_X such that (X,π_0O_X) is a scheme and each π_iO_X is a quasi-coherent π_0O_X-module; affine ones are spectra of connective cdgas (animated rings). Basic examples are derived zero loci of sections of vector bundles with their Koszul structure sheaves.
 
 Built on: Commutative differential graded algebra; Derived quotient.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EnhancedDerivedSheaves §E2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [LanglandsParameterStacks §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks); [AnalyticStacks §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Derived scheme (derived zero loci only, and their quotients by algebraic groups)
@@ -565,6 +567,7 @@ Also: Koszul stack; derived vanishing locus; Koszul derived scheme.
 For a section s of a vector bundle V on a scheme, derived scheme or stack Y, the derived zero locus Z(s) is the homotopy fiber product of s and the zero section Y→V. For Y=Spec A affine it is the derived spectrum of the Koszul cdga Sym_A(V^∨[1]) with differential given by contraction with s; its classical truncation is the scheme-theoretic zero locus. If a group G acts compatibly on Y, V and s, the quotient [Z(s)/G] is a derived (Koszul) stack.
 
 Built on: Derived stack; Commutative differential graded algebra; Vector bundle; Quotient stack.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LanglandsParameterStacks §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks); [PrismaticCohomology §0.70](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology).  
 Needed by 1 paper (not checked):
 
 - [Tudor Padurariu, Yukinobu Toda, *Quasi-BPS categories for K3 surfaces*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10021): as Koszul derived zero locus (G-equivariant sections on smooth affine Y with reductive G, quotient stack [s^{-1}(0)/G])
@@ -575,6 +578,7 @@ Also: Descendant insertion; Primary insertion; τ_k(γ).
 For a moduli space M of ideal sheaves (or stable pairs) on a threefold X with universal object I on M×X, projections π_M,π_X, γ∈H^*(X;Q) and k≥0, the descendent insertion is the operation τ_k(γ)(·)=(−1)^{k+1}π_{M*}(ch_{k+2}(I)·π_X^*γ∩π_M^*(·)) on (Borel–Moore) homology of M, or the corresponding cohomology class; primary insertions are k=0. Sign and indexing conventions vary between ideal-sheaf and stable-pair theories.
 
 Built on: Chern character; Borel–Moore homology; Cap product; Chow functoriality; Hilbert scheme.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Descendant insertion (logarithmic DT moduli with universal expansion; pushforward on the proper support Z)
@@ -595,6 +599,7 @@ Also: Diagonal; Relative diagonal Δ_{X/S}.
 For a morphism X→S of schemes, algebraic spaces or algebraic stacks, the diagonal Δ_{X/S}:X→X×_S X is the morphism whose composites with both projections are id_X (for stacks, with the identity 2-isomorphisms into the 2-fibre product). Its properties (closed immersion, quasi-compact, proper, representable) define separatedness conditions, and Δ_*O_X is the structure sheaf of the diagonal.
 
 Built on: Fiber product of stacks.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchemeAndStackFoundations §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [SchemeAndStackFoundations §1.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [SchemeAndStackFoundations §1.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations).  
 Needed by 1 paper (not checked):
 
 - [Andrew Hanlon, Jeff Hicks, Oleg Lazarev, *Resolutions of toric subvarieties by line bundles and applications*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.21): as Diagonal (diagonal of a toric stack over a field and its structure sheaf Δ_*O_X)
@@ -605,6 +610,7 @@ Also: generic point of the diagonal; δ_X; diagonal zero-cycle over the function
 For an integral variety X over k with function field k(X), the diagonal point δ_X∈CH_0(X_{k(X)}) is the class of the k(X)-rational point of X_{k(X)}=X×_k Spec k(X) given by the generic point of X; equivalently the restriction of the diagonal Δ_X⊂X×_kX to the generic point of the second factor.
 
 Built on: Chow group; Chow functoriality.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jan Lange, Stefan Schreieder, *On the rationality problem for low degree hypersurfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10016): as Diagonal point (class of the generic point in CH_0(X×_k k(X)))
@@ -615,6 +621,7 @@ Also: diagonalizable group; D(L); group of multiplicative type (split).
 For an abelian group L and a base S, D_S(L)=Spec O_S[L] with comultiplication χ↦χ⊗χ; a group scheme is diagonalizable if it is isomorphic to some D_S(L), and of multiplicative type if it is so fppf (or étale) locally. It is finite when L is finite, e.g. μ_n=D(Z/n); G_m=D(Z).
 
 Built on: Algebraic torus; Multiplicative group sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GroupSchemesOverABase §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower); [GroupSchemesOverABase §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Diagonalizable group scheme (finite diagonalizable relative inertia, étale locally, acting trivially on characteristic monoids)
@@ -624,6 +631,7 @@ Needed by 1 paper (not checked):
 Also: dg algebra; DGA; Derived endomorphism algebra.  
 A dg algebra over a commutative ring k is a Z-graded k-algebra A with a k-linear differential of degree +1 (cohomological), d²=0, satisfying the graded Leibniz rule d(ab)=d(a)b+(−1)^{|a|}a d(b). Equivalence means isomorphism in the ∞-category of dg (E_1-) algebras, i.e. a zigzag of quasi-isomorphisms; for an object x of a k-linear stable ∞-category, End(x) is its derived endomorphism algebra.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGAInfinity §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (same); [DGAInfinity §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Penghui Li, David Nadler, Zhiwei Yun, *Functions on the commuting stack via Langlands duality*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.5): as Differential graded algebra (over a field of characteristic 0; derived endomorphism algebras)
@@ -633,6 +641,7 @@ Needed by 1 paper (not checked):
 Also: dgLa; DGLA; Maurer–Cartan element; gauge action.  
 A differential graded Lie algebra is a graded Lie algebra L=⊕L^i (Koszul-signed antisymmetry and Jacobi identity) with a degree-one derivation d of the bracket satisfying d^2=0. A Maurer–Cartan element is φ∈L^1 with dφ+½[φ,φ]=0; when L^0 is pro-nilpotent, θ∈L^0 acts by gauge transformations, φ and φ′ being gauge equivalent if e^{ad θ}∘(d+ad φ)∘e^{−ad θ}=d+ad φ′.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DGAInfinity §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity); [DGAInfinity §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity); [DGAInfinity §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Differential graded Lie algebra (dgLas with Maurer–Cartan elements and gauge equivalence over pro-nilpotent degree-zero parts)
@@ -642,6 +651,7 @@ Needed by 1 paper (not checked):
 Also: Drinfeld quotient; dg quotient.  
 For a dg category C and a full dg subcategory A, the Drinfeld quotient C/A has the objects of C and morphisms freely generated over those of C by, for each object U of A, a degree −1 endomorphism ε_U with dε_U=id_U; under flatness hypotheses (automatic over a field) its homotopy category realizes the Verdier quotient H^0(C)/H^0(A) when C is pretriangulated.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGAInfinity §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (same).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Differential graded quotient (over C)
@@ -652,6 +662,7 @@ Also: d′ and d″ of δ-forms; polyhedral derivatives d′_P, d″_P; boundary
 For a δ-form (or polyhedral current) ω, d′ω and d″ω are its distributional derivatives as supercurrents, while d′_P and d″_P differentiate only the smooth coefficients cellwise; the boundary derivatives ∂′=d′_P−d′ and ∂″=d″_P−d″ are concentrated on codimension-one faces. These operators commute with pullback along tropicalization maps and so are defined on tropical and analytic δ-forms.
 
 Built on: δ-form; Polyhedral current; Superform.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Differential of a δ-form (Euclidean, tropical and analytic δ-forms; Green formulas use d′d″ with sign (−1)^{r−1})
@@ -661,6 +672,7 @@ Needed by 1 paper (not checked):
 Also: Néron blowup; Affine blowup.  
 Let X be a scheme with a Cartier divisor locally t=0 (e.g. over a smooth curve) and Z a closed subscheme of that divisor with ideal I⊇(t). The dilatation of X along Z is locally Spec A[I/t]⊂Spec A[1/t], with A[I/t] generated by a/t for a∈I, glued over X; it is the open part of the blowup of Z where t generates the exceptional ideal, and is universal for t-torsion-free X-schemes whose special fibre maps into Z. For a group scheme and a subgroup of its special fibre the dilatation is again a group scheme.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NeronModelsAndSemistableAbelianVarieties §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties); [FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII); [PerfectoidQuotientsPartII §Q7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidQuotientsPartII).  
 Needed by 1 paper (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Dilatation (iterated dilatations of group schemes over a curve giving Iwahori-type levels)
@@ -671,6 +683,7 @@ Also: analytic dimension; local dimension dim_x X; pure-dimensional k-analytic s
 For a strictly k-affinoid algebra A, dim M(A) is the Krull dimension of A; for a general k-affinoid A one uses the Krull dimension of A⊗̂_kK for a non-archimedean extension K/k making it strictly affinoid (independent of K). The local dimension dim_x X of a k-analytic space is the dimension of all sufficiently small affinoid (analytic) neighbourhoods of x, and X is pure of dimension n if dim_x X=n for all x, equivalently all its irreducible components have dimension n; nilpotents do not affect it.
 
 Built on: Berkovich analytic space; Affinoid algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AdicSpacesPartV §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartV) (narrower); [AdicEtaleGeometry §A2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Analytic dimension (local and pure dimension of good k-analytic spaces, nilpotents allowed)
@@ -681,6 +694,7 @@ Also: Koszul duality functor; Isik’s Koszul duality; Dimensional reduction.
 For a smooth scheme or quotient stack Y, a vector bundle E with section s and derived zero locus Z(s), let w(y,ξ)=⟨ξ,s(y)⟩ on the total space of E^∨, with G_m scaling its fibres with weight 2. The Koszul duality functor Φ:D^b Coh(Z(s))→MF^gr(E^∨,w) sends a dg module over the Koszul cdga to the associated graded matrix factorization; it is an equivalence (Isik), compatible with equivariant structures and with restriction to subcategories.
 
 Built on: Derived quotient; Matrix factorization; Bounded derived category of coherent sheaves.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Koszul duality functor (commutator section on commuting-matrix stacks, restricted to quasi-BPS subcategories)
@@ -691,6 +705,7 @@ Also: Diagonal inversion statistic; dinv.
 For a rational (a,b)-Dyck path P with a,b coprime, dinv(P) is the diagonal-inversion count: in one standard formulation, the number of pairs (h,v) of a horizontal step h and a vertical step v to its right that are met by a common line of slope a/b. Equivalently (Armstrong–Loehr–Warrington, Gorsky–Mazin) it counts the cells above the path whose arm and leg satisfy a slope inequality determined by a/b. For (a,b)=(n,n+1) it recovers Haglund's dinv on classical Dyck paths.
 
 Built on: Rational Dyck path.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Diagonal inversion statistic (coprime slope, the paper's geometric (pairs-of-steps) convention)
@@ -701,6 +716,7 @@ Also: Weil divisor class group; Cl(X).
 For a noetherian integral separated scheme X regular in codimension one (e.g. a normal variety), Cl(X) is the group of Weil divisors (finite Z-combinations of prime divisors) modulo principal divisors div(f), f∈K(X)^×. For normal X, D↦O_X(D) identifies Cl(X) with isomorphism classes of rank-one reflexive sheaves, and Pic(X)→Cl(X) is injective, bijective when X is locally factorial.
 
 Built on: Q-divisor; Reflexive sheaf.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchemeAndStackFoundations §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [AdicCoefficientsAndComparisonsPartII §6.11a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII); [MultiplierIdealsOfPairsAndPointSeparation §9.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation).  
 Needed by 1 paper (not checked):
 
 - [Lukas Braun, Daniel Greb, Kevin Langlois, Joaquín Moraga, *Reductive quotients of klt singularities*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01280-2): as Divisor class group (normal varieties)
@@ -711,6 +727,7 @@ Also: Contribution to a jumping number; Divisor contributing λ.
 Let μ:Y→X be a log resolution of an effective divisor D on smooth X, with μ*D=ΣN_iE_i and K_{Y/X}=Σk_iE_i. A prime divisor E_i contributes λ if J(X,λD)⊊μ_*O_Y(K_{Y/X}−⌊λμ*D⌋+E_i). Then λ is a jumping number and λ=(k_i+1+b)/N_i for an integer b≥0, and the condition depends only on the valuation ord_{E_i}.
 
 Built on: Multiplier ideal; Jumping number; Log resolution; Relative canonical divisor; Divisorial valuation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Contribution to a jumping number (exceptional prime divisors of a log resolution of a plane curve; λ=(ν_i+b)/N_i)
@@ -721,6 +738,7 @@ Also: chip configuration; Div(Γ); divisor of a flow.
 A divisor on a finite graph Γ is an element of the free abelian group Z^{V(Γ)} on its vertices; its degree is the sum of its coefficients. The divisor (divergence) of a flow f is div(f)(v)=Σ_{e oriented into v}f(e) (sign conventions vary), and multidegrees of line bundles on nodal curves are divisors on the dual graph.
 
 Built on: Flow on a graph.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [TropicalAndBerkovichArithmetic §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [LaplacianSpectraAndSpanningTrees §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LaplacianSpectraAndSpanningTrees) (narrower).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Divisor on a graph (divisors and divisors of flows on (quasi-)stable graphs)
@@ -741,6 +759,7 @@ Also: DT sheaf; DT perverse sheaf; Perverse sheaf of vanishing cycles on a d-cri
 For an oriented d-critical locus (X,s,K^{1/2}), the DT perverse sheaf is the perverse sheaf P_{X,s} on X with monodromy, unique up to canonical isomorphism, whose restriction to each critical chart (R,U,f,i) is the perverse vanishing-cycle sheaf φ_f of C_U[dim U] twisted by the orientation torsor of the chart, glued along chart embeddings by Thom–Sebastiani stabilization isomorphisms; on charts its monodromy is (−1)^{dim U}T_f.
 
 Built on: d-critical locus; Virtual canonical bundle of a d-critical locus; Torsor of square roots; Nearby cycle; Perverse sheaf with monodromy.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Donaldson–Thomas sheaf (complex analytic oriented d-critical loci, with monodromy; Lagrangian intersections)
@@ -751,6 +770,7 @@ Also: DR cycle; DR_{g,A}; universal DR cycle; k-twisted DR cycle.
 For A=(a_1,…,a_n) with Σa_i=0, DR_{g,A}∈CH^g(M̄_{g,n}) is the pushforward of the virtual class of rubber stable maps to P^1 relative to 0 and ∞ with ramification profiles given by the positive and negative a_i; on M_{g,n} it is supported on the locus where O(Σa_ix_i) is trivial. The universal DR cycle (Bae–Holmes–Pandharipande–Schmitt–Schwarz) is an operational class DR∈CH^g_op(Pic_g) on the universal Picard stack of prestable curves with degree-0 line bundle, with DR(L)=φ_L^*DR for every family; it recovers the k-twisted DR_{g,A} for L=(ω^log)^k(−Σa_ix_i) and is computed by Pixton’s formula.
 
 Built on: Moduli stack of stable curves; Moduli stack of line bundles; Bivariant Chow group; Virtual fundamental class; Stable map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Universal double ramification cycle (universal operational DR on Pic_g and its pullbacks DR(L)=φ_L^*DR; log lift due to Holmes–Schwarz)
@@ -802,6 +822,7 @@ Also: Locally principal closed subscheme; Effective Cartier divisor on an algebr
 An effective Cartier divisor on a scheme X is a closed subscheme D whose ideal sheaf I_D is invertible, i.e. locally generated by a single nonzerodivisor; then O_X(D)=I_D^{-1} is a line bundle with a canonical regular section, and divisors add by multiplying ideals. On an algebraic space or stack the condition is imposed after base change along a smooth (equivalently flat) atlas from a scheme.
 
 Built on: Invertible sheaf; Closed immersion of algebraic stacks; Algebraic stack.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchemeKTheoryOperationsPartII §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Effective Cartier divisor (closed substacks of algebraic stacks locally cut out by one nonzerodivisor, checked after smooth base change)
@@ -812,6 +833,7 @@ Also: K(G,n); Eilenberg–MacLane sheaf; n-fold delooping B^nG; Higher classifyi
 For a sheaf of groups G on a site (abelian if n≥2) and n≥1, K(G,n) is the pointed connected sheaf of spaces with π_n(K(G,n))≅G and all other homotopy sheaves trivial; it is unique up to equivalence and is the sheafification of U↦K(G(U),n). K(G,1)=BG classifies G-torsors, and K(G,n)=B^nG is the n-fold delooping.
 
 Built on: Homotopy sheaf of a pointed stack; Pointed connected stack; Classifying stack; Infinity-categorical sheaf.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchemeAndStackFoundations §1.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Eilenberg–MacLane stack (affine group schemes over a ring A on the fpqc site)
@@ -840,6 +862,7 @@ Also: elliptic characteristic class; elliptic Chern roots; c(V).
 For a G-equivariant vector bundle V of rank r on X, its elliptic Chern class is the morphism c(V):E_G(X)→E_{GL(r)}(pt)=E^{(r)} induced by the classifying map of V; its coordinates in E^{(r)} are the elliptic Chern roots of V. At a torus-fixed point they specialize to the torus weights of the fibre, viewed as points of E_T.
 
 Built on: Equivariant elliptic cohomology; Equivariant vector bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Elliptic Chern class (equivariant bundles on bow varieties)
@@ -860,6 +883,7 @@ Also: stable envelope; Stab_C(F); Aganagic–Okounkov stable envelope.
 For a torus A acting on X, a chamber C and a good line bundle L, the elliptic stable envelope of a fixed component F is the unique section Stab_C(F) of the prescribed twist of L on E_T(F×X), with poles allowed only along the resonant locus, such that (support) it vanishes on F×(X∖Att^{≤}_C(F)) and (normalisation) near the attracting set it equals the pushforward of 1 along F×Att_C(F)→F×X^{≥F}. Existence and uniqueness are Aganagic–Okounkov's theorem for suitable X.
 
 Built on: Attracting set; Chamber of a torus action; Attractive line bundle; Pushforward in elliptic cohomology; Elliptic Thom sheaf; Equivariant elliptic cohomology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Elliptic stable envelope (bow varieties, standard chamber)
@@ -870,6 +894,7 @@ Also: Thom sheaf; Θ(V); elliptic Euler class ϑ(V); elliptic Thom class.
 For an equivariant vector bundle V of rank r, Θ(V)=c(V)^*O(D), where c(V) is the elliptic Chern class and D⊂E^{(r)} is the divisor of unordered r-tuples containing 0. Its canonical section ϑ(V), the pullback of ∏_iϑ(t_i), is the elliptic Euler class; Θ is multiplicative in short exact sequences and so extends to a homomorphism K_G(X)→Pic(E_G(X)).
 
 Built on: Elliptic Chern class; Equivariant K-theory; Jacobi theta function.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Thom sheaf (general)

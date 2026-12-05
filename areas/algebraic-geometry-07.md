@@ -239,6 +239,7 @@ Needed by 1 paper (not checked):
 Also: Semi-infinite wedge space; Infinite wedge space; Charged fermion Fock space.  
 The fermionic Fock space Λ^{∞/2} is the (completed) span of semi-infinite wedges z^{k_1}∧z^{k_2}∧⋯ with k_1<k_2<⋯ and k_i=i−1+c for i≫0, where c∈Z is the charge; the charge-zero vacuum is |0⟩=z^0∧z^1∧z^2∧⋯ (descending-index conventions are also common). Fermions ψ_k (wedging with z^k) and ψ^†_k (contraction) satisfy {ψ_i,ψ_j}={ψ^†_i,ψ^†_j}=0 and {ψ_i,ψ^†_j}=δ_{ij}, and the vacuum expectation ⟨0|·|0⟩ extracts the coefficient of |0⟩.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Fermionic Fock space (completed span, all charges, ascending-index convention)
@@ -248,6 +249,7 @@ Needed by 1 paper (not checked):
 Also: Symplectic fibration; Fibrewise symplectic form.  
 For a smooth submersion p:M→B, a fiberwise symplectic form is a closed 2-form ω on M whose restriction to every fibre is nondegenerate. It defines a symplectic connection: the horizontal subspace at x is the ω-orthogonal complement of the vertical tangent space ker dp_x.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Javier Fernández de Bobadilla, Tomasz Pełka, *Symplectic monodromy at radius zero and equimultiplicity of $\mu $-constant families*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.4): as Fiberwise symplectic form (general)
@@ -278,6 +280,7 @@ Needed by 1 paper (not checked):
 Also: Derived category of filtered complexes.  
 For an abelian category (e.g. sheaves of modules), the filtered derived category is the localization of the homotopy category of complexes with finite decreasing filtrations at filtered quasi-isomorphisms, i.e. filtered maps inducing quasi-isomorphisms on all graded pieces Gr_F^p; Gr_F^p descends to functors to the derived category. Variants (Du Bois) allow differentials that are differential operators of order at most one.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DerivedDeRhamCohomology §1.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [LefschetzPencilsAndVanishingCycles §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Robert Friedman, Radu Laza, *Higher Du Bois and higher rational singularities*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0051): as Filtered derived category (filtered complexes with bounded coherent graded pieces (Du Bois object))
@@ -306,6 +309,7 @@ Needed by 1 paper (not checked):
 Also: Finite k-group scheme; Finite flat group scheme.  
 A group scheme G over a base S is finite (flat) if its structure morphism is finite (and locally free); over a field k this means G=Spec R with R a finite-dimensional commutative Hopf k-algebra, and its order is dim_k R. Neither commutativity of the group law nor étaleness is assumed.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ModularCurves §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Finite group scheme (over a field, not necessarily commutative or étale)
@@ -345,6 +349,7 @@ Needed by 1 paper (not checked):
 Also: Fitting subscheme; Zeroth Fitting support.  
 For a finitely presented sheaf F on a scheme X, its Fitting support is the closed subscheme defined by the zeroth Fitting ideal Fitt_0(F), generated locally by the n×n minors of a presentation O^m→O^n→F→0. It is independent of the presentation, has underlying set Supp F, and commutes with base change; for a pure one-dimensional sheaf on a smooth surface it is an effective Cartier divisor whose multiplicities are the generic lengths.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [StableReduction §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction); [AdicSpacesPartIII §R2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Fitting support (pure one-dimensional sheaves on a smooth surface (P^2), effective divisor support)
@@ -355,6 +360,7 @@ Also: Floer homology of a symplectomorphism; HF_*(φ).
 For a symplectomorphism φ of a symplectic manifold (here an exact symplectomorphism of a Liouville domain, identity near the boundary, extended to the completion with a small wrapping), HF_*(φ) is the homology of the complex generated by the fixed points of a nondegenerate Hamiltonian perturbation φ̌=φ∘ψ_H^1, with differential counting (mod 2, or with signs) isolated Floer trajectories modulo translation, graded by Conley–Zehnder indices using a grading. Well-definedness requires transversality, compactness, d²=0 and continuation invariance.
 
 Built on: Floer trajectory; Conley–Zehnder index; Grading of a symplectic manifold; Abstract contact open book.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DGFloer §7.G](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Javier Fernández de Bobadilla, Tomasz Pełka, *Symplectic monodromy at radius zero and equimultiplicity of $\mu $-constant families*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.4): as Fixed-point Floer homology (F_2 coefficients, small negative slope, abstract contact open book)
@@ -396,6 +402,7 @@ Also: flat formal scheme; flat formal O_k-scheme.
 A morphism of locally noetherian formal schemes is flat if the induced maps of local rings are flat; for adic morphisms Spf B→Spf A of noetherian adic rings this is flatness of B over A. A formal scheme over a discrete valuation ring O_k is flat if and only if its coordinate rings are π-torsion-free.
 
 Built on: Formal scheme.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartIII §R2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Flat formal scheme (formal schemes over a DVR O_k (torsion-freeness))
@@ -406,6 +413,7 @@ Also: floor; elevator; floor decomposition; floor diagram.
 A parametrized tropical curve h:Γ→R² is floor decomposed (for the vertical direction) if the x-component of the slope of every edge and leg is 0 or ±1. Its elevators are the non-contracted edges whose slope has x-component 0, and its floors are the connected components of Γ minus the interiors of all elevators that contain a non-contracted edge; the incidence of floors and elevators is recorded by a floor diagram.
 
 Built on: Parametrized tropical curve.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Floor decomposed tropical curve (plane curves, floors and elevators for the horizontal projection)
@@ -415,6 +423,7 @@ Needed by 1 paper (not checked):
 Also: integer flow; 1-chain; Flow(Γ); A-valued flow.  
 For a finite graph Γ (loops and multiple edges allowed), let E⃗(Γ) be its set of oriented edges, each edge e having two orientations e,ē. A flow with values in an abelian group A is a function f:E⃗(Γ)→A with f(ē)=−f(e); flows form a group isomorphic to A^{E(Γ)} after choosing orientations, i.e. the 1-chains C_1(Γ;A).
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FreeGroupsAndLimitGroups §2.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower); [FreeGroupsAndLimitGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower); [TuttePolynomialAndArrangements §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements) (narrower).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Flow on a graph (Z-valued flows, with Z/rZ and general abelian-group variants)
@@ -425,6 +434,7 @@ Also: a(E,F,Δ); Discrepancy of a foliated pair.
 For a foliated pair (F,Δ) on X and a proper birational morphism π:Y→X from a normal variety, with pulled back foliation G=π^{−1}F, strict transform Δ_Y of Δ and K_G chosen with π_*K_G=K_F, write K_G+Δ_Y=π^*(K_F+Δ)+Σ_E a(E,F,Δ)E, the sum over π-exceptional prime divisors E. The number a(E,F,Δ) depends only on the divisorial valuation of E, not on π.
 
 Built on: Foliated pair; Pulled back foliation; Birational morphism; Canonical divisor of a foliation; Prime divisor over a variety; Strict transform.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Paolo Cascini, Calum Spicer, *On the MMP for rank one foliations on threefolds*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10013): as Foliated discrepancy (general)
@@ -435,6 +445,7 @@ Also: Foliated log pair; (F,Δ).
 A foliated pair (F,Δ) on a normal variety X consists of a foliation F and an effective Q-divisor (or R-divisor) Δ such that K_F+Δ is Q-Cartier (resp. R-Cartier). For F=T_X it is a log pair (X,Δ).
 
 Built on: Foliation; Canonical divisor of a foliation; Q-divisor; Rational Cartier divisor; Log pair.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Paolo Cascini, Calum Spicer, *On the MMP for rank one foliations on threefolds*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10013): as Foliated pair (rank r, effective Q-boundary)
@@ -455,6 +466,7 @@ Also: Formality.
 A dg category A is formal if it is connected by a zigzag of quasi-equivalences to its cohomology category H^*(A) with zero differential and induced composition; equivalently its minimal A∞-model has vanishing higher compositions up to A∞-isomorphism.
 
 Built on: Differential graded algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DGAInfinity §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [RationalHomotopyModels §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Formal dg category (full multi-object subcategory on a Σ-collection)
@@ -484,6 +496,7 @@ Needed by 1 paper (not checked):
 Also: Commutative formal group law; g-dimensional formal group law; Non-commutative formal group law (Nori).  
 A formal group law of dimension g over a commutative ring R is a g-tuple F(X;Y)=(F_1,…,F_g) of power series in R[[X_1,…,X_g,Y_1,…,Y_g]] with F(X;0)=X=F(0;X) and F(F(X;Y);Z)=F(X;F(Y;Z)); it is commutative if F(X;Y)=F(Y;X), and inverses exist automatically. Nori's non-commutative variant takes F_i in completed power series where the X-variables do not commute among themselves (nor the Y's) but each X_i commutes with each Y_j, with the same unit and associativity identities.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Formal group law (commutative g-dimensional over a field; also Nori's non-commutative variant)
@@ -494,6 +507,7 @@ Also: Sheaf of formal microdifferential operators; Ê_X.
 On the projective cotangent bundle P^*X of a complex manifold X, Ê_X is the sheaf of C-algebras whose local sections are formal total symbols P=Σ_{j≤m}p_j(x,ξ), p_j holomorphic and homogeneous of degree j in ξ, with arbitrarily many negative-degree terms and no growth condition; the product is the Leibniz rule P∘Q=Σ_α(1/α!)∂_ξ^αP·∂_x^αQ. The order filtration has associated graded the sheaf of homogeneous holomorphic functions; Ê_X(0) denotes the operators of order ≤0.
 
 Built on: Projectivized cotangent bundle; D-module.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SheafConvolutionOnAbelianVarieties §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties); [SheafConvolutionOnAbelianVarieties §From TauCetiRoadmap.SpringerResolutionAndCharacteristicCycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Formal microdifferential operator (formal version on P*X)
@@ -504,6 +518,7 @@ Also: smoothing over C[[q]]; formal toric degeneration; divisorial deformation; 
 For a log space X_0† over the standard log point, log smooth off a closed subset Z, a formal smoothing is a compatible system (X_k†)_{k≥0} of log spaces flat over S_k†=Spec(C[q]/q^{k+1})† and log smooth off Z, with X_k×_{S_k}S_{k−1}≅X_{k−1} compatibly with log structures and X_0† the given space. In Gross–Siebert's divisorial setting each X_k† is required to be locally isomorphic to the k-th order thickening of a local model.
 
 Built on: Log structure; Local model of a toric degeneration; Complex analytic space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Smoothing over C[[q]] (k-th order thickenings kX† of 0X† over C[q]/q^{k+1}, locally isomorphic to local smoothing models)
@@ -513,6 +528,7 @@ Needed by 1 paper (not checked):
 Also: WKB solution; formal Airy function; Baker–Akhiezer function of a quantum curve.  
 For a linear ODE in x with a small parameter ħ, such as (ħ²d²/dx²−Q(x))ψ=0 or P(x,ħd/dx)ψ=0, a formal WKB solution is a formal expression ψ=exp(S(x)/ħ)·Σ_{k≥0}ħ^kψ_k(x) with (multivalued) analytic coefficients, satisfying the equation order by order in ħ; S solves the leading (eikonal) equation and the ψ_k are fixed recursively through the Riccati equation for ψ′/ψ, up to normalization (e.g. Wronskian 1). For the Airy equation ħ²ψ″=xψ the two solutions are exp(∓(2/3)x^{3/2}/ħ)(x^{−1/4}/√2)Σc_k(∓ħ/((2/3)x^{3/2}))^k with c_k=(6k)!/(864^k(2k)!(3k)!).
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AsymptoticExpansions §11.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticExpansions); [SpecialFunctionsAiry §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsAiry).  
 Needed by 1 paper (not checked):
 
 - [Bertrand Eynard, Elba Garcia-Failde, Alessandro Giacchetto, Paolo Gregori, Danilo Lewanski, *Resurgent large genus asymptotics of intersection numbers*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10037): as Formal WKB solution of the Airy equation (Airy, Bessel ((xħd/dx)²−x) and r-Airy ((ħd/dx)^r−x) equations, explicit series, Wronskian normalization)
@@ -523,6 +539,7 @@ Also: free supercommutative algebra; SSym; graded symmetric algebra; superderiva
 For a Z-graded (or Z/2-graded) vector space V over a field of characteristic 0, the free graded-commutative algebra SSym(V) is the quotient of the tensor algebra by vw−(−1)^{|v||w|}wv, i.e. Sym(V_even)⊗Λ(V_odd) with parity the degree mod 2; it is free among unital graded-commutative algebras, so every degree-preserving linear map on V extends uniquely to an algebra map and every degree-r map V→A extends uniquely to a superderivation D (D(vw)=D(v)w+(−1)^{r|v|}vD(w)). A completed version takes the product over degrees.
 
 Built on: Graded exterior power.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SymplecticFieldTheory §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory) (narrower); [RationalHomotopyModels §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower); [SymplecticFieldTheory §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Arkadij Bojko, Woonam Lim, Miguel Moreira, *Virasoro constraints for moduli of sheaves and vertex algebras*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01245-5): as Free supercommutative algebra (SSym[C_•] of a Z-graded complex vector space, its degree completion SSym[[C^•]], superderivations and cap product)
@@ -532,6 +549,7 @@ Needed by 1 paper (not checked):
 Also: free Lie algebra; free Lie algebra object; Free Lie algebra in a tensor category.  
 In a Q-linear (idempotent-complete) symmetric monoidal additive category, a Lie algebra object is an object L with a map [,]:L⊗L→L satisfying antisymmetry [,]∘(1+σ)=0 and the Jacobi identity with the symmetry σ (Koszul signs for graded objects). The free Lie algebra on an object V is the left adjoint to the forgetful functor, realized as the Lie subobject of the tensor algebra T(V) generated by V; for N-graded V it is graded.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tudor Padurariu, Yukinobu Toda, *Quasi-BPS categories for K3 surfaces*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10021): as Free Lie algebra in a tensor category (N-graded perverse sheaves on the disjoint union of moduli spaces with proper direct-sum convolution as tensor product)
@@ -542,6 +560,7 @@ Also: Free theory; Coefficient-change theory Ω^*⊗_L A.
 Given a commutative graded ring A with a formal group law, i.e. a graded ring map L→A from the Lazard ring, the free theory is A^*(X)=Ω^*(X)⊗_L A, with pullbacks, products and push-forwards induced from algebraic cobordism; it is the universal oriented theory with that formal group law. Chow groups (additive law) and K_0[β^{±1}] (multiplicative law) are free theories by theorems of Levine–Morel.
 
 Built on: Algebraic cobordism; Oriented cohomology theory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Free oriented cohomology theory (general coefficient ring classified by L→A)
@@ -552,6 +571,7 @@ Also: Pois(x_1,…,x_n); Poisson operad; multilinear part of the free Poisson al
 The free Poisson algebra on a vector space V is the symmetric algebra Sym(Lie(V)) on the free Lie algebra of V, with the bracket extended from Lie(V) as a biderivation. Its multilinear part in x_1,…,x_n, the arity-n space Pois(n) of the Poisson operad, has dimension n! and is spanned by products of Lie words using each x_i once; it is graded by the number of Lie-word factors.
 
 Built on: Poisson algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Payne, Thomas Willwacher, *Weight 2 compactly supported cohomology of moduli spaces of curves*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0003): as Free Poisson algebra (multilinear parts Pois_k(x_1,…,x_n) with k Lie-word factors)
@@ -562,6 +582,7 @@ Also: W[F]; Kernel of Frobenius on Witt vectors; G_a^♯ (in one convention).
 Over a field k of characteristic p, let W be the affine commutative ring scheme of p-typical Witt vectors, R↦W(R), with Frobenius endomorphism F (on F_p-algebras (a_0,a_1,…)↦(a_0^p,a_1^p,…)). W[F] is its kernel as a group scheme, W[F](R)={(a_i): a_i^p=0 for all i} with Witt vector addition; it is a commutative unipotent affine group scheme not of finite type, Cartier dual to the formal additive group Ĝ_a.
 
 Built on: Unipotent group scheme; Cartier dual of an affine group scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomologyPartII §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (wider); [AnalyticStacks §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Frobenius kernel of the Witt vector group scheme (over a perfect field of characteristic p, notably p=2)
@@ -572,6 +593,7 @@ Also: Dubrovin–Frobenius manifold; Formal Frobenius manifold.
 A Frobenius manifold is a complex (or formal) manifold M with a flat nondegenerate symmetric metric η and a commutative associative product • on tangent spaces with η invariant (η(X•Y,Z)=η(X,Y•Z)) and structure constants given in flat coordinates by third derivatives of a potential, η(∂_i•∂_j,∂_k)=∂_i∂_j∂_kF. Dubrovin also requires a flat unit field and an Euler vector field; weaker conventions omit these. A point is semisimple if (T_pM,•) is a semisimple algebra.
 
 Built on: Frobenius potential.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Dubrovin–Frobenius manifold (formal neighbourhood or complex domain in V with constant η; unit not required to be flat; semisimple points)
@@ -581,6 +603,7 @@ Needed by 1 paper (not checked):
 Also: I_e; Splitting ideal I_e.  
 For an F-finite noetherian local ring (R,m) of characteristic p and e≥1, I_e={r∈R : φ(F^e_*r)∈m for every R-linear φ:F^e_*R→R}; it is an ideal containing m^{[p^e]}, proper iff R is F-split. When the residue field is perfect, length_R(R/I_e) is the maximal rank of a free R-module direct summand of F^e_*R.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Frobenius nonsplitting ideal (F-finite local domains; encodes the free-summand count of R^{1/p^e})
@@ -591,6 +614,7 @@ Also: Genus-zero primary potential; Prepotential; WDVV potential.
 For a CohFT (V,η,Ω), the genus-zero primary potential is the formal series F(t)=Σ_{n≥3}(1/n!)∫_{M̄_{0,n}}Ω_{0,n}(t,…,t) in linear coordinates t on V, defined up to polynomials of degree at most two; its third derivatives raised with η^{−1} define a commutative associative product on tangent spaces (the WDVV equations). More generally a Frobenius potential on a domain of a vector space with constant metric η is any function whose third derivatives satisfy WDVV.
 
 Built on: Cohomological field theory; Integration over a proper Deligne–Mumford stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Frobenius potential (genus-zero potential of a CohFT, formal or convergent)
@@ -601,6 +625,7 @@ Also: Frobenius twist; Frobenius power functor; I^(r); F^q.
 Over a field k of characteristic p and q=p^r, the Frobenius twist I^(r) is the homogeneous strict polynomial functor of degree q given by V↦V^(r)=k⊗_{φ^r,k}V. For perfect k it is isomorphic to the subfunctor F^q of Sym^q with F^q(V)={v^q : v∈V} (a subspace), and it is the simple functor L_(q).
 
 Built on: Polynomial functor; Symmetric power.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Frobenius power functor (subfunctor of Sym^q spanned by q-th powers, k algebraically closed)
@@ -956,6 +981,7 @@ Also: Virasoro grading operator; l_0.
 For a target X of complex dimension D with H=H^*(X), let μ act on H^r by (r−D)/2 and let ρ be cup product with c_1(TX). On the Givental space the grading operator is l_0=z d/dz+1/2+μ+ρ/z, coefficients being treated as degree zero; a symplectic transformation M between two loop spaces respects the grading if l_0″=M l_0′ M^{-1}.
 
 Built on: Givental symplectic loop space; Chern class; Cup product in sheaf cohomology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tom Coates, Alexander Givental, Hsian-Hua Tseng, *Virasoro Constraints for Toric Bundles*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.2): as Grading operator (μ from half the cohomological degree measured from the middle; ρ=c_1(TX)∪)
@@ -965,6 +991,7 @@ Needed by 1 paper (not checked):
 A permutation w∈S_n is k-Grassmannian if it has at most one descent, at position k: w(1)<⋯<w(k) and w(k+1)<⋯<w(n). These are the minimal-length representatives of the cosets of S_k×S_{n−k}, and they index the Schubert cells of Gr(k,n).
 
 Built on: Minimal parabolic coset representative.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraData §3.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (wider); [KacMoody §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (wider).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Grassmannian permutation (left convention: the conditions are imposed on w^{-1})
@@ -975,6 +1002,7 @@ Also: Coherent duality functor; Serre–Grothendieck dual.
 For a scheme X with a dualizing complex ω^•_X (e.g. f^!k for X of finite type over a field k), the Grothendieck duality functor is D_X=RHom_X(−,ω^•_X) on D^b_coh(X), an anti-equivalence with D_X∘D_X≅id. Shift conventions vary: some sources use RHom(−,ω^•_X)[−dim X], so that D_X(O_X)=ω_X for X Cohen–Macaulay of pure dimension.
 
 Built on: Dualizing complex; Derived Hom.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §2.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 1 paper (not checked):
 
 - [Robert Friedman, Radu Laza, *Higher Du Bois and higher rational singularities*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0051): as Grothendieck duality functor (shifted convention D_X(A)=RHom(A,ω^•_X)[−dim X])
@@ -985,6 +1013,7 @@ Also: B_d(X); A_d(X); Griffiths-type quotient Z_d/alg.
 For a scheme X of finite type over a field, B_d(X)=Z_d(X)/Z_d(X)_alg is the group of d-dimensional cycles modulo algebraic equivalence; it is a quotient of the Chow group CH_d(X) and inherits proper pushforward and flat pullback.
 
 Built on: Algebraic equivalence of cycles.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivesAndAlgebraicCycles §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (same).  
 Needed by 1 paper (not checked):
 
 - [János Kollár, Zhiyu Tian, *Stable maps of curves and algebraic equivalence of 1-cycles*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0045): as Group of cycles modulo algebraic equivalence (d=1 (one-cycles))

@@ -18,6 +18,7 @@ Also: Algebraic dual; Algebraic dual sphere class.
 In an oriented 4-manifold N, a based class S∈π₂N is algebraically dual to a based sphere or surface G if their equivariant intersection number λ(S,G) equals 1∈Z[π₁N], not merely if their integer intersection number is one. A geometric dual is algebraically dual.
 
 Built on: Equivariant intersection form; Geometric dual sphere.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Algebraic dual sphere class (set [S²,N]_G of classes dual to G)
@@ -39,6 +40,7 @@ Also: ALH gravitational instanton.
 A hyperkähler four-manifold is ALH if it is polynomially asymptotic, with all derivatives, to the flat product end T³×[0,∞) for a flat three-torus T³. It has linear volume growth.
 
 Built on: Flat torus; Gravitational instanton.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as ALH manifold (polynomial asymptotics; faster decay results are not part of the definition)
@@ -49,6 +51,7 @@ Also: Calabi model asymptotics; ALH* gravitational instanton.
 A hyperkähler four-manifold is ALH* if it is polynomially asymptotic to an ALH*_b model, b a positive integer: the Gibbons–Hawking metric over T²×[z₀,∞) with T² flat of area 2π, V=bz and z₀>0 (the Calabi model). It has volume growth of order r^(4/3).
 
 Built on: Gibbons–Hawking ansatz; Flat torus; Gravitational instanton.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as ALH* manifold (ALH*_b models with polynomial asymptotics)
@@ -59,6 +62,7 @@ Also: Frequency function; Almgren frequency; Limiting frequency.
 For a Dir-minimizing Q-valued map u on Ω⊂R^m and x∈Ω, set D_x(r)=Dir(u,B_r(x)), H_x(r)=∫_(∂B_r(x))|u|²dH^(m−1) with |u|=G(u,Q[[0]]), and I_x(r)=rD_x(r)/H_x(r) where H_x(r)>0. By Almgren's monotonicity I_x is nondecreasing, and the frequency at x is I_x(0)=lim_(r↓0)I_x(r); smoothed variants replace the ball indicator by a cutoff.
 
 Built on: Dir-minimizing Q-valued map; Q-valued Sobolev map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Almgren frequency (special Q-valued Dir-minimizers with distance G_s; unsmoothed frequency)
@@ -69,6 +73,7 @@ Also: Stratification of the singular set; Singular strata; Strata S_j.
 For a stationary k-varifold V (or an area-minimizing current) and 0≤j≤k, S_j is the set of support points at which no tangent cone is invariant under translations along a (j+1)-dimensional linear subspace. Then S_0⊂S_1⊂…⊂S_k=spt V, the j-th stratum is S_j∖S_(j−1), and Almgren's theorem gives dim_H S_j≤j.
 
 Built on: Stationary varifold; Tangent cone of a varifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Zhenhua Liu, *On a conjecture of Almgren: area-minimizing submanifolds with fractal singular sets*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.3): as Almgren stratification (stationary varifolds of calibrated/area-minimizing currents)
@@ -79,6 +84,7 @@ Also: Min-max width; Width of a homotopy class; L(Π).
 For a closed Riemannian manifold and a homotopy class Π of discrete sweepouts—sequences of maps φ_i from increasingly fine cubical subdivisions of a parameter complex into a cycle space (mod-two or integral), with fineness (the largest mass of differences at adjacent vertices) tending to zero, up to discrete homotopy, possibly with prescribed boundary values—the width is L(Π)=inf_{S∈Π} limsup_i max_x M(φ_i(x)). Π is nontrivial if L(Π)>0; continuous flat- or F-continuous formulations without mass concentration give the same widths by interpolation theorems.
 
 Built on: Integral cycle space; Cubical complex; Mass of a current.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Yangyang Li, Zhihan Wang, *Minimal hypersurfaces for generic metrics in dimension 8*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01333-0): as Almgren–Pitts width (mod-two hypersurface cycles in closed eight-manifolds, absolute and relative classes)
@@ -88,6 +94,7 @@ Needed by 1 paper (not checked):
 A zero-Maslov Lagrangian is almost calibrated if some lift of its Lagrangian angle has oscillation sup θ−inf θ<π, equivalently after a constant phase rotation Re Ω|_L is a positive multiple of vol_L (cos θ>0). Along a flow one usually requires a uniform bound sup θ−inf θ≤π−ε with fixed ε>0.
 
 Built on: Zero-Maslov Lagrangian.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jason D. Lotay, Felix Schulze, Gábor Székelyhidi, *Ancient solutions and translators of Lagrangian mean curvature flow*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-023-00143-5): as Almost calibrated Lagrangian (uniform oscillation bound π−ε along Lagrangian mean curvature flow)
@@ -97,6 +104,7 @@ Needed by 1 paper (not checked):
 Also: Almost malnormal subgroup; Almost malnormal family.  
 A finite collection {H_1,…,H_n} of subgroups of G is almost malnormal if H_i∩gH_jg⁻¹ is finite whenever i≠j (for every g∈G), or i=j and g∉H_i. Malnormal replaces finite by trivial.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Anthony Genevois, Romain Tessera, *Asymptotic geometry of lamplighters over one-ended groups*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01278-w): as Almost malnormal collection of subgroups (finite collections of subgroups)
@@ -107,6 +115,7 @@ Also: Almost minimizing in annuli; Almost minimizing property.
 A varifold V is almost minimizing (mod two) in an open set U if for every ε>0 there are δ>0 and a cycle T whose varifold is ε-close to V such that every finite sequence T=T₀,…,T_N of cycles changing only inside U with M(T_i−T_{i−1})≤δ and M(T_i)≤M(T)+δ ends with M(T_N)≥M(T)−ε. V is almost minimizing in annuli if each point has a radius r such that V is almost minimizing in every concentric annulus of outer radius less than r.
 
 Built on: Varifold; Integral varifold; Integral cycle space; Mass of a current.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Yangyang Li, Zhihan Wang, *Minimal hypersurfaces for generic metrics in dimension 8*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01333-0): as Almost minimizing varifold (mod-two cycles in closed eight-manifolds, annuli)
@@ -117,6 +126,7 @@ Also: Base diagram; Almost toric base; Nodal integral affine structure; Affine m
 Away from base-nodes the base of an almost toric fibration carries an integral affine structure from action-angle coordinates; around a base-node the affine monodromy is conjugate to [[1,k],[0,1]] (k focus-focus points in the fibre) and fixes an eigenline. Cutting along eigenrays from the nodes, the developing map is an affine immersion of the base onto a polygon in R², defined up to integral affine transformations and the choice of cuts; this decorated polygon is the base diagram.
 
 Built on: Almost toric fibration; Convex polygon.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Almost toric base diagram (convex base polygons with eigenrays)
@@ -127,6 +137,7 @@ Also: ATF; Almost toric system.
 An almost toric fibration of a symplectic 4-manifold M is a proper smooth surjection π:M→B onto a surface (possibly with boundary and corners) with connected fibres, Lagrangian regular fibres, and every critical point of elliptic (corank one or two) or focus-focus type in Darboux normal form; regular fibres are then Lagrangian tori.
 
 Built on: Focus-focus singularity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Almost toric fibration (compact bases with corners (polygons))
@@ -137,6 +148,7 @@ Also: Hitchin alpha-invariant; Hitchin genus; α(M).
 For a closed spin n-manifold M, α(M)∈KO_n(R) is the Cl_n-linear index of its spin Dirac operator with trivial real coefficients, equivalently the image of its spin bordism class under the Atiyah–Bott–Shapiro orientation. It equals Â(M) in dimensions 0 mod 8, Â(M)/2 in dimensions 4 mod 8, is Z/2-valued in dimensions 1 and 2 mod 8 and zero otherwise, and vanishes if M admits a metric of positive scalar curvature.
 
 Built on: Clifford-linear Dirac index; Spin structure.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TangentialBordism §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (same); [SpinGeometry §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpinGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Hitchin alpha-invariant (α(M;1)∈KO_n(R))
@@ -146,6 +158,7 @@ Needed by 1 paper (not checked):
 Also: Framed connected sum of embeddings; Connected sum of embedded spheres.  
 Given disjoint (framed) embeddings of k-spheres in a manifold and an embedded arc joining them that meets their images only at its endpoints, their ambient connected sum is the embedded sphere obtained by removing small disks around the endpoints and joining by a tube S^(k−1)×[0,1] along the arc, with framings extended over the tube. In general the result depends on the arc and framing choices.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometricTopology §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Matthias Kreck, Yang Su, *Mapping class group of manifolds which look like 3-dimensional complete intersections*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0036): as Framed connected sum of embeddings (framed 3-spheres in a 6-manifold; choices are part of the generator data)
@@ -156,6 +169,7 @@ Also: Følner sequence in a graph; Graph with vanishing Cheeger constant.
 A connected graph of bounded degree is amenable if it has a Følner sequence: finite nonempty vertex sets A_k with |∂A_k|/|A_k|→0, ∂ the vertex boundary. Equivalently, the infimum of |∂A|/|A| over finite nonempty A is 0. A finitely generated group is amenable iff one, equivalently every, Cayley graph for a finite generating set is amenable (a theorem).
 
 Built on: Vertex boundary; Graph of bounded degree.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Anthony Genevois, Romain Tessera, *Asymptotic geometry of lamplighters over one-ended groups*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01278-w): as Amenable graph (locally finite graphs (bounded degree used))
@@ -176,6 +190,7 @@ Also: Φ-minimizing hypersurface; Anisotropic area minimizer; Local minimizer of
 A set E of locally finite perimeter in R^{n+1} (or its oriented boundary) is Φ-minimizing if P_Φ(E;U)≤P_Φ(F;U) for every bounded open U and every F of locally finite perimeter with EΔF compactly contained in U. An entire graph is Φ-minimizing when its subgraph is; for Φ the Euclidean norm this is area minimization of boundaries.
 
 Built on: Anisotropic surface energy; Set of finite perimeter; Area-minimizing hypersurface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Connor Mooney, Yang Yang, *The anisotropic Bernstein problem*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01222-4): as Anisotropic area minimizer (entire graphs via their subgraphs; local absolute minimality)
@@ -186,6 +201,7 @@ Also: Parametric elliptic functional; Anisotropic area functional; Anisotropic p
 For an elliptic integrand Φ and an oriented C¹ hypersurface Σ⊂R^{n+1} with unit normal ν, A_Φ(Σ;U)=∫_{Σ∩U}Φ(ν)dH^n for open U. For a set E of locally finite perimeter the anisotropic perimeter is P_Φ(E;U)=∫_{∂*E∩U}Φ(ν_E)dH^n, ν_E the measure-theoretic outer normal, extending A_Φ to nonsmooth boundaries; for the subgraph {t<u(x)} over Ω this is ∫_ΩΦ(−∇u,1)dx.
 
 Built on: Elliptic integrand; Set of finite perimeter; Reduced boundary; Unit normal field.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Connor Mooney, Yang Yang, *The anisotropic Bernstein problem*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01222-4): as Parametric elliptic functional (smooth oriented hypersurfaces and entire graphs, localized to open U); Anisotropic perimeter (sets of locally finite perimeter, reduced boundary)
@@ -196,6 +212,7 @@ Also: Stable and unstable foliations; Weak and strong stable foliations; C² Ano
 For an Anosov flow with splitting RX⊕E^s⊕E^u, the distributions E^s, E^u, E^s⊕RX and E^u⊕RX are uniquely integrable and give the strong stable, strong unstable, weak stable and weak unstable foliations, whose leaves are smooth though the distributions are in general only Hölder. The flow has C^k Anosov foliations when these distributions are of class C^k.
 
 Built on: Anosov flow; Foliation.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tristan Humbert, *Katok’s entropy conjecture near real and complex hyperbolic metrics*, Duke Mathematical Journal 175 (2026), no. 1](https://doi.org/10.1215/00127094-2025-0023): as Stable and unstable foliations (geodesic flows on SM; C² regularity condition)
@@ -206,6 +223,7 @@ Also: Metric with Anosov geodesic flow; Anosov Riemannian manifold; Anosov surfa
 A Riemannian metric on a closed manifold is Anosov if its geodesic flow on the unit tangent bundle is an Anosov flow. Negatively curved metrics are Anosov.
 
 Built on: Anosov flow; Geodesic flow; Unit tangent bundle.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Thibault Lefeuvre, Gabriel P. Paternain, *Marked length spectrum rigidity for Anosov surfaces*, Duke Mathematical Journal 174 (2025), no. 1](https://doi.org/10.1215/00127094-2024-0022): as Anosov metric (closed manifolds)

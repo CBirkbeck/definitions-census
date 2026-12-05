@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Aff(M); integral affine group; M⋊GL(M).  
 For a lattice M, Aff(M)=M⋊GL(M) is the group of affine automorphisms x↦Ax+b of M_R with A∈GL(M) and b∈M. Allowing b∈M_R gives the group of affine maps with integral linear part.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Group of integral affine transformations (x↦Ax+b with A∈GL(M), b∈M)
@@ -17,6 +18,7 @@ Also: group action on a scheme; algebraic group action; torus action; G-variety.
 An action of a group scheme G over S on an S-scheme (or algebraic space) X is a morphism a:G×_SX→X with a∘(m×id)=a∘(id×a) and a∘(e×id)=id, equivalently functorial actions of the groups G(T) on X(T) for all S-schemes T. Equivariant morphisms are those commuting with the actions, and the fixed locus is the fixed-point functor, a closed subscheme under separatedness hypotheses.
 
 Built on: Fixed-point subscheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Group action on a scheme (algebraic groups (tori) acting on complex varieties, with fixed loci)
@@ -27,6 +29,7 @@ Also: h-transverse polygon; horizontally transverse polygon.
 A lattice polygon Δ⊂R² is h-transverse if every edge is horizontal or has a direction vector (k,1) with k∈Z, i.e. its primitive outer normals are (0,±1) or ±(1,−k); equivalently every horizontal line y=r with r∈Z misses Δ, contains an edge, or meets ∂Δ only in lattice points. These are the polygons for which floor decompositions of tropical curves of the dual degree are available.
 
 Built on: Rational convex polyhedron.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as h-transverse polygon (general)
@@ -47,6 +50,7 @@ Also: Semispin representation; S⁺ and S⁻.
 For Spin_{2n} (n≥2), the half-spin representations S⁺ and S⁻ are the two irreducible 2^{n−1}-dimensional summands of the spin representation (even and odd parts of ∧^•W). They are dual to each other when n is odd and self-dual when n is even; for n odd they are faithful, while for n even their images are the half-spin groups, quotients of Spin_{2n} by a central μ₂ other than the kernel of Spin_{2n}→SO_{2n}.
 
 Built on: Spin representation; Spin group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SpinRepresentations §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations) (narrower); [SpinRepresentations §Layer 4: the spin and half-spin representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations) (narrower); [SpinGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpinGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Half-spin representation (Spin_{4m} with self-dual half-spin modules; images Spin^±_{4m})
@@ -57,6 +61,7 @@ Also: Hitchin–Simpson metric; Hermitian–Yang–Mills metric for Higgs bundle
 For a Higgs bundle (E,θ) on a compact Kähler manifold, a Hermitian metric H is harmonic if D_H+θ+θ*_H is projectively flat; on a curve with area form ω, ∫ω=1, this is the Hitchin equation F_{D_H}+[θ,θ*_H]=−2πi(deg E/rank E)ω·Id, with the convention deg E=(i/2π)∫tr F (flat when deg E=0). Polystable Higgs bundles admit such metrics, unique up to scaling on stable summands (Hitchin, Simpson).
 
 Built on: Higgs bundle; Hermitian metric on a vector bundle; Chern connection; Kähler form; Slope stability.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory); [MappingClassGroupsAndCanonicalRepresentations §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, *The $P=W$ conjecture for $\mathrm{GL}_n$*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.3): as Harmonic metric (stable degree-d Higgs bundles on a curve; trace-free equation with fixed determinant connection)
@@ -78,6 +83,7 @@ Also: r-BGW tau function; r-Brézin–Gross–Witten tau function; Generalized B
 For r≥2, the r-BGW tau function is the r-KdV tau function, normalized by τ(0)=1, whose Sato Grassmannian point is spanned by the normalized formal asymptotic solution of the r-Bessel quantum curve ((−1)^r r(ℏ^{1/2}d/dx)^{r−1}xℏ^{1/2}d/dx−1)Ψ=0, x=z^r/r, and its successive normalized formal antiderivatives (with the exponential prefactor removed). For r=2 it is the Brézin–Gross–Witten unitary-matrix-model tau function of KdV; matrix-model (generalized Kontsevich) presentations agree up to rescaling of ℏ and times, and its identification with Theta-class descendant potentials is a theorem, not part of the definition.
 
 Built on: r-KdV tau function; Sato Grassmannian; Boson–fermion correspondence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as r-Brézin–Gross–Witten tau function (boson–fermion image of the r-Bessel Sato point, Z(0)=1, with the paper's ℏ and time scaling)
@@ -88,6 +94,7 @@ Also: k-Du Bois singularity; Du Bois singularity (k=0).
 A complex variety X has k-Du Bois singularities (k≥0) if the natural maps Ω^p_X→Ω̲^p_X from Kähler p-forms to the graded pieces of the Du Bois complex are quasi-isomorphisms for all 0≤p≤k; k=0 is the Du Bois condition O_X≅Ω̲^0_X.
 
 Built on: Du Bois complex; Sheaf of Kähler differentials.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Robert Friedman, Radu Laza, *Higher Du Bois and higher rational singularities*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0051): as Higher Du Bois singularity (general k≥0, applied to local complete intersections)
@@ -97,6 +104,7 @@ Needed by 1 paper (not checked):
 Also: e_HK; Hilbert–Kunz function.  
 For a d-dimensional noetherian local ring (R,m) of characteristic p>0 and an m-primary ideal I, e_HK(I;R)=lim_{e→∞} length_R(R/I^{[p^e]})/p^{ed}, where I^{[p^e]} is generated by the p^e-th powers of elements of I; Monsky proved the limit exists, and e_HK(R)=e_HK(m;R). One has 1≤e_HK(R)≤e(R), the Hilbert–Samuel multiplicity.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Hilbert–Kunz multiplicity (m-primary ideals of characteristic-p local rings; ring invariant for I=m)
@@ -118,6 +126,7 @@ Also: Spectral curve; Spectral cover; BNR spectral curve; Spectral curve of a Hi
 For a smooth projective curve X, a line bundle D with total space Tot(D) and tautological section t, and a point a=(a₁,…,a_n) of the GL_n Hitchin base ⊕_iH⁰(X,D^{⊗i}), the spectral curve X_a⊂Tot(D) is the zero locus of t^n+a₁t^{n−1}+⋯+a_n, a finite flat degree-n cover of X; over the Hitchin base this gives the universal spectral curve. For a Higgs bundle (E,θ) one takes a to be the coefficients of the characteristic polynomial of θ, with sign conventions (e.g. a_i=(−1)^i tr∧^iθ) varying between sources.
 
 Built on: Hitchin base; Higgs bundle; Invertible sheaf.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as Spectral curve (GL_n with D=Ω¹_X(−1) over a p-adic field, universal family over X×A)
@@ -128,6 +137,7 @@ Also: Hochschild complex; Hochschild homology of a dg category; Cyclic bar compl
 For a dg category A over k, the Hochschild chain complex is the cyclic bar complex ⊕_{n≥0}⊕_{a_0,…,a_n}Hom(a_1,a_0)⊗Hom(a_2,a_1)⊗⋯⊗Hom(a_0,a_n)[n], with differential combining the internal differentials and the Hochschild boundary b (Koszul signs). It computes A⊗^L_{A^e}A, and Connes' operator B (b²=B²=bB+Bb=0) makes it a mixed complex whose homology is Hochschild homology HH_*(A).
 
 Built on: Differential graded module; Tensor product of dg categories; Derived tensor product of modules.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RefinedTraceMethods §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [DGAInfinity §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [HochschildHomologyAndHKR §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Hochschild chain complex (dg categories over C with Connes' operator)
@@ -138,6 +148,7 @@ Also: Categorical trace; Cocenter; hh(A,M).
 For an algebra object A in a symmetric monoidal ∞-category such as St^L_k (a k-linear presentable monoidal category) and an A-bimodule M, hh(A,M)=A⊗_{A⊗A^{rev}}M, computed by the cyclic bar construction; hh(A)=hh(A,A) is the cocenter (categorical trace), with trace functor tr:M→hh(A,M) induced by the unit. Monoidal functors A→A′ induce functors hh(A)→hh(A′).
 
 Built on: Presentable infinity-category; Tensor product of presentable categories.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Penghui Li, David Nadler, Zhiwei Yun, *Functions on the commuting stack via Langlands duality*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.5): as Hochschild homology of a monoidal category (algebra objects in St^L_k)
@@ -148,6 +159,7 @@ Also: Connected Hodge datum; Generic Hodge datum; Hodge subdatum; Adjoint Hodge 
 A (connected) Hodge datum is a pair (G,D) of a reductive Q-algebraic group G and a connected component D of a G(R)-conjugacy class of homomorphisms h:S→G_R which, through a faithful representation, define polarizable rational Hodge structures whose generic Mumford–Tate group is G. A Hodge subdatum (G′,D′) consists of a Q-subgroup G′⊂G and an orbit D′⊂D of G′(R) with the same property; the adjoint datum replaces G by G^ad with the induced domain, and the generic Hodge datum of a polarizable VHS is its generic MT group with the Mumford–Tate domain of its Hodge structures.
 
 Built on: Deligne torus; Mumford–Tate group; Generic Mumford–Tate group; Mumford–Tate domain.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MordellLawrenceVenkateshPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII); [ShimuraData §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData); [ShimuraVarieties §P.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi, Bruno Klingler, Emmanuel Ullmo, *On the distribution of the Hodge locus*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01226-0): as Hodge datum (generic connected datum of a polarizable ZVHS, with subdata, adjoint datum and product decompositions)
@@ -168,6 +180,7 @@ Also: E_1-degeneration of the Hodge-to-de Rham spectral sequence; log Hodge-to-d
 For a morphism f:X→S with relative (possibly logarithmic) de Rham complex Ω^•_{X/S}, the Hodge-to-de Rham spectral sequence E_1^{p,q}=R^qf_*Ω^p_{X/S}⇒R^{p+q}f_*Ω^•_{X/S} is the spectral sequence of the stupid filtration σ^{≥p}; Hodge-to-de Rham degeneration means that it degenerates at E_1. Over a field with finite-dimensional terms this is equivalent to Σ_{p+q=n}dim H^q(X,Ω^p)=dim H^n_dR(X) for all n.
 
 Built on: Logarithmic de Rham complex; Sheaf of Kähler differentials; Derived global sections.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ComplexComparisonPartII §C5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Hodge-to-de Rham degeneracy condition (hypercohomology of j_*Ω^•_{0X†/0S†} on the maximally degenerate log Calabi–Yau space)
@@ -189,6 +202,7 @@ Also: Hodge–Du Bois Hodge number.
 For a proper complex variety Y, the Hodge–Du Bois numbers are h^{p,q}(Y)=dim_C Gr_F^pH^{p+q}(Y,C) for the Hodge filtration of Deligne's mixed Hodge structure, equivalently dim H^q(Y,Ω̲^p_Y) by degeneration of the Du Bois Hodge-to-de Rham spectral sequence. For smooth projective Y they are the usual Hodge numbers, but in general they differ from Hodge–Deligne numbers dim Gr_F^pGr^W_{p+q}H^k.
 
 Built on: Mixed Hodge structure on algebraic cohomology; Du Bois complex; Hodge number.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Robert Friedman, Radu Laza, *Higher Du Bois and higher rational singularities*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0051): as Hodge–Du Bois number (proper n-dimensional complex varieties, 0≤p,q≤n)
@@ -209,6 +223,7 @@ Also: Ω̃_Y; R¹ν_*O; Hodge–Tate sheaf.
 For a smoothoid (e.g. smooth rigid-analytic) space Y over a perfectoid extension of Q_p, with ν:Y_v→Y_ét the morphism of sites and O the completed structure sheaf of the v-site, Ω̃_Y:=R¹ν_*O. It is locally free, ∧^iΩ̃_Y≅R^iν_*O by cup product, and for Y smooth over K it is canonically Ω¹_{Y/K}(−1); for Y=X×T with T perfectoid it is pr_X*Ω¹_X(−1).
 
 Built on: Derived direct image; Structure sheaf on the perfectoid v-site; Small étale site of a rigid-analytic space; Sheaf of Kähler differentials; Tate twist.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AInfCohomology §AI.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology); [PerfectoidTowers §P9.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidTowers); [PadicHodgeTheory §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheory).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as Hodge–Tate differential sheaf (smoothoid spaces, notably X×T with T perfectoid)
@@ -219,6 +234,7 @@ Also: HTlog; Hodge–Tate morphism.
 For a commutative rigid-analytic group G over a perfectoid extension K of Q_p and a smoothoid space X with ν:X_v→X_ét, the Hodge–Tate logarithm is the composite R¹ν_*Ĝ→R¹ν_*(Lie G⊗O)=Lie G⊗Ω̃_X of the map induced by the p-adic logarithm log_G and the identification of R¹ν_*O with the Hodge–Tate differential sheaf. On global sections it sends the class of a v-Ĝ-torsor to a section of Lie G⊗Ω̃_X, and in families X×T it gives a morphism from the Picard v-stack of Ĝ-torsors to T↦H⁰(X×T,Lie G⊗Ω̃).
 
 Built on: p-adic logarithm; Topologically p-torsion subgroup; Hodge–Tate differential sheaf; Derived direct image; Strictly commutative Picard stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as Hodge–Tate logarithm (regular centralizer J over X×A, giving P_v→A_{J,Ω})
@@ -239,6 +255,7 @@ Also: Complex contact manifold; Holomorphic contact structure.
 A complex manifold Y of dimension 2n+1 with a holomorphic hyperplane subbundle ξ⊂TY that is maximally non-integrable; equivalently a holomorphic line bundle L and an L-valued holomorphic 1-form α:TY→L, surjective with kernel ξ, such that α∧(dα)^n is nowhere zero in local trivializations of L (a condition independent of the trivialization). L=TY/ξ need not be trivial.
 
 Built on: Holomorphic differential form; Exterior derivative; Invertible sheaf.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Holomorphic contact manifold (line bundle O_Y(1) and O_Y(1)-valued contact form α)
@@ -249,6 +266,7 @@ Also: Holomorphic symplectic structure.
 A holomorphic symplectic form on a complex manifold X is a closed holomorphic 2-form σ∈H^0(X,Ω^2_X) that is nondegenerate at every point, i.e. v↦σ(v,·) is an isomorphism T_X→Ω^1_X; then dim X=2n is even and σ^n trivializes K_X. On compact Kähler manifolds holomorphic forms are automatically closed; a holomorphic symplectic manifold is a manifold equipped with such a form.
 
 Built on: Holomorphic differential form.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [TopologicalMirrorSymmetryForHitchinSystems §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems); [K3Surfaces §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces); [K3SurfacesAndSymplecticBoundedness §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3SurfacesAndSymplecticBoundedness).  
 Needed by 1 paper (not checked):
 
 - [Olivier Debarre, Daniel Huybrechts, Emanuele Macrì, Claire Voisin, *Computing Riemann–Roch polynomials and classifying hyper-Kähler fourfolds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1016): as Holomorphic symplectic form (compact Kähler manifolds (closedness automatic))
@@ -259,6 +277,7 @@ Also: Complex symplectic manifold.
 A complex manifold S with a closed holomorphic 2-form ω that is nondegenerate on every holomorphic tangent space; dim_C S is then even. Exactness of ω is not required; T^*X with ω=dλ, λ the tautological 1-form, is the basic exact example (sign conventions ω=±dλ vary).
 
 Built on: Holomorphic differential form; Exterior derivative.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [TopologicalMirrorSymmetryForHitchinSystems §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems); [K3Surfaces §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Holomorphic symplectic manifold (not necessarily exact; ω=dλ on cotangent bundles)
@@ -269,6 +288,7 @@ Also: Conformal CohFT; Homogeneous CohFT.
 A CohFT Ω on V is homogeneous for an Euler vector field E=Σ(α_it_i+β_i)∂_i of conformal dimension δ if, with deg multiplying H^{2d} by d and p:M̄_{g,n+1}→M̄_{g,n} forgetting the last marking, (deg+Σ_jα_{a_j})Ω_{g,n}(v_{a_1},…,v_{a_n})+p_*Ω_{g,n+1}(v_{a_1},…,v_{a_n},Σ_iβ_iv_i)=((g−1)δ+n)Ω_{g,n}(v_{a_1},…,v_{a_n}) for all stable (g,n) and inputs. Sign and normalization conventions vary between sources; homogeneous semisimple CohFTs are determined by their genus-zero part (Teleman).
 
 Built on: Cohomological field theory; Euler vector field of a Frobenius manifold; Stabilization morphism; Cohomological Gysin map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Homogeneous cohomological field theory (the paper's convention, for all stable pairs and inputs)
@@ -279,6 +299,7 @@ Also: S(X).
 For a closed subscheme (e.g. projective variety) X⊂P^N_k, S(X)=k[x_0,…,x_N]/I(X), graded by total degree, where I(X) is the saturated homogeneous ideal of X (for a variety, all homogeneous polynomials vanishing on X). It depends on the embedding and in general differs from the section ring of O_X(1).
 
 Built on: Projective variety; Section ring.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PurityForFlatCohomology §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology); [ModularCurves §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurves); [CanonicalModelsAndGonality §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality).  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Homogeneous coordinate ring (projective varieties)
@@ -660,6 +681,7 @@ Also: Isomonodromic flow; Isomonodromic deformation of a logarithmic flat bundle
 Given a family of pointed curves (C_t,D_t) over a simply connected base T and a logarithmic flat bundle (E_0,∇_0) on one fibre, its isomonodromic deformation is the extension to a logarithmic connection (E,∇) on the total space, integrable on the total space (not only fibrewise) and logarithmic along the marked sections, restricting to (E_0,∇_0); the restrictions (E_t,∇_t) have constant monodromy under the identifications of fundamental groups. Universally one uses the universal pointed curve over Teichmüller space; for Fuchsian systems on P^1 it is governed by the Schlesinger equations.
 
 Built on: Logarithmic connection; Connection on a vector bundle; Teichmüller space; Monodromy representation of a local system.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PainleveEquations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PainleveEquations) (narrower); [PainleveEquations §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PainleveEquations) (narrower); [PainleveEquations §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PainleveEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Geometric local systems on very general curves and isomonodromy*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1038): as Isomonodromic deformation (over Teichmüller space or a contractible base, with the chosen logarithmic extension)
@@ -701,6 +723,7 @@ Needed by 1 paper (not checked):
 Also: Milnor algebra; Jacobian algebra.  
 For f in a power series ring k[[z_1,…,z_n]], a convergent power series ring C{z_1,…,z_n} or a polynomial ring, the Jacobian ideal J_f is the ideal generated by the partial derivatives ∂f/∂z_1,…,∂f/∂z_n; the quotient by J_f is the Jacobian (Milnor) algebra. The Tjurina ideal additionally contains f.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [NashBlowups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups) (narrower); [ResolutionOfSingularitiesCharacteristicZero §2.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ResolutionOfSingularitiesCharacteristicZero) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Javier Fernández de Bobadilla, Tomasz Pełka, *Symplectic monodromy at radius zero and equimultiplicity of $\mu $-constant families*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.4): as Jacobian ideal (formal power series over C)
@@ -711,6 +734,7 @@ Also: Torelli locus; Schottky locus; J_g.
 The closed substack (or subvariety) J_g⊂A_g that is the image of the proper Torelli morphism M_g^ct→A_g, i.e. the closure of the locus of Jacobians of smooth curves. Its cycle [J_g] in CH*(A_g)_Q needs a fixed normalization, either the reduced fundamental cycle or Tor_*1.
 
 Built on: Torelli morphism; Chow group; Chow functoriality.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SiegelModularForms §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SiegelModularForms); [StableReductionPartII §6.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII); [StableReductionPartII §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII).  
 Needed by 1 paper (not checked):
 
 - [Aitor Iribar López, *Noether-Lefschetz cycles on the moduli space of abelian varieties*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10018): as Jacobian locus (image of M_g^ct, with its rational Chow fundamental cycle)
@@ -721,6 +745,7 @@ Also: Jacobi ring; Milnor algebra; Relative Jacobian ring.
 For a regular function (potential) f on a smooth affine variety X over a base S, the relative Jacobian ring is O(X)/J with J generated by v(f) for all vector fields v tangent to the fibres of X→S (in fibre coordinates, ∂f/∂x_j); it is the coordinate ring of the relative critical scheme and retains nilpotents. For a weighted potential with a torus-valued map γ and weight h one adds the terms ⟨h,γ^{−1}v(γ)⟩.
 
 Built on: Sheaf of Kähler differentials.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [NashBlowups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Relative Jacobian ring (relative weighted Jacobian ring of the geometric-crystal potential over S[Z(L_P)])
@@ -731,6 +756,7 @@ Also: JK residue; iterated residue.
 Let α_1,…,α_N be nonzero linear forms on a real vector space t, all lying in an open half-space, and Λ a chamber (connected component of the complement of the cones spanned by subsets of the α_j of codimension ≥1). The Jeffrey–Kirwan residue JK^Λ is the linear functional on meromorphic forms P(X)e^{⟨ξ,X⟩}/∏α_j(X)dX characterised on basic fractions by: for a basis {α_j}_{j∈J}, JK^Λ(∏_{j∈J}α_j^{-1}dX)=1/|det(α_J)| if Λ lies in the cone spanned by α_J and 0 otherwise (with fractions not spanning t sent to 0); with exponential factors it is computed by iterated one-variable residues at infinity in a coordinate system adapted to Λ, normalised by the volume (Gram) determinant.
 
 Built on: Residue of a meromorphic differential; Equivariant differential form.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gergely Bérczi, Frances Kirwan, *Moment maps and cohomology of non-reductive quotients*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01218-0): as Jeffrey–Kirwan residue (successive positive residues in coordinates adapted to a chamber, residue at infinity taken when the exponential coefficient is nonnegative, with inverse Gram determinant)
@@ -740,6 +766,7 @@ Needed by 1 paper (not checked):
 Also: Jet space; m-jet scheme; L_m(X).  
 For a scheme X of finite type over a field k and m≥0, the m-th jet scheme L_m(X) represents A↦Hom_k(Spec A[t]/(t^{m+1}),X) on k-algebras; it is of finite type over k with L_0(X)=X. For X smooth of dimension n, L_m(X)→X is a Zariski-locally trivial bundle with fibre A^{mn}.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Jet scheme (complex varieties, all l≥0)
@@ -750,6 +777,7 @@ Also: Hall logarithm; Joyce ε-invariant.
 For a stability condition τ (e.g. Gieseker stability) and a class α, let δ_ss(α) be the characteristic stack function of the τ-semistable objects of class α. Then ε(α)=Σ_{m≥1}Σ_{α_1+⋯+α_m=α, τ(α_i)=τ(α)}((−1)^{m−1}/m)δ_ss(α_1)*⋯*δ_ss(α_m) in the Hall algebra, which is the α-part of log(1+Σ_βδ_ss(β)) over classes β of the same reduced Hilbert polynomial. Joyce's no-pole theorem shows that it is supported on virtual indecomposables.
 
 Built on: Motivic Hall algebra; Reduced Hilbert polynomial; Gieseker stability.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [S. Feyzbakhsh, R. P. Thomas, *Rank r DT theory from rank 0*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0050): as Hall logarithm (Gieseker stability on a Calabi–Yau threefold, fixed reduced Hilbert polynomial)
@@ -760,6 +788,7 @@ Also: Joyce’s vertex algebra; vertex algebra on the homology of a moduli stack
 For a C-linear abelian or dg category A (e.g. Perf(X) or coherent sheaves on a smooth projective X) with moduli stack of objects M=⊔_αM_α, direct-sum map Σ, BG_m-action ρ, Ext-complex Ext=Rπ_*(G^∨⊗G) and Euler form χ, Joyce’s vertex algebra is V_•=⊕_αH_{•−2χ(α,α)}(M_α) (homology of the topological realization) with vacuum the class of the zero object, T(u)=ρ_*(t⊠u) for t∈H_2(BG_m) dual to c_1, and Y(u,z)v=ε_{α,β}z^{χ_sym(α,β)}Σ_*[(e^{zT}⊠id)(c_{z^{−1}}(Θ)∩(u⊠v))], Θ=Ext^∨⊕σ^*Ext, with a sign system ε. Joyce proved the vertex algebra axioms; variants exist for pairs and framed objects.
 
 Built on: Vertex algebra; Moduli stack of perfect complexes; Topological realization of an algebraic stack; Euler pairing; Chern class.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Arkadij Bojko, Woonam Lim, Miguel Moreira, *Virasoro constraints for moduli of sheaves and vertex algebras*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01245-5): as Joyce's vertex algebra (V_•=⊕_αĤ_•(M_α) for perfect complexes on a smooth projective variety, and the pair version V^pa on P_X with Ext^pa, containing V_• via F↦(0,F))
@@ -770,6 +799,7 @@ Also: Jumping coefficient; Multiplier-ideal jumping number.
 For X smooth and D effective (or an ideal), a positive real λ is a jumping number if J(X,λD)≠J(X,(λ−ε)D) for every ε>0; multiplier ideals decrease in λ and are right-continuous. The smallest jumping number is the log canonical threshold, and the local version at a point uses stalks.
 
 Built on: Multiplier ideal.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Jumping number (rational λ for an effective integral divisor)
@@ -780,6 +810,7 @@ Also: Junior conjugacy class; Age-one element.
 For a finite group G⊂SL(V) (or GL(V)), an element g∈G is junior if its age equals 1; the property is invariant under conjugation, so one speaks of junior conjugacy classes. For G⊂SL₃(C) these correspond to the crepant exceptional divisors (Ito–Reid).
 
 Built on: Age of a finite-order automorphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ryo Yamagishi, *Moduli of G-constellations and crepant resolutions II: The Craw–Ishii conjecture*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0028): as Junior element (finite G⊂SL₃(C), age on the dual representation)
@@ -790,6 +821,7 @@ Also: K-semistability; K-polystability; K-stable.
 A polarized variety, log Fano pair or log Fano cone is K-semistable if the (Donaldson– or log) Futaki invariant of every (equivariant special, equivalently normal) test configuration is nonnegative, K-polystable if moreover it vanishes only for product test configurations, and K-stable if it is positive for all non-product ones (uniform and reduced variants exist). For log Fano pairs and cones these conditions have valuative characterizations, and K-polystability is equivalent to the existence of Kähler–Einstein, resp. Ricci-flat Kähler cone, metrics (theorems).
 
 Built on: Futaki invariant; Test configuration; Log Fano cone singularity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as K-semistability (K-semistability of log Fano cones tested on equivariant special test configurations); K-polystability (K-polystability of log Fano cones (vanishing only for product configurations))
@@ -800,6 +832,7 @@ Also: polarization T^{1/2}X; half of the tangent bundle; Okounkov polarization.
 For a torus T acting on a holomorphic symplectic variety X whose symplectic form has weight ħ, a polarization is a class T^{1/2}X∈K_T(X) with TX=T^{1/2}X+ħ^{±1}(T^{1/2}X)^∨ in K_T(X), the sign of the exponent depending on the weight convention. On the subtorus A preserving the form this reads TX=T^{1/2}X+(T^{1/2}X)^∨ in K_A(X).
 
 Built on: Equivariant K-theory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Polarization (bow varieties, TX=α+β+ħ(α+β)^∨)
@@ -810,6 +843,7 @@ Also: X^log; Real blowup of a log space.
 For an fs log complex analytic space (X,M), e.g. the divisorial log structure M=O_X∩j_*O^×_{X∖D} of a normal crossing divisor D, X^log is the set of pairs (x,h) with x∈X and h:M_x^gp→S^1 a homomorphism with h(u)=u(x)/|u(x)| for u∈O^×_{X,x}, with the topology making τ:X^log→X continuous and proper; for an SNC divisor it is locally the real oriented blowup along the divisor components.
 
 Built on: Divisorial log structure; Fine saturated log structure; Simple normal crossing divisor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Javier Fernández de Bobadilla, Tomasz Pełka, *Symplectic monodromy at radius zero and equimultiplicity of $\mu $-constant families*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.4): as Kato–Nakayama space (analytic SNC pair)
@@ -820,6 +854,7 @@ Also: R-polynomial.
 For a Coxeter system, the R-polynomials R_{v,w}∈Z[q] are given by R_{v,w}=0 unless v≤w, R_{w,w}=1, and, for a simple reflection s with sw<w, R_{v,w}=R_{sv,sw} if sv<v and R_{v,w}=(q−1)R_{v,sw}+qR_{sv,sw} if sv>v; equivalently by expanding T_{w^{-1}}^{-1} in the standard basis of the Hecke algebra. For a split reductive group over F_q, R_{v,w}(q) is the number of F_q-points of the open Richardson variety R°_{v,w}.
 
 Built on: Coxeter length; Iwahori–Hecke algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Kazhdan–Lusztig R-polynomial (finite Weyl groups)
@@ -830,6 +865,7 @@ Also: Kirwan surjection; κ.
 For a Hamiltonian action of a compact Lie group K on a symplectic manifold X (e.g. the maximal compact of a reductive G acting linearly on a smooth projective variety) with moment map μ such that K acts locally freely on μ^{-1}(0), the Kirwan map is κ:H^*_K(X;Q)→H^*_K(μ^{-1}(0);Q)≅H^*(μ^{-1}(0)/K;Q)=H^*(X//G;Q), restriction followed by the identification of equivariant cohomology of a locally free action with cohomology of the orbifold quotient. Kirwan proved it surjective; non-reductive versions use H=U⋊R and its maximal compact subgroup.
 
 Built on: Equivariant cohomology; Symplectic reduction; Orbifold; GIT quotient with respect to a character.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gergely Bérczi, Frances Kirwan, *Moment maps and cohomology of non-reductive quotients*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01218-0): as Kirwan map (non-reductive H=U⋊R: κ_H:H_R^*(X;Q)=H_{T^H}^*(X;Q)^W→H^*(X//H;Q), and the torus version for T^H)
@@ -870,6 +906,7 @@ Also: Mumford–Knudsen coefficient; Knudsen–Mumford expansion; Knudsen–Mumf
 For a proper flat finitely presented morphism π:Y→T of relative dimension n and a line bundle L on Y, the determinant line bundles λ_r=det Rπ_*(L^{⊗r}) satisfy λ_r≅⊗_{i=0}^{n+1}M_i^{⊗binom(r,i)} for line bundles M_i on T that are unique up to canonical isomorphism and compatible with base change (Knudsen–Mumford). Writing Pic additively, b_i=[M_i] are the Knudsen–Mumford coefficients, so λ_r=Σ_i binom(r,i)b_i and b_i=Σ_{j=0}^{i}(−1)^{i−j}binom(i,j)λ_j.
 
 Built on: Determinant of a perfect complex; Derived direct image; Invertible sheaf.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NeronModelsAndSemistableAbelianVarieties §5.3d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties).  
 Needed by 1 paper (not checked):
 
 - [Daniel Halpern-Leistner, Andres Fernandez Herrero, Trevor Jones, Ritvik Ramkumar, *Projectivity of the moduli of equidimensional branchvarieties*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0032): as Mumford–Knudsen coefficient (universal family over the branchvariety stack with L pulled back from O_X(1); classes b_0,…,b_{n+1} in Pic)
@@ -890,6 +927,7 @@ Also: Kostant slice; Kostant section of the Chevalley morphism.
 Let G be a reductive group over a field of characteristic zero (or of good characteristic), g its Lie algebra and χ:g→c=g//G the Chevalley morphism. For an sl₂-triple (e,h,f) with e regular nilpotent, χ restricts to an isomorphism from the affine slice e+g^f (g^f the centralizer of f, containing the centre) onto c; its inverse kos:c→e+g^f⊂g^reg is the Kostant section. It is a section of χ with values in the regular locus, equivariant for suitable G_m-actions, and different triples give G-conjugate sections; for a torus it is the identity.
 
 Built on: Chevalley morphism; Regular nilpotent element; Reductive group; Lie algebra of an algebraic group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same); [FormalConnectionsOpers §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as Kostant section (connected reductive groups over a characteristic-zero p-adic field)
@@ -900,6 +938,7 @@ Also: Koszul ring; Koszul graded algebra.
 A positively graded algebra R=⊕_{i≥0}R_i over a field k with R_0=k (finitely generated in degree one) is Koszul if the residue field k=R/R_+ has a linear minimal graded free resolution: the i-th term is generated in degree i, i.e. Tor_i^R(k,k)_j=0 for j≠i. Koszul algebras are quadratic.
 
 Built on: Minimal graded free resolution.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGAInfinity §11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (wider); [ZigzagPreprojective §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZigzagPreprojective) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Purnaprajna Bangere, Justin Lacini, *Syzygies of adjoint linear series on projective varieties*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0035): as Koszul algebra (commutative graded C-algebras, e.g. section rings R(X,L))
@@ -910,6 +949,7 @@ Also: W(V,K).
 For a finite-dimensional vector space V over a field, S=Sym(V) and a subspace K⊆Λ^2V, the Koszul module W(V,K) is the graded S-module given by the middle homology of K⊗S→V⊗S(1)→S(2), where the first map is the restriction of the Koszul differential (v∧w)⊗f↦v⊗wf−w⊗vf and the second is multiplication; it is graded so as to be generated in degree 0, with W_q its degree-q part.
 
 Built on: Symmetric power.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Koszul module (general)
@@ -920,6 +960,7 @@ Also: Kadomtsev–Petviashvili tau function; Tau function of the KP hierarchy.
 A KP tau function is a formal (or analytic) function τ(t_1,t_2,…) that is the boson–fermion image of a decomposable charge-zero semi-infinite wedge, i.e. of a point of the Sato Grassmannian; equivalently it satisfies the Hirota bilinear identity Res_z e^{ξ(t−t′,z)}τ(t−[z^{−1}])τ(t′+[z^{−1}])dz=0 with ξ(t,z)=Σt_kz^k and [z^{−1}]=(z^{−1},z^{−2}/2,…). Then u=2∂_{t_1}^2log τ solves the KP equation, and the normalization τ(0)=1 corresponds to the big cell.
 
 Built on: Boson–fermion correspondence; Sato Grassmannian.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as KP tau function (formal big-cell convention, τ(0)=1, ℏ-scaled times)
@@ -930,6 +971,7 @@ Also: Duality of polynomial functors; P^#; Contravariant duality.
 For a strict polynomial functor P over a field, its dual is P^#(V)=P(V^∨)^∨. The functor P↦P^# is an exact contravariant involution (anti-equivalence) of P_d; it exchanges Sym^d and the divided powers Γ^d and fixes Λ^d.
 
 Built on: Polynomial functor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Duality of polynomial functors (general)
@@ -961,6 +1003,7 @@ Also: Kummer tower; Toric perfectoid cover; Perfectoid toric tower.
 For a toric chart f:Y→T^d×S of a smoothoid space (T^d=Spa K⟨T₁^{±1},…,T_d^{±1}⟩ the affinoid torus, S perfectoid or a point), the Kummer tower Y_∞→Y is the pullback of T^d_∞=Spa K⟨T_i^{±1/p^∞}⟩, obtained by adjoining compatible p-power roots of the coordinates; it is a pro-étale perfectoid Galois cover with group Δ=Z_p(1)^d. The associated Hodge–Tate map identifies Hom_cts(Δ,O(Y)) with H⁰(Y,Ω̃_Y), and Ω̃⁺_{Y,f} is the O⁺-lattice generated by the image of Hom_cts(Δ,O⁺(Y)).
 
 Built on: Perfectoid Tate algebra; Pro-étale morphism of perfectoid spaces; Hodge–Tate differential sheaf; Smooth morphism of rigid-analytic spaces; Tate twist.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PerfectoidTowers §P9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidTowers); [PerfectoidTowers §P9.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidTowers).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as Kummer tower (smoothoid Y with toric chart over a perfectoid base T)
@@ -971,6 +1014,7 @@ Also: Kuranishi chart; Kuranishi neighbourhood; good coordinate system.
 A Kuranishi structure of virtual dimension d on a compact metrizable space M assigns to each point p a chart (V_p,E_p,Γ_p,s_p,ψ_p): a finite group Γ_p acting on a smooth manifold V_p and a finite-rank vector bundle E_p→V_p, an equivariant section s_p, and a homeomorphism ψ_p from s_p^{-1}(0)/Γ_p onto a neighbourhood of p, with dim V_p−rank E_p=d; charts are related by coordinate changes (equivariant bundle embeddings compatible with sections, identifying normal and obstruction directions) satisfying cocycle conditions. An orientation is a compatible orientation of det(TV_p)⊗det(E_p)^*, and transverse multisections then produce a rational virtual fundamental class.
 
 Built on: Vector bundle.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FukayaTheory §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tom Coates, Alexander Givental, Hsian-Hua Tseng, *Virasoro Constraints for Toric Bundles*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.2): as Kuranishi structure (Kuranishi structures on stable-map moduli of compact Kähler targets, with transverse multisections)
@@ -981,6 +1025,7 @@ Also: Residual category; Nontrivial component; Ku(X).
 For a projective variety X with an exceptional collection (E_1,…,E_n) in D^b(X), the Kuznetsov (residual) component is the right orthogonal Ku(X)={F : Hom(E_i,F[m])=0 for all i,m}, an admissible subcategory with D^b(X)=⟨Ku(X),E_1,…,E_n⟩. For a prime Fano threefold one uses (O_X,U^∨) with U a Mukai bundle, for a del Pezzo threefold (O_Y,O_Y(H)); it depends on the chosen collection.
 
 Built on: Bounded derived category of coherent sheaves; Semiorthogonal decomposition; Exceptional collection; Admissible subcategory; Mukai bundle; Prime Fano threefold; Del Pezzo threefold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Kuznetsov component (A_X=⟨O_X,U_X^∨⟩^⊥ for Fano–Mukai pairs and B_Y=⟨O_Y,O_Y(H)⟩^⊥ for del Pezzo threefolds, including the nodal degree-one case)
@@ -991,6 +1036,7 @@ Also: Lefschetz equivalence.
 Two varieties X,Y over k (usually smooth projective and connected) are L-equivalent if L^d([X]−[Y])=0 in K_0(Var/k) for some integer d≥0, where L=[A^1_k] is the Lefschetz class.
 
 Built on: Grothendieck ring of varieties; Lefschetz motive.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hsueh-Yung Lin, Evgeny Shinder, *Motivic invariants of birational maps*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.6): as L-equivalence (smooth projective connected varieties)

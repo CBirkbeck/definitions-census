@@ -354,6 +354,7 @@ Also: Log Calabi–Yau surface; Looijenga pair; Anticanonical pair; Maximal log 
 A log Calabi–Yau pair (X,D) is a log canonical pair with X proper (usually projective) and D a reduced effective divisor such that K_X+D∼0. Some conventions only ask for Q-linear or numerical triviality. A Looijenga pair is the case of a smooth projective surface with D a nodal anticanonical cycle of rational curves. The pair is maximal if D has a zero-dimensional stratum, i.e. for surfaces D is nonempty and singular; a polarization is an additional ample line bundle on X.
 
 Built on: Log canonical pair; Canonical divisor; Projective variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as Log Calabi–Yau surface (projective surfaces, D reduced with K_Y+D∼0, always maximal; smooth case with normal crossing D); Polarized log Calabi–Yau surface (polarized: a log Calabi–Yau surface with an ample line bundle L)
@@ -364,6 +365,7 @@ Also: Foliated log canonical singularities; Canonical foliation singularities; T
 A foliated pair (F,Δ) on a normal variety X is terminal, canonical or log canonical if for every proper birational morphism π:Y→X and every π-exceptional prime divisor E one has a(E,F,Δ)>0, ≥0 or ≥−ε(E) respectively, where ε(E)=0 if E is invariant under the pulled back foliation and 1 otherwise. A Q-Gorenstein foliation F is terminal (canonical, log canonical) if (F,0) is; for F=T_X every ε(E)=1 and the usual notions for X are recovered.
 
 Built on: Foliated discrepancy; Invariant subvariety of a foliation; Foliated pair; Prime divisor over a variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Paolo Cascini, Calum Spicer, *On the MMP for rank one foliations on threefolds*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10013): as Log canonical foliated pair (terminal, canonical and log canonical foliated pairs; rank-one foliations on threefolds)
@@ -374,6 +376,7 @@ Also: lc place; Log canonical center.
 For a log canonical pair (X,Δ), an lc place is a nontrivial (divisorial, or more generally real) valuation v with log discrepancy A_{X,Δ}(v)=0; a log canonical center is the center on X of a divisorial lc place, i.e. of a prime divisor E over X with A(E,X,Δ)=0. The lc places form a cone LC(X,Δ) in the valuation space.
 
 Built on: Log canonical pair; Log discrepancy; Center of a valuation; Prime divisor over a variety.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MultiplierIdealsOfPairsAndPointSeparation §9.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation); [MultiplierIdealsOfPairsAndPointSeparation §9.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation).  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Log canonical place (nontrivial valuations of log discrepancy zero, the cone LC(X,Δ), and lc centers)
@@ -384,6 +387,7 @@ Also: Logarithmically étale morphism.
 A morphism of fine log schemes is log étale if it is locally of finite presentation and has the infinitesimal lifting property with unique lifts for strict square-zero thickenings; equivalently, étale locally it has a chart P→Q with kernel and cokernel of P^gp→Q^gp finite of order invertible on the base and X→Y×_{Spec Z[P]}Spec Z[Q] étale.
 
 Built on: Log smooth morphism; Étale morphism; Toric monoid.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.5:log-algebra.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (same); [HodgeTateAndCanonicalSubgroups §6.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Logarithmically étale morphism (fs log schemes over C, chart criterion in characteristic zero)
@@ -394,6 +398,7 @@ Also: log canonical bundle; ω^log; ω_{C/S}(Σx_i); log dualizing sheaf.
 For a pointed prestable curve π:C→S with markings x_1,…,x_n, the log canonical bundle is ω^log=ω_{C/S}(x_1+⋯+x_n), the relative dualizing sheaf (invertible since π is lci) twisted by the marking divisor; its degree on a component v of a fibre is 2g(v)−2+n(v), n(v) counting node branches and markings. It is the determinant of the log cotangent sheaf of the associated log curve, and a pointed prestable curve is stable iff ω^log is relatively ample.
 
 Built on: Dualizing sheaf; Prestable curve; Stable pointed curve.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableReductionPartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Log canonical bundle (pointed prestable curves, relative dualizing sheaf twisted by markings)
@@ -404,6 +409,7 @@ Also: logCH^*; log Chow ring.
 For a log smooth (e.g. toroidal) DM stack X, logCH^*(X) is the colimit, with Q-coefficients, of the Chow rings CH^*(X̃) over log modifications X̃→X with X̃ smooth (equivalently of the operational Chow rings over all log modifications), with transition maps the pullbacks along refinements. For smooth X the pullback CH^*(X)→logCH^*(X) is injective.
 
 Built on: Logarithmic modification; Chow ring; Bivariant Chow group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Logarithmic Chow ring (logCH^*(M̄_{g,n}))
@@ -414,6 +420,7 @@ Also: Connection with logarithmic poles; Logarithmic flat bundle.
 For a complex manifold (or smooth variety) X with a normal crossings divisor D, a logarithmic connection on a vector bundle E is a C-linear map ∇:E→E⊗Ω^1_X(log D) satisfying the Leibniz rule; near a component {z=0} its connection matrix has at most a simple pole of the form A(z)dz/z. It is integrable if ∇^2=0; integrable logarithmic connections have regular singularities, and a fixed meromorphic connection may have many logarithmic lattices (Deligne's canonical extension is one choice).
 
 Built on: Connection on a vector bundle; Logarithmic de Rham complex; Simple normal crossing divisor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (wider).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Geometric local systems on very general curves and isomonodromy*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1038): as Logarithmic connection (pointed curves (C,D), the specified logarithmic lattice)
@@ -424,6 +431,7 @@ Also: log derivation; logarithmic tangent sheaf; D_{Y/Z}; T_{Y/Z}(−log).
 For a morphism of log schemes f:(Y,M_Y)→(Z,M_Z) and an O_Y-module L, a log derivation is a pair (∂,δ) of an f^{−1}O_Z-linear derivation ∂:O_Y→L and a monoid homomorphism δ:M_Y→L vanishing on the image of f^{−1}M_Z, with ∂(α(m))=α(m)δ(m). The sheaf D_{Y/Z} of log derivations with values in O_Y is dual to the log differentials Ω^1_{Y/Z}(log); for a normal-crossing divisor it is the sheaf of vector fields tangent to the divisor.
 
 Built on: Log structure; Sheaf of Kähler differentials; Logarithmic de Rham complex.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.DDR.6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [CrystallineCohomology §CR.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [ComplexComparisonPartII §C5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [HodgeTateAndCanonicalSubgroups §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Logarithmic derivation (étale sheaf of relative log derivations on possibly non-finite-type log schemes)
@@ -434,6 +442,7 @@ Also: log DR cycle; logDR_{g,A}.
 For A=(a_1,…,a_n) with Σa_i=k(2g−2+n), choose a log modification ρ:M̃→M̄_{g,n} with an open U⊂M̃ on which the Abel–Jacobi section extends to a morphism aj_A:U→ρ^*J with aj_A^{-1}(e) proper (e.g. Holmes’ universal σ-extending modification); the refined pullback aj_A^![e] of the zero section gives a class in CH^g(M̃) and hence logDR_{g,A}∈logCH^g(M̄_{g,n}), independent of choices. It pushes forward to DR_{g,A}.
 
 Built on: Double ramification cycle; Logarithmic Chow ring; Abel–Jacobi section; Refined Gysin map; Logarithmic modification; Relative Picard functor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Logarithmic double ramification cycle (k-twisted log DR in logCH^g(M̄_{g,n}) via Holmes’ modification)
@@ -444,6 +453,7 @@ Also: log order; relative logarithmic order; logord.
 For an ideal sheaf I on a log regular scheme (or toroidal DM stack) X and a point x, logord_x(I) is the least a such that D^{≤a}(I)_x=O_{X,x}, where D^{≤a} denotes logarithmic differential operators of order ≤a, and ∞ if there is none; a nonzero monomial ideal has infinite order along its vanishing log strata. For a log regular morphism Y→B the relative version uses relative log differential operators, which in the instance is the ordinary order at y of I restricted to the logarithmic fibre through y (a connected component of the fibre of Y→Log_B). The global order is the supremum, and for a marked ideal (I,a) the cosupport is {logord≥a}.
 
 Built on: Logarithmic derivation; Logarithmically regular scheme; Logarithmically regular morphism; Ideal sheaf; Monomial ideal of a log scheme; Stack of log structures.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Relative logarithmic order (relative logarithmic order over a log regular morphism Y→B, via logarithmic fibres)
@@ -454,6 +464,7 @@ Also: Log point; Standard log point; Spec C_P.
 For a sharp toric (or fine) monoid P and a field k, the log point Spec(P→k) is Spec k with the log structure associated to P→k, 0↦1 and P∖{0}↦0; equivalently the pullback of the toric log structure of Spec k[P] to its torus-fixed point. The standard log point is P=N, from 0∈A^1.
 
 Built on: Logarithmic structure; Toric monoid; Toric variety.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CrystallineCohomology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [ComplexComparisonPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Logarithmic point (over C, P toric)
@@ -464,6 +475,7 @@ Also: Log stable map; Log-stable map.
 A logarithmic stable map over an fs log scheme S to a log scheme X is a pointed log curve C/S with a log morphism f:C→X over S whose underlying map is stable; in the basic (minimal) convention S carries the minimal log structure (Gross–Siebert, Abramovich–Chen). Contact orders at markings and nodes record tangency with the log boundary. Kim's variant maps to expansions of the target, with matching contact orders on the two branches of nodes over the singular locus.
 
 Built on: Logarithmic structure; Fine saturated log structure; Stable map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Aitor Iribar López, *Noether-Lefschetz cycles on the moduli space of abelian varieties*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10018): as Logarithmic stable map (genus-g one-pointed sources over quasi-stable genus-one targets, matching positive contact orders at nodes)
@@ -474,6 +486,7 @@ Also: Log stratum; Stratum of a log scheme; Z_σ.
 For a fine (e.g. fs) log scheme X, the logarithmic strata are the connected components of the maximal locally closed subsets on which the characteristic sheaf M̄_X is locally constant, each with its reduced subscheme structure; they form a stratification of X whose closure relations correspond to generization maps of characteristic monoids. For the divisorial log structure of an snc divisor D=ΣD_i on a smooth variety, the strata are the connected components of ∩_{i∈I}D_i∖∪_{j∉I}D_j.
 
 Built on: Log structure; Algebraic stratification; Divisorial log structure; Simple normal crossing divisor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AdicCoefficientsAndComparisonsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII).  
 Needed by 1 paper (not checked):
 
 - [Mark Gross, Bernd Siebert, *Intrinsic mirror symmetry*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1066): as Logarithmic stratum (fs log schemes; snc boundary strata; Z_σ the stratum closure)
@@ -484,6 +497,7 @@ Also: logR^*(M̄_{g,n}); log tautological ring.
 The logarithmic tautological ring logR^*(M̄_{g,n})⊂logCH^*(M̄_{g,n}) is the subring generated by the tautological ring R^*(M̄_{g,n})⊂CH^*(M̄_{g,n})⊂logCH^*(M̄_{g,n}) and the image of the piecewise polynomial functions on the tropical moduli cone stack under Φ:PP(Σ_{M̄_{g,n}})→logCH^*(M̄_{g,n}).
 
 Built on: Logarithmic Chow ring; Tautological Chow ring of pointed-curve moduli; Operational Chow class of a piecewise polynomial; Piecewise polynomial function on a cone stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Logarithmic tautological ring (general)
@@ -494,6 +508,7 @@ Also: log regular morphism; generically log regular morphism; log regularity loc
 A morphism f:Y→Z of locally noetherian fs log schemes (or log DM stacks) is logarithmically regular if the induced morphism Y→Log_Z to Olsson's stack is regular; equivalently, in a neat chart Y→Z×_{Spec Z[P]}Spec Z[Q], that chart map is regular. Log regular morphisms locally of finite presentation are log smooth; the set of points where f (or a log scheme) is log regular is open, and f is generically log regular if it contains all generic points.
 
 Built on: Stack of log structures; Regular morphism; Chart of a log structure; Logarithmically regular scheme; Log structure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Logarithmically regular morphism (general, with chart formulation); Logarithmic regularity locus (the open log-regularity locus and generic log regularity / log smoothness)
@@ -504,6 +519,7 @@ Also: µ_LCZ; McLean's lower Conley–Zehnder index.
 For a path ϕ:[0,1]→Sp(2n,R) with ϕ(0)=id, McLean's lower Conley–Zehnder index is µ_LCZ(ϕ)=µ_RS(ϕ)−½dim ker(ϕ(1)−id). It is an integer, coincides with µ_CZ when ϕ(1) has no eigenvalue 1, and is the lower semicontinuous extension of µ_CZ to degenerate paths; it grades possibly degenerate Reeb orbits.
 
 Built on: Robbin–Salamon index; Conley–Zehnder index.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as Lower Conley–Zehnder index (general)
@@ -513,6 +529,7 @@ Needed by 1 paper (not checked):
 Also: Maslov index of a symplectic loop; µ(ψ).  
 For a loop ψ:S¹→Sp(2n,R), its Maslov index µ(ψ)∈Z is the degree of the composite S¹→Sp(2n,R)→U(n)→U(1)=S¹, where the middle map is a retraction of Sp(2n,R) onto its maximal compact subgroup U(n) (e.g. via polar decomposition) and the last map is det_C. It is a homotopy invariant, additive under pointwise products and direct sums, and identifies π_1(Sp(2n,R)) with Z.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGFloer §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as Maslov index of a loop of symplectic matrices (general)
@@ -532,6 +549,7 @@ Also: Category of matrix factorizations; MF(Y,f); Graded matrix factorization; M
 For a scheme or quotient stack Y and an invariant function f, a matrix factorization is a Z/2-graded (equivariant) coherent sheaf P=P_0⊕P_1 with an odd endomorphism d satisfying d²=f·id, i.e. maps α:P_0→P_1, β:P_1→P_0 with βα=f and αβ=f; they form a Z/2-graded dg category (Hom differential d_Q a−(−1)^{|a|}a d_P), and MF(Y,f) is its dg quotient by absolutely acyclic objects. In the graded variant an extra G_m-action, commuting with G, with −1 acting trivially and f of weight 2, is used and d:P→P(1).
 
 Built on: Equivariant coherent sheaf; Absolutely acyclic object; Differential graded quotient; Twist of an equivariant sheaf by a character.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StablePeriodicCurved §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StablePeriodicCurved) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Matrix factorization (equivariant, on quotient stacks, absolute derived dg category); Graded matrix factorization (graded (extra C* with f of weight 2), T-equivariant)
@@ -552,6 +570,7 @@ Also: Pro-étale group scheme; G^{proét}; π_0(G); Group scheme of connected co
 An affine group scheme over a field k is étale if it is étale over Spec k, and pro-étale if it is a cofiltered limit of finite étale group schemes (equivalently its Hopf algebra is a union of finite étale k-algebras). Every affine group scheme G has a maximal pro-étale quotient G→π_0(G)=G^{proét}, the limit of all homomorphisms from G to étale affine group schemes; it is faithfully flat, universal among homomorphisms from G to pro-étale group schemes, and its kernel is the identity component G°.
 
 Built on: Profinite group scheme; Finite group scheme; Étale morphism; Quotient homomorphism of affine group schemes.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GroupSchemesOverABase §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower); [NeronModelsAndSemistableAbelianVarieties §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Pro-étale group scheme and maximal pro-étale quotient (affine group schemes over a field)
@@ -572,6 +591,7 @@ Also: Gross–Siebert cone construction; 0X(B,P,s); X_0(B,P,s); toric log Calabi
 For an integral tropical manifold (B,P) and open gluing data s, X_0(B,P,s) is the colimit (as a scheme or analytic space) over τ∈P of V(τ)=Spec C[τ^{-1}Σ_v], glued along the open embeddings V(τ)→V(ω) (ω⊆τ) induced by the monoid maps and twisted by s_{ωτ}^{-1}. For compact B its irreducible components are the projective toric varieties of the maximal cells, glued along toric strata as prescribed by P.
 
 Built on: Open gluing data; Monoid ring of a fan; Toric variety; Complex analytic space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Gross-Siebert cone construction (analytic central fibre 0X(B,P,s))
@@ -582,6 +602,7 @@ Also: Meridian; Normal meridian; Meridian loop.
 For a hypersurface D=⋃D_k in a complex manifold X with complement U and a base point in U, a meridian of D_k is the class in π_1(U) of a loop formed by a path from the base point to the boundary circle of a small complex disc meeting D transversally at one smooth point of D_k lying on no other component, the circle traversed once counterclockwise, and back. Its conjugacy class is independent of choices when D_k is irreducible; local monodromy of a local system around D_k is the action of a meridian.
 
 Built on: Complex analytic subset.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ComplexTori §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexTori) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Meridian (hyperplane arrangement complements, counterclockwise orientation)
@@ -592,6 +613,7 @@ Also: Ω^p(*D); Rational differential form with poles along a divisor; Forms wit
 For a complex manifold or smooth variety X and a hypersurface D with local reduced equation f, Ω^p_X(*D)=Ω^p_X⊗_{O_X}O_X[1/f] is the sheaf of meromorphic p-forms with poles of arbitrary order only along D, locally η/f^m with η holomorphic; algebraically, on X=Spec R it is Ω^p_R[1/f]. It is closed under d and wedge product and contains the logarithmic forms. It does not allow poles outside D.
 
 Built on: Holomorphic differential form; Sheaf of Kähler differentials; Weil divisor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AdicSpacesPartIV §F1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV); [QDifferenceIsomonodromy §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QDifferenceIsomonodromy).  
 Needed by 1 paper (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Meromorphic differential form (along a hyperplane arrangement; analytic sheaves and algebraic (rational) modules)
@@ -602,6 +624,7 @@ Also: sheaf of meromorphic functions; M_X; real-analytic meromorphic function.
 On a ringed space (X,O_X) such as a complex or real-analytic space, the sheaf of meromorphic functions M_X has as sections over U the families of local quotients a/b of sections of O_X with b a non-zero-divisor in every stalk, agreeing on overlaps (the sheaf of total quotient rings); a meromorphic function is a section of M_X. On a reduced irreducible complex space the meromorphic functions form a field, and meromorphic functions need not have pointwise values everywhere.
 
 Built on: Complex analytic space; Real-analytic space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [BelyiMaps §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [ComplexKahlerGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, *Étale cohomology of algebraic varieties over Stein compacta*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01323-2): as Meromorphic function (meromorphic functions on reduced complex spaces); Real-analytic meromorphic function (real-analytic meromorphic functions near a compact set)
@@ -612,6 +635,7 @@ Also: Meromorphic n-differential; Bidifferential; Multidifferential.
 On a Riemann surface (or smooth complex curve) Σ, a meromorphic n-differential is a meromorphic section of K_Σ^{⊠n}=p_1^*K_Σ⊗⋯⊗p_n^*K_Σ on Σ^n; locally f(z_1,…,z_n)dz_1⋯dz_n with f meromorphic, transforming as a differential in each variable separately (not an n-form). For n=2 a bidifferential is symmetric if invariant under swapping the factors, and a fundamental bidifferential has a double pole on the diagonal with leading term dz_1dz_2/(z_1−z_2)^2 (biresidue 1) and no other poles.
 
 Built on: Holomorphic differential form; External tensor product.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Meromorphic multidifferential (rational multidifferentials on P¹ and the standard bidifferential with biresidue 1)
@@ -621,6 +645,7 @@ Needed by 1 paper (not checked):
 Also: Metric graph with legs; Abstract tropical curve; Abstract 1-complex.  
 A metric graph with legs is a finite graph (vertices, bounded edges, and legs: unbounded rays attached to vertices) with a positive real length for each bounded edge; its realization glues intervals [0,ℓ(e)] and half-lines R_{≥0} at the vertices, giving both a metric space and a one-dimensional polyhedral complex. Variants allow loops and multiple edges, vertex weights (genera) and integral lengths.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TropicalAndBerkovichArithmetic §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [LaplacianSpectraAndSpanningTrees §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LaplacianSpectraAndSpanningTrees) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Metric graph with legs (finite simple graphs with legs and positive real edge lengths)
@@ -943,6 +968,7 @@ Also: H-monodromic sheaf; Bimonodromic sheaf.
 For a torus H acting on a complex variety or stack X, a sheaf (complex) F on X is H-monodromic if its cohomology sheaves are locally constant along the H-orbits; bimonodromic sheaves on U\G/U are monodromic for both the left and right H-actions. Equivalently, in the sheaf-theoretic setting, F is equivariant for the universal cover of H.
 
 Built on: Infinity-categorical sheaf.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [VStackSheavesAndLisseCategories §Hyperbolic localization and monodromic sheaves](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (narrower); [SheafTheoreticSmithTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Penghui Li, David Nadler, Zhiwei Yun, *Functions on the commuting stack via Langlands duality*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.5): as Monodromic sheaf (H-bimonodromic sheaves on U\G/U)
@@ -953,6 +979,7 @@ Also: affine monodromy; monodromy transformation T_γ; κ_{ωρ}; monodromy of t
 For an integral affine manifold with singularities, the monodromy along a loop γ in B_0 based at x is parallel transport T_γ∈GL(Λ_x) of integral tangent vectors (the monodromy representation of Λ). For an integral tropical manifold, a loop through two vertices of an edge ω and two maximal cells adjacent along a codimension-one cell ρ⊇ω has monodromy m↦m+κ_{ωρ}⟨m,ď_ρ⟩d_ω, defining integers κ_{ωρ}; the vectors m^ρ_{vv′} and n^{σσ′}_ω record the corresponding transvection data.
 
 Built on: Integral affine manifold with singularities; Integral tropical manifold.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ScatteringDiagrams §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Monodromy of an integral affine structure (parallel transport along loops through vertices and maximal cells; κ_{ωρ}, m^ρ_{vv′}, n^{σσ′}_ω)
@@ -974,6 +1001,7 @@ Also: Δ(ρ); Δ_ρ(τ); dual monodromy polytope Ď_ω(τ).
 For an integral tropical manifold (B,P) and a codimension-one cell ρ with a fixed vertex v_0, the monodromy polytope Δ(ρ) is the convex hull of the vectors m^ρ_{v_0v}, v a vertex of ρ, in Λ_{ρ,R}; for a cell τ⊆ρ, Δ_ρ(τ) uses only the vertices of τ. Dually, for an edge ω⊆τ and a fixed maximal σ_0, Ď_ω(τ) is the convex hull of the n^{σ_0σ}_ω over maximal σ⊇τ; all are defined up to translation, independently of v_0 and σ_0.
 
 Built on: Monodromy of an integral affine structure; Rational convex polyhedron.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Monodromy polytope (Δ(ρ), Δ_ρ(τ) and dual Ď_ω(τ), up to translation)
@@ -984,6 +1012,7 @@ Also: C[Σ]; fan ring; face ring of a fan.
 For a fan Σ in M_R and a ring R, R[Σ] is the free R-module on symbols z^p, p∈|Σ|∩M, with z^p·z^q=z^{p+q} if p and q lie in a common cone of Σ and 0 otherwise. Its spectrum is the union of the affine toric varieties Spec R[σ∩M] of the maximal cones σ, glued along toric strata.
 
 Built on: Fan; Toric variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Monoid ring of a fan (C[Σ] and Spec_an C[Σ] for fans in M_R, including localized fans)
@@ -994,6 +1023,7 @@ Also: monomial ideal; log ideal; Kummer monomial ideal.
 On a log scheme (X,M_X) a monomial ideal is an ideal sheaf of O_X locally generated by elements α(m) with m sections of M_X; equivalently it is generated by an ideal of the monoid sheaf M_X (for fs log structures, an ideal of M̄_X). Kummer monomial ideals, on the Kummer étale site, may be generated by positive rational powers of monomials. The zero ideal corresponds to the empty monoid ideal.
 
 Built on: Log structure; Ideal sheaf; Kummer étale morphism.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AdicCoefficientsAndComparisonsPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Monomial ideal (monomial and Kummer monomial ideals)

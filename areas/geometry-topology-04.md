@@ -327,6 +327,7 @@ Also: Cubical hyperplane; Immersed hyperplane.
 In a cube complex, midcubes (subsets of cubes with one coordinate equal to 1/2) are glued along their faces; a hyperplane is a connected component of the resulting complex, which maps to the cube complex, together with the parallelism class of edges dual to it. It is two-sided if its carrier is a product with an interval; it self-crosses if two of its midcubes cross in one cube, self-osculates if two dual edges share a vertex without spanning a square, and two hyperplanes inter-osculate if they both cross and osculate.
 
 Built on: Cubical complex; Nonpositively curved cube complex.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Marco Linton, *One-relator hierarchies*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0040): as Cubical hyperplane (immersed hyperplanes with crossing and osculation pathologies)
@@ -338,6 +339,7 @@ Also: C^(k,α) submanifold; C^(k,α) embedded submanifold.
 For k≥1 and 0<α≤1, a d-dimensional embedded C^(k,α) submanifold of R^N (or of a smooth manifold) is a subset that near each of its points is, after a rigid motion or in a chart, the graph of a C^(k,α) function over an open subset of R^d. With boundary, the graphs are over relatively open subsets of a half-space, with C^(k,α) regularity up to the boundary.
 
 Built on: Hölder space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PDE §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [PDE §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [CalibratedGeometry §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry).  
 Needed by 2 papers (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Hölder submanifold (k=1 for sheets and free boundaries, k=3 for the ambient Σ, possibly with boundary)
@@ -349,6 +351,7 @@ Also: Bracket-generating condition; Chow condition; Lie bracket generating famil
 Smooth vector fields X₁,…,X_d on a manifold M satisfy Hörmander’s condition of step N if at every x∈M the values at x of the X_i and of their iterated brackets of length at most N span T_xM. For a distribution or a module of vector fields one asks this of a generating family.
 
 Built on: Lie algebra of vector fields.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Omar Mohsen, *Tangent groupoid and tangent cones in sub-Riemannian geometry*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0013): as Hormander condition (finite family, step N)
@@ -359,6 +362,7 @@ Needed by 2 papers (not checked):
 Also: Ideal tetrahedral decomposition.  
 An ideal triangulation of a 3-manifold M is a finite collection of tetrahedra with faces glued in pairs by affine homeomorphisms such that the quotient with the vertices removed is homeomorphic to M; the vertex links are the boundary surfaces of a compact core. Self-gluings and multiple identifications are allowed, so it is not a simplicial complex.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
 Needed by 2 papers (not checked):
 
 - [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Ideal triangulation (finite face-pairings for cusped census manifolds)
@@ -393,6 +397,7 @@ Needed by 2 papers (checked):
 Also: Infinitesimally Hilbertian metric measure space.  
 A metric measure space (X,d,m) is infinitesimally Hilbertian if its Cheeger energy Ch(f)=½∫|∇f|_w²dm (|∇f|_w the minimal weak upper gradient, equivalently the L²-relaxation of ½∫lip(f)²dm) is a quadratic form, Ch(f+g)+Ch(f−g)=2Ch(f)+2Ch(g); equivalently the Sobolev space W^{1,2}(X,d,m) is a Hilbert space.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OptimalTransport §14.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (same); [OptimalTransport §14.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (same).  
 Needed by 2 papers (not checked):
 
 - [Elia Bruè, Alessandro Pigati, Daniele Semola, *Topological regularity and stability of noncollapsed spaces with Ricci curvature bounded below*, Duke Mathematical Journal 175 (2026), no. 15](https://doi.org/10.1215/00127094-2025-0078): as Infinitesimal Hilbertianity (W^(1,2) Hilbert form)
@@ -461,6 +466,7 @@ Needed by 2 papers (not checked):
 Also: Jordan region; Complementary component of a Jordan curve.  
 A Jordan domain is a domain in the plane, sphere or a surface bounded by a Jordan curve. Its closure is then a closed topological disk (Schoenflies), and closed or open conventions must be specified.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [Isoperimetry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Isoperimetry) (narrower); [GeometricMeasureTheory §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Jordan domain (closed disks in a surface with piecewise smooth boundary split into four arcs)
@@ -484,6 +490,7 @@ Also: Microlocal sheaf category; μsh; Sheaf of microlocal sheaves; Microsheaf; 
 The Kashiwara–Schapira stack μsh on T*M is the sheafification of the presheaf of categories Ω↦Sh(M)/Sh_{T*M∖Ω}(M); μsh_Λ is its subsheaf of objects microsupported in Λ, descended to S*M for conic Λ. For a polarized isotropic subset of a contact manifold one embeds it in a cosphere bundle and thickens along the polarization; μsh_Λ(Λ) denotes global sections.
 
 Built on: Sheaf of categories; Microsupport; Localization of an A-infinity category; Derived category of sheaves; Stable polarization.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Microlocal sheaf category (conic Λ in T*M/S*M and polarized isotropic subsets of contact manifolds)
@@ -506,6 +513,7 @@ Also: Ingoing Kerr coordinates; (t_*,r,θ,φ_*); Ingoing Eddington–Finkelstein
 For the Kerr, or Kerr–Newman–de Sitter, metric in Boyer–Lindquist coordinates (t,r,θ,φ), Kerr-star coordinates (t_*,r,θ,φ_*) are given by t_*=t+T(r), φ_*=φ+Φ(r) with T′(r)=b(r²+a²)/μ(r) and Φ′(r)=ba/μ(r) (b=1 and μ=Δ for Kerr), possibly modified by smooth functions of r so that level sets of t_* are spacelike. In them the metric extends smoothly and stationarily across the horizon r=r₊.
 
 Built on: Kerr metric.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Peter Hintz, *Horizons of some asymptotically stationary space-times*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0058): as Kerr-star coordinates (Kerr–Newman–de Sitter near the event horizon)
@@ -517,6 +525,7 @@ Also: Kh; Unreduced Khovanov homology; Khovanov cohomology.
 For an oriented link diagram D with n₊ positive and n₋ negative crossings and a commutative ring R, Kh^{h,q}(D;R) is the cohomology of the cube-of-resolutions complex: a complete resolution with k circles contributes A^{⊗k}, A=R[x]/(x²) with q-degrees deg 1=1, deg x=−1, the edge maps are the multiplication and comultiplication of the Frobenius algebra A, and the gradings are shifted by −n₋ (homological) and n₊−2n₋ (quantum). Its bigraded isomorphism type is a link invariant whose graded Euler characteristic is the unnormalized Jones polynomial.
 
 Built on: Link diagram.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [KhovanovHomology §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (same); [KhovanovHomology §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (same); [KhovanovHomology §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (same); [KhovanovHomology §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (narrower).  
 Needed by 2 papers (not checked):
 
 - [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Khovanov homology (knots, rational coefficients)
@@ -528,6 +537,7 @@ Also: Triply graded link homology; HOMFLY-PT homology; HHH.
 For an oriented link L presented as the closure of a braid β, the unreduced triply graded Khovanov–Rozansky homology is the homology of the complex obtained by applying Hochschild cohomology termwise to the Rouquier complex of β. Its Hochschild, quantum and homological gradings are shifted by amounts depending on the writhe, the number of strands and the number of components, making it a link invariant whose graded Euler characteristic is the HOMFLY-PT polynomial.
 
 Built on: Rouquier complex; Hochschild cohomology; Closed braid.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Eugene Gorsky, Matthew Hogancamp, Anton Mellit, *Tautological classes and symmetry in Khovanov–Rozansky homology*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0063): as Khovanov–Rozansky homology (unreduced, over C, with the paper's grading normalization)
@@ -538,6 +548,7 @@ Needed by 2 papers (not checked):
 Also: Energy of a map into a metric space; Energy density |∇u|²; W^{1,2}(Ω,X); Directional energy.  
 For a locally L² map u from a Riemannian n-manifold Ω to a complete metric space X, set e_ε(x)=∫_{∂B_ε(x)}d(u(x),u(y))²/ε² dσ(y)/(ω_{n−1}ε^{n−1}). If sup_f limsup_{ε→0}∫fe_ε<∞ over 0≤f≤1 in C_c(Ω), u has finite energy and e_ε dμ converges weakly to an absolutely continuous measure |∇u|²dμ; the energy is ∫|∇u|², and directional energies |u_*(Z)|² along Lipschitz vector fields are defined likewise.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Siqi He, Richard Wentworth, Boyu Zhang, *\(\mathbb{Z}/2\) harmonic 1-forms, ℝ-trees, and the Morgan-Shalen compactification*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01425-5): as Korevaar–Schoen energy (maps from closed 3-manifolds or their universal covers into R-trees and H³; energy of equivariant maps on a fundamental domain)
@@ -549,6 +560,7 @@ Also: Floer cochain complex; CF*(L,K); Wrapped Floer complex.
 For transversely intersecting exact graded Lagrangians L,K with brane data (disjoint at infinity in the non-compact case), CF*(L,K) is the graded Z-module generated by orientation lines of the points of L∩K (or of Hamiltonian chords), with differential counting rigid finite-energy Floer strips with the given ends; its cohomology is HF*(L,K). Continuation maps between such complexes count solutions of continuation equations.
 
 Built on: Floer datum; Lagrangian brane; Whitney disk in Lagrangian Floer theory.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [HeegaardFloer §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [FukayaTheory §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §1.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Floer cochain complex (exact conical branes in Liouville manifolds, integral coefficients)
@@ -560,6 +572,7 @@ Also: Lagrangian Floer homology; HF(L₀,L₁); Immersed-curve Floer homology; L
 For transverse (unobstructed, e.g. exact or monotone) Lagrangians L₀,L₁ with local systems E₀,E₁, CF(L₀,L₁)=⊕_{x∈L₀∩L₁}Hom(E₀|_x,E₁|_x) over a coefficient ring (a Novikov ring in general), with differential counting index-one pseudoholomorphic strips from x to y, weighted by parallel transport along their boundaries and by area; HF is its homology. For curves in a surface the strips are immersed bigons and the count is combinatorial.
 
 Built on: Whitney disk in Lagrangian Floer theory; Immersed polygon in a surface; Unobstructed immersed curve; Pseudoholomorphic curve count.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FukayaTheory §9.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (same); [FukayaTheory §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [HeegaardFloer §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Lagrangian intersection Floer homology (unobstructed decorated immersed curves in the marked torus, F₂ coefficients, no Novikov or area weights)
@@ -571,6 +584,7 @@ Also: Legendrian knot; Marked Legendrian link; Legendrian submanifold.
 A Legendrian link in a contact 3-manifold (M,ξ) is a smooth embedding of a finite disjoint union of circles that is everywhere tangent to ξ. Higher-dimensional analogues are n-dimensional submanifolds tangent to a contact structure on a (2n+1)-manifold. In (R³,ker(dz−y dx)) a Legendrian link is recovered from its front projection to the (x,z)-plane by y=dz/dx. Marked versions carry a finite set of base points.
 
 Built on: Contact structure.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ContactGeometry §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Legendrian link (links in (R³,ξ_st) with one marked point per component)
@@ -582,6 +596,7 @@ Also: Linearized Poincaré return map; Linearized first-return map.
 For a closed orbit γ of period T of a flow φ_t preserving a complementary plane field (the contact planes for a Reeb flow, the vertical tangent spaces for a mapping torus), the linearized return map is dφ_T restricted to that plane at γ(0), a linear automorphism (symplectic for Reeb flows); in a trivialization along γ the linearized flow gives a path Ψ:[0,T]→Sp(2n) starting at the identity. For a period-k point p of a map h it is D(h^k)_p.
 
 Built on: Closed orbit of a flow; Symplectic vector bundle.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DGFloer §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Linearized Poincaré return map (closed Reeb orbits, contact planes, path in Sp(2))
@@ -605,6 +620,7 @@ Also: Vertex link; Link(x).
 For a vertex x of a cube complex X, Link(x) is the complex of simplices with one (m−1)-simplex for each corner at x of an m-cube of X (a cube contributes one simplex for each of its corners identified with x), whose vertices correspond to the edges at that corner, glued along faces exactly as the corresponding corners of faces of cubes are identified in X. Metrically it is the space of directions at x, an all-right spherical complex.
 
 Built on: Cubical complex; Complex of simplices.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Zachary Munro, *Random groups are not n-cubulated*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0031): as Link of a vertex in a cube complex (general cube complexes)
@@ -615,6 +631,7 @@ Needed by 2 papers (not checked):
 At a smooth Legendrian point p of a stop 𝔣⊂∂∞X, the linking disk is the cylindrical exact Lagrangian disk obtained by conically extending a small Legendrian disk in ∂∞X∖𝔣 that links 𝔣 once near p (the boundary of a cotangent fibre to the Legendrian in a contact Darboux chart). Its brane structure is fixed by the ambient data, and as an object of W(X,𝔣) it is well defined up to isomorphism.
 
 Built on: Stopped Liouville manifold; Legendrian submanifold; Cylindrical Lagrangian submanifold; Partially wrapped Fukaya category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Linking disk (smooth Legendrian points of singular stops)
@@ -625,6 +642,7 @@ Needed by 2 papers (not checked):
 A Liouville sector is an exact symplectic manifold-with-boundary (X,λ), cylindrical at infinity, for which there is a function I:∂X→R, linear at infinity (Z I=αI near infinity for some α>0), whose Hamiltonian vector field X_I is outward pointing along ∂X (in the sign convention of Ganatra–Pardon–Shende). Equivalently ∂X has a neighbourhood of the form F×T*R_{≥0}; an open sector is exhausted by sectors.
 
 Built on: Liouville manifold; Ideal contact boundary of a Liouville manifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Liouville sector (including cotangent bundles of manifolds with boundary and the stopped half-plane; open sectors)
@@ -636,6 +654,7 @@ Also: Smooth local convergence; C^∞_loc convergence; Graphical convergence; Sm
 Smooth embedded submanifolds M_i converge locally smoothly to a smooth embedded submanifold M in an open set U if for every compact K⊂U and all large i, M_i∩K is contained in the normal graph over M of sections u_i with u_i→0 in C^k for every k on compact subsets. For flows the same is required on compact space-time sets; symmetries such as rigid motions or rescalings are allowed only when stated.
 
 Built on: Normal graph.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MinimalSurfaces §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Tang-Kai Lee, Jingze Zhu, *Arnold–Thom conjecture for the arrival time of surfaces*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0039): as Smooth local convergence (hypersurfaces and mean curvature flows)
@@ -646,6 +665,7 @@ Needed by 2 papers (not checked):
 Also: A-infinity localization; DG quotient; Drinfeld quotient.  
 Given a set S of closed degree-zero morphisms in an A∞ or dg category C, the localization C→C[S⁻¹] is a functor making each element of S invertible in H⁰ that is initial among such functors up to quasi-equivalence. It can be realized as the dg quotient of C by the full subcategory of cones of elements of S.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DGAInfinity §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as A-infinity localization (continuation elements, and quotients of sheaf categories)
@@ -679,6 +699,7 @@ Also: L²-Betti number of a group; b_i^(2).
 For a free proper cocompact G-CW-complex X, b_i^(2)(X;N(G)) is the von Neumann dimension of the reduced L²-homology, ker/closure(im) of the differentials of ℓ²(G)⊗_(ZG)C_*(X). For a group G with a finite model of BG, b_i^(2)(G) is this number for X=EG; Lück's extended dimension defines it for all groups.
 
 Built on: Von Neumann dimension; Cellular chain complex of the universal covering.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as L2-Betti number of a group (groups with a finite classifying space)
@@ -690,6 +711,7 @@ Also: Maslov index; μ(φ); Expected dimension of holomorphic disks.
 For a relative homotopy class φ∈π₂(x,y) of Whitney disks between intersection points of two totally real (or Lagrangian) submanifolds, μ(φ) is the Fredholm index of the linearised Cauchy–Riemann operator at any representative with these boundary conditions, the expected dimension of the moduli space of holomorphic representatives. In Heegaard Floer theory it is computed from the domain D(φ) by Lipshitz's formula μ(φ)=e(D)+n_x(D)+n_y(D) (a theorem).
 
 Built on: Whitney disk in Lagrangian Floer theory; Linearized Cauchy–Riemann operator; Real Cauchy–Riemann operator.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Maslov index (Whitney disks in Sym^g(Σ) between Heegaard tori)
@@ -701,6 +723,7 @@ Also: Full group C*-algebra; C*_max(Γ); Maximal real group C*-algebra; C*(G); u
 For a discrete group Γ and K=R or C, C*_max(Γ;K) is the completion of the group algebra K[Γ] in the norm ‖x‖=sup_π‖π(x)‖ over all unitary (orthogonal, for K=R) representations π of Γ on K-Hilbert spaces; the supremum is bounded by the ℓ¹ norm and is a norm because the regular representation is faithful. Every unitary (orthogonal) representation of Γ extends uniquely to it; the reduced algebra uses only the regular representation.
 
 Built on: Real C*-algebra.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [OperatorAlgebraDynamics §D1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower); [OperatorAlgebraDynamics §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Maximal real group C-star algebra (real, discrete Γ, unital inclusion of R)
@@ -712,6 +735,7 @@ Also: Surgery flow; MCF with surgery.
 A mean curvature flow with surgery of (two-convex, noncollapsed) mean-convex hypersurfaces is a piecewise smooth mean curvature flow in which, at discrete surgery times, finitely many disjoint strong necks of high curvature are cut and the cut ends are replaced by rescaled standard caps, and connected components of high curvature that are known to be diffeomorphic to spheres or S^1×S^(n−1) are discarded. The neck quality δ, the curvature thresholds and the scale separation are part of the data.
 
 Built on: Mean curvature flow; Neck in a mean curvature flow; Standard cap; Noncollapsed mean-convex hypersurface; Uniformly two-convex hypersurface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Mean curvature flow with surgery (the surgery flow of its cited source [DH22], used to identify a handlebody boundary up to isotopy)

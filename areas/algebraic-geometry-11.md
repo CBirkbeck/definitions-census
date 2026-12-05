@@ -379,6 +379,7 @@ Also: Givental quantization; Weyl quantization of quadratic Hamiltonians; quanti
 For an infinitesimal symplectic transformation A of a polarized symplectic space with Darboux coordinates (q_a,p_a), the quadratic Hamiltonian h_A(f)=Ω(Af,f)/2 is quantized by (q_aq_b)^=q_aq_b/ħ, (q_ap_b)^=q_a∂/∂q_b, (p_ap_b)^=ħ∂^2/∂q_a∂q_b, with Koszul signs for odd coordinates; this gives a projective representation of quadratic Hamiltonians on the Fock space, [F̂,Ĝ]={F,G}^+C(F,G) with a scalar cocycle C. For a group element M=exp(A) one sets M̂=exp(Â) where this is defined on the relevant completion.
 
 Built on: Fock space; Twisted loop group; Lagrangian polarization.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ThetaKernelsForUnitaryDualPairs §3.45](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/ThetaKernelsForUnitaryDualPairs).  
 Needed by 1 paper (not checked):
 
 - [Tom Coates, Alexander Givental, Hsian-Hua Tseng, *Virasoro Constraints for Toric Bundles*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.2): as Quantization of a quadratic Hamiltonian (quantized loop-group elements acting on descendant potentials; projective scalars part of the convention)
@@ -389,6 +390,7 @@ Also: big quantum cohomology; quantum product; big quantum product.
 For a compact Kähler (or smooth projective) X with Novikov ring Λ, the big quantum product at τ∈H^*(X) is defined by (a•_τb,c)=Σ_{d,n}(Q^d/n!)⟨a,b,c,τ,…,τ⟩_{0,n+3,d}, using genus-zero Gromov–Witten invariants and the Poincaré pairing. It is a formal (in τ and Q) graded-commutative associative deformation of the cup product with unit 1; small quantum cohomology restricts τ to H^2.
 
 Built on: Gromov–Witten invariant; Poincaré duality pairing; Cup product in sheaf cohomology.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GromovWittenTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tom Coates, Alexander Givental, Hsian-Hua Tseng, *Virasoro Constraints for Toric Bundles*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.2): as Quantum cohomology (big quantum product on H^*(B;Ξ) with Novikov coefficients)
@@ -399,6 +401,7 @@ Also: Quantum period sequence.
 For a Fano manifold M, the quantum period is G_M(t)=1+Σ_{d≥2}c_d t^d with c_d=Σ_{β:−K_M·β=d}⟨[pt]ψ^{d−2}⟩_{0,1,β}, the component of Givental's J-function along the unit paired with the point class, normalized to constant term one. Its regularized version replaces c_d by d!c_d; for Picard rank one with Fano index c one writes it in the curve degree r with −K·β=cr.
 
 Built on: Gromov–Witten invariant; Cotangent line class; Fundamental solution of the quantum differential equation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Quantum period (minuscule G∨/P∨ of index c: 1+Σ_r q^r λ^{−cr}⟨τ_{cr−2}[pt]⟩_{0,r})
@@ -409,6 +412,7 @@ Also: Frobenius product; Genus-zero three-point product; Frobenius algebra of a 
 For a cohomological field theory (V,η,Ω) the quantum product is the bilinear product on V defined by η(u•v,w)=Ω_{0,3}(u,v,w)∈H^0(M̄_{0,3})=Q. The symmetry and gluing axioms on M̄_{0,4} make it commutative and associative with η invariant (η(u•v,w)=η(u,v•w)), so (V,•,η) is a commutative Frobenius algebra, unital with the flat unit when one exists. The small quantum product of a variety is the case of the Gromov–Witten CohFT over the Novikov ring.
 
 Built on: Cohomological field theory.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GromovWittenTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Quantum product (possibly non-unital product of a CohFT without flat unit)
@@ -429,6 +433,7 @@ Also: locally quasi-finite morphism; quasi-finite morphism of algebraic stacks.
 A morphism of schemes f:X→Y is quasi-finite if it is of finite type and every fibre X_y is a finite set (equivalently every point is isolated in its fibre); locally quasi-finite drops quasi-compactness. For algebraic stacks one requires f to be locally of finite type and quasi-compact with discrete fibres |X×_Y Spec K| over all field-valued points of Y.
 
 Built on: Morphism locally of finite type; Finite-type morphism of algebraic stacks; Point of an algebraic stack.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PurityOfBranchLocus §Pointwise notions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityOfBranchLocus); [SchemeAndStackFoundations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [StackPointsAndResidualGerbes §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StackPointsAndResidualGerbes).  
 Needed by 1 paper (not checked):
 
 - [Daniel Halpern-Leistner, Andres Fernandez Herrero, Trevor Jones, Ritvik Ramkumar, *Projectivity of the moduli of equidimensional branchvarieties*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0032): as Quasi-finite morphism (morphisms from a Deligne–Mumford stack to projective space, stack version or via coarse spaces)
@@ -449,6 +454,7 @@ Also: derived local complete intersection stack; derived lci stack.
 A derived Artin stack locally of finite presentation over k is quasi-smooth if its cotangent complex is perfect of Tor-amplitude [−1,1] (for derived schemes or DM stacks [−1,0]); equivalently, smooth-locally it is the derived zero locus of a section of a vector bundle on a smooth scheme. Its classical truncation is then a classical stack with a perfect obstruction theory.
 
 Built on: Derived stack; Cotangent complex; Derived zero locus; Perfect complex; Perfect obstruction theory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tudor Padurariu, Yukinobu Toda, *Quasi-BPS categories for K3 surfaces*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10021): as Quasi-smooth derived stack (derived Artin 1-stacks over C, amplitude including the automorphism direction)
@@ -459,6 +465,7 @@ Also: quasi-stable model; quasistable curve.
 A quasi-stable pointed curve is a prestable curve whose stabilization is stable and whose unstable (exceptional) components are smooth unmarked rational curves meeting the rest of the curve in exactly two points, no two exceptional components meeting; thus stabilization replaces each node by at most one exceptional P^1. A quasi-stable model of a (log) stable curve C→S is a (log) modification Ĉ→C that is a quasi-stable curve with stabilization C, i.e. a subdivision inserting at most one vertex on each edge of the tropical curve.
 
 Built on: Prestable curve; Stable pointed curve; Stabilization morphism; Logarithmic curve.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Quasi-stable curve (quasi-stable curves and quasi-stable models of log curves)
@@ -469,6 +476,7 @@ Also: quasi-stable dual graph; graph with exceptional vertices.
 A quasi-stable graph over a stable graph Γ is the graph Γ̂ obtained by subdividing a subset of the edges of Γ exactly once, inserting on each chosen edge one exceptional vertex of genus 0, valence 2 and without legs; its stabilization Γ̂→Γ contracts the exceptional vertices. These are the dual graphs of quasi-stable curves.
 
 Built on: Morphism of stable graphs; Dual graph of a nodal curve.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Quasi-stable graph (general)
@@ -479,6 +487,7 @@ Also: Étale in codimension one; Quasi-étale cover.
 A quasi-finite (typically finite) morphism f:Y→X of normal noetherian schemes is quasi-étale if it is étale in codimension one: there is a closed subset Z⊂Y of codimension at least two with f|_{Y∖Z} étale. For finite surjective f between normal integral schemes this means f is generically étale and étale over every codimension-one point of X.
 
 Built on: Étale morphism; Codimension.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AbhyankarLemma §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbhyankarLemma) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Quasi-étale morphism (finite generically étale maps of normal local domains, étale over codimension-one points of the target)
@@ -489,6 +498,7 @@ Also: Prestable quasimap; Quasimap to a GIT quotient.
 For an affine variety W with a reductive group G and a character θ, or more generally an algebraic stack 𝔛 with an open Deligne–Mumford substack X, a quasimap from a connected marked nodal curve (C,p_1,…,p_n) to X is a morphism f:C→[W/G] (resp. C→𝔛) sending all but finitely many points of C into the stable locus X=W^s/G; the exceptional points are base points. It is prestable if no base point is a node or a marking.
 
 Built on: Quotient stack; Algebraic stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Quasimap (maps from marked nodal curves to the rigidified sheaf stack Coh_r(S,v), generically in M(v))
@@ -499,6 +509,7 @@ Also: I-function; Vertex function; Small I-function.
 For a quasimap target X, the C*-action on the genus-zero graph space (quasimaps with a parametrized P^1 component) has a fixed locus V(X,β) of quasimaps with all degree and base points at 0∈P^1; I_β(z) is the pushforward along evaluation at ∞ of [V(X,β)]^vir/e_{C*}(N^vir), and I(q,z)=1+Σ_{β≠0}q^βI_β(z) in the Novikov completion of the effective semigroup algebra. The truncation μ_β(z)=[zI_β(z)]_{z^{≥0}} keeps the nonnegative powers of z.
 
 Built on: Virtual localization contribution; Evaluation map; Quasimap; Euler class.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as I-function (vertex function of the moduli of sheaves M(v), and the perverse version)
@@ -509,6 +520,7 @@ Also: Descendant quasimap invariant; Quasimap correlator; ε-quasimap invariant.
 For a proper ε-stable quasimap moduli stack Q^ε_{g,n}(X,β) with its perfect obstruction theory relative to the stack of prestable curves, the descendant quasimap invariant is ∫_{[Q^ε_{g,n}(X,β)]^vir}∏_i ev_i^*(γ_i)ψ_i^{k_i}, with γ_i∈H^*(X,Q), k_i≥0 and ψ_i the cotangent line classes of the universal curve; primary invariants have all k_i=0. For ε=∞ these are Gromov–Witten invariants.
 
 Built on: ε-stable quasimap; Virtual fundamental class; Evaluation map; Cotangent line class; Perfect obstruction theory; Gromov–Witten invariant.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Descendant quasimap invariant (quasimaps to moduli of sheaves on a surface, including perverse (Q^♯) versions)
@@ -518,6 +530,7 @@ Needed by 1 paper (not checked):
 Also: Surjective homomorphism of group schemes; Faithfully flat homomorphism; Quotient map; Epimorphism of fpqc sheaves of groups.  
 A homomorphism f:G→H of affine group schemes over a field k is a quotient map (surjective) if the corresponding Hopf algebra map O(H)→O(G) is injective; equivalently f is faithfully flat, equivalently an epimorphism of fpqc sheaves. Then H is identified with the quotient G/ker f.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GroupSchemesOverABase §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase); [GroupSchemesOverABase §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Surjective homomorphism of affine group schemes (affine group schemes over a field, not of finite type)
@@ -528,6 +541,7 @@ Also: Manin's R-equivalence; X(L)/R; R-triviality.
 For a variety X over a field L, R-equivalence on X(L) is the equivalence relation generated by x∼y whenever there is a rational map f:P^1_L⇢X defined at 0 and ∞ (a morphism from an open subset of P^1_L) with f(0)=x and f(∞)=y; X(L)/R is the set of classes. X is R-trivial over a class of extensions if X(L)/R is a point for each of them.
 
 Built on: Algebraic variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jan Lange, Stefan Schreieder, *On the rationality problem for low degree hypersurfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10016): as R-equivalence (L-points of varieties for finitely generated separable L/k)
@@ -537,6 +551,7 @@ Needed by 1 paper (not checked):
 Also: ℝ-ideal; R-ideal sheaf; Formal product of ideals with real exponents.  
 On a variety X, an ℝ-ideal is a formal finite product a=∏_{i=1}^s a_i^{r_i} of nonzero coherent ideal sheaves a_i with positive real exponents r_i (the empty product is O_X). For a morphism f:Y→X its pullback is a·O_Y=∏(a_iO_Y)^{r_i}, and its cosupport is the union of the zero loci of the a_i; values ord_E(a)=Σ r_i ord_E(a_i) are defined for divisors E over X.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Yusuke Nakamura, Kohsuke Shibata, *A counterexample to the PIA conjecture for minimal log discrepancies*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0057): as R-ideal sheaf (ℝ-ideals as boundaries of log pairs, required nonzero)
@@ -547,6 +562,7 @@ Also: Gelfand–Dickey tau function; r-reduced KP tau function; KdV tau function
 For r≥2, a KP tau function is r-reduced (a tau function of the r-th Gelfand–Dickey hierarchy, r-KdV) if its Sato Grassmannian point H satisfies z^rH⊂H; equivalently, up to a gauge factor exp(Σ_ka_kt_{kr}), it does not depend on t_r,t_{2r},…, and the Lax operator satisfies (L^r)_−=0. r=2 gives KdV and r=3 Boussinesq.
 
 Built on: KP tau function; Sato Grassmannian.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as r-KdV tau function (formal big-cell convention with ℏ-scaled times; strictly reduced after removing the exponential gauge)
@@ -557,6 +573,7 @@ Also: Arrangement rank; Rank of an edge; Edge rank.
 For a central arrangement A in an n-dimensional space, rank(A) is the codimension of its centre ⋂_{H∈A}H, equivalently the dimension of the span of the defining linear forms. For an edge E∈L(A), rank(E)=codim E, equal to the rank of the central subarrangement of hyperplanes containing E (after translating a point of E to the origin); this is the rank function of L(A).
 
 Built on: Hyperplane arrangement; Intersection lattice of an arrangement; Central hyperplane arrangement.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TuttePolynomialAndArrangements §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Arrangement rank (central arrangements and nonempty edges)
@@ -567,6 +584,7 @@ Also: Rational bridge component.
 In a connected marked nodal curve, a rational bridge is an irreducible component isomorphic to P^1 with exactly two special points (nodes or markings).
 
 Built on: Stable pointed curve.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StableReduction §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Rational bridge (components with two special points; positivity tested on the restriction of the sheaf or quasimap)
@@ -576,6 +594,7 @@ Needed by 1 paper (not checked):
 For coprime positive integers a,b, the rational Catalan number is C_{a,b}=(1/(a+b))binom(a+b,a). It is an integer equal to the number of rational (a,b)-Dyck paths, and C_{n,n+1} is the ordinary Catalan number.
 
 Built on: Rational Dyck path.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Rational Catalan number (general)
@@ -596,6 +615,7 @@ Needed by 1 paper (not checked):
 Also: (a,b)-Dyck path.  
 For positive integers a,b (usually coprime), an (a,b)-Dyck path is a lattice path from (0,0) to (b,a) of unit north and east steps that stays weakly above the diagonal y=(a/b)x. For coprime a,b it meets the diagonal only at its endpoints, and there are C_{a,b} such paths.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Rational Dyck path (coprime a,b)
@@ -605,6 +625,7 @@ Needed by 1 paper (not checked):
 The rational normal curve of degree N is the image of P^1 in P^N under [s:t]↦[s^N:s^{N−1}t:…:t^N] (the degree-N Veronese embedding), or any of its images under projective linear automorphisms of P^N; it is a smooth nondegenerate rational curve of degree N.
 
 Built on: Projective variety; Nondegenerate projective variety.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CanonicalModelsAndGonality §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Rational normal curve (general)
@@ -615,6 +636,7 @@ Also: Rational q,t-Catalan number.
 For coprime positive integers a,b, the rational q,t-Catalan polynomial is C_{a,b}(q,t)=Σ_P q^{area(P)}t^{dinv(P)}, summed over the rational (a,b)-Dyck paths P, with q,t independent variables. It specializes to the rational Catalan number at q=t=1, and for (a,b)=(n,n+1) to the Garsia–Haiman q,t-Catalan polynomial.
 
 Built on: Rational Dyck path; Area statistic of a rational Dyck path; Dinv statistic.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Rational q,t-Catalan polynomial (general, coprime a,b)
@@ -625,6 +647,7 @@ Also: Rational singularities.
 A normal variety X over a field of characteristic zero has rational singularities if R^if_*O_Y=0 for all i>0 for one, equivalently every, resolution f:Y→X; normality gives f_*O_Y=O_X. In positive characteristic one additionally requires X Cohen–Macaulay and f_*ω_Y=ω_X.
 
 Built on: Resolution of singularities.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CrystallineCohomologyPartII §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower); [RelativeJacobiansAndIntegralCurveModels §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativeJacobiansAndIntegralCurveModels) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Rational singularity (normal (irreducible) complex varieties)
@@ -635,6 +658,7 @@ Also: Rational tail component.
 In a connected marked nodal curve (C,p_1,…,p_n), a rational tail is an irreducible component isomorphic to P^1 with exactly one special point, where special points are nodes and markings.
 
 Built on: Stable pointed curve.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StableReduction §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Rational tail (components with one special point (node or marking), for stability tests)
@@ -683,6 +707,7 @@ Also: real analytic space; real-analytic variety; real-analytic function.
 A real-analytic space is a locally R-ringed space locally isomorphic to a model (Z,(O_U/I)|_Z) with U⊂R^N open, I a finitely generated (coherent) ideal sheaf of real-analytic functions and Z its zero set; nilpotents are allowed, and sections of the structure sheaf are real-analytic functions. A real-analytic variety is the reduced notion: a local zero set with the sheaf of real-analytic functions modulo all functions vanishing on it, which need not be coherent (Cartan), so the convention must be fixed.
 
 Built on: Complex analytic space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HilbertModularSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularSurfaces); [Hyperfunctions §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Hyperfunctions); [RealAnalyticGeometry §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, *Étale cohomology of algebraic varieties over Stein compacta*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01323-2): as Real-analytic space (general real-analytic spaces with nilpotents, conventions of the paper’s [36]); Real-analytic variety (reduced real-analytic varieties (vanishing-ideal convention)); Real-analytic function (real-analytic functions as sections of the structure sheaf; nonnegativity of point values)

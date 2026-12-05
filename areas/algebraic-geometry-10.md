@@ -8,6 +8,7 @@ Also: Mori chamber decomposition; Bogus cone.
 For a (relative) Mori dream space X→S, the Mori chamber decomposition is the fan in Pic(X/S)_R supported on the effective cone whose maximal cones are g*Nef(X'/S)+⟨Ex(g)⟩, one for each birational contraction g:X⇢X' over S with X' Q-factorial; here ⟨Ex(g)⟩ is spanned by the g-exceptional prime divisors. The chambers inside the movable cone are the nef cones of the small Q-factorial modifications.
 
 Built on: Mori dream space; Pseudo-effective divisor; Nef divisor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as Mori fan (relative over X^can; complete fan for birational f; bogus cones)
@@ -37,6 +38,7 @@ Also: edge contraction of stable graphs; Γ′-structure; category of stable gra
 A stable graph of type (g,n) is a connected graph with vertex genera g(v)≥0 and n labelled legs such that h^1(Γ)+Σ_vg(v)=g and 2g(v)−2+n(v)>0 at each vertex, n(v) counting half-edges and legs at v. A morphism Γ→Γ′ is a contraction of a set of edges: a surjection on vertices and an injection E(Γ′)→E(Γ) onto the uncontracted edges, compatible with incidences and legs, with g(w) equal to the genus of the preimage subgraph of w. Stable graphs of type (g,n) and these morphisms form the category G_{g,n} indexing boundary strata of M̄_{g,n}.
 
 Built on: Dual graph of a nodal curve; First Betti number of a graph.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StableReductionPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Morphism of stable graphs (category G_{g,n} of stable graphs with edge contractions)
@@ -47,6 +49,7 @@ Also: Ringel–Hall algebra of stack functions; Hall algebra of stack functions.
 For an abelian category A (e.g. Coh(X)) with algebraic moduli stack of objects M, the motivic Hall algebra is the relative Grothendieck group of finite-type algebraic stacks with affine stabilizers over M, modulo scissor relations and often with Q-coefficients. The product of [U→M] and [V→M] is [W→M], where W is the fibre product of U×V with the stack of short exact sequences 0→E_1→E→E_2→0 over (E_1,E_2), mapped to M by E; it is associative with unit the zero object.
 
 Built on: Algebraic stack; Moduli stack of coherent sheaves.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [S. Feyzbakhsh, R. P. Thomas, *Rank r DT theory from rank 0*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0050): as Motivic Hall algebra (Joyce's stack functions with representable morphisms on Coh(X), subobject E_1 first)
@@ -57,6 +60,7 @@ Also: motivic integration; integral of L^{f} over a cylinder; constructible func
 For a cylinder (or measurable set) C in an arc space and a function f:C→(1/m)Z∪{∞} whose fibres f^{−1}(n) are cylinders (measurable), the motivic integral ∫_C L^{f}dμ is Σ_n μ(f^{−1}(n))L^{n} in M̂_k[L^{1/m}], when the sum converges (a finite sum when f takes finitely many values).
 
 Built on: Motivic measure; Cylinder in an arc space; Grothendieck ring of varieties.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Matthew Satriano, Jeremy Usatine, *Crepant resolutions of log-terminal singularities via Artin stacks*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0021): as Motivic integral ((1/m)Z-valued functions with cylinder fibres, schemes and smooth Artin stacks)
@@ -67,6 +71,7 @@ Also: motivic volume; μ_Y; Denef–Loeser measure.
 For a finite-type k-scheme Y of pure dimension d, the motivic measure of a cylinder C⊂L(Y) is μ_Y(C)=lim_{n→∞}[θ_n(C)]L^{−(n+1)d}∈M̂_k (the limit exists by Denef–Loeser); for Y smooth and C=θ_n^{−1}(C_n) it is [C_n]L^{−(n+1)d}. It extends to measurable sets by approximation with cylinders; analogous measures on arc stacks of smooth Artin stacks are defined through atlases.
 
 Built on: Arc space; Cylinder in an arc space; Grothendieck ring of varieties.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Matthew Satriano, Jeremy Usatine, *Crepant resolutions of log-terminal singularities via Artin stacks*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0021): as Motivic measure on the arc scheme (cylinders and measurable subsets of L(Y), Y of pure dimension d)
@@ -77,6 +82,7 @@ Also: Thom space of a vector bundle; Th(V).
 For a vector bundle V→X over a smooth S-scheme with zero section, its Thom space is the pointed motivic space Th(V)=V/(V∖0), the quotient (homotopy cofibre) of the representable presheaves V∖0→V, pointed at the image of V∖0. For the trivial rank-n bundle, Th(O^n_X)≃T^{∧n}∧X_+.
 
 Built on: Motivic space; Vector bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Thom space (tautological bundles on Grassmannians)
@@ -97,6 +103,7 @@ Also: Motivic Omega spectrum.
 A motivic P¹-spectrum (Z_n) is an Ω-spectrum if each Z_n is fibrant in the Nisnevich–A¹-local model structure on pointed motivic spaces and each adjoint structure map Z_n→Ω_T Z_{n+1}=Map_•(T,Z_{n+1}) is a motivic weak equivalence; these are the fibrant objects of the stable motivic model structure.
 
 Built on: Motivic P¹-spectrum; Motivic space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Omega spectrum (T=(P¹,∞))
@@ -107,6 +114,7 @@ Also: Cone of movable divisors; Mov(X).
 For a normal projective variety X (or X projective over a base S), the movable cone Mov(X/S) is the (closed) convex cone in N¹(X/S)_R, or Pic(X/S)_R, generated by classes of line bundles whose complete linear systems have base locus of codimension at least two. It contains the nef cone and is contained in the pseudo-effective cone.
 
 Built on: Base locus; Invertible sheaf; Pseudo-effective divisor; Nef divisor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ryo Yamagishi, *Moduli of G-constellations and crepant resolutions II: The Craw–Ishii conjecture*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0028): as Movable cone (relative movable cone of a crepant resolution X→V/G in Pic(X)_R, polyhedral here)
@@ -117,6 +125,7 @@ Also: Exceptional Mukai bundle; Mukai vector bundle.
 On a prime Fano threefold X of genus g (for the genera where it exists), a Mukai bundle is a stable exceptional vector bundle U of a rank r prescribed by g, with det U≅O_X(−H)=ω_X, U^∨ globally generated and H^•(X,U)=0, whose dual sections realize Mukai's embedding of X as a linear section of a Grassmannian Gr(r,N) (or of a quadric for g=4); for even genus g=4,…,12 the rank is two.
 
 Built on: Prime Fano threefold; Vector bundle; Gieseker stability; Exceptional object; Dualizing sheaf.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Mukai bundle (rank two, det U=ω_X, (−K_X)-stable, H^•(U)=0, Ext^•(U,U)=k, on nodal Fano threefolds of even genus)
@@ -126,6 +135,7 @@ Needed by 1 paper (not checked):
 Also: Λ^q(Q).  
 For a quiver Q with double quiver Q̄ and q∈(k^×)^{Q_0}, fix an ordering of the arrows of Q̄; Λ^q(Q) is the quotient of the localization of the path algebra kQ̄ at all elements 1+aa* (a∈Q̄, a* the reverse arrow) by the relation ∏_{a∈Q̄}(1+aa*)^{ε(a)}=∑_iq_ie_i, with ε(a)=1 on arrows of Q and −1 on reversed arrows. Up to isomorphism it does not depend on the ordering or orientation.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Multiplicative preprojective algebra (over C)
@@ -136,6 +146,7 @@ Also: Degree of a correspondence; Correspondence of degree prime to p.
 For an integral variety X of dimension d and a proper variety Y over a field, the multiplicity of α∈CH_d(X×Y) is the integer mult(α) with (pr_X)_*α=mult(α)·[X] in CH_d(X)=Z·[X]; equivalently the degree of the zero-cycle on the generic fibre Y_{k(X)} obtained by restricting α. A correspondence of degree prime to p is one with p∤mult(α).
 
 Built on: Algebraic correspondence; Chow functoriality; Chow group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Correspondence of prime-to-p degree (smooth projective integral Q,P; multiplicity prime to p)
@@ -146,6 +157,7 @@ Also: Multiplier ideal sheaf; J(X,λD); J(X,Δ).
 For a smooth complex variety X, an effective Q-divisor D and a log resolution μ:Y→X of D, J(X,D)=μ_*O_Y(K_{Y/X}−⌊μ*D⌋)⊂O_X; it does not depend on the log resolution. Ideals a^λ are treated through a log resolution of a. For a pair (X,Δ) with K_X+Δ Q-Cartier one uses μ_*O_Y(⌈K_Y−μ*(K_X+Δ)⌉) instead.
 
 Built on: Log resolution; Relative canonical divisor; Pullback of a Cartier divisor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MultiplierIdealsOfPairsAndPointSeparation §9.10b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation) (wider); [AlgebraicModuliForArithmeticGeometry §9.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Multiplier ideal (smooth X, effective integral D scaled by rational λ>0)
@@ -156,6 +168,7 @@ Also: MPL function; MPA-function; strictly convex multivalued piecewise linear f
 On an integral tropical manifold (B,P), a multivalued piecewise linear function is a global section of the quotient sheaf MPL_P=PL_P/Aff of piecewise integral affine functions by integral affine functions. It is (strictly) convex if at each vertex v it has a local representative φ_v such that for each maximal cone σ of Σ_v, with l_σ the affine function agreeing with φ_v on σ, φ_v≥l_σ (resp. >) outside σ.
 
 Built on: Piecewise linear function; Integral tropical manifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Multi-valued piecewise affine function (sections of PL_P/Aff; convex and strictly convex ones)
@@ -176,6 +189,7 @@ Also: Nakajima–Grojnowski operator; Creation operator q_{−r}(α); Heisenberg
 For a smooth quasi-projective surface S, r>0 and α∈H^*(S), the creation operator q_{−r}(α) on ⊕_n H^*(S^[n],Q) is the correspondence given by the nested Hilbert scheme of pairs Z⊂Z' in S^[n]×S^[n+r] with I_Z/I_{Z'} supported at a single point x, with α inserted at x through the support map to S, acting by pullback and proper pushforward; the annihilation operators are adjoint up to sign. These generate a Heisenberg algebra action on ⊕_n H^*(S^[n]) with vacuum 1∈H^0(S^[0]).
 
 Built on: Hilbert scheme of points; Algebraic correspondence; Singular cohomology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Nakajima operator (creation operators q_{−1}, q_{−2})
@@ -197,6 +211,7 @@ Also: H^*_Nis; Nisnevich sheaf cohomology.
 For a scheme X and an abelian sheaf F on its small Nisnevich site (e.g. the restriction of a Nisnevich sheaf on Sm_k), H^n_Nis(X,F) is the n-th right derived functor of global sections on the Nisnevich site, i.e. H^n of RΓ(X_Nis,F). For noetherian X of Krull dimension d it vanishes above degree d.
 
 Built on: Nisnevich topology; Derived global sections.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 1 paper (not checked):
 
 - [Jean Fasel, *Suslin’s cancellation conjecture in the smooth case*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0076): as Nisnevich cohomology (coefficients π_d^{A¹}(A^d−0) restricted to X)
@@ -207,6 +222,7 @@ Also: Cohen normalization; Noether–Cohen normalization.
 For a complete noetherian local domain (R,m,k) of dimension d, a Noether–Cohen normalization is an injective local homomorphism A→R from a complete regular local ring, A=k[[x_1,…,x_d]] in equal characteristic or A=C[[x_2,…,x_d]] with C a Cohen ring of k (W(k) for perfect k) in mixed characteristic (0,p), making R a finite A-module, so that the images of the variables (and p) form a system of parameters of R. Existence follows from Cohen's structure theorem, with A and R having the same residue field.
 
 Built on: System of parameters; Regular system of parameters.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Noether–Cohen normalization (A=W(k)[[x_2,…,x_d]]→R with system of parameters (p,x_2,…,x_d) in mixed characteristic, k[[x_1,…,x_d]] in equal characteristic; generically separable choice)
@@ -247,6 +263,7 @@ Also: NHilb; Framed noncommutative Hilbert scheme.
 For the m-loop quiver and d≥0, the noncommutative Hilbert scheme parametrizes tuples (v,X_1,…,X_m) with v∈k^d and X_i∈End(k^d) such that v generates k^d under the X_i (cyclic), modulo GL_d; GL_d acts freely on the cyclic locus and the quotient is a smooth quasi-projective variety, parametrizing left ideals of codimension d in the free algebra k⟨x_1,…,x_m⟩. Equivalently it is the cyclic open substack of the framed representation stack.
 
 Built on: Geometric quotient by a group scheme; Quotient stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Noncommutative Hilbert scheme (three matrices X,Y,Z)
@@ -257,6 +274,7 @@ Also: Linearly nondegenerate variety.
 A closed subvariety X⊂P^N is (linearly) nondegenerate if it is contained in no hyperplane, i.e. its linear span is P^N; equivalently the restriction map H^0(P^N,O(1))→H^0(X,O_X(1)) is injective. This is unrelated to nondegeneracy of the Gauss map.
 
 Built on: Projective variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Nondegenerate projective variety (general)
@@ -267,6 +285,7 @@ Also: nondegenerate stability condition; generic stability condition; general po
 A stability condition θ of type (g,n) is nondegenerate if on every quasi-stable graph every θ-semistable divisor (equivalently admissible line bundle) is θ-stable, i.e. θ lies off all walls where a semistability inequality can become an equality. Then the moduli of θ-stable objects is a fine, proper, smooth compactified universal Jacobian.
 
 Built on: Stability condition for compactified Jacobians; θ-stable line bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Nondegenerate stability condition (small perturbations of θ_tr and θ_K for n≥1)
@@ -277,6 +296,7 @@ Also: Nondegenerate subvariety; Geometrically nondegenerate subvariety.
 An integral closed subvariety X of an abelian variety A is nondegenerate if for every surjective homomorphism of abelian varieties q:A→B one has dim q(X)=min(dim X, dim B); geometrically nondegenerate if this holds after base change to an algebraic closure. For curves this is equivalent to generating A.
 
 Built on: Abelian subvariety generated by a subvariety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Nondegenerate subvariety (integral subvarieties over algebraically closed fields of characteristic zero)
@@ -721,6 +741,7 @@ Also: Perfectoid hull; S_perfd.
 For a p-complete algebra S over a perfectoid ring, its perfectoidization S→S_perfd is the initial map from S to a perfectoid ring when such exists; Bhatt–Scholze construct it from the perfection of relative prismatic cohomology and show that for semiperfectoid S, and for S integral over a perfectoid ring, S_perfd is a discrete perfectoid ring independent of the chosen perfectoid base. In characteristic p it is the colimit perfection of S.
 
 Built on: Integral perfectoid ring.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomology §2.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (wider); [PerfectoidTowers §P8.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidTowers) (narrower); [PrismaticCohomology §2.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower); [PrismaticCohomology §2.27](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (same); [PerfectoidSpaces §P4.15.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Perfectoidization (p-complete finite algebras over perfectoid rings, ordinary (non-derived) output)
@@ -731,6 +752,7 @@ Also: Period dimension of a subvariety; Positive period dimension.
 For a polarizable variation of Hodge structure on a complex algebraic variety S with period map Φ:S^an→Γ\D and an irreducible subvariety Z⊂S, the period dimension of Z is the complex dimension of Φ(Z^an), equivalently the generic rank of the differential of Φ restricted to the smooth locus of Z^an. Z has positive period dimension if it is >0 and zero period dimension if Φ is constant on Z.
 
 Built on: Period map; Complex dimension.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi, Bruno Klingler, Emmanuel Ullmo, *On the distribution of the Hodge locus*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01226-0): as Period dimension (dim_C Φ(Z^an) with Φ arranged proper; HL_pos as union of strict special subvarieties of positive period dimension)
@@ -741,6 +763,7 @@ Also: Microlocal perverse sheaf; Perv_Y.
 On a complex contact manifold Y (via its symplectization), perverse microsheaves form the abelian subsheaf of categories of microsheaves consisting of objects that, in local contact charts identifying an open of Y with an open of P^*X and after allowed contact transformations, are represented by perverse sheaves on X (with the appropriate shift and twist). The resulting stack Perv_Y corresponds to regular holonomic modules over the microdifferential algebroid under the microlocal Riemann–Hilbert correspondence.
 
 Built on: Microsheaf; Perverse sheaf; Holomorphic contact manifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Perverse microsheaf (objects of γ_*μsh_{Ỹ} locally represented by perverse sheaves; contravariant RH identification)
@@ -751,6 +774,7 @@ Also: Perverse sheaf with automorphism; Perv_aut; Monodromic perverse sheaf.
 A pair (F,T) of a perverse sheaf F on X and an automorphism T of F, morphisms being morphisms of perverse sheaves commuting with T. Equivalently (by restriction to X×{1} with a shift by one, monodromy along the positive generator of π_1(C^×)) perverse sheaves on X×C^× whose cohomology is locally constant along the C^× fibres. Vanishing-cycle sheaves with their monodromy are the basic examples.
 
 Built on: Perverse sheaf.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Perverse sheaf with monodromy (C-coefficients, monodromy along the positive generator around zero)
@@ -761,6 +785,7 @@ Also: Phantom category; Universal phantom category; Geometric phantom.
 For a smooth projective variety X, a phantom in D^b Coh(X) is a nonzero admissible subcategory A with K_0(A)=0; some authors additionally require HH_•(A)=0 (and call A a quasi-phantom when K_0(A) is finite with HH_•(A)=0). A is a universal phantom if moreover A⊠D^b Coh(Y)⊂D^b Coh(X×Y) is a phantom for every smooth projective Y.
 
 Built on: Admissible subcategory; Bounded derived category of coherent sheaves; Tensor product of dg categories; Algebraic K-theory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Johannes Krah, *A phantom on a rational surface*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01234-0): as Phantom category (K_0(A)=0 only, no Hochschild-homology condition); Universal phantom category (universal phantom)
@@ -771,6 +796,7 @@ Also: PL space; polyhedral space.
 A piecewise linear space is a Hausdorff space with a sheaf of continuous real-valued functions, locally isomorphic (as a space with a sheaf of functions) to an open subset of a polyhedral set with its sheaf of piecewise linear functions; PL maps are continuous maps pulling PL functions back to PL functions. It may additionally carry a subsheaf L of linear (affine) functions, used for smooth forms and weights.
 
 Built on: Polyhedral complex; Piecewise linear function.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Piecewise linear space (singular and non-pure-dimensional spaces allowed before weights are imposed)
@@ -781,6 +807,7 @@ Also: piecewise polynomial; PP(Σ); strict piecewise polynomial; sPP(Σ).
 For a fan, cone complex or cone stack Σ, a strict piecewise polynomial function is a continuous function on |Σ| whose restriction to each cone is a polynomial with rational coefficients in the integral linear coordinates of that cone, compatibly with face maps; a piecewise polynomial is an element of the colimit over subdivisions, i.e. a function strict on some subdivision. They form a graded Q-algebra; on a log stack X, strict piecewise polynomials on Σ_X are the global sections of Sym^•_Q M̄^gp_X.
 
 Built on: Fan; Cone stack; Subdivision of a cone stack; Piecewise linear function.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Piecewise polynomial function (fans with full-dimensional maximal cones and subdivisions of Σ_{M̄_{g,n}}, as compatible families (f_Γ))
@@ -791,6 +818,7 @@ Also: piecewise smooth analytic form; PS_X^{p,q}.
 On a k-analytic space X a piecewise smooth (p,q)-form is locally a pullback t_f^*α of a piecewise smooth superform α on the tropicalization t_f(U), for toric coordinates f on an open U, two presentations being identified when their restrictions agree after passing to a common refinement of toric coordinates. These glue to a sheaf PS_X^{p,q} containing the Chambert-Loir–Ducros smooth forms.
 
 Built on: Tropicalization map; Piecewise smooth superform; Tropicalization of a Berkovich analytic space; Smooth form on a Berkovich analytic space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Piecewise smooth analytic form (general)
@@ -801,6 +829,7 @@ Also: pws form; PS^{p,q}.
 On a polyhedral set or PL space, a piecewise smooth (p,q)-superform is given, on some locally finite polyhedral subdivision, by smooth superforms on the cells whose restrictions to common faces agree, two such data being identified after common refinement. They form a sheaf PS^{p,q} containing the smooth superforms, with cellwise pullback along PL maps; compact support means compact closed support.
 
 Built on: Superform; Polyhedral complex; Piecewise linear space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Piecewise smooth superform (general)
@@ -811,6 +840,7 @@ Also: RC-graph; Grassmannian pipe dream.
 A pipe dream is a filling of the cells of a staircase or Young diagram by crosses and elbows; following the strands that enter along one boundary through the crosses and turns gives a permutation, and reduced pipe dreams for w index the monomials of the Schubert polynomial. The shape, boundary labelling and direction of travel are conventions; for Grassmannian shapes one fills a Young diagram λ, and the all-crosses filling realizes the Grassmannian permutation of λ.
 
 Built on: Grassmannian permutation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Pipe dream (fillings of a Young diagram, strands from the southeast to the northwest boundary, the paper's Grassmannian-shape convention)
@@ -820,6 +850,7 @@ Needed by 1 paper (not checked):
 Also: Plane curve germ; Formal plane curve germ; Plane branch; Unibranch plane curve germ.  
 A formal (or analytic) plane curve germ is the germ at the origin of the curve defined by a nonzero non-unit f∈K[[x,y]] (or C{x,y}), taken up to units and formal (or analytic) changes of coordinates. It is singular if its multiplicity, the order of f, is at least two, and it is a branch (irreducible, unibranch) if f is irreducible. The embedded germ, and not only its abstract curve, is the datum.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Formal plane curve germ (irreducible singular formal germs over C)
@@ -829,6 +860,7 @@ Needed by 1 paper (not checked):
 Also: 3D partition; Solid Young diagram.  
 A plane partition is an array (π_{i,j})_{i,j≥1} of nonnegative integers with finitely many nonzero entries, weakly decreasing along rows and columns; its size is Σπ_{i,j}. Equivalently it is a finite order ideal (downward-closed subset) of N^3; p_3(d) counts those of size d, with p_3(0)=1.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SymmetricFunctions §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Plane partition (counting function p_3(d))
@@ -859,6 +891,7 @@ Also: Potentially plt pair.
 An effective pair (X,Δ) on a normal variety, with K_X+Δ not assumed Q-Cartier, is of plt type if every point has a neighbourhood U and an effective Q-divisor D on U such that K_U+Δ|_U+D is Q-Cartier and (U,Δ|_U+D) is plt.
 
 Built on: Purely log terminal pair; Log pair; Rational Cartier divisor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ziquan Zhuang, *Direct summands of klt singularities*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01281-1): as Plt type pair (effective rational pairs, local boundary)
@@ -879,6 +912,7 @@ Also: Pointed connected higher stack; Pointed stack; Connected stack; Pointed co
 For a sheaf of spaces X on a site (e.g. a higher stack on affine A-schemes with the fpqc topology), a pointing is a map *→X from the final sheaf, so pointed stacks form the coslice ∞-category under *. X is connected if its sheaf π_0(X), the sheafification of U↦π_0(X(U)), is the final sheaf; for pointed X this is equivalent to the point *→X being an effective epimorphism.
 
 Built on: Infinity-categorical sheaf; Homotopy sheaf of a pointed stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Pointed connected higher stack (fpqc higher stacks over a ring A pointed by Spec A; k-schemes with a rational point)
@@ -889,6 +923,7 @@ Also: U_+; representable motivic space with a disjoint base point.
 For U∈Sm_k, U_+ is the simplicial presheaf T↦Hom_k(T,U)⊔{∗}, simplicially constant and pointed by the added point; pointed maps U_+→Y correspond to Y(U) by Yoneda. A pointed scheme (U,u) instead gives the representable presheaf pointed by u.
 
 Built on: Category of smooth schemes.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jean Fasel, *Suslin’s cancellation conjecture in the smooth case*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0076): as Pointed representable presheaf (general; A^d−0 pointed at (0,…,0,1))
@@ -899,6 +934,7 @@ Also: polyhedral supercurrent; δ-preform.
 A polyhedral current on a polyhedral set (or PL space) is a linear functional on compactly supported piecewise smooth superforms that is locally a locally finite sum Σ_σ α_σ∧[σ,μ_σ], with α_σ smooth superforms and [σ,μ_σ] integration over the cell σ with weight μ_σ, identified after subdivision. On a pure n-dimensional space a (p,q)-coefficient on a codimension-c cell gives tridegree (p,q,c) and bidegree (p+c,q+c).
 
 Built on: Polyhedral complex; Superform; Polyhedral weight; Piecewise smooth superform.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Polyhedral current (sheafified local expressions; no purity or linear structure required to define it)
@@ -909,6 +945,7 @@ Also: weight on a polyhedron; weighted PL space.
 A weight on a d-dimensional polyhedron σ with direction space N_σ is a positive Haar measure on N_σ or, dually, on M_σ=Hom(N_σ,R), equivalently a nonzero element of det N_σ up to sign; it defines integration of (d,d)-superforms over σ. A pure weighted polyhedral complex or PL space carries weights on its top-dimensional cells, compatible under subdivision.
 
 Built on: Polyhedral complex; Piecewise linear space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [TropicalAndBerkovichArithmetic §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Polyhedral weight (real weights, no integral lattice; Haar measure on the dual M_σ)
@@ -919,6 +956,7 @@ Also: Strict polynomial functor (Friedlander–Suslin); Homogeneous polynomial f
 A strict polynomial functor of degree d over a field k is a functor P on finite-dimensional k-vector spaces together with, for all V,W, polynomial maps Hom(V,W)→Hom(P(V),P(W)) of degree ≤d (elements of S^*(Hom(V,W)^∨)⊗Hom(P(V),P(W))) compatible with composition and identities; it is homogeneous of degree d if these maps are homogeneous of degree d. Homogeneous ones form an abelian category P_d (morphisms natural transformations) with tensor products and composition, and evaluation V=k^n gives a polynomial GL_n-representation, an equivalence P_d≃S(n,d)-mod for n≥d.
 
 Built on: Polynomial representation of GL_n.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Polynomial functor (naive definition over an algebraically closed field (Hom maps are polynomial maps), with P_d, composition, tensor products and evaluation on k^n)
@@ -929,6 +967,7 @@ Also: P(E); Schur functor of a vector bundle; Schur functor of a locally free sh
 For a strict polynomial functor P and a locally free sheaf E of finite rank r on a scheme X, P(E) is the locally free sheaf obtained by applying P on local trivializations, with transition functions acting through the polynomial GL_r-representation P(k^r); equivalently the bundle associated to the frame GL_r-torsor of E and that representation. It is functorial in E, compatible with tensor products and composition of functors, and inherits equivariant structures.
 
 Built on: Polynomial functor; Vector bundle; Torsor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ArithmeticVolumesAndIntegralFormsOnUnitaryShimuraVarieties §8.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/ArithmeticVolumesAndIntegralFormsOnUnitaryShimuraVarieties).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Polynomial functor applied to a locally free sheaf (cotangent sheaf of projective space and flag varieties, GL_n-equivariant)
@@ -948,6 +987,7 @@ Needed by 1 paper (not checked):
 Also: Polynomial GL_n-module; Module over the Schur algebra S(n,d).  
 A rational representation of GL_n over a field k is polynomial if its matrix coefficients lie in k[x_ij] (no inverse of the determinant), i.e. it is a comodule over the bialgebra k[M_n] of the matrix monoid; it is homogeneous of degree d if the coefficients are homogeneous of degree d (scalars c act by c^d). Homogeneous polynomial representations of degree d are the modules over the Schur algebra S(n,d).
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ClassicalGroups §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Polynomial representation of GL_n (over a field, homogeneous of degree d)
@@ -958,6 +998,7 @@ Also: Positive lift; Permutation braid.
 For a Coxeter system (W,S) with Artin braid group generated by σ_s (s∈S), the positive lift of w∈W is β(w)=σ_{s_1}⋯σ_{s_ℓ} for any reduced expression w=s_1⋯s_ℓ. It does not depend on the reduced expression (Matsumoto's theorem), and β(ww')=β(w)β(w') when ℓ(ww')=ℓ(w)+ℓ(w').
 
 Built on: Coxeter length.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometricTopology §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Positive braid lift (finite Weyl groups)
@@ -968,6 +1009,7 @@ Also: positivity of an integral tropical manifold.
 An integral tropical manifold (B,P) is positive if κ_{ωρ}≥0 for every edge ω and every codimension-one cell ρ containing ω.
 
 Built on: Monodromy of an integral affine structure; Integral tropical manifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Positive integral tropical manifold (κ_{ωρ}≥0 for all ω⊆ρ)
@@ -978,6 +1020,7 @@ Also: SH^{+,S¹}_*(W); S¹-equivariant symplectic homology; equivariant positive
 S¹-equivariant symplectic homology of a Liouville domain W is the Borel-type equivariant version of SH: the direct limit over Hamiltonians of growing slope of parametrised Floer homology for S¹-invariant data on Ŵ×ES¹ (ES¹=S^∞) modulo S¹. Its positive part is the quotient by the subcomplex of orbits of action below a small ε>0 (the constant orbits), so it is built from Reeb orbits of ∂W; with rational coefficients and c_1^Q(W)=0 it is Q-graded by Conley–Zehnder indices and, under suitable hypotheses, isomorphic to linearised contact homology of ∂W.
 
 Built on: Symplectic homology; Borel construction.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as S^1-equivariant positive symplectic homology (rational coefficients, Q-grading by rational Conley–Zehnder indices)
@@ -988,6 +1031,7 @@ Also: Sheaf with transfers; Nisnevich sheaf with transfers.
 For a ring R, an R-module presheaf with transfers on smooth separated k-schemes is an additive contravariant functor F:Cor_k→R-Mod from Voevodsky's category of finite correspondences; it is a Nisnevich (resp. étale) sheaf with transfers if its restriction along the graph functor Sm_k→Cor_k is a Nisnevich (resp. étale) sheaf. Each smooth X gives the representable sheaf R_tr(X)=Cor_k(−,X)⊗R.
 
 Built on: Finite correspondence; Nisnevich topology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivesAndAlgebraicCycles §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (same); [MotivesAndAlgebraicCycles §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Sheaf with transfers (R-module Nisnevich sheaves with transfers)
@@ -998,6 +1042,7 @@ Also: Fano threefold of index one and Picard rank one.
 A prime Fano threefold is a Fano threefold X with Pic(X)=Z·(−K_X), i.e. of index one and Picard rank one; its genus g is defined by (−K_X)³=2g−2. Smooth ones have g∈{2,…,10,12}; singular (e.g. nodal) versions are fixed by convention.
 
 Built on: Fano variety; Fano index; Intersection number.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Prime Fano threefold (smooth or nodal, genera 4, 6, 8, 10, 12)
