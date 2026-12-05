@@ -317,6 +317,7 @@ Also: Theta class; Θ_{g,n}; Brezin–Gross–Witten class.
 For 2g−2+n>0, Θ_{g,n}=2^{g−1+n}π_*c_{2g−2+n}(E_{g,n})∈H^{2(2g−2+n)}(M̄_{g,n};Q), where π forgets the spin structure on the moduli of spin curves with L^{⊗2}≅ω_C(Σp_i) and E_{g,n}=−Rπ_*(L^∨) is a vector bundle of rank 2g−2+n (fibre H^1(C,L^∨)). The classes form a cohomological field theory without flat unit.
 
 Built on: Moduli space of r-spin curves; Euler class; Gysin pushforward in cohomology; Moduli stack of stable curves; Cohomological field theory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bertrand Eynard, Elba Garcia-Failde, Alessandro Giacchetto, Paolo Gregori, Danilo Lewanski, *Resurgent large genus asymptotics of intersection numbers*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10037): as Theta class (as in the instance, with E_{g,n} described by fibres H^1(C,L^∨)^∨)
@@ -327,6 +328,7 @@ Also: normal fan; inner normal fan; N_τ.
 For a polytope P in a real vector space V, its (inner) normal fan in V^* has, for each nonempty face F of P, the cone σ_F of linear functionals u whose minimum on P is attained on a set containing F; it is a complete fan, rational when P is rational, with σ_F of dimension dim V−dim F. The outer normal fan uses maxima and is its negative.
 
 Built on: Fan; Face of a convex polyhedron; Rational convex polyhedron.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [KloostermanMomentsAndPotentialAutomorphy §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy); [MixedHodgeModulesAndIrregularHodgeTheory §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Normal fan of a polytope (normal fans of lattice polytopes τ in Λ_{τ,R}, minimum or maximum convention)
@@ -337,6 +339,7 @@ Also: Wick ordering; :·:.
 For products of modes of free fields (bosonic Heisenberg modes or fermions), the normally ordered product :a_1⋯a_m: places creation operators (negative modes) to the left of annihilation operators (nonnegative modes, which kill the vacuum) without commutator corrections, with the sign of the permutation for fermions; for fields, :A(z)B(z):=A(z)_+B(z)+B(z)A(z)_−. Normal ordering makes infinite sums of products of modes well defined on Fock spaces; conventions for zero modes and vacuum subtraction vary.
 
 Built on: Heisenberg vertex algebra; Vertex algebra.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineLieAlgebras §A5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Normal ordering (bosonic differential modes with J_0=0, and fermionic bilinears with sign and vacuum subtraction)
@@ -358,6 +361,7 @@ Also: Faltings normalized length; λ_∞.
 Let A_∞ be the union (or completion) of a tower of finite extensions A_n of a d-dimensional complete regular local ring A obtained by adjoining p^n-th roots of a regular system of parameters, so that A_n/m_AA_n has length p^{nd}. For a finitely presented A_∞-module M killed by a power of m_A and descended from a finite-length A_n-module M_n, its normalized length is length(M_n)/p^{nd}, independent of n; it is extended to finitely generated modules by the infimum over finitely presented modules surjecting onto them and to arbitrary modules by the supremum over finitely generated submodules, with values in [0,∞].
 
 Built on: Regular system of parameters; Integral perfectoid ring.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AInfCohomology §AI.6.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Faltings normalized length (modules over the paper's perfectoid parameter tower A_∞^nc, extended to A_∞-modules by restriction)
@@ -379,6 +383,7 @@ Also: Normalized volume; Local volume; vôl.
 For a klt singularity x∈(X,Δ) of dimension n and a valuation v centered at x, the normalized volume is vôl(v)=A_{X,Δ}(v)^n·vol(v) if A_{X,Δ}(v)<∞ and +∞ otherwise; it is invariant under v↦cv. The local volume of the singularity is the infimum of vôl over Val_{X,x}; it is positive, and minimizers exist and are unique up to scaling (theorems).
 
 Built on: Volume of a valuation; Log discrepancy; Kawamata log terminal pair.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Normalized volume (klt log pairs; local volume as infimum, minimizers up to scaling)
@@ -400,6 +405,7 @@ Also: N₁(Z,X); Image of N₁(Z) in N₁(X).
 For a projective variety (or proper scheme) X over a field and a closed subvariety i:Z↪X, N₁(Z,X)⊆N₁(X) is the image of the proper pushforward i_*:N₁(Z)→N₁(X) of real one-cycles modulo numerical equivalence, i.e. the ℝ-linear span in N₁(X) of the classes of the integral curves contained in Z.
 
 Built on: Numerical equivalence; Chow functoriality; Cone of curves.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [C. Casagrande, *Fano 4-folds with \(b_{2}>12\) are products of surfaces*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01236-6): as Numerical curve subspace (closed reduced subvarieties, chiefly prime divisors, of a smooth Fano 4-fold)
@@ -410,6 +416,7 @@ Also: N_1(X); N_1(X/S); Numerical class of a curve; Space of 1-cycles modulo num
 For a proper scheme X over a field (or proper X→S), two real 1-cycles (finite R-combinations of integral proper curves, contracted over S in the relative case) are numerically equivalent if they have the same intersection number with every Cartier divisor. N_1(X)_R is the quotient: it is dual to N^1(X)_R under the intersection pairing and finite-dimensional by the theorem of the base. The class of a curve is its image.
 
 Built on: Intersection number; Real Cartier divisor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (wider); [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Eric Jovinelly, Brian Lehmann, Eric Riedl, *Optimal bounds in Bend-and-Break*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10033): as Numerical equivalence of curves (absolute N_1(X)_R of a proper variety)
@@ -441,6 +448,7 @@ Also: PM(τ); piecewise multiplicative map; s=(s_{ωτ}); lifting condition.
 For an integral tropical manifold (B,P), PM(τ) is the group of C^×-valued functions on the integral points of the localized fan τ^{-1}Σ_v that restrict to monoid homomorphisms on each maximal cone, compatibly on overlaps (equivalently toric automorphisms of V(τ)=Spec C[τ^{-1}Σ_v]). Open gluing data are families s=(s_{ωτ}), s_{ωτ}∈PM(τ) for ω⊆τ, with s_{ττ}=1 and s_{ωρ}=s_{τρ}·s_{ωτ}|_ρ; two are cohomologous if they differ by a coboundary t_τ(t_ω|_τ)^{-1}, and the lifting condition imposes compatibility with the monodromy.
 
 Built on: Integral tropical manifold; Monoid ring of a fan; Monodromy of an integral affine structure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Piecewise multiplicative map and open gluing data (open gluing data with the lifting condition and trivial obstruction class)
@@ -451,6 +459,7 @@ Also: Positroid stratum; Open positroid cell.
 For f∈B_{k,n}, the open positroid variety Π°_f⊂Gr(k,n) consists of the row spaces of full-rank k×n matrices whose n-periodically extended columns A_i satisfy f(i)=min{j≥i: A_i∈span(A_{i+1},…,A_j)}, with its reduced locally closed structure. It is the projection of an open Richardson variety of the flag variety, and equals an intersection of n cyclically rotated Schubert cells; the top stratum Π°_{k,n} is where all cyclically consecutive maximal minors are nonzero.
 
 Built on: Bounded affine permutation; Schubert cell; Open Richardson variety; Flag variety of a reductive group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Open positroid variety (general, over C, with the top stratum Π°_{k,n})
@@ -461,6 +470,7 @@ Also: Φ: sPP(Σ)→CH^*_op; piecewise polynomial to Chow map.
 For a log smooth stack X with tropicalization Σ_X (e.g. a toroidal embedding or a toric variety), there is a ring homomorphism Φ from strict piecewise polynomials on Σ_X to the operational Chow ring CH^*_op(X)_Q sending a strict piecewise linear function α to c_1(O_X(α)) (for simplicial Σ, the Courant function of a ray to its boundary divisor class) and extended multiplicatively; for toric varieties it is Payne’s isomorphism with equivariant Chow cohomology followed by forgetting equivariance. Compatibility with pullback along subdivisions gives Φ:PP(Σ_X)→logCH^*(X).
 
 Built on: Piecewise polynomial function on a cone stack; Bivariant Chow group; Logarithmic Chow ring; Logarithmic modification; Chern class; Piecewise linear function.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Piecewise polynomial to Chow map (sPP(Σ̃)→CH^*_op(M̃) for log modifications of M̄_{g,n}, and PP(Σ_{M̄_{g,n}})→logCH^*(M̄_{g,n}))
@@ -470,6 +480,7 @@ Needed by 1 paper (not checked):
 For a connected reductive group G with maximal torus T and Borel subgroup B⊃T, the opposite Borel subgroup B^- is the unique Borel subgroup containing T with B∩B^-=T. Its roots are the negatives of those of B, and B^-=ẇ_0Bẇ_0^{-1} for the longest Weyl group element w_0.
 
 Built on: Relative Weyl group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GroupSchemesOverABase §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Opposite Borel subgroup (complex semisimple groups)
@@ -480,6 +491,7 @@ Also: Virtual Euler characteristic; Stacky Euler characteristic; Harer–Zagier 
 For a finite-type Deligne–Mumford stack or orbifold X admitting a finite étale cover Y→X by a space (or a group Γ with a torsion-free finite-index subgroup Γ′ of finite type), the orbifold Euler characteristic is the rational number χ^orb(X)=χ(Y)/deg(Y→X) (resp. χ(Γ′)/[Γ:Γ′]), independent of the cover. It weights points by reciprocal stabilizer orders (χ^orb([M/G])=χ(M)/|G| for a finite group G), unlike the Euler characteristic of the coarse space; for M_g it equals the virtual Euler characteristic of the mapping class group.
 
 Built on: Deligne–Mumford stack; Topological Euler characteristic; Moduli stack of smooth pointed curves.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FinitenessAndDualityOfGroups §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FinitenessAndDualityOfGroups) (narrower); [FuchsianOrbifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Orbifold Euler characteristic (χ_orb(M_g), g≥2, via a torsion-free finite-index level cover)
@@ -512,6 +524,7 @@ Also: Forward orbit; O_f(x); Zariski dense orbit.
 For a variety X over a field k, a rational self-map f:X⇢X and x∈X(k), the forward orbit is O_f(x)={f^n(x):n≥0}; it is well defined if f is defined at f^n(x) for every n≥0, which is automatic for endomorphisms. The orbit is Zariski dense if its Zariski closure is X.
 
 Built on: Algebraic variety.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, *The existence of Zariski dense orbits for endomorphisms of projective surfaces*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1004): as Orbit of a point under a self-map of a variety (k-points of varieties under rational self-maps and endomorphisms; Zariski density)
@@ -522,6 +535,7 @@ Also: ord_E(a); Valuation of an ideal.
 For a valuation v of the function field of X with center on X (e.g. v=ord_E for a prime divisor E over X) and a nonzero coherent ideal a, v(a)=min{v(h): h∈a_ξ} at the center ξ, equivalently computed on any generating set; for E on a model f:Y→X, ord_E(a) is the coefficient of E in the divisor of aO_Y. It extends to ℝ-ideals by ord_E(∏a_i^{r_i})=Σr_i ord_E(a_i).
 
 Built on: Prime divisor over a variety; R-ideal.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ResolutionOfSingularitiesCharacteristicZero §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ResolutionOfSingularitiesCharacteristicZero) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yusuke Nakamura, Kohsuke Shibata, *A counterexample to the PIA conjecture for minimal log discrepancies*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0057): as Order of an ideal (divisorial valuations ord_E and ℝ-ideals)
@@ -532,6 +546,7 @@ Also: ord_I; contact order; order function of a Cartier divisor ord_D.
 For a quasi-coherent ideal sheaf I on a scheme or algebraic stack Y and an arc φ:Spec K[[t]]→Y, ord_I(φ)∈N∪{∞} is the t-adic order of the ideal φ^*I·K[[t]], i.e. the n with φ^*I·K[[t]]=(t^n), and ∞ if it is zero. For an effective Cartier divisor D, ord_D=ord_{O(−D)}, and for D=D_+−D_− one sets ord_D=ord_{D_+}−ord_{D_−} where both are finite.
 
 Built on: Arc space; Quasi-coherent sheaf; Cartier divisor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Matthew Satriano, Jeremy Usatine, *Crepant resolutions of log-terminal singularities via Artin stacks*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0021): as Order function of an ideal sheaf along arcs (ideal sheaves and Cartier divisors on schemes and Artin stacks)
@@ -542,6 +557,7 @@ Also: Contact order of an arc; Order of an arc along a divisor; ord_γ(D).
 For an arc γ:Spec K[[t]]→X and an effective Cartier divisor D with local equation f near γ(0), ord_γ(D)=ord_t(γ*f)∈N∪{∞}, the t-adic order of the pulled-back power series (∞ when γ*f=0). It is independent of the local equation, since units pull back to units; for an ideal sheaf take the minimum over local generators.
 
 Built on: Arc space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Order of contact (effective Cartier divisors; for plane curves ord_t f(x(t),y(t)))
@@ -551,6 +567,7 @@ Needed by 1 paper (not checked):
 Also: orientation in a graph complex; edge ordering up to sign; det of the edge set.  
 In Kontsevich-type graph complexes an orientation of a graph is a generator of a one-dimensional orientation line: in the even-edge convention a total ordering of (a specified set of) the edges up to even permutations, i.e. a generator of det(R^E); in the odd convention an ordering of the vertices together with directions of the edges (or an ordering of half-edges), up to sign. The complex is spanned by oriented graphs modulo isomorphism and (Γ,−o)=−(Γ,o), so graphs with an orientation-reversing automorphism vanish.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivicStructuresInModuliOfCurves §10.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Payne, Thomas Willwacher, *Weight 2 compactly supported cohomology of moduli spaces of curves*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0003): as Orientation of a graph in a graph complex (total ordering of the structural edges up to sign)
@@ -590,6 +607,7 @@ Needed by 1 paper (not checked):
 Also: p-core; core_p(λ).  
 For a partition λ and an integer p≥2, a rim p-hook of λ is a connected set of p boxes on the rim (boxes (i,j) of λ with (i+1,j+1)∉λ) whose removal leaves a partition. The p-core of λ is the partition obtained by successively removing rim p-hooks until none can be removed; it does not depend on the choices made.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as p-core of a partition (p a prime)
@@ -621,6 +639,7 @@ Also: p-primary torsion sheaf; J[p^∞]; p-primary torsion subgroup; μ_{p^∞}.
 For a sheaf of abelian groups J on a site (e.g. a commutative group scheme or rigid group) and a prime p, J[p^n]=ker([p^n]:J→J) and the p-power torsion subsheaf is J[p^∞]=colim_n J[p^n]=∪_n J[p^n]. For J=G_m it is μ_{p^∞}, the sheaf of p-power roots of unity.
 
 Built on: Multiplicative group sheaf.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AbelianSchemesAndArithmeticModuli §A4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as p-primary torsion sheaf (J[p^∞] of the regular centralizer and μ_{p^∞}; P[p^∞]=ν*R¹f_ét,*J[p^∞])
@@ -641,6 +660,7 @@ Also: pardeg.
 For a parabolic vector bundle E with flags E_{ij} and weights α_{ij} at the points x_j, pardeg(E)=deg(E)+Σ_jΣ_iα_{ij}dim(E_{ij}/E_{i+1,j}). It reduces to the ordinary degree when all weights vanish.
 
 Built on: Parabolic vector bundle; Degree of a line bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Geometric local systems on very general curves and isomonodromy*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1038): as Parabolic degree (general)
@@ -651,6 +671,7 @@ Also: Quasi-parabolic Higgs bundle; Higgs bundle with flags.
 For a curve C with marked points (fixed or varying) and a line bundle D, a parabolic D-twisted Higgs bundle is a Higgs bundle (E,θ) with a flag (quasi-parabolic structure) F_• in each marked fibre E_x preserved by θ_x (weakly parabolic; strongly parabolic if θ_x(F_i)⊂F_{i+1}); for principal G-bundles it is a reduction to a parabolic subgroup at x compatible with θ. Optional parabolic weights define parabolic slope stability.
 
 Built on: Higgs bundle; Slope stability; Torsor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, *The $P=W$ conjecture for $\mathrm{GL}_n$*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.3): as Parabolic Higgs bundle (complete flag at a varying point x preserved by θ_x, no weights, stability of the underlying Higgs bundle)
@@ -661,6 +682,7 @@ Also: Parabolic induction of character sheaves; Geometric Harish-Chandra inducti
 For a parabolic subgroup P⊂G with Levi quotient L, the correspondence L/L ← P/P → G/G of adjoint quotient stacks defines parabolic induction Ind=p_!q^* (pullback along q, proper pushforward along p) from sheaves on L/L to sheaves on G/G; it preserves nilpotent singular support. Conventions differ in shifts and in using p_* (equal to p_! since p is proper on these quotients).
 
 Built on: Levi subgroup; Quotient stack; Direct image with proper support.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Penghui Li, David Nadler, Zhiwei Yun, *Functions on the commuting stack via Langlands duality*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.5): as Parabolic induction of character sheaves (between Levi quotients L_J of parahorics)
@@ -671,6 +693,7 @@ Also: Parabolic semistability; Parabolic slope; Mehta–Seshadri stability.
 The parabolic slope of a parabolic bundle of positive rank is parμ(E)=pardeg(E)/rank(E). E is parabolic semistable (resp. stable) if parμ(F)≤parμ(E) (resp. <) for every proper nonzero subbundle F with its induced parabolic structure. By Mehta–Seshadri, stable parabolic bundles of parabolic degree zero correspond to irreducible unitary representations of π_1(C∖D) with prescribed local monodromy.
 
 Built on: Parabolic degree; Parabolic vector bundle; Slope stability.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Geometric local systems on very general curves and isomonodromy*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1038): as Parabolic semistability (parabolic semistability of nonzero parabolic bundles); Parabolic slope (the parabolic slope pardeg/rank)
@@ -681,6 +704,7 @@ Also: Parabolic bundle; Vector bundle with parabolic structure.
 On a smooth projective curve C with distinct points x_1,…,x_m, a parabolic vector bundle is a vector bundle E with, at each x_j, a strictly decreasing flag E_{x_j}=E_{1j}⊋E_{2j}⊋⋯⊋E_{n_j+1,j}=0 of the fibre and real weights 0≤α_{1j}<⋯<α_{n_jj}<1. Subbundles and quotients inherit the induced flags and weights (a step of the induced flag receives the largest weight among the original steps inducing it); equivalent formulations use real-indexed filtered sheaves (Simpson) or orbifold bundles for rational weights.
 
 Built on: Vector bundle.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Geometric local systems on very general curves and isomonodromy*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1038): as Parabolic vector bundle (general, with the stated inheritance convention for sub- and quotient bundles)
@@ -691,6 +715,7 @@ Also: tropical map; balanced piecewise integral affine map; multiplicity of an e
 A parametrized tropical curve in N_R=N⊗R (N a lattice) is a pair (Γ,h) of an abstract tropical curve Γ and a continuous map h:Γ→N_R that is integral affine on each edge and leg (its slope along a unit-speed parametrisation is a constant vector of N) and balanced: at every vertex the outgoing slopes sum to zero. The multiplicity (weight) of an edge is the integral length of its slope, edges of slope zero are contracted, and the curve is stable if Γ is.
 
 Built on: Tropical curve; Balancing condition.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Parametrized tropical curve (general)

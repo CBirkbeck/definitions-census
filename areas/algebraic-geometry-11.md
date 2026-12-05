@@ -8,6 +8,7 @@ Also: Prime tensor ideal; Prime tt-ideal.
 A thick tensor ideal P of a tensor triangulated category is prime if it is proper (the unit 1 is not in P) and X⊗Y∈P implies X∈P or Y∈P.
 
 Built on: Thick tensor ideal.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Prime tensor ideal (general)
@@ -29,6 +30,7 @@ Also: O_0.
 The principal block O_0 is the full subcategory of category O of modules on which the centre of U(g) acts with the generalized central character χ_0 of the trivial module. It is a block whose simple objects are L(w·0) and which contains the Verma modules M(w·0)=M(wρ−ρ), w∈W.
 
 Built on: Category O.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SpringerResolutionAndCharacteristicCycles §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Principal block (general)
@@ -61,6 +63,7 @@ Also: Pro-finite-étale vector bundle; Pro-finite-étale G-bundle; Pro-finite-é
 For a connected rigid space X with universal pro-finite-étale cover X̃→X, a rigid group G and a perfectoid base S, a v-G-bundle on X×S is pro-finite-étale if it is trivialized by a cover of the form X̃×S′→X×S with S′→S a v-cover, equivalently its pullback to X̃×S comes from a G-torsor on S. For G=GL_n these are the pro-finite-étale v-vector bundles.
 
 Built on: Torsor; Universal pro-finite-étale cover; v-sheaf; v-cover.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as Pro-finite-étale bundle (v-G-bundles and v-vector bundles on X×S for a p-adic curve X)
@@ -91,6 +94,7 @@ Also: Product map A_{g1}×…×A_{gl}→A_g; Product locus; [A_1×A_{g−1}].
 For a partition g=g_1+…+g_l, the product map A_{g_1}×…×A_{g_l}→A_g sends principally polarized abelian varieties (A_i,λ_i) to (∏A_i, product polarization); it is finite onto the closed product locus, of codimension Σ_{i<j}g_ig_j (g−1 for A_1×A_{g−1}), and its class in CH^*(A_g)_Q is the pushforward of the fundamental class.
 
 Built on: Siegel moduli problem; Principally polarized abelian variety; Chow functoriality; Chow ring.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AbelianSurfacesModularity §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSurfacesModularity).  
 Needed by 1 paper (not checked):
 
 - [Samir Canning, Dragos Oprea, Rahul Pandharipande, *Tautological and non-tautological cycles on the moduli space of Abelian varieties*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01367-4): as Product locus (A_1×A_{g−1}→A_g with class in CH^{g−1}(A_g), and general partitions)
@@ -101,6 +105,7 @@ Also: Pro-finite group scheme; Inverse limit of finite group schemes.
 An affine group scheme G over a field k is profinite if it is the limit (in affine group schemes) of a cofiltered system of finite group schemes; equivalently its Hopf algebra O(G) is the filtered union of its finite-dimensional sub-Hopf-algebras.
 
 Built on: Finite group scheme.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Profinite group scheme (over a field)
@@ -110,6 +115,7 @@ Needed by 1 paper (not checked):
 Also: Embedded projective variety.  
 A projective variety over a field k is an integral closed subscheme X⊂P^N_k, i.e. X=Proj(k[x_0,…,x_N]/p) for a homogeneous prime ideal p not containing the irrelevant ideal; singular varieties are allowed, and when the embedding is part of the data X is an embedded projective variety. A projective k-scheme more generally is one admitting a closed immersion into some P^N_k.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DynamicalDegreesOfRationalMaps §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (same).  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Projective variety (embedded, possibly singular)
@@ -120,6 +126,7 @@ Also: Projective cotangent bundle; P*X.
 For a complex manifold (or smooth variety) X, P^*X=(T^*X∖0_X)/C^× is the bundle of lines of nonzero covectors, i.e. the projectivization of T^*X in the lines convention. The tautological 1-form λ descends to an O(1)-valued contact form, making P^*X a holomorphic contact manifold whose symplectization is T^*X∖0_X; the 1-jet space J^1X=T^*X×C with contact form dt−λ embeds openly in P^*(X×C).
 
 Built on: Cotangent bundle; Projective bundle; Holomorphic contact manifold; Symplectization.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Projectivized cotangent bundle (complex manifolds, with canonical contact structure and the J^1X model)
@@ -141,6 +148,7 @@ Also: Family of compact complex manifolds; Proper holomorphic submersion; Comple
 A proper holomorphic family of compact complex manifolds is a proper surjective holomorphic submersion π:X→B of complex manifolds (more generally a smooth proper morphism to a connected complex space B), whose fibres X_b=π^{−1}(b) are compact complex manifolds. By Ehresmann's theorem it is C^∞ locally trivial, so all fibres over a connected base are diffeomorphic; chains of such families define deformation equivalence.
 
 Built on: Complex analytic space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ComplexComparisonPartII §C5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII); [K3Surfaces §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces).  
 Needed by 1 paper (not checked):
 
 - [Olivier Debarre, Daniel Huybrechts, Emanuele Macrì, Claire Voisin, *Computing Riemann–Roch polynomials and classifying hyper-Kähler fourfolds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1016): as Proper holomorphic family (submersion of complex manifolds with connected base)
@@ -160,6 +168,7 @@ Also: Green's property N_p; N_p condition.
 A globally generated line bundle L on a projective variety X satisfies N_p (p≥0) if, writing S=Sym H⁰(X,L) and R=⊕_kH⁰(X,L^k), the minimal graded free resolution E_• of R over S has E_0=S (L normally generated) and E_i=⊕S(−i−1) for 1≤i≤p. Equivalently Tor_i^S(R,C)_d=0 for 0≤i≤p and d≥i+2, i.e. vanishing of Koszul cohomology K_{i,q}(X,L) for 0≤i≤p, q≥2. N_0 is projective normality and N_1 adds generation of the ideal by quadrics.
 
 Built on: Section ring; Relatively globally generated line bundle; Minimal graded free resolution.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Purnaprajna Bangere, Justin Lacini, *Syzygies of adjoint linear series on projective varieties*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0035): as Property N_p (line bundles on smooth complex projective varieties, e.g. adjoint bundles K_X+mA)
@@ -169,6 +178,7 @@ Needed by 1 paper (not checked):
 Also: PAC field.  
 A field k is pseudo-algebraically closed if every nonempty geometrically integral variety over k has a k-rational point (equivalently, every geometrically integral affine curve over k does).
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [János Kollár, Zhiyu Tian, *Stable maps of curves and algebraic equivalence of 1-cycles*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0045): as Pseudo-algebraically closed field (general)
@@ -179,6 +189,7 @@ Also: Isomorphism in codimension one; Pseudo-isomorphism.
 A birational map φ:X⇢Y is an isomorphism in codimension one (a pseudo-isomorphism) if Ex(φ)⊂X and Ex(φ^{-1})⊂Y both have codimension at least two; equivalently φ restricts to an isomorphism between open subsets whose complements have codimension at least two. A pseudo-automorphism is such a birational self-map X⇢X; they form a subgroup of Bir(X).
 
 Built on: Exceptional locus of a birational map; Codimension; Birational automorphism group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII).  
 Needed by 1 paper (not checked):
 
 - [Hsueh-Yung Lin, Evgeny Shinder, *Motivic invariants of birational maps*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.6): as Pseudo-automorphism (birational self-maps)
@@ -189,6 +200,7 @@ Also: Pseudo-regularization.
 A birational self-map φ∈Bir(X) is pseudo-regularizable if there are a variety X′ (possibly singular and non-projective) and a birational map α:X⇢X′ such that αφα^{-1} is a pseudo-automorphism of X′; it is regularizable if αφα^{-1} can be taken to be a regular automorphism.
 
 Built on: Pseudo-automorphism; Birational automorphism group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hsueh-Yung Lin, Evgeny Shinder, *Motivic invariants of birational maps*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.6): as Pseudo-regularizable birational map (general, X′ allowed singular and non-projective)
@@ -199,6 +211,7 @@ Also: Weil pullback under finite maps.
 For a finite surjective morphism f:Y→X of normal integral noetherian schemes and a prime divisor D on X with generic point ξ, f^*D=Σ_E e_E·E, summed over the prime divisors E of Y mapping onto D, where e_E is the ramification index of the extension of discrete valuation rings O_{X,ξ}→O_{Y,E}; it extends linearly to Z-, Q- and R-coefficients. It agrees with Cartier pullback on (Q-)Cartier divisors and is compatible with composition, so it passes to colimits over finite covers.
 
 Built on: Weil divisor; Pullback of a Cartier divisor; Rational Cartier divisor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FuchsianOrbifolds §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifolds); [FunctionFieldArithmetic §From Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic); [EllipticKTheory §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticKTheory).  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Pullback of a Weil divisor under a finite morphism (finite dominant maps of normal domains, rational coefficients, colimit over finite subextensions of R⁺)
@@ -209,6 +222,7 @@ Also: Induced foliation; Transformed foliation; σ^{-1}F; f_*F.
 For a dominant rational map σ:Y⇢X of normal varieties and a foliation F on X, the pulled back foliation σ^{−1}F is the saturation in T_Y of the subsheaf which, on a dense open set where σ is a smooth morphism, consists of the vector fields whose image under dσ:T_Y→σ^*T_X lies in σ^*F; its rank is rank F+dim Y−dim X. For a birational map f:X⇢X' the transformed foliation is f_*F=(f^{−1})^{−1}F.
 
 Built on: Foliation; Tangent sheaf; Birational morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Paolo Cascini, Calum Spicer, *On the MMP for rank one foliations on threefolds*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10013): as Pulled back foliation (pullback along birational morphisms and transform under birational maps)
@@ -219,6 +233,7 @@ Also: Puncturing; Punctured curve; Punctured log structure.
 Let C→W be a log curve whose log structure is M_C=M_{C,0}⊕_{O^×}P, with P the part generated at the marks. A puncturing along some marks is a fine sub-log structure M_{C°}⊂M_{C,0}⊕_{O^×}P^gp containing M_C such that every section (m,p) of M_{C°} not in M_C satisfies α(m)=0, the structure map being α on M_C and zero on the new sections. The punctured curve C°→W is fine but in general neither log smooth nor saturated, and permits negative contact orders at punctured points.
 
 Built on: Log curve; Log structure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Mark Gross, Bernd Siebert, *Intrinsic mirror symmetry*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1066): as Puncturing (general)
@@ -229,6 +244,7 @@ Also: Purity; Pure of weight w; Pure mixed Hodge structure.
 A mixed Hodge structure (V,W,F) is pure of weight n if Gr^W_kV=0 for k≠n; a mixed Hodge module M is pure of weight w if Gr^W_kM=0 for k≠w. A complex K∈D^b(MHM(X)) is pure of weight w if each cohomology object H^iK (for the MHM t-structure) is pure of weight w+i; for X a point this is a complex of mixed Hodge structures with H^iK pure of weight w+i.
 
 Built on: Mixed Hodge module; Derived category of an abelian category; Mixed Hodge structure on algebraic cohomology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (same); [MixedHodgeModulesAndIrregularHodgeTheory §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower); [MixedHodgeModulesAndIrregularHodgeTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Purity (weight zero (H^i pure of weight i), for mixed Hodge structures, MHM complexes and Borel–Moore homology)
@@ -239,6 +255,7 @@ Also: pure formal dimension; formal dimension; pure codimension of a closed form
 A locally noetherian formal scheme is pure of (formal) dimension d if, for every affine open Spf A, every irreducible component of Spec A has Krull dimension d; a closed formal subscheme of a pure d-dimensional one has pure codimension r if it is pure of dimension d−r. A special formal scheme flat over a DVR and pure of formal dimension d has generic fibre pure of dimension d−1.
 
 Built on: Formal scheme; Special formal scheme; Dimension of a Berkovich analytic space; Generic fiber of a formal scheme.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchemeKTheoryOperationsPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Pure formal dimension (special formal schemes)
@@ -269,6 +286,7 @@ Also: Chow motive; Numerical motive; Motive modulo an adequate equivalence; A-Ch
 Given an adequate equivalence relation on cycles, or more generally an oriented cohomology theory A, the category of pure (A-)motives over k is obtained from the category of correspondences between smooth projective k-varieties (contravariantly Hom(X,Y)=A^{dim Y}(X×Y), composition by pull back, multiply, push forward) by adjoining images of idempotents and formally inverting the reduced motive of P¹. Objects are triples (X,p,n); products of varieties give the tensor product. Chow motives (rational equivalence, any coefficients), numerical motives and Vishik's isotropic motives are cases.
 
 Built on: Algebraic correspondence; Tensor inversion; Lefschetz motive; Oriented cohomology theory.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MotivesAndAlgebraicCycles §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [MotivesAndAlgebraicCycles §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [MotivesAndAlgebraicCycles §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Chow motive (A-Chow motives for an oriented theory A, incl. mod-p Chow, isotropic and numerical); Numerical Chow motive (numerical motives for A=CH/p with the mod-p degree pairing)
@@ -311,6 +329,7 @@ Also: Generically purely inseparable morphism.
 A dominant generically finite morphism f:Y→X of integral schemes (e.g. varieties) is (generically) purely inseparable if the function field extension k(Y)/k(X) is purely inseparable, i.e. every element of k(Y) has a p^e-th power in k(X); in characteristic zero this means birational. It is to be distinguished from the scheme-theoretic radicial (universally injective) morphisms of EGA.
 
 Built on: Generically finite rational map.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomologyPartII §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Purely inseparable morphism (generically finite dominant morphisms of integral varieties, as in quasi-resolutions after Chatzistamatiou–Rülling)
@@ -320,6 +339,7 @@ Needed by 1 paper (not checked):
 Also: Rational function field extension.  
 A field extension E/F is purely transcendental if E=F(S) for some subset S⊂E algebraically independent over F (S possibly infinite), i.e. E is F-isomorphic to the fraction field of the polynomial ring F[x_s : s∈S]. Every extension has a transcendence basis S, but E is purely transcendental only when E equals F(S) for one such S.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [QuadraticFormInvariantsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuadraticFormInvariantsPartII); [K3BlochGroups §4.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3BlochGroups).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Purely transcendental extension (arbitrary, possibly infinite, transcendence bases)
@@ -330,6 +350,7 @@ Also: elliptic Gysin map; elliptic pushforward; elliptic pullback; restriction t
 For an equivariant map f:X→Y, pullback is the induced morphism E_G(X)→E_G(Y) with the adjunction F→f_*f^*F on sheaves. For a proper complex-oriented f between smooth varieties with virtual normal bundle N_f=f^*TY−TX, the pushforward is a map f_*(Θ(−N_f)⊗f^*F)→F (Thom isomorphism followed by the Pontryagin–Thom collapse), defined for non-proper f on sections with proper support over Y; for a closed embedding i, i^*i_* is multiplication by the elliptic Euler class ϑ(N_i).
 
 Built on: Equivariant elliptic cohomology; Elliptic Thom sheaf.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Pushforward in elliptic cohomology (general, including restriction to fixed points)
@@ -340,6 +361,7 @@ Also: q-analogue of the factorial.
 The q-factorial is [n]_q!=∏_{j=1}^n[j]_q∈Z[q], with [0]_q!=1. It specializes to n! at q=1 and counts complete flags in F_q^n.
 
 Built on: q-integer.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HabiroCyclotomicCompletions §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HabiroCyclotomicCompletions) (same); [SymmetricFunctions §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (same).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as q-factorial (general)
@@ -350,6 +372,7 @@ Also: Q-Gorenstein smoothing; T-singularity; Wahl singularity; Cyclic quotient s
 A deformation X→S of a Q-Gorenstein variety X_0 is Q-Gorenstein if some multiple of K_{X/S} is Cartier and compatible with restriction to fibres; over a smooth curve this says K_X is Q-Cartier on the total space. A Q-Gorenstein smoothing has smooth general fibre. For surfaces, the quotient singularities with Q-Gorenstein smoothings are the T-singularities: Du Val singularities and cyclic quotients (1/dn²)(1,dna−1) with gcd(a,n)=1. The case d=1 is a Wahl singularity, smoothed by (xy=z^n+t)/μ_n.
 
 Built on: Q-Gorenstein scheme; Canonical divisor; Smoothing of a variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as Q-Gorenstein smoothing (Wahl singularities (1/n²)(1,an−1) and their one-parameter Q-Gorenstein smoothings)
@@ -359,6 +382,7 @@ Needed by 1 paper (not checked):
 Also: q-number; q-analogue of an integer.  
 For n≥1, [n]_q=1+q+⋯+q^{n−1}∈Z[q], and [0]_q=0. It equals (q^n−1)/(q−1) for q≠1 and n at q=1, as a polynomial.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PrismaticCohomologyPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (wider); [HabiroCyclotomicCompletions §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HabiroCyclotomicCompletions) (same); [SymmetricFunctions §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (same); [PrismaticCohomology §0.77](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (wider).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as q-integer (general)
@@ -369,6 +393,7 @@ Also: Rational linear equivalence; ∼_Q; R-linear equivalence.
 Two Q-divisors D,D′ on a normal variety X are Q-linearly equivalent, D∼_QD′, if m(D−D′) is the principal divisor of a rational function for some positive integer m, equivalently D−D′ is a finite Q-linear combination of principal divisors. Relative versions over a base U allow adding pullbacks of Q-Cartier divisors from U, and R-linear equivalence uses real combinations.
 
 Built on: Q-divisor; Divisor class group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Rational linear equivalence (Q-Weil divisors on normal varieties)

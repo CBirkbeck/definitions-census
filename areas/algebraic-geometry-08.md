@@ -310,6 +310,7 @@ Also: Homological equivalence of cycles; ℓ-adic homological equivalence.
 Given a cycle class map cl to a Weil cohomology theory (for instance rational ℓ-adic cohomology), two algebraic cycles of the same codimension on a smooth projective variety are homologically equivalent if their difference has cycle class zero. With rational coefficients the classes modulo homological equivalence form the image of cl; a priori the relation depends on the chosen cohomology (e.g. on ℓ), and it implies numerical equivalence (a theorem).
 
 Built on: Cycle class map; Chow group; Numerical equivalence.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivesAndAlgebraicCycles §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (wider).  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, *Numerical spectrums control cohomological spectrums*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0080): as Homological equivalence (ℓ-adic homological equivalence with rational coefficients)
@@ -320,6 +321,7 @@ Also: Realization functor of relative Chow motives; Corti–Hanamura realization
 For a complex quasi-projective base B, the realization functor CHM(B)→D^b_c(B,Q) sends (f:X→B,p,m) to the direct summand of Rf_*Q_X[2m] (with the matching Tate twist) cut out by the action of p, where a relative correspondence acts through its cycle class in Borel–Moore homology of X×_B Y, identified with a morphism group between the pushforwards. It is compatible with composition, and idempotents split in D^b_c(B).
 
 Built on: Relative Chow motive; Cycle class map; Bounded constructible derived category; Derived direct image.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Homological realization (relative Chow motives over a smooth complex base to D^b_c(B,Q))
@@ -330,6 +332,7 @@ Also: Homotopy group sheaf; π_n(X,*); Homotopy sheaf; Homotopy group scheme (re
 For a pointed sheaf of spaces (X,x) on a site and n≥0, π_n(X,x) is the sheafification of U↦π_n(X(U),x|_U); it is a sheaf of pointed sets for n=0, of groups for n≥1 and of abelian groups for n≥2. On the fpqc site of affine schemes over a base, when π_n(X,x) is representable by a group scheme it is called the n-th homotopy group scheme of X.
 
 Built on: Infinity-categorical sheaf; ∞-category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EnhancedDerivedSheaves §E2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [SchemeKTheoryOperations §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations); [VirtualFundamentalClass §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Homotopy sheaf of a pointed higher stack (fpqc sheaves on affine A-schemes; representable case = homotopy group scheme)
@@ -339,6 +342,7 @@ Needed by 1 paper (not checked):
 Also: Hook; Hook shape (a,1^b).  
 A hook partition is a partition of the form (a,1^b) with a≥1 and b≥0, i.e. one whose Young diagram consists of a single row and a single column sharing their first box.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SymmetricFunctions §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (same).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Hook partition (hooks (a,1^b); the paper also uses two-column partitions (all parts ≤2) alongside)
@@ -349,6 +353,7 @@ Also: K3^[n]-type; K3 Hilbert scheme deformation type.
 An irreducible holomorphic symplectic manifold is of K3^[n]-type (n≥1) if it is deformation equivalent to the Hilbert scheme S^[n] of n points on a K3 surface S; for n=1 these are the K3 surfaces. Deformations through non-projective Kähler manifolds are allowed.
 
 Built on: Irreducible holomorphic symplectic manifold; Deformation equivalence; Hilbert scheme of points; K3 surface.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MotivesAndAlgebraicCycles §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, Ruxuan Zhang, *The \(D\)-equivalence conjecture for hyper-Kähler varieties via hyperholomorphic bundles*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01339-8): as K3^[n]-type (projective hyper-Kähler varieties of K3^[n]-type)
@@ -359,6 +364,7 @@ Also: Cubical hyperresolution; Simplicial resolution; Smooth proper hypercoverin
 A smooth proper hyperresolution of a complex variety X is an augmented simplicial (or cubical) scheme ε:X_•→X with every X_m smooth that is of cohomological descent, e.g. a proper hypercovering: X_0→X and each X_m→(cosk_{m−1}X_{≤m−1}/X)_m proper surjective. Guillén–Navarro Aznar cubical hyperresolutions are finite, giving bounded models; they exist by resolution of singularities and any two are dominated by a third.
 
 Built on: Smooth morphism; Proper morphism of algebraic stacks; Resolution of singularities.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CrystallineCohomologyPartII §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower); [PadicDifferentialEquationsAndRigidCohomology §RD.5.67](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Robert Friedman, Radu Laza, *Higher Du Bois and higher rational singularities*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0051): as Hyperresolution (smooth proper simplicial or cubical hyperresolutions of complex varieties)
@@ -379,6 +385,7 @@ Also: quasi-coherent ideal; sheaf of ideals; coherent ideal.
 On a scheme or algebraic stack X, an ideal sheaf is a quasi-coherent O_X-submodule I⊂O_X; it is coherent when X is locally noetherian and corresponds to the closed subscheme V(I). For f:Y→X the pulled-back ideal is the image f^{−1}I·O_Y of f^*I→O_Y, not f^*I itself; on DM stacks ideals are compatible ideals on an étale atlas.
 
 Built on: Quasi-coherent sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StackPointsAndResidualGerbes §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StackPointsAndResidualGerbes) (wider).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Ideal sheaf (noetherian schemes and DM stacks; vanishing locus and image pullback)
@@ -389,6 +396,7 @@ Also: h-identifiability; Generic identifiability; Identifiability at generic ran
 An embedded variety X⊂P^N is h-identifiable if a general point of Sec_h(X) lies in exactly one (h−1)-plane spanned by h points of X; when the abstract secant map is generically finite this says it has degree one. Generic identifiability is h-identifiability for h the generic rank, in the perfect case N+1=h(dim X+1).
 
 Built on: Secant variety; Generic rank.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Identifiability (subgeneric h, uniqueness of the spanned plane); Generic identifiability (at the generic rank, perfect format)
@@ -409,6 +417,7 @@ Also: Shv(Y); ind-constructible sheaf category.
 For a scheme S of finite type over a field, Shv(S) is the ind-completion of the small stable category of constructible complexes; in the characteristic-zero D-module model it is the ind-completion of the compact regular holonomic objects of D(S), and in the ℓ-adic model Ind of constructible complexes. For an algebraic stack or prestack Y, Shv(Y) is the limit of Shv(S) over affine S→Y along !-pullbacks.
 
 Built on: Constructible sheaf; Regular holonomic D-module; Compact object; D-module.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SheafTheoreticSmithTheory §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Ind-constructible sheaf (regular-holonomic D-module model in characteristic zero, extended to algebraic stacks)
@@ -429,6 +438,7 @@ Also: ind-group; ind-topology; ind-variety structure on Aut(A^n).
 An ind-variety over k is a set V with a countable increasing filtration V_1⊂V_2⊂⋯ with V=⋃V_k, each V_k a variety and V_k closed in V_{k+1}, two filtrations being equivalent if each piece of one is a closed subvariety of a piece of the other; it carries the ind-topology (a subset is closed iff its intersection with every V_k is closed), and an ind-group is a group object. Aut(A^n) is an ind-group for the filtration by Aut(A^n)_{≤d} (map and inverse of degree ≤d), each closed in an affine space of polynomial maps.
 
 Built on: Algebraic variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andriy Regeta, Christian Urech, Immanuel van Santen, *Group theoretical characterizations of rationality*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01348-7): as Ind-variety structure on the automorphism group of affine space (the ind-group Aut(A^n) filtered by degree, with continuous inclusion into Bir(A^n))
@@ -439,6 +449,7 @@ Also: Irreducible arrangement; Decomposable arrangement.
 A central arrangement A in V is decomposable if after a linear change of coordinates V=V_1⊕V_2 it is the product of nonempty arrangements in V_1 and V_2, i.e. its defining polynomial factors as g(x_1,…,x_a)h(x_{a+1},…,x_n) with g,h nonconstant; otherwise it is indecomposable (irreducible). Coordinates on which f does not depend lie in the centre and do not count as a factor.
 
 Built on: Central hyperplane arrangement.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Indecomposable hyperplane arrangement (central arrangements)
@@ -470,6 +481,7 @@ Also: Integrally amplified endomorphism.
 A surjective endomorphism f of a projective variety X is int-amplified if there is an ample Cartier divisor (or line bundle) L such that f^*L−L (resp. f^*L⊗L^{−1}) is ample. It is amplified in the sense of Krieger–Reschke if f^*L−L is ample for some Cartier divisor L, not necessarily ample; every polarized endomorphism is int-amplified.
 
 Built on: Relatively ample divisor; Invertible sheaf; Polarized endomorphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, *Numerical spectrums control cohomological spectrums*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0080): as Int-amplified endomorphism (general)
@@ -480,6 +492,7 @@ Also: integrally closed ideal; Ī.
 For an ideal J of a commutative ring R, its integral closure J̄ is the set of u∈R satisfying an equation u^n+c_1u^{n−1}+⋯+c_n=0 with c_i∈J^i; it is an ideal containing J. For a coherent ideal sheaf on a noetherian scheme it is formed stalkwise (or on affine opens).
 
 Built on: Ideal sheaf.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [TorsionCohomologyInfrastructure §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TorsionCohomologyInfrastructure) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Integral closure of an ideal (coherent ideal sheaves and Kummer ideals via Kummer charts; J^(a) is the closure of J^a)
@@ -501,6 +514,7 @@ Also: integral homomorphism of monoids; integral log morphism.
 A homomorphism θ:P→Q of integral commutative monoids is integral if for every integral monoid P′ and homomorphism P→P′ the pushout Q⊕_PP′ in monoids is integral. A morphism of fine log schemes is integral if its maps on geometric stalks of characteristic monoids are integral; integral log smooth morphisms are flat.
 
 Built on: Fine saturated monoid; Log structure.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.5:log-algebra.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Integral morphism of monoids (integral monoid maps and integral log morphisms)
@@ -511,6 +525,7 @@ Also: integration of δ-forms; ∫_X ω.
 On a pure n-dimensional good k-analytic space X without boundary, a compactly supported δ-form ω of bidegree (n,n) is integrated by choosing a skeleton Σ containing its support and setting ∫_Xω=∫_Σω|_Σ, the weighted-cell integral of the resulting top-degree polyhedral current; equivalently one sums over finitely many tropical charts with a partition of unity. The value is independent of the choices and extends the Chambert-Loir–Ducros integral of smooth forms.
 
 Built on: δ-form; Skeleton of a Berkovich analytic space; Polyhedral current; Boundary of a Berkovich analytic space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Integral of a δ-form (boundaryless spaces, or X∖∂X, or closed analytic subspaces)
@@ -541,6 +556,7 @@ Also: tropical manifold; (B,P); polarized tropical manifold.
 An integral tropical manifold is an integral polyhedral complex (B,P) whose support B is a topological manifold, with a fan structure S_τ along every cell τ such that for τ⊆σ the fan structure along σ induced by S_τ is equivalent to S_σ. It carries an integral affine structure with singularities, with charts given by the maximal cells and by the fan structures at vertices; with a strictly convex multivalued piecewise linear function it is polarized.
 
 Built on: Polyhedral complex; Fan structure along a cell; Integral affine manifold with singularities.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Integral tropical manifold (compact integral tropical manifolds of Gross–Siebert)
@@ -562,6 +578,7 @@ Also: Griffiths intermediate Jacobian; J(X).
 For a smooth proper complex variety X and k≥1, the k-th Griffiths intermediate Jacobian is the complex torus J^k(X)=H^{2k−1}(X,C)/(F^kH^{2k−1}(X,C)+H^{2k−1}(X,Z)), the integral cohomology taken modulo torsion; for a threefold J(X)=H^3(X,C)/(F^2H^3+H^3(X,Z)). It is in general not algebraic; when the Hodge structure has level one (e.g. h^{3,0}=0 for a threefold) it is an abelian variety, principally polarized by the cup-product pairing.
 
 Built on: Mixed Hodge structure on algebraic cohomology; Complex torus; Principally polarized abelian variety; Singular cohomology.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MotivesAndAlgebraicCycles §7.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Intermediate Jacobian (smooth proper complex threefolds (Fano threefolds and node blowups), k=2, with the principal polarization from the intersection pairing)
@@ -572,6 +589,7 @@ Also: Serre intersection multiplicity; Tor formula.
 For subvarieties V,W meeting properly in a regular (e.g. smooth) variety X and an irreducible component Z of V∩W with local ring R=O_{X,Z}, the intersection multiplicity is i(Z;V·W)=Σ_i(−1)^i length_R Tor_i^R(O_V,O_W) (Serre's formula). The intersection product is V·W=Σ_Z i(Z;V·W)[Z].
 
 Built on: Proper intersection.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EtaleDualityAndPerverseSheaves §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [SchemeAndStackFoundations §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [SchemeKTheoryOperationsPartII §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [János Kollár, Claire Voisin, *Flat pushforwards of Chern classes and the smoothability of cycles below the middle dimension*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.7): as Intersection multiplicity (properly intersecting integral subvarieties of a smooth variety)
@@ -582,6 +600,7 @@ Also: Invariant pushforward; π_*^G; Equivariant pushforward to the quotient.
 For a group G acting on X, a G-invariant morphism π:X→Y (G acting trivially on Y) and a G-equivariant O_X-module F, the equivariant structure makes G act on π_*F, and π_*^GF=(π_*F)^G is the subsheaf of invariant sections, i.e. sections over π^{−1}(V) fixed by G. For a finite group with quotient π:X→X/G it is right adjoint to pullback with trivial equivariant structure, and exact (given by the averaging projector) when |G| is invertible.
 
 Built on: Equivariant coherent sheaf; Categorical quotient; Invariant ring.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchemeAndStackFoundations §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [GL2ModularityLiftingPartII §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2ModularityLiftingPartII) (narrower); [SchemeAndStackFoundations §2.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.F.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jenia Tevelev, Sebastián Torres, *The BGMN conjecture via stable pairs*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0016): as Invariant direct image (finite quotient C^i×M→Sym^iC×M, S_i-equivariant bundles, characteristic zero)
@@ -592,6 +611,7 @@ Also: f-invariant rational function; Rational first integral; k(X)^f.
 For an irreducible variety X over a field k and a dominant rational self-map f:X⇢X, a rational function H∈k(X) is f-invariant if H∘f=H, i.e. f^*H=H for the induced k-embedding f^*:k(X)→k(X). The invariant functions form a subfield k(X)^f with k⊆k(X)^f⊆k(X), and a non-constant one is a rational first integral: f preserves the fibres of H:X⇢P^1.
 
 Built on: Algebraic variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, *The existence of Zariski dense orbits for endomorphisms of projective surfaces*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1004): as Invariant rational function (dominant rational self-maps of irreducible varieties; 'no non-constant invariant function' means k(X)^f=k)
@@ -602,6 +622,7 @@ Also: F-invariant subvariety; F-invariant divisor; ε(D); Invariant ideal sheaf.
 An ideal sheaf J⊆O_X is invariant under a derivation ∂ if ∂(J)⊆J. For a foliation F on a normal variety X, a closed subvariety S is F-invariant if, on an open set U meeting S on which F is locally free, ∂(I_S|_U)⊆I_S|_U for every local section ∂ of F. For a prime divisor D on X, or over X using the pulled back foliation on a model carrying D, ε(D)=0 if D is invariant and ε(D)=1 otherwise.
 
 Built on: Foliation; Pulled back foliation; Prime divisor over a variety.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NashBlowups §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NashBlowups).  
 Needed by 1 paper (not checked):
 
 - [Paolo Cascini, Calum Spicer, *On the MMP for rank one foliations on threefolds*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10013): as Invariant subvariety of a foliation (general, with ε(D) for divisors on or over X)
@@ -621,6 +642,7 @@ Also: irreducible local system; irreducible flat G-bundle.
 A local system σ (de Rham, Betti or ℓ-adic) with structure group a reductive group H is irreducible if it admits no reduction, compatible with the flat structure, to a proper parabolic subgroup of H. For H=GL_n this is irreducibility of the flat vector bundle; for general H it is not equivalent to irreducibility of every associated flat vector bundle.
 
 Built on: De Rham local system.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GlobalGaloisDeformationsPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalGaloisDeformationsPartII) (narrower); [GlobalShtukasAndFunctionFieldLanglandsPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglandsPartII) (narrower); [OrdinaryAutomorphicFormsAndModularityLiftingPartII §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrdinaryAutomorphicFormsAndModularityLiftingPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Irreducible local system (de Rham G^∨-local systems on a curve)
@@ -631,6 +653,7 @@ Also: B(Σ); Irrelevant ideal of a toric variety.
 For a toric variety X_Σ with Cox ring S=k[x_ρ : ρ∈Σ(1)], the irrelevant ideal is the monomial ideal B(Σ)=⟨x^{σ̂} : σ∈Σ⟩ with x^{σ̂}=∏_{ρ∉σ(1)}x_ρ (maximal cones suffice); its zero locus Z(Σ) is removed in the quotient construction X_Σ=(A^{Σ(1)}∖Z(Σ))//G.
 
 Built on: Cox ring; Toric variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrew Hanlon, Jeff Hicks, Oleg Lazarev, *Resolutions of toric subvarieties by line bundles and applications*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.21): as Irrelevant ideal (smooth projective toric varieties)
@@ -641,6 +664,7 @@ Also: Serre quotient by bounded torsion; A_Q; Category modulo bounded torsion.
 For an abelian category A, the objects M killed by some integer n≥1 (n·id_M=0) form a Serre subcategory T, and the isogeny category A_Q is the Serre quotient A/T, with exact quotient functor M↦M_Q. Thus M_Q=0 iff M is killed by one integer, which is stronger than M⊗Q=0 for objects that are not finitely generated. Variants quotient only by objects killed by a power of a fixed prime p.
 
 Built on: Bounded power torsion.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomologyPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Serre quotient by bounded torsion (sheaves of WO-modules and étale sheaves modulo objects killed by an integer; R^iπ_*Wω_{Y,Q}=0 and H^i(Y,WI_D)_Q=0)
@@ -651,6 +675,7 @@ Also: isogeny of formal modules; quasi-isogeny; height of a formal O-module; O_F
 An isogeny of formal O_F-modules is an O_F-linear homomorphism that is finite and locally free as a morphism of formal schemes; its kernel has rank q^a (q the residue cardinality), and a is its height. X has height h if [π]_X is an isogeny of height h. A quasi-isogeny is an element ρ of Hom(X,Y)⊗_{O_F}F with π^mρ an isogeny for some m; its height ht(π^mρ)−mh is independent of m.
 
 Built on: Formal O-module; Formal scheme.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HilbertModularVarietiesAndShimuraCurves §R18.5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Isogeny of formal modules (general, with heights and quasi-isogenies)
@@ -1047,6 +1072,7 @@ Also: Lagrangian fibration of a hyper-Kähler manifold.
 For a holomorphic symplectic (typically irreducible holomorphic symplectic) manifold (X,σ) of dimension 2n, a Lagrangian fibration is a proper surjective holomorphic map f:X→B with connected fibres onto a normal complex space of dimension n (often P^n) whose smooth fibres are Lagrangian, i.e. σ restricts to zero on them. Smooth fibres are then complex tori; by Matsushita's theorem any fibration of a projective irreducible holomorphic symplectic manifold onto a normal base of intermediate dimension is Lagrangian and equidimensional.
 
 Built on: Irreducible holomorphic symplectic manifold; Holomorphic symplectic form.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [IntegrableSystems §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Debarre, Daniel Huybrechts, Emanuele Macrì, Claire Voisin, *Computing Riemann–Roch polynomials and classifying hyper-Kähler fourfolds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1016): as Lagrangian fibration (base P^n with equidimensional fibres; n=2 in Theorem 1.8)

@@ -905,6 +905,7 @@ Also: Projective tangent space; T_xX⊂P^N.
 For X⊂P^N of dimension n and a smooth point x, the embedded tangent space T_xX is the projective n-plane P(T̂) where T̂⊂k^{N+1} is the Zariski tangent space of the affine cone over X at a representative of x; equivalently it is cut out by Σ_i ∂F/∂x_i(x)·x_i=0 for homogeneous F in the ideal of X. It contains x and is not the projectivization of the intrinsic tangent space.
 
 Built on: Tangent space; Projective variety.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LefschetzPencilsAndVanishingCycles §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles); [GenericDoublePointInterpolation §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GenericDoublePointInterpolation); [AdicCoefficientsAndComparisonsPartII §6.11b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII).  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Embedded projective tangent space (smooth points of embedded varieties)
@@ -915,6 +916,7 @@ Also: Topological equivalence of singularity germs.
 Two germs of analytic subsets (V,0),(W,0)⊂(C^n,0) have the same embedded topological type if there is a homeomorphism Φ between neighbourhoods of 0 in C^n with Φ(0)=0 and Φ(V)=W as germs. This is weaker than topological right-equivalence of defining functions (f=g∘Φ).
 
 Built on: Complex analytic subset.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Javier Fernández de Bobadilla, Tomasz Pełka, *Symplectic monodromy at radius zero and equimultiplicity of $\mu $-constant families*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.4): as Embedded topological type (hypersurface zero-set germs)
@@ -925,6 +927,7 @@ Also: V-enriched ∞-category; Enriched infinity-category.
 For a monoidal ∞-category V, a V-enriched ∞-category has a space of objects, mapping objects Hom(x,y)∈V, units 1→Hom(x,x) and compositions Hom(y,z)⊗Hom(x,y)→Hom(x,z) with associativity and unit data coherent up to all higher homotopies (formally, e.g., an algebra over the non-symmetric ∞-operad of Gepner–Haugseng). A monoidal functor V→W (e.g. forgetting an automorphism) changes the enrichment.
 
 Built on: Derived category of an abelian category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RefinedTraceMethods §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods); [RefinedTraceMethods §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods); [RefinedTraceMethods §2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Enriched ∞-category (enriched in Rep(Z)=D(C[T,T^{−1}]) with convolution tensor; sheaves of such categories with sheaf-valued Homs)
@@ -943,6 +946,7 @@ Needed by 1 paper (not checked):
 A morphism of finite type f:Y→X of locally noetherian schemes (e.g. varieties) is equidimensional of relative dimension d if every nonempty fibre is of pure dimension d; for a dominant morphism of irreducible varieties d=dim Y−dim X. Weaker conventions ask only that every fibre have dimension d, or include surjectivity.
 
 Built on: Morphism locally of finite type.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [StableReduction §Layer 0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction); [SchemeAndStackFoundations §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [MotivesAndAlgebraicCycles §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles).  
 Needed by 1 paper (not checked):
 
 - [Ziquan Zhuang, *Direct summands of klt singularities*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01281-1): as Equidimensional morphism (surjective morphisms of varieties with all fibres of dimension dim Y−dim X; purity of fibres not stated)
@@ -953,6 +957,7 @@ Also: formally equidimensional ring; quasi-unmixed local ring.
 A scheme is equidimensional if all its irreducible components have the same dimension. A noetherian local ring is formally equidimensional (quasi-unmixed) if its completion is equidimensional, i.e. all minimal primes of the completion have the same dimension; a scheme is formally equidimensional if all its completed local rings are.
 
 Built on: Locally equidimensional scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DeformationAndDerivedPatchingAlgebra §3.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra); [PadicFamilies §2a.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamilies); [CrystallineCohomologyPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Equidimensional scheme (global and formal (completed local ring) equidimensionality; equidimensional generic fibres)
@@ -962,6 +967,7 @@ Needed by 1 paper (not checked):
 Also: Equivariant completion; Group compactification.  
 For an algebraic group G, a (left) equivariant compactification is a complete, often smooth projective, variety Ḡ containing G as a dense open subvariety with a G-action on Ḡ extending left translation on G. Bi-equivariant versions require a G×G-action extending left and right translation (e.g. wonderful compactifications).
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeightsRationalPointsAndObstructions §3.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions); [ShimuraCompactifications §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications).  
 Needed by 1 paper (not checked):
 
 - [János Kollár, Claire Voisin, *Flat pushforwards of Chern classes and the smoothability of cycles below the middle dimension*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.7): as Equivariant completion (smooth projective, left action, characteristic zero)
@@ -982,6 +988,7 @@ Also: Cartan model; equivariantly closed form; Cartan complex.
 For a compact Lie group K acting smoothly on a manifold M, an equivariant differential form is a K-equivariant polynomial map α:k→Ω^*(M), i.e. an element of (S(k^*)⊗Ω^*(M))^K with k^* in degree 2, and the Cartan differential is (d_Kα)(ξ)=dα(ξ)−ι_{ξ_M}α(ξ), ξ_M the fundamental vector field (sign conventions vary). Its cohomology (the Cartan model) computes H^*_K(M;R); equivariantly closed forms represent Borel classes.
 
 Built on: Equivariant cohomology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gergely Bérczi, Frances Kirwan, *Moment maps and cohomology of non-reductive quotients*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01218-0): as Equivariant differential form (Cartan model for torus and compact group actions on smooth projective varieties, representatives η(z) of Borel classes)
@@ -992,6 +999,7 @@ Also: E_T(X); Ell_T(X); elliptic cohomology scheme; Grojnowski equivariant ellip
 For a fixed elliptic curve E and a torus T (or a reductive or compact group G), equivariant elliptic cohomology assigns covariantly to a G-space X a scheme E_G(X) over E_G=E_G(pt), with E_T=X_*(T)⊗_ZE≅E^{rank T} and E_{GL(n)}=E^{(n)}=E^n/S_n. It is obtained (Grojnowski) by gluing, over small opens of E_T, the Borel equivariant cohomology of the fixed loci of the corresponding subgroups; for T-varieties with finitely many fixed points and equivariant formality it is a union of copies of E_T, one per fixed point, glued along loci given by the one-dimensional orbits. Classes are sections of coherent sheaves on E_G(X).
 
 Built on: Elliptic curve; Algebraic torus; Group scheme action; Equivariant cohomology; Invertible sheaf.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Equivariant elliptic cohomology (torus and GL(n), GKM-type description for varieties with finitely many fixed points)
@@ -1002,6 +1010,7 @@ Also: Equivariant K_0; Equivariant G-theory G_0^T(X); K_T(C).
 For an algebraic group (e.g. torus) T acting on X, G_0^T(X) is the Grothendieck group of T-equivariant coherent sheaves, equivalently K_0(D^b_T Coh X), the free abelian group on isomorphism classes modulo [B]=[A]+[C] for distinguished triangles A→B→C; for a T-linear triangulated category C, K_T(C)=K_0(C). Tensoring with representations makes it a module over R(T)=K_0(BT); only K_0 is meant, not higher K-groups.
 
 Built on: Equivariant coherent sheaf; Representation ring; Bounded derived category of coherent sheaves.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchubertGeometry §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry); [SchubertGeometry §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry); [SmoothRepresentationsOfLocalGroupsPartII §The coherent equivariant K-theory contract](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Equivariant Grothendieck group (K_0 of T-equivariant categories, module over K_0(BT))
@@ -1012,6 +1021,7 @@ Also: K_G(X); K_T(X); Grothendieck group of equivariant vector bundles.
 For a group scheme G acting on a scheme X, K_G(X) is the Grothendieck group of G-equivariant vector bundles on X modulo short exact sequences, a commutative ring under tensor product with duality V↦V^∨; K_G(pt) is the representation ring of G. For smooth X with enough equivariant vector bundles (e.g. smooth quasi-projective with a torus action) it agrees with the Grothendieck group of G-equivariant coherent sheaves; Thomason extends it to higher K-groups.
 
 Built on: Equivariant vector bundle.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchubertGeometry §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry); [SmoothRepresentationsOfLocalGroupsPartII §The coherent equivariant K-theory contract](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII).  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Equivariant K-theory (torus-equivariant, of T-varieties)

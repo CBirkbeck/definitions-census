@@ -18,6 +18,7 @@ Needed by 1 paper (not checked):
 Also: Codimension; codim_R M.  
 For a finitely generated module M over a Noetherian ring R, codim_R M = height(ann_R M), equivalently the minimum height of a prime ideal in Supp M; the zero module has codimension ∞. Over a Cohen–Macaulay local ring codim M = dim R − dim M, but not in general.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [TorsionCohomologyInfrastructure §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TorsionCohomologyInfrastructure) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Keller VandeBogert, Mark E. Walker, *The total rank conjecture in characteristic 2*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0027): as Module codimension (general)
@@ -26,6 +27,7 @@ Needed by 1 paper (not checked):
 
 In a model category, a cofibrant replacement of an object X is a cofibrant object QX with a weak equivalence QX→X; the standard choice factors ∅→X as a cofibration followed by an acyclic fibration QX→X. Any two cofibrant replacements are weakly equivalent, so constructions invariant under weak equivalences of cofibrant objects are well defined on them.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeneralizedCohomology §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology); [HopfologicalAlgebra §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HopfologicalAlgebra); [RationalHomotopyModels §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Cofibrant replacement (projective model structure on dg P-algebras over a characteristic-zero field; bar–cobar resolution as a choice)
@@ -36,6 +38,7 @@ Also: Cofree cooperad; Tree cooperad.
 For a reduced symmetric sequence E, the cofree conilpotent cooperad F^c(E) is the conilpotent coaugmented cooperad with a projection of its coaugmentation coideal to E, universal among maps of symmetric sequences from coaugmentation coideals of conilpotent cooperads to E. Its underlying symmetric sequence is spanned by rooted trees decorated by E, with decomposition given by cutting trees.
 
 Built on: Cooperad; Symmetric sequence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Cofree conilpotent cooperad (reduced dg symmetric sequences)
@@ -46,6 +49,7 @@ Also: Cohomologically stratified tt-category; Stratification by the action of En
 A compactly generated (tensor-)triangulated category T with a central action of a graded-commutative Noetherian ring R is stratified by R (Benson–Iyengar–Krause) if the local-to-global principle holds and each local cohomology subcategory Γ_pT, p∈Spec^h(R), is zero or a minimal localizing (⊗-)subcategory; localizing subcategories then correspond to subsets of the support. A Noetherian rigidly-compactly generated tt-category is cohomologically stratified when this holds for R=End^*(1), equivalently when it is stratified in the Balmer–Favi sense and Balmer's comparison map ρ:Spc(T^c)→Spec^h(End^*(1)) is a homeomorphism.
 
 Built on: Stratification of a tensor-triangulated category; Noetherian tensor-triangulated category; Balmer comparison map; Homogeneous spectrum of a graded ring; Graded endomorphism ring of the unit.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Cohomologically stratified tt-category (R=End^*(1); in the 2-periodic case Spec^h replaced by Spec(E^0(BG)))
@@ -77,6 +81,7 @@ Needed by 1 paper (not checked):
 Also: Symmetric Laurent polynomial; Partially symmetric Laurent polynomial; Young-subgroup-invariant Laurent polynomial.  
 Given a finite set of colours I and n = (n_i) ∈ N^I, a colour-symmetric Laurent polynomial is an element of k[z_{i,a}^{±1} : i ∈ I, 1 ≤ a ≤ n_i] invariant under the product ∏_i S_{n_i} of symmetric groups permuting the variables of each colour separately (the invariants of a Young subgroup). The one-colour case is a symmetric Laurent polynomial; colour-symmetric rational functions are defined likewise.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ArithmeticLocallySymmetricSpaces §ALS.5b.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces); [SmoothRepresentationsOfLocalGroups §SR.4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups); [ClassicalGroups §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups).  
 Needed by 1 paper (not checked):
 
 - [Andrei Neguț, *Category O for quantum loop algebras*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0062): as Symmetric polynomial (colour-symmetric Laurent polynomials in z_{i1},…,z_{in_i})
@@ -87,6 +92,7 @@ Also: Morphism of pre-complexes; Cellular combinatorial map.
 A combinatorial map between combinatorial 2-complexes (G_Y,S_Y,w_Y)→(G_X,S_X,w_X) is a pair of graph (or pre-graph) morphisms f_G:G_Y→G_X and f_S:S_Y→S_X with w_X∘f_S=f_G∘w_Y. It induces a cellular map of realizations sending each face onto a face, possibly with degree greater than one on the boundary circle.
 
 Built on: Combinatorial 2-complex; Graph morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Combinatorial map of 2-complexes (complexes and pre-complexes)
@@ -97,6 +103,7 @@ Also: Compact open subgroup; Open compact subgroup of G((t)).
 For a reductive group G over k, a compact open subgroup of G((t)) is a closed pro-algebraic group subfunctor K⊂G((t)) that contains some congruence subgroup K_n=ker(G[[t]]→G(k[t]/t^n)) with K/K_n of finite type, so that K is commensurable with G[[t]]; examples are G[[t]], Iwahori subgroups and the K_n. The terminology imitates locally profinite groups and involves no topology on k.
 
 Built on: Loop group; Arc group; Pro-algebraic group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FormalConnectionsOpers §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [ReductiveGroupsPartII §RG2.3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Compact open subgroup (pro-unipotent subgroups supplying the Lie algebras used for induction)
@@ -106,6 +113,7 @@ Needed by 1 paper (not checked):
 Also: Compactly supported modulo H; Compact support modulo the centre.  
 For a topological group G and a closed subgroup H, a function f on G has compact support modulo H if the image of its support in H\G (or G/H) has compact closure, i.e. supp f⊆HC for some compact C. When H is open this means that f is supported on finitely many cosets.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [SmoothRepresentationsOfLocalGroups §SR.3a.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Compact support modulo a subgroup (H an open subgroup K (compact induction) or H the centre (supercuspidal matrix coefficients))
@@ -451,6 +459,7 @@ Also: Twisted Costenoble–Waner duality; Parametrized Spanier–Whitehead duali
 For a space B with diagonal Δ:B→B×B and a stable spherical fibration ξ over B, the ξ-twisted Costenoble–Waner dual D_ξE of a compact parametrized spectrum E represents the bilinear functor hom_{Sp_{B×B}}(E⊠F,Δ_!ξ) in F. It defines a duality on Sp_B^ω; ξ trivial gives the untwisted duality.
 
 Built on: Parametrized spectrum; Stable spherical fibration; Duality on a stable infinity-category; Compact object.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Costenoble–Waner duality (ξ-twisted, as the duality of the parametrized Poincaré structures)
@@ -461,6 +470,7 @@ Also: Costratified tt-category; Costratification.
 A rigidly-compactly generated tt-category T with weakly noetherian spectrum is costratified if C↦⋃_{t∈C}Cosupp(t) and S↦{t: Cosupp(t)⊆S} are inverse bijections between colocalizing ⊗-coideals of T (triangulated subcategories closed under products and under hom(Y,−) for all Y) and subsets of Spc(T^c). Equivalently, the colocal-to-global principle holds and each colocalizing coideal hom(Γ_P1,T) is minimal.
 
 Built on: Tensor-triangular cosupport; Thick tensor ideal; Rigidly-compactly generated tensor-triangulated category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Costratification (rigidly-compactly generated category of excisive functors)
@@ -471,6 +481,7 @@ Also: Cotensor product of categories.
 For a comonoidal presentable (e.g. DG) category A with a right comodule B and a left comodule C, the cotensor product of B and C over A is the totalization of the cosimplicial category B⊗C⇉B⊗A⊗C⇛B⊗A⊗A⊗C⋯, whose cofaces come from the coactions and the comultiplication and whose codegeneracies come from the counit. It is the categorical analogue of the cotensor product of comodules over a coalgebra.
 
 Built on: Module category over a monoidal category; Lurie tensor product; Homotopy colimit.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Cotensor product of categories (general; used over IndCoh*(Op_Ĝ))
@@ -481,6 +492,7 @@ Also: BFN Coulomb branch; K-theoretic Coulomb branch; Quantized Coulomb branch.
 For a complex reductive group G and a finite-dimensional representation N, the (homological) Coulomb branch is Spec H^{G_O}_*(R_{G,N}), the equivariant Borel–Moore homology of the space of triples with its commutative convolution product; the K-theoretic Coulomb branch is Spec K^{G_O}(R_{G,N}). Their quantizations are the noncommutative convolution algebras H^{G_O⋊C^×}_*(R_{G,N}) and K^{G_O⋊C^×}(R_{G,N}) with loop rotation, over C[ℏ], resp. Z[q^{±1}] or Z[q^{±1/2}].
 
 Built on: Space of triples; Convolution product of equivariant coherent sheaves; Equivariant Grothendieck group of coherent sheaves; Equivariant Borel–Moore homology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sabin Cautis, Harold Williams, *Canonical bases for Coulomb branches of 4d \(\mathcal{N} =2\) gauge theories*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01416-6): as K-theoretic Coulomb branch (K-theoretic Coulomb branch Spec K^{G_O}(R_{G,N}) and its quantization K^{Ĝ_O}(R_{G,N}) over Z[q^{±1/2}] (cotangent-type 4d N=2 theories))
@@ -491,6 +503,7 @@ Also: Hyperbolic reflection group; Hyperbolic Coxeter group; Artin group of hype
 A Coxeter system (W,S), and its Artin group, is of hyperbolic type if W can be realized as a discrete group generated by the reflections of real hyperbolic space ℍ^n in the faces of a convex polyhedron, with the elements of S acting as these reflections; equivalently it has a linear reflection representation preserving a Lorentzian form whose invariant cone is the cone over ℍ^n. When the fundamental polyhedron is a compact simplex these are the Lannér groups.
 
 Built on: Real hyperbolic space; Linear reflection representation of a Coxeter group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Hyperbolic type (realizable by hyperbolic reflection polyhedra; Lannér groups for cyclic type)
@@ -501,6 +514,7 @@ Also: Spherical type; Finite-type Coxeter or Artin group; Artin group of spheric
 A Coxeter system (W,S), its Coxeter presentation graph Γ, or the associated Artin group A_Γ, is of spherical type if W is finite, equivalently W acts as a reflection group of a round sphere, equivalently its Tits bilinear form is positive definite. A subset T⊆S is spherical if the standard parabolic subgroup W_T is finite.
 
 Built on: Linear reflection representation of a Coxeter group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RootSystems §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower); [RootSystems §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Spherical type (Coxeter graphs, Artin groups and subsets T⊆S)
@@ -511,6 +525,7 @@ Also: Crepant contraction; Crepant resolution; K-trivial birational morphism.
 A proper birational morphism f:X→Y of normal varieties with K_Y Q-Cartier is crepant if K_X=f^*K_Y as (Q-)divisor classes, i.e. every f-exceptional divisor has discrepancy zero; for Gorenstein Y and X this means ω_X≅f^*ω_Y. A crepant resolution is a crepant morphism with X smooth, and a crepant contraction is K_X-trivial rather than K_X-negative.
 
 Built on: Birational morphism; Canonical bundle.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [McKaySkewGroup §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/McKaySkewGroup); [StableReductionPartII §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII); [PeriodsAndSpecialValues §PS.8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodsAndSpecialValues).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Crepant morphism (projective birational map from a smooth threefold to a Gorenstein cDV base)
@@ -520,6 +535,7 @@ Needed by 1 paper (not checked):
 Also: κ_crit; Critical central charge.  
 For a reductive Lie algebra g over a field of characteristic zero, the critical level is the invariant symmetric bilinear form κ_crit=−½κ_Kil, where κ_Kil(x,y)=tr(ad x ad y) is the Killing form, which vanishes on the centre. The affine Kac–Moody algebra ĝ_κ is the central extension of g((t)) by k·1 with cocycle given by κ and the residue pairing; for simple g, κ_crit is level −h^∨ in the normalization where long roots have squared length two, and at this level the completed enveloping algebra has a large centre.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AffineLieAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower); [GeometricRepresentationCategories §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricRepresentationCategories) (narrower); [FormalConnectionsOpers §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Critical level (reductive g, zero on the central torus)
@@ -530,6 +546,7 @@ Also: n-th cross-effect; cr_nF; Cross effect of a functor.
 For a functor F:C→D from a pointed ∞-category with finite coproducts to one with finite limits, the n-th cross-effect cr_nF(X_1,…,X_n) is the total homotopy fiber of the n-cube S↦F(∐_{i∉S}X_i), S⊆{1,…,n}, whose maps collapse the summands indexed by S to the base point. It is reduced in each variable and carries the Σ_n-symmetry permuting the variables; for additive targets it recovers the Eilenberg–Mac Lane cross-effects.
 
 Built on: Cubical diagram; Homotopy fiber.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Cross-effect (functors from finite spectra, on finite direct sums)
@@ -570,6 +587,7 @@ Also: n-cube; Cartesian cube; Cocartesian cube; Strongly cocartesian cube.
 For a finite set S, an S-cube in an ∞-category C is a functor X from the poset P(S) of subsets of S to C. It is cartesian if X(∅)→lim_{∅≠T⊆S}X(T) is an equivalence, cocartesian if colim_{T⊊S}X(T)→X(S) is an equivalence, and strongly cocartesian if every two-dimensional face is a pushout, equivalently X is left Kan extended from the subsets of cardinality at most one.
 
 Built on: Functor ∞-category; Homotopy colimit; Homotopy cartesian square.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [KhovanovHomology §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Cubical diagram (n-cubes in ∞-categories; cartesian, cocartesian and strongly cocartesian cubes)
@@ -579,6 +597,7 @@ Needed by 1 paper (not checked):
 A properly graded Feynman category is cubical if, for every n, the chains of n composable degree-one morphisms (modulo composition with degree-0 morphisms) carry free S_n-actions, compatible with concatenation of chains, whose orbits correspond to the degree-n morphisms via composition. This is the structure needed to define odd versions and Koszul duality of operads over F.
 
 Built on: Graded Feynman category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Basile Coron, *MATROIDS, FEYNMAN CATEGORIES, AND KOSZUL DUALITY*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0077): as Cubical Feynman category (LBS: the actions permute the cuts of nested-set decompositions)
@@ -599,6 +618,7 @@ Also: Curved A∞-category; Filtered A∞-category; Gapped A∞-category.
 A curved filtered A∞-category over a complete filtered ring (e.g. Novikov or power series ring) has complete, decreasingly filtered graded morphism modules and continuous operations m_k, k ≥ 0, of degree 2−k. These satisfy the A∞ relations including the m_0 terms, with the curvature m_0 of positive filtration. Ordinary A∞-categories are the case m_0 = 0 with trivial filtration.
 
 Built on: A-n category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FukayaTheory §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Curved filtered A-infinity category (over k[[t]] with |t| = (−1, odd) in a Z×Z/2 grading and Koszul sign (−1)^{|a||b|+π(a)π(b)})
@@ -609,6 +629,7 @@ Also: Combinatorial circle; Cycle.
 A cycle (combinatorial circle) is a finite connected graph in which every vertex has exactly two incident edge germs; in the Serre or multigraph setting this includes one vertex with a loop and two vertices joined by two edges, and its realization is a circle.
 
 Built on: Graph morphism.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FreeGroupsAndLimitGroups §6.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Cycle (loops and two-edge cycles allowed)
@@ -650,6 +671,7 @@ Also: 𝔡(M,N); d(M,N); fraktur d(M,N).
 For simple M,N in C_g, 𝔡(M,N)=½(Λ(M,N)+Λ(D^{−1}M,N)) with D^{−1}M the left dual of M. It equals ½(Λ(M,N)+Λ(N,M)) and the order of the zero at z=1 of d_{M,N}(z)d_{N,M}(z^{−1}), and is a symmetric non-negative integer.
 
 Built on: Λ-invariant of a pair of modules; Normalized R-matrix.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as d-invariant of a pair of simple modules (general)
@@ -671,6 +693,7 @@ Also: Formal quantization; Star product; Quantization of a Poisson variety.
 For a Poisson scheme (X,{,}) over a field k of characteristic 0, a formal deformation quantization is a sheaf D_ℏ of flat, ℏ-adically complete and separated k[[ℏ]]-algebras with D_ℏ/ℏD_ℏ ≅ O_X such that ℏ^{−1}[a,b] mod ℏ equals {ā,b̄}. Graded (C^×-equivariant) versions give ℏ positive weight. On smooth symplectic varieties with H^1(O) = H^2(O) = 0, quantizations are classified by their period in H^2(X;k) (Bezrukavnikov–Kaledin).
 
 Built on: Poisson variety; Algebraic differential form.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AffineLieAlgebras §A6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras); [LieHighestWeight §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieHighestWeight); [HochschildHomologyAndHKR §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Formal quantization (graded quantizations on the smooth symplectic locus, parametrised by periods in H^2(X^reg;C))
@@ -702,6 +725,7 @@ Needed by 1 paper (not checked):
 Also: (n,m)-Delannoy path; a-Delannoy path; Higher-dimensional Delannoy path; Delannoy number.  
 A Delannoy path from (0,0) to (n,m) is a lattice path with steps (1,0), (0,1) and (1,1); their number is the Delannoy number D(n,m)=Σ_k C(n,k)C(m,k)2^k. More generally, for a∈N^s an a-Delannoy path is a sequence of nonzero 0-1 vectors in N^s summing to a, its length being the number of steps.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nate Harman, Andrew Snowden, Noah Snyder, *The Delannoy category*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0012): as Delannoy path (higher-dimensional paths with coordinate projections)
@@ -712,6 +736,7 @@ Also: Deligne bigrading; I^{p,q}; H^{k,(p,q)}; Mixed Tate type.
 For a mixed Hodge structure (H, W, F), Deligne's splitting is the unique decomposition H_C = ⊕_{p,q} I^{p,q} with W_m ⊗ C = ⊕_{p+q≤m} I^{p,q}, F^p = ⊕_{p'≥p} I^{p',q} and I^{p,q} ≡ conj(I^{q,p}) modulo ⊕_{r<p,s<q} I^{r,s}; explicitly I^{p,q} = F^p ∩ W_{p+q} ∩ (conj(F^q) ∩ W_{p+q} + Σ_{j≥1} conj(F^{q−j}) ∩ W_{p+q−j−1}). It is functorial, and H is of mixed Tate type when I^{p,q} = 0 for p ≠ q.
 
 Built on: Mixed Hodge structure.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory); [MixedHodgeModulesAndIrregularHodgeTheory §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory); [MixedHodgeModulesAndIrregularHodgeTheory §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, Melissa Sherman-Bennett, *Braid variety cluster structures, II: general type*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01390-5): as Deligne splitting (H^{k,(p,q)} := I^{p,q} of Deligne's MHS on H^k(X,C) of a smooth complex affine variety)
@@ -733,6 +758,7 @@ Also: Metaplectic Demazure–Lusztig operator; Chinta–Gunnells action; Polynom
 For a root datum with lattice X and simple roots α_i, the Demazure–Lusztig operators T_i act on the group algebra Z[v,v⁻¹][X] as v-deformations of the simple reflections, combining s_i with the divided-difference operator (1 − s_i)/(1 − e^{−α_i}) so that they satisfy the braid relations and the quadratic Hecke relation; together with multiplication by e^λ they give the polynomial (Bernstein) representation of the affine Hecke algebra. The metaplectic version of Chinta–Gunnells replaces these coefficients by Gauss sums depending on Q and n and truncates the geometric series according to n(α∨), recovering the classical operators for n = 1.
 
 Built on: Root datum; Iwahori–Hecke algebra; Dot action of a Weyl group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Valentin Buciumas, Manish M. Patnaik, *Metaplectic covers of p-adic groups and quantum groups at roots of unity*, Duke Mathematical Journal 174 (2025), no. 16](https://doi.org/10.1215/00127094-2025-0022): as Metaplectic Demazure–Lusztig operator (metaplectic n-fold version: right operators on the lattice group algebra with Gauss-sum coefficients g_r, built with the dot action)
@@ -743,6 +769,7 @@ Also: Ω; Tree category; Moerdijk–Weiss category of trees.
 The dendroidal category Ω has as objects finite rooted trees (with a root edge and leaves, including the unit tree η with one edge and no vertices, and trees with nullary vertices), and as morphisms S → T the maps of coloured symmetric operads Ω(S) → Ω(T) between the free coloured operads they generate (colours = edges, generating operations = vertices). Its full subcategory of linear trees is the simplex category Δ, and its morphisms are generated by faces, degeneracies and isomorphisms.
 
 Built on: Dendroidal tree; Operad; Free operad.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pedro Boavida de Brito, Joana Cirici, Geoffroy Horel, *Equivariant formality of the little disks operad*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10029): as Dendroidal category (symmetric (non-planar) trees)
@@ -753,6 +780,7 @@ Also: N_d P.
 For a coloured topological (or simplicial) operad P, its dendroidal nerve N_dP: Ω^op → Spaces sends a tree T to the space of operad maps Ω(T) → P, i.e. the disjoint union over colourings of the edges of ∏_{v∈V(T)} P(in(v); out(v)); for one-coloured P this is ∏_v P(|in(v)|) with N_dP(η) a point. Faces compose operations, degeneracies insert units and isomorphisms relabel inputs.
 
 Built on: Dendroidal category; Operad; Dendroidal space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pedro Boavida de Brito, Joana Cirici, Geoffroy Horel, *Equivariant formality of the little disks operad*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10029): as Dendroidal nerve (topological operads, one-coloured and coloured)
@@ -763,6 +791,7 @@ Also: Presheaf of spaces on Ω.
 A dendroidal space is a functor X: Ω^op → Spaces (or simplicial sets) on the dendroidal category; X(η) is its space of colours, and restriction along Δ ⊂ Ω gives the underlying simplicial space. Group actions and their homotopy orbits are taken treewise, compatibly with all restriction maps.
 
 Built on: Dendroidal category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pedro Boavida de Brito, Joana Cirici, Geoffroy Horel, *Equivariant formality of the little disks operad*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10029): as Dendroidal space (spaces with treewise group actions, including the colour space X(η))
@@ -772,6 +801,7 @@ Needed by 1 paper (not checked):
 Also: Rooted tree with leaves; Moerdijk–Weiss tree; Rooted tree.  
 A (dendroidal) tree is a finite connected acyclic graph in which some edges have only one vertex — one distinguished root (output) edge and the others leaves (inputs) — oriented towards the root, so that each vertex has one outgoing edge and a finite, possibly empty, set of incoming edges; the tree η with a single edge and no vertices is allowed. Inputs are not ordered (symmetric trees); planar trees add an ordering at each vertex.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RungeKuttaOrderTheoryAndBSeries §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RungeKuttaOrderTheoryAndBSeries) (narrower); [RungeKuttaOrderTheoryAndBSeries §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RungeKuttaOrderTheoryAndBSeries) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pedro Boavida de Brito, Joana Cirici, Geoffroy Horel, *Equivariant formality of the little disks operad*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10029): as Rooted tree (trees with nullary vertices and the single-edge tree, inputs unordered)
@@ -782,6 +812,7 @@ Also: Dennis trace map; Chern character to Hochschild homology; Trace map K→HH
 The Dennis trace is the natural map K(A)→HH(A/k) from connective algebraic K-theory of a ring, or of a small k-linear dg or stable category, to Hochschild homology; on K_0 it sends the class of a projective module or perfect object P to the Hochschild class of id_P, and on K_1 it sends g∈GL_n(A) to the class of tr(g^{−1}⊗g) in HH_1. It factors through the Goodwillie–Jones Chern character K→HC⁻ followed by HC⁻→HH, and is multiplicative for monoidal categories.
 
 Built on: Connective algebraic K-theory; Derived Hochschild homology; Goodwillie–Jones Chern character.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RefinedTraceMethods §4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [DGAInfinity §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Ben-Zvi, Harrison Chen, David Helm, David Nadler, *Coherent Springer theory and the categorical Deligne-Langlands correspondence*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01224-2): as Dennis trace (for small dg categories, called the Chern character, k-linearized)
@@ -812,6 +843,7 @@ Also: Weiss derivative; k-th derivative spectrum ΘE(k); E^{(k)}.
 For an orthogonal functor E, E^{(1)}(V) is the homotopy fibre of E(V)→E(V⊕R), and inductively E^{(k+1)}(V) is the homotopy fibre of the adjoint structure map E^{(k)}(V)→Ω^kE^{(k)}(V⊕R). These maps make {E^{(k)}(R^n)}_n a spectrum ΘE(k), with nk-th space E^{(k)}(R^n), carrying an action of O(k), and ΘE(k) classifies the k-homogeneous layer of the Weiss tower.
 
 Built on: Orthogonal functor; Homotopy fiber; Spectrum; Spectrum with group action.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Manuel Krannich, Oscar Randal-Williams, *Diffeomorphisms of discs and the second Weiss derivative of BTop(–)*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01436-2): as Weiss derivative (first and second derivatives of BTop(-) as naive O(1)- and O(2)-spectra)
@@ -822,6 +854,7 @@ Also: Artinian simplicial commutative algebra; Spectral Artinian algebra; Artini
 Over a field k, an augmented simplicial commutative (resp. connective E∞) k-algebra B is Artinian if π₀B is a local Artinian ring with residue field k and the total homotopy π_*B is finite-dimensional over k. Relative to a complete local Noetherian base A→k, one requires π₀B local Artinian with residue field k and ⊕_iπ_iB finite as a π₀B-module.
 
 Built on: Augmented algebra; Simplicial commutative ring; Connective spectrum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Derived Artinian algebra (simplicial commutative k-algebras, and the relative A//k version); Spectral Artinian algebra (connective E∞-k-algebras)

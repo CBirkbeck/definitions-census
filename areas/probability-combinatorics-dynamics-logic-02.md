@@ -944,6 +944,7 @@ Also: Definable dimension; Dimension of a definable set; o-minimal dimension; di
 In an o-minimal structure M, the dimension of a nonempty definable X ⊆ M^n is the largest k such that some coordinate projection of X to M^k has nonempty interior, equivalently the largest dimension of a cell in a cell decomposition of X; dim ∅ = −∞. For a tuple a and parameters A, dim(a/A) is the least dimension of an A-definable set containing a, and a type-definable set has the least dimension of a definable set containing it.
 
 Built on: O-minimal structure; Type-definable set.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ShimuraVarieties §3.4d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as O-minimal dimension (definable sets, tuples over A and type-definable sets)
@@ -954,6 +955,7 @@ Needed by 2 papers (not checked):
 Also: time-average measure; empirical measure of a trajectory.  
 For a measurable curve c:[0,∞)→X and T>0, the occupation measure μ_T is the pushforward of the normalized Lebesgue measure T⁻¹Leb|_[0,T] under c, so ∫f dμ_T=T⁻¹∫₀ᵀ f(c(t))dt; for a discrete orbit one uses N⁻¹Σ_(n<N)δ_(Tⁿx).
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ProbabilisticAndMetricNumberTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory); [Equidistribution §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Equidistribution); [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic).  
 Needed by 2 papers (not checked):
 
 - [Michael Bersudsky, Nimish A. Shah, Hao Xing, *Equidistribution of polynomially bounded o-minimal curves in homogeneous spaces*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0033): as Occupation measure (curves t↦φ(t)x in G/Γ)
@@ -965,6 +967,7 @@ Also: Orbit foliation; Foliation by orbits; Orbit distribution of a locally free
 For a locally free Cʳ action of ℝ^k (or of a connected Lie group) on a manifold, the orbits are injectively immersed k-dimensional submanifolds that form a foliation with the regularity of the action, whose tangent bundle is spanned at each point by the infinitesimal generators of a basis of the Lie algebra. For actions of ℝ^k × ℤ^ℓ the orbit foliation is that of the ℝ^k-subaction; the ℤ^ℓ-directions do not contribute leaves.
 
 Built on: Locally free action; Foliation; Infinitesimal action of a Lie algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroupoidsPoisson §G2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower); [FoliationCStarAlgebras §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ralf Spatzier, Kurt Vinhage, *Cartan actions of higher rank abelian groups and their classification*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1033): as Orbit foliation (ℝ^k-orbits of a locally free ℝ^k × ℤ^ℓ action)
@@ -986,6 +989,7 @@ Needed by 2 papers (not checked):
 Also: Parallel translation; Parallel vector field along a curve; Parallel field along a curve; Parallel vector field.  
 Given a connection ∇ on a vector bundle, for instance the Levi-Civita connection on TM, and a piecewise C¹ curve γ: [a, b] → M, parallel transport sends w in the fibre over γ(a) to V(b), where V is the unique section along γ with ∇_{γ̇}V = 0 and V(a) = w. It is a linear isomorphism, an isometry for metric connections, and for the Levi-Civita connection of an oriented manifold it preserves orientation.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B5.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider); [SemiRiemannianFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
 Needed by 2 papers (not checked):
 
 - [Mihajlo Cekić, Thibault Lefeuvre, Andrei Moroianu, Uwe Semmelmann, *On the ergodicity of the frame flow on even-dimensional manifolds*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01297-7): as Parallel transport (Levi-Civita connection along geodesics)
@@ -996,6 +1000,7 @@ Needed by 2 papers (not checked):
 Also: Sided graph copy; Ordered bipartite containment; Bipartite containment respecting sides.  
 For bipartite graphs with distinguished ordered bipartitions (left part, right part), H = (A′, B′, E′) is contained part-preservingly in G = (A, B, E) if there is an injective edge-preserving map sending A′ into A and B′ into B. Thus G contains a sided K_{s,t} when some s left vertices are all joined to some t right vertices, equivalently when its biadjacency matrix has an s × t all-ones submatrix.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Boris Bukh, *Extremal graphs without exponentially small bicliques*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0043): as Part-preserving subgraph containment (forbidden sided K_{s,t})
@@ -1007,6 +1012,7 @@ Also: pointwise partially hyperbolic diffeomorphism; E^c-partially hyperbolic di
 A C¹ diffeomorphism f of a compact manifold X is (pointwise) partially hyperbolic if it has a continuous Df-invariant splitting TX=Eˢ⊕Eᶜ⊕Eᵘ, a Riemannian metric, and continuous functions ν,ν̂<1 and γ,γ̂ with ν<γ<γ̂⁻¹<ν̂⁻¹ such that for unit vectors at x: ‖Df vˢ‖<ν(x)<γ(x)<‖Df vᶜ‖<γ̂(x)⁻¹<ν̂(x)⁻¹<‖Df vᵘ‖. The absolute variant uses constants instead of functions.
 
 Built on: Tangent distribution; Diffeomorphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Partially hyperbolic diffeomorphism (pointwise version, Eᶜ prescribed in advance, Eˢ and Eᵘ both nonzero)
@@ -1018,6 +1024,7 @@ Also: open cluster; cluster of o; C_o; infinite cluster; Open cluster; Cluster o
 Given a percolation configuration ω on a graph G, its clusters are the connected components of the spanning subgraph of open edges; C(o) is the cluster of the vertex o and |C(o)|∈ℕ∪{∞} its number of vertices. An open path is a path all of whose edges are open, and o is connected to infinity when C(o) is infinite.
 
 Built on: Bernoulli bond percolation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BernoulliPercolation §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BernoulliPercolation) (narrower); [BranchingProcessesAndRandomGraphs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BranchingProcessesAndRandomGraphs) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Daniel Contreras, Sébastien Martineau, Vincent Tassion, *Supercritical percolation on graphs of polynomial growth*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0032): as Percolation cluster (clusters of Bernoulli bond percolation; finite or infinite cluster of a root o)
@@ -1029,7 +1036,7 @@ Also: periodic billiard trajectory; closed billiard trajectory; length of a peri
 A periodic billiard orbit of period q≥1 is a phase point (x₀,φ₀) of the billiard map T with T^q(x₀,φ₀)=(x₀,φ₀), recorded by its cyclic sequence of collision points x₀,…,x_{q−1}∈∂Ω and the straight segments joining consecutive points. Its length is ∑_j|x_{j+1}−x_j|, indices mod q. q need not be the least period, so iterates of a primitive orbit count with multiplied lengths; the orbit also has a rotation (winding) number p/q.
 
 Built on: Billiard map.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MathematicalBilliards §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MathematicalBilliards §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same); [MathematicalBilliards §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same); [MathematicalBilliards §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Periodic billiard orbit (positive period, repetitions retained)
@@ -1041,6 +1048,7 @@ Also: periodic homogeneous orbit; closed orbit of finite volume; periodic orbit.
 Let Γ be a lattice in a Lie group G and L a closed subgroup. For x=gΓ∈G/Γ, the orbit Lx is periodic if it is closed and carries an L-invariant Borel probability; for a closed orbit this means that L∩gΓg⁻¹ is a lattice in L, and the invariant probability is then unique.
 
 Built on: Lattice in a locally compact group; Homogeneous space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Michael Bersudsky, Nimish A. Shah, Hao Xing, *Equidistribution of polynomially bounded o-minimal curves in homogeneous spaces*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0033): as Periodic homogeneous orbit (orbits of closed subgroups L on G/Γ)
@@ -1051,6 +1059,7 @@ Needed by 2 papers (not checked):
 Also: fully periodic set; full-rank periodic set; Periodic point set; Discrete periodic set; Crystallographic point set; Fully periodic set.  
 A subset A of an abelian group G is (fully) periodic if A+H=A for some finite-index subgroup H, equivalently A is a finite union of cosets of such an H. In ℝᵈ a set is periodic if it is a finite union of cosets of one full-rank lattice. Weakly periodic sets are invariant only under some nonzero, possibly infinite-index, subgroup.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Rachel Greenfeld, Terence Tao, *A counterexample to the periodic tiling conjecture*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.5): as Periodic set (discrete abelian groups and translation sets in ℝᵈ)
@@ -1072,6 +1081,7 @@ Needed by 2 papers (not checked):
 Also: spectral-gap inverse; C_P.  
 For a probability μ on ℝⁿ, the Poincaré constant C_P(μ) is the least C≥0 with Var_μ(g)≤C∫|∇g|²dμ for all smooth (or locally Lipschitz) g of finite energy. When finite, 1/C_P is the spectral gap of the associated weighted Laplacian. The standard Gaussian has C_P=1.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RandomMatrices §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower); [MarkovDiffusionOperators §Layer 7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Poincaré constant (log-concave measures; not the square-root convention)
@@ -1094,6 +1104,7 @@ Also: P_f; postcritical set of a rational map.
 For a rational map f of the Riemann sphere, or more generally a branched self-covering of a surface, the postcritical set P_f is the closure of ⋃_{n≥1}fⁿ(C_f), where C_f is the set of critical points; equivalently the closure of the forward orbits of the critical values. f is postcritically finite exactly when P_f is finite.
 
 Built on: Rational map; Ramification point; Postcritically finite map.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Postcritical set (rational maps of ℂP¹)
@@ -1117,6 +1128,7 @@ Also: randomised polynomial-time algorithm; PPT algorithm; probabilistic Turing 
 A probabilistic Turing machine is a Turing machine that may also read independent uniform random bits. It runs in polynomial time if some polynomial p bounds its running time by p(|x|) on every input x and every outcome of the random bits. For a search or decision problem, its success probability on a valid input x is the probability over its random bits, and over any oracle randomness, that the output is correct; it succeeds with probability Ω(1) if this is bounded below by a positive constant uniformly in x.
 
 Built on: Complexity class P.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Cédric Pilatte, *Unconditional correctness of recent quantum algorithms for factoring and computing discrete logarithms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10023): as Randomised polynomial-time algorithm (general); Success probability of a randomised algorithm (success probability over random bits and quantum measurement outcomes, Θ(1) meaning bounded below by a constant)
@@ -1127,6 +1139,7 @@ Needed by 2 papers (not checked):
 Also: ε-chain; ε-pseudo-orbit.  
 For ε > 0 and a map f of a metric space, an ε-pseudo-orbit is a finite or infinite sequence (x_i) with d(f(x_i), x_{i+1}) < ε for every i. An ε-chain from x to y is a finite ε-pseudo-orbit x = x₀, …, x_N = y of length N ≥ 1.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [PoincareBendixson §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Pseudo-orbit (ε-chains in the closed disk or in a compact invariant subset)

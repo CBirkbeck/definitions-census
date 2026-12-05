@@ -8,6 +8,7 @@ Also: Pushforward of a current; Pullback of a current; Push-forward of a current
 For a smooth map π: X → Y that is proper on the support of a current T, the pushforward π_*T is defined by ⟨π_*T, φ⟩ = ⟨T, π*φ⟩ for test forms φ on Y. Pullback extends the pullback of smooth forms to positive closed (1,1)-currents under holomorphic maps f: if T = dd^c u locally with u plurisubharmonic and u ∘ f not identically −∞, then f*T = dd^c(u ∘ f), independent of the local potential.
 
 Built on: Current; Plurisubharmonic function; dd^c operator; Positive closed current.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricCurrents §G2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower); [SingularHermitianMetricsAndL2Methods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Pushforward of a current (pushforward by smooth maps proper on the support); Pullback of a current (pullback of smooth forms and of positive closed (1,1)-currents with continuous psh potentials by holomorphic maps)
@@ -30,6 +31,7 @@ Needed by 2 papers (not checked):
 On a translation surface (or any flat surface with cone points) a saddle connection is a straight-line segment joining two singular points, possibly equal, with no singular point in its interior. Its holonomy vector is ∫_σ(dx,dy)∈ℝ², its length the Euclidean norm of that vector, and it is horizontal when the vertical component vanishes.
 
 Built on: Translation surface; Holonomy of a translation surface.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MathematicalBilliards §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Saddle connection (translation surfaces, with holonomy vectors)
@@ -40,6 +42,7 @@ Needed by 2 papers (not checked):
 Also: κ-saturated model; Saturated model; Monster model.  
 For an infinite cardinal κ, a structure M is κ-saturated if every complete type in finitely many variables over a subset A ⊆ M with |A| < κ that is consistent with the theory of M with constants for A is realized in M. M is saturated if it is |M|-saturated. A monster model of a complete theory is a κ̄-saturated and strongly κ̄-homogeneous model for a very large κ̄, and sets of size < κ̄ are called small.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SaturationAndQuantifierElimination §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SaturationAndQuantifierElimination) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Saturated structure (κ-saturated structures and a monster model; in §§4–5 'small' means cardinality ≤ |L|)
@@ -51,6 +54,7 @@ Also: SFT; subshift of finite type; M-step shift of finite type; Subshift of fin
 A shift of finite type is a subshift X_F consisting of all sequences in A^ℕ (or A^ℤ) in which no word of a fixed finite set F of forbidden words occurs. It is M-step if F can be chosen with all its words of length M+1. Every SFT is conjugate to a 1-step SFT, which is the vertex shift (topological Markov shift) of a finite directed graph.
 
 Built on: Subshift; Language of a subshift; Countable-state Markov shift.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalErgodicTheory §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Wen Huang, Oliver Jenkinson, Leiye Xu, Yiwei Zhang, *Typical periodic optimization for dynamical systems: symbolic dynamics*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01411-x): as Shift of finite type (one-sided, finite alphabet)
@@ -61,6 +65,7 @@ Needed by 2 papers (not checked):
 Also: Skew shape; Skew Young diagram; λ/μ.  
 A skew partition λ/μ is a pair of integer partitions with μ ⊆ λ (μ_i ≤ λ_i for all i), identified with the skew Young diagram λ ∖ μ; its size is |λ| − |μ|. Different pairs may give the same diagram.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchurWeyl §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (same); [SymmetricFunctions §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (same).  
 Needed by 2 papers (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Skew partition (general)
@@ -72,6 +77,7 @@ Also: SL_2(R)-action on a stratum; GL⁺(2,ℝ)-action; affine deformation of a 
 g∈GL⁺(2,ℝ) acts on a translation surface by post-composing every translation chart with the linear map g of ℝ²≅ℂ; transition translations stay translations. In period coordinates dev(g·q)=g∘dev(q). The action commutes with the mapping class group and descends to each stratum; SL(2,ℝ) preserves area and the unit-area locus.
 
 Built on: Stratum of translation surfaces; Period coordinates.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as SL_2(R)-action on a stratum (SL(2,ℝ) on strata)
@@ -82,6 +88,7 @@ Needed by 2 papers (not checked):
 Also: chordal metric; spherical distance; dist#; chordal distance on the Riemann sphere; Chordal metric; Spherical chordal distance; Chordal distance on the Riemann sphere.  
 On the Riemann sphere Ĉ=ℂ∪{∞}, the chordal metric is the Euclidean distance of the images on the unit sphere under inverse stereographic projection, χ(z,w)=2|z−w|/√((1+|z|²)(1+|w|²)) and χ(z,∞)=2/√(1+|z|²); the spherical metric is the geodesic distance of the round unit sphere, with line element 2|dz|/(1+|z|²). The two are bi-Lipschitz equivalent and induce the topology of Ĉ.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ArithmeticDynamics §2.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics); [ArithmeticDynamics §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics); [ArithmeticDynamics §2.28](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics).  
 Needed by 2 papers (not checked):
 
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Spherical metric (chordal or spherical version; only the induced uniform structure matters)
@@ -105,6 +112,7 @@ Also: ℤ² lattice graph; square grid.
 The square lattice is the plane graph with vertex set ℤ² and edges between points at Euclidean distance one, its faces being the unit squares. It is bipartite, coloured by the parity of the coordinate sum; rotated and rescaled embeddings are common.
 
 Built on: Plane graph.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BernoulliPercolation §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BernoulliPercolation) (narrower); [BernoulliPercolation §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BernoulliPercolation) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Square lattice (diagonally embedded, rescaled)
@@ -115,6 +123,7 @@ Needed by 2 papers (not checked):
 Also: Lebesgue space; Lebesgue–Rokhlin space; regular probability space; standard Borel probability space; standard non-atomic probability space.  
 A probability space (X,ℬ,μ) is standard (a Lebesgue–Rokhlin space) if it is isomorphic modulo null sets to an interval with Lebesgue measure together with at most countably many atoms; it is non-atomic exactly when it is isomorphic mod 0 to ([0,1], Lebesgue). Up to completion this is the same as ℬ being the Borel σ-algebra of a Polish (e.g. compact metrizable) topology with μ a Borel probability.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ClassicalErgodicTheory §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory); [FactorRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity); [OptimalTransport §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport).  
 Needed by 2 papers (not checked):
 
 - [Nikos Frantzikinakis, Borys Kuca, *Joint ergodicity for commuting transformations and applications to polynomial sequences*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01313-w): as Lebesgue probability space (Borel σ-algebra of a compact metrizable topology with a Borel probability; identities modulo null sets)
@@ -137,6 +146,7 @@ Also: H(r); H(κ); stratum of abelian differentials; moduli space of translation
 For g≥1 and integers r₁,…,r_k≥0 with Σr_j=2g−2, the stratum H(r) is the set of translation equivalence classes of compact connected translation surfaces with k labelled singular points of cone angles 2π(r_j+1). It is the quotient H_m(r)/Mod(S,Σ), with the quotient topology and the affine orbifold structure from period coordinates, of complex dimension 2g+k−1.
 
 Built on: Marked translation surface; Period coordinates; Pure mapping class group; Affine orbifold; Translation equivalence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Stratum of translation surfaces (labelled singularities; H(1,1) and H(0,0))
@@ -148,6 +158,7 @@ Also: Strong convergence; Strong convergence to free Haar unitaries; Strong conv
 A sequence of d-tuples of random matrices X⁽ⁿ⁾ converges strongly to a d-tuple x in a C*-probability space with faithful trace if it converges in *-distribution to x and moreover ‖P(X⁽ⁿ⁾)‖ → ‖P(x)‖ almost surely for every noncommutative *-polynomial P, equivalently for every such polynomial with matrix coefficients. It is strong asymptotic freeness when x is *-free, e.g. the free Haar unitaries λ(g_i) in the reduced C*-algebra of F_d.
 
 Built on: Asymptotic freeness; Left regular representation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Charles Bordenave, Benoît Collins, *Strong asymptotic freeness for independent uniform variables on compact groups associated to nontrivial representations*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01259-z): as Strong asymptotic freeness (Haar unitaries in representations of U_n, matrix coefficients, norms on the orthogonal complement of the invariant vectors)
