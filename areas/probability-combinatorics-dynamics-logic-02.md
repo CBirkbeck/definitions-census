@@ -157,6 +157,7 @@ Also: Directed landscape L; Rescaled landscape L_ε.
 The directed landscape is the random continuous function L on ℝ⁴_↑ = {(x,s;y,t) : s < t}, unique in law, such that L(·,t; ·,t+s³) is an Airy sheet of scale s for all t and s > 0, its restrictions to disjoint time intervals are independent, and almost surely L(x,r;y,t) = max_z [L(x,r;z,s) + L(z,s;y,t)] for r < s < t (metric composition). It is a random directed metric of negative sign.
 
 Built on: Airy sheet; Directed metric.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Directed landscape (with the rescalings L_ε(x,s;y,t) = εL(ε^{−1/2}x, s; ε^{−1/2}y, t))
@@ -168,6 +169,7 @@ Also: biquotient; K\H/Γ.
 For a group H and subgroups K, Γ, the double coset space K\H/Γ is the set of double cosets KhΓ, the orbit space of the K×Γ action (k,γ)·h=khγ⁻¹. For a Lie group H and closed K, Γ it carries the quotient topology. It is a smooth manifold, with H→K\H/Γ a submersion, when K acts freely and properly on H/Γ (e.g. K compact acting freely).
 
 Built on: Homogeneous space; Lattice in a locally compact group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AdelicAlgebraicGroups §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Double coset space (K compact, Γ a cocompact lattice)
@@ -179,6 +181,7 @@ Also: quantitative equidistribution; equidistribution with a rate.
 A family (μ_t) of probability measures on X equidistributes effectively towards a probability m with rate E(t)→0, with respect to a norm S on test functions, if there is C with |μ_t(f)−m(f)|≤C·S(f)·E(t) for all test functions f and all large t. Which data C and the rate may depend on is part of each statement. When the test class is dense in C_c(X), it implies weak* convergence μ_t→m.
 
 Built on: Sobolev norm on a homogeneous space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ArithmeticDynamics §4.32](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics); [ArithmeticDynamics §4.61](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics).  
 Needed by 2 papers (not checked):
 
 - [Wooyeon Kim, *Effective equidistribution of expanding translates in the space of affine lattices*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0001): as Effective equidistribution (orbit measures on ASL_d(ℝ)/ASL_d(ℤ), weighted Sobolev norm, rates exp(−δt/(M+1)) or via a Diophantine scale)
@@ -190,6 +193,7 @@ Also: K(G,n); Eilenberg–MacLane space; K(A,n).
 For n≥1 and a group G (abelian if n≥2), an Eilenberg–Mac Lane space K(G,n) is a path-connected space with π_n≅G and π_i=0 for all other i≥1; for n=0 one takes G discrete. CW models exist and are unique up to homotopy equivalence. For abelian G they can be chosen to be topological abelian groups (hence abelian H-groups), and they represent cohomology: [X,K(G,n)]≅Hⁿ(X;G) for CW complexes X.
 
 Built on: H-group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicTopology §8.8c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AlgebraicTopology §8.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AlgebraicTopology §8.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [ClassifyingSpaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassifyingSpaces) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Eilenberg–Mac Lane space (countable abelian G, with countable locally finite polyhedral H-group models; n=0 discrete)
@@ -200,6 +204,7 @@ Needed by 2 papers (not checked):
 Also: ellipse; elliptical domain; solid ellipsoid; origin-symmetric ellipsoid; centred ellipsoid; E_A.  
 A solid ellipsoid in ℝⁿ is the image c+T(Bⁿ) of the closed (or open) unit ball under an invertible affine map x↦c+Tx; its boundary is the ellipsoid surface. It is origin-symmetric (centred) if c=0, i.e. E_A={x: x·Ax<1} (open) or ≤1 (closed) with A=(TTᵀ)⁻¹ positive-definite symmetric, and Vol(E_A)=det(A)^{−1/2}Vol(Bⁿ). In the plane the boundary is an ellipse, in suitable rigid-motion coordinates {x²/a²+y²/b²=1} with semiaxes a≥b>0 (the singular values of T); it is a circle iff a=b.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BanachSpaceTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachSpaceTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Ellipse (planar ellipse curve and its interior, arbitrary position and scale, usually noncircular)
@@ -211,6 +216,7 @@ Also: exact dimensional measure; dimension of an exact-dimensional measure.
 A locally finite Borel measure ν on a metric space is exact-dimensional if there is a constant α such that the local dimension of ν exists and equals α at ν-almost every point; α is then called the dimension of ν, and it equals the Hausdorff and packing dimensions of ν.
 
 Built on: Local dimension of a measure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Ian D. Morris, Cagri Sert, *Projections of self-affine fractals*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01439-z): as Exact-dimensional measure (Borel probability measures on ℝ^d (projections of shift-invariant measures))
@@ -232,6 +238,7 @@ Needed by 2 papers (not checked):
 Also: Topological factor; Semiconjugacy; Factor map; Toral factor.  
 A system (Y, S), a map, flow or group action, is a factor of (X, T) if there is a continuous surjection π: X → Y with π ∘ T_g = S_g ∘ π for every element g of the acting group. For measure-preserving systems π is measurable, pushes the measure forward, and the identity holds almost everywhere.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ClassicalErgodicTheory §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damjanović, Bassam Fayad, Maria Saprykina, *KAM-rigidity for parabolic affine Abelian actions*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01415-7): as Factor of an action (affine ℤ²-actions on tori with surjective affine factor maps onto quotient tori)
@@ -242,6 +249,7 @@ Needed by 2 papers (not checked):
 Also: filling; Fill(B); fill of a set.  
 For a subset B of the open annulus A (or of the plane), the filling Fill(B) is B together with all bounded connected components of A∖B, bounded meaning relatively compact in A. B is filled if Fill(B)=B, i.e. A∖B has no bounded component.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [Isoperimetry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Isoperimetry); [GeometricTopology §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [KhovanovHomology §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology).  
 Needed by 2 papers (not checked):
 
 - [Alejandro Passeggi, Fábio Armando Tal, *Conditions implying annular chaos*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01438-0): as Filled set (subsets of the open annulus)
@@ -253,6 +261,7 @@ Also: Filtrating neighbourhood; Filtrating region.
 For a homeomorphism f, a filtrating set is an open set U = V ∩ W where V and W are open with f(cl V) ⊆ V and f⁻¹(cl W) ⊆ W. Thus V is a trapping region for f and W one for f⁻¹, and the full orbits contained in U are those of the intersection of an attracting and a repelling set.
 
 Built on: Trapping region.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Filtrating set (disk embedding; full orbits in U used for a relative generalized Morse–Smale condition)
@@ -275,6 +284,7 @@ Also: Masur–Veech measure (whole stratum); μ_E; natural SL(2,ℝ)-invariant m
 For an affine invariant submanifold ℳ of a stratum (a closed SL(2,ℝ)-invariant suborbifold, linear in period coordinates), its flat measure is the SL(2,ℝ)-invariant ergodic probability on the unit-area locus ℳ₁ obtained by coning: μ(B)∝Leb_ℳ({tq: q∈B, 0<t≤1}), Leb_ℳ being Lebesgue measure on the linear subspace in period coordinates. For a whole stratum this is the Masur–Veech measure. By Eskin–Mirzakhani(–Mohammadi), every SL(2,ℝ)-invariant ergodic probability arises this way, with support ℳ₁.
 
 Built on: Stratum of translation surfaces; Period coordinates; SL(2,ℝ)-action on a stratum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Flat measure of the eigenform locus (ℳ=E₄ in H(1,1), μ_E on its unit-area part)
@@ -286,6 +296,7 @@ Also: Finite-volume free energy; Pressure per spin; Quenched free energy; Limiti
 For a finite-volume partition function Z_{N,β} of a system of size N, possibly random, the free energy in the probabilists' convention is F_N(β) = N⁻¹ log Z_{N,β}; physicists use −(βN)⁻¹ log Z_{N,β}. For disordered systems the quenched free energy is E F_N(β), and the limiting free energy is F(β) = lim_N E F_N(β) when it exists, often also the almost-sure limit of F_N(β).
 
 Built on: Partition function.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CurieWeissModel §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CurieWeissModel).  
 Needed by 2 papers (not checked):
 
 - [Eliran Subag, *Free energy landscapes in spherical spin glasses*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0033): as Free energy (random finite-N free energy N⁻¹ log Z_{N,β}, no sign or 1/β); Thermodynamic free energy (limit of the expected free energy for spherical mixed p-spin models)
@@ -296,6 +307,7 @@ Needed by 2 papers (not checked):
 Also: Følner net; multiplicative Følner sequence; Følner sequence of a semigroup.  
 In a countable cancellative semigroup (or discrete group) S, a left Følner sequence is a sequence (Φ_K) of finite nonempty subsets with |sΦ_K∩Φ_K|/|Φ_K|→1 for every s∈S, equivalently |sΦ_K△Φ_K|/|Φ_K|→0 since left translations are injective; right Følner sequences use Φ_K s. In (ℕ,+) intervals of lengths tending to infinity qualify. In the multiplicative semigroup (ℕ,×) the condition is asymptotic invariance under every dilation n↦xn.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AmenableGroups §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableGroups) (narrower); [ClassicalErgodicTheory §Følner conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower); [AmenableGroups §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nikos Frantzikinakis, Oleksiy Klurman, Joel Moreira, *Partition regularity of Pythagorean pairs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.27): as Følner sequence (the multiplicative semigroup (ℕ,×), intersection form)
@@ -307,6 +319,7 @@ Also: ∂Δ¹₁; game-quantifier pointclass; ∂Γ.
 For a pointclass Γ and a Polish space X, A⊆X belongs to ∂Γ if there is B⊆X×ℕ^ℕ in Γ such that x∈A iff player I has a winning strategy in the Gale–Stewart game with payoff B_x={y: (x,y)∈B}. The class ∂Δ¹₁ (B Borel) contains the Borel sets and, by Borel determinacy, is contained in Δ¹₂.
 
 Built on: Gale–Stewart game; Winning strategy.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Game-quantifier pointclass (∂Δ¹₁ on Polish or standard Borel spaces)
@@ -318,7 +331,7 @@ Also: gauge transformation; group of gauge transformations; gauge action; gauge 
 The gauge group of a principal G-bundle P is the group of G-equivariant automorphisms of P covering the identity; for the trivial bundle M×G it is the group of maps g:M→G of a chosen regularity (C^∞, Hölder C^ρ, …) under pointwise multiplication. It acts on configurations by A^g=Ad_gA−(dg)g⁻¹ and Φ^g=gΦ (side and sign conventions vary); configurations in one orbit are gauge equivalent, and the orbit set is the configuration space modulo gauge.
 
 Built on: Connection on a principal bundle; Higgs field.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothBundlesConnections §B4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [YangMillsConnectionsAndCaloricGauge §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [YangMillsConnectionsAndCaloricGauge §Connections and gauge transformations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothBundlesConnections §B4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [YangMillsConnectionsAndCaloricGauge §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [SeibergWittenTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [InstantonFloerTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InstantonFloerTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Gauge transformation (Hölder gauge groups G^ρ, G^{0,ρ}, G^∞ of maps T³→G acting on (possibly distributional) configurations, products by Young multiplication); Gauge equivalence of smooth configurations (gauge equivalence of smooth configurations under G^∞ and the orbit space O^∞)
@@ -330,6 +343,7 @@ Also: GFF; zero-boundary GFF; Dirichlet GFF; free-boundary GFF; whole-plane GFF.
 For a domain D⊆ℂ with harmonically nontrivial boundary, let H₀(D) be the completion of C_c^∞(D) for the Dirichlet inner product (f,g)_∇=(2π)⁻¹∫∇f·∇g. The zero-boundary GFF is h=∑_nα_nφ_n for an orthonormal basis (φ_n) of H₀(D) and i.i.d. standard Gaussians α_n. The series converges almost surely in a space of distributions (e.g. H^{−ε}_loc), and h is the centred Gaussian random distribution with (h,φ)_∇∼N(0,‖φ‖²_∇). A GFF with boundary data f adds the harmonic extension of f; free-boundary and whole-plane GFFs use finite-Dirichlet-energy functions modulo constants and are defined modulo additive constants.
 
 Built on: Sobolev space H¹₀; Generalized random field.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ConstructiveFieldTheoryPhi4 §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Gaussian free field (planar domains; zero-boundary, boundary-data, free-boundary and whole-plane versions)
@@ -352,6 +366,7 @@ Also: Geodesic; Shortest path; e-geodesic; L-geodesic; Directed geodesic.
 A path γ from p to q is a geodesic for a directed metric e if its length equals the distance between its endpoints, |γ|_e = e(p,q): a length-minimizing path for positive sign and an optimal (maximizing) path for negative sign, as in last-passage models. For random directed metrics such as the directed landscape, the geodesic between fixed endpoints is almost surely unique.
 
 Built on: Length of a path in a directed metric; Directed metric.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SpanningTreesAndShortestPaths §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpanningTreesAndShortestPaths) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Geodesic in a directed metric (general directed metric e with endpoints u; D_u(f) the set of e for which f is a geodesic); Geodesic of the directed landscape (e = directed landscape L, almost surely unique geodesic between fixed endpoints)
@@ -374,6 +389,7 @@ Also: Normalized height of a subvariety; Canonical height of a subvariety; Zhang
 For a q-dimensional effective cycle Y on a projective variety over a number field K and an ample line bundle L with a semipositive adelic metric, the normalized height of Y is h_{L̄}(Y) = (L̄^{q+1} | Y)/((q+1)[K:ℚ] deg_L(Y)), with deg_L(Y) = (L^q | Y); it is unchanged under finite extensions of K. For a point it is the height of the point attached to the metric. When L̄ is the canonical metric of a polarized endomorphism f, h_{L̄}(Y) is the canonical height ĥ_f(Y).
 
 Built on: Arithmetic intersection number; Semipositive metric; Adelic metrized line bundle; Intersection product; Canonical adelic metric.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeightsRationalPointsAndObstructions §5.17b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (wider); [ArakelovGeometryAndAbelianHeightsPartII §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (wider); [ArakelovGeometryAndAbelianHeightsPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower); [ArithmeticDynamics §4.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (wider); [HeightsRationalPointsAndObstructions §0.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [HeightsRationalPointsAndObstructionsPartII §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructionsPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Height of a projective subvariety (normalized arithmetic height for a semipositive adelic metric, degree-weighted for effective cycles); Canonical height of a subvariety (canonical height ĥ_f(Y) for O(1) with the canonical adelic metric of an endomorphism of Pᵏ; ĥ_f(f_*Y) = d ĥ_f(Y))
@@ -385,6 +401,7 @@ Also: heterodimensional dynamics; cycle of different indices; coindex of a heter
 A heterodimensional cycle of a diffeomorphism or flow consists of two transitive hyperbolic sets Λ₁, Λ₂ (typically hyperbolic periodic orbits) of different indices with heteroclinic orbits in both directions: W^u(Λ₁)∩W^s(Λ₂)≠∅ and W^u(Λ₂)∩W^s(Λ₁)≠∅. Its coindex is |ind Λ₁−ind Λ₂|≥1. No transversality or other nondegeneracy is part of the definition (by dimension count one of the intersections cannot be transverse).
 
 Built on: Index of a hyperbolic set; Heteroclinic orbit; Stable manifold; Hyperbolic set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Heterodimensional cycle (two hyperbolic periodic orbits with one heteroclinic orbit in each direction; coindex one, no nondegeneracy assumed); Heterodimensional dynamics (between two transitive uniformly hyperbolic sets (stable and unstable sets intersecting both ways)); Coindex (the coindex |ind₁−ind₂| of the cycle or dynamics)
@@ -395,6 +412,7 @@ Needed by 2 papers (not checked):
 Also: Irreducible representation of U_n with highest weight; Signature; Dominant weight; V_{n,ρ}; Rational Weyl module.  
 The irreducible continuous finite-dimensional representations of U_n, equivalently the irreducible rational representations of GL_n(ℂ), are classified by their highest weights, the signatures l = (l₁ ≥ l₂ ≥ ⋯ ≥ l_n) ∈ ℤⁿ; V_l denotes the one of highest weight l, made unitary by an invariant inner product. A pair of partitions ρ = (λ, μ) with ℓ(λ) + ℓ(μ) ≤ n determines the signature (λ₁,…,λ_{ℓ(λ)},0,…,0,−μ_{ℓ(μ)},…,−μ₁), which describes the representations uniformly in n.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalGroups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups) (narrower); [ClassicalGroups §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups) (narrower); [ClassicalGroups §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups) (narrower); [IntegralRepresentationsOfGeneralLinearGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/IntegralRepresentationsOfGeneralLinearGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Charles Bordenave, Benoît Collins, *Strong asymptotic freeness for independent uniform variables on compact groups associated to nontrivial representations*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01259-z): as Signature of a representation of the unitary group (signatures as pairs of Young diagrams (λ, μ), nontrivial unless both empty); Irreducible representation of the unitary group with given highest weight (V_{n,ρ} attached to a signature ρ)
@@ -406,6 +424,7 @@ Also: Primary state; Primary vector; primary state; physical state; Virasoro pri
 In a module over the Virasoro algebra of central charge c, a highest-weight (primary) vector of weight h is a nonzero v with L₀v = hv, Kv = cv and L_n v = 0 for all n > 0; for a Lie algebra with triangular decomposition it is a weight vector annihilated by n₊. Its descendants are the vectors L_{−ν_k}⋯L_{−ν₁}v indexed by partitions ν = (ν₁ ≥ ⋯ ≥ ν_k > 0), the empty partition giving v, and |ν| is their level.
 
 Built on: Virasoro algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LieHighestWeight §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieHighestWeight) (narrower); [KacMoody §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Highest-weight vector (Virasoro, h=Δ_α, with descendant states)
@@ -417,6 +436,7 @@ Also: period map; developing map; hol; dev; holonomy vector.
 For a translation surface M with singular set Σ, hol_M=(hol^(x),hol^(y))∈H¹(M,Σ;ℝ²)≅H¹(M,Σ;ℂ) is the relative cohomology class obtained by integrating (dx,dy), equivalently ω=dx+i dy, along closed curves and paths joining points of Σ. For a marked surface (M,φ), dev(M,φ)=φ*hol_M∈H¹(S,Σ;ℝ²) depends only on the marking class.
 
 Built on: Translation surface; Marked translation surface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Holonomy of a translation surface (general)
@@ -428,6 +448,7 @@ Also: Holonomy pseudogroup of a foliation; Holonomy group of a leaf.
 For a foliation and a complete transversal T (meeting every leaf), the holonomy pseudogroup is the pseudogroup of local homeomorphisms of T (biholomorphisms for transversely holomorphic foliations) generated by the holonomy maps obtained by continuing plaques along leafwise paths between points of T. The germs at a base point of holonomy maps of leafwise loops form the holonomy group of the leaf.
 
 Built on: Transversal to a foliation; Leaf of a foliation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FoliationCStarAlgebras §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower); [FoliationCStarAlgebras §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Aurélien Alvarez, Bertrand Deroin, *Stabilité structurelle du feuilletage de Jouanolou de degré 2*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00153-x): as Holonomy pseudogroup (regular part of singular holomorphic foliations of P², holomorphic transverse discs)
@@ -451,6 +472,7 @@ Also: continuation of a hyperbolic set; continuation of a hyperbolic periodic or
 If Λ is a locally maximal hyperbolic set of a C¹ diffeomorphism f with isolating neighbourhood U, every g sufficiently C¹-close to f has the locally maximal hyperbolic set Λ_g=⋂_{n∈ℤ}gⁿ(U), its continuation, and a homeomorphism h_g:Λ→Λ_g close to the inclusion with h_g∘f=g∘h_g on Λ; for flows the conjugacy is replaced by an orbit equivalence (conjugacy up to time change). The continuation of a hyperbolic periodic orbit is the unique nearby periodic orbit of the same period.
 
 Built on: Hyperbolic set; Locally maximal invariant set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Hyperbolic continuation (locally maximal hyperbolic sets and hyperbolic periodic orbits of diffeomorphisms and flows)
@@ -462,6 +484,7 @@ Also: Hyperbolic equilibrium; Hyperbolic zero.
 A singularity σ of a C¹ vector field X is hyperbolic if the linearization DX(σ): T_σM → T_σM has no eigenvalue with zero real part. Near σ the flow is then topologically conjugate to its linearization (Hartman–Grobman).
 
 Built on: Singularity of a vector field.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeegaardFloer §1.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [HyperbolicDynamicsAndThermodynamicFormalism §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism); [MorseNovikov §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseNovikov).  
 Needed by 2 papers (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Hyperbolic singularity (general)
@@ -473,6 +496,7 @@ Also: hyperfinite graph; hyperfinite equivalence relation.
 A Borel graph G on a standard Borel space is hyperfinite if it is the increasing union of Borel subgraphs G₀⊆G₁⊆⋯ all of whose connected components are finite. For locally countable G this is equivalent to its connectedness relation being hyperfinite, an increasing union of finite Borel equivalence relations.
 
 Built on: Borel graph; Locally countable graph.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Hyperfinite graph (general)

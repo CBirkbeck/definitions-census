@@ -8,6 +8,7 @@ Also: Fourier L_p-multiplier; Noncommutative Fourier multiplier; T_m.
 Let G be a locally compact group, 1<p<∞ and m:G→C bounded and measurable. m is a Fourier L_p-multiplier if λ(f)↦λ(mf) (precisely F_q(f)↦F_q(mf) for p≥2, and the transposed map for p≤2) extends to a bounded operator T_m on L_p(LG). It is completely bounded if T_m is. For abelian G this is, through Pontryagin duality, the classical L_p Fourier multiplier on the dual group.
 
 Built on: Noncommutative L^p space; L^p Fourier transform on a locally compact group; Completely bounded map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Javier Parcet, Mikael de la Salle, Eduardo Tablate, *The local geometry of idempotent Schur multipliers*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.6): as Fourier multiplier on a group von Neumann algebra (general locally compact G, including Hilbert transforms along homomorphisms to R)
@@ -18,6 +19,7 @@ Also: Sharp Fourier truncation; Dirichlet projection; Spectral truncation; Π_N.
 For a distribution u on T^d and a finite set Λ⊂Z^d, the Fourier partial sum S_Λu=∑_{k∈Λ}û(k)e^{ik·x} is the L²-orthogonal projection onto trigonometric polynomials with frequencies in Λ, extended to distributions. Typical choices of Λ are balls {|k|≤N} or {⟨k⟩≤N} (spherical sums) and cubes (square sums); unlike Littlewood–Paley projections the cutoff is sharp.
 
 Built on: Fourier coefficient; Distribution.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ParabolicAndSpectralGalerkinMethods §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ParabolicAndSpectralGalerkinMethods) (narrower); [FastAndNonequispacedFourierTransforms §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FastAndNonequispacedFourierTransforms) (narrower); [FourierRestrictionSpacesAndKdV §Blocks.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yu Deng, Andrea R. Nahmod, Haitian Yue, *Invariant Gibbs measures and global strong solutions for nonlinear Schrödinger equations in dimension two*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.1): as Sharp Fourier truncation (T², Λ={k: ⟨k⟩≤N})
@@ -28,6 +30,7 @@ Also: FQ-set; Fourier quasicrystal with unit masses.
 A Fourier quasicrystal is a complex measure μ=Σ_{λ∈Λ}a_λδ_λ on R^d with locally finite support whose distributional Fourier transform is also a measure μ̂=Σ_{s∈S}b_sδ_s with locally finite support S, both |μ| and |μ̂| being tempered (mass in B_R at most CR^m). A locally finite set Λ is a Fourier quasicrystal with unit masses if its counting measure is one, i.e. Σ_{λ∈Λ}f̂(λ)=Σ_{s∈S}b_sf(s) for all Schwartz f with all b_s≠0; S is its spectrum.
 
 Built on: Complex Radon measure; Schwartz distribution.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Lior Alon, Mario Kummer, Pavel Kurasov, Cynthia Vinzant, *Higher dimensional Fourier quasicrystals from Lee–Yang varieties*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01307-8): as Fourier quasicrystal (unit masses (sets), with |Λ∩B_R|+Σ_{ξ∈S∩B_R}|c_ξ|≤CR^m)
@@ -656,6 +659,7 @@ Also: Vertex depth; Level of a vertex; Tree height; Tree truncation.
 For a vertex v of a rooted tree, its height (depth, level) h(v) is its graph distance from the root; in the binary tree it is the word length k. The height of a tree is the supremum of its vertex heights, possibly ∞, and the truncation T^N keeps the vertices of height ≤N.
 
 Built on: Full binary tree.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticDynamics §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ArithmeticDynamics §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ComparisonSortingAndSelection §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComparisonSortingAndSelection) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Paul Hagelstein, Blanca Radillo-Murguia, Alexander Stokolos, *Probabilistic construction of Kakeya-type sets in R2 associated to separated sets of directions*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0025): as Tree height (subtrees of the binary tree; truncations T^N)
@@ -666,6 +670,7 @@ Also: Nevanlinna function; Pick function; Nevanlinna–Pick function.
 A Herglotz function is a holomorphic function on the upper half-plane C₊ with values in C₊ (strict version) or in its closure, the closed version adding only real constants. Some compactified classes also include the constant ∞, viewing these as maps into the closed upper half of the Riemann sphere.
 
 Built on: Riemann sphere.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AutomorphicSpectralTheory §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory); [DiracScatteringAndNonlinearFourierTransform §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform); [DiracScatteringAndNonlinearFourierTransform §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Herglotz function (strict version, enlarged by constants in R∪{∞} for canonical-system limits)
@@ -676,6 +681,7 @@ Also: Nevanlinna measure; Spectral measure of a Weyl function; Representing meas
 Every Herglotz function m has a unique representation m(z)=a+bz+∫_R[(λ−z)^{-1}−λ/(1+λ²)]dρ(λ) with a∈R, b≥0 and ρ a positive Borel measure on R with ∫(1+λ²)^{-1}dρ<∞; ρ is its representing measure, recovered from the boundary values by Stieltjes inversion. For a half-line spectral problem the spectral measure is the representing measure of its Weyl–Titchmarsh function; it is a scalar measure, distinct from a projection-valued spectral measure.
 
 Built on: Herglotz function; Weyl–Titchmarsh function.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicSpectralTheory §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (same); [DiracScatteringAndNonlinearFourierTransform §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jonathan Eckhardt, Aleksey Kostenko, *Trace formulas and inverse spectral theory for generalized indefinite strings*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01287-9): as Spectral measure (Weyl function of a generalized indefinite string; the atom 1/L at 0 is written separately as −1/(Lz), so ρ({0})=0)
@@ -686,6 +692,7 @@ Also: Second variation; Pekar Hessian; Hessian at a critical point.
 For a real functional F on a real Hilbert space that is twice differentiable at φ, the Hessian is the bounded self-adjoint operator H_φ with ⟨h,H_φk⟩=D²F(φ)[h,k]. Some authors, e.g. in polaron theory, instead normalize ⟨h,Hh⟩=lim_{t→0}(F(φ+th)−F(φ))/t² at a critical point, half the second derivative. Complex Hilbert spaces are treated as real, or H is complexified.
 
 Built on: Pekar functional; Self-adjoint operator.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MorseTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory); [NonlinearProgrammingOptimality §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearProgrammingOptimality); [LocalVariationalFieldTheory §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory).  
 Needed by 1 paper (not checked):
 
 - [Morris Brooks, Robert Seiringer, *The Fröhlich polaron at strong coupling: Part II — Energy-momentum relation and effective mass*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00150-0): as Pekar Hessian (Pekar functional at φ_Pek, half-normalized, complexified real operator with I−√H trace class)
@@ -695,6 +702,7 @@ Needed by 1 paper (not checked):
 Also: Triangular lattice; A₂ lattice; Equilateral lattice.  
 The hexagonal lattice of covolume V>0 in R² is Λ=c(Z(1,0)+Z(1/2,√3/2)) with c=√(2V/√3), up to rotation; each point has six nearest neighbours at distance c. It is the triangular point lattice, not the two-coset honeycomb point set.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ThetaSeries §8.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ThetaSeries); [LatticePackingsAndPerfectForms §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms); [QuasiRiemannHypothesis §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuasiRiemannHypothesis).  
 Needed by 1 paper (not checked):
 
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Hexagonal lattice (covolume one, other densities by scaling)
@@ -705,6 +713,7 @@ Also: Correspondence; Connes correspondence; Von Neumann algebra correspondence;
 For von Neumann algebras A and B, a Hilbert A–B-bimodule (correspondence) is a Hilbert space H with a unital normal *-representation of A and a unital normal *-representation of the opposite algebra B^op (a normal right action of B) whose images commute; one writes aξb. It is nonzero if H≠0 and faithful if both representations are injective.
 
 Built on: Normal positive map.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Subfactors §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Subfactors) (same); [FactorRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (same).  
 Needed by 1 paper (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Hilbert bimodule (general, with nonzero and faithful variants)
@@ -714,6 +723,7 @@ Needed by 1 paper (not checked):
 Also: Square-integrable Hilbert module; L²(G,A).  
 For a locally compact group G with left Haar measure μ and a C*-algebra A, L²(G,A) is the right Hilbert A-module completing C_c(G,A) for the A-valued inner product ⟨f,g⟩=∫_G f(t)*g(t)dμ(t) with right action (fa)(t)=f(t)a; it is the exterior tensor product L²(G)⊗A. An action α of G on A induces the action ᾱ_g(f)(t)=α_g(f(g^{-1}t)).
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [OperatorAlgebraDynamics §D2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower); [OperatorKTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (narrower); [HilbertModules §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (narrower).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Square-integrable Hilbert module (general, with the induced action)
@@ -724,6 +734,7 @@ Also: Periodic Hilbert transform on a strip; Strip Hilbert transform.
 For h>0 and period L (ν=2π/L), the periodic Hilbert transform for the strip R×(−h,0) acts on zero-mean L-periodic functions as the Fourier multiplier with symbol −i coth(kνh) on the mode e^{ikνx}, k≠0; its inverse has symbol i tanh(kνh). It maps the trace on y=0 of a harmonic function v that is periodic and vanishes on y=−h to the trace of its harmonic conjugate, and tends to the periodic Hilbert transform (symbol −i sgn k) as h→∞.
 
 Built on: Fourier coefficient; Hölder space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Erik Wahlén, Jörg Weber, *Large-amplitude steady gravity water waves with general vorticity and critical layers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0054): as Periodic Hilbert transform on a strip (acting on zero-mean periodic Hölder spaces C^{0,α}_{per,0})
@@ -733,6 +744,7 @@ Needed by 1 paper (not checked):
 Also: Kernel operator; Integral operator with L² kernel.  
 For σ-finite measure spaces (X,μ),(Y,ν) and K∈L²(X×Y), define T_K:L²(X)→L²(Y) by (T_Kf)(y)=∫_XK(x,y)f(x)dμ(x). Then T_K is Hilbert–Schmidt with ‖T_K‖_{S₂}=‖K‖_{L²}, and K↦T_K is a unitary of L²(X×Y) onto S₂(L²(X),L²(Y)) (theorem).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchattenClassesAndSchurMultipliers §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchattenClassesAndSchurMultipliers) (same); [AutomorphicSpectralTheory §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Javier Parcet, Mikael de la Salle, Eduardo Tablate, *The local geometry of idempotent Schur multipliers*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.6): as Hilbert-Schmidt integral operator (general σ-finite spaces)
@@ -743,6 +755,7 @@ Also: Holomorphically separable complex space.
 A complex space X is holomorphically separable if for any two distinct points x,y∈X there is a global holomorphic function f∈O(X) with f(x)≠f(y).
 
 Built on: Reduced complex space; Sheaf of holomorphic functions.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower); [SteinFunctionAlgebras §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SteinFunctionAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic separability (complex manifolds and reduced complex spaces)
@@ -752,6 +765,7 @@ Needed by 1 paper (not checked):
 A holomorphic map π:Y→B of reduced complex spaces is a holomorphic submersion if every point of Y has a neighbourhood that is biholomorphic, over an open U⊂B, to a projection U×V→U with V open in some C^r. Between complex manifolds this is equivalent to surjectivity of the complex differential at every point.
 
 Built on: Holomorphic map of complex spaces; Reduced complex space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PainleveEquations §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PainleveEquations); [PainleveEquations §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PainleveEquations).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic submersion (local-product definition, base possibly a singular reduced complex space)
@@ -762,6 +776,7 @@ Also: Holomorphic derivation; Holomorphic vector field on a complex space; Verti
 On a complex manifold a holomorphic vector field is a holomorphic section of the holomorphic tangent bundle; on a reduced complex space Y it is a global C-linear derivation O_Y→O_Y of the structure sheaf, which remains meaningful at singular points. For a holomorphic map π:Y→B a field is vertical if it annihilates all functions pulled back from O_B.
 
 Built on: Reduced complex space; Sheaf of holomorphic functions.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ComplexKahlerGeometry §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry); [PainleveEquations §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PainleveEquations); [ComplexCurveModuli §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic vector field on a complex space (reduced complex spaces, with verticality)
@@ -772,6 +787,7 @@ Also: Holomorphic convexity.
 A complex space X is holomorphically convex if the O(X)-convex hull of every compact subset of X is compact. (A compact K with K̂_{O(X)}=K is called O(X)-convex; see O(X)-convex set.)
 
 Built on: Holomorphically convex hull.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower); [SteinFunctionAlgebras §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SteinFunctionAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic convexity (reduced complex spaces; the entry also defines O(X)-convexity of compact sets via the same hull)
@@ -782,6 +798,7 @@ Also: O(X)-hull; Holomorphic hull; O(X)-convex hull.
 For a complex space X and a compact K⊂X, the O(X)-convex hull is K̂_{O(X)}={x∈X: |f(x)|≤sup_K|f| for all f∈O(X)}; it is closed and contains K, and the hull of the empty set is empty. For X=C^n it equals the polynomial hull.
 
 Built on: Reduced complex space; Sheaf of holomorphic functions.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SteinFunctionAlgebras §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SteinFunctionAlgebras) (narrower); [ComplexComparisonPartII §C1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [GlobalHolomorphicFunctions §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalHolomorphicFunctions) (narrower); [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic hull (complex manifolds and reduced complex spaces)
@@ -791,6 +808,7 @@ Needed by 1 paper (not checked):
 Also: Carleson homogeneous set; Homogeneous in the sense of Carleson.  
 A closed set K⊂R is homogeneous in the sense of Carleson if there are ε₀>0 and τ∈(0,1] such that |(E−ε,E+ε)∩K|≥τε for every E∈K and every 0<ε≤ε₀, with |·| Lebesgue measure. Variants allow ε up to diam K.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Artur Avila, Yoram Last, Mira Shamis, Qi Zhou, *On the abominable properties of the almost Mathieu operator with well-approximated frequencies*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0022): as Homogeneous set (subsets of R, typically spectra)
@@ -801,6 +819,7 @@ Also: Homogenized matrix; Effective coefficient ā; Effective conductivity.
 For a stationary ergodic uniformly elliptic random coefficient field a on R^d, the homogenized matrix ā is the deterministic constant matrix with āe=E[∫_{[0,1)^d}a(e+∇φ_e)dx] for every e∈R^d (for R^d-stationary fields, the expectation of a(e+∇φ_e) at any point), where φ_e is the first-order corrector. Solutions of −∇·a(x/ε)∇u_ε=f then converge as ε→0 to the solution of −∇·ā∇u=f.
 
 Built on: Stationary random field; Uniformly elliptic coefficient field; Corrector; Triadic cube.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Scott Armstrong, Tuomo Kuusi, *Renormalization group and elliptic homogenization in high contrast*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01370-9): as Homogenized matrix (ā=s̄+k̄ obtained as the limit of coarse-grained matrices on triadic cubes □_n, for possibly degenerate non-symmetric fields)
@@ -811,6 +830,7 @@ Also: Anchored Cuntz pair.
 Two Cuntz pairs from A to B are homotopic if they are the evaluations at 0 and 1 of a Cuntz pair from A to B[0,1]=C([0,1])⊗B (with the pointwise action in the equivariant case). In the equivariant cocycle picture a cocycle pair has zero algebra maps, and a pair is anchored when its pair of cocycles is homotopic to (1,1).
 
 Built on: Cuntz pair.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Homotopy of equivariant Cuntz pairs (G-equivariant pairs, including cocycle pairs and anchored pairs)
@@ -821,6 +841,7 @@ Also: Husimi Q-function; Lower symbol; Covariant symbol.
 For a density operator ρ on a Hilbert space with a family of coherent states (e_z)_z, the Husimi function is u_ρ(z)=⟨e_z,ρe_z⟩∈[0,1]. For SU(N) coherent states in ⊗^M_sym C^N, e_R=(Rv₀)^{⊗M}, it is a function on SU(N) constant on fibres over CP^{N−1}, with integral 1/dim(⊗^M_sym C^N) against Haar probability measure; for Glauber coherent states it is the classical Q-function on phase space.
 
 Built on: Density operator; SU(N) coherent state; Symmetric tensor power of a Hilbert space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fabio Nicola, Federico Riccardi, Paolo Tilli, *The Wehrl-type entropy conjecture for symmetric SU(N) coherent states: Cases of equality and stability*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0070): as Husimi function (SU(N) coherent states in H_M, as a function on SU(N) (or CP^{N−1}))
@@ -830,6 +851,7 @@ Needed by 1 paper (not checked):
 Also: Gårding hyperbolic polynomial; Polynomial hyperbolic in a direction; I-hyperbolic polynomial.  
 A homogeneous real polynomial p of degree m≥1 on a finite-dimensional real vector space V is hyperbolic in the direction e∈V if p(e)≠0 (normalized p(e)>0) and for every x∈V the one-variable polynomial t↦p(x+te) has only real roots. Examples are det on real symmetric matrices with e=I and the elementary symmetric functions of eigenvalues.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexHessianEquations §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (same).  
 Needed by 1 paper (not checked):
 
 - [F. Reese Harvey, H. Blaine Lawson, Jr., *A definitive determinant majorization result for nonlinear operators*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0003): as Hyperbolic polynomial (V=S(n) real symmetric matrices, e=I)
@@ -851,6 +873,7 @@ Also: {H_i} ↪_h (G,X); Hyperbolically embedded subgroup.
 A family {H_i} of subgroups of G is hyperbolically embedded in G with respect to X⊂G if G is generated by the alphabet A=X⊔⊔_iH_i, the Cayley graph Γ(G,A) is Gromov hyperbolic, and for every i the extended metric d̂_i on H_i is locally finite: every ball {h∈H_i: d̂_i(1,h)≤n} is finite. The family is hyperbolically embedded in G if this holds for some X.
 
 Built on: Cayley graph; Gromov hyperbolic space; Relative metric on a hyperbolically embedded subgroup.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ionuţ Chifan, Adrian Ioana, Denis Osin, Bin Sun, *Wreath-like products of groups and their von Neumann algebras II: Outer automorphisms*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0028): as Hyperbolically embedded collection of subgroups (general)
@@ -872,6 +895,7 @@ Also: Hyperrigidity; Hyperrigid operator system.
 A set G generating a C*-algebra B is hyperrigid if for every faithful nondegenerate *-representation B⊆B(K) and every sequence of UCP maps φ_n:B(K)→B(K), ‖φ_n(g)−g‖→0 for all g∈G implies ‖φ_n(b)−b‖→0 for all b∈B. For separable operator systems Arveson showed this is equivalent to every *-representation of B having the unique extension property on the operator system generated by G.
 
 Built on: Unique extension property; Operator system.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Boris Bilich, Adam Dor-On, *Arveson’s hyperrigidity conjecture is false*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10041): as Hyperrigidity (G=A a unital operator algebra)
@@ -882,6 +906,7 @@ Also: C^{k,α} hypersurface; C^{1,β} regular hypersurface; Embedded hypersurfac
 For k≥1 and 0≤α≤1, a relatively closed set F in an open Ω⊂R^n is a hypersurface of class C^{k,α} (C^k when α=0) if every x₀∈F has a neighbourhood U in which, after a rigid motion, F∩U={x_n=φ(x′)}∩U for a function φ of n−1 variables of class C^{k,α}. Equivalently F is a relatively closed embedded (n−1)-dimensional submanifold of Ω of class C^{k,α}.
 
 Built on: Hölder space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CompressibleEulerEquations §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations); [CompressibleEulerEquationsPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII); [Varifolds §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds).  
 Needed by 1 paper (not checked):
 
 - [Shibing Chen, Jiakun Liu, *Regularity of singular set in optimal transportation*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01353-w): as C^{k,α} hypersurface (k=1 (exponent β) and k=2 (exponent α), singular set F inside Ω)
@@ -892,6 +917,7 @@ Also: Carleson–Sjölin conditions; (H1) and (H2) conditions; Hörmander-type p
 A smooth phase φ on a neighbourhood of the support of an amplitude a in R^n×R^{n−1} satisfies (H1) if rank ∇_x∇_ξφ(x,ξ)=n−1 everywhere, and (H2) if, with G₀(x,ξ) the generalized cross product of ∂_{ξ_1}∇_xφ,…,∂_{ξ_{n−1}}∇_xφ, the ξ-Hessian of ⟨∇_xφ(x,ξ),G₀(x,ξ₀)⟩ at ξ=ξ₀ is nondegenerate for all (x,ξ₀)∈supp a; (H2+) asks it to be positive definite. They are the variable-coefficient analogues of the curvature of the paraboloid, satisfied by φ=⟨x′,ξ⟩+x_n|ξ|².
 
 Built on: Generalized cross product.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shaoming Guo, Hong Wang, Ruixiang Zhang, *A dichotomy for Hörmander-type oscillatory integral operators*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01288-8): as Hormander conditions on a phase function (phases on B^n×B^{n−1}, both (H2) and (H2+))
@@ -902,6 +928,7 @@ Also: Symbol of order m; S^m_{1,0} symbol; Kohn–Nirenberg symbol; Standard sym
 For m∈R, the symbol class S^m(R^n×R^N) consists of smooth a(x,ξ) with |∂_x^β∂_ξ^αa(x,ξ)|≤C_{αβ}⟨ξ⟩^{m−|α|} for all multi-indices; an x-independent symbol is a smooth function on R^N whose αth derivatives are O(⟨ξ⟩^{m−|α|}). Finite-regularity versions impose these bounds only for |α|+|β|≤M.
 
 Built on: Japanese bracket.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PseudodifferentialOperators §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (narrower); [SemilinearWaveEquations §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alex Cohen, *Fractal uncertainty in higher dimensions*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.4): as Kohn–Nirenberg symbol (x-independent, order 1 on R^d, derivatives through order three only, coordinatewise maximum of partial derivatives)
@@ -912,6 +939,7 @@ Also: Oscillatory integral operator; T^λ; Variable-coefficient Fourier extensio
 For a phase φ and a smooth compactly supported amplitude a on R^n×R^{n−1} satisfying the Hörmander conditions and λ≥1, T^λf(x)=∫_{R^{n−1}}e^{iλφ(x,ξ)}a(x,ξ)f(ξ)dξ for x∈R^n (often rescaled as e^{iλφ(x/λ,ξ)}a(x/λ,ξ)). For φ=⟨x′,ξ⟩+x_n|ξ|² it is the Fourier extension operator of the paraboloid; L^p→L^q bounds for T^λ are the variable-coefficient restriction problem.
 
 Built on: Hörmander non-degeneracy conditions.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DispersiveHarmonicAnalysis §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shaoming Guo, Hong Wang, Ruixiang Zhang, *A dichotomy for Hörmander-type oscillatory integral operators*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01288-8): as Hormander-type oscillatory integral operator (T_N with parameter N≥1, a supported in B^n×B^{n−1}, unrescaled form)
@@ -922,6 +950,7 @@ Also: Infinite conjugacy class group; i.c.c. group.
 A group G is ICC if the conjugacy class {hgh^{-1}:h∈G} of every element g≠e is infinite; a subgroup is called ICC if it is ICC as a group. For a countable discrete group G, the group von Neumann algebra L(G) is a factor exactly when G is ICC.
 
 Built on: Group von Neumann algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Ionuţ Chifan, Adrian Ioana, Denis Osin, Bin Sun, *Wreath-like products of groups and their von Neumann algebras II: Outer automorphisms*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0028): as ICC group (countable groups and subgroups)
@@ -932,6 +961,7 @@ Also: Ideal MHD; Incompressible ideal MHD; Planar ideal MHD equations.
 The incompressible ideal MHD equations for velocity u, magnetic field B and total pressure p are ∂_tu+(u·∇)u−(B·∇)B+∇p=0, ∂_tB+(u·∇)B−(B·∇)u=0, div u=div B=0. In two dimensions, with u=∇^⊥ψ, B=∇^⊥φ, ω=−Δψ and J=−Δφ, they become ∂_tφ={ψ,φ}, ∂_tω={ψ,ω}+{J,φ} for the canonical Poisson bracket (sign conventions vary); weak solutions satisfy these equations in distributions.
 
 Built on: Incompressible Euler equation; Stream function; Divergence-free vector field.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shasha Liao, Zhiwu Lin, Hao Zhu, *On the stability and instability of Kelvin–Stuart cat’s-eye flows*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01426-4): as Planar ideal MHD equations (2D potential/vorticity form on the periodic strip); Weak solution of the planar MHD equations (global distributional solutions (ω̃,φ̃) of the 2D potential form, assumed to stay in prescribed perturbation spaces)
@@ -942,6 +972,7 @@ Also: Implosion; Isolated implosion.
 For the compressible Euler equations, an implosion is a finite-time singularity of a smooth solution in which the fluid concentrates at a point (the center of symmetry) and the density, velocity and sound speed become unbounded there as t↑T, while the solution stays smooth with bounded derivatives away from that point up to T.
 
 Built on: Isentropic compressible Euler equations; Maximal solution.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jiajie Chen, Giorgio Cialdea, Steve Shkoller, Vlad Vicol, *Vorticity blowup in 2D compressible Euler equations*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0061): as Implosion (2D isentropic Euler, single singular point at the origin, density diverging)
@@ -952,6 +983,7 @@ Also: Subalgebra with expectation; Inclusion of von Neumann algebras with expect
 A unital inclusion N⊂M of von Neumann algebras is with expectation if there is a faithful normal conditional expectation E:M→N. The weaker notion 'with expectations' asks only for a faithful family of normal conditional expectations onto N.
 
 Built on: Conditional expectation onto an operator subalgebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CategoricalOperatorAlgebras §CA5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Inclusion with expectation (general)
@@ -962,6 +994,7 @@ Also: Stokes orientation; Positively oriented boundary; Oriented boundary frame;
 For an oriented manifold M with boundary, the induced (Stokes) orientation of ∂M declares an ordered basis (v_1,…,v_{n−1}) of T∂M positive when (N_out,v_1,…,v_{n−1}) is positive in TM, N_out outward-pointing. For a planar domain with the standard orientation the outer boundary is then traversed counterclockwise and inner boundaries clockwise; the positive unit tangent τ satisfies det(N_out,τ)>0, equivalently det(τ,ν)>0 for the inward unit normal ν.
 
 Built on: Outward unit normal.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DifferentialGeometry §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (same); [DifferentialGeometry §5.5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (wider); [RiemannianGeometry §R4.9.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Søren Fournais, Rupert L. Frank, Magnus Goffeng, Ayman Kachmar, Mikael Sundqvist, *Counting negative eigenvalues for the magnetic Pauli operator*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0029): as Oriented boundary frame (smooth bounded multiply connected planar domain; frame (τ,ν) with inward normal ν)
@@ -972,6 +1005,7 @@ Also: Bf; Classifying map of an action.
 A continuous homomorphism f:G→H of topological groups induces, functorially through Milnor's construction, a map Bf:BG→BH, well defined up to homotopy, which classifies the principal H-bundle EG×_G H. For an action α:G→Aut(A) on a C*-algebra this gives Bα:BG→BAut(A), considered up to unbased homotopy.
 
 Built on: Classifying space; Automorphism group of a C*-algebra.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeneralizedCohomology §G2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology); [CharacteristicClasses §C1.1b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses); [AlgebraicTopology §8.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Classifying map of an action (f=α:G→Aut(A), up to unbased homotopy)
@@ -981,6 +1015,7 @@ Needed by 1 paper (not checked):
 Also: Direct limit of C*-algebras; C*-inductive limit.  
 For a sequence (or directed system) of C*-algebras A_n with *-homomorphisms φ_n:A_n→A_{n+1}, the inductive limit is the completion of the algebraic direct limit, after quotienting its null space, for the C*-seminorm ‖[a]‖=lim_m‖φ_{m,n}(a)‖. It is characterized by the universal property for compatible families of *-homomorphisms.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarAlgebras §C5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (wider).  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as Inductive limit of C*-algebras (sequences)
@@ -991,6 +1026,7 @@ Also: Tracial infinite tensor product; (A₀,τ₀)^I; Bernoulli tensor algebra.
 For tracial von Neumann algebras (A_i,τ_i), i∈I, the tensor product ⊗̄_i(A_i,τ_i) is the von Neumann algebra generated in the GNS representation of the product state ⊗τ_i on the C*- (or algebraic) infinite tensor product; it is tracial with τ(⊗a_i)=Πτ_i(a_i) on finite elementary tensors, and the copies of the A_i commute and generate it. (A₀,τ₀)^I denotes the case of equal factors.
 
 Built on: Tracial von Neumann algebra; Infinite tensor product of unital C*-algebras.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [VonNeumannAlgebras §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [FactorRigidity §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Infinite tensor product of tracial von Neumann algebras (I=Γ countable, all factors (A₀,τ₀))
@@ -1001,6 +1037,7 @@ Also: Infinite tensor power; D^{⊗∞}; Infinite tensor power action.
 For unital C*-algebras D_n, the infinite minimal tensor product ⊗_{n≥1}D_n is the C*-inductive limit of the finite minimal tensor products D₁⊗⋯⊗D_n under the unital isometric embeddings x↦x⊗1; the infinite tensor power D^{⊗∞} takes all D_n=D. Actions γ_n induce the product action, given on finite elementary tensors by γ_{1,g}⊗⋯⊗γ_{n,g}.
 
 Built on: Minimal C*-tensor product; Tensor product action.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CStarClassification §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification); [CStarClassification §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification); [CStarAlgebras §C5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Infinite tensor power action (infinite tensor power γ^{⊗∞} of one action)
@@ -1011,6 +1048,7 @@ Also: Mazurkiewicz metric; Mazurkiewicz distance; Internal diameter distance.
 For a domain Ω in a metric space (X,d), ρ_Ω(x,y) is the infimum of diam_d(E) over connected sets E⊂Ω containing x and y; for open sets in R^n one may equivalently take E to be the trace of a path in Ω joining x to y. It is a metric on Ω with d≤ρ_Ω≤λ_Ω.
 
 Built on: Inner length metric.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christina Karafyllia, Dimitrios Ntalampekos, *Uniformization of Gromov hyperbolic domains by circle domains*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0076): as Inner diameter metric (planar domains, Euclidean diameters of path traces)
@@ -1020,6 +1058,7 @@ Needed by 1 paper (not checked):
 Also: Inner metric; Intrinsic metric; Induced length metric; Path metric.  
 For a path-connected subset Ω of a metric space (X,d), typically a domain in R^n or the Riemann sphere, the inner length metric λ_Ω(x,y) is the infimum of the d-lengths of rectifiable paths in Ω joining x to y. It satisfies d≤λ_Ω, is finite on domains of R^n, and in general differs from the restriction of d.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RiemannianGeometry §R7.1–R7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [QuantumFoundations §9.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations).  
 Needed by 1 paper (not checked):
 
 - [Christina Karafyllia, Dimitrios Ntalampekos, *Uniformization of Gromov hyperbolic domains by circle domains*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0076): as Inner metric (planar domains with Euclidean length; spherical length for spherical inner uniformity)
@@ -1030,6 +1069,7 @@ Also: Inner A-uniform domain; Euclidean inner uniform domain.
 A domain Ω with nonempty boundary is inner A-uniform (A≥1) if any two points x,y∈Ω are joined by a rectifiable curve in Ω that is A-uniform relative to the inner length metric λ_Ω, i.e. ℓ(γ)≤Aλ_Ω(x,y) together with the cigar condition; it is inner uniform if some A works. Every uniform domain is inner uniform.
 
 Built on: Uniform curve; Inner length metric.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Christina Karafyllia, Dimitrios Ntalampekos, *Uniformization of Gromov hyperbolic domains by circle domains*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0076): as Inner uniform domain (planar domains, Euclidean lengths and Euclidean boundary distance)

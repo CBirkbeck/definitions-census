@@ -530,7 +530,7 @@ Needed by 1 paper (not checked):
 Also: Surjective homomorphism of group schemes; Faithfully flat homomorphism; Quotient map; Epimorphism of fpqc sheaves of groups.  
 A homomorphism f:G→H of affine group schemes over a field k is a quotient map (surjective) if the corresponding Hopf algebra map O(H)→O(G) is injective; equivalently f is faithfully flat, equivalently an epimorphism of fpqc sheaves. Then H is identified with the quotient G/ker f.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GroupSchemesOverABase §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase); [GroupSchemesOverABase §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §4.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Surjective homomorphism of affine group schemes (affine group schemes over a field, not of finite type)
@@ -717,6 +717,7 @@ Needed by 1 paper (not checked):
 For a nonzero coherent sheaf E of dimension d with Hilbert polynomial P_E=Σ_iα_i(E)m^i/i!, the reduced Hilbert polynomial is p_E=P_E/α_d(E); polynomials of the same degree are compared by their values for m≫0. Some authors normalize p_E to be monic, and some extend the order across dimensions by counting higher-degree polynomials as smaller.
 
 Built on: Hilbert polynomial.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [S. Feyzbakhsh, R. P. Thomas, *Rank r DT theory from rank 0*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0050): as Reduced Hilbert polynomial (monic normalization with the reversed-degree order)
@@ -727,6 +728,7 @@ Also: Reduction of a formal scheme; Underlying reduced scheme P_red.
 For a formal scheme P (locally noetherian or of finite ideal type), its reduced special fibre P_red is the reduced scheme with the same underlying space, defined locally on Spf A by Spec(A/√I) for an ideal of definition I; it does not depend on the choice of I, and these affine pieces glue. For P over W(k) it is a reduced k-scheme.
 
 Built on: Formal scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdicSpacesPartIII §F0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [ClassicalAdicEtaleCohomology §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Reduced special fiber (formal W(k)-schemes, P_red locally of finite type over k)
@@ -736,6 +738,7 @@ Needed by 1 paper (not checked):
 Also: Reeb field; Reeb cone.  
 For an affine variety X=Spec R with an effective action of an algebraic torus T having a unique fixed point (R=⊕_{α∈M}R_α with R_0=k), the Reeb cone t^+_R⊂N_R=Hom(G_m,T)⊗R consists of the ξ with ⟨α,ξ⟩>0 for every weight α with R_α≠0; its elements are Reeb vectors, each defining the valuation wt_ξ(Σf_α)=min{⟨α,ξ⟩:f_α≠0}. In Sasakian geometry the Reeb field J(r∂_r) of a Kähler cone metric corresponds to such ξ.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Reeb vector (torus actions on affine cones with R_0=k; ξ_v from the real grading of gr_vR)
@@ -746,6 +749,7 @@ Also: Sheaf of ℏ-differential operators; Asymptotic differential operators; D_
 For a smooth variety X over a field of characteristic zero with order filtration F_•D_X, the Rees sheaf is D_{ℏ,X}=⊕_k F_kD_X·ℏ^k⊂D_X[ℏ]; equivalently it is generated over O_X[ℏ] by symbols ξ (=ℏ·vector field) with [ξ,a]=ℏξ(a) and [ξ,η]=ℏ[ξ,η]. It specializes to D_X at ℏ=1 and to Sym_{O_X}T_X at ℏ=0, and is graded with ℏ and the symbols ξ in degree one (possibly shifted by auxiliary G_m-weights).
 
 Built on: Sheaf of differential operators.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Rees sheaf of differential operators (D_ℏ on smooth complex varieties with total grading from extra G_m-weights)
@@ -756,6 +760,7 @@ Also: Regular holonomic E-module; Holonomic microdifferential module.
 A coherent module M over E_X (or Ê_X) on P^*X is holonomic if its support is a Legendrian analytic subvariety Λ. It is regular holonomic if locally it is generated by a coherent E_X(0)-submodule M_0 stable under the operators of order ≤1 whose principal symbols vanish on Λ (Kashiwara–Kawai). These notions are invariant under quantized contact transformations and so make sense on contact manifolds via the microdifferential algebroid.
 
 Built on: Microdifferential operator; Formal microdifferential operator; Coherent sheaf; Legendrian submanifold; Microdifferential algebroid.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SheafConvolutionOnAbelianVarieties §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Regular holonomic microdifferential module (formal Ê_X and analytic E_X, descending to Ê_Y, E_Y on contact manifolds)
@@ -766,6 +771,7 @@ Also: geometrically regular morphism.
 A morphism of locally noetherian schemes f:X→Y is regular if it is flat and all its fibres are geometrically regular (X_y⊗_{k(y)}k′ regular for every finite field extension k′ of k(y)). It need not be of finite type; regular morphisms locally of finite type are exactly the smooth ones. For algebraic stacks the condition is tested on smooth presentations.
 
 Built on: Smooth morphism.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ResolutionOfSingularitiesCharacteristicZero §7.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ResolutionOfSingularitiesCharacteristicZero) (narrower); [SchemeAndStackFoundations §0.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Regular morphism (noetherian schemes and DM stacks, not necessarily finite type)
@@ -796,6 +802,7 @@ Also: Relative correspondence; Corr_B.
 For a quasi-projective base B over a field and schemes X_1,X_2 smooth over the field and proper over B, with X_2 of pure dimension (otherwise sum over components), the relative correspondences of degree k are Corr_B^k(X_1,X_2)=CH_{dim X_2−k}(X_1×_B X_2)_Q. Composition is β∘α=p_{13*}δ^!(α×β), where δ^! is the refined Gysin map along the diagonal X_2→X_2×X_2 applied to X_1×_B X_2×_B X_3→(X_1×_B X_2)×(X_2×_B X_3).
 
 Built on: Refined Gysin map; Chow functoriality; Chow exterior product.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomologyPartII §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower); [MotivesAndAlgebraicCycles §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Relative correspondence (proper B-schemes with smooth total spaces, rational coefficients)
@@ -806,6 +813,7 @@ Also: Chow motive over a base; CHM(B).
 The category CHM(B) of relative Chow motives has objects (X,p,m), with X smooth over the ground field and proper over B, p an idempotent in Corr_B^0(X,X) and m∈Z, and morphisms Hom((X,p,m),(Y,q,n))=q∘Corr_B^{n−m}(X,Y)∘p. It is Q-linear, additive and idempotent complete, with h(X)=(X,[Δ_X],0).
 
 Built on: Relative Chow correspondence.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MotivesAndAlgebraicCycles §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Relative Chow motive (over a smooth complex base; no tensor structure assumed)
@@ -816,6 +824,7 @@ Also: Relative analytic de Rham complex; Relative rigid de Rham complex.
 For a smooth morphism f:X→Y of rigid-analytic spaces (or dagger spaces), the relative de Rham complex is O_X→Ω¹_{X/Y}→Ω²_{X/Y}→…, where Ω¹_{X/Y} is the coherent locally free module of continuous (completed) relative differentials, Ω^i_{X/Y}=∧^iΩ¹_{X/Y} and the differential is the exterior derivative. It is a complex of f^{-1}O_Y-modules with O_X-linear graded pieces; the dagger version uses overconvergent forms on systems of strict neighbourhoods.
 
 Built on: Smooth morphism of rigid-analytic spaces; Dagger space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartIII §R3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (wider); [AdicSpacesPartIV §F1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Relative analytic de Rham complex (smooth maps of rigid spaces and its dagger (overconvergent) version, as input to relative rigid cohomology)
@@ -837,6 +846,7 @@ Also: Berthelot higher direct image; R^q f_{rig,*}; Relative rigid-cohomology sh
 For a morphism f:X→S of k-varieties and a frame (S⊂S̄⊂P) to which f lifts as a morphism of frames (X⊂X̄⊂Q)→(S⊂S̄⊂P), smooth near X with X̄→S̄ proper, R^q f_{rig*}(X/S) is the q-th cohomology sheaf of R]f[_*(j^†Ω^•_{]X̄[_Q/]S̄[_P}) on the tube of S̄. In general it is defined by Zariski (or étale) descent from local lifts (Chiarellotto–Tsuzuki), and is independent of the choices up to canonical isomorphism; coefficients E give E⊗Ω^•.
 
 Built on: Frame (rigid cohomology); Tube; Relative de Rham complex of rigid-analytic spaces; Overconvergent sections functor; Derived direct image; Infinity-categorical sheaf.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.5.50](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Relative rigid cohomology (smooth f:X→S, proper frames over S, constant coefficients)
@@ -885,6 +895,7 @@ Needed by 1 paper (not checked):
 Also: Grothendieck ring of representations; R(G); K_0(BG).  
 For an algebraic group G over a field, R(G) is the Grothendieck group of finite-dimensional rational representations (relations from short exact sequences, i.e. direct sums when G is linearly reductive), with multiplication from tensor product; it equals K_0(BG). For a split torus T, R(T)=Z[X^*(T)] is the group ring of the character lattice, e.g. Z[q_1^{±1},q_2^{±1}] for (G_m)^2.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeKTheoryOperations §6.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (wider); [ClassicalGroupsPartII §CG.1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Representation ring (two-dimensional torus)
@@ -904,6 +915,7 @@ Needed by 1 paper (not checked):
 Also: R(V,K); First resonance variety.  
 For a finite-dimensional vector space V and a subspace K⊆Λ^2V, R(V,K)⊆V^∨ is the set of a∈V^∨ for which there is b∈V^∨ with a∧b a non-zero element of K^⊥⊆Λ^2V^∨ (the forms vanishing on K), together with 0; it is a closed conical subvariety. For a space X with V^∨=H^1(X,k) and K^⊥ the kernel of the cup product Λ^2H^1→H^2 it is the first resonance variety R^1(X).
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Resonance variety (general)
@@ -945,6 +957,7 @@ Also: LS^restr; stack of local systems with restricted variation.
 For a smooth proper curve X, a reductive group H and a sheaf theory with its category QLisse(X) of ind-lisse objects, LS^restr_H assigns to a derived affine S the space of right t-exact symmetric monoidal functors Rep(H)→QCoh(S)⊗QLisse(X) satisfying the Tannakian conditions, so that local systems vary only in families that are lisse in the fixed sheaf theory. It is a disjoint union of formal completions of quasi-compact algebraic stacks (AGKRRV), and in the de Rham setting it maps to LS_H.
 
 Built on: De Rham local system; Local system; Derived stack; Quasi-coherent sheaf; Tensor product of presentable categories.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Restricted local-system prestack (LS^restr_{G^∨} via the Tannakian description; precise derived conditions left open in the input)
@@ -955,6 +968,7 @@ Also: retract rationality.
 An integral variety X over k is retract rational if there are rational maps f:X⇢P^N_k and g:P^N_k⇢X such that g∘f is defined and equals the identity of X; equivalently there are nonempty opens U⊆X, V⊆P^N_k and morphisms U→V→U composing to id_U.
 
 Built on: Algebraic variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jan Lange, Stefan Schreieder, *On the rationality problem for low degree hypersurfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10016): as Retract rational variety (rational maps X⇢P^N⇢X composing to the identity)
@@ -965,6 +979,7 @@ Also: Calabi–Yau cone metric; Kähler cone metric; Sasaki–Einstein cone metr
 On a normal affine variety with torus action and Reeb vector ξ (e.g. a log Fano cone), a Kähler cone metric is a Kähler metric g on the regular part of the form dr^2+r^2g_L for a radius function r, with Kähler form (i/2)∂∂̄r^2 and J(r∂_r)=ξ; it is Ricci-flat if Ric(g)=0 there, equivalently its link {r=1} is Sasaki–Einstein. In the log setting the Ricci curvature is prescribed by the boundary (Ric=[Δ] as currents), with conical singularities along Δ and a suitable completion at the vertex.
 
 Built on: Kähler form; Reeb vector; Log Fano cone singularity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Ricci-flat Kähler cone metric (log Fano cones, Reeb field ξ, log version with Ricci curvature prescribed by Δ)
@@ -975,6 +990,7 @@ Also: Ricci-flat Riemannian metric; Ricci-flat Kähler metric; Calabi–Yau metr
 A Riemannian metric g is Ricci-flat if its Ricci tensor Ric(X,Y)=tr(Z↦R(Z,X)Y), built from the curvature R of the Levi-Civita connection, vanishes identically. For a Kähler metric this is equivalent to the vanishing of the Ricci form ρ=−√−1∂∂̄log det(g_{i j̄}) in local holomorphic coordinates, i.e. the metric is Kähler–Einstein with Einstein constant zero.
 
 Built on: Kähler form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as Ricci-flat metric (Ricci-flat (Kähler) metrics on noncompact complete manifolds)
@@ -985,6 +1001,7 @@ Also: Huybrechts–Riemann–Roch polynomial; Riemann–Roch polynomial; P_RR,X.
 For an irreducible holomorphic symplectic manifold X of dimension 2n, the Riemann–Roch polynomial is the unique P_X∈Q[t] of degree n with χ(X,L)=P_X(q_X(c_1(L))) for every holomorphic line bundle L; its coefficients a_i are determined by Hirzebruch–Riemann–Roch and the generalized Fujiki relations ∫_Xα^{2i}td_{2n−2i}(X)=(2i)!a_iq_X(α)^i, with constant term χ(O_X)=n+1 and leading coefficient c_X/(2n)!. It depends only on the deformation type; for K3^[n]-type P_X(t)=binom(t/2+n+1,n).
 
 Built on: Beauville–Bogomolov–Fujiki form; Fujiki constant; Euler characteristic of a coherent sheaf; Todd class; Chern class.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Olivier Debarre, Daniel Huybrechts, Emanuele Macrì, Claire Voisin, *Computing Riemann–Roch polynomials and classifying hyper-Kähler fourfolds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1016): as Huybrechts–Riemann–Roch polynomial (general 2n-folds, used for fourfolds)
@@ -995,6 +1012,7 @@ Also: Baum–Fulton–MacPherson transformation; Todd class transformation.
 For schemes of finite type over a field, the Baum–Fulton–MacPherson transformation τ_X:K_0(Coh X)→CH_*(X)_Q is covariant for proper morphisms and is given, for X closed in a smooth scheme Y and a locally free resolution E• on Y of a coherent sheaf F, by τ_X(F)=td(T_Y|_X)∩ch_X^Y(E•)∩[Y]; this is independent of the embedding and resolution. For smooth X, τ_X(F)=ch(F)td(T_X)∩[X].
 
 Built on: Localized Chern character; Todd class; Chow functoriality.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Riemann–Roch transformation (K_0 of coherent sheaves to rational Chow groups)
@@ -1005,6 +1023,7 @@ Also: Proper Calabi–Yau structure; Right nCY structure; Cyclic trace.
 For a (locally) proper dg category A over k, a right n-Calabi–Yau structure is a cyclic class CC_*(A)_{hS^1}→k[−n] whose underlying Hochschild class induces a quasi-isomorphism of bimodules A[n]→A^∨=Hom_k(A,k). It gives nondegenerate pairings Ext^i(E,F)⊗Ext^{n−i}(F,E)→k compatible with composition.
 
 Built on: Proper dg category; Cyclic complex; Hochschild chain complex; Differential graded module.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DGAInfinity §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Right Calabi–Yau structure (n=2, locally proper)

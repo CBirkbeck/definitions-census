@@ -8,6 +8,7 @@ Also: wall; slab; wall-crossing factor; wall-crossing automorphism.
 A wall in an n-dimensional integral affine manifold (with singularities) B is a codimension-one rational polyhedral subset w, contained in a chart or maximal cell, with a primitive normal ď_w and a wall-crossing factor: an element of the tropical vertex group over a neighbourhood of w (classically a function f_w=1+Σc_mz^m, m tangent to w, acting by z^{m′}↦z^{m′}f_w^{⟨m′,ď_w⟩}). In Gross–Siebert wall structures, walls contained in codimension-one cells of P are called slabs, and their factors also involve the slab functions.
 
 Built on: Tropical vertex group; Rational convex polyhedron; Integral affine manifold with singularities.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ScatteringDiagrams §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (wider); [ScatteringDiagrams §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower); [ScatteringDiagrams §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower); [ScatteringDiagrams §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Wall (walls in maximal cells avoiding codimension-one cells that meet the singular locus; factor a section of exp(q·kh)); Slab (slabs: walls in codimension-one cells, disjoint from the singular locus, factor Θ_{v,ρ}∘Ξ_b)
@@ -28,6 +29,7 @@ Also: Weak approximability.
 A triangulated category T with small coproducts is weakly approximable if there are a compact generator G, a t-structure (T^{≤0},T^{≥0}) and an integer A>0 such that G∈T^{≤A}, Hom(G,T^{≤−A})=0, and every F∈T^{≤0} fits in a triangle E→F→D→ΣE with D∈T^{≤−1} and E in the closure under small coproducts, extensions and direct summands of {Σ^{−i}G : −A≤i≤A}. Approximability (Neeman) additionally bounds the extension length of E by A.
 
 Built on: Compact generator; Generated t-structure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Amnon Neeman, *Bounded $t$-structures on the category of perfect complexes*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a2): as Weakly approximable triangulated category (general)
@@ -38,6 +40,7 @@ Also: Weak BCM-regularity.
 A complete noetherian local domain R (of mixed characteristic, with absolute integral closure R⁺) is weakly BCM-regular if R→B is pure, equivalently split since R is complete, for every perfectoid big Cohen–Macaulay R⁺-algebra B. It is a mixed-characteristic analogue of weak F-regularity and coincides with BCM-regularity when R is Q-Gorenstein.
 
 Built on: Big Cohen–Macaulay algebra; Pure module homomorphism; Absolute integral closure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Weak BCM-regularity (complete local domains, all perfectoid BCM R⁺-algebras)
@@ -59,6 +62,7 @@ Also: Weak ordinarity; Frobenius bijective on H^i(O).
 A proper variety X over a perfect field k of characteristic p>0 is weakly ordinary if the absolute Frobenius F induces a bijective (p-semilinear) map F^*:H^i(X,O_X)→H^i(X,O_X). Conventions differ on the degrees i: Mustaţă–Srinivas require it for i=dim X only, the instance for all i≥0.
 
 Built on: Algebraic variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Weakly ordinary variety (bijective Frobenius on all H^i(X,O_X); applied to Calabi–Yau varieties)
@@ -80,6 +84,7 @@ Also: product of δ-forms; stable intersection product of δ-forms.
 The wedge product of δ-forms is the graded-commutative bilinear product extending the wedge product of superforms and the stable intersection of weighted polyhedra: in R^r, (α∧[σ,μ_σ])∧(β∧[τ,μ_τ]) is the limit as v→0 of α∧β∧[σ∩(τ+v)] for small generic v, with intersection weight from 0→N_σ∩N_τ→N_σ⊕N_τ→R^r→0. It is compatible with pullback and glues to tropical and analytic spaces.
 
 Built on: δ-form; Polyhedral weight; Superform.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Wedge product of δ-forms (Euclidean, tropical and analytic δ-forms)
@@ -100,6 +105,7 @@ Also: G_m-weight; weight of a line bundle on Θ; Hilbert–Mumford weight.
 If G_m acts on a scheme or stack fixing a point x and L is a G_m-equivariant (linearized) line bundle, G_m acts on the one-dimensional fibre L_x by a character z↦z^w, and the integer w is the weight of L at x. For f:Θ_K→X and a line bundle L on X, wt(f^*L) is the weight at the fixed point 0 of A^1, extended Q-linearly to rational line bundles.
 
 Built on: Invertible sheaf; Group scheme action; Rational line bundle; Quotient stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Daniel Halpern-Leistner, Andres Fernandez Herrero, Trevor Jones, Ritvik Ramkumar, *Projectivity of the moduli of equidimensional branchvarieties*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0032): as Weight of an equivariant line bundle (weight at 0 of pullbacks of (rational) line bundles along maps from [A^1/G_m]; nonnegativity tests)
@@ -110,6 +116,7 @@ Also: Euler integral; Integral with respect to Euler characteristic.
 For a constructible function φ on a complex variety Z, the weighted Euler characteristic is χ(Z,φ)=Σ_n n·χ(φ^{−1}(n)), a finite sum, with χ the topological Euler characteristic of constructible sets in the analytic topology (equal to the compactly supported one). It is additive and functorial for pushforward of constructible functions.
 
 Built on: Constructible function.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CountingBundlesAndHallAlgebrasOfCurves §11.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves).  
 Needed by 1 paper (not checked):
 
 - [S. Feyzbakhsh, R. P. Thomas, *Rank r DT theory from rank 0*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0050): as Weighted Euler characteristic (integer constructible functions on complex varieties)
@@ -120,6 +127,7 @@ Also: W_λ; Standard functor; Weyl module functor.
 For a partition λ, the Weyl functor is W_λ=(S_λ)^#, the Kuhn dual of the Schur functor; W_λ(k^n) is the Weyl (standard) module V(λ) of highest weight λ. In the convention with S_(d)=Sym^d one has W_(d)=Γ^d (divided powers) and W_(1^d)=Λ^d.
 
 Built on: Schur functor; Kuhn dual of a polynomial functor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Claudiu Raicu, Keller VandeBogert, *Stable sheaf cohomology on flag varieties*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1071): as Weyl functor (general)
@@ -130,6 +138,7 @@ Also: Whitney regular stratification; Whitney stratified space.
 A Whitney stratification of a closed (real or complex analytic) subset X of a manifold M is a locally finite partition into locally closed connected smooth submanifolds (strata) satisfying the frontier condition (each stratum closure is a union of strata) and Whitney's conditions for every pair S⊂cl(T): (a) if x_i∈T→y∈S and T_{x_i}T→τ then T_yS⊂τ; (b) if moreover y_i∈S→y and the secant lines x_iy_i→ℓ then ℓ⊂τ. In the complex analytic setting the strata are complex analytic submanifolds.
 
 Built on: Complex analytic space; Complex analytic subset.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicTopologyPartII §16.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (wider); [MixedHodgeModulesAndIrregularHodgeTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Whitney stratification (complex analytic Whitney stratifications, used for C-constructibility)
@@ -140,6 +149,7 @@ Also: first Whittaker coefficient; primary Whittaker coefficient; coeff; enhance
 The (first) Whittaker coefficient of F∈D(Bun_G) is coeff(F)=C_dR(Bun_N^Ω, p^!F⊗^!ψ^!(exp)) up to a normalising shift, where p:Bun_N^Ω→Bun_G is induction, ψ the Whittaker character, exp the exponential D-module on A¹ and C_dR de Rham cohomology. Its spectral enhancement is the QCoh(LS_{G^∨})-linear functor coeff^enh:D(Bun_G)→QCoh(LS_{G^∨}) with Γ(LS_{G^∨},−)∘coeff^enh≃coeff, built from the spectral action and the self-duality of QCoh(LS_{G^∨}) (with a variant valued in QCoh(LS^restr)).
 
 Built on: Geometric Whittaker character; Exponential connection; Direct image of a D-module; Moduli stack of principal bundles; Spectral action; De Rham local system; Dimension of an algebraic stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Whittaker coefficient functor (primary coefficient with exp in degree −1 and final shift −dim Bun_N^Ω); Enhanced Whittaker coefficient functor (QCoh(LS_{G^∨})-linear lift coeff^enh (and the restricted variant))
@@ -150,6 +160,7 @@ Also: W_nω_X; Wω_X; Witt dualizing sheaf.
 For a variety X of pure dimension d over a perfect field of characteristic p, W_nω_X=H^{−d}(W_nω^•_X) is the lowest cohomology sheaf of the Witt dualizing complex, a coherent W_nO_X-module (the canonical sheaf of the scheme W_nX), and Wω_X=lim_n W_nω_X along the restriction maps. For n=1 it is the canonical sheaf ω_X, and for smooth X these are the top de Rham–Witt sheaves W_nΩ^d_X and WΩ^d_X.
 
 Built on: Witt dualizing complex; Dualizing sheaf; Witt vector sheaf.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomologyPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Canonical Witt dualizing sheaf (W_nω_X and Wω_X, and their images Wω_{Y,Q} in the isogeny category)
@@ -160,6 +171,7 @@ Also: W_nω^•_X; Canonical W_n-dualizing complex; Ekedahl dualizing complex.
 For a separated scheme X of finite type over a perfect field k of characteristic p, with structure map g_n:W_nX→Spec W_n(k), the Witt dualizing complex is W_nω^•_X=g_n^!W_n(k), a dualizing complex on W_nX. It carries the Cartier operator C:F_*W_nω^•_X→W_nω^•_X (the Frobenius trace) and restriction maps R:W_{n+1}ω^•_X→W_nω^•_X, and Wω^•_X=Rlim_n W_nω^•_X; for smooth X of pure dimension d it is W_nΩ^d_X[d].
 
 Built on: Witt vector sheaf; Exceptional inverse image; Dualizing complex; Grothendieck trace.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomologyPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Canonical W_n-dualizing complex (varieties over a perfect field; W_nω^•_X=g^!O_{W_n(k)} with C and R=C∘D(V), and the limit Wω^•_X)
@@ -181,6 +193,7 @@ Also: Witten's top Chern class; W^r_{g,n}(a); r-spin cohomological field theory.
 For r≥2 and a=(a_1,…,a_n) with a_i∈{1,…,r−1}, Witten's class W^r_{g,n}(a)∈H^{2D}(M̄_{g,n};Q) has degree D=((r−2)(g−1)−n+Σa_i)/r (zero if D∉Z). In genus 0 it is r·π_*c_top(V), V the bundle with fibre H^1(C,L)^∨ on the moduli of r-spin curves with L^r≅ω_C(−Σa_ip_i); in higher genus it is the virtual top Chern class of the universal r-th root constructed by Polishchuk–Vaintrob (matrix factorizations), Mochizuki or Chiodo (K-theoretic formula). The classes form a CohFT on a rank r−1 state space.
 
 Built on: Moduli space of r-spin curves; Euler class; Cohomological field theory; Moduli stack of stable curves; Gysin pushforward in cohomology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bertrand Eynard, Elba Garcia-Failde, Alessandro Giacchetto, Paolo Gregori, Danilo Lewanski, *Resurgent large genus asymptotics of intersection numbers*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10037): as Witten r-spin class (primary fields labelled a_i∈{1,…,r−1})
@@ -191,6 +204,7 @@ Also: Formal WKB operator; Sheaf of WKB operators; Ŵ_X; W-algebra.
 For a complex manifold X, Ŵ_{T^*X} is the sheaf on T^*X of sections of Ê_{X×C} over J^1X=T^*X×C⊂P^*(X×C) commuting with ∂_t, pushed forward along J^1X→T^*X; with ℏ=∂_t^{−1} it is a filtered C((ℏ))-algebra whose order-zero lattice Ŵ(0) quantizes O_{T^*X} (Ŵ(0)/ℏŴ(0)≅O_{T^*X}). On a holomorphic symplectic manifold these local algebras glue to a C((ℏ))-algebroid; the half-twisted version has an adjoint sending ℏ to −ℏ.
 
 Built on: Formal microdifferential operator; Projectivized cotangent bundle; Algebroid stack.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as WKB-differential operator (formal Ŵ on T*X and its half-twisted version)
@@ -201,6 +215,7 @@ Also: I_{p,p}(q); I_11, I_22, I_33; Zagier–Zinger series.
 Starting from the two-variable quintic series I_0(q,w)=Σ_{d≥0}q^d∏_{r=1}^{5d}(5w+r)/∏_{r=1}^{d}(w+r)^5, define recursively I_p(q,w)=(1+(q/w)d/dq)(I_{p−1}(q,w)/I_{p−1}(q,0)), a power series in q with coefficients in Q[[w]], and set I_{p,p}(q)=I_p(q,0). Then I_{0,0} is the fundamental period I_0 and I_{1,1}=1+q dJ_1/dq; the series give the normalized basis φ_i=I_0I_{1,1}⋯I_{i,i}H^i of quintic cohomology and satisfy identities such as I_0^2I_{1,1}^2I_{2,2}=(1−5^5q)^{−1} (theorems).
 
 Built on: Quintic I-function; Mirror map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *BCOV Feynman rule of the quintic threefold*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0038): as Zagier-Zinger hypergeometric series I_pp (I_{1,1}, I_{2,2}, I_{3,3} for the quintic)
@@ -211,6 +226,7 @@ Also: Zariski topology on Bir(X); Demazure–Serre topology.
 The Zariski topology on Bir(X) is the finest topology making every map ρ_θ:V→Bir(X) induced by an algebraic family of birational transformations continuous, V carrying its Zariski topology; closed, connected and irreducible subsets and subgroups of Bir(X) refer to it. The inclusion of the ind-group Aut(A^n) into Bir(A^n) is continuous.
 
 Built on: Algebraic family of birational transformations; Birational automorphism group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andriy Regeta, Christian Urech, Immanuel van Santen, *Group theoretical characterizations of rationality*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01348-7): as Zariski topology on the group of birational transformations (general)
@@ -231,6 +247,7 @@ Also: Artin–Mazur étale homotopy group; π_i^ét(X); Étale homotopy group.
 For a pointed connected locally noetherian scheme X (pointed by a geometric point) and i≥1, the i-th étale homotopy pro-group is π_i(Ét(X)), the pro-group of homotopy groups of the terms of the étale homotopy type; variants apply π_i to a completion of Ét(X) (profinite, pro-p-finite). Profinite and pro-p-finite ones may be regarded as affine group schemes over a field via pro-constant group schemes.
 
 Built on: Étale homotopy type; Pro-p-finite completion; Constant group scheme; Profinite group scheme.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EtaleHomotopyTypes §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same); [EtaleHomotopyTypes §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (wider); [EtaleHomotopyTypes §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Artin–Mazur p-adic étale homotopy group (π_i of the pro-p-finite completion Ét(X)^∧_p for proper X over an algebraically closed field of characteristic p, viewed as an affine group scheme)
@@ -252,6 +269,7 @@ Also: delta-form; Gubler–Künnemann δ-form; Euclidean δ-form; balanced polyh
 On an open subset of R^r, a δ-form is a polyhedral current whose distributional derivatives d′ and d″ are again polyhedral currents, equivalently a polyhedral current balanced at every codimension-one cell; it has tridegree (p,q,c) and bidegree (p+c,q+c). δ-forms on tropical spaces and on good boundaryless Berkovich analytic spaces are glued from pullbacks t_f^*γ of Euclidean δ-forms along tropicalization maps, forming a bigraded sheaf of algebras that contains the smooth forms.
 
 Built on: Polyhedral current; Balancing condition; Supercurrent; Tropicalization map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Euclidean δ-form (open subsets of R^r (Euclidean case))
@@ -262,6 +280,7 @@ Also: Epsilon-stable quasimap; ε-stability.
 For ε∈Q_{>0}, a prestable quasimap (C,p_1,…,p_n,f) with polarizing line bundle L_θ is ε-stable if ω_C(p_1+⋯+p_n)⊗f^*L_θ^ε is ample, i.e. has positive degree on every irreducible component (degree computed numerically for fractional ε), and εℓ(x)≤1 for every point x, where ℓ(x) is the length of the base locus at x. ε=0+ means all sufficiently small ε, and ε=∞ forbids base points and recovers stable maps.
 
 Built on: Quasimap; Dualizing sheaf; Degree of a line bundle; Stable map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Epsilon-stable quasimap (quasimaps to the rigidified sheaf stack with determinant polarization L_β)
@@ -272,6 +291,7 @@ Also: θ-semistable line bundle; θ-stable multidegree; θ-stable divisor on a g
 Given a stability condition θ of degree d and a quasi-stable graph Γ̂, a degree-d divisor D∈Z^{V(Γ̂)} is θ-semistable if θ(G)−val(G)/2≤D(G)≤θ(G)+val(G)/2 for every set G of vertices, val(G) the number of edges between G and its complement, and θ-stable if the inequalities are strict except when G or its complement consists of exceptional vertices. An admissible line bundle on a quasi-stable curve is θ-(semi)stable if its multidegree is.
 
 Built on: Stability condition for compactified Jacobians; Admissible line bundle on a quasi-stable curve; Divisor on a graph; Degree of a line bundle; Quasi-stable graph.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as θ-stable line bundle (admissible line bundles on quasi-stable curves and divisors on quasi-stable graphs)
@@ -282,6 +302,7 @@ Also: ℏ-connection; Lambda-connection.
 For a scalar or central parameter λ, a λ-connection on a vector bundle E is a base-linear map ∇_λ:E→E⊗Ω¹_X with ∇_λ(as)=a∇_λ(s)+λ s⊗da, integrable if ∇_λ²=0. For λ=1 it is an integrable connection and for λ=0 an O_X-linear Higgs field; with λ=ℏ a central variable these are the O-coherent modules over the Rees algebra of D_X.
 
 Built on: Connection on a vector bundle; Higgs bundle; Rees algebra of differential operators.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HodgeTateAndCanonicalSubgroups §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as ℏ-connection (flat ℏ-connections with central ℏ, allowed to be zero, and constant parameters)
@@ -324,6 +345,7 @@ Also: Z_ℓ-sheaf; Q_ℓ-sheaf; Adic étale sheaf; Étale Z_p-sheaf; Étale Q_p-
 For a prime ℓ and a scheme X, an étale Z_ℓ-sheaf is a projective system (F_n)_{n≥1} of étale sheaves of Z/ℓ^n-modules on X with transition maps F_{n+1}→F_n; in the strict SGA 5 convention the F_n are constructible with F_{n+1}⊗Z/ℓ^n≅F_n and morphisms are taken up to Artin–Rees equivalence. Q_ℓ-sheaves are Z_ℓ-sheaves in the isogeny category (modulo bounded ℓ-power torsion), Q_{ℓ,X} is the constant system, and functors such as Rπ_* are computed levelwise; ℓ may equal the residue characteristic.
 
 Built on: Torsion étale sheaf; Isogeny category of an abelian category; Étale cohomology.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [EtaleCohomologyFoundations §F.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [EtaleCohomologyFoundations §F.4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [EtaleCohomologyFoundations §F.4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Etale Q_p-sheaf (ℓ=p on F_p-schemes, arbitrary inverse systems (Patakfalvi–Zdanowicz formalism), Q_p-sheaves up to bounded p-power torsion)

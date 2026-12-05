@@ -8,6 +8,7 @@ Also: Domain variation; First inner variation; Second inner variation; Variation
 Let E(u;Ω) be an energy of functions on an open Ω⊂R^n, e.g. an integral functional. For a vector field ξ∈C_c^∞(Ω;R^n), Ψ_t(x)=x+tξ(x) is, for |t| small, a diffeomorphism of Ω equal to the identity outside supp ξ; the first and second inner variations of E at u along ξ are the first and second derivatives at t=0 of t↦E(u∘Ψ_t;Ω) (or of E(u∘Ψ_t^{-1};Ω)), when they exist. Unlike outer variations u+tφ, they deform the domain and so preserve constraints on the values of u such as u≥0 or |u|≤1.
 
 Built on: Integral functional.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hardy Chan, Xavier Fernández-Real, Alessio Figalli, Joaquim Serra, *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1074): as Inner variation (Ψ_t=x+tξ with composition u∘Ψ_t, first and second variations of the Alt–Caffarelli and step-potential Allen–Cahn energies)
@@ -18,6 +19,7 @@ Also: Inner critical map; Domain variation equation; Energy–momentum equations
 For a functional E(u)=∫_ΩF(Du)dx, a map u is inner critical if d/dε|_{ε=0}E(u∘(x+εΦ))=0 for all Φ∈C_c^∞(Ω;R^m), equivalently div(F(Du)I_m−Duᵀ∂F(Du))=0 in distributions (the energy–momentum tensor is divergence free). For the area integrand this reads ∂_i(√(det g)g^{ij})=0, j=1,…,m.
 
 Built on: Non-parametric area functional.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jonas Hirsch, Connor Mooney, Riccardo Tione, *On the Lawson-Osserman conjecture*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01442-4): as Inner variation equations (area functional of Lipschitz maps B1⊂R²→R^n)
@@ -27,6 +29,7 @@ Needed by 1 paper (not checked):
 Also: r_in(Ω); Radius of the largest inscribed ball.  
 For a nonempty open set Ω⊂R^n, its inradius is r_in(Ω)=sup_{x∈Ω}dist(x,R^n∖Ω)∈(0,∞], the supremum of the radii of open balls contained in Ω. For bounded Ω the supremum is attained at some point of Ω.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GalerkinMethodsAndLagrangeFiniteElements §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GalerkinMethodsAndLagrangeFiniteElements); [GalerkinMethodsAndLagrangeFiniteElements §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GalerkinMethodsAndLagrangeFiniteElements).  
 Needed by 1 paper (not checked):
 
 - [Rupert L. Frank, Simon Larson, *Riesz means asymptotics for Dirichlet and Neumann Laplacians on Lipschitz domains*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01352-x): as Inradius (open sets in R^d, via the distance function d_Ω)
@@ -37,6 +40,7 @@ Also: IBPCAD.
 An open set Ω⊂R^{n+1} with surface measure σ on ∂Ω has interior big pieces of chord-arc domains if there are η,C>0 and N≥2 such that every x∈Ω with δ(x)=dist(x,∂Ω)<diam(∂Ω) lies in a chord-arc domain Ω_x⊂Ω, with uniform chord-arc constants, such that dist(x,∂Ω_x)≥ηδ(x), diam(Ω_x)≤Cδ(x) and σ(∂Ω_x∩∂Ω∩B(x,Nδ(x)))≥ησ(∂Ω∩B(x,Nδ(x))).
 
 Built on: Chord-arc domain; Ahlfors–David regular set.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Interior big pieces of chord-arc domains (bounded corkscrew domains with AD-regular boundary)
@@ -47,6 +51,7 @@ Also: Lutwak intersection body; IK; Intersection body operator; Iterated interse
 For a star body K⊂R^n, its intersection body IK is the star body with radial function ρ_{IK}(θ)=vol_{n−1}(K∩θ^⊥), θ∈S^{n−1}, the volume of the central hyperplane section orthogonal to θ; equivalently ρ_{IK}=(n−1)^{−1}∫_{S^{n−1}∩θ^⊥}ρ_K^{n−1}dH^{n−2}. The map I is the intersection body operator; the formula extends to bounded Borel star-shaped sets, giving star-shaped sets that need not be star bodies.
 
 Built on: Star body; Radial function; Spherical Radon transform.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Shahar Shabelman, Amir Yehudayoff, *Fixed and periodic points of the intersection body operator*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01342-z): as Intersection body (operator I on star bodies, iterates I²K, extension to bounded Borel sets)
@@ -57,6 +62,7 @@ Also: Intertwining operator of type (W_k; W_i W_j); Charged field; Fusion rules.
 For modules W_i,W_j,W_k over a VOA V, an intertwining operator of type (W_k; W_i W_j) is a linear map w↦𝒴(w,z)=Σ_sw_(s)z^{−s−1}, w_(s)∈Hom(W_j,W_k), lower-truncated on each vector, satisfying the Jacobi identity with the vertex operators of V on W_j and W_k and the L_{−1}-derivative property d/dz𝒴(w,z)=𝒴(L_{−1}w,z). W_i, W_j, W_k are the charge, source and target spaces; the dimension of the space of such operators is the fusion rule.
 
 Built on: Module over a vertex operator algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Intertwining operator (real exponents s; unitary or irreducible charge, source and target modules; space V(k; i j))
@@ -66,6 +72,7 @@ Needed by 1 paper (not checked):
 For the two-dimensional Euler equation linearized or perturbed about a shear flow (u(y),0) on a channel or on T×R, inviscid damping is the property that the nonzero horizontal Fourier modes of the velocity perturbation, in particular the whole vertical velocity, tend to zero in L² as t→∞, while the horizontally averaged velocity converges to a limiting shear profile. It is caused by mixing of vorticity, not by viscosity; quantitative versions specify rates such as ⟨t⟩^{-1} for the horizontal and ⟨t⟩^{-2} for the vertical component.
 
 Built on: Incompressible Euler equation; Shear flow; Stream function.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Inviscid damping (nonlinear, Gevrey-small perturbations of monotone shear flows in T×[0,1], rates ε⟨t⟩^{-1}, ε⟨t⟩^{-2}, mean convergence O(ε²⟨t⟩^{-2}))
@@ -76,6 +83,7 @@ Also: Born energy; Energy per lattice site of a charged lattice.
 For an admissible N-periodic charge distribution ε on a lattice Λ and a radial interaction p of squared distance, the energy per site is C_{p,Λ}(ε)=N^{−d}Σ_{y∈K_N}Σ_{x∈Λ,x≠y}ε_xε_yp(|x−y|²), assuming convergence; Born's problem minimizes it over all periods N and admissible ε.
 
 Built on: Periodic charge distribution.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Ionic crystal energy (d=2, completely monotone p)
@@ -86,6 +94,7 @@ Also: Irreducible Hermitian symmetric domain.
 A bounded symmetric domain of positive dimension is irreducible if it is not biholomorphic to a product of two bounded symmetric domains of positive dimension, and reducible otherwise.
 
 Built on: Bounded symmetric domain.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Irreducible bounded symmetric domain (general)
@@ -96,6 +105,7 @@ Also: Irreducible subfactor; Irreducible inclusion.
 A unital inclusion N⊂M of von Neumann algebras is irreducible if its relative commutant is trivial, N′∩M=C1; then N and M are both factors. A subfactor is a unital inclusion of factors.
 
 Built on: Relative commutant; Von Neumann factor.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CategoricalOperatorAlgebras §CA5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Irreducible inclusion (inclusions of factors)
@@ -105,6 +115,7 @@ Needed by 1 paper (not checked):
 Also: Irreducible *-representation; Irreducible representation.  
 A *-representation π:B→B(K) of a C*-algebra B on a Hilbert space K is irreducible if it is nonzero and the only closed subspaces of K invariant under every π(b) are {0} and K; equivalently its commutant π(B)′ is C·1. Closedness of the subspaces is part of the definition (topological irreducibility).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarAlgebras §C2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Boris Bilich, Adam Dor-On, *Arveson’s hyperrigidity conjecture is false*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10041): as Irreducible representation (general)
@@ -114,6 +125,7 @@ Needed by 1 paper (not checked):
 Also: Apex; Apex angle; Base; Symmetry axis of an isosceles triangle.  
 A nondegenerate Euclidean triangle is isosceles if at least two of its sides have equal length. If it is not equilateral, the common vertex of the two equal sides is the apex, its angle the apex angle and the opposite side the base; the line through the apex perpendicular to the base is its axis of symmetry.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hongbin Chen, Changfeng Gui, Ruofei Yao, *Uniqueness of critical points of the second Neumann eigenfunctions on triangles*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01398-x): as Isosceles triangle (general, with apex, base and symmetry axis)
@@ -134,6 +146,7 @@ Also: Γ₂ operator; Bakry–Émery Γ₂; Gamma_2.
 For a linear operator L with carré du champ Γ, Γ₂(f,g)=½(LΓ(f,g)−Γ(Lf,g)−Γ(f,Lg)); for L=Δ on a Riemannian manifold Bochner's formula gives Γ₂(f,f)=|∇²f|²+Ric(∇f,∇f), and the Bakry–Émery condition CD(ρ,n) reads Γ₂(f,f)≥ρΓ(f,f)+(Lf)²/n. Mixed versions take the outer operator L₁ and the carré du champ of a second operator L₂: ½(L₁Γ_{L₂}(f,g)−Γ_{L₂}(L₁f,g)−Γ_{L₂}(f,L₁g)).
 
 Built on: Carré du champ operator.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MarkovDiffusionOperators §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Cyril Imbert, Luis Silvestre, Cédric Villani, *On the monotonicity of the Fisher information for the Boltzmann equation*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01376-3): as Iterated carré du champ operator (mixed Γ₂ for the Laplace–Beltrami and spherical linear Boltzmann operators on S^{d−1})

@@ -774,6 +774,7 @@ Also: Twist knot K_n; Knot 5_2 (three half-twists).
 The twist knot with n half-twists is obtained by closing a two-strand twist region with n half-twists by a clasp of two crossings; n=1,2,3,4 give the trefoil, the figure-eight knot, 5_2 and 6_1. Twist knots are two-bridge knots; signs of the twists and of the clasp (chirality) must be specified.
 
 Built on: Link diagram.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider); [GeometricTopology §4.4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider).  
 Needed by 2 papers (not checked):
 
 - [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Knot 5_2 (three half-twists: the knot 5_2, chirality fixed by the paper's figure)
@@ -795,6 +796,7 @@ Needed by 2 papers (not checked):
 Also: Outer vertex boundary; Boundary of a finite set of vertices; External neighbourhood of a vertex set; Outer neighbourhood; N_G(X).  
 For a set S of vertices of a graph, its (outer) vertex boundary ∂S is the set of vertices not in S that are adjacent to a vertex of S. Variants use the inner vertex boundary or the edge boundary; for graphs of bounded degree these are comparable up to constants.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GraphConnectivityAndFlows §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphConnectivityAndFlows) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Anthony Genevois, Romain Tessera, *Asymptotic geometry of lamplighters over one-ended groups*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01278-w): as Vertex boundary (finite vertex sets)
@@ -829,6 +831,7 @@ Also: dim_N(G); Murray–von Neumann dimension; von Neumann trace.
 For a finitely generated Hilbert N(G)-module L⊂ℓ²(G)^n (a closed G-invariant subspace), dim_N(G) L=Σ_i⟨p(e_i),e_i⟩, where p is the orthogonal projection onto L and e_i is the unit vector at the identity in the i-th summand. It takes values in [0,n], is additive and is faithful.
 
 Built on: Group von Neumann algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [VonNeumannAlgebras §V7.Dimension](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §V7.AmplificationTrace](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Von Neumann dimension (Hilbert submodules of ℓ²(G)^n)
@@ -849,6 +852,7 @@ Needed by 2 papers (not checked):
 Also: Branched conformal immersion; Conformal map with degenerate points.  
 A C¹ map u from a Riemannian surface (M,g) to a Riemannian manifold (P,h) is weakly conformal if u*h=½|du|_g²g, i.e. du is conformal wherever it is nonzero and may vanish. Nonconstant weakly conformal harmonic maps have isolated zeros of du (branch points) and are conformal immersions elsewhere.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [Poincare3D §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Poincare3D); [Poincare3D §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Poincare3D); [MinimalSurfaces §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces).  
 Needed by 2 papers (not checked):
 
 - [Mikhail Karpukhin, Daniel Stern, *From Steklov to Laplace: free boundary minimal surfaces with many boundary components*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0041): as Weakly conformal map (smooth maps of Riemannian surfaces into spheres or balls)

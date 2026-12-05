@@ -165,6 +165,7 @@ Also: Special quasi-homomorphism space; Space of special homomorphisms.
 In the unitary Rapoport–Zink setting for an unramified quadratic extension F/F0, let E be the framing one-dimensional strict O_F0-module of relative height two with O_F-action of the opposite signature and polarization λ_E, and X the framing object with polarization λ_X. The space of special quasi-homomorphisms is V=Hom^0_{O_F}(E,X)=Hom_{O_F}(E,X)⊗Q, an n-dimensional F-vector space with hermitian form h(x,y)=λ_E^{−1}∘y^∨∘λ_X∘x∈End^0_{O_F}(E)=F. It is the hermitian space without self-dual lattices (the nearby space), and U(V) acts on the Rapoport–Zink space by composing with the framing quasi-isogeny.
 
 Built on: Rapoport–Zink space; Strict formal module; Quasi-isogeny; Quasi-polarization of a p-divisible group; Cartier dual; Canonical CM lift of a formal module; Nearby hermitian space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PELModuliPartII §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower); [PELModuliPartII §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower); [PELModuliPartII §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower); [PELModuliPartII §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Zhiyu Zhang, *Maximal parahoric arithmetic transfers, resolutions and modularity*, Duke Mathematical Journal 174 (2025), no. 1](https://doi.org/10.1215/00127094-2024-0023): as Special quasi-homomorphism space (framing objects of vertex-lattice type t; canonical lift of E supplies the universal one-dimensional factor)
@@ -187,6 +188,7 @@ Also: t_φ; spectral parameter of a Laplace eigenvalue.
 For an eigenfunction of the nonnegative hyperbolic Laplacian on a hyperbolic surface with eigenvalue λ, the spectral parameter t is defined by λ=1/4+t², with t≥0 if λ≥1/4 and t∈i(0,1/2] if λ<1/4; equivalently λ=s(1−s) with s=1/2+it.
 
 Built on: Maass cusp form; Weight-k hyperbolic Laplacian.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MaassForms §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms) (same); [MaassForms §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms) (same).  
 Needed by 2 papers (not checked):
 
 - [Haseo Ki, *$L^4$-norms and sign changes of Maass forms*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.5): as Spectral parameter of a Maass form (Maass forms for SL(2,Z), where λ>1/4 so t_φ>0)

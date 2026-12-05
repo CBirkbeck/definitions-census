@@ -1082,6 +1082,7 @@ Also: Nonuniform ellipticity condition; (p,q)-nonuniform ellipticity.
 For 1<p≤q, an integrand F that is C² in z satisfies the (p,q)-ellipticity condition if (|z|²+μ²)^{(p−2)/2}|ξ|²≤D²_zF(x,z)[ξ,ξ] and |D²_zF(x,z)|≤L[(|z|²+μ²)^{(q−2)/2}+(|z|²+μ²)^{(p−2)/2}] for all x, ξ and z (z≠0 when μ=0). The ellipticity ratio may then grow like |z|^{q−p}.
 
 Built on: (p,q)-growth condition.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Cristiana De Filippis, Giuseppe Mingione, *The sharp growth rate in nonuniformly elliptic Schauder theory*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0075): as (p,q)-ellipticity condition (same parameters p,q,μ,L as the growth condition)
@@ -1091,6 +1092,7 @@ Needed by 1 paper (not checked):
 Also: Nonstandard growth condition; p,q-growth.  
 For 1<p≤q, an integrand F(x,z) has (p,q)-growth if c|z|^p−C≤F(x,z)≤C(1+|z|^q) for all x,z, often in the form (|z|²+μ²)^{p/2}≤F(x,z)≤L[(|z|²+μ²)^{q/2}+(|z|²+μ²)^{p/2}] with 0≤μ≤1 and L≥1. The case p=q is standard p-growth.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Cristiana De Filippis, Giuseppe Mingione, *The sharp growth rate in nonuniformly elliptic Schauder theory*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0075): as (p,q)-growth condition (non-degenerate form with μ∈[0,1], L≥1, lower constant 1)
@@ -1101,6 +1103,7 @@ Also: Dagger functor; Fully faithful *-functor.
 A *-functor between C*-categories is a C-linear functor F with F(g*)=F(g)* for every morphism g; it is fully faithful if it is bijective on Hom spaces. Between C*-tensor categories one also requires a unitary monoidal structure, and between braided ones compatibility with the braidings.
 
 Built on: Braided C*-tensor category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CategoricalOperatorAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as *-functor (general)
@@ -1111,6 +1114,7 @@ Also: Quasitrace; Quasitracial state; QT(A).
 A 2-quasitrace on a C*-algebra A is a function τ:A→C with τ(x*x)=τ(xx*)≥0, linear on every commutative C*-subalgebra, with τ(a+ib)=τ(a)+iτ(b) for self-adjoint a,b, and extending to M_2(A) with the same properties; it is normalized if τ(1)=1, and QT(A) is the set of normalized ones. Bounded traces are 2-quasitraces, and by Haagerup's theorem every bounded 2-quasitrace on a unital exact C*-algebra is a trace.
 
 Built on: Tracial state.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as 2-quasitrace (unital, normalized)
@@ -1121,6 +1125,7 @@ Also: Action-angle variables; Travel-time angular coordinate.
 Near a family of periodic orbits of an integrable Hamiltonian system with one degree of freedom, such as a planar steady flow with stream function ψ, action–angle coordinates (I,θ) consist of an orbit label I (the action, or another first integral) and an angle θ∈R/2πZ that increases uniformly along the flow: θ is 2π/μ times the travel time from a reference transversal. In them the flow is θ̇=2π/μ(I).
 
 Built on: Period function; Hamiltonian vector field.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IntegrableSystems §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Theodore D. Drivas, Tarek M. Elgindi, In-Jee Jeong, *Twisting in Hamiltonian flows and perfect fluids*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01285-x): as Action-angle coordinate (orbit label ψ* rather than the action; angle lifted continuously to the cover)
@@ -1130,6 +1135,7 @@ Needed by 1 paper (not checked):
 Also: Acylindrical group action.  
 An isometric action of a group G on a metric space S is acylindrical if for every ε>0 there are R,N>0 such that for all x,y∈S with d(x,y)≥R at most N elements g∈G satisfy both d(x,gx)≤ε and d(y,gy)≤ε.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as Acylindrical action (general)
@@ -1140,6 +1146,7 @@ Also: Acylindrically hyperbolic.
 A group is acylindrically hyperbolic if it admits a non-elementary acylindrical action by isometries on a Gromov hyperbolic geodesic metric space. Equivalently (Osin) it contains a proper infinite hyperbolically embedded subgroup.
 
 Built on: Acylindrical action; Non-elementary action on a hyperbolic space; Gromov hyperbolic space; Hyperbolically embedded collection of subgroups.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as Acylindrically hyperbolic group (general)

@@ -546,6 +546,7 @@ Also: Very free rational curve; Free curve; Very free curve.
 Let X be a variety over k and K/k a field extension. A morphism f:P^1_K→X_K with image in the smooth locus is free if f^*T_X≅⊕O(a_i) with all a_i≥0, and very free if all a_i≥1. Free curves deform to cover X; very free curves exist exactly on separably rationally connected smooth proper varieties.
 
 Built on: Tangent bundle; Splitting type of a vector bundle on the projective line; Rational curve.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeightsRationalPointsAndObstructions §2.20a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions).  
 Needed by 2 papers (not checked):
 
 - [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Free rational curve and very free rational curve (free and very free, over field extensions K/k)
@@ -579,6 +580,7 @@ Needed by 2 papers (not checked):
 Also: Frobenius-split scheme; F-splitting; Frobenius split scheme; F-split scheme.  
 For a scheme X over F_p with absolute Frobenius F, a Frobenius splitting is an O_X-linear map φ:F_*O_X→O_X with φ(1)=1, i.e. a retraction of F^#:O_X→F_*O_X. X is Frobenius split if such a φ exists.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchubertGeometry §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry) (narrower); [SchubertGeometry §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Frobenius splitting (global splitting of the special fibre of a local model)
@@ -746,6 +748,7 @@ Also: Geometric Sen action; Universal geometric Sen operator.
 Let X be a smooth (or log smooth with normal crossings boundary) rigid-analytic variety over a p-adic field, or a geometric valuative point of such, and let X_∞→X be a pro-(Kummer-)étale G-torsor for a compact p-adic Lie group G. Its geometric Sen operator is the canonical Ô_X-linear map θ:Ô_X⊗(Lie G)^∨→Ô_X(−1)⊗Ω¹_X(log), equivalently Hom(Ω¹_X(log)(−1),Ô_X)→Ô_X⊗Lie G, characterised by: for every locally analytic representation V of G, composing with the infinitesimal action of Lie G gives the geometric Sen operator (Higgs field) of V⊗Ô_X. It is the restriction of the universal Sen operator to the geometric directions of the Faltings extension and satisfies θ∧θ=0.
 
 Built on: Sen operator; Faltings extension; Logarithmic differential module; Completed analytic structure sheaf; Étale Tate twist; p-adic Lie group; Pro-Kummer-étale site; Locally analytic vector; Higgs bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Tongmu He, *Perfectoidness via Sen theory and applications to Shimura varieties*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1060): as Geometric Sen operator (restriction of the universal Sen operator along Hom(Ω¹_{(Y,M_Y)/K}(−1),F̂)→E*(1) at a geometric valuative point)
@@ -846,6 +849,7 @@ Also: Hecke action; integrated representation π(f).
 For a locally profinite group G with Haar measure and a smooth representation (π,V), π(f)v=∫_G f(g)π(g)v dg for f∈C_c^∞(G); the integral is a finite sum. This makes V a C_c^∞(G)-module, and for compact open K the Hecke algebra C_c(K\G/K) preserves V^K; with vol(K)=1 the action is f·v=Σ_{gK∈G/K}f(g)π(g)v for v∈V^K.
 
 Built on: Smooth representation; Convolution.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (wider); [SmoothRepresentationsOfLocalGroups §SR.1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (wider); [ArithmeticLocallySymmetricSpaces §ALS.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (wider); [PotentialAutomorphyInfrastructure §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialAutomorphyInfrastructure) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Hecke action (parahoric Hecke algebra H(H,K)_Λ acting on π^K, ℓ-adic coefficients)
@@ -950,6 +954,7 @@ Also: Hodge-generic point; Hodge generic family.
 Given a variation of Hodge structure V on S, an irreducible subvariety Y⊂S (in particular a point) is Hodge-generic if the generic Mumford–Tate group of V|_Y equals the generic Mumford–Tate group of V, equivalently Y is not contained in the Hodge locus (no strict special subvariety contains it). For A_g with the weight-one variation H^1 (and for M_g via the Torelli map) this means that the Mumford–Tate group is the full GSp_{2g}.
 
 Built on: Generic Mumford–Tate group; Hodge locus; Similitude group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ShimuraData §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (narrower); [AdmissiblePairsAndPadicHodgeStructures §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdmissiblePairsAndPadicHodgeStructures) (narrower).  
 Needed by 2 papers (not checked):
 
 - [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Hodge-generic subvariety (subvarieties of M_g and of bases of abelian families mapping to A_g; generic MT group GSp_2g)
@@ -972,6 +977,7 @@ Also: Holomorphic map; Morphism of complex spaces; Holomorphic map of complex sp
 A holomorphic map X→Y of complex analytic spaces is a morphism of locally C-ringed spaces. For reduced spaces it is a continuous map whose composition with every local holomorphic function on Y is holomorphic, equivalently locally the restriction of a holomorphic map between ambient open subsets of C^n and C^m; source and target may be singular.
 
 Built on: Complex analytic space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C-1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same).  
 Needed by 2 papers (not checked):
 
 - [Junyi Xie, Xinyi Yuan, *Partial heights, entire curves, and the geometric Bombieri-Lang conjecture*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n2): as Holomorphic map (reduced, possibly singular spaces)
@@ -1104,6 +1110,7 @@ Also: algebra D(G/K); G-invariant differential operator.
 For a Lie group G and closed subgroup K, a differential operator on G/K is invariant if it commutes with left translations by G; these form an algebra D(G/K), acting also on functions on Γ\G/K. For G real reductive and K maximal compact, D(G/K) is commutative and the Harish-Chandra isomorphism identifies it with Weyl-invariant polynomials on a_C^*, so its characters are W-orbits in a_C^* (for SL_n(R)/SO_n(R): μ∈C^n, Σμ_j=0, modulo permutation).
 
 Built on: Maximal compact subgroup; Infinitesimal character.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Edgar Assing, Valentin Blomer, *The density conjecture for principal congruence subgroups*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0040): as Invariant differential operator (SL_n(R)/SO_n(R))
