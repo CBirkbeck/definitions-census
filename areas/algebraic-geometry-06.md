@@ -206,6 +206,7 @@ Needed by 1 paper (not checked):
 An integer-valued function φ on a scheme X of finite type over a field (on X(C) for complex varieties) is constructible if it takes finitely many values and each level set φ^{−1}(n) is a constructible subset, i.e. a finite union of locally closed subsets. On an algebraic stack of finite type one uses constructible subsets of |X|, equivalently pullbacks to atlases.
 
 Built on: Algebraic stack.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CountingBundlesAndHallAlgebrasOfCurves §11.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves).  
 Needed by 1 paper (not checked):
 
 - [S. Feyzbakhsh, R. P. Thomas, *Rank r DT theory from rank 0*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0050): as Constructible function (on complex schemes and Artin stacks)
@@ -216,6 +217,7 @@ Also: Contact locus in an arc space; m-contact locus; Cont^m(D).
 For a variety X, an effective divisor (or ideal) D and m≥0, the contact locus Cont^m(D)⊂L(X) is the set of arcs γ with ord_γ(D)=m, i.e. π_{m−1}^{-1}L_{m−1}(D) minus π_m^{-1}L_m(D); Cont^{≥m}(D) is π_{m−1}^{-1}L_{m−1}(D). These are cylinders; a common variant intersects with π_0^{-1}(Σ) to keep only arcs centred in a closed subset Σ.
 
 Built on: Arc space; Order of contact of an arc; Truncation morphism of jet schemes; Cylinder in an arc space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Contact locus (arcs centred in Σ with order exactly m; Σ=Supp D by default)
@@ -226,6 +228,7 @@ Also: Global contact order; Logarithmic tangency order; Tangency order.
 For a punctured (or log) map f:C°→X over W and a marked or punctured point x over a geometric point w, the characteristic M̄_{C°,x} is a submonoid of M̄_{W,w}⊕Z, and composing f♭:M̄_{X,f(x)}→M̄_{C°,x} with the projection to Z gives the contact order u_x∈Hom(M̄_{X,f(x)},Z), with values in N at ordinary marks and possibly negative at punctures; at a node the analogous homomorphism is the edge slope. Global contact orders are the images in the set-theoretic colimit of the lattices Hom(M̄^gp_{X,η},Z) under generization, which are locally constant in families.
 
 Built on: Punctured map; Tropicalization of a log scheme.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Mark Gross, Bernd Siebert, *Intrinsic mirror symmetry*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1066): as Contact order (marks with nonnegative and punctures with possibly negative contact; global orders under global generation)
@@ -236,6 +239,7 @@ Also: Contactization; Prequantization (exact case).
 For a real or holomorphic symplectic manifold (S,ω), a contactification is a principal bundle ρ:Y→S for the additive group (R or C) with an invariant connection 1-form α (α(∂_t)=1) satisfying dα=−ρ^*ω; then ker α is a contact structure. For ω=dλ exact one may take Y=S×C with α=dt−λ (for S=T^*X this is the 1-jet space J^1X). A Legendrian lift of a Lagrangian L⊂S is a Legendrian Λ⊂Y mapped homeomorphically onto L.
 
 Built on: Holomorphic symplectic manifold; Holomorphic contact manifold; Holomorphic connection; Torsor; Legendrian submanifold.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ContactGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Contactification (holomorphic (C,+)-bundles over a neighbourhood of a Lagrangian support, with Legendrian lifts)
@@ -266,6 +270,7 @@ Also: Composition of integral kernels; Convolution of kernels.
 For kernels K∈D^b(X_1×_B X_2) and K'∈D^b(X_2×_B X_3), their convolution is K'∘K=Rp_{13*}(Lp_{12}^*K⊗^L Lp_{23}^*K') on X_1×_B X_3, with p_{ij} the projections from X_1×_B X_2×_B X_3. Under properness and boundedness hypotheses FM_{K'}∘FM_K≅FM_{K'∘K}; the structure sheaf of the relative diagonal is a unit, and a kernel is invertible if some kernel convolves with it in both orders to that unit.
 
 Built on: Fourier–Mukai transform; Derived pullback; Derived tensor product; Derived direct image.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStacks §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (wider); [FourierDeligneTransform §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierDeligneTransform) (narrower); [VStackSheavesAndLisseCategories §VS1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Convolution of kernels (relative kernels over B under the paper's flatness assumptions, including inverse kernels)
@@ -298,6 +303,7 @@ Also: Dominating family of rational curves; Covering family of curves; Family sw
 An irreducible family of curves on a variety F (an irreducible closed subset T of the Chow variety, of Hom(P^1,F), or of a stable-map space, with universal family U→T and evaluation U→F) is covering, or dominating, if the evaluation map is dominant. A curve's deformations sweep out F if the curve is a member of such a family.
 
 Built on: Rational curve; Moduli stack of stable maps.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Eric Jovinelly, Brian Lehmann, Eric Riedl, *Optimal bounds in Bend-and-Break*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10033): as Covering family of curves (deformations of a rational curve sweeping out a subvariety F)
@@ -308,6 +314,7 @@ Also: Categorical resolution; Weakly crepant categorical resolution; Strongly cr
 A categorical resolution of a scheme Y, or of a triangulated category C with perfect part Perf(C), is a smooth (usually proper) triangulated category C̃ with exact functors π^*:Perf(C)→C̃ and π_*:C̃→C such that π^* is left adjoint to π_* on Perf(C) and π_*π^*≅id. It is weakly crepant if π^* is also right adjoint to π_* on Perf(C), and strongly crepant if the relative Serre functor of C̃ over C is the identity.
 
 Built on: Smooth dg category; Proper dg category; Admissible subcategory; Perfect complex; Derived direct and inverse image; Bounded derived category of coherent sheaves.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Crepant categorical resolution (weakly crepant resolution of the del Pezzo residual category B_Y by restricting derived pullback and pushforward from the node blowup; an explicit model fixes the resolution)
@@ -318,6 +325,7 @@ Also: analytic current; Chambert-Loir–Ducros current; (p,q)-current.
 On a pure n-dimensional good k-analytic space without boundary, a (p,q)-current is a continuous linear functional on compactly supported smooth forms of bidegree (n−p,n−q); test forms converge when their supports lie in finitely many fixed compact affinoid charts, presented through fixed toric coordinates, with all coefficient derivatives converging uniformly on the tropical polyhedra. Derivatives are dual, (dT)(η)=(−1)^{p+q+1}T(dη), and a δ-form or locally integrable form ω gives the current η↦∫ω∧η.
 
 Built on: Smooth form on a Berkovich analytic space; Boundary of a Berkovich analytic space; Integral of a δ-form.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Analytic current (general)
@@ -328,6 +336,7 @@ Also: cuspidal D-module; cuspidal automorphic sheaf; D_cusp(Bun_G).
 An object F of D(Bun_G), or of another sheaf category on Bun_G, is cuspidal if its geometric constant term CT_{P,*}(F) vanishes for every proper parabolic P⊊G. Cuspidal objects form the full subcategory D_cusp(Bun_G), the right orthogonal of the essential images of the Eisenstein series functors Eis_! from all proper Levi subgroups.
 
 Built on: Geometric constant term functor; D-module; Moduli stack of principal bundles.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Cuspidal D-module (D-modules on Bun_G)
@@ -348,6 +357,7 @@ Also: Joyce d-critical locus; Algebraic d-critical locus; Analytic d-critical lo
 On a complex analytic space (or scheme) X there is a canonical sheaf S_X with S_X|_R=ker(d:i^{−1}(O_U/I^2)→i^{−1}(Ω_U/IΩ_U)) for every closed embedding i:R↪U of an open R⊂X into a smooth U with ideal I; a d-critical structure is a section s of the subsheaf S^0_X (restricting to zero on X_red) such that X is covered by critical charts (R,U,f,i) with i(R)=Crit(f), f|_{R_red}=0 and s|_R=i^{−1}(f)+I^2. The pair (X,s) is a d-critical locus.
 
 Built on: Critical locus; Complex analytic space; Sheaf of Kähler differentials.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as d-critical locus (complex analytic d-critical loci)
@@ -358,6 +368,7 @@ Also: d-semistability; Friedman d-semistability; Combinatorially d-semistable.
 A normal crossing variety X_0 with double locus D is d-semistable if the line bundle T^1_{X_0}=Ext^1(Ω^1_{X_0},O_{X_0}) on D is trivial; this is necessary for X_0 to be the central fibre of a semistable degeneration with smooth total space. For surfaces it implies the triple point formula (C|_{X_i})²+(C|_{X_j})²=−T_C for each double curve C=X_i∩X_j, with T_C the number of triple points on C. Combinatorial versions impose only such degree conditions.
 
 Built on: Normal crossing divisor; Intersection number.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as d-semistable normal crossing variety (Friedman's condition; the paper's combinatorial variant (C_i)²+(C_j)²=−2+2g(C))
@@ -368,6 +379,7 @@ Also: Graded D_ℏ-module; Rees D-module; ℏ-D-module.
 A D_ℏ-module on a smooth variety X is a sheaf of left modules over the Rees sheaf D_{ℏ,X}, quasi-coherent over O_X; a graded (G_m-equivariant) one carries a compatible Z-grading. Graded D_ℏ-modules without ℏ-torsion correspond, via the Rees construction, to D_X-modules with a filtration compatible with the order filtration; commuting parameter algebras (e.g. Sym(t) for equivariant parameters) may act O_X-linearly.
 
 Built on: Rees algebra of differential operators; D-module; λ-connection.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Graded D_ℏ-module (graded D_ℏ-modules with a commuting Sym(t)-action, quantum and crystal gradings)
@@ -378,6 +390,7 @@ Also: flat G-bundle; de Rham G-local system; stack of de Rham local systems; LS_
 For a smooth variety X over a field of characteristic zero and an algebraic group H (in geometric Langlands H=G^∨), a de Rham H-local system is a principal H-bundle on X with a flat connection, morphisms preserving both. The derived moduli stack LS_H assigns to a derived affine S the space of H-bundles on X×S with flat connection relative to S (Tannakianly, symmetric monoidal functors from Rep(H) to flat bundles); for X a smooth proper curve it is a quasi-smooth derived algebraic stack.
 
 Built on: Flat connection; Torsor; Derived stack; Langlands dual group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FormalConnectionsOpers §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [SmoothBundlesConnections §B5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [ComplexKahlerGeometry §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as De Rham local system (G^∨-bundles with integrable connection on a smooth projective curve, and the derived stack LS_{G^∨})
@@ -388,6 +401,7 @@ Also: Microlocalization of a microdifferential module; de Rham microlocalization
 For a smooth Legendrian Λ⊂P^*X with homogeneous lift γ:Λ̃→Λ and a coherent Ê_X-module M regular along Λ, take the associated graded gr_ΛM of its canonical V-filtration along Λ (a gr_ΛÊ_X-module) and extend scalars to differential operators on Λ̃ twisted by K_{Λ̃|X}^{1/2}, K_{Λ̃|X}=K_{Λ̃}⊗π^*K_X^{−1}: μ_Λ^{dR}M=D_{Λ̃}^{K_{Λ̃|X}^{1/2}}⊗_{γ^{−1}gr_ΛÊ_X}γ^{−1}gr_ΛM. For half-twisted modules it globalizes to a D_{Λ̃}^{half}-module, lisse when M is regular along Λ.
 
 Built on: Kashiwara–Malgrange filtration; Sheaf of twisted differential operators; Regular holonomic microdifferential module; Symplectization; Legendrian submanifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Microlocalization of a microdifferential module (general, as in the instance)
@@ -408,6 +422,7 @@ Also: Chow decomposition of the diagonal; integral decomposition of the diagonal
 A variety X of dimension n over k admits a decomposition of the diagonal if [Δ_X]=[z×X]+[Z] in CH_n(X×_kX) for a zero-cycle z on X and a cycle Z supported on X×D for some proper closed D⊊X (Z does not dominate the second factor); by the localization sequence this is equivalent to δ_X lying in the image of CH_0(W_{k(X)})→CH_0(X_{k(X)}) for some zero-dimensional closed W⊂X. Relative to a closed subset W⊆X one asks that δ_X lie in the image of CH_0(W_{k(X)}).
 
 Built on: Chow group; Diagonal point; Chow functoriality; Chow exterior product.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MotivesAndAlgebraicCycles §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (wider); [CrystallineCohomologyPartII §5.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jan Lange, Stefan Schreieder, *On the rationality problem for low degree hypersurfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10016): as Decomposition of the diagonal (integral coefficients; function-field formulation and relative version for closed W; the case Tor(X)=1)
@@ -417,6 +432,7 @@ Needed by 1 paper (not checked):
 Also: Defect of a proper map.  
 For a proper morphism f:X→Y of algebraic varieties, its defect of semismallness is r(f)=dim(X×_Y X)−dim X. It vanishes exactly when f is semismall, and for a surjective f with all fibres of dimension dim X−dim Y it equals dim X−dim Y.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, *The $P=W$ conjecture for $\mathrm{GL}_n$*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.3): as Defect of semismallness (equidimensional Hitchin fibrations, r=dim X−dim Y)
@@ -446,6 +462,7 @@ Needed by 1 paper (not checked):
 Also: Functor of Artin rings; Local deformation functor; Def_Y.  
 For a scheme Y over a field k, its deformation functor Def_Y sends a local Artinian k-algebra A with residue field k to the set of isomorphism classes of pairs (𝒴,ι) of a flat A-scheme 𝒴 and an isomorphism ι:𝒴⊗_Ak≅Y, isomorphisms being compatible with ι; maps A→A' act by base change. More generally a deformation functor is a functor of Artin rings F with F(k) a single point (Schlessinger).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [AlgebraicModuliForArithmeticGeometry §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (wider).  
 Needed by 1 paper (not checked):
 
 - [Robert Friedman, Radu Laza, *Higher Du Bois and higher rational singularities*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0051): as Deformation functor (flat proper deformations of a proper complex variety)
@@ -456,6 +473,7 @@ Also: tropical degree; degree dual to a lattice polygon; reduced tropical degree
 The degree of a parametrized tropical curve (Γ,h) in N_R is the family of nonzero slopes of h along its legs, which sums to zero by balancing. For a lattice polygon Δ⊂M_R a degree is dual to Δ if each slope is a positive multiple of a primitive outer normal of a side of Δ and, for each side, the slopes normal to it have total integral length equal to the integral length of that side; it is reduced if all slopes are primitive. Degrees dual to Δ are those of tropicalisations of curves in |L_Δ| on the toric surface of Δ meeting the boundary transversally.
 
 Built on: Parametrized tropical curve; Rational convex polyhedron; Toric variety.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Tropical degree dual to a polygon (degrees dual to a lattice polygon, and reduced degrees)
@@ -466,6 +484,7 @@ Also: Degree pairing; Numerical pairing.
 For an oriented cohomology theory A and a smooth projective variety X with structure map π:X→Spec k, the degree pairing is A^*(X)×A^*(X)→A^*(k), (x,y)↦π_*(x·y), lowering total degree by dim X. For A=CH^* (or CH^*/p) it is the intersection pairing, nonzero only in complementary codimensions where it is the degree of a zero-cycle; in general it takes values in the graded coefficient ring A^*(k).
 
 Built on: Oriented cohomology theory; Intersection number; Chow ring.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [WeilConjectures §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Degree pairing (oriented theories incl. CH/p, K(p,m) and P(m))
@@ -476,6 +495,7 @@ Also: Fano threefold of index two; Del Pezzo variety of dimension three.
 A del Pezzo threefold is a Fano threefold Y of index two, −K_Y=2H for an ample Cartier divisor H; its degree is d=H³. In Picard rank one, Pic(Y)=Z·H and smooth ones have 1≤d≤5; singular (e.g. nodal) versions are fixed by convention. More generally a del Pezzo variety of dimension n satisfies −K=(n−1)H.
 
 Built on: Fano variety; Fano index; Intersection number.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Del Pezzo threefold (smooth or nodal, Pic(Y)=Z·H, degrees d=1,…,5; degree one one-nodal)
@@ -486,6 +506,7 @@ Also: Dense flat; Dense edge of an arrangement.
 An edge E of a hyperplane arrangement A is dense if the localization A_E (equivalently its essentialization in V/E) is indecomposable. Density is a combinatorial property of the intersection lattice, not topological density.
 
 Built on: Localization of a hyperplane arrangement; Indecomposable hyperplane arrangement.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Dense edge (general)
@@ -496,6 +517,7 @@ Also: Derived solid module; Solid quasi-coherent complex; Complete module over a
 For an analytic ring A, D(A) is the full subcategory of the derived ∞-category of condensed modules over the underlying condensed ring consisting of the complete (A-solid) complexes C: those with RHom(A[S]^▷,C)→RHom(A[S],C) an equivalence for all extremally disconnected S. It is stable and presentable, the inclusion has a left adjoint (analytic completion), and for commutative A it carries the completed tensor product. For a rigid space X, D(X) is glued from affinoids by analytic descent.
 
 Built on: Analytic ring; Derived infinity-category; Presentable infinity-category; Infinity-categorical sheaf.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VStackSheavesAndLisseCategories §VS2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (same); [AnalyticStacks §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower); [AnalyticStacks §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Derived solid module (affinoid rigid spaces and analytic descent; generated by solidified free modules on κ-small profinite sets for a strong limit cardinal κ)
@@ -506,6 +528,7 @@ Also: Mixed constructible derived category; D^b_m.
 For a scheme X_0 of finite type over F_q, D^b_m(X_0,Q̄_ℓ) is the full subcategory of D^b_c(X_0,Q̄_ℓ) of complexes whose cohomology sheaves are mixed, i.e. have finite filtrations with ι-pure subquotients for a fixed isomorphism ι:Q̄_ℓ≅C (Deligne). One may further require constructibility along a stratification such as the orbits of a group H, and base change to F̄_q gives the corresponding complexes on X.
 
 Built on: Bounded constructible derived category; Frobenius weight; Constructible sheaf.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DeligneWeightsAndPurity §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (same).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Mixed constructible derived category (complexes constructible along H-orbits, with integral punctual weights)
@@ -516,6 +539,7 @@ Also: D_qc(X); D_qc,Z(X); Dqc(X).
 For a scheme X, D_qc(X) is the full triangulated subcategory of the derived category D(O_X-Mod) of all O_X-modules consisting of complexes whose cohomology sheaves are all quasi-coherent; this is a condition on cohomology, not on the terms of a representative. For a closed subset Z⊂X, D_qc,Z(X) is the full subcategory of those complexes whose cohomology sheaves are supported in Z.
 
 Built on: Support of a sheaf.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SchemeAndStackFoundations §2.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [EnhancedDerivedSheaves §E1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [SchemeKTheoryOperations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amnon Neeman, *Bounded $t$-structures on the category of perfect complexes*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a2): as Derived category of quasicoherent complexes (with supports in a closed subset Z)
@@ -526,6 +550,7 @@ Also: Moduli of G-local systems on the 2-torus; Loc_G(T^2); Z^2_G.
 For an algebraic group G, Z^2_G=[((G×G)×^R_G{1})/G] is the quotient by simultaneous conjugation of the derived fibre over 1 of the commutator map; it is the derived moduli stack of G-local systems on the 2-torus, with classical truncation [C^2_G/G]. O(Z^2_G) denotes its dg algebra of derived global functions.
 
 Built on: Commuting scheme; Quotient stack; Derived quotient; Derived scheme.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LanglandsParameterStacks §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower); [LanglandsParameterStacks §4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower); [SurfaceGroupCharacterVarieties §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Penghui Li, David Nadler, Zhiwei Yun, *Functions on the commuting stack via Langlands duality*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.5): as Derived commuting stack (complex reductive G)

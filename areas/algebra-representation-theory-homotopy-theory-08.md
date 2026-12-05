@@ -838,6 +838,7 @@ Also: Nonpositive immersions property.
 A 2-complex X has non-positive immersions if for every combinatorial immersion Y→X with Y a compact connected 2-complex, either χ(Y)≤0 or π₁(Y) is trivial.
 
 Built on: Combinatorial immersion; Euler characteristic of a finite CW complex; Combinatorial 2-complex.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Non-positive immersions (general)
@@ -848,6 +849,7 @@ Also: NC deformation algebra; Λ_def; Prorepresenting hull of noncommutative def
 For an object E with End(E)=k in a k-linear abelian category (e.g. coherent sheaves on a k-scheme), the noncommutative deformation functor sends a finite-dimensional local augmented associative k-algebra A (A/m=k) to the set of isomorphism classes of pairs (F,φ) with F an A-flat family (an object with a left A-action) and φ:k⊗_A F≅E. When this functor is prorepresentable, the prorepresenting complete local augmented k-algebra is the noncommutative deformation algebra of E; its abelianization prorepresents the commutative deformations, and finite collections of objects are handled with k^n-augmented algebras.
 
 Built on: Flat module; Abelianization of an associative algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Noncommutative deformation algebra (deformations of O_C(−1) (or a collection of exceptional curve sheaves) on a threefold)
@@ -858,6 +860,7 @@ Also: Completed free algebra; Noncommutative power series ring; k⟨⟨x_1,…,x
 For a commutative ring k and noncommuting variables x_1,…,x_d, k⟨⟨x_1,…,x_d⟩⟩ consists of all formal sums Σ_w a_w w over words w in the letters (including the empty word), with a_w∈k, added coefficientwise and multiplied by (Σa_u u)(Σb_v v)=Σ_w(Σ_{uv=w}a_u b_v)w. It is the completion of the free associative algebra k⟨x_1,…,x_d⟩ at its augmentation ideal (x_1,…,x_d); more generally the complete path algebra of a quiver is the analogous completion of the path algebra, this ring being the case of one vertex with d loops.
 
 Built on: Adic topology.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeProbability §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeProbability) (same); [AnabelianGeometryAndNonabelianChabauty §Word algebra and shuffle coordinates](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Noncommutative formal power series (k=ℂ, finitely many letters)
@@ -878,6 +881,7 @@ Also: Nondegenerate extension; Minimal nondegenerate extension; Minimal modular 
 A nondegenerate extension of a braided fusion category B is a nondegenerate braided fusion category M together with a fully faithful braided monoidal functor i:B→M; it is minimal if the canonical functor from the Müger centre Z_2(B) to the Müger centralizer of i(B) in M is an equivalence. Equivalences of extensions are braided equivalences of the targets with a monoidal natural isomorphism identifying the embeddings; a minimal modular extension of a super-modular category is the ribbon version with modular target.
 
 Built on: Fusion category; Braided tensor category; Müger centralizer.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Nondegenerate extension (general nondegenerate extension); Minimal nondegenerate extension (minimal nondegenerate extension); Minimal modular extension (minimal modular extension of a super-modular category, ribbon embedding into a pseudo-unitary modular category)
@@ -899,6 +903,7 @@ Also: R^norm_{M,N_z}; Universal coefficient a_{M,N}(z); Denominator d_{M,N}(z).
 For simple M,N in C_g with dominant extremal weight vectors u, v, the universal coefficient a_{M,N}(z)∈k((z))^× is defined by R^univ(u⊗v_z)=a_{M,N}(z)(v_z⊗u), and the normalized R-matrix R^norm_{M,N_z}=a_{M,N}(z)^{−1}R^univ_{M,N_z} is defined over k(z): it is the unique k(z)⊗U_q′(g)-linear map sending u⊗v_z to v_z⊗u. The denominator d_{M,N}(z) is the monic polynomial of least degree with d_{M,N}(z)R^norm(M⊗N_z)⊂N_z⊗M, so that R^ren=d_{M,N}R^norm and c_{M,N}=d_{M,N}/a_{M,N} up to units.
 
 Built on: Universal R-matrix; Extremal weight vector; Renormalized R-matrix.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Normalized R-matrix (general)
@@ -909,6 +914,7 @@ Also: NP-hard problem; NP-completeness.
 A language B is NP-hard if every language in NP has a polynomial-time many-one reduction to B, and NP-complete if moreover B∈NP. NP-hardness itself does not assert membership in NP.
 
 Built on: NP; Polynomial-time many-one reduction.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SatisfiabilityComplexity §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatisfiabilityComplexity) (same).  
 Needed by 1 paper (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as NP-hardness (under polynomial-time many-one reductions)
@@ -930,6 +936,7 @@ Also: F^odd; Odd operad over a Feynman category.
 For a cubical Feynman category F, the odd version F^odd is the linear (abelian-group-enriched) Feynman category with the same vertex groupoid. Its morphism groups are generated by chains of degree-one morphisms, modulo the degree-0 identifications and σ·c = sgn(σ)c for the cubical S_n-actions, and composition concatenates chains. Operads and cooperads over F^odd (odd F-operads) have the correspondingly signed compositions.
 
 Built on: Cubical Feynman category; Operad.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Basile Coron, *MATROIDS, FEYNMAN CATEGORIES, AND KOSZUL DUALITY*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0077): as Odd Feynman category (LBS and its shuffle variant)
@@ -939,6 +946,7 @@ Needed by 1 paper (not checked):
 Also: Oligomorphic permutation group.  
 A group G acting faithfully on a set Ω is oligomorphic if it has finitely many orbits on Ω^n for every n≥0. It is topologized by taking the pointwise stabilizers G(A) of finite subsets A⊂Ω as a neighbourhood basis of the identity, which makes it a non-archimedean topological group; for countable Ω the closed oligomorphic groups are the automorphism groups of countable ω-categorical structures.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nate Harman, Andrew Snowden, Noah Snyder, *The Delannoy category*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0012): as Oligomorphic group (general, with the pointwise-stabilizer topology)
@@ -949,6 +957,7 @@ Also: G-set; Local bisection; Slice; Compact open bisection.
 An open bisection of a topological groupoid G is an open subset U ⊆ G on which r and s are injective (in the étale case, homeomorphisms onto open subsets of G^(0)); a compact open bisection is one that is moreover compact. Bisections form an inverse semigroup under στ = {gh : g ∈ σ, h ∈ τ, s(g) = r(h)} and σ⁻¹ = {g⁻¹}, and each acts as the partial homeomorphism s(σ) → r(σ), x ↦ r(g) for the unique g ∈ σ with s(g) = x.
 
 Built on: Topological groupoid; Étale groupoid.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LieGroupoidsPoisson §G0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Open bisection (étale groupoids, including compact open bisections)
@@ -959,6 +968,7 @@ Also: G-oper; Regular oper; Unramified oper; Drinfeld–Sokolov oper.
 For a reductive group H with Borel subgroup B and a smooth curve, formal disc D or punctured disc D^×, an H-oper is a triple of an H-torsor, a connection on it and a B-reduction such that the connection is in maximal transverse position: modulo b its one-form lies in the open B-orbit of Σ_i f_i, the elements of (g^{−1}+b)/b with nonzero component on every negative simple root space. With a coordinate t and a pinning this is the Drinfeld–Sokolov space of gauge classes of ∂_t+Σ_i f_i+v(t), v∈b((t)) (resp. b[[t]]), modulo N((t)) (resp. N[[t]]); an oper on D^× is regular if it extends to D, so Op^reg=Op(D)⊂Op(D^×).
 
 Built on: Principal connection; Parabolic subgroup of a reductive algebraic group; Ind-scheme.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FormalConnectionsOpers §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [FormalConnectionsOpers §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [FormalConnectionsOpers §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Oper (Ĝ-opers on the formal and punctured formal disc, Drinfeld–Sokolov description); Regular oper (regular opers: opers on D^× extending to D, a closed subscheme)
@@ -969,6 +979,7 @@ Also: Operadic filtration; Arity filtration; Canonical filtration of a P-algebra
 For a nonunital algebra A over a reduced operad P (P(0)=0), F^nA is the image of the structure maps ⊕_{m≥n}P(m)⊗A^{⊗m}→A; it is a descending filtration by P-algebra ideals with F¹A=A. For an operad generated in arity two it is the image of P(n)⊗A^{⊗n}; for P=Lie it is the lower central series and for P=Ass the span of n-fold products.
 
 Built on: Algebra over an operad; Ideal of an algebra over an operad; Lower central series of a Lie algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Operadic filtration (nonunital algebras over binary operads, F^n the image of P(n)⊗A^{⊗n})
@@ -979,6 +990,7 @@ Also: Operadic suspension of a symmetric sequence; Suspension of an operad.
 The operadic suspension of a dg symmetric sequence P is (ΣP)(n)=s^{1−n}P(n)⊗sgn_n, with inverse using s^{n−1} and the same sign representation; operad and cooperad structures are transported with Koszul signs. Equivalently it is the aritywise tensor product with the endomorphism operad of a one-dimensional space in degree one.
 
 Built on: Symmetric sequence; Operad.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Operadic suspension (homological suspension s, dg symmetric sequences, operads and cooperads)
@@ -989,6 +1001,7 @@ Also: ι(α)=−w_Δ(α); −w_0; Duality involution of the Dynkin diagram.
 For a finite root system with base Δ and longest Weyl group element w_0, the opposition involution is ι:Δ→Δ, ι(α)=−w_0(α), an automorphism of the Dynkin diagram. The opposite of a standard parabolic subgroup of type Θ is conjugate to the standard parabolic of type ι(Θ), so pairs of flags in G/P_Θ×G/P_{ι(Θ)} can be compared, and ι(Θ)=Θ is the self-opposite case.
 
 Built on: Simple root; Positive root system.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [KacMoodyPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Guichard, Anna Wienhard, *Generalizing Lusztig’s total positivity*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01303-y): as Opposition involution (restricted root systems of real semisimple groups)
@@ -1010,6 +1023,7 @@ Also: Order; Adic valuation of a power series; ord(f).
 For a formal power series f, commutative or in noncommuting variables, graded by total degree (word length), its order ord(f) is the least n such that the homogeneous component f_n is nonzero, with ord(0)=∞. One has ord(f+g)≥min(ord f,ord g) and ord(fg)≥ord f+ord g, and ord(f)≥r iff f lies in the r-th power of the augmentation ideal; O_r denotes an unspecified series of order ≥r.
 
 Built on: Noncommutative formal power series ring.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ResolutionOfSingularitiesCharacteristicZero §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ResolutionOfSingularitiesCharacteristicZero); [LefschetzPencilsAndVanishingCycles §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles); [ArithmeticDynamics §3.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Order of a power series (noncommutative power series in d letters over ℂ; homogeneous components f_i)
@@ -1031,6 +1045,7 @@ Also: Orientation data on a 3CY category.
 For an ind-constructible 3-Calabi–Yau category, orientation data is an ind-constructible super line bundle √D on the space of objects with an isomorphism (√D)^{⊗2} ≅ D, where D_E is the super determinant of Ext^*(E,E). It must be compatible with exact triangles (extensions) in the sense of Kontsevich–Soibelman. It fixes the sign/square-root ambiguity in the motivic weights.
 
 Built on: Calabi–Yau A-infinity category; Ind-constructible category; Determinant line.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Orientation data (using D⁺ = Det Ext^{*,0} supplied by the extra parity, compatibility checked on hearts and semistable loci)

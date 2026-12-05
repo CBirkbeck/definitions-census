@@ -8,6 +8,7 @@ Also: Split Grothendieck ring; Representation ring of an additive monoidal categ
 For a Krull–Schmidt additive monoidal category C (e.g. finite-dimensional modules over a group or Hopf algebra), the Green ring is the split Grothendieck group—the free abelian group on isomorphism classes of indecomposables, with [X⊕Y]=[X]+[Y]—with product [X][Y]=[X⊗Y]. The indecomposables form a Z_+-basis; for a semisimple category it is the Grothendieck ring, and quotients by tensor ideals, e.g. the one spanned by negligible indecomposables, are often used.
 
 Built on: Grothendieck group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [InductionRestriction §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/InductionRestriction) (narrower); [ClassicalGroupsPartII §CG.1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalGroupsPartII) (narrower); [GrothendieckEulerForms §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrothendieckEulerForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as Green ring (K(C): Green ring modulo the ideal spanned by negligible indecomposables)
@@ -17,6 +18,7 @@ Needed by 1 paper (not checked):
 Also: Proper Grothendieck pair.  
 A Grothendieck pair is an inclusion P ↪ G of finitely generated residually finite groups whose induced map P̂ → Ĝ of profinite completions is an isomorphism; it is proper if P ≠ G. Grothendieck asked whether proper pairs of finitely presented groups exist; Bridson–Grunewald constructed them.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Martin R. Bridson, Alan W. Reid, Ryan Spitler, *Absolute profinite rigidity, direct products, and finite presentability*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0027): as Grothendieck pair (equality allowed unless 'proper' is specified)
@@ -26,6 +28,7 @@ Needed by 1 paper (not checked):
 Also: r-category; *-autonomous category; Weakly rigid category; GV-category.  
 A Grothendieck–Verdier category is a monoidal category C with an object K (dualizing object) such that for every X the functor Z↦Hom(Z⊗X,K) is representable, by DX, and the resulting contravariant functor D is an anti-equivalence. An r-category (Boyarchenko–Drinfeld) is one with K the unit: Hom(Z⊗X,1)≅Hom(Z,X^*) with *:C→C^{mop} an equivalence; every rigid monoidal category is an r-category, and Barr's *-autonomous categories are the closed symmetric analogues.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as r-category (r-category: dualizing object the unit)
@@ -35,6 +38,7 @@ Needed by 1 paper (not checked):
 Also: G-tree; Action on a tree without inversions.  
 A group G acts on a tree T by graph automorphisms; the action is without inversions if no element exchanges the endpoints of an edge, which can always be arranged by barycentric subdivision. Vertex and edge stabilizers G_v, G_e are the elements fixing v or e; this is the setting of Bass–Serre theory.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeGroupsAndLimitGroups §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Group action on a tree (actions with prescribed vertex stabilizers, no freeness condition)
@@ -45,6 +49,7 @@ Also: ∞-group; Grouplike E₁-space; Grouplike A∞-space; Loop space; Higher 
 A group object in the ∞-category of spaces is a simplicial space G_• with G_0 contractible satisfying the Segal condition G_n≃G_1^{×n} and whose induced monoid structure on G=G_1 is grouplike (π₀G is a group); equivalently a grouplike E₁(A∞)-monoid in spaces. Looping and the classifying space give inverse equivalences between group objects in spaces and pointed connected spaces, G≃ΩBG; topological and simplicial groups give examples.
 
 Built on: Infinity-category of spaces; Homotopy limit.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods); [RefinedTraceMethods §2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods); [StableHomotopyKTheory §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory).  
 Needed by 1 paper (not checked):
 
 - [Shay Ben-Moshe, Shachar Carmeli, Tomer Schlank, Lior Yanovski, *Descent and cyclotomic redshift for chromatically localized algebraic 𝐾-theory*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1052): as Group object in spaces (general; groups G acting through their deloopings BG)
@@ -55,6 +60,7 @@ Also: Crainic–Moerdijk homology; Matui homology H_*(G, C); Homology of an ampl
 For an ample groupoid G and an abelian group C, H_*(G,C) is the homology of the chain complex with B_ν = 𝒞(G^(ν), C) and differential ∂_ν = Σ_{μ=0}^{ν} (−1)^μ (d_μ)_* (pushforward along the face maps of the nerve); H_*(G) means C = Z. It agrees with Crainic–Moerdijk homology of étale groupoids with constant coefficients and, for a transformation groupoid Γ ⋉ X, with group homology H_*(Γ, C_c(X,C)).
 
 Built on: Ample groupoid; Nerve of a topological groupoid; Compactly supported locally constant functions on a locally Hausdorff space; Pushforward of compactly supported functions along a local homeomorphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Groupoid homology (ample groupoids with locally compact Hausdorff unit space, G possibly non-Hausdorff)
@@ -65,6 +71,7 @@ Also: Moduli space of unimodular forms; Unimod^λ(R); Form groupoid; Category of
 For a ring R with a form parameter λ (ε-symmetric or ε-quadratic forms, ε=±1, or more generally forms valued in a module with involution), the groupoid of unimodular forms has as objects finitely generated projective R-modules with a unimodular form of type λ and as morphisms the isometries. Its nerve is an E∞-monoid in spaces under orthogonal sum, whose group completion is the classical Grothendieck–Witt space.
 
 Built on: Symmetric form; Quadratic form with duality; Orthogonal sum; E-infinity algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §6.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (wider); [GeometryOfNumbersAndQuadraticArithmetic §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (wider).  
 Needed by 1 paper (not checked):
 
 - [Fabian Hebestreit, Wolfgang Steimle, Yonatan Harpaz, *Stable moduli spaces of Hermitian forms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10032): as Moduli space of unimodular forms (the four types λ=±symmetric, ±quadratic over a ring, nerve with its E∞ structure from orthogonal sum)
@@ -75,6 +82,7 @@ Also: Operadic Gröbner basis; Gröbner basis for shuffle operads; Quadratic Gr�
 For an ideal I of a free shuffle operad with an admissible ordering of tree monomials, B ⊆ I is a Gröbner basis if the leading monomial of every nonzero element of I is divisible by the leading monomial of some element of B. It is quadratic if B consists of elements of weight two (Feynman degree one); an operad with a quadratic Gröbner basis is Koszul.
 
 Built on: Tree monomial; Admissible ordering of tree monomials; Ideal of an operad.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Basile Coron, *MATROIDS, FEYNMAN CATEGORIES, AND KOSZUL DUALITY*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0077): as Operadic Gröbner basis (ideals of free shuffle LBS-operads; quadratic means Feynman degree one)
@@ -94,6 +102,7 @@ Needed by 1 paper (not checked):
 Also: Garside half twist; Garside element; Δ_n; Positive half twist.  
 The half twist Δ_n ∈ B_n is the positive braid lifting the longest element w_0 of S_n under the canonical section from permutations to positive braids, e.g. Δ_n = (σ_1σ_2⋯σ_{n−1})(σ_1⋯σ_{n−2})⋯(σ_1σ_2)σ_1. It does not depend on the reduced word for w_0, and conjugation by Δ_n sends σ_i to σ_{n−i}.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Matthew Hogancamp, *Categorical diagonalization of full twists*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0078): as Half twist (general)
@@ -104,6 +113,7 @@ Also: Weyl vector; ρ; ρ_P; ρ(u); Half-sum of the roots in g/p.
 For a root system with positive system Φ⁺, the Weyl vector is ρ=½Σ_{α∈Φ⁺}α; it satisfies ⟨ρ,α∨⟩=1 for every simple root α. For a parabolic subalgebra p=l⊕u containing the chosen Borel, ρ_P=ρ(u) is the half-sum of the roots of h in u, equivalently of the positive roots not in l, so ρ_P=ρ−ρ_L with ρ_L the Weyl vector of the Levi.
 
 Built on: Positive root system; Root datum.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SpinRepresentations §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations) (narrower); [AutomorphicBundles §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundles) (narrower); [HolomorphicDiscreteSeriesOfUnitaryGroups §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/HolomorphicDiscreteSeriesOfUnitaryGroups) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.5b.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dougal Davis, Lucas Mason-Brown, *The fundamental parallelepiped conjecture for real reductive groups*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2025-0088): as Half-sum of the roots in g/p (ρ_P=ρ−ρ_L, half-sum of the roots of h in g/p)
