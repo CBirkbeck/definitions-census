@@ -618,6 +618,7 @@ Needed by 4 papers (not checked):
 Also: Ahlfors regular set; AD-regular set; n-AD-regular set; David–Semmes regular set.  
 For s>0, a closed set E in R^d (or in a metric space) is s-dimensional Ahlfors–David regular if there is C≥1 with C^{-1}r^s≤H^s(E∩B(x,r))≤Cr^s for all x∈E and 0<r≤diam(E) (all r>0 when E is unbounded), H^s being s-dimensional Hausdorff measure. Its surface measure σ=H^s restricted to E is then doubling on E.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Ahlfors–David regular set (s=n, boundaries ∂Ω⊂R^{n+1}, scales 0<r≤diam(E))
@@ -630,6 +631,7 @@ Also: B^s_{p,q}; Nikolskii space; Besov–Nikolskii space.
 For s∈R and 1≤p,q≤∞, the inhomogeneous Besov space B^s_{p,q} on R^n or T^n consists of tempered distributions u with ‖(2^{js}‖Δ_ju‖_{L^p})_{j≥−1}‖_{ℓ^q}<∞, where Δ_j are inhomogeneous Littlewood–Paley blocks. For 0<s<1 an equivalent norm is ‖u‖_{L^p}+‖|h|^{−s}‖u(·+h)−u‖_{L^p}‖_{L^q(dh/|h|^n)}, which for q=∞ is ‖u‖_{L^p}+sup_{h≠0}|h|^{−s}‖u(·+h)−u‖_{L^p} (Nikolskii space).
 
 Built on: Littlewood–Paley projection.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same); [ClassicalApproximationSpaces §CA-B05](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalApproximationSpaces) (wider); [YoungIntegrationAndRoughPaths §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YoungIntegrationAndRoughPaths) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Vikram Giri, Hyunju Kwon, Matthew Novack, *The $L^3$-based strong Onsager theorem*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.4): as Besov space B^s_{p,∞} (q=∞, 0<β<1, p=3, R³-valued on T³, difference-quotient norm)
@@ -655,6 +657,7 @@ Also: Biot–Savart operator.
 In R² the Biot–Savart law recovers the divergence-free velocity decaying at infinity from the scalar vorticity: u=K*ω with K(x)=(2π)^{-1}x^⊥/|x|², x^⊥=(−x₂,x₁), so that curl u=ω and div u=0; in R³, u(x)=−(4π)^{-1}∫(x−y)×ω(y)/|x−y|³dy. In two dimensions the integral converges absolutely for ω∈L¹∩L^p with p>2.
 
 Built on: Vorticity.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IncompressibleFluids §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Diego Córdoba, Luis Martínez-Zoroa, Wojciech S. Ożański, *Instantaneous gap loss of Sobolev regularity for the 2D incompressible Euler equations*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0052): as Biot–Savart operator (planar, ω∈L¹∩L^p with p>2)
@@ -667,6 +670,7 @@ Also: Bounded mean oscillation; BMO; John–Nirenberg space; Parabolic BMO; BMO_
 On a space of homogeneous type with a family of balls or cubes Q (Euclidean cubes in R^d; parabolic cubes in R^{n−1}×R for parabolic BMO), a locally integrable f has bounded mean oscillation if ‖f‖_BMO=sup_Q|Q|^{−1}∫_Q|f−f_Q|<∞, f_Q the average of f on Q. This is a seminorm vanishing on constants; BMO is a Banach space modulo constants.
 
 Built on: Parabolic cube.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PDE §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Simon Bortz, Steve Hofmann, José María Martell, Kaj Nyström, *Solvability of the \(\mathrm{L}^{p}\) Dirichlet problem for the heat equation is equivalent to parabolic uniform rectifiability in the case of a parabolic Lipschitz graph*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01300-1): as Parabolic BMO (parabolic BMO on R^{n−1}×R with parabolic cubes, real f)
@@ -679,6 +683,7 @@ Also: Initial data.
 For a second-order hyperbolic equation and a spacelike hypersurface Σ with future-directed unit normal n, the Cauchy data of a solution φ are (φ|_Σ, nφ|_Σ). The Cauchy problem prescribes them; regularity hypotheses apply to each entry with its own order.
 
 Built on: Spacelike hypersurface; Normal derivative.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SemilinearWaveEquations §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations); [RelativisticQuantumFieldTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory); [CompressibleEulerEquations §Cauchy data](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations).  
 Needed by 3 papers (not checked):
 
 - [Yakov Shlapentokh-Rothman, Maxime Van de Moortel, *Polynomial time decay for solutions of the Klein–Gordon equation on a subextremal Reissner–Nordström black hole*, Duke Mathematical Journal 175 (2026), no. 1](https://doi.org/10.1215/00127094-2025-0020): as Cauchy data (Klein–Gordon on Σ₀={t*=0}: (φ₀,φ₁)=(φ|Σ₀, n_{Σ₀}φ|Σ₀))
@@ -691,6 +696,7 @@ Also: Koebe circle domain; Domain bounded by circles and points.
 A domain Ω⊂Ĉ is a circle domain if every complementary component is a point or a closed spherical disk; equivalently every boundary component is a point or a round circle. Spherical disks include closed half-planes and complements of open disks.
 
 Built on: Point component; Multiply connected planar domain.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Behnam Esmayli, Kai Rajala, *Conformal uniformization of domains bounded by quasitripods*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0035): as Circle domain (arbitrary (possibly uncountably many) complementary components)
@@ -716,6 +722,7 @@ Also: div; Divergence; Distributional divergence.
 For a differentiable vector field u:Ω→R^n on an open Ω⊂R^n, div u=Σ_i∂_iu_i, the trace of the derivative Du; for u∈L¹_loc it is the distribution ⟨div u,φ⟩=−∫u·∇φ. On a Riemannian manifold it is defined through the volume form by L_X vol=(div X)vol.
 
 Built on: Schwartz distribution.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IncompressibleFluids §Weak divergence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §Fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Sagun Chanillo, Andrea Malchiodi, *Sharp bounds on the Nusselt number in Rayleigh-Bénard convection and a bilinear estimate by Coifman-Meyer*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01326-z): as Divergence of a vector field (differentiable fields on R^n)
@@ -728,6 +735,7 @@ Also: Geometric multiplicity; Multiplicity of an eigenvalue; Algebraic multiplic
 For a linear operator T with domain D(T) and an eigenvalue λ, the geometric multiplicity is dim ker(T−λ)=dim{u∈D(T):Tu=λu}, and the algebraic multiplicity is the dimension of the generalized eigenspace. They agree for self-adjoint (normal) operators, and lists of eigenvalues 'with multiplicity' repeat each eigenvalue accordingly.
 
 Built on: Generalized eigenspace.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ConditioningAndPerturbation §Multiplicity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConditioningAndPerturbation) (narrower); [PeriodicNonnegativeMatrices §Spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodicNonnegativeMatrices) (narrower); [CompactOperators §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompactOperators) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Søren Fournais, Rupert L. Frank, Magnus Goffeng, Ayman Kachmar, Mikael Sundqvist, *Counting negative eigenvalues for the magnetic Pauli operator*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0029): as Eigenvalue multiplicity (geometric multiplicity for self-adjoint operators on L²)
@@ -752,6 +760,7 @@ Also: Exact locally compact group; KW-exact group.
 A locally compact group G is exact if for every G-equivariant short exact sequence 0→I→A→A/I→0 of C*-algebras the sequence of reduced crossed products 0→I⋊_rG→A⋊_rG→(A/I)⋊_rG→0 is exact. For discrete groups this is equivalent to exactness of the reduced group C*-algebra.
 
 Built on: Reduced crossed product; Quotient C*-algebra; Exact C*-algebra; Reduced group C*-algebra.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorAlgebraDynamics §D2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (same).  
 Needed by 3 papers (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Exact group (general (dynamical exactness))
@@ -776,6 +785,7 @@ Needed by 3 papers (not checked):
 Also: Submanifold of finite codimension; Finite-codimension manifold of initial data.  
 A subset S of a Banach space (or Banach manifold) X is a C^k submanifold of codimension m<∞ if near each of its points there is a C^k chart of X mapping S onto an open subset of a closed subspace of codimension m; equivalently, S is locally the graph of a C^k map from an open subset of a closed codimension-m subspace into a complementary m-dimensional subspace.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [YangMillsConnectionsAndCaloricGauge §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [CotangentLagrangian §Submanifolds](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Tristan Buckmaster, Gonzalo Cao-Labora, Javier Gómez-Serrano, *Smooth imploding solutions for 3D compressible fluids*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.12): as Finite-codimensional submanifold (radial initial data in the paper's norms, regularity k not fixed)
@@ -788,6 +798,7 @@ Also: Fractional power of the Laplacian; Riesz potential; Half-derivative; Spect
 For real s, the fractional Laplacian (−Δ)^s on R^d is the Fourier multiplier with symbol |ξ|^{2s} (for the transform with phase e^{−ix·ξ}; |2πξ|^{2s} in the 2π-convention), on functions or tempered distributions for which this is meaningful. For 0<s<1 it equals c_{d,s}p.v.∫(u(x)−u(y))|x−y|^{−d−2s}dy, and for −d/2<s<0 it is the Riesz potential u↦c_{d,s}|x|^{−d−2s}*u (with a logarithmic kernel at the endpoint s=−d/2, e.g. d=2, s=−1). On a domain with a Dirichlet condition the realization must be specified: the spectral power of the Dirichlet Laplacian, which on a half-space is the whole-space operator applied to the odd reflection, differs from the restricted fractional Laplacian.
 
 Built on: Distribution.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DispersiveHarmonicAnalysis §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (narrower); [YangMillsConnectionsAndCaloricGauge §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Andrej Zlatoš, *Local regularity and finite time singularity for the generalized SQG equation on the half-plane*, Duke Mathematical Journal 174 (2025), no. 17](https://doi.org/10.1215/00127094-2025-0024): as Fractional Laplacian (spectral Dirichlet power (−Δ)^{−1+α}, α∈[0,1/2), on the half-plane via the image kernel; only ∇^⊥ of it is used; α=0 logarithmic Green function)
@@ -800,6 +811,7 @@ Also: Schrödinger group; e^{itΔ}; Free Schrödinger evolution.
 Let g₀ be a real symmetric nondegenerate constant matrix (g₀=I gives the Laplacian). U(t)=e^{itΔ_{g₀}} is the strongly continuous unitary group on L²(R^n), and on each H^s, given by the Fourier multiplier exp(−it⟨ξ,g₀ξ⟩) for the transform û(ξ)=∫e^{−ix·ξ}u(x)dx. u(t)=U(t)u₀ solves i∂_tu+Δ_{g₀}u=0, u(0)=u₀.
 
 Built on: Ultrahyperbolic operator.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PDE §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [FourierRestrictionSpacesAndKdV §Dispersion relations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Mihaela Ifrim, Ben Pineau, Daniel Tataru, *Global solutions for cubic quasilinear ultrahyperbolic Schrödinger flow*, Duke Mathematical Journal 175 (2026), no. 15](https://doi.org/10.1215/00127094-2025-0075): as Free Schrödinger propagator (indefinite constant matrix g₀=g(0,0), on H^s)
@@ -812,6 +824,7 @@ Also: Fundamental solution of the heat equation; Heat kernel of a flat torus.
 The heat kernel of a Riemannian manifold M is the minimal positive fundamental solution p_t(x,y), t>0, of ∂_tu=Δu, i.e. the integral kernel of e^{tΔ}. On R^d it is (4πt)^{−d/2}e^{−|x−y|²/(4t)}, and on a flat torus R^d/Λ it is the periodisation Σ_{λ∈Λ}(4πt)^{−d/2}e^{−|x−y+λ|²/(4t)}=covol(Λ)^{−1}Σ_{ξ∈Λ*}e^{−4π²t|ξ|²}e^{2πiξ·(x−y)}.
 
 Built on: Flat torus.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AnalyticNumberTheoryPartII §6.12a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII) (narrower); [PDE §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Heat kernel (flat tori R²/Λ, explicit lattice periodisation)
@@ -824,6 +837,7 @@ Also: Variational integral; Nonautonomous integral functional; Energy functional
 For an open U⊂R^n and a Carathéodory (or normal) integrand F(x,z)≥0, the integral functional is ℱ(w,U)=∫_UF(x,Dw(x))dx∈[0,∞] for weakly differentiable w, e.g. w∈W^{1,1}_loc. More general versions let F depend on w and allow vector-valued w; nonnegativity or a lower bound makes the extended integral well defined.
 
 Built on: Carathéodory function; Sobolev space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LocalVariationalFieldTheory §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory) (narrower); [Surfaces §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/Surfaces) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Cristiana De Filippis, Giuseppe Mingione, *The sharp growth rate in nonuniformly elliptic Schauder theory*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0075): as Variational integral (scalar w, F depending on x and Dw, extended nonnegative values)
@@ -835,6 +849,7 @@ Needed by 3 papers (not checked):
 Also: Besicovitch set; p-adic Kakeya set; Unit line segment.  
 Over K=R, or a non-archimedean local field such as Q_p, a Kakeya (Besicovitch) set is a bounded set E⊂K^n containing a unit line segment in every direction: for every v with ‖v‖=1 some b has {b+tv: t∈[0,1]}⊂E in R^n, respectively {b+tv: t∈Z_p}⊂E in Q_p^n with the maximum norm. In Q_p^n, segments whose directions differ by a factor in Z_p^× coincide, so directions are taken projectively.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ProjectionsSlicesAndKakeya §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProjectionsSlicesAndKakeya) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Bodan Arsovski, *The 𝑝-adic Kakeya conjecture*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1021): as Unit line segment (p-adic unit line segment b+Z_pv, ‖v‖=1, of diameter one); Kakeya set (bounded subsets of Q_p^n)
@@ -846,6 +861,7 @@ Needed by 3 papers (not checked):
 Also: Local isomorphism of Lie groups; Lie groups with isomorphic Lie algebras; Local isomorphism.  
 Two Lie groups are locally isomorphic if a diffeomorphism between open neighbourhoods of their identities respects products wherever defined. By Lie's theorems this is equivalent to their Lie algebras being isomorphic, and to their identity components having isomorphic universal covering groups.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Christopher Lutsko, Tobias Weich, Lasse L. Wolf, *Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2026-0003): as Locally isomorphic Lie groups (defined via isomorphic Lie algebras; used to list excluded semisimple groups)
@@ -858,6 +874,7 @@ Also: Orbital stability; Stability of an equilibrium; Stability of an invariant 
 For a (semi)flow S_t on a metric space (X,d), e.g. the solution map of a well-posed evolution equation, an invariant set A (an equilibrium, a symmetry-group orbit, or a manifold of special solutions) is Lyapunov stable if for every ε>0 there is δ>0 with dist(S_tx,A)<ε for all t≥0 (or all t∈R) whenever dist(x,A)<δ. For the orbit of a solitary wave or a family of multisolitons this is called orbital stability.
 
 Built on: Well-posed Cauchy problem.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LyapunovStabilityOfODEs §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LyapunovStabilityOfODEs) (narrower); [SolitaryWavesAndBlowUp §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Herbert Koch, Daniel Tataru, *Multisolitons for the cubic NLS in 1-d and their stability*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00148-8): as Orbital stability (orbital stability of the multisoliton manifold M_N in H^s for all real times, in a Lipschitz form with a comparison pure state, uniform for spectra in compact subsets of C₊)
@@ -870,6 +887,7 @@ Also: Magnetic Schrödinger operator; Semiclassical magnetic Laplacian; Magnetic
 For a real magnetic potential A on a domain Ω⊂R^d and a semiclassical parameter h>0 (h=1 classically), the magnetic Laplacian is the self-adjoint operator realizing (−ih∇−A)²=Σ_j(−ih∂_j−A_j)² on L²(Ω;C), namely the operator associated with the closed form ∫_Ω|(−ih∇−A)u|²dx on a specified form domain: H¹_0(Ω) (Dirichlet) or H¹(Ω) (magnetic Neumann, natural condition ν·(h∇−iA)u=0). Gauge changes A↦A+∇φ give unitarily equivalent operators via u↦e^{iφ/h}u.
 
 Built on: Connection form; Covariant derivative; Closed quadratic form; Operator associated with a closed form; Neumann boundary condition.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchrodingerOperatorsAndSpectralTypes §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower); [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PseudodifferentialOperators §P1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (narrower); [EigenvalueApproximationAndAdaptiveFiniteElements §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EigenvalueApproximationAndAdaptiveFiniteElements) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Søren Fournais, Rupert L. Frank, Magnus Goffeng, Ayman Kachmar, Mikael Sundqvist, *Counting negative eigenvalues for the magnetic Pauli operator*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0029): as Magnetic Neumann Laplacian (magnetic Neumann realization on a smooth bounded planar domain, semiclassical h, curl A=1 in the theorem)
@@ -882,6 +900,7 @@ Also: Duhamel solution; Integral solution.
 For an evolution equation ∂_tu=Au+N(u) whose linear part generates a (semi)group U(t)=e^{tA} on a Banach space X, a mild solution on an interval I∋0 is u∈C(I;X), possibly in an auxiliary space making N(u) meaningful, with u(t)=U(t)u₀+∫_0^tU(t−τ)N(u(τ))dτ for t∈I. For i∂_tu+Δu=σ|u|²u this reads u(t)=e^{itΔ}u₀−iσ∫_0^te^{i(t−τ)Δ}(|u|²u)(τ)dτ.
 
 Built on: Free Schrödinger propagator.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ExponentialIntegrators §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExponentialIntegrators) (wider); [IncompressibleFluids §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [NonlinearSchrodingerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower); [HardSphereDynamicsAndKineticLimits §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Sebastian Herr, Beomjong Kwak, *Strichartz estimates and global well-posedness of the cubic NLS on $\mathbb {T}^{2}$*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.11): as Mild solution (periodic cubic NLS in C(I;H^s(T²)) ∩ L⁴_loc, Duhamel formula coefficientwise)
@@ -932,6 +951,7 @@ Also: Nontangential maximal operator; N_α; Non-tangential maximal function; Con
 For a function or vector field u on an open set Ω⊂R^{n+1} and an aperture α>0, its nontangential maximal function is N_αu(x)=sup_{y∈γ_α(x)}|u(y)| for x∈∂Ω, with the Euclidean norm for vector values. On boundaries with AD-regular surface measure σ the L^p(σ) norms for different apertures are comparable, so the aperture is usually suppressed.
 
 Built on: Nontangential approach region.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Nontangential maximal function (scalar and vector-valued (∇u) functions, fixed aperture, on AD-regular boundaries)
@@ -944,6 +964,7 @@ Also: dim_P.
 The packing dimension of E⊂R^n is dim_P E=inf{sup_i dim_B^upper E_i : E⊂⋃_{i≥1}E_i, E_i bounded}, the modified upper box-counting dimension; equivalently it is the critical exponent of Tricot's packing measures. It satisfies dim_H≤dim_P≤upper box dimension for bounded sets.
 
 Built on: Upper box-counting dimension.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Hong Wang, Joshua Zahl, *The Assouad dimension of Kakeya sets in \(\mathbb{R}^{3}\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01336-x): as Packing dimension (general)
@@ -981,6 +1002,7 @@ Also: Fractional inverse Laplacian; (−Δ)^{−s}; I_α.
 For 0<α<d, the Riesz potential of order α on R^d is I_α=(−Δ)^{−α/2}, the Fourier multiplier |ξ|^{−α} (in the convention where −Δ has symbol |ξ|²), equivalently convolution with c_{d,α}|x|^{α−d}; it maps L^p to L^q for 1/q=1/p−α/d (Hardy–Littlewood–Sobolev). On a flat torus (−Δ)^{−s}, s>0, is the multiplier |k|^{−2s} on mean-zero functions, with the zero mode set to zero.
 
 Built on: Flat torus.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DispersiveHarmonicAnalysis §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (narrower); [YangMillsConnectionsAndCaloricGauge §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Morris Brooks, Robert Seiringer, *The Fröhlich polaron at strong coupling: Part II — Energy-momentum relation and effective mass*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00150-0): as Riesz potential (R³, order one, multiplier |k|^{−1}; maps L² into L⁶)
@@ -993,6 +1015,7 @@ Also: Transfer-matrix cocycle; A_E; A_{E,ε}.
 For a quasi-periodic Schrödinger operator with potential v and energy E, the Schrödinger cocycle is (α,A_E) with A_E(θ)=[[E−v(θ),−1],[1,0]]∈SL(2,R). A sequence u solves Hu=Eu iff (u_{n+1},u_n)ᵀ=A_E(θ+nα)(u_n,u_{n−1})ᵀ. Complexification gives A_{E,ε}(θ)=A_E(θ+iε).
 
 Built on: Quasi-periodic linear cocycle; Quasi-periodic Schrödinger operator.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Schrödinger cocycle (trigonometric-polynomial potential, complexified phase)
@@ -1004,7 +1027,7 @@ Needed by 3 papers (not checked):
 Also: Connected simple Lie group; Almost simple Lie group; Almost-simple Lie group.  
 A connected Lie group whose Lie algebra is simple: nonabelian with no nonzero proper ideals. Such a group can have nontrivial discrete center, so it need not be simple as an abstract group.
 
-Tau Ceti roadmaps: roadmaps define the cases these papers need. Places: [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealSemisimpleLieGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 3 papers (checked):
 
 - [Javier Parcet, Mikael de la Salle, Eduardo Tablate, *The local geometry of idempotent Schur multipliers*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.6): as Simple Lie group (connected; used for the classification of groups with bounded Lie-group Hilbert transforms)

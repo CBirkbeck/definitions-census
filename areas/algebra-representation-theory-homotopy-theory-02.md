@@ -420,6 +420,7 @@ Needed by 3 papers (not checked):
 Also: Sharp P; Counting class #P; Combinatorial interpretation (complexity-theoretic); Complexity class #P; counting complexity class.  
 #P is the class of functions f:Σ*→N for which there are a polynomial p and a polynomial-time verifier V with f(x)=#{w∈{0,1}^{p(|x|)}:V(x,w)=1}; equivalently f(x) counts the accepting paths of a polynomial-time nondeterministic Turing machine. In algebraic combinatorics a nonnegative integer quantity is said to have a combinatorial interpretation, in the formal sense of Pak, when as a function of its suitably encoded indices it lies in #P.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as #P (general, with a fixed witness encoding); Combinatorial interpretation (combinatorial interpretation formalized as membership in #P)
@@ -913,6 +914,7 @@ Also: Fourier transform; Fourier transform of a distribution; Fourier transform 
 For a finite-dimensional vector space V over a nonarchimedean local field F, a nontrivial additive character ψ of F, a nondegenerate pairing ⟨,⟩:V′×V→F (V′=V* with evaluation, or V′=V via an invariant form such as tr(XY)) and a Haar measure dX, the Fourier transform of f∈C_c^∞(V) is f̂(Y)=∫_V ψ(⟨Y,X⟩)f(X)dX∈C_c^∞(V′), and for a distribution D one sets D̂(f)=D(f̂). For the Lie algebra of a reductive group the Fourier transform of an orbital integral is represented on the regular semisimple set by a locally constant function μ̂_O (Harish-Chandra).
 
 Built on: Distribution on a totally disconnected space; Invariant bilinear form; Orbital integral.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticNumberTheoryPartII §5.3g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII) (narrower); [EndoscopicTransferAndUnitaryTraceComparison §2.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Fourier transform (Lie algebra of p-adic U_7 with the trace pairing, positive sign, distributions)
@@ -924,6 +926,7 @@ Also: Tree operad.
 The free operad F(E) on a symmetric sequence E is an operad with a map E→F(E) of symmetric sequences such that every map from E to an operad P extends uniquely to an operad morphism F(E)→P. It is spanned by rooted trees whose vertices are decorated by E, and is graded by weight, the number of vertices (the identity has weight zero).
 
 Built on: Operad; Symmetric sequence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Free operad (free dg operad on a reduced symmetric sequence, with weight grading)
@@ -935,7 +938,7 @@ Also: Fully faithful ∞-functor; Fully faithful functor; Fully faithful infinit
 A functor F: C → D of ∞-categories is fully faithful if for all objects x, y of C the induced map Map_C(x,y) → Map_D(Fx,Fy) is an equivalence of spaces. A fully faithful and essentially surjective functor is an equivalence; for ordinary categories (discrete mapping spaces) this is ordinary full faithfulness.
 
 Built on: Infinity-category; Functor of infinity-categories; Mapping space in an ∞-category; Equivalence of infinity-categories.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EnhancedDerivedSheaves §E1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [EnhancedDerivedSheaves §E0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [EnhancedDerivedSheaves §E5:abstract.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves).  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology); [EnhancedDerivedSheaves §E0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves).  
 Needed by 2 papers (not checked):
 
 - [Shachar Carmeli, Thomas Nikolaus, Allen Yuan, *Maps between spherical group rings*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01446-0): as Fully faithful functor of infinity-categories (from the ordinary category of finitely generated abelian groups to CAlg(Sp) (A ↦ S[A]))
@@ -947,6 +950,7 @@ Also: Functor infinity-category; Fun(C,D); Exponential D^C; Functor of infinity-
 For a simplicial set K (e.g. an ∞-category) and an ∞-category D, the functor ∞-category Fun(K,D) is the mapping simplicial set D^K, whose n-simplices are maps Δ^n×K→D; it is an ∞-category whose objects are functors and whose morphisms are homotopy-coherent natural transformations, a morphism being an equivalence iff it is a pointwise equivalence. Full subcategories of it are taken closed under equivalence.
 
 Built on: Equivalence of infinity-categories; Mapping space in an infinity-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [EnhancedDerivedSheaves §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same).  
 Needed by 2 papers (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Functor ∞-category (Fun(Sp^c,Sp) and its full subcategories of reduced and excisive functors)
@@ -958,6 +962,7 @@ Also: Modular fusion category; Modular tensor category; Ribbon fusion category; 
 A fusion category over a field k is a k-linear semisimple rigid monoidal category with finitely many simple objects up to isomorphism, finite-dimensional Hom spaces, End(S)=k for simple S, and simple unit. A ribbon (premodular) fusion category also has a braiding and a twist compatible with duality, and it is modular if its S-matrix, the matrix of traces of double braidings of simple objects, is invertible, equivalently its Müger centre is trivial.
 
 Built on: Braided tensor category; Quantum trace.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PivotalSpherical §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PivotalSpherical) (narrower); [OcneanuRigidity §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OcneanuRigidity) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as Fusion category (fusion and modular (ribbon, nondegenerate) fusion categories)
@@ -968,6 +973,7 @@ Needed by 2 papers (not checked):
 Also: Equivariant CW complex; G-complex; Admissible cellular action.  
 For a group G, a G-CW complex is a G-space X with a filtration X^0⊆X^1⊆⋯, X=colim X^n, where X^n arises from X^{n−1} by attaching equivariant cells G/H×D^n along G/H×S^{n−1}, with trivial action on the disks. For discrete G this is a CW complex with a cellular G-action in which an element mapping an open cell to itself fixes it pointwise.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ArithmeticLocallySymmetricSpaces §ALS.1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology); [ClassifyingSpaces §Exact supplier contracts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassifyingSpaces).  
 Needed by 2 papers (not checked):
 
 - [Iván Sadofschi Costa, *Group actions on contractible 2-complexes I*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01362-9): as G-CW complex (discrete groups acting cellularly on CW complexes)
@@ -990,6 +996,7 @@ Also: G-Galois extension; Faithful Galois extension; Pro-Galois extension; Rogne
 For an E∞-ring R and a finite group, or more generally a grouplike space G (e.g. π-finite), an R-algebra map R→B with a coherent G-action on B by R-algebra maps is G-Galois if the canonical maps R→B^{hG} and B⊗_RB→Map(G,B) are equivalences; it is faithful if B⊗_R− detects equivalences of R-modules. A pro-Galois extension is a filtered colimit of compatible G_i-Galois extensions for a pro-group {G_i}, with the induced pro-action.
 
 Built on: E-n ring spectrum; Homotopy fixed point; Module spectrum; Smash product of spectra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ChromaticHomotopyTheory §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChromaticHomotopyTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Galois extension of ring spectra (grouplike-space actions, with a basepoint-free local-system variant and faithfulness); Pro-Galois extension (pro-Galois extension over a pro-π-finite group (units of truncated approximations of S_p))
@@ -1000,6 +1007,7 @@ Needed by 2 papers (not checked):
 Also: GCM; Symmetrizable generalized Cartan matrix; Affine Cartan matrix; Generalized Cartan matrix of affine type; Affine Dynkin diagram.  
 A generalized Cartan matrix is a square integer matrix A=(a_ij)_{i,j∈I} over a finite index set with a_ii=2, a_ij≤0 for i≠j, and a_ij=0 if and only if a_ji=0; it is symmetrizable if DA is symmetric for some diagonal matrix D with positive entries. An indecomposable A is of finite, affine or indefinite type (Kac's trichotomy); in the symmetrizable case affine type means the symmetrized matrix DA is positive semidefinite of corank 1, and affine matrices are classified by Kac's tables X_N^{(r)} (untwisted r=1, twisted r=2,3) with a distinguished node 0.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [KacMoody §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [KLRAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KLRAlgebras) (narrower); [QuantumEnvelopingAlgebras §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Affine Cartan matrix (indecomposable symmetrizable affine type, untwisted and twisted, Kac's labelling with the paper's changes for A_2n^(2), B_2^(1), A_3^(2), E_k^(1))
@@ -1011,6 +1019,7 @@ Also: Spectrum-represented cohomology; E^*(X); E^0(BG); Equivariant homotopy gro
 For a spectrum E and a space X, E-cohomology is E^n(X)=[Σ^∞_+X,Σ^nE]=π_{−n}F(Σ^∞_+X,E), and for a spectrum Y, E^n(Y)=[Y,Σ^nE]; for a homotopy commutative ring spectrum E, E^*(X) is a graded-commutative ring under cup product. For a finite group G, E^0(BG) is the case of the classifying space.
 
 Built on: Spectrum; Mapping spectrum; Suspension spectrum; Stable homotopy group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeneralizedCohomology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [GeneralizedCohomology §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 2 papers (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Generalized cohomology of a classifying space (E^0(BG) for a commutative ring spectrum E; bundles π_* of spectra and π^H_* of G-spectra)
@@ -1022,6 +1031,7 @@ Also: Curve of genus one; Torsor under an elliptic curve; Principal homogeneous 
 A genus one curve over a field F is a smooth projective geometrically integral curve C over F of genus 1. Its Jacobian E=Pic^0_C is an elliptic curve, C is a torsor under E, and C≅E exactly when C has an F-rational point.
 
 Built on: Torsor.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EllipticCurves §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves); [NeronModelsAndSemistableAbelianVarietiesPartII §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII); [ModularCurves §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurves).  
 Needed by 2 papers (not checked):
 
 - [Zinovy Reichstein, Federico Scavia, *Brauer classes not split by genus one curves*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01437-1): as Genus one curve (general)
@@ -1033,6 +1043,7 @@ Also: Good range for cohomological induction; Good range of parameters.
 For a θ-stable parabolic subalgebra q=l⊕u of a complexified real reductive Lie algebra and an (l,L∩K)-module Z with infinitesimal character λ, the parameter is in the good range if Re⟨λ+ρ(u),α∨⟩>0 for every root α of u (weakly good if ≥0); in this range the cohomologically induced modules vanish outside the middle degree and are irreducible, and unitary when Z is. In the orbit-method formulation for a regular central functional λ on l=g(λ), one requires instead that ⟨λ+ρ_l,α∨⟩ be a positive real number whenever ⟨λ,α∨⟩ is.
 
 Built on: Cohomological induction; Root system of a reductive Lie algebra; Parabolic subalgebra of a real semisimple Lie algebra; Infinitesimal character.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Benjamin Harris, Yoshiki Oshima, *On the asymptotic support of Plancherel measures for homogeneous spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0061): as Good range (orbit-method version: positive real values, not positive real parts)
@@ -1044,6 +1055,7 @@ Also: End^*(1); π_* of the unit; Graded central ring of a tt-category.
 For a tensor-triangulated category T with unit 1, End^*(1)=⊕_{n∈Z}Hom_T(1,Σ^n1) (or with Σ^{−n}, by convention) is a graded ring under composition, graded-commutative up to the sign determined by the symmetry on Σ1⊗Σ1; for objects C, D the graded groups Hom^*(C,D)=⊕_nHom(C,Σ^nD), in particular End^*(C), are graded End^*(1)-modules via the tensor product.
 
 Built on: Tensor triangulated category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Graded endomorphism ring of the unit (general)
@@ -1055,6 +1067,7 @@ Also: Locally injective graph map; Stallings immersion; Closed immersion of pre-
 A graph morphism f:Γ→Γ′ is an immersion if it is locally injective: for every vertex v it is injective on the edge germs at v, i.e. in the oriented model two edges with the same initial vertex, or the same terminal vertex, have the same image only if they are equal. For pre-graphs an immersion is closed if it sends boundary edges to boundary edges.
 
 Built on: Graph morphism.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FreeGroupsAndLimitGroups §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Graph immersion (graphs and pre-graphs, with closed immersions)
@@ -1088,6 +1101,7 @@ Also: m-semiadditive ∞-category; ∞-semiadditive ∞-category; Higher semiadd
 For m≥0, an ∞-category C admitting limits and colimits indexed by m-finite spaces is m-semiadditive if for every m-finite space A and every diagram F:A→C the norm map Nm_A:colim_A F→lim_A F is an equivalence; the norm is built inductively (Hopkins–Lurie) from the invertibility of norms for the (m−1)-finite fibres of the diagonal A→A×A, and m=0 is ordinary semiadditivity. C is ∞-semiadditive if it is m-semiadditive for all m; the p-typical variant tests only m-finite p-spaces, and a space whose norm is invertible in C is called ambidextrous.
 
 Built on: Homotopy limit; Homotopy colimit; π-finite space; Norm map; Infinity-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ChromaticHomotopyTheory §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChromaticHomotopyTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Shay Ben-Moshe, Shachar Carmeli, Tomer Schlank, Lior Yanovski, *Descent and cyclotomic redshift for chromatically localized algebraic 𝐾-theory*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1052): as Higher semiadditivity (p-typical ∞-semiadditivity of T(n)-local spectra and Cat_perf-type categories; ambidexterity of BG)
@@ -1098,6 +1112,7 @@ Needed by 2 papers (not checked):
 Also: Spec^h; Zariski spectrum of homogeneous prime ideals.  
 For a Z-graded (graded-)commutative ring R, Spec^h(R) is the set of all homogeneous prime ideals of R, including those containing the irrelevant ideal, with the Zariski topology whose closed sets are the V(I), I homogeneous; unlike Proj it keeps the primes containing R_+. For an evenly graded ring with a unit in degree 2, p↦p∩R_0 is a homeomorphism Spec^h(R)≅Spec(R_0).
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Homogeneous spectrum (graded-commutative rings; 2-periodic case)
@@ -1120,6 +1135,7 @@ Also: Operadic ideal.
 An ideal of a dg operad P is a family of S_n-stable subcomplexes I(n)⊆P(n) such that every operadic composite with at least one entry in I lies in I. The quotient P/I is an operad, and the ideal generated by a set of relations is the intersection of all ideals containing it.
 
 Built on: Operad.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Operadic ideal (dg operads)
@@ -1130,6 +1146,7 @@ Needed by 2 papers (not checked):
 Also: CP^∞; RP^∞; Infinite complex projective space; Infinite real projective space.  
 CP^∞ (resp. RP^∞) is the colimit of CP^n (resp. RP^n) along the standard inclusions, with the weak (CW) topology, pointed by CP⁰. It classifies complex (resp. real) line bundles, being BU(1)≃K(Z,2) (resp. BO(1)≃K(Z/2,1)).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TopologicalKTheory §T1.6d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (same); [TopologicalKTheory §T1.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (wider); [CharacteristicClasses §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (same).  
 Needed by 2 papers (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Projective space of infinite dimension (complex and real, as pointed spaces)
@@ -1141,6 +1158,7 @@ Also: Quasicategory; ∞-category; (∞,1)-category; Weak Kan complex; Inner Kan
 An ∞-category (quasicategory) is a simplicial set C in which every inner horn Λ^n_k → C, 0 < k < n, extends to an n-simplex. Its vertices are objects and its edges morphisms; for objects x, y the mapping space Map_C(x,y) is a Kan complex, well defined up to homotopy equivalence, and C has a homotopy category hC. Other models (complete Segal spaces, simplicially enriched categories) give equivalent theories.
 
 Built on: Mapping space in an ∞-category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EnhancedDerivedSheaves §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology); [EnhancedDerivedSheaves §E0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves).  
 Needed by 2 papers (not checked):
 
 - [Shachar Carmeli, Thomas Nikolaus, Allen Yuan, *Maps between spherical group rings*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01446-0): as Infinity-category (quasicategories with mapping spaces; ordinary categories as ∞-categories with discrete mapping spaces)
@@ -1152,6 +1170,7 @@ Also: ∞-category of spaces; Anima; ∞-groupoids; S.
 The ∞-category of spaces S is the homotopy coherent nerve of the simplicial category of Kan complexes; equivalently the ∞-categorical localization of CW complexes (or simplicial sets) at weak homotopy equivalences. Its mapping spaces are the derived mapping spaces, not the hom-sets of the homotopy category.
 
 Built on: Infinity-categorical localization.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [EnhancedDerivedSheaves §E0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same).  
 Needed by 2 papers (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as ∞-category of spaces (general, modeled by Kan complexes)

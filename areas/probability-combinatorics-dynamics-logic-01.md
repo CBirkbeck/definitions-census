@@ -346,6 +346,7 @@ Needed by 5 papers (not checked):
 Also: Airy Ai function; Ai.  
 The Airy function is Ai(x)=(1/π)lim_{R→∞}∫₀^R cos(t³/3+xt)dt for real x, an improper Riemann integral that does not converge absolutely. It extends to an entire function, the solution of y″=xy that decays as x→+∞, given by Ai(z)=(2πi)⁻¹∫exp(t³/3−zt)dt along a contour from ∞e^{−iπ/3} to ∞e^{iπ/3}. It decays superexponentially as x→+∞ and oscillates with polynomial decay as x→−∞.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsAiry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsAiry) (same); [SpecialFunctionsAiry §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsAiry) (same); [SpecialFunctionsAiry §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsAiry) (same).  
 Needed by 4 papers (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Airy function (real variable, oscillatory improper integral)
@@ -359,6 +360,7 @@ Also: stationary Airy line ensemble; parabolic Airy line ensemble; scaled parabo
 The stationary Airy line ensemble is the ℕ×ℝ-indexed line ensemble (A_i)_{i≥1} with A₁(t)>A₂(t)>⋯ for all t such that, for every finite set of times T, the point process ∑_{t∈T}∑_iδ_{(t,A_i(t))} is determinantal with the extended Airy kernel, the reference measure being counting × Lebesgue. Existence and uniqueness of its law are theorems (Prähofer–Spohn, Corwin–Hammond). The parabolic Airy line ensemble is A_i(t)−t², and its scaled version 2^{−1/2}(A_i(t)−t²) has the Brownian Gibbs property with variance-one bridges.
 
 Built on: Line ensemble; Point process; Determinantal point process; Extended Airy kernel; Brownian Gibbs property.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 4 papers (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Airy line ensemble (stationary normalisation); Parabolic Airy line ensemble (parabolic version A_i(t)−t² and its scaled version S_i(t)=2^{−1/2}(A_i(t)−t²), used in all main results)
@@ -371,6 +373,7 @@ Needed by 4 papers (not checked):
 Also: intersection number; oriented intersection number; K · C; Local intersection number; Intersection sign; Positive intersection; Oriented intersection number.  
 For transverse oriented compact submanifolds or smooth chains A, B of complementary dimensions in an oriented manifold M, with ∂A∩B=∅=A∩∂B, the intersection number A·B is the sum over the finitely many intersection points of ±1 (times chain multiplicities). The sign is + iff an oriented basis of T_pA followed by one of T_pB is an oriented basis of T_pM. For cycles it depends only on homology classes and gives the intersection pairing.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MordellLawrenceVenkatesh §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (narrower); [FourManifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [MappingClassGroupsAndCanonicalRepresentations §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Nguyen Viet Dang, Gabriel Rivière, *Poincaré series and linking of Legendrian knots*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2023-0008): as Intersection number (curve against a spanning 2-chain in an oriented 3-manifold)
@@ -397,6 +400,7 @@ Needed by 4 papers (not checked):
 Also: Diophantine condition; Simultaneous Diophantine lower bound; Diophantine type; vector of finite Diophantine type.  
 A vector w ∈ ℝ^d satisfies the Diophantine condition of exponent κ if there is c > 0 with max_i ‖qw_i‖ ≥ cq^{−κ} for every integer q ≥ 1, where ‖·‖ is the distance to the nearest integer. By Dirichlet's theorem this is possible only for κ ≥ 1/d, and κ = 1/d is the badly approximable case.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DiophantineApproximationAndTranscendence §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower); [NoncommutativeGeometry §N6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeGeometry) (narrower); [DiophantineApproximationAndTranscendence §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Lei Yang, *Effective version of Ratner’s equidistribution theorem for ${\mathrm {SL}}(3,{\mathbb {R}})$*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.3): as Diophantine condition (d=2, κ≤0.6)
@@ -410,6 +414,7 @@ Also: extended Airy₂ kernel; Airy₂ extended kernel.
 The extended Airy kernel is K(s,x;t,y)=∫₀^∞e^{−u(s−t)}Ai(x+u)Ai(y+u)du if s≥t, and K(s,x;t,y)=−∫_{−∞}^0e^{−u(s−t)}Ai(x+u)Ai(y+u)du if s<t (s,t,x,y∈ℝ). At equal times it is the Airy kernel (Ai(x)Ai′(y)−Ai′(x)Ai(y))/(x−y). It is the correlation kernel of the Airy₂ process and of the stationary Airy line ensemble.
 
 Built on: Airy function.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SpecialFunctionsAiry §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsAiry) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Extended Airy kernel (first branch at equal times)
@@ -423,6 +428,7 @@ Also: Fubini–Study metric; ω_FS.
 The Fubini–Study form ω_FS on Pᵏ is the smooth positive closed (1,1)-form whose pullback to ℂ^{k+1}∖{0} under the projection is dd^c log‖Z‖, normalized (with dd^c = (i/π)∂∂̄) so that ∫_ℓ ω_FS = 1 for every projective line ℓ and hence ∫_{Pᵏ} ω_FS^k = 1. It is invariant under the unitary group and represents the hyperplane class.
 
 Built on: dd^c operator; Positive closed current.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same); [RiemannianGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Fubini–Study form (normalized to mass one on lines, potential log‖Z‖)
@@ -449,6 +455,7 @@ Needed by 4 papers (not checked):
 Also: μ-generic point; Birkhoff generic point.  
 For a continuous flow (φ_s) on a locally compact space X and a Borel probability μ, x is generic for μ if (1/T)∫₀ᵀf(φ_s x)ds→∫f dμ as T→+∞ for every compactly supported continuous f. For a map use (1/N)Σ_{n<N}f(Tⁿx).
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ProbabilisticAndMetricNumberTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §11.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Generic point for a measure (horocycle flow on a stratum; one-sided averages, test functions C_c(X))
@@ -461,6 +468,7 @@ Needed by 4 papers (not checked):
 Also: cogeodesic flow.  
 For a complete Riemannian manifold (X,g), the geodesic flow on the unit tangent bundle maps (x,v) to (γ_v(t),γ_v′(t)), γ_v the geodesic with initial velocity v. Via the musical isomorphism it is equivalently a flow on the unit cotangent bundle S*X: the Hamiltonian flow of |p|²/2 on its energy-1/2 level, and the Reeb flow of the canonical contact form.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (wider); [CotangentLagrangian §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (same).  
 Needed by 4 papers (not checked):
 
 - [Nguyen Viet Dang, Gabriel Rivière, *Poincaré series and linking of Legendrian knots*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2023-0008): as Geodesic flow (unit cotangent bundle of a closed surface)
@@ -487,6 +495,7 @@ Needed by 4 papers (checked):
 Also: total variation mixing time; t_mix(ε).  
 For a Markov chain with stationary law π, initial law Q₀ and ε∈(0,1), the mixing time is the least t with d_TV(Q_s,π)≤ε for all s≥t, Q_s the law at time s. Since d_TV(Q_s,π) is nonincreasing in s, this is the first time it is ≤ε. Many texts take the worst case over starting points and the default ε=1/4.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MarkovChainMixing §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainMixing) (narrower).  
 Needed by 4 papers (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Mixing time (from a given initial law, fixed constant tolerance)
@@ -512,6 +521,7 @@ Needed by 4 papers (not checked):
 Also: two-colour Ramsey number; off-diagonal Ramsey number; multicolour Ramsey number; r(s,t); r(s₁,…,s_k).  
 For k≥1 and s₁,…,s_k≥1, the Ramsey number r(s₁,…,s_k) is the least n such that every colouring of the edges of the complete graph K_n with k colours contains, for some j, a clique on s_j vertices all of whose edges have colour j. It is finite by Ramsey's theorem. For k=2, r(s,t) is the least n such that every simple graph on n vertices has an s-clique or an independent set of size t.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RamseyNumbers §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RamseyNumbers) (wider).  
 Needed by 4 papers (not checked):
 
 - [Sam Mattheus, Jacques Verstraete, *The asymptotics of $r(4,t)$*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.8): as Ramsey number (two colours, r(s,t) with s,t≥2); Multicolor Ramsey number (k colours, r_k(4;t)=r(4,…,4,t) with k−1 copies of 4)
@@ -539,6 +549,7 @@ Also: X_u^v; translated Richardson variety; toric Richardson variety; Open Richa
 For u≤v in Bruhat order, the Richardson variety X_u^v=X_v∩X^u is the intersection of a Schubert variety with an opposite Schubert variety in G/B. It is nonempty, irreducible, T-invariant and of dimension ℓ(v)−ℓ(u), with T-fixed points the w satisfying u≤w≤v. Translates gX_u^v by group elements g (e.g. permutation matrices) are called translated Richardson varieties.
 
 Built on: Schubert variety; Bruhat order.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ShimuraData §3.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (same).  
 Needed by 4 papers (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Richardson variety (in Fl_n, with permutation-matrix translates and the toric case)
@@ -611,6 +622,7 @@ Also: Cʳ conjugacy; Smooth conjugacy; Differentiable conjugacy; Conjugacy up to
 Two actions α, β of a group A on spaces X, Y are conjugate in a regularity class (topological, Cʳ, C^∞) if there is a bijection h: X → Y of that class with inverse of that class (a homeomorphism, a Cʳ diffeomorphism) such that h(α(a)x) = β(a)h(x) for all a ∈ A and x ∈ X. They are conjugate up to an automorphism of A (for ℝ^k, a linear time change) if instead h(α(a)x) = β(ψ(a))h(x) for a fixed automorphism ψ of A.
 
 Built on: Diffeomorphism; Cʳ action of a Lie group on a manifold.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism); [PeriodicPointsOfHyperbolicToralAutomorphisms §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodicPointsOfHyperbolicToralAutomorphisms); [HyperbolicDynamicsAndThermodynamicFormalism §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism).  
 Needed by 3 papers (not checked):
 
 - [Ralf Spatzier, Kurt Vinhage, *Cartan actions of higher rank abelian groups and their classification*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1033): as Differentiable conjugacy (C^r diffeomorphism h, optionally with a linear time change of ℝ^k × ℤ^ℓ)
@@ -622,6 +634,7 @@ Needed by 3 papers (not checked):
 Also: Whitney Cᵏ topology; Cᵏ topology on Riemannian metrics; Weak Cᵏ topology.  
 For a compact manifold M and a vector bundle over it, such as the symmetric bilinear forms on TM, the Cᵏ topology on Cᵏ or smooth sections is the topology of uniform convergence of the sections and their derivatives up to order k in a finite atlas, induced by any Cᵏ norm; on noncompact manifolds one distinguishes the weak (compact-open) and strong (Whitney) versions. The smooth Riemannian metrics form an open subset of the smooth symmetric 2-tensors in this topology.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PositiveScalarCurvature §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveScalarCurvature) (narrower); [ComplexKahlerGeometry §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Gonzalo Contreras, Marco Mazzucchelli, *Proof of the C2-stability conjecture for geodesic flows of closed surfaces*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0010): as C^k topology on the space of Riemannian metrics (smooth Riemannian metrics on a closed surface, k=2 (G²(M)))
@@ -645,6 +658,7 @@ Also: dominated decomposition; E≺F splitting.
 For a diffeomorphism f and a compact invariant set Λ, a continuous Df-invariant splitting T_ΛM=E⊕F (or of an invariant subbundle) with fibres of constant dimension is dominated if there are N≥1 and 0<η<1 with ‖Dfᴺ|E_x‖·‖(Dfᴺ|F_x)⁻¹‖≤η for all x∈Λ; then E is dominated by F (equivalently ‖Dfⁿ|E_x‖‖(Dfⁿ|F_x)⁻¹‖≤Cλⁿ for some C, λ<1). Neither bundle need contract or expand; splittings into several bundles are dominated when each partial-sum splitting is.
 
 Built on: Tangent distribution.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism).  
 Needed by 3 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Dominated splitting (inside E^s (E^ss dominated relative to E^cs) or, reversing time, inside E^u; strict inequality <η)
@@ -657,6 +671,7 @@ Also: Elliptic closed orbit; Elliptic closed geodesic.
 A periodic orbit of a Reeb or Hamiltonian flow on a three-dimensional energy level, or a periodic point of an area-preserving surface map, is elliptic if its Floquet multipliers lie on the unit circle. Conventions differ on the degenerate multipliers σ = ±1, which some authors call parabolic and exclude.
 
 Built on: Floquet multipliers.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Gonzalo Contreras, Marco Mazzucchelli, *Proof of the C2-stability conjecture for geodesic flows of closed surfaces*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0010): as Elliptic closed orbit (closed Reeb orbits, σ=±1 included)
@@ -681,6 +696,7 @@ Needed by 3 papers (checked):
 Also: Poincaré map; Poincaré return map; induced map; induced transformation; Kakutani induced transformation; derived transformation; first return time.  
 For a map T:X→X and A⊆X the first return time is r_A(x)=min{n≥1: Tⁿx∈A} (∞ if there is none) and the first return (induced) map is T_A(x)=T^{r_A(x)}(x) on {x∈A: r_A(x)<∞}; if T preserves a measure μ for which a.e. point of A returns (e.g. μ finite, μ(A)>0), T_A preserves μ restricted to A, normalised to μ_A when finite. For a flow and a transverse codimension-one section Σ, the Poincaré map sends a point of Σ to its first return to Σ at positive time; near a periodic orbit it is a local diffeomorphism fixing the orbit's point (for a period-p point of a map one uses f^p).
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalErgodicTheory §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Poincaré return map (local Poincaré map of a flow at a transverse section through a periodic point; f^p for a period-p point of a map)
@@ -705,6 +721,7 @@ Needed by 3 papers (not checked):
 Also: infinite perfect-information game; infinite game on ℕ; G(A).  
 For A⊆ℕ^ℕ, the Gale–Stewart game G(A) has players I and II alternately choosing natural numbers a₀,a₁,a₂,… (I at even stages), producing x=(a_n)∈ℕ^ℕ; I wins if x∈A, and II otherwise. Games on other move sets, or with rules restricting the legal positions, are variants.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Infinite perfect-information game (games on ℕ, every finite position legal)
@@ -717,6 +734,7 @@ Also: GMC; Liouville area measure; Liouville quantum gravity measure.
 Given a log-correlated centered Gaussian field X on a domain of ℝ^d, with covariance log(1/|x − y|) plus a continuous function, a Radon reference measure σ and 0 < γ < √(2d), Gaussian multiplicative chaos is the random Radon measure M_γ obtained as the limit in probability, for weak convergence of measures, of exp(γX_ε(x) − (γ²/2)E[X_ε(x)²]) σ(dx) along mollifications X_ε of X. That the limit exists, is nonzero and does not depend on the mollifier in this range is a theorem needed for well-definedness.
 
 Built on: Gaussian free field; Wick exponential.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Gaussian multiplicative chaos (d=2, pinned whole-plane GFF, σ=|z|₊^{−4}d²z (d²z on the disk), 0<γ<2)
@@ -729,6 +747,7 @@ Also: generalized permutohedron; polymatroid base polytope; submodular base poly
 A generalized permutahedron in ℝⁿ is a convex polytope, lying in a hyperplane ∑z_i=c, all of whose edges are parallel to vectors e_i−e_j (i≠j). Equivalently, its normal fan coarsens the braid arrangement fan, or it is {z: ∑_{i∈S}z_i≤h(S) for all S⊆[n], ∑_iz_i=h([n])} for a submodular function h. Examples are permutahedra, hypersimplices and matroid base polytopes.
 
 Built on: Convex polytope.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MatroidOptimization §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization) (same).  
 Needed by 3 papers (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Generalized permutahedron (general)
@@ -741,6 +760,7 @@ Also: inj(x); injectivity radius of a homogeneous space; injectivity radius of a
 For a point p of a complete Riemannian manifold M, inj(p) is the supremum of r>0 such that exp_p is a diffeomorphism from the open r-ball of T_pM onto its image. For a homogeneous space G/Γ with Γ discrete and a fixed metric on G, inj(x) is the supremum of r such that g↦gx is injective on the r-ball about e in G; the injectivity radius of a set is the infimum over its points.
 
 Built on: Homogeneous space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RiemannianGeometry §R4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [RealSemisimpleLieGroups §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Injectivity radius (points and compact subsets of G/Γ)
@@ -765,6 +785,7 @@ Also: Normalized quotient Haar measure; Haar probability measure on G/Γ; m_X; I
 If Γ is a lattice in a locally compact group G, then X = G/Γ carries a unique G-invariant Borel probability measure m_X, obtained by restricting a Haar measure of G to a measurable fundamental domain of Γ and dividing by its finite nonzero covolume. More generally G/H carries a G-invariant Radon measure, unique up to scaling, when the modular functions of G and H agree on H.
 
 Built on: Homogeneous space; Lattice in a locally compact group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticNumberTheoryPartII §5.3k](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII) (same); [AdelicUnitaryGroupsAndAlgebraicModularForms §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/AdelicUnitaryGroupsAndAlgebraicModularForms) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Lei Yang, *Effective version of Ratner’s equidistribution theorem for ${\mathrm {SL}}(3,{\mathbb {R}})$*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.3): as Normalized quotient Haar measure (SL(3,ℝ)/SL(3,ℤ), normalized to a probability)
@@ -789,6 +810,7 @@ Needed by 3 papers (not checked):
 Also: IFS; conformal iterated function system.  
 An iterated function system is a finite or countable family (v_j)_{j∈J} of self-maps of a common space D; classically D is a complete (or compact) metric space and the v_j are contractions (Hutchinson), while conformal and parabolic variants allow holomorphic or conformal maps with only weak contraction. Compositions along words are v_σ=v_{σ₁}∘⋯∘v_{σ_m}.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FractalGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Polina L. Vytnova, Caroline L. Wormell, *Hausdorff dimension of the Apollonian gasket*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01311-y): as Iterated function system (three parabolic Möbius maps of a closed disk; countable families of holomorphic maps between Bernstein domains)
@@ -826,6 +848,7 @@ Needed by 3 papers (not checked):
 Also: Combinatorial map; Cellularly embedded graph; Rotation system; Ribbon graph; Planar map; Fatgraph; Fat graph.  
 A map is a graph, loops and multiple edges allowed, cellularly embedded in a closed surface S, i.e. every component of S minus the graph is an open disc, a face. Combinatorially (oriented case) it is a finite set of darts with a fixed-point-free involution α (edges) and a permutation σ (cyclic order at vertices) generating a transitive group. Vertices, edges and faces are the cycles of σ, α and σα; a connected map is spherical iff V − E + F = 2.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricTopology §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [BelyiMaps §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Philip Engel, Peter Smillie, Jan Goedgebeur, *Exact enumeration of fullerenes*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0037): as Map on a surface (oriented maps on S²)
@@ -863,6 +886,7 @@ Also: period coordinate atlas; affine structure on the space of marked translati
 For a type r, the developing map dev: H_m(r)→H¹(S,Σ;ℝ²) on marked translation surfaces is a local homeomorphism. Its local inverses are defined on the open sets U_τ of classes realising every triangle of a fixed triangulation τ of (S,Σ) as a positively oriented nondegenerate Euclidean triangle. They form an atlas making H_m(r) an affine manifold whose tangent bundle is H_m(r)×H¹(S,Σ;ℝ²). On a stratum the transition maps are the integral linear actions of the mapping class group.
 
 Built on: Marked translation surface; Holonomy of a translation surface; Geodesic triangulation of a translation surface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Period coordinates (general)
@@ -874,6 +898,7 @@ Needed by 3 papers (not checked):
 Also: random counting measure; random point measure; marked point process.  
 A point process on a complete separable metric (or locally compact second countable) space E is a random element of the space of locally finite counting measures ∑_iδ_{x_i}, finitely many atoms in each bounded set, with the σ-algebra generated by the counts Π(A); it is simple if all multiplicities are at most one. A marked point process on E×M is a point process whose counts are finite on B×M for bounded B⊆E, even when the mark space M is not compact.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpatialPointProcessFoundations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (same); [DeterminantalPointProcesses §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeterminantalPointProcesses) (same).  
 Needed by 3 papers (not checked):
 
 - [Laure Dumaz, Cyril Labbé, *Localization crossover for the continuous Anderson Hamiltonian in 1-d*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01225-1): as Point process (marked processes on energy×position(×profile) space, finite on bounded energy strips)
@@ -886,6 +911,7 @@ Also: Polyhedral decomposition; Polytopal subdivision; Subdivision.
 A polyhedral subdivision of a polyhedron (e.g. a polytope) P ⊆ ℝ^n is a finite collection of polyhedra, its cells, whose union is P, closed under taking faces, such that any two cells intersect in a common face (possibly empty). Cells not contained in the relative boundary of P are interior (internal). Point-configuration versions additionally record which points of a given set are used.
 
 Built on: Convex polytope; Face of a convex polytope.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ScatteringDiagrams §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Polyhedral subdivision (polyhedra; internal cells by dimension, with the convention Q_{d+1} = {P} as an augmentation term)
@@ -897,6 +923,7 @@ Needed by 3 papers (not checked):
 Also: quasisymmetric homeomorphism; quasisymmetry; η-quasisymmetric map; quasisymmetric metrics.  
 A homeomorphism f:(X,d_X)→(Y,d_Y) of metric spaces is quasisymmetric if some homeomorphism η:[0,∞)→[0,∞) gives d_Y(f(x),f(y))/d_Y(f(x),f(z))≤η(d_X(x,y)/d_X(x,z)) for all x,y,z∈X with x≠z (f is η-quasisymmetric). Two metrics on one set are quasisymmetric to each other if the identity map is quasisymmetric. For maps of the circle or line, an equivalent M-quasisymmetry constant bounds the ratio of the image lengths of adjacent intervals of equal length.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Quasisymmetric homeomorphism (homeomorphisms of metric spaces; metrics quasisymmetric to each other)
@@ -921,6 +948,7 @@ Needed by 3 papers (not checked):
 Also: linear random walk; left random walk on GL(V); product of random matrices.  
 Given a Borel probability μ on GL(V) and i.i.d. X₁,X₂,… with law μ, the left random matrix product is L_n=X_n⋯X₁, a new factor multiplying on the left; right products X₁⋯X_n are the other convention. Products on invariant subspaces and quotients come from the restricted and quotient representations.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SubadditiveAndMultiplicativeErgodicTheorems §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower); [RandomWalksOnFiniteGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Richard Aoun, Cagri Sert, *Stationary probability measures on projective spaces 2: The critical case*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0056): as Random matrix product (left products, with restrictions and quotients)
@@ -944,6 +972,7 @@ Also: Coherent subdivision; Regular triangulation; Coherent triangulation; Regul
 Given a finite set A ⊆ ℝ^n containing the vertices of P = conv A and a height function h: A → ℝ, the regular subdivision induced by h has as cells the projections to ℝ^n of the lower faces of conv{(a, h(a)) : a ∈ A}. A subdivision is regular (coherent) if it arises this way, and a regular triangulation is a regular subdivision all of whose cells are simplices.
 
 Built on: Polyhedral subdivision; Face of a convex polytope.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Spencer Backman, Gaku Liu, *A regular unimodular triangulation of the matroid base polytope*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0015): as Regular subdivision (regular subdivisions); Regular triangulation (regular triangulations)
@@ -993,6 +1022,7 @@ Also: weighted Sobolev norm; height-weighted Sobolev norm; S_l(f).
 For Y=G/Γ with G-invariant probability m_Y, a basis ℬ of 𝔤 and l≥0, the L²-Sobolev norm of order l of f∈C_c^∞(Y) is S_l(f)²=Σ_D‖Df‖²_{L²(m_Y)} over monomials D in ℬ of degree ≤l, the identity included. Weighted versions insert a power of a height function on the space of lattices inside the L² norm to control the cusp. Different bases give equivalent norms.
 
 Built on: Infinitesimal action on functions; Homogeneous space; Lattice in a locally compact group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Wooyeon Kim, *Effective equidistribution of expanding translates in the space of affine lattices*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0001): as Weighted Sobolev norm (height-weighted, on ASL_d(ℝ)/ASL_d(ℤ), basis extending one of the subgroup, l large)
@@ -1004,6 +1034,7 @@ Needed by 3 papers (not checked):
 Also: Spectral gap; Absolute spectral gap.  
 For a reversible Markov chain on a finite state space with transition matrix P, whose eigenvalues are 1 = λ₁ ≥ λ₂ ≥ ⋯ ≥ λ_N ≥ −1 listed with multiplicity, the spectral gap is 1 − λ₂ and the absolute spectral gap is 1 − max(|λ₂|, |λ_N|). A one-state chain is assigned gap one.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MarkovChainMixing §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainMixing) (same); [MarkovChainMixing §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainMixing) (wider); [MarkovDiffusionOperators §Layer 7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Spectral gap (down-up walks, whose eigenvalues are nonnegative so the two gaps agree)
@@ -1042,6 +1073,7 @@ Also: uniquely ergodic; uniquely ergodic foliation; non-uniquely ergodic.
 A continuous map or flow on a compact metric space is uniquely ergodic if it has exactly one invariant Borel probability. A measured foliation, e.g. a directional foliation of a translation surface, is uniquely ergodic if every transverse measure is a scalar multiple of a fixed one (for translation surfaces, of the canonical |dy|). Equivalently, the normalised flat area is the only invariant probability of the straight-line flow giving no mass to singular leaves.
 
 Built on: Transverse measure of a foliation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalErgodicTheory §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 3 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Unique ergodicity of a foliation (horizontal foliation of a translation surface; also ergodicity of the canonical transverse measure)
@@ -1054,6 +1086,7 @@ Also: Banach density; d*; positive multiplicative density; multiplicatively larg
 For a subset A of a countable amenable cancellative semigroup S, the upper Banach density is d*(A)=sup_Φ d̄_Φ(A) over all Følner sequences Φ; in particular d*(A)>0 iff d̄_Φ(A)>0 for some Følner sequence. In (ℕ,+) it equals lim_{N→∞} sup_m |A∩{m+1,…,m+N}|/N.
 
 Built on: Følner sequence; Upper density along a Følner sequence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Nikos Frantzikinakis, Oleksiy Klurman, Joel Moreira, *Partition regularity of Pythagorean pairs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.27): as Upper Banach density (positivity in (ℕ,×): d̄_Φ(Λ)>0 for some multiplicative Følner sequence)
@@ -1092,6 +1125,7 @@ Also: strategy; Strategy in an infinite game; Strategy; Quasi-strategy; Strategy
 In a two-player game of perfect information, a strategy for a player assigns a legal move to every finite position at which that player is to move; it is winning if every play compatible with it satisfies that player’s payoff condition. A game is determined if one of the players has a winning strategy.
 
 Built on: Gale–Stewart game.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 3 papers (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Winning strategy (Gale–Stewart games)

@@ -940,6 +940,7 @@ Needed by 1 paper (not checked):
 Also: Augmented Chow ring.  
 For a matroid M on E, the augmented Chow ring is ℚ[y_i (i ∈ E), x_F (F a proper flat)] modulo the relations y_i = Σ_{F ∌ i} x_F, x_F x_G = 0 for incomparable F, G, and y_i x_F = 0 for i ∉ F (Braden–Huh–Matherne–Proudfoot–Wang). All generators have degree one. It is the Chow ring of the augmented Bergman fan, and loops are allowed.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Augmented Chow ring (presentation with x_F for all flats including E and the relation Σ_F x_F = 0 (equivalent); monomials y_F over bases of F)
@@ -950,6 +951,7 @@ Also: Aut(X,μ); group of measure-preserving transformations; weak topology on A
 For a standard σ-finite measure space (X,μ), Aut(X,μ) is the group under composition of invertible bimeasurable μ-preserving maps of X, two maps being identified when they agree μ-a.e. Its weak (coarse) topology is defined by T_n→T iff μ(T_nAΔTA)→0 for every measurable A of finite measure (equivalently, strong operator convergence of the Koopman operators on L²(μ)); with it Aut(X,μ) is a Polish group.
 
 Built on: Standard probability space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras).  
 Needed by 1 paper (not checked):
 
 - [Marlies Gerber, Philipp Kunde, *Non-classifiability of ergodic flows up to time change*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01312-x): as Automorphism group of a measure space (([0,1], Lebesgue), the space X of transformations); Weak topology on the automorphism group (its weak topology, making it a Polish group); Automorphism group of an infinite sigma-finite measure space with the weak topology (infinite σ-finite (ℝ, Lebesgue) with the weak topology tested on sets of finite measure)
@@ -960,6 +962,7 @@ Also: V = L.
 The axiom of constructibility V = L states that every set is constructible, i.e. lies in L_α for some ordinal α. A statement holds 'in L' when it is true relativized to the inner model L; for the statements at hand this amounts to provability in ZFC + V = L.
 
 Built on: Constructible universe.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Márk Poór, Assaf Rinot, *A Shelah group in ZFC*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.5): as Axiom of constructibility (results asserted to hold in Gödel's constructible universe)
@@ -970,6 +973,7 @@ Also: Aztec diamond graph; A_N.
 The Aztec diamond of order N is the union of the unit lattice squares contained in the region |x|+|y|≤N+1; its domino tilings correspond to the perfect matchings of the Aztec diamond graph, the square-lattice graph dual to these squares. It has 2^(N(N+1)/2) domino tilings.
 
 Built on: Square lattice.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Aztec diamond (diagonal embedding rescaled to [−1,1]², fixed boundary height)
@@ -979,6 +983,7 @@ Needed by 1 paper (not checked):
 Also: Liouville background charge; Q.  
 In Liouville conformal field theory with coupling constant γ ∈ (0, 2), the background charge is Q = 2/γ + γ/2, equivalently Q = b + b⁻¹ with b = γ/2. It determines the central charge c_L = 1 + 6Q² and the conformal weights Δ_α = (α/2)(Q − α/2); the cosmological constant μ > 0 is a separate parameter.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Background charge (γ∈(0,2), μ>0 separate)
@@ -989,6 +994,7 @@ Also: CD(κ, ∞); Γ₂-criterion; Bakry–Émery criterion; Non-negative curva
 A Markov semigroup with carré du champ Γ satisfies CD(κ, ∞), κ ∈ ℝ, if Γ₂(f) ≥ κΓ(f) for all f in a suitable algebra; under standard regularity (e.g. for diffusions) this is equivalent to the sub-commutation Γ(P_t f) ≤ e^{−2κt}P_t(Γf) for all t ≥ 0. The dimensional version CD(κ, n) requires Γ₂(f) ≥ κΓ(f) + (Lf)²/n.
 
 Built on: Carré du champ operator; Markov semigroup.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MarkovDiffusionOperators §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Justin Salez, *Cutoff for non-negatively curved diffusions*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01431-7): as Bakry-Émery curvature-dimension condition CD(kappa, infinity) (stated as the sub-commutation inequality; κ = 0 and κ > 0)
@@ -999,6 +1005,7 @@ Also: Balanced weight; Induced face weights.
 On a pure simplicial complex with facets of size d, a positive weight function w on faces is balanced if w(τ) = Σ_{σ⊃τ, |σ|=|τ|+1} w(σ) for every nonmaximal face τ. Equivalently w(τ) = (d − |τ|)!Σ_{facets σ⊇τ} w(σ), so the facet weights determine all others.
 
 Built on: Pure simplicial complex.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Balanced weight (positive weights, pure complex of size d)
@@ -1009,6 +1016,7 @@ Also: δ-ball walk; Metropolis ball walk.
 For δ>0 and a target density p on ℝⁿ (for a convex body K, the uniform density on K), the ball walk is the Markov chain that from x proposes y uniform in B(x,δ) and moves there with probability min(1,p(y)/p(x)), otherwise stays at x; for a body it moves iff y∈K. It is the Metropolis filter of the uniform ball proposal and is reversible for p. The lazy version first holds with probability 1/2.
 
 Built on: Metropolis filter.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Ball walk (convex bodies and log-concave densities; step counts include rejected proposals)

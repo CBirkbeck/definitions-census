@@ -8,6 +8,7 @@ Also: Arc scheme; Scheme of formal arcs; L(X); L_∞(X).
 For a scheme X over a field k, the arc space L(X) represents A↦Hom_k(Spec A[[t]],X) on k-algebras; it is the inverse limit of the jet schemes L_m(X) along the affine truncation maps, so it is a scheme, usually not of finite type. A K-point is an arc Spec K[[t]]→X, and its centre γ(0) is the image of the closed point.
 
 Built on: Jet scheme; Truncation morphism of jet schemes.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Nero Budur, Javier de la Bodega, Eduardo de Lorenzo Poza, Javier Fernández de Bobadilla, Tomasz Pełka, *On the embedded Nash problem*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.13): as Arc space (complex varieties; arcs centred at γ(0))
@@ -31,6 +32,7 @@ Also: b-function; Bernstein polynomial; b_f(s).
 For a nonzero holomorphic germ f at x (or a polynomial), b_{f,x}(s) is the monic generator of the ideal of b(s)∈C[s] admitting a functional equation b(s)f^s=P(s)·f^{s+1} with P(s)∈D_{X,x}[s], i.e. of the Bernstein–Sato ideal for r=1. This ideal is nonzero (Bernstein; Björk and Kashiwara in the analytic case), which is needed for the generator to exist.
 
 Built on: Bernstein–Sato ideal; Module of formal powers.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Bernstein–Sato polynomial (local b-function at 0 of an arrangement equation)

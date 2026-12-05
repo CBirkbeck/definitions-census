@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: abelian differential; meromorphic 1-form; holomorphic differential.  
 A meromorphic differential on a Riemann surface is a meromorphic section of the holomorphic cotangent bundle: locally f(z)dz with f meromorphic, coefficients transforming by f₁(z₁)=f₂(z₂)·dz₂/dz₁ on overlaps. Its order at a point is the order of f there; holomorphic differentials (of the first kind) have no poles.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularForms §10B](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularForms) (narrower); [AlgebraicCurves §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Meromorphic differential (compact Riemann surfaces)
@@ -16,6 +17,7 @@ Needed by 1 paper (not checked):
 Also: Metropolis chain; Metropolis–Hastings acceptance.  
 Given a proposal kernel q(x,dy) symmetric with respect to the reference measure and a target density p, the Metropolis chain moves from x to a proposed y with probability min(1,p(y)/p(x)) and otherwise stays at x, so rejection gives an atom at x. It is reversible with respect to p. The Metropolis–Hastings variant handles nonsymmetric q with acceptance min(1,p(y)q(y,x)/(p(x)q(x,y))).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LangevinAndHamiltonianMonteCarlo §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LangevinAndHamiltonianMonteCarlo) (wider); [LangevinAndHamiltonianMonteCarlo §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LangevinAndHamiltonianMonteCarlo) (wider); [MathematicalStatisticsFoundations §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsFoundations) (narrower); [SimulatedAnnealing §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SimulatedAnnealing) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Metropolis filter (symmetric proposals on ℝⁿ)
@@ -26,6 +28,7 @@ Also: Langlands decomposition P=MAN; Iwasawa data K, A, M, N; M=Z_K(A); opposite
 For a connected real semisimple Lie group G with finite centre, Cartan decomposition 𝔤=𝔨⊕𝔭, maximal split abelian 𝔞⊆𝔭 and a positive Weyl chamber, let K be the maximal compact subgroup with Lie algebra 𝔨, A=exp 𝔞, M=Z_K(A), and N (resp. N⁻) the connected subgroup whose Lie algebra is the sum of the positive (resp. negative) restricted root spaces. P=MAN is a minimal parabolic subgroup, P⁻=MAN⁻ its opposite, G=KAN (Iwasawa), and G/P≅K/M is the Furstenberg boundary; in real rank one, with A={g_t}, N and N⁻ are the horospherical subgroups of g_1 and G/P is the boundary at infinity of the symmetric space.
 
 Built on: Semisimple Lie group; Cartan decomposition; Maximal split abelian subalgebra; Restricted root system; Weyl chamber; Horospherical subgroup; Rank one symmetric space of noncompact type.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroupsPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (wider); [RealSemisimpleLieGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [AutomorphicFormsOnReductiveGroups §2.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower); [LieGroupsPartII §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Isometry group of hyperbolic space and its subgroups K, A, M, N^+, N^- (real rank one: G=Isom°(H^d_K), K stabiliser of a base point, A inducing the geodesic flow, P^±=N^±AM)
@@ -36,6 +39,7 @@ Also: ?(x); Minkowski's function; Question mark map; Denjoy–Minkowski function
 The question mark function is the increasing homeomorphism ? of ℝ with ?(n) = n for n ∈ ℤ and ?((p+r)/(q+s)) = (?(p/q) + ?(r/s))/2 whenever p/q, r/s are Farey neighbours (q, s > 0); on [0,1], ?([0; a₁, a₂, …]) = 2 Σ_{k≥1} (−1)^{k+1} 2^{−(a₁+⋯+a_k)}. It commutes with x ↦ x + 1, maps ℚ onto ℤ[1/2] and Farey intervals onto dyadic intervals, and descends to a homeomorphism of ℝ/ℤ.
 
 Built on: Farey interval; Dyadic interval; Orientation-preserving circle homeomorphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Curtis T. McMullen, *The question mark function, welding, and complex dynamics*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01405-9): as Minkowski question mark function (as a circle homeomorphism of ℝ/ℤ)
@@ -46,6 +50,7 @@ Also: Mixed p-spin model; Spherical mixed p-spin model; Ising mixed p-spin model
 Given a mixture ξ(t) = Σ γ_p² t^p, the mixed p-spin Hamiltonian is the centered Gaussian process H_N(σ) = Σ_{p≥1} γ_p N^{−(p−1)/2} Σ_{i₁,…,i_p=1}^{N} J^{(p)}_{i₁…i_p} σ_{i₁}⋯σ_{i_p}, with i.i.d. standard Gaussian J over all ordered multi-indices. Its covariance is E H_N(σ)H_N(τ) = N ξ(R(σ,τ)). In the spherical model σ ranges over the sphere of radius √N in ℝ^N, in the Ising model over {−1,1}^N.
 
 Built on: Mixture of a mixed p-spin model; Overlap.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Eliran Subag, *Free energy landscapes in spherical spin glasses*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0033): as Spherical mixed p-spin Hamiltonian (spherical, defined on the ball of radius √N)
@@ -55,6 +60,7 @@ Needed by 1 paper (not checked):
 Also: Mixed tensor power representation; Rational tensor representation; Ū^{⊗q₋} ⊗ U^{⊗q₊}.  
 For integers q₊, q₋ ≥ 0, the mixed tensor representation of U_n is the unitary representation on (ℂⁿ)^{⊗(q₋+q₊)} given by U ↦ Ū^{⊗q₋} ⊗ U^{⊗q₊}, where Ū is the entrywise complex conjugate, i.e. the contragredient of the defining representation. For GL_n(ℂ) one uses (U^{−1})ᵀ in place of Ū; the commutant is described by the walled Brauer algebra.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ClassicalGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Charles Bordenave, Benoît Collins, *Strong asymptotic freeness for independent uniform variables on compact groups associated to nontrivial representations*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01259-z): as Mixed tensor power representation of the unitary group (U_n acting on (ℂⁿ)^{⊗(q₋+q₊)})
@@ -64,6 +70,7 @@ Needed by 1 paper (not checked):
 Also: Minkowski mixed volume; V(K₁,…,K_n).  
 For convex bodies K₁,…,K_m in ℝⁿ and t_i≥0, Vol_n(t₁K₁+⋯+t_mK_m) is a homogeneous polynomial of degree n (Minkowski), written Σ V(K_(i₁),…,K_(i_n))t_(i₁)⋯t_(i_n) with coefficients symmetric in the indices; these coefficients are the mixed volumes. Equivalently V(K₁,…,K_n) is 1/n! times the coefficient of t₁⋯t_n in Vol_n(Σt_iK_i), so V(K,…,K)=Vol_n(K).
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [IntegralGeometryOfConvexBodies §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Swee Hong Chan, Igor Pak, *Equality cases of the Alexandrov–Fenchel inequality are not in the polynomial hierarchy*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.20): as Mixed volume (convex polytopes given by inequalities)
@@ -73,6 +80,7 @@ Needed by 1 paper (not checked):
 Also: multiple mixing; mixing of order k; k-fold mixing.  
 A probability-preserving action of a locally compact second countable group G on (X,μ) is mixing of order k≥2 if for all bounded measurable f₁,…,f_k, ∫∏_i f_i(g_i^{(n)}·x)dμ(x)→∏_i∫f_i dμ for every choice of sequences with (g_i^{(n)})⁻¹g_j^{(n)}→∞ (leaving every compact set) for all i≠j. It is mixing of all orders if this holds for every k. For ℤ- or ℝ-actions this asks that pairwise time differences tend to infinity in absolute value; order 2 is ordinary (strong) mixing.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalErgodicTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Jon Chaika, Barak Weiss, *On the ergodic theory of the real Rel foliation*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.6): as Mixing of all orders (real flow (real Rel time parameter); one of the g_i may be fixed to the identity)
@@ -82,6 +90,7 @@ Needed by 1 paper (not checked):
 Also: Mixture function; Covariance mixture; ξ(t).  
 A mixture is a power series ξ(t) = Σ_{p≥1} γ_p² t^p with γ_p ≥ 0 and Σ_p γ_p²(1+ε)^p < ∞ for some ε > 0, so that ξ is analytic on a neighbourhood of [−1,1]. It is the covariance function of the mixed p-spin Hamiltonian: E H_N(σ)H_N(τ) = N ξ(R(σ,τ)).
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Eliran Subag, *Free energy landscapes in spherical spin glasses*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0033): as Mixture function (exponentially decaying γ_p, odd powers and a 1-spin term allowed)
@@ -92,6 +101,7 @@ Also: acl; Algebraic closure (model theory).
 For a subset A of a structure M (in practice of a monster model, possibly in M^eq), acl(A) is the set of elements b such that b ∈ φ(M) for some formula φ(x) with parameters from A that has only finitely many realizations. It is a closure operator, and in a field it contains, but in general differs from, the field-theoretic algebraic closure of the generated subfield.
 
 Built on: Imaginary expansion.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PadicallyClosedFields §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicallyClosedFields).  
 Needed by 1 paper (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Algebraic closure (in home and imaginary sorts)
@@ -102,6 +112,7 @@ Also: G⁰; Connected type-definable group; Connected component of a stable grou
 For a group G type-definable over A in a monster model, G⁰_A is the intersection of all relatively A-definable subgroups of finite index, and G⁰⁰_A is the smallest subgroup type-definable over A of bounded index. In a stable theory these coincide and do not depend on A, giving G⁰. G is connected if G = G⁰, equivalently it has no proper relatively definable subgroup of finite index, equivalently (stable case) no proper type-definable subgroup of bounded index.
 
 Built on: Type-definable group; Stable theory; Saturated structure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Connected type-definable group (stable type-definable groups; bounded means smaller than the monster saturation)
@@ -112,6 +123,7 @@ Also: MLSI constant; Modified log-Sobolev inequality; Entropy contraction coeffi
 For a Markov kernel P reversible with respect to ν, the modified log-Sobolev constant is the largest ρ ≥ 0 with ρ·Ent_ν(f) ≤ E_P(f, log f) for all positive f, the continuous-time convention that gives entropy decay e^{−ρt} for the semigroup e^{t(P−I)}. The discrete-time variant is the entropy-contraction constant ρ = 1 − sup Ent_ν(Pf)/Ent_ν(f) over nonnegative f with 0 < Ent_ν(f) < ∞, so that Ent_ν(Pf) ≤ (1 − ρ)Ent_ν(f).
 
 Built on: Entropy of a function with respect to a measure; Dirichlet form of a Markov kernel.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Yuansi Chen, Ronen Eldan, *Localization schemes: A framework for proving mixing bounds for Markov chains*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0063): as Modified logarithmic Sobolev constant (discrete-time entropy-contraction convention ρ_LS(P))
@@ -122,6 +134,7 @@ Also: H̃_μ(X; q, t); Transformed Macdonald polynomial; Garsia–Haiman modifie
 For a partition μ of n, the modified Macdonald polynomial H̃_μ(X; q, t) is the unique element of Λ_{ℚ(q,t)} such that H̃_μ[X(1 − q); q, t] lies in the span of the s_λ with λ ≥ μ, H̃_μ[X(1 − t); q, t] lies in the span of the s_λ with λ ≥ μ′ (dominance order, μ′ conjugate), and ⟨H̃_μ, s_(n)⟩ = 1. The H̃_μ form a basis of Λ_{ℚ(q,t)}; they are a plethystic renormalization of Macdonald's integral forms J_μ (Garsia–Haiman).
 
 Built on: Ring of symmetric functions; Schur function; Plethystic substitution; Hall inner product.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CountingBundlesAndHallAlgebrasOfCurves §From TauCetiRoadmap.QSeriesPartitionsAndMockModularForms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves).  
 Needed by 1 paper (not checked):
 
 - [J. Blasiak, M. Haiman, J. Morse, A. Pun, G. Seelinger, *Dens, nests and the Loehr-Warrington conjecture*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1057): as Modified Macdonald polynomial (characterization by triangularity and normalization)
@@ -132,6 +145,7 @@ Also: P_d^k; Moduli space of polynomial maps.
 For k ≥ 1 and d ≥ 2, P_d^k is the quotient of the space Poly_d^k of regular polynomial endomorphisms of A^k of degree d by conjugation by the affine group GL_k ⋉ A^k, taken as a geometric quotient that is an affine variety over ℚ; its complex points correspond to affine conjugacy classes of such maps. For k = 1 it is the moduli space of degree-d polynomials.
 
 Built on: Regular polynomial endomorphism; Space of endomorphisms of projective space; Geometric quotient.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Moduli space of polynomial endomorphisms (regular polynomial endomorphisms of A^k under affine conjugacy; k = 2 in the main theorem)
@@ -142,6 +156,7 @@ Also: Modulus of a quadratic-like germ; mod(f).
 The modulus of a polynomial-like map f: U → V is mod(f) = mod(V ∖ cl U), the conformal modulus of its fundamental annulus. The modulus of a quadratic-like germ is the supremum of mod(f) over its representatives; a lower bound on it measures the room the map has around its filled Julia set.
 
 Built on: Modulus of an annulus; Quadratic-like germ; Polynomial-like map.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Modulus of a quadratic-like germ (germ version: supremum over representatives)

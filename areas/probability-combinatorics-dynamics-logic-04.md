@@ -19,6 +19,7 @@ Also: block; definable block.
 In an o-minimal expansion of the real field, a basic block of dimension d is a connected regular definable set B⊆ℝⁿ of dimension d contained in a connected regular semialgebraic set of the same dimension; zero-dimensional blocks are points. The containing semialgebraic set is part of the data, not canonically determined. Block families are used to cover definable sets in Pila–Wilkie-type counting.
 
 Built on: Regular definable set.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §6.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Gal Binyamini, Dmitry Novikov, Benny Zak, *Wilkie’s conjecture for Pfaffian structures*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.5): as Basic block (general, zero-dimensional blocks allowed)
@@ -29,6 +30,7 @@ Also: Attracting basin; Immediate basin; Immediate attracting basin.
 For an attracting periodic point a of period p of a continuous map f, its basin of attraction is the set of points z with f^{np}(z) → a as n → ∞, and the immediate basin is the connected component of the basin containing a; the basin of the cycle is the union over the orbit of a. In holomorphic dynamics a is attracting when |(fᵖ)′(a)| < 1 and superattracting when (fᵖ)′(a) = 0.
 
 Built on: Attracting periodic orbit.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Attracting basin (superattracting basins of periodic points and their pullbacks)
@@ -38,6 +40,7 @@ Needed by 1 paper (not checked):
 Also: Bases exchange graph; Basis graph of a matroid.  
 The basis exchange graph of a matroid M has the bases of M as vertices, two distinct bases B and B′ being adjacent exactly when their symmetric difference has two elements, that is B′ = B − e + f.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Basis exchange graph (general)
@@ -48,6 +51,7 @@ Also: BCFW positroid cell; BCFW_{n,k}; standard BCFW cell.
 The (standard) BCFW cells are the 4k-dimensional positroid cells of Gr^{≥0}_{k,n} produced by the Britto–Cachazo–Feng–Witten recursion for tree-level amplitudes, in its standard form. They are indexed by noncrossing chord diagrams with k chords on n markers, equivalently by noncrossing pairs of lattice walks in a k×(n−k−4) rectangle, and are counted by a Narayana number.
 
 Built on: Positroid cell; Decorated permutation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chaim Even-Zohar, Tsviqa Lakrec, Ran J. Tessler, *The amplituhedron BCFW triangulation*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-025-01316-1): as BCFW cell (cells S_{π_D} of the decorated permutations of chord diagrams D∈CD_{n,k})
@@ -58,6 +62,7 @@ Also: Wedge product of currents with locally bounded potentials; Complex Monge�
 For a positive closed current T and a locally bounded plurisubharmonic function u on a complex manifold, dd^c u ∧ T is defined as the current dd^c(uT), uT being well defined because T has measure coefficients. Iterating gives dd^c u₁ ∧ ⋯ ∧ dd^c u_m ∧ T for locally bounded psh u_j, which is positive closed and continuous along decreasing or uniformly convergent sequences of potentials; (dd^c u)^n is the complex Monge–Ampère measure.
 
 Built on: Plurisubharmonic function; Positive closed current; dd^c operator; Current.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ArithmeticDynamics §4.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics); [ArakelovGeometryAndAbelianHeightsPartII §From TauCetiRoadmap.ComplexComparisonPartII](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII); [ArakelovGeometryAndAbelianHeightsPartII §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Bedford–Taylor product (continuous potentials of Green currents against integration currents)
@@ -68,6 +73,7 @@ Also: Grassmann integral; Fermionic integral.
 For a Grassmann algebra generated by odd generators ξ_x, η_x (x ∈ Λ, Λ finite), the Berezin integral ∫ Π_x dη_x dξ_x F is the linear functional returning the coefficient of the top-degree monomial of F, with the sign fixed by the chosen ordering of generators and differentials; equivalently it is the composition of the Grassmann derivatives ∂_{η_x}∂_{ξ_x} over all x. Integrands built from functions of even elements are integrated through their expansion in the generators.
 
 Built on: Function of an even element of a Grassmann algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Roland Bauerschmidt, Nicholas Crawford, Tyler Helmuth, *Percolation transition for random forests in \(d\geqslant 3\)*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01263-3): as Grassmann integral (ordering Π_x dη_x dξ_x; coefficient of the top-degree monomial)
@@ -78,6 +84,7 @@ Also: Berkovich analytic space; X_v^an.
 For a variety X over a complete non-archimedean valued field (K, |·|), the Berkovich analytification X^an is obtained by gluing, over affine charts Spec A, the sets of multiplicative seminorms on A extending |·| on K, each with the coarsest topology making the evaluations x ↦ |f(x)| continuous. A point x has completed residue field H(x), the completion of the fraction field of A/ker(x) for the induced absolute value.
 
 Built on: Complex analytification.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TropicalAndBerkovichArithmetic §0.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (same); [ArakelovGeometryAndAbelianHeightsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Berkovich analytification (at every place of a number field, with complex analytification modulo conjugation at archimedean places)
@@ -87,6 +94,7 @@ Needed by 1 paper (not checked):
 Also: Bernoulli path; Lattice path with 0/1 steps.  
 A Bernoulli walk on an integer time interval [s,t] is a function q: {s,…,t} → ℤ with q(r+1) − q(r) ∈ {0,1} for every s ≤ r < t; each step is a non-jump or a unit right-jump. A Bernoulli random walk with parameter p takes independent steps equal to 1 with probability p.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NonintersectingPathsAndLGV §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonintersectingPathsAndLGV) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Edge Statistics for Lozenge Tilings of Polygons, II: Airy Line Ensemble*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.16): as Bernoulli walk (nonnegative integer values)
@@ -96,6 +104,7 @@ Needed by 1 paper (not checked):
 Also: Bernstein polyellipse; generalized Bernstein ellipse; Bernstein domain.  
 For r>0 the Bernstein ellipse is E_r=cos({z∈ℂ: |Im z|<r}), the open filled ellipse with foci ±1 and semi-axes cosh r and sinh r, equivalently the image of the annulus e^{−r}<|w|<e^r under w↦(w+w⁻¹)/2. In d dimensions one uses products or the ℓ^p-polyellipse {(cos z₁,…,cos z_d): ‖Im z‖_p<r}; E₀ is read as [−1,1]^d.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ChebyshevSeriesAndRationalApproximation §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChebyshevSeriesAndRationalApproximation) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Polina L. Vytnova, Caroline L. Wormell, *Hausdorff dimension of the Apollonian gasket*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01311-y): as Bernstein ellipse (d-dimensional ℓ^p version E_r^{(d,p)}, closures for boundary continuity)
@@ -106,6 +115,7 @@ Also: BES^δ; δ-dimensional Bessel process; squared Bessel process BESQ^δ.
 For δ≥0 and x≥0, the squared Bessel process of dimension δ is the unique nonnegative strong solution of dZ_t=δ dt+2√|Z_t| dB_t with Z₀=x, and the Bessel process of dimension δ is ρ=√Z. For δ>1, ρ solves dρ_t=dB_t+((δ−1)/(2ρ_t))dt, and for integer δ it is the Euclidean norm of a δ-dimensional Brownian motion. It hits 0 iff δ<2, and for 0<δ<2 it is instantaneously reflecting at 0.
 
 Built on: Brownian motion; Itô stochastic differential equation.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StochasticCalculus §S9.4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Bessel process (δ>0; δ∈(1,2) used)
@@ -116,6 +126,7 @@ Also: B₁₁.
 The Betsy Ross matroid B₁₁ is the rank-3 matroid on eleven elements represented over ℝ by the columns of the 3 × 11 matrix with rows (0,0,1,1,1,1,1,1,1,1,1), (1,0,1,φ+1,φ,φ+1,0,φ,φ,φ+1,0) and (0,1,1,φ,1/φ,0,φ,φ,1,1,0), φ = (1+√5)/2; its bases are the column triples with nonzero determinant.
 
 Built on: Representable matroid.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Betsy Ross matroid (labelling fixed by the displayed matrix)
@@ -192,6 +203,7 @@ Also: Erdős–Rényi hypergraph; Erdős–Rényi random graph; G^{(r)}(n,p); In
 For n, r and p ∈ [0,1], G^{(r)}(n,p) is the random r-uniform hypergraph on [n] containing each r-subset as an edge independently with probability p. In the inhomogeneous version, the r-subset e is included independently with probability Q(e) for a weighted hypergraph Q, and the law is the product of Bernoulli(Q(e)) measures. For r = 2 this is the Erdős–Rényi random graph G(n,p).
 
 Built on: Weighted hypergraph.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [BranchingProcessesAndRandomGraphs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BranchingProcessesAndRandomGraphs); [RandomGraphs §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomGraphs); [ExpanderGraphs §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExpanderGraphs).  
 Needed by 1 paper (not checked):
 
 - [Nicholas A. Cook, Amir Dembo, Huy Tuan Pham, *Regularity method and large deviation principles for the Erdős–Rényi hypergraph*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0029): as Erdős–Rényi hypergraph (r-uniform, homogeneous p and inhomogeneous Q, as laws on A_{n,r})
@@ -201,6 +213,7 @@ Needed by 1 paper (not checked):
 Also: G-biset; (G,H)-biset; permutational bimodule; basis of a biset; covering biset.  
 For groups G and H, a (G,H)-biset is a set B with a left G-action and a right H-action that commute: (g·x)·h=g·(x·h). A G-biset is a (G,G)-biset. If the right action is free, a basis is a subset X⊆B meeting every right orbit exactly once, so that every element is uniquely x·h with x∈X.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ReductiveGroups §Layer 7d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups).  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Biset (G-bisets with free right action; bases)
@@ -211,6 +224,7 @@ Also: cs-blender; cu-blender; centre-stable blender; centre-unstable blender; Bo
 A cs-blender of a diffeomorphism f of a d-manifold is a hyperbolic basic set Λ with stable dimension s together with a nonempty C¹-open family 𝒟 of embedded discs of some dimension d_ss<s such that every disc of 𝒟 meets W^u(Λ_g) for every g C¹-close to f, although d_ss+dim W^u_loc<d; thus W^u(Λ) behaves as if it had larger dimension. A cu-blender is a cs-blender of f⁻¹ (discs meeting W^s(Λ_g)). The defect s−d_ss is the coindex of the blender.
 
 Built on: Hyperbolic basic set; Hyperbolic continuation; Stable manifold.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Blender (operational definition by robust intersection of discs of dimension d_ss with W^u(Λ_g); centre-unstable version by time reversal)
@@ -221,6 +235,7 @@ Also: Bloch–Wigner function; D(z).
 D(z)=Im Li₂(z)+arg(1−z)·log|z| on ℂ∖{0,1}, with principal branches; it is single-valued and real-analytic there, extends continuously to ℂP¹ with value 0 at 0, 1 and ∞, vanishes on the real line, satisfies D(conj z)=−D(z), and is positive on the upper half-plane, where it equals the volume of the ideal tetrahedron with vertices 0,1,∞,z.
 
 Built on: Dilogarithm.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PolylogarithmFunctions §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolylogarithmFunctions) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Bloch–Wigner dilogarithm (general)
@@ -230,6 +245,7 @@ Needed by 1 paper (not checked):
 Also: (t, m)-book; Book B_m^{(t)}; Book with spine K_t.  
 For t, m ≥ 1, the book with spine of size t and m pages is the graph on disjoint vertex sets A (|A| = t, the spine) and B (|B| = m, the pages) whose edges are all pairs inside A and all pairs between A and B, with no edges inside B; equivalently K_t joined to an independent set of size m. A copy in a graph, or a monochromatic copy in an edge-colouring, only requires these edges (in one colour) and is not required to be induced.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Paul Balister, Béla Bollobás, Marcelo Campos, Simon Griffiths, Eoin Hurley, Robert Morris, Julian Sahasrabudhe, Marius Tiba, *Upper bounds for multicolour Ramsey numbers*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1069): as Book graph (monochromatic non-induced copies in multicolourings)
@@ -240,6 +256,7 @@ Also: χ_B; measurable chromatic number; Baire-measurable chromatic number; F-me
 For a graph G on a standard Borel space X and a family F of subsets of X (Borel sets, μ-measurable sets, sets with the Baire property, or another pointclass), χ_F(G) is the least n∈{1,2,…,ℵ₀} such that G has a proper colouring c:X→n all of whose colour classes c⁻¹(i) belong to F; it is undefined if there is none. The Borel chromatic number χ_B is the case of Borel sets; χ_μ and χ_BM are the measurable and Baire-measurable cases.
 
 Built on: Borel graph.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [BorelEquivalenceRelations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations); [BorelEquivalenceRelations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations); [BorelEquivalenceRelations §Out of scope for this roadmap](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations).  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Borel chromatic number (Borel colour classes); Measurable chromatic number (colour classes in ∂Δ¹₁, completely Ramsey, Baire-measurable or μ-measurable families)
@@ -577,6 +594,7 @@ Also: Virasoro central charge.
 For a representation of the Virasoro algebra on which the central element K acts as a scalar c, that scalar is its central charge. In Liouville theory c_L = 1 + 6Q², with Q the background charge, under the normalization [L_n, L_m] = (n − m)L_{n+m} + (c/12)(n³ − n)δ_{n,−m}.
 
 Built on: Virasoro algebra; Background charge.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AffineLieAlgebras §A6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras); [FormalConnectionsOpers §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Central charge (Liouville c_L=1+6Q²)
@@ -586,6 +604,7 @@ Needed by 1 paper (not checked):
 Also: centrally symmetric about c; origin-symmetric set; centre of symmetry; centred at the origin.  
 A subset S of a real vector or affine space is centrally symmetric about a point c if 2c−x∈S for every x∈S, i.e. S is invariant under the point reflection x↦2c−x; c is then a centre of symmetry, unique when S is bounded and nonempty. S is origin-symmetric if c=0, i.e. −S=S.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SuccessiveMinima §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SuccessiveMinima); [IntegralGeometryOfConvexBodies §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies); [CompressedSensingRecovery §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressedSensingRecovery).  
 Needed by 1 paper (not checked):
 
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Centrally symmetric set (convex polytopes, especially parallelohedra centred at the origin)
@@ -596,6 +615,7 @@ Also: Chamber; Panel; Gallery; Gallery-connected pure complex.
 A chamber complex is a finite-dimensional simplicial complex whose maximal simplices, the chambers, all have the same dimension d and any two of which are joined by a gallery: a finite sequence of chambers in which consecutive chambers are distinct and share a codimension-one face, a panel. Equivalently it is a pure complex whose chamber graph (chambers adjacent when they share a panel) is connected; it may be infinite.
 
 Built on: Pure simplicial complex.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Chamber complex (pure d-dimensional, gallery connected)
@@ -604,6 +624,7 @@ Needed by 1 paper (not checked):
 
 Let ξ_k(σ) be the number of fixed points of σᵏ for σ∈S_N (another convention uses the number of k-cycles; the two are related polynomially). A family of representations π_N of S_N has character polynomial φ∈ℂ[x₁,…,x_r] if Tr π_N(σ)=φ(ξ₁(σ),…,ξ_r(σ)) for all σ∈S_N and all N in the range considered.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Chi-Fang Chen, Jorge Garza-Vargas, Joel A. Tropp, Ramon van Handel, *A new approach to strong convergence*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.4): as Character polynomial (variables = fixed-point counts of powers)
@@ -614,6 +635,7 @@ Also: characteristic factors for an average.
 Factors 𝒜₁,…,𝒜_l of a system are characteristic for a family of multiple ergodic averages if replacing each f_j by E(f_j|𝒜_j) changes the averages by a sequence tending to 0 in L², for all bounded f_j; by multilinearity this is equivalent to the averages tending to 0 whenever E(f_j|𝒜_j)=0 for some j.
 
 Built on: Factor of a measure-preserving system; Multiple ergodic average.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nikos Frantzikinakis, Borys Kuca, *Joint ergodicity for commuting transformations and applications to polynomial sequences*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01313-w): as Characteristic factor (general)
@@ -624,6 +646,7 @@ Also: charge; Lascoux–Schützenberger charge; cocharge.
 Charge is the ℕ-valued statistic on words whose content is a partition (and, through reading words, on semistandard tableaux and tabloids) introduced by Lascoux–Schützenberger. It is constant on Knuth classes, and moving a final letter x≠1 to the front lowers it by one (cyclage). Together with the normalisations used by the instance (value 0 on the empty word; unchanged on deleting a terminal block of all 1s and decrementing the other letters), these properties determine it, and K_{λμ}(q)=∑_T q^{charge(T)} over semistandard tableaux of shape λ and content μ gives the Kostka–Foulkes polynomials.
 
 Built on: Knuth equivalence; Tabloid.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Charge (words of partition content and row-reading words of tabloids)
@@ -634,6 +657,7 @@ Also: Chebyshev–Lagrange interpolation; tensor-product Chebyshev interpolant; 
 For K≥1 the Chebyshev interpolation operator P_K maps a function φ on [−1,1]^d to the unique polynomial of degree <K in each variable agreeing with φ on the tensor grid of first-kind Chebyshev nodes: P_Kφ(z)=∑_{j∈{0,…,K−1}^d}φ(x_j)∏_lℓ_{j_l,K}(z_l), ℓ_{j,K} the one-dimensional Lagrange basis polynomials. It is a linear projection, and for φ analytic on a Bernstein (poly)ellipse the error decays geometrically in K.
 
 Built on: Chebyshev node; Bernstein ellipse.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ChebyshevSeriesAndRationalApproximation §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChebyshevSeriesAndRationalApproximation) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Polina L. Vytnova, Caroline L. Wormell, *Hausdorff dimension of the Apollonian gasket*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01311-y): as Chebyshev–Lagrange interpolation operator (tensor-product, first-kind nodes, acting on the Bernstein-domain function spaces)
@@ -643,6 +667,7 @@ Needed by 1 paper (not checked):
 Also: Chebyshev point of the first kind; Chebyshev–Gauss node; Chebyshev grid.  
 For K≥1 the Chebyshev nodes of the first kind are the zeros x_{j,K}=cos(π(2j+1)/(2K)), 0≤j<K, of the Chebyshev polynomial T_K(x)=cos(K arccos x) on [−1,1]; the Chebyshev points of the second kind (extrema, including ±1) are a different family. In dimension d one uses the tensor-product grid.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [PolynomialInterpolationAndBestApproximation §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolynomialInterpolationAndBestApproximation) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Polina L. Vytnova, Caroline L. Wormell, *Hausdorff dimension of the Apollonian gasket*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01311-y): as Chebyshev node (first kind, tensor grid in [−1,1]^d)
@@ -653,6 +678,7 @@ Also: Cheeger constant; isoperimetric coefficient; expansion constant; KLS const
 For a Borel probability μ on ℝⁿ (or a metric measure space), the Cheeger constant is h(μ)=inf μ⁺(S)/min(μ(S),1−μ(S)) over measurable S with 0<μ(S)<1, where μ⁺ is the outer Minkowski content. Its reciprocal ψ=1/h is often called the isoperimetric or KLS constant. Cheeger's inequality gives a Poincaré constant at most 4/h².
 
 Built on: Outer Minkowski content.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Cheeger constant (log-concave densities on ℝⁿ; the paper's ψ_p is 1/h_p)
@@ -663,6 +689,7 @@ Also: Loewner chain; chordal Loewner flow; Loewner differential equation; Loewne
 Given a continuous driving function W:[0,∞)→ℝ, for z∈ℍ let g_t(z) solve ∂_tg_t(z)=2/(g_t(z)−W_t), g₀(z)=z, up to the time τ(z) at which g_t(z)−W_t reaches 0 (equivalently Im g_t(z) reaches 0). Then K_t={z∈ℍ: τ(z)≤t} is a compact ℍ-hull with hcap(K_t)=2t, and g_t is the unique conformal map ℍ∖K_t→ℍ with g_t(z)−z→0 as z→∞. Conversely (Loewner), every increasing family of compact ℍ-hulls with the local growth property, parametrised so that hcap(K_t)=2t, arises in this way from a unique continuous W.
 
 Built on: Compact H-hull; Half-plane capacity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Chordal Loewner equation (general continuous driving functions)
@@ -673,6 +700,7 @@ Also: Kapranov's Chow quotient; X//G (Chow).
 For an algebraic group G (e.g. a torus) acting on a projective variety X, the Chow quotient is the closure, in the Chow variety of X, of the set of algebraic cycles given by closures of generic G-orbits, which all have the same dimension and degree. For the torus acting on the Grassmannian Gr(d,n) it compactifies the space of generic torus orbits, i.e. of realizations of the uniform matroid U_{d,n} modulo rescaling.
 
 Built on: Chow variety; Degree of a projective variety; Realization space of a matroid; Uniform matroid.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Chow quotient (torus (ℂ^×)ⁿ acting on Gr(d,n)(ℂ), complex topology)
@@ -683,6 +711,7 @@ Also: Feichtner–Yuzvinsky Chow ring; Matroid Chow ring.
 For a loopless matroid M on E, CH(M) = ℚ[x_F : F a nonempty proper flat]/(I + J), where I is generated by x_F x_G for incomparable F, G and J by Σ_{F ∋ i} x_F − Σ_{F ∋ j} x_F for i, j ∈ E (Feichtner–Yuzvinsky, Adiprasito–Huh–Katz). Equivalently it is the augmented Chow ring modulo all y_i. For matroids with loops one sets CH(M) = 0 by convention.
 
 Built on: Augmented Chow ring of a matroid.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Chow ring (quotient of the augmented Chow ring; loops give 0)
@@ -693,6 +722,7 @@ Also: circle average; h_ε(z); circle-average regularization; circle average of 
 For a random distribution h on a domain D⊆ℂ, z∈D and 0<ε<dist(z,∂D), the circle average h_ε(z) is the pairing of h with the uniform probability measure ρ_{z,ε} on the circle ∂B(z,ε). For the GFF this pairing is defined although ρ_{z,ε} is not smooth, since ρ_{z,ε} has finite Dirichlet energy against the Green function, and (z,ε)↦h_ε(z) has a continuous modification. For the zero-boundary GFF, t↦h_{e^{−t}}(z) has independent Gaussian increments of variance one per unit time (a Brownian motion) once B(z,e^{−t})⊆D.
 
 Built on: Gaussian free field; Generalized random field.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Circle average of a field (Gaussian free field variants; semicircle averages on the boundary)
@@ -703,6 +733,7 @@ Also: minimal essential annular continuum.
 A circloid is an annular continuum in the open annulus that contains no annular continuum as a proper subset. Every annular continuum contains a circloid by Zorn's lemma, since a nested intersection of annular continua is an annular continuum. Essential simple closed curves and pseudo-circles are circloids.
 
 Built on: Annular continuum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alejandro Passeggi, Fábio Armando Tal, *Conditions implying annular chaos*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01438-0): as Circloid (general)
@@ -713,6 +744,7 @@ Also: classifiable by countable structures.
 An equivalence relation E on a Polish or standard Borel space is classifiable by countable structures if it is Borel reducible to the isomorphism relation on the space of L-structures with universe ℕ for some countable language L; relational languages suffice.
 
 Built on: Borel reducibility of equivalence relations; Logic topology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Classifiability by countable structures (orbit equivalence relation of Homeo(X) on maximal chains)
@@ -722,6 +754,7 @@ Needed by 1 paper (not checked):
 Also: club set; club subset of P_κ(X); club filter.  
 For a regular uncountable cardinal κ (more generally an ordinal of uncountable cofinality), C⊆κ is club if it is unbounded in κ and closed in the order topology. For a set X, C⊆P_ω₁(X) (more generally P_κ(X)) is club if it is unbounded under ⊆ and closed under unions of increasing ω-sequences (resp. chains of length <κ); for P_ω₁(X) the club filter is generated by the sets of countable subsets closed under a fixed function F: X^{<ω}→X.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dominik Adolf, Grigor Sargsyan, Nam Trang, Trevor M. Wilson, Martin Zeman, *Ideals and strong axioms of determinacy*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1041): as Club subset of countable subsets (clubs in P_ω₁(X), with the Skolem-function form of the club filter)
@@ -731,6 +764,7 @@ Needed by 1 paper (not checked):
 Also: Π¹₁ set; co-analytic set.  
 A subset of a Polish (or standard Borel) space is coanalytic if its complement is analytic, i.e. empty or a continuous image of a Polish space; these form the boldface pointclass Π¹₁.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CountableStructureSpaces §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpaces); [CountableStructureSpacesPartII §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII).  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Coanalytic set (general)
@@ -741,6 +775,7 @@ Also: Coboundary expansion; 𝔽₂-coboundary expander; Linial–Meshulam–Gro
 A finite pure d-dimensional simplicial complex X is a β-coboundary expander (over 𝔽₂, with the weighted Hamming norm) if for every 0 ≤ k < d and every k-cochain f ∉ B^k one has ‖δf‖ ≥ β·‖f + B^k‖; the best constant in degree k is h^k(X) = min_{f ∉ B^k} ‖δf‖/‖f + B^k‖ (a minimum over the empty set imposing no condition). It forces H^k(X; 𝔽₂) = 0 for k < d, in degree 0 it is a normalized Cheeger constant, and a family is a coboundary expander family if one β > 0 serves all members.
 
 Built on: Weighted Hamming norm of a cochain; Simplicial cochain complex; Edge expansion.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CoboundaryExpansion §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoboundaryExpansion) (narrower); [CoboundaryExpansion §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoboundaryExpansion) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Coboundary expander (𝔽₂, weighted Hamming norm, all degrees 0 ≤ k < dim X)
@@ -751,6 +786,7 @@ Also: natural projection; address map; Π: I^ℕ → X; symbolic coding of an at
 For a finite iterated function system (T_i)_{i∈I} of contractions of a complete metric space X, the coding map Π: I^ℕ→X sends (i_1,i_2,…) to lim_{n→∞} T_{i_1}∘⋯∘T_{i_n}(x), which exists and does not depend on x by contractivity. Π is continuous for the product topology on I^ℕ, satisfies Π(iω)=T_i(Π(ω)), and its image is the attractor.
 
 Built on: Iterated function system; Limit set of an iterated function system; Subshift.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FractalGeometry §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Ian D. Morris, Cagri Sert, *Projections of self-affine fractals*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01439-z): as Coding map (finite contracting IFS on ℝ^d, one-sided full shift I^ℕ)
@@ -761,6 +797,7 @@ Also: collision configurations; Δ; collision-free configurations Ω.
 In the N-body configuration space X the collision set is Δ={x∈X: r_i=r_j for some i≠j}, a finite union of linear subspaces; its complement Ω=X∖Δ of collision-free configurations is open and dense, and is where the Newtonian potential is finite and smooth.
 
 Built on: Configuration space of the N-body problem.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Davide Polimeni, Susanna Terracini, *On the existence of minimal expansive solutions to the \(N\)-body problem*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01289-7): as Collision set (general)
@@ -771,6 +808,7 @@ Also: combinatorial d-cube; polytope combinatorially equivalent to a cube.
 A d-dimensional convex polytope is a combinatorial cube if its face lattice, including ∅ and the polytope itself, is isomorphic as a poset to that of [0,1]^d. The nonempty faces of the cube are encoded by words in {0,1,∗}^d, a face containing another iff it arises by replacing fixed letters with ∗. In general, combinatorial equivalence of polytopes means isomorphism of face lattices.
 
 Built on: Convex polytope.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Combinatorial cube (general)
@@ -781,6 +819,7 @@ Also: Combinatorial curvature; Angle defect.
 For a vertex v of a triangulation of a closed surface, κ(v) = 6 − deg(v), the cone-angle defect of the flat metric with equilateral triangles in units of π/3. By Euler's formula Σ_v κ(v) = 6χ(S), i.e. 12 on the sphere.
 
 Built on: Map on a surface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Philip Engel, Peter Smillie, Jan Goedgebeur, *Exact enumeration of fullerenes*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0037): as Combinatorial curvature of a vertex (triangulations of S²)
@@ -791,6 +830,7 @@ Also: combinatorial equivalence of polytopes; combinatorial type; combinatorial 
 Two polyhedral complexes, for example two convex polytopes taken with all their faces, or two face-to-face tilings of ℝ^d by convex polytopes, are combinatorially equivalent if some bijection between their sets of faces of all dimensions (tiles, or the polytope itself, included) preserves inclusion in both directions. Equivalently, their face posets are isomorphic. For polytopes this means isomorphic face lattices, and a combinatorial type is an equivalence class.
 
 Built on: Face lattice of a convex polytope; Face-to-face tiling.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Combinatorial equivalence of polytopes (convex polytopes, via isomorphism of face lattices); Combinatorial equivalence of tilings (face-to-face tilings by translates of parallelohedra, all faces of all dimensions including tiles)
@@ -800,6 +840,7 @@ Needed by 1 paper (not checked):
 Also: flow; G-flow; compact flow; minimal flow.  
 For a topological group G, a G-flow is a nonempty compact Hausdorff space X with a continuous action G×X→X; morphisms of flows are continuous G-equivariant maps. A flow is minimal if every orbit is dense, equivalently X has no proper nonempty closed invariant subset.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AmenableGroups §9.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableGroups).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Flow (flows of homeomorphism groups; topological-dynamics sense, not only ℝ-actions)
@@ -809,6 +850,7 @@ Needed by 1 paper (not checked):
 Also: compact ℍ-hull; compact half-plane hull; ℍ-hull; hull.  
 A compact ℍ-hull is a bounded set A⊆ℍ with A=ℍ∩Ā and ℍ∖A simply connected. Equivalently, A is bounded and relatively closed in ℍ, with simply connected complement in ℍ.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Compact H-hull (general)
@@ -819,6 +861,7 @@ Also: Compact generation of a pseudogroup.
 A pseudogroup Γ of local homeomorphisms of a space T is compactly generated if there is a relatively compact open set T′ ⊆ T meeting every orbit such that the restriction Γ|T′ is generated by finitely many elements, each of which extends to an element of Γ defined on a neighbourhood of the closure of its domain. Holonomy pseudogroups of foliations of compact manifolds are compactly generated.
 
 Built on: Holonomy pseudogroup.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Aurélien Alvarez, Bertrand Deroin, *Stabilité structurelle du feuilletage de Jouanolou de degré 2*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00153-x): as Compactly generated pseudogroup (holomorphic pseudogroups, reductions to finitely many discs)
@@ -829,6 +872,7 @@ Also: Euler characteristic with compact support; O-minimal Euler characteristic;
 For a set S definable in an o-minimal structure, e.g. a semialgebraic subset of ℝⁿ, χ(S) = Σ_C (−1)^{dim C} over the cells C of any finite cell decomposition of S; it does not depend on the decomposition, is additive on finite disjoint definable unions, is invariant under definable bijections and gives (−1)^k on ℝ^k. It agrees with the compactly supported (Borel–Moore) Euler characteristic, hence with the usual one on compact sets.
 
 Built on: O-minimal structure; O-minimal dimension.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LogicAndDefinabilityInNumberTheory §3.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory); [ArithmeticLocallySymmetricSpaces §ALS.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces).  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Compactly supported Euler characteristic (semialgebraic sets; the definable extension is used in proofs)
@@ -839,6 +883,7 @@ Also: Σ¹₁-complete set; analytic-complete set.
 A subset A of a Polish space X is complete analytic (Σ¹₁-complete) if A is analytic (empty or a continuous image of a Polish space) and every analytic subset B of a Polish (equivalently, zero-dimensional Polish) space Y continuously reduces to it: B=f⁻¹(A) for some continuous f:Y→X. Complete analytic sets are not Borel, and they are exactly the complements of complete coanalytic sets; using Borel reductions gives the same class (Kechris).
 
 Built on: Borel reduction of subsets; Coanalytic set.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CountableStructureSpacesPartII §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII).  
 Needed by 1 paper (not checked):
 
 - [Marlies Gerber, Philipp Kunde, *Non-classifiability of ergodic flows up to time change*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01312-x): as Complete analytic set (continuous reductions between Polish spaces)
@@ -859,6 +904,7 @@ Needed by 1 paper (not checked):
 Also: Full regular rooted tree; Perfect d-ary tree; Regular rooted tree of depth r.  
 For d ≥ 1 and r ≥ 0, the complete d-ary tree of depth r is the rooted tree on the words of length at most r over a d-letter alphabet, rooted at the empty word, with each word joined to its d one-letter extensions. Every non-leaf has d children and all dʳ leaves are at depth r.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamics §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (wider); [BranchingProcessesAndRandomGraphs §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BranchingProcessesAndRandomGraphs) (wider).  
 Needed by 1 paper (not checked):
 
 - [Eliran Subag, *Free energy landscapes in spherical spin glasses*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0033): as Full regular rooted tree (d called the degree (branching number))
@@ -869,6 +915,7 @@ Also: Transversal of a Cayley table; Complete mapping between subsets; Partial c
 A complete mapping of a group G is a bijection φ: G → G such that x ↦ xφ(x) is also a bijection of G; equivalently a transversal of the Cayley table. More generally, for equal-sized X, Y, Z ⊆ G, a complete mapping from X to Y onto Z is a bijection φ: X → Y such that x ↦ xφ(x) is a bijection from X onto Z.
 
 Built on: Cayley table; Transversal of a Latin array.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alp Müyesser, Alexey Pokrovskiy, *A random Hall-Paige conjecture*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01328-x): as Complete mapping (subset version X → Y onto Z, and the whole-group case)
@@ -878,6 +925,7 @@ Needed by 1 paper (not checked):
 Also: functionally Hausdorff space; space whose points are separated by continuous functions.  
 A topological space X is functionally Hausdorff if any two distinct points x,y admit a continuous f:X→ℝ with f(x)≠f(y), equivalently f(x)=0 and f(y)=1 with values in [0,1]. Such spaces are Urysohn (distinct points have disjoint closed neighbourhoods), hence Hausdorff, and every Tychonoff space is functionally Hausdorff.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Completely Hausdorff space (general)
@@ -887,6 +935,7 @@ Needed by 1 paper (not checked):
 Also: Ramsey set; Ramsey-measurable set; Ellentuck Ramsey set.  
 Identify [ℕ]^ℕ with the strictly increasing sequences; for finite s and infinite A with max s<min A put [s,A]={s∪B: B⊆A infinite}. A set R⊆[ℕ]^ℕ is completely Ramsey if for all such s,A there is an infinite B⊆A with [s,B]⊆R or [s,B]∩R=∅. Borel and analytic sets are completely Ramsey (Galvin–Prikry, Silver, Ellentuck).
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [BanachSpaceTheory §B4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachSpaceTheory).  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Ramsey set (general)
@@ -906,6 +955,7 @@ Needed by 1 paper (not checked):
 Also: complexification of the cylinder; A_ℂ=(ℂ/ℤ)×ℂ.  
 The complex cylinder is the complex surface A_ℂ=(ℂ/ℤ)×ℂ, where ℤ acts on the first coordinate by real translations. It contains the real cylinder A=(ℝ/ℤ)×ℝ as its real locus and carries the holomorphic symplectic form dθ∧dy extending the area form of A.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pierre Berger, *Analytic pseudo-rotations*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.3): as Complex cylinder (general)
@@ -915,6 +965,7 @@ Needed by 1 paper (not checked):
 Also: complexification; complex neighbourhood of a real-analytic manifold; Grauert tube.  
 A complexification of a real-analytic manifold M of dimension d is a complex manifold M_ℂ of complex dimension d with a real-analytic embedding M↪M_ℂ that, in suitable holomorphic charts, is the inclusion ℝ^d⊆ℂ^d; it exists and its germ along M is unique up to biholomorphism. Real-analytic maps of M extend holomorphically to some neighbourhood of M in M_ℂ (a complex neighbourhood).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Complexification of a real-analytic manifold (a fixed complex neighbourhood on which the given real-analytic system extends holomorphically)
@@ -924,6 +975,7 @@ Needed by 1 paper (not checked):
 Also: P; polynomial-time decision class; PTIME.  
 P is the class of languages L⊆{0,1}* (decision problems under a fixed encoding) decided by a deterministic Turing machine in time polynomial in the input length, i.e. whose characteristic function is polynomial-time computable.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SatisfiabilityComplexity §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatisfiabilityComplexity) (same).  
 Needed by 1 paper (not checked):
 
 - [Swee Hong Chan, Igor Pak, *Equality cases of the Alexandrov–Fenchel inequality are not in the polynomial hierarchy*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.20): as Polynomial-time decision class (general)
@@ -934,6 +986,7 @@ Also: Born rule; measurement in the computational basis; projective measurement.
 Measuring an n-qubit state ψ=∑_x a_x|x⟩ in the computational basis yields the outcome x∈{0,1}ⁿ with probability |a_x|² (Born rule) and leaves the state |x⟩. Measuring a subset of the qubits yields the corresponding marginal distribution, with the normalised projection as post-measurement state. It is the projective measurement given by the projections onto the basis vectors.
 
 Built on: Qubit.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QuantumFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (wider); [QuantumFoundations §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Cédric Pilatte, *Unconditional correctness of recent quantum algorithms for factoring and computing discrete logarithms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10023): as Measurement in the computational basis (full-register outcome distribution |a_x|²)
@@ -944,6 +997,7 @@ Also: CI implication problem; Implication problem for conditional independence.
 The conditional independence implication problem asks, for a finite set E, a finite set 𝒜 of CI statements on E and a further CI statement c, whether every family of random variables indexed by E (of a specified class, e.g. discrete) satisfying all statements in 𝒜 also satisfies c. It is a decision problem on finite instances.
 
 Built on: Conditional independence statement; Decidable decision problem.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Conditional independence implication problem (discrete random variables)
@@ -954,6 +1008,7 @@ Also: CI statement; (A ⊥ B | C); Conditional independence constraint.
 For a finite index set E, a conditional independence statement is a triple (A ⊥ B | C) of subsets of E; a family (X_e)_{e∈E} of jointly distributed random variables satisfies (realizes) it if X_A and X_B are conditionally independent given X_C, where X_S = (X_e)_{e∈S}. For discrete variables of finite entropy this is h(A∪C) + h(B∪C) − h(A∪B∪C) − h(C) = 0 for the entropy function h.
 
 Built on: Shannon entropy.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GraphicalModelsAndConditionalIndependence §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphicalModelsAndConditionalIndependence) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Conditional independence statement (discrete random variables; A, B, C not required disjoint)
@@ -964,6 +1019,7 @@ Also: cone above a; Turing cone; Cone(a); base of a cone.
 For a∈2^ω the cone above a is {x∈2^ω: a≤_T x}, and its image in D_T is the principal upper set of deg a; a is a base of the cone. A set of reals or of degrees contains a cone if it includes some such cone; Martin's cone theorem says that under AD every Turing-invariant set of reals contains a cone or is disjoint from one.
 
 Built on: Turing reducibility; Turing degree.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ComputabilityTheory §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory).  
 Needed by 1 paper (not checked):
 
 - [Patrick Lutz, Benjamin Siskind, *Part 1 of Martin’s Conjecture for order-preserving and measure-preserving functions*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1046): as Cone of Turing degrees (cones in 2^ω and in D_T)
@@ -973,6 +1029,7 @@ Needed by 1 paper (not checked):
 Also: centred configuration space; centre-of-mass configuration space.  
 For N≥2 point masses m₁,…,m_N>0 in ℝ^d, the (centred) configuration space is the linear subspace X={x=(r₁,…,r_N)∈(ℝ^d)^N: ∑_im_ir_i=0} of configurations with centre of mass at the origin; by Galilean invariance motions can be normalised to lie in it.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Davide Polimeni, Susanna Terracini, *On the existence of minimal expansive solutions to the \(N\)-body problem*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01289-7): as Configuration space of the N-body problem (general d≥1, N≥2)
@@ -983,6 +1040,7 @@ Also: Bootstrap four-point function; s-channel decomposition of the four-point f
 In Liouville theory the s-channel conformal bootstrap four-point function is B(z) = (1/8π)∫₀^∞ C(α₁, α₂, Q − iP) C(Q + iP, α₃, α₄) |z|^{2(Δ_{Q+iP} − Δ_{α₁} − Δ_{α₂})} |F_P(z)|² dP, with C the DOZZ structure constant and F_P the normalized Virasoro conformal block with internal weight Δ_{Q+iP}. In a general two-dimensional CFT the bootstrap formula writes a four-point function as a sum or integral over the spectrum of products of three-point structure constants and squared moduli of conformal blocks.
 
 Built on: DOZZ formula; Virasoro conformal block; Conformal weight.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Conformal bootstrap four-point function (s-channel, charges and parameters as in the paper's main theorem)
