@@ -964,8 +964,8 @@ Also: Generator of joint translations; P=−i∇_x+P_f.
 For a particle in R^d coupled to a bosonic field, the total momentum on L²(R^d)⊗F(L²(R^d)) is the triple of strongly commuting self-adjoint operators P_k=−i∂_{x_k}⊗1+1⊗(P_f)_k, P_f=dΓ(−i∇), the Stone generators of the joint translations of particle and field. A translation-invariant Hamiltonian commutes strongly with P, so the joint spectrum of (P,H) is defined.
 
 Built on: Second quantization; Hilbert tensor product; Joint spectrum.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Morris Brooks, *Proof of the Landau-Pekar formula for the effective mass of the polaron at strong coupling*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01440-6): as Total momentum operator (Fröhlich polaron, d=3)
 - [Morris Brooks, Robert Seiringer, *The Fröhlich polaron at strong coupling: Part II — Energy-momentum relation and effective mass*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00150-0): as Total momentum operator (Fröhlich model, P=−i∇_x+dΓ(−i∇), written −i∇_x+α²∫k a*_ka_kdk with rescaled field operators)
@@ -976,8 +976,8 @@ Also: Sobolev trace; Boundary trace; Trace map; Boundary value.
 For a bounded Lipschitz (or C¹) domain Ω⊂R^n and 1≤p<∞, the trace operator is the unique bounded linear map Tr:W^{1,p}(Ω)→L^p(∂Ω,H^{n−1}) with Tr u=u|_{∂Ω} for u smooth up to the boundary; for 1<p<∞ its range is W^{1−1/p,p}(∂Ω) (H^{1/2}(∂Ω) for p=2). Analogous trace maps on higher-order and weighted Sobolev spaces lower the order by 1/p.
 
 Built on: Sobolev space; Sobolev–Slobodeckij space; Smooth domain.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PDE §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same); [BoundaryIntegralEquationsAndBoundaryElements §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PDE §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same).  
+Needed by 2 papers (checked):
 
 - [Søren Fournais, Rupert L. Frank, Magnus Goffeng, Ayman Kachmar, Mikael Sundqvist, *Counting negative eigenvalues for the magnetic Pauli operator*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0029): as Sobolev trace (H¹(Ω;C)→L²(∂Ω,ds) on smooth bounded planar domains)
 - [Diego Córdoba, Alberto Enciso, Nastasia Grubic, *Finite-time singularity formation for angle-crested water waves*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0063): as Boundary trace (boundary values of the water velocity: continuous limits, and traces from corner-weighted Sobolev classes onto half-order boundary spaces)
@@ -987,8 +987,8 @@ Needed by 2 papers (not checked):
 For C*-algebras equipped with specified traces τ_A and τ_B, a *-homomorphism φ:A→B is trace preserving when τ_B∘φ=τ_A. A trace-preserving embedding additionally requires injectivity, and for von Neumann algebras normality is a separate requirement.
 
 Built on: Tracial state.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FactorRigidity §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity); [AmenableTracesOnCStarAlgebras §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras); [Subfactors §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Subfactors).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [FactorRigidity §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity); [AmenableTracesOnCStarAlgebras §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras); [Subfactors §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Subfactors).  
+Needed by 2 papers (checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Trace-preserving homomorphism (tracial C*-embeddings and normal von Neumann embeddings)
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Trace-preserving action (actions of countable groups by trace-preserving normal *-automorphisms of a tracial von Neumann algebra)
@@ -999,8 +999,8 @@ Also: Normalized trace; Trace.
 A tracial state on a C*-algebra A is a state τ satisfying τ(ab)=τ(ba) for all a,b∈A. This is a bounded normalized trace, not an arbitrary unbounded tracial weight.
 
 Built on: State on a C*-algebra.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AmenableTracesOnCStarAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (same); [OperatorKTheory §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (wider); [VonNeumannAlgebras §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [AmenableTracesOnCStarAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (same); [OperatorKTheory §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (wider).  
+Needed by 2 papers (checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Tracial state (general)
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as Tracial state (unital C*-algebras; extension τ⊗Tr to (A⊗K)_+ with values in [0,∞]; unique trace (monotracial))
@@ -1010,8 +1010,8 @@ Needed by 2 papers (not checked):
 Also: Finite Fourier series; Trigonometric potential.  
 A trigonometric polynomial on T=R/Z is a finite sum p(x)=Σ_{|k|≤d}c_ke^{2πikx}; on T^m one sums over a finite set of k∈Z^m. It is real-valued iff c_{−k} is the complex conjugate of c_k, and its degree is max{|k|: c_k≠0}.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PositiveDefiniteSequencesAndToeplitzForms §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveDefiniteSequencesAndToeplitzForms) (narrower); [ClassicalApproximationSpaces §CA-C01](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalApproximationSpaces) (narrower); [ParabolicAndSpectralGalerkinMethods §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ParabolicAndSpectralGalerkinMethods) (narrower); [PolynomialInterpolationAndBestApproximation §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolynomialInterpolationAndBestApproximation) (narrower); [ChebyshevSeriesAndRationalApproximation §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChebyshevSeriesAndRationalApproximation) (narrower); [SchrodingerOperatorsAndSpectralTypes §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [PositiveDefiniteSequencesAndToeplitzForms §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveDefiniteSequencesAndToeplitzForms) (narrower); [ClassicalApproximationSpaces §CA-C01](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalApproximationSpaces) (narrower); [PolynomialInterpolationAndBestApproximation §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolynomialInterpolationAndBestApproximation) (narrower); [ChebyshevSeriesAndRationalApproximation §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChebyshevSeriesAndRationalApproximation) (narrower); [ParabolicAndSpectralGalerkinMethods §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ParabolicAndSpectralGalerkinMethods) (narrower); [SchrodingerOperatorsAndSpectralTypes §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower).  
+Needed by 2 papers (checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Trigonometric polynomial (real-valued, mean zero (v̂₀=0), degree exactly d)
 - [Lingrui Ge, Svetlana Jitomirskaya, Jiangong You, Qi Zhou, *Multiplicative Jensen’s formula and quantitative global theory of one-frequency Schrödinger operators*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10019): as Trigonometric polynomial (one variable, exact degree d means V_d≠0 (and V_{−d}≠0 for real V))
@@ -1058,8 +1058,8 @@ Also: Weyl function; Weyl m-function; Titchmarsh–Weyl m-function.
 For a half-line canonical (or Schrödinger, Dirac, Jacobi) system in the limit-point case at ∞, the Weyl function m(z), Im z>0, is the unique point of ⋂_{x≥0}D(x,z); it is a Herglotz function, possibly a real or infinite constant for degenerate Hamiltonians. For −y″+Vy=zy with solutions θ,φ normalized at 0 it is the m(z) for which θ(·,z)+m(z)φ(·,z) is square integrable at ∞.
 
 Built on: Weyl disk; Limit-point case; Herglotz function.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
+Needed by 2 papers (checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Weyl function (limit-point canonical systems including degenerate constants; Schrödinger specialization)
 - [Jonathan Eckhardt, Aleksey Kostenko, *Trace formulas and inverse spectral theory for generalized indefinite strings*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01287-9): as Weyl–Titchmarsh function (generalized indefinite strings: m(z)=ψ′(0−)/(zψ(0)) for the Weyl solution ψ∈dot H¹[0,L)∩L²([0,L);υ))
@@ -1067,11 +1067,11 @@ Needed by 2 papers (not checked):
 ### Wick power
 
 Also: Wick ordering; Wick-ordered power; Renormalized power; :φ^n:.  
-For a centered Gaussian variable of variance σ>0, the Wick power :x^n: is the Hermite polynomial σ^{n/2}He_n(x/√σ) in the real case; in the complex case :|u|^{2p}: and :|u|^{2p}u: are generalized Laguerre polynomials in |u|²/σ (e.g. :|u|²:=|u|²−σ). For a Gaussian field that is not a function, :φ^n: is the limit (in probability or L^p, valued in a negative Sobolev space) of the Wick powers of regularizations φ_N with σ_N the variance of φ_N(x), which diverges (logarithmically for the 2D free field).
+For a centred real Gaussian x of variance σ>0, :xⁿ: = σ^{n/2}He_n(x/√σ). For a centred complex Gaussian u with E|u|²=σ, :|u|^{2p}: = (−1)^p p! σ^p L_p^{(0)}(|u|²/σ) and :|u|^{2p}u: = (−1)^p p! σ^p L_p^{(1)}(|u|²/σ)·u; for example :|u|²: = |u|²−σ and :|u|²u: = (|u|²−2σ)u. For a Gaussian field, :φⁿ: is the limit (in probability or L^p, in a negative Sobolev space) of the Wick powers of regularisations φ_N, with σ_N = E|φ_N(x)|².
 
 Built on: Gaussian free field; Fourier partial sum operator.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [WienerChaosAndMalliavinCalculus §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [WienerChaosAndMalliavinCalculus §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower).  
+Needed by 2 papers (checked and corrected):
 
 - [Yu Deng, Andrea R. Nahmod, Haitian Yue, *Invariant Gibbs measures and global strong solutions for nonlinear Schrödinger equations in dimension two*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.1): as Wick-ordered power (complex Wick polynomials with variance parameter σ, σ_N from sharp truncation); Wick-ordered power of the free field (Wick power of the complex 2D free field as an H^{0−} limit of truncations, ρ-almost surely)
 - [Bjoern Bringmann, Yu Deng, Andrea R. Nahmod, Haitian Yue, *Invariant Gibbs measures for the three dimensional cubic nonlinear wave equation*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01254-4): as Wick power (real field on T³ with sharp cube truncation |n|_∞≤N: :v²:,:v³:,:v⁴: as Hermite polynomials with variance C_N)

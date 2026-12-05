@@ -411,8 +411,8 @@ Also: Toroidal pair; Toroidal structure; Toroidal model; Quotient-toroidal pair.
 An open dense embedding U⊂X of a normal variety is toroidal if every point of X has a formal (or étale) neighbourhood isomorphic to one of a point of an affine normal toric variety, with U corresponding to the torus; its boundary strata define a conical polyhedral complex. When X is smooth and X∖U is a simple normal crossings divisor the local model is the union of coordinate hyperplanes in affine space, and the cone complex has one orthant for each stratum, spanned by the components through it.
 
 Built on: Torus embedding; Simple normal crossings divisor.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ShimuraCompactifications §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications); [ArakelovGeometryAndAbelianHeights §5.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights); [PerfectoidShimuraVarieties §0.general.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidShimuraVarieties).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [ShimuraCompactifications §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications); [ArakelovGeometryAndAbelianHeights §5.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights); [PerfectoidShimuraVarieties §0.general.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidShimuraVarieties).  
+Needed by 2 papers (checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Toroidal embedding (general, including simple normal crossings local models); Toroidal structure (SNC pair (X_1,D) on a smooth modification X_1→X with D containing the exceptional locus, with its cone complex of orthants)
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Toroidal pair (finite abelian quotient of snc pairs convention); Toroidal model (toroidal model of a log pair)
@@ -434,8 +434,8 @@ Also: Trianguline module; Triangulation.
 A triangulation of a rank-n (φ,Γ)-module is a full increasing filtration by stable saturated submodules of ranks 0 through n, with rank-one character modules as successive quotients. Saturation means that the quotients are locally free in the coefficient category being used; after inverting t one uses the localized character modules and the corresponding ambiguity of parameters under algebraic twists.
 
 Built on: (φ,Γ)-module; Rank-one (φ,Γ)-module.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PhiGammaModulesAndIwasawaCohomology §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PhiGammaModulesAndIwasawaCohomology) (wider); [TriangulineVarietyAndItsLocalModel §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TriangulineVarietyAndItsLocalModel) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [PhiGammaModulesAndIwasawaCohomology §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PhiGammaModulesAndIwasawaCohomology) (wider); [TriangulineVarietyAndItsLocalModel §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TriangulineVarietyAndItsLocalModel) (narrower).  
+Needed by 2 papers (checked):
 
 - [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Triangulation (Robba and t-inverted modules, parameters modulo the allowed algebraic twists after inversion)
 - [Yiwen Ding, *p-Adic Hodge parameters in the crystabelline representations of GL_n*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__142_/): as Triangulation (saturated full filtration of a rank-n Robba (φ,Γ)-module)
@@ -652,8 +652,8 @@ Also: Standard highest-weight module.
 For a split reductive group with chosen positive roots and dominant weight lambda, the Weyl module Delta(lambda) is the standard highest-weight module, equivalently the linear dual of the induced costandard module of highest weight -w_0 lambda. Its integral form is finite free and base changes to the chosen coefficient ring; it is irreducible in characteristic zero but need not be irreducible after reduction.
 
 Built on: Algebraic induced highest-weight module; Abstract root datum of a reductive group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroups §10B](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same); [IntegralRepresentationsOfGeneralLinearGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/IntegralRepresentationsOfGeneralLinearGroups) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [ReductiveGroups §10B](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same); [IntegralRepresentationsOfGeneralLinearGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/IntegralRepresentationsOfGeneralLinearGroups) (narrower).  
+Needed by 2 papers (checked):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Weyl module (integral highest-weight module and scalar extensions to Z/ell^n)
 - [Tony Feng, Appendix A jointly with Gus Lonergan, *Smith theory and cyclic base change functoriality*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34): as Weyl module (dominant weights for the pinned dual reductive group)
@@ -663,8 +663,8 @@ Needed by 2 papers (not checked):
 A Whittaker datum of a quasi-split reductive group G over a local field is a G(F)-conjugacy class of pairs (B,psi), where B is an F-rational Borel subgroup and psi is a nondegenerate continuous unitary character of its unipotent radical U(F). Nondegeneracy means that its induced character on the simple-root factors of U/[U,U] is nontrivial; for nonarchimedean fields the character is smooth.
 
 Built on: Quasi-split reductive group; Abstract root datum of a reductive group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SmoothRepresentationsOfLocalGroups §SR.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Needed by 2 papers (checked):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Whittaker datum (quasi-split p-adic group; normalization of refined local Langlands)
 - [Tasho Kaletha, *Rigid inner forms of real and p-adic groups*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p06): as Whittaker datum (general)
@@ -675,8 +675,8 @@ Also: F–V-procomplex.
 A relative p-typical Witt complex over B/A consists of nonnegative differential graded W_r(A)-algebras E_r, compatible maps W_r(B)→E_r^0, restriction R, Frobenius F and Verschiebung V with their Witt semilinearity. Besides compatibility with R and the coefficient maps, impose FV=p, FdV=d, V(F(x)y)=xV(y), and Fd[b]=[b]^(p−1)d[b], with strictly graded commutative multiplication; morphisms preserve all this data.
 
 Built on: Commutative differential graded algebra.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (same).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [CrystallineCohomology §CR.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (same).  
+Needed by 2 papers (checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2018)](https://www.numdam.org/volume/PMIHES_2018__128_/): as F–V-procomplex (relative p-typical Langer–Zink F–V-procomplexes)
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Topological Hochschild homology and integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__129_/): as Witt complex (p-typical Witt complexes over F_p-algebras)
@@ -694,11 +694,11 @@ Needed by 2 papers (not checked):
 
 ### z-pair
 
-For an endoscopic datum with extension Hcal, a z-pair consists of a central extension H_1 to H by an induced torus and an L-embedding Hcal to the L-group of H_1 extending the dual central inclusion. Usually H_1 is a z-extension, so its derived group is simply connected; one may explicitly permit the identity extension when Hcal is already identified with the L-group of H.
+A z-pair for an endoscopic datum (H,ℋ,s,ξ) is a pair (H₁,ξ₁). H₁→H is a z-extension: a surjection of connected reductive groups whose kernel Z₁ is a central induced torus, with H₁^der simply connected. ξ₁: ℋ→^LH₁ is an L-embedding restricting on Ĥ to the inclusion Ĥ↪Ĥ₁ dual to H₁→H. When ℋ is identified with ^LH (and H_der is simply connected) one may take (H, id). Without the simply-connected condition one gets Arthur's 'auxiliary data', a weaker notion.
 
 Built on: Endoscopic datum; Induced torus; Simply connected cover; L-group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [EndoscopicTransferAndUnitaryTraceComparison §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (same).  
+Needed by 2 papers (checked and corrected):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as z-pair (endoscopic z-extension with L-embedding; also the permitted identity extension)
 - [Tasho Kaletha, *Rigid inner forms of real and p-adic groups*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p06): as z-pair (general)
@@ -720,8 +720,8 @@ Needed by 2 papers (not checked):
 For a smooth proper variety over a field, the etale Abel–Jacobi map sends a homologically trivial codimension-r algebraic cycle to its Galois extension class in H^1(K,H_et^(2r-1)(X_Kbar,Q_l(r))). It is constructed from the supported cycle class and the localization sequence, or the corresponding Hochschild–Serre filtration, with compatible projectors and local systems allowed when the cycle has coefficients in them. For a coefficient-valued zero-cycle on a curve, pulling back the support-localization extension yields an extension of the trivial coefficient representation by H^1_et(X_Kbar,W(1)).
 
 Built on: Zero-cycle with local coefficients; Cycle class map; ℓ-adic étale cohomology.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MotivesAndAlgebraicCycles §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [PeriodsAndSpecialValues §PS.6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodsAndSpecialValues); [GrossZagierAndArithmeticHeights §9.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeights).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [MotivesAndAlgebraicCycles §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [PeriodsAndSpecialValues §PS.6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodsAndSpecialValues); [GrossZagierAndArithmeticHeights §9.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeights).  
+Needed by 2 papers (checked):
 
 - [Daniel Disegni, *The universal p-adic Gross–Zagier formula*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-2): as Étale Abel–Jacobi map (homologically trivial coefficient-valued zero-cycles on a smooth proper curve)
 - [Yifeng Liu, Yichao Tian, Liang Xiao, Wei Zhang, Xinwen Zhu, *On the Beilinson–Bloch–Kato conjecture for Rankin–Selberg motives*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/228-1): as Étale Abel–Jacobi map (Hecke-projected diagonal cycles on products of unitary Shimura varieties)
@@ -743,8 +743,8 @@ Also: Artin–Mazur étale homotopy type.
 For a locally noetherian scheme X, its étale homotopy type is the pro-homotopy type obtained by applying connected components to étale hypercovers and taking their simplicial homotopy types over the cofiltered system of refinements. Simplicial schemes and stacks use a compatible hypercover or atlas realization, with descent equivalences imposed so that the resulting pro-type is independent of the atlas.
 
 Built on: Hypercover; Algebraic stack.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnabelianGeometryAndNonabelianChabauty §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (same); [EtaleHomotopyTypes §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (wider).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [AnabelianGeometryAndNonabelianChabauty §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (same); [EtaleHomotopyTypes §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (wider).  
+Needed by 2 papers (checked):
 
 - [Tony Feng, Soren Galatius, Akshay Venkatesh, *The Galois action on symplectic K-theory*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-1): as Étale homotopy type (schemes and simplicial atlases, followed by pro-p completion)
 - [Alexander Schmidt, Jakob Stix, *Anabelian geometry with étale homotopy types*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p05): as Étale topological type (rigid étale topological type as a pro-simplicial set); Étale homotopy type (image in Isaksen homotopy category of pro-spaces over the base type)
@@ -754,8 +754,8 @@ Needed by 2 papers (not checked):
 A morphism of weak formal schemes is étale if it is locally of weak finite presentation and formally étale in the weak formal category. Formal étaleness means that every compatible diagram with a nilpotent weak formal closed thickening has a unique lift, equivalently the local weak algebra presentations are étale.
 
 Built on: Weak formal scheme.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartIII §R2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartIII §R2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
+Needed by 2 papers (checked):
 
 - [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Cohomology of p-adic Stein spaces*, Inventiones Mathematicae (2020)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Étale weak formal morphism (étale local charts over O_K)
 - [Chao Li, Wei Zhang, *Kudla–Rapoport cycles and derivatives of local densities*, Journal of the American Mathematical Society (2022)](https://www.math.columbia.edu/~chaoli/): as Étale morphism (ordinary schemes and adic formal schemes, formally étale with the appropriate finiteness hypotheses)

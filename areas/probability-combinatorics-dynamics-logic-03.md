@@ -283,8 +283,8 @@ Needed by 2 papers (not checked):
 Also: translation tiling; tiling equation; A ⊕ F = G; measurable translational tiling; tiling up to null sets.  
 Let G be an abelian group and F⊆G. A set A⊆G tiles G by F (A⊕F=G) if every x∈G has exactly one representation x=a+f with a∈A, f∈F, i.e. the translates a+F (a∈A) partition G; F tiles if some such A exists. In a locally compact abelian group with Haar measure, such as ℝᵈ, with a measurable tile Σ of positive finite measure, Λ tiles by Σ if almost every point lies in exactly one translate λ+Σ. Only translations are allowed.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Rachel Greenfeld, Terence Tao, *A counterexample to the periodic tiling conjecture*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.5): as Translational tiling (nonempty finite tile in a discrete abelian group); Measurable translational tiling (bounded measurable tile in ℝᵈ, modulo null sets)
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Tiling by translates (a convex polytope (body) tile in ℝ^d: translates cover ℝ^d with pairwise disjoint interiors, equivalent to the modulo-null-sets formulation; face-to-face not required)
@@ -294,8 +294,8 @@ Needed by 2 papers (not checked):
 Also: Trapped region; Attracting region; Attracting block; Trapped disk.  
 For a continuous map f, an open set U is a trapping region if f(cl U) ⊆ U, and U is trapped by fᵏ if fᵏ(cl U) ⊆ U; for a compact set D the corresponding condition is f(D) ⊆ int D. When cl U is compact, ⋂_{n≥0} fⁿ(cl U) is a compact invariant attracting set.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PoincareBendixson §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [PoincareBendixson §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson).  
+Needed by 2 papers (checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Trapping region (open regions and closed disks trapped by an iterate fᵏ (k ≥ 1) of a disk embedding)
 - [Christian Bonatti, Katsutoshi Shinohara, *Aperiodic chain recurrence classes of \(C^{1}\)-generic diffeomorphisms*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01290-0): as Attracting neighborhood (compact attracting neighbourhoods f(A) ⊆ int A, and repelling ones f⁻¹(R) ⊆ int R)
@@ -316,8 +316,8 @@ Also: Triangulation; Lattice triangulation; Unimodular triangulation.
 A triangulation of a polytope P is a polyhedral subdivision of P all of whose cells are simplices. In point-configuration conventions the vertices of the simplices are taken from a prescribed finite set A ⊆ P, possibly including points other than vertices of P. A lattice triangulation uses only lattice points, and a unimodular triangulation is one all of whose (maximal) simplices are unimodular.
 
 Built on: Polyhedral subdivision; Unimodular simplex; Lattice polytope.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RealAnalyticGeometry §2.0h](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry); [TopologicalCombinatorics §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalCombinatorics).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [RealAnalyticGeometry §2.0h](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry); [TopologicalCombinatorics §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalCombinatorics).  
+Needed by 2 papers (checked):
 
 - [Spencer Backman, Gaku Liu, *A regular unimodular triangulation of the matroid base polytope*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0015): as Triangulation (extra vertices allowed; lattice triangulations); Unimodular triangulation (unimodular triangulations)
 - [Karim A. Adiprasito, Igor Pak, *All triangulations have a common stellar subdivision*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01423-7): as Triangulation (triangulations of an arbitrary geometric polyhedral complex Q (same support, each simplex in a cell), with vertices anywhere in |Q|); Triangulation with vertices in a subfield (triangulations whose vertices have all coordinates in a subfield K ⊆ ℝ)
@@ -451,8 +451,8 @@ Needed by 2 papers (not checked):
 Also: Real symmetric Wigner matrix; Symmetric iid-entry random matrix; Sym_n(ζ).  
 A real symmetric Wigner matrix of size n is a random symmetric matrix A whose entries on and above the diagonal are independent and centered, the off-diagonal ones identically distributed with variance one and the diagonal ones with a fixed law, and A_ji = A_ij. It is often normalized by n^{−1/2}; the ensemble Sym_n(ζ) takes all entries on and above the diagonal i.i.d. with one law ζ.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RandomMatrices §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (wider); [RandomMatrices §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (wider).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [RandomMatrices §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (wider); [RandomMatrices §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (wider).  
+Needed by 2 papers (checked):
 
 - [Marcelo Campos, Matthew Jenssen, Marcus Michelen, Julian Sahasrabudhe, *The least singular value of a random symmetric matrix*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2023.29): as Wigner matrix (unnormalized; all upper entries including the diagonal i.i.d. with a mean-zero variance-one law ζ)
 - [Marcelo Campos, Matthew Jenssen, Marcus Michelen, Julian Sahasrabudhe, *The singularity probability of a random symmetric matrix is exponentially small*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1042): as Random symmetric sign matrix (Sym_n(ζ) with ζ Rademacher (±1 with probability 1/2), diagonal entries also random signs; uniform measure on symmetric ±1 matrices)
@@ -462,8 +462,8 @@ Needed by 2 papers (not checked):
 Also: algebraic hull; Zariski hull.  
 For a subset S of affine space kⁿ over a field k, its Zariski closure is the common zero set of all polynomials over k vanishing on S, the smallest Zariski-closed set containing S. In GL_n(k) one takes the closure in the induced topology of {det≠0}, and in projective space one uses homogeneous polynomials. The Zariski closure of a subsemigroup of GL_n(k) is a subgroup.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticGaloisRepresentations §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [AdicSpacesPartV §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartV) (narrower); [CompletedCohomologyAndLocalGlobalCompatibilityPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyAndLocalGlobalCompatibilityPartII) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [Neuromanifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Neuromanifolds) (same); [ArithmeticGaloisRepresentations §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower).  
+Needed by 2 papers (checked):
 
 - [Richard Aoun, Cagri Sert, *Stationary probability measures on projective spaces 2: The critical case*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0056): as Zariski closure (real Zariski closure in ℝⁿ, GL(V) and P(V)); Algebraic hull (algebraic hull H_μ: Zariski closure in GL(V) of the closed semigroup generated by supp μ)
 - [Ian D. Morris, Cagri Sert, *Projections of self-affine fractals*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01439-z): as Real algebraic subvariety of the Grassmannian (Zariski-closed (real algebraic) subsets of the real Grassmannian Gr(k,d), cut out by homogeneous polynomials in Plücker coordinates); Zariski closure of a semigroup of matrices (Zariski closure in GL_d(ℝ) of the semigroup generated by finitely many matrices, a real algebraic group, and its Zariski identity component)
@@ -473,8 +473,8 @@ Needed by 2 papers (not checked):
 Also: ZF; ZFC; ZF+DC.  
 The first-order theory in the language {∈} with the axioms of extensionality, empty set, pairing, union, power set, infinity and foundation, and the schemes of separation and replacement; ZFC adds the axiom of choice. A model is a structure (M,E), often a transitive class with E=∈, and extensions such as ZF+AD+DC_ℝ add further axioms over ZF.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [Forcing §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [Forcing §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing) (narrower).  
+Needed by 2 papers (checked):
 
 - [Dominik Adolf, Grigor Sargsyan, Nam Trang, Trevor M. Wilson, Martin Zeman, *Ideals and strong axioms of determinacy*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1041): as Zermelo–Fraenkel set theory (ZF without choice (for determinacy models) and ZFC)
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as ZFC (statements of provability in ZFC)

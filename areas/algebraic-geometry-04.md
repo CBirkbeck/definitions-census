@@ -658,8 +658,8 @@ Also: Torelli map; Tor.
 The morphism of moduli stacks M_g^ct→A_g sending a compact-type (in particular smooth) curve to its Jacobian with canonical principal polarization, defined on families through the relative Pic^0. On M_{g,n}^ct one first forgets the markings and stabilizes. Torelli's theorem says it is injective on geometric points of M_g.
 
 Built on: Jacobian variety; Moduli stack of stable curves; Stable curve of compact type; Siegel moduli problem; Stabilization morphism.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StableReductionPartII §6.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [StableReductionPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [StableReductionPartII §6.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [StableReductionPartII §6.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [StableReductionPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [StableReductionPartII §6.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
+Needed by 2 papers (checked):
 
 - [Aitor Iribar López, *Noether-Lefschetz cycles on the moduli space of abelian varieties*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10018): as Torelli morphism (Tor:M_g^ct→A_g and Tor_1 on M_{g,1}^ct; Tor* on Chow classes)
 - [Samir Canning, Dragos Oprea, Rahul Pandharipande, *Tautological and non-tautological cycles on the moduli space of Abelian varieties*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01367-4): as Torelli map (Tor:M_g^ct→A_g, with Tor^*E_g=E_g)
@@ -687,11 +687,11 @@ Needed by 2 papers (not checked):
 
 ### Twisted curve
 
-A tame twisted n-pointed curve is a proper one-dimensional Deligne–Mumford stack with nodal coarse curve, generically a scheme, and cyclic stabilizers allowed at marked points and nodes. At a balanced node the stabilizer characters on the two tangent branches are inverse, and ordinary markings have trivial stabilizers.
+A balanced twisted n-pointed curve over S is a proper flat tame Deligne–Mumford stack C→S with n disjoint closed substacks Σ_i (étale gerbes over S in the smooth locus). Its geometric fibres are connected one-dimensional nodal stacks, its coarse space C̄ is a nodal n-pointed curve, and C→C̄ is an isomorphism away from the Σ_i and the nodes. Étale locally C is [Spec O_S[z]/μ_r] with ζ·z=ζz near a marking and [Spec O_S[x,y]/(xy−t)/μ_r] with ζ·(x,y)=(ζx,ζ^{−1}y) near a node (balanced). Untwisted markings are those with r=1.
 
 Built on: Coarse moduli space; Deligne–Mumford stack.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked and corrected):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Twisted curve (balanced twisted curves with the specified markings scheme points)
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Twisted curve (balanced twisted curves with order-r cyclic stabilizers at nodes and markings (r-stable), coarse space a stable pointed curve)
@@ -767,8 +767,8 @@ Needed by 2 papers (checked):
 
 For a perfect F_p-algebra R and a finite projective W(R)[1/p]-module V, a Witt vector lattice is a finite projective W(R)-submodule M⊂V for which M[1/p]≅V. Relative to the standard lattice in V=W(R)[1/p]^n, a bound [a,b] means p^bW(R)^n⊂M⊂p^aW(R)^n with a≤b.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricSatakeAndFusion §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (same).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GeometricSatakeAndFusion §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (same).  
+Needed by 2 papers (checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Projectivity of the Witt vector affine Grassmannian*, Inventiones Mathematicae (2017)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Witt vector lattice (finite projective lattices in W(R)[1/p]^n with p-power bounds)
 - [Xinwen Zhu, *Affine Grassmannians and the geometric Satake in mixed characteristic*, Annals of Mathematics 185 (2017), no. 2](https://annals.math.princeton.edu/2017/185-2/p02): as Witt lattice (rank n lattices over W(R) and ramified W_O(R))
@@ -778,8 +778,8 @@ Needed by 2 papers (not checked):
 For a split reductive group over Z_p and a dominant cocharacter λ, the Witt vector Schubert variety Gr_≤λ is the reduced perfect closure of the positive Witt loop orbit of p^λ in its Witt vector affine Grassmannian. For GL_n it parametrizes lattices whose geometric elementary-divisor tuple μ satisfies μ≤λ in dominance order, namely equal total sum and Σ_{i≤j}μ_i≤Σ_{i≤j}λ_i for each j; Gr_λ is the exact-type locus.
 
 Built on: Witt vector affine Grassmannian; Elementary divisor type.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricSatakeAndFusion §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §0.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [GeometricSatakeAndFusion §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §0.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GeometricSatakeAndFusion §0.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (wider); [GeometricSatakeAndFusion §0.37](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (wider).  
+Needed by 2 papers (checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Projectivity of the Witt vector affine Grassmannian*, Inventiones Mathematicae (2017)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Witt vector Schubert variety (GL_n and decreasing nonnegative elementary-divisor bounds)
 - [Xinwen Zhu, *Affine Grassmannians and the geometric Satake in mixed characteristic*, Annals of Mathematics 185 (2017), no. 2](https://annals.math.princeton.edu/2017/185-2/p02): as Affine Schubert variety (ramified Witt loops and general reductive G)
@@ -788,8 +788,8 @@ Needed by 2 papers (not checked):
 
 For a scheme X of characteristic p, W_nO_X is the Zariski sheaf obtained by applying length-n p-typical Witt vectors to regular functions. Define W O_X=lim_n W_nO_X under truncation, with the usual Frobenius and Verschiebung maps. Its rationalization W O_{X,Q}=W O_X⊗_Z Q is taken as a sheaf of abelian groups; rationalization follows, rather than precedes, the inverse limit.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomologyPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (same); [CrystallineCohomologyPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (same).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [CrystallineCohomologyPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (same); [CrystallineCohomologyPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (wider).  
+Needed by 2 papers (checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Witt vector sheaf (finite-length and infinite p-typical Witt sheaves and rationalization)
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Sheaf of Witt vectors on a scheme (W_nO_X, WO_X on F_p-schemes, the Witt scheme W_nX=(|X|,W_nO_X) and its functoriality; W_nI for quasi-coherent ideals); Witt vectors of an ideal (Witt ideal W I_D (all components in I_D=O_Y(−D)) of WO_Y for an effective Cartier divisor D, and W_nI_D)
@@ -800,8 +800,8 @@ Also: Voevodsky étale motive.
 In the presentation without transfers, the stable category of étale motives over S with coefficients Λ is obtained from étale Λ-complex hypersheaves on smooth S-schemes by imposing A¹-invariance and tensor-inverting Λ(1)=cofib(Λ(*)→Λ(G_m))[−1]. Voevodsky’s transfer presentation uses sheaves with transfers before these localizations; identifying the two presentations requires the relevant coefficient and base hypotheses.
 
 Built on: Derived category; Affine-line invariance; Tensor inversion; Tate twist.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MotivesAndAlgebraicCyclesPartII §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower); [MotivesAndAlgebraicCyclesPartII §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [MotivesAndAlgebraicCyclesPartII §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower); [MotivesAndAlgebraicCyclesPartII §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower).  
+Needed by 2 papers (checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Etale motive (integral motives over an algebraically closed discrete field)
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Rational étale motive (rational coefficients, presentation without transfers: DA^ét(S,Q) from Q-valued presheaves on smooth S-schemes)
@@ -812,8 +812,8 @@ Also: Algebraically simply connected scheme; Geometrically simply connected surf
 A connected scheme is étale simply connected if its étale fundamental group at a geometric base point is trivial. Equivalently every connected finite étale cover is an isomorphism; geometric simple connectedness means this after extension to an algebraic closure of the ground field.
 
 Built on: Étale fundamental group.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HeightsRationalPointsAndObstructions §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions); [EnriquesSurfacesAndIntegralNonexistence §3.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence); [InverseGaloisAndArithmeticFundamentalGroups §IG.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings). Places: [HeightsRationalPointsAndObstructions §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions); [EnriquesSurfacesAndIntegralNonexistence §3.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence); [InverseGaloisAndArithmeticFundamentalGroups §IG.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups).  
+Needed by 2 papers (checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Étale simply connected scheme (geometrically simply connected Enriques surfaces)
 - [Olivier Benoist, Olivier Wittenberg, *On the integral Hodge conjecture for real varieties, I*, Inventiones Mathematicae (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Geometric simple connectedness (geometric algebraic simple connectedness; the bundled complex topological hypothesis must also be retained separately)

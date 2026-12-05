@@ -34,10 +34,10 @@ Needed by 19 papers (checked):
 ### Domain with smooth boundary
 
 Also: smooth boundary; regular domain; smooth domain; Smooth boundary; Smooth domain.  
-An open subset D of a smooth manifold M has smooth boundary if every boundary point has a chart of M taking D to the open half-space {x_n<0} and ∂D to {x_n=0}. Equivalently its closure is a properly embedded codimension-0 submanifold with boundary (a regular domain).
+An open subset D of a smooth manifold M has smooth boundary if near every boundary point there is a smooth chart in which D is the part of the chart with x_n<0 and its boundary is x_n=0. Equivalently, its closure is a properly embedded codimension-zero submanifold with boundary and D is the interior of that submanifold.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RiemannianManifoldsWithConvexBoundary §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (same); [BoundaryIntegralEquationsAndBoundaryElements §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [PDE §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (wider).  
-Needed by 16 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [RiemannianManifoldsWithConvexBoundary §3.1 Regular domains](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (same); [BoundaryIntegralEquationsAndBoundaryElements §2.1 Twice continuously differentiable domains and the normal](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower).  
+Needed by 16 papers (checked and corrected):
 
 - [Wooyeon Kim, *Effective equidistribution of expanding translates in the space of affine lattices*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0001): as Smooth boundary (relatively compact identity neighbourhood in a Lie group H≅ℝ^{mn})
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Smooth domain (bounded connected planar domain bounded by a C^r simple closed curve, r≥39 or C^∞; convexity imposed separately)

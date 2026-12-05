@@ -739,8 +739,8 @@ Needed by 2 papers (checked):
 
 A train track on a surface is an embedded finite graph with C¹ branches and a well-defined tangent line at each switch, with branches incident on both sides; its complementary regions must have negative generalized Euler characteristic (Euler characteristic minus half the number of cusps), excluding discs with at most two cusps and annuli without cusps. Nonnegative branch weights satisfying the switch conditions (equal sums on the two sides) determine a carried measured lamination.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Train track (closed surfaces, with weight systems)
 - [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Train track (maximal train tracks on closed S_g as PIL charts of ML_g)
@@ -750,8 +750,8 @@ Needed by 2 papers (not checked):
 Also: Transverse maps.  
 Smooth maps f:P→Y and g:Q→Y are transverse if im df_p+im dg_q=T_yY whenever f(p)=g(q)=y; then the fibre product P×_Y Q is a smooth manifold of the expected dimension. The same condition is used for Banach manifolds together with Fredholm hypotheses.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothBundlesConnections §B1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same); [DeRhamCohomologyAndDuality §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeRhamCohomologyAndDuality) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SmoothBundlesConnections §B1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [DeRhamCohomologyAndDuality §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeRhamCohomologyAndDuality) (narrower).  
+Needed by 2 papers (checked):
 
 - [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Transversality (finite-dimensional maps and Banach/Fredholm moduli maps)
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Transversality (maps of manifolds, including transversality to ∂X)
@@ -774,8 +774,8 @@ Also: Twist knot K_n; Knot 5_2 (three half-twists).
 The twist knot with n half-twists is obtained by closing a two-strand twist region with n half-twists by a clasp of two crossings; n=1,2,3,4 give the trefoil, the figure-eight knot, 5_2 and 6_1. Twist knots are two-bridge knots; signs of the twists and of the clasp (chirality) must be specified.
 
 Built on: Link diagram.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider); [GeometricTopology §4.4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GeometricTopology §4.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider); [GeometricTopology §4.4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider).  
+Needed by 2 papers (checked):
 
 - [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Knot 5_2 (three half-twists: the knot 5_2, chirality fixed by the paper's figure)
 - [Irving Dai, Sungkyung Kang, Abhishek Mallick, JungHwan Park, Matthew Stoffregen, *The \((2,1)\)-cable of the figure-eight knot is not smoothly slice*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01286-w): as Figure-eight knot (the figure-eight knot 4_1 (two half-twists), amphicheiral)
@@ -885,8 +885,8 @@ Needed by 2 papers (not checked):
 Also: Zariski dense subgroup; Zariski dense representation; Zariski closure.  
 A subgroup Γ of the real points G(R) of a linear algebraic group G (e.g. SL_n) is Zariski dense if its Zariski closure is G, i.e. every polynomial function on G vanishing on Γ vanishes on all of G. For a projective group such as PSL_n(R) one uses the quotient algebraic group, equivalently the preimage of Γ in SL_n(R) (or SL^±_n(R)).
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticGaloisRepresentations §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups) (narrower).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [ArithmeticGaloisRepresentations §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same); [Neuromanifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Neuromanifolds) (narrower).  
+Needed by 2 papers (checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Zariski-dense subgroup (subgroups of SL_(d+1)(R) and PSL_(d+1)(R))
 - [Konstantinos Tsouvalas, *ROBUST QUASI-ISOMETRIC EMBEDDINGS INAPPROXIMABLE BY ANOSOV REPRESENTATIONS*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0064): as Zariski dense subgroup (subgroups and representations dense in SL_m(K), real polynomials for K=R)
@@ -897,8 +897,8 @@ Also: Positive structure relative to Θ; Θ-positivity; Theta-positive structure
 For a real semisimple Lie group G and a subset Θ of simple restricted roots, G admits a Θ-positive structure (Guichard–Wienhard) if for each β∈Θ the identity component L_Θ° of the Levi subgroup preserves a sharp open convex cone in the L_Θ°-module u_β⊂u_Θ; this produces an L_Θ°-invariant semigroup U_Θ^{>0}⊂U_Θ such that, for the flags x,y fixed by P_Θ and P_Θ^opp, the orbit U_Θ^{>0}·y is a connected component of the set of flags transverse to both x and y. The groups admitting one are the split real forms (Θ=Δ), Hermitian groups of tube type, groups locally isomorphic to SO(p,q), and certain exceptional real forms.
 
 Built on: Unipotent radical; Levi subgroup; Flag variety; Opposite parabolic subgroups.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
-Needed by 2 papers (not checked):
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Needed by 2 papers (checked):
 
 - [Olivier Guichard, François Labourie, Anna Wienhard, *Positivity and representations of surface groups*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10022): as Θ-positive structure (operative characterization: a semigroup N⊂U_Θ whose orbit of y is a component of Ω_x∩Ω_y)
 - [Steven Bradlow, Brian Collier, Oscar García-Prada, Peter B. Gothen, André Oliveira, *A general Cayley correspondence and higher rank Teichmüller spaces*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.1): as Θ-positive structure (the four families of positive structures in the input)
