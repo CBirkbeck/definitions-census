@@ -8,6 +8,7 @@ Also: Dehn–Seidel twist; Generalized symplectic Dehn twist; Squared Dehn twist
 On T*S^n with the round metric, let σ_t be the normalized geodesic flow on the complement of the zero section and r a smooth function on [0,∞) with r(t)=π near 0 (up to the standard model), r(t)=0 for t≥ε; the model twist τ(ξ)=σ_{r(|ξ|)}(ξ), extended by the antipodal map on the zero section, is a compactly supported symplectomorphism. For a Lagrangian sphere L⊂(M,ω) with a parametrization S^n≅L, transplanting τ by a Weinstein neighbourhood gives the Dehn–Seidel twist τ_L, whose compactly supported symplectic isotopy class is independent of the cutoff and neighbourhood (a lemma).
 
 Built on: Symplectomorphism; Tubular neighbourhood.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Dehn–Seidel twist (Lagrangian 2-spheres in symplectic 4-manifolds, and the squared twist τ_L²)
@@ -17,6 +18,7 @@ Needed by 1 paper (not checked):
 Also: Symplectic embedding of subsets of R^{2n}.  
 A symplectic embedding of a symplectic manifold (U,ω) into (V,ω′) is a smooth embedding φ:U→V with φ*ω′=ω. For arbitrary subsets U,V⊂(R^{2n},ω_std), U embeds symplectically into V if some symplectic embedding of an open neighbourhood of U (in some conventions, a symplectomorphism of R^{2n}) maps U into V; symplectic embeddings preserve volume.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §4.6f](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [DGFloer §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pazit Haim-Kislev, Yaron Ostrover, *A counterexample to Viterbo’s conjecture*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.5): as Symplectic embedding (subsets of (R^{2n},ω_std); the extension convention for non-open subsets is unspecified in the paper)
@@ -27,6 +29,7 @@ Also: Weak symplectic filling; Strong symplectic filling; Weak filling; Strong f
 Let (Y,ξ) be a closed cooriented contact 3-manifold, ξ oriented by dα for a positive contact form α. A weak symplectic filling is a compact symplectic 4-manifold (W,ω) with ∂W=Y as oriented manifolds (boundary orientation) and ω|_ξ>0. A strong filling is one with a Liouville vector field V (L_Vω=ω) defined near ∂W, pointing outward, with ι_Vω|_Y a positive contact form for ξ; equivalently a collar of ∂W is symplectomorphic to ((−ε,0]×Y,d(e^tα)).
 
 Built on: Contact structure; Contact form; Collar.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Weak symplectic filling (weak, dimension four); Strong symplectic filling (strong, dimension four)
@@ -37,6 +40,7 @@ Also: Symp₀(M,ω); Identity component of the symplectomorphism group; Symplect
 A symplectic isotopy of (M,ω) is a smooth family (φ_t)_{t∈[0,1]} of symplectomorphisms with φ₀=id; equivalently (for closed M, or with compact supports) φ_t is the flow of a time-dependent vector field X_t with ι_{X_t}ω closed for every t. Symp₀(M,ω) is the set of time-one maps of symplectic isotopies, the path component of the identity in Symp(M,ω).
 
 Built on: Symplectomorphism; Smooth isotopy.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HamiltonianReduction §R1a.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction) (same); [HamiltonianReduction §R1a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Symplectic isotopy (closed symplectic manifolds; Symp₀ as time-one maps)
@@ -47,6 +51,7 @@ Also: Systolic ratio; Sys(A).
 For a convex domain A⊂R^{2n}, Sys(A)=c_EHZ(A)^n/(n!·Vol(A)), with Vol the Lebesgue measure; it is invariant under symplectic linear maps and scaling and equals 1 for the ball. Viterbo's conjecture asserted Sys(A)≤1 for all convex A.
 
 Built on: Ekeland–Hofer–Zehnder capacity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pazit Haim-Kislev, Yaron Ostrover, *A counterexample to Viterbo’s conjecture*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.5): as Symplectic systolic ratio (convex domains in R^{2n})
@@ -55,6 +60,7 @@ Needed by 1 paper (not checked):
 
 A symplectic vector bundle is a real vector bundle with a continuous (smooth, in the smooth category) family of nondegenerate skew-symmetric bilinear forms on its fibres. Its structure group reduces to Sp(2n,R), and further to U(n) by a compatible complex structure; pullbacks of tangent bundles of symplectic manifolds are standard examples.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same); [CotangentLagrangian §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mohammed Abouzaid, Sylvain Courte, Stéphane Guillermou, Thomas Kragh, *Twisted generating functions and the nearby Lagrangian conjecture*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0052): as Symplectic vector bundle (smooth, pullbacks φ*T(T*M))
@@ -65,6 +71,7 @@ Also: Induced autoequivalence of the Fukaya category; ϕ(L) as a brane.
 A symplectomorphism φ preserving the admissibility and grading data acts on Lagrangian branes by pushing forward the submanifold with its orientation, Spin structure and grading, and, by pushing forward all Floer data, induces an A∞-autoequivalence of the Fukaya category, well defined up to quasi-isomorphism, with HF(φL,φL′)≅HF(L,L′), hence an exact autoequivalence of the split-closed derived Fukaya category. Hamiltonian-isotopic symplectomorphisms induce isomorphic functors; on a category presented by generators L_i the action is the bimodule (X,Y)↦hom(X,φ(Y)).
 
 Built on: Fukaya category; Symplectomorphism; Lagrangian brane; A∞-module; Split-closed derived category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FukayaTheory §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Action of a symplectomorphism on the Fukaya category (bimodule model on finitely many generators; exact autoequivalence of D^πF(M,Λ))
@@ -75,6 +82,7 @@ Also: Minimal period of closed Reeb orbits; sys(α); Systole of a star-shaped do
 The systole of a contact form α on a closed manifold is the minimum of the periods of its closed Reeb orbits, +∞ if there are none; the minimum is attained because the set of periods is closed and bounded away from 0. For a strictly star-shaped domain A⊂C^n, sys(A) is the systole of λ₀ restricted to ∂A, the minimal action of closed characteristics on ∂A.
 
 Built on: Contact form; Reeb vector field; Closed characteristic; Strictly star-shaped domain.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Systole of a contact form (contact forms on closed manifolds); Systole of a domain (boundaries of star-shaped domains in C^n with λ₀)
@@ -85,6 +93,7 @@ Also: Bouligand tangent cone; Contingent cone; Tangent cone of a corner domain.
 For a subset A of R^n (or of a manifold, in charts) and a∈A, the tangent cone Tan(A,a) is the closed cone of vectors v=lim t_k⁻¹(x_k−a) for sequences x_k∈A, x_k→a, t_k↓0. For a submanifold with corners it is the cone of velocities of C¹ curves entering A, given in local model coordinates by nonnegativity in the active boundary directions and vanishing in the normal directions.
 
 Built on: Geometric cone; Submanifold with corners.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [NonlinearProgrammingOptimality §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearProgrammingOptimality); [ConvexAnalysisAndDuality §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConvexAnalysisAndDuality); [TangentialBordism §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism).  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Tangent cone (inward tangent cone of a compact submanifold with corners)
@@ -95,6 +104,7 @@ Also: Ricci flow tangent flow; Parabolic blow-up limit of a Ricci flow.
 For a Ricci flow g(t) with singular time 0 and a point x, a tangent flow at (x,0) is a pointed smooth Cheeger–Gromov limit, along a subsequence λ_j→∞, of the parabolic rescalings g_j(s)=λ_jg(s/λ_j), s<0, based at x, together with the correspondingly rescaled potential functions when these are used. For Type-I flows such limits exist and are self-similar flows of gradient shrinking solitons (a theorem).
 
 Built on: Ricci flow; Cheeger–Gromov convergence; Gradient Ricci soliton; Type I Ricci flow singularity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tobias Holck Colding, William P. Minicozzi II, *Singularities of Ricci flow and diffeomorphisms*, Publications mathématiques de l'IHÉS 142 (2025), no. 1](https://doi.org/10.1007/s10240-025-00157-1): as Tangent flow (future singular points of admissible (e.g. Type-I) flows, with potential normalization)
@@ -105,6 +115,7 @@ Also: Tangent point; True tangent; Two-sided tangent point.
 For disjoint open sets Ω⁺,Ω⁻⊂R^N, a point x∈∂Ω⁺∩∂Ω⁻ is a tangent point if there is a unit vector u such that for every aperture a∈(0,1) some r>0 makes ∂Ω⁺∪∂Ω⁻ disjoint from X_a(x,u)∩B(x,r), with one component of X_a(x,u)∩B(x,r) contained in Ω⁺ and the other in Ω⁻; the hyperplane x+u^⊥ is then the tangent at x. For a single domain Ω one takes Ω⁺=Ω and Ω⁻ the interior of its complement.
 
 Built on: Two-sided cone.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ian Fleschler, Xavier Tolsa, Michele Villa, *Carleson’s \(\varepsilon ^{2}\) conjecture in higher dimensions*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01337-w): as Tangent point of a pair of open sets (pairs of disjoint open sets in R^(n+1))
@@ -126,6 +137,7 @@ Also: Tangential 2-type; θ-structure.
 Two manifolds M,N of the same dimension have the same tangential k-type if there are a map θ:B→BO and lifts M→B, N→B of their stable tangent classifying maps that are k-connected; a θ-structure on M is a lift of its stable tangent classifier along θ, equivalently a stable bundle map from τ_M to θ*γ. The minimal such B is the k-th Moore–Postnikov stage of M→BO, so the tangential k-type of M is well defined up to equivalence over BO.
 
 Built on: Stable tangent bundle; Classifying map of a bundle; k-connected map; Universal bundle.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StringOrientation §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StringOrientation) (narrower); [TangentialBordism §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Manuel Krannich, Alexander Kupers, *The Disc-structure space*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.25): as Tangential type (k=2, with no connectivity assumption on M,N)
@@ -136,6 +148,7 @@ Also: Taub–NUT metric; Taub–NUT gravitational instanton.
 The Taub–NUT space is R⁴≅C² with the complete hyperkähler metric given by the Gibbons–Hawking ansatz over R³ with V=1+1/(2r), r the distance to the origin, g=V g_{R³}+V^{−1}Θ²; it has cubic volume growth (ALF).
 
 Built on: Gibbons–Hawking ansatz.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gao Chen, Jeff Viaclovsky, Ruobing Zhang, *Torelli-type theorems for gravitational instantons with quadratic volume growth*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0020): as Taub-NUT space (V₀=1+1/(2r))
@@ -145,6 +158,7 @@ Needed by 1 paper (not checked):
 A codimension-one foliation of a closed manifold is taut if every leaf meets some closed transversal. Other characterizations (a single closed transversal meeting all leaves; a transverse volume-preserving flow; absence of generalized Reeb components) are used for smooth foliations of closed 3-manifolds and must be stated in low regularity.
 
 Built on: Foliation; Closed transversal; Leaf of a foliation.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [GeometricTopology §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [GeometricTopology §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
 Needed by 1 paper (not checked):
 
 - [Tao Li, *Taut foliations of 3-manifolds with Heegaard genus 2*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0038): as Taut foliation (closed 3-manifolds, transverse-circle definition, topological foliations)
@@ -155,6 +169,7 @@ Also: Complex Teichmüller geodesic; Teichmüller disc.
 For a Riemann surface X and a nonzero holomorphic quadratic differential Φ, the Teichmüller disk is the image in Teichmüller space of the SL₂(R)-orbit of the flat structure of Φ (affine maps of its natural coordinates) modulo SO(2); it is the union of the Teichmüller rays from X in the directions e^(iθ)Φ and is a holomorphic isometric embedding of the hyperbolic plane of curvature −4.
 
 Built on: Teichmüller geodesic ray; Holomorphic quadratic differential; Teichmüller space.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [TeichmullerGeometry §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry).  
 Needed by 1 paper (not checked):
 
 - [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Teichmüller disk (closed surfaces, all phases e^(2iθ)Φ of a fixed Φ)
@@ -165,6 +180,7 @@ Also: Teichmüller ray; Teichmüller geodesic line.
 For a Riemann surface X and a nonzero holomorphic quadratic differential Φ, the Teichmüller ray is the family of marked surfaces obtained by replacing the natural coordinates z=x+iy of Φ by K^(1/2)x+iK^(−1/2)y with K≥1, so that the identity is the Teichmüller map of dilatation K. With K=e^(2t) it is a unit-speed geodesic ray for the Teichmüller metric; allowing 0<K<1 gives the Teichmüller line.
 
 Built on: Holomorphic quadratic differential; Natural coordinate of a quadratic differential; Teichmüller space; Teichmüller metric.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [TeichmullerGeometry §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry).  
 Needed by 1 paper (not checked):
 
 - [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Teichmüller ray (affine parameter K=t≥1 (coordinates √t dx+i dy/√t); t>0 for the line)
@@ -175,6 +191,7 @@ Also: (r,s)-tensor field; Symmetric two-tensor field.
 A tensor field of type (r,s) on a smooth manifold M is a smooth section of TM^{⊗r}⊗T*M^{⊗s}; symmetric covariant two-tensors are sections of Sym²T*M. A Riemannian metric g identifies vectors with covectors (raising and lowering indices), defines contractions and a pointwise inner product and norm on tensors.
 
 Built on: Pointwise norm of a tensor.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RicciFlow §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (narrower); [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tobias Holck Colding, William P. Minicozzi II, *Singularities of Ricci flow and diffeomorphisms*, Publications mathématiques de l'IHÉS 142 (2025), no. 1](https://doi.org/10.1007/s10240-025-00157-1): as Tensor field (Riemannian manifolds; symmetric two-tensors)
@@ -185,6 +202,7 @@ Also: L^{⊗p}; Pluricanonical power.
 For a (holomorphic, smooth complex or algebraic) line bundle L and an integer p≥0, L^p=L^{⊗p} is the p-fold tensor product, with transition functions g_{ab}^p when L has transition functions g_{ab}; L⁰ is the trivial bundle and L^{−p}=(L^*)^{⊗p}. Products of p local sections of L are local sections of L^p, and c₁(L^p)=p·c₁(L).
 
 Built on: First Chern class.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexManifolds §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (narrower); [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hans-Joachim Hein, Man-Chun Lee, Valentino Tosatti, *Collapsing immortal Kähler-Ricci flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10): as Tensor power of a holomorphic line bundle (holomorphic line bundles, especially pluricanonical powers K_X^p)
@@ -194,6 +212,7 @@ Needed by 1 paper (not checked):
 Also: Tensor product bundle; Tensor power of a line bundle; Endomorphism bundle.  
 For vector bundles E,F (real, complex or holomorphic) over the same base, E⊗F is the bundle with fibres E_x⊗F_x and transition functions g_E⊗g_F. Tensor powers of a line bundle L use L^0 the trivial line and L^(−m)=(L*)^(⊗m); Hom(E,F)≅E*⊗F and End E=Hom(E,E).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [ComplexManifolds §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Nathaniel Sagman, Peter Smillie, *Unstable minimal surfaces in symmetric spaces of non-compact type*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.4): as Tensor product bundle (holomorphic bundles; powers of K and End(E))
@@ -204,6 +223,7 @@ Also: ε-thin part; Thick–thin decomposition; M_{<ε}; Thick part.
 For a Riemannian manifold or orbifold M and ε>0, the ε-thin part is {x∈M: inj(x)<ε} and the thick part is its complement. Variants use ≤ instead of <, or the minimal displacement of the deck group instead of the injectivity radius, which changes ε by a factor two.
 
 Built on: Injectivity radius; Locally symmetric space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [BallQuotientsAndComplexHyperbolicLattices §Examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mikołaj Frączyk, Sebastian Hurtado, Jean Raimbault, *Topological complexity of arithmetic locally symmetric spaces*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01394-1): as Thin part (locally symmetric orbifolds Γ\X, strict inequality inj<R (written M_{≤R}))
@@ -214,6 +234,7 @@ Also: Smoothly stratified space; Stratified pseudomanifold; Regular part; Singul
 A smoothly (Thom–Mather) stratified space is a Hausdorff, locally compact, second-countable space X with a locally finite partition into smooth manifolds (strata) satisfying the frontier condition, together with control data: for each stratum S a neighbourhood T_S, a retraction π_S:T_S→S and a radial function ρ_S:T_S→[0,∞) with ρ_S^{−1}(0)=S, compatible on overlaps (π_S∘π_R=π_S and ρ_S∘π_R=ρ_S for S<R), so that X is locally a bundle of cones over each stratum. The regular part is the union of the open dense top strata, the other strata are singular, and the depth is the maximal length of a chain of strata.
 
 Built on: Stratification.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicTopologyPartII §16.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (narrower); [AlgebraicTopologyPartII §16.1b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Smoothly stratified space (compact smoothly stratified spaces with regular part and depth)
@@ -224,6 +245,7 @@ Also: Thurston boundary; Thurston's compactification of Teichmüller space.
 Let C be the set of isotopy classes of essential simple closed curves on S. The map T(S)→P(R_{≥0}^C), X↦[ℓ_X(α)]_α, is an embedding, and the closure of its image is a closed ball whose boundary is the image of PML(S) under [λ]↦[i(λ,α)]_α. Thus X_n→[λ] iff there are c_n>0 with c_nℓ_(X_n)(α)→i(λ,α) for every α.
 
 Built on: Teichmüller space; Hyperbolic length function; Geometric intersection number; Space of projective measured laminations; Simple closed curve on a surface.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Thurston compactification (closed surfaces of genus ≥2)

@@ -834,6 +834,7 @@ Needed by 1 paper (not checked):
 Also: Generic property; Asymptotic density one; Genericity with respect to a word metric.  
 For a group G with finite generating set S and word-metric balls B_S(R), a subset A⊂G is generic if #(A∩B_S(R))/#B_S(R)→1 as R→∞; a property is generic if the set of elements having it is. Quantitative versions require the complementary proportion to decay at a given rate (polynomially, superpolynomially, exponentially).
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Inhyeok Choi, *Counting pseudo-Anosovs as weakly contracting isometries*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01358-5): as Generic subset with respect to a word metric (ball counting with quantitative rates K/√R and K/R^{k/2})
@@ -844,6 +845,7 @@ Also: Generically diagonalizable Higgs field.
 A Higgs field φ on a connected compact Riemann surface X is generically semisimple if, after locally trivializing K and the associated bundle, φ(x) is a semisimple element of p_C⊂g_C (diagonalizable, for ordinary Higgs bundles) for every x outside a discrete, hence finite, subset of X. Repeated eigenvalues are allowed, so this is weaker than generic regular semisimplicity.
 
 Built on: Higgs bundle.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nathaniel Sagman, Peter Smillie, *Unstable minimal surfaces in symmetric spaces of non-compact type*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.4): as Generically semisimple Higgs field (ordinary and G-Higgs fields)
@@ -865,6 +867,7 @@ Also: Affinely parametrized geodesic; Geodesic; Timelike geodesic.
 For an affine connection ∇ on a manifold, e.g. the Levi-Civita connection of a pseudo-Riemannian metric of class at least C¹, a geodesic is a C² curve γ with ∇_{γ′}γ′=0, in coordinates γ̈^λ+Γ^λ_{μν}γ̇^μγ̇^ν=0; it is affinely parametrized, and for a Lorentzian metric its causal character is constant, future-directed meaning γ′ future-directed.
 
 Built on: Levi-Civita connection; Causal character of a tangent vector; Time orientation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Jan Sbierski, *Lipschitz inextendibility of weak null singularities from curvature blow-up*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01387-0): as Geodesic (timelike future-directed geodesics of C² Lorentzian metrics)
@@ -874,6 +877,7 @@ Needed by 1 paper (not checked):
 Also: Geodesic ray; Geodesic line; Unit-speed geodesic ray.  
 In a metric space X, a geodesic ray is an isometric embedding γ:[0,∞)→X, i.e. d(γ(s),γ(t))=|s−t|, and a geodesic line is an isometric embedding of R. In a Hadamard manifold these are exactly the unit-speed Riemannian geodesics defined on [0,∞), respectively R.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CATZeroSpaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CATZeroSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ran Ji, Yunhui Wu, *On ends of finite-volume noncompact manifolds of nonpositive curvature*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01266-0): as Geodesic ray (CAT(0) spaces and Hadamard manifolds)
@@ -895,6 +899,7 @@ Also: Braid; Loop of configurations; k-braid; Strand; Braid cobordism.
 An ordered k-braid in a surface Σ is a loop X=(x₁,…,x_k):S¹→Conf_k(Σ) in the ordered configuration space, x_i being its strands; unordered braids are loops in the unordered configuration space, equivalently sets of k loops whose graphs in S¹×Σ are pairwise disjoint. Free homotopy classes of unordered braids correspond to conjugacy classes in the surface braid group π₁ of the unordered configuration space.
 
 Built on: Configuration space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometricTopology §4.2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dustin Connery-Grigg, *Hamiltonian Floer theory on surfaces: linking, positively transverse foliations and spectral invariants*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01274-0): as Braid in a surface (loop of configurations) (smooth free loops of configurations; contractible and trivial braids, braid homotopies and cobordisms)
@@ -905,6 +910,7 @@ Also: gd(G).
 The geometric dimension gd(G) of a group G is the least dimension of a CW complex that is a K(G,1), i.e. aspherical with fundamental group G (∞ if there is no finite-dimensional one). Always cd(G)≤gd(G), with equality except possibly when cd(G)=2 (Eilenberg–Ganea).
 
 Built on: Cohomological dimension of a group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FinitenessAndDualityOfGroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FinitenessAndDualityOfGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Zachary Munro, *Random groups are not n-cubulated*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0031): as Geometric dimension of a group (groups with aspherical 2-complexes, gd=2)
@@ -915,6 +921,7 @@ Also: Dual sphere; Transverse sphere.
 For a submanifold Σ^k of an n-manifold, a geometric dual is an embedded (n−k)-sphere G, usually framed, meeting Σ transversely in exactly one point. Examples are a 2-sphere dual to a surface in a 4-manifold or to a circle in a 3-manifold.
 
 Built on: Transversality of smooth maps.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Dual sphere (sphere in ∂M dual to a circle or surface; framed dual in int(N))
@@ -925,6 +932,7 @@ Also: Geometric genus; p_g.
 For a normal complex surface singularity (V,0) and a resolution π:Ṽ→V of a sufficiently small (Stein) representative, the geometric genus is p_g=dim_C H¹(Ṽ,O_Ṽ)=dim_C(R¹π_*O_Ṽ)_0, which is finite and independent of the representative and the resolution. Singularities with p_g=0 are the rational ones.
 
 Built on: Resolution of singularities; Complex analytic space.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Geometric genus (isolated normal surface singularities; the case p_g=1)
@@ -935,6 +943,7 @@ Also: Monodromy diffeomorphism; Monodromy relative to the boundary; Milnor monod
 For a smooth fibre bundle E→S¹ (or over a punctured disk, restricted to a loop around the puncture) with compact fibre F, the geometric monodromy is the diffeomorphism of a reference fibre obtained by transporting once around the loop (counterclockwise) along the horizontal lifts of a connection; it is well defined up to isotopy and conjugation by identifications of the fibre. If the bundle is trivialized near ∂F and the connection respects the trivialization, the monodromy is the identity near ∂F and defines a class in π₀Diff(F,∂F) up to conjugacy.
 
 Built on: Diffeomorphism group; Mapping class group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [FourManifolds §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds); [MordellLawrenceVenkatesh §5.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh); [MordellLawrenceVenkatesh §5.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh).  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Monodromy relative to the boundary (Milnor fibration of an isolated surface singularity, rel the boundary trivialization; order of the class)
@@ -944,6 +953,7 @@ Needed by 1 paper (not checked):
 Also: Geometric realization; Fat realization.  
 For a simplicial space X, |X| is the quotient of ⊔_n X_n×Δ^n by (α*x,t)∼(x,α_*t) for all order-preserving α:[m]→[n], with the quotient topology. The fat realization imposes these relations only for injective α (faces).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableHomotopyKTheory §2.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Mohammed Abouzaid, Sylvain Courte, Stéphane Guillermou, Thomas Kragh, *Twisted generating functions and the nearby Lagrangian conjecture*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0052): as Geometric realization (simplicial spaces, both faces and degeneracies identified)
@@ -954,6 +964,7 @@ Also: Geometrically finite convergence action.
 A convergence action of a group on a compact metrizable space Y is geometrically finite if every point of Y is either a conical limit point or a bounded parabolic point. In the relative-hyperbolicity convention the maximal parabolic subgroups are moreover required to be finitely generated.
 
 Built on: Convergence group action; Conical limit point; Bounded parabolic point.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Geometrically finite convergence action (relative-hyperbolicity convention, finitely generated parabolic stabilizers)
@@ -964,6 +975,7 @@ Also: SL(2,R) action on strata; PSL₂(R) action on quadratic differentials; Lin
 A matrix M∈GL⁺(2,R) acts on a translation or half-translation surface by postcomposing its flat charts with M acting R-linearly on C≅R²; for quadratic differentials −I acts trivially, so SL(2,R) acts through PSL(2,R). The action preserves each stratum and its components, and SL(2,R) preserves area.
 
 Built on: Half-translation surface; Stratum of quadratic differentials.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MathematicalBilliards §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards); [AutomorphismsOfFreeGroups §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphismsOfFreeGroups).  
 Needed by 1 paper (not checked):
 
 - [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Linear action on quadratic differentials (SL₂(R) on strata of quadratic differentials)
@@ -973,6 +985,7 @@ Needed by 1 paper (not checked):
 Also: Base-point-free line bundle; Line bundle generated by global sections.  
 A holomorphic (or algebraic) line bundle L on X is globally generated (base-point-free) if for every x∈X some global section s∈H⁰(X,L) has s(x)≠0, i.e. the evaluation map H⁰(X,L)⊗O_X→L is surjective; the base locus is the common zero set of all global sections. A globally generated L with finite-dimensional H⁰ defines a holomorphic map X→ℙ(H⁰(X,L)^*).
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CanonicalModelsAndGonality §Normalizations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower); [CanonicalModelsAndGonality §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hans-Joachim Hein, Man-Chun Lee, Valentino Tosatti, *Collapsing immortal Kähler-Ricci flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10): as Base-point-free line bundle (holomorphic line bundles on compact complex manifolds)
@@ -982,6 +995,7 @@ Needed by 1 paper (not checked):
 Also: Gorenstein scheme.  
 A locally Noetherian scheme or variety is Gorenstein if all its local rings are Gorenstein, that is of finite injective dimension over themselves. For normal varieties this means Cohen–Macaulay with invertible canonical sheaf.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DeformationAndDerivedPatchingAlgebra §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (narrower); [StablePeriodicCurved §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StablePeriodicCurved) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Gorenstein variety (normal finite-type complex varieties)

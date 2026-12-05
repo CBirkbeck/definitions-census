@@ -135,6 +135,7 @@ Also: Harr_*; Harrison complex; Commutative algebra homology.
 For a commutative (or graded-commutative, with Koszul signs) algebra Λ over a commutative ring, the Harrison complex is the quotient of the reduced Hochschild chain complex by the subcomplex spanned by nontrivial shuffle products, i.e. the indecomposables of the bar construction under the shuffle product. Harrison homology Harr_*(Λ) is its homology and inherits any internal grading. Over Q it is a direct summand of Hochschild homology (the weight-one Hodge piece) and agrees with André–Quillen homology up to a shift by one.
 
 Built on: Derived Hochschild homology; Cotangent complex.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Søren Galatius, Alexander Kupers, Oscar Randal-Williams, *E∞-cells and general linear groups of infinite fields*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0005): as Harrison homology (graded-commutative Q-algebras with internal grading; Harr_3(Λ)_n)
@@ -178,6 +179,7 @@ Also: KQ; Motivic KO; BO; Motivic hermitian K-theory spectrum.
 For a regular Noetherian separated base S of finite Krull dimension with 2 invertible, KQ ∈ SH(S) is the motivic (commutative ring) spectrum representing hermitian K-theory. For X ∈ Sm_S, the groups [Σ^{s,w}Σ^∞X_+, KQ] are the higher Grothendieck–Witt groups of X with duality shifted by w, in a degree determined by s and w. It is (8,4)-periodic, and its forgetful and hyperbolic maps relate it to algebraic K-theory KGL.
 
 Built on: Stable motivic homotopy category; Grothendieck–Witt spectrum of a Poincaré infinity-category; Motivic ring spectrum; Smooth scheme over a base.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Hermitian K-theory motivic spectrum (over a field of characteristic ≠ 2; unit map 1 → KQ)
@@ -188,6 +190,7 @@ Also: Hermitian Q-construction Q_n(C,Q); Q_•(C,Q).
 For a hermitian (Poincaré) ∞-category (C,Q) and n≥0, Q_n(C) is the stable ∞-category of diagrams F:TwAr([n])→C in which every square coming from i≤j≤k≤l is bicartesian, with the hermitian structure Q_n(F)=lim_{TwAr([n])^op}Q∘F. As n varies this gives a simplicial Poincaré ∞-category whose underlying categories Q_n(C) are the ∞-categories of n-fold composable spans, as in Quillen's Q-construction.
 
 Built on: Quadratic functor; Twisted arrow category; Homotopy limit; Homotopy cartesian square; Stable infinity-category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Fabian Hebestreit, Wolfgang Steimle, Yonatan Harpaz, *Stable moduli spaces of Hermitian forms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10032): as Hermitian Q-construction (Poincaré ∞-categories, and its iterates Q^{(i)} used to deloop GW)
@@ -209,6 +212,7 @@ Also: Category O for a Borel subalgebra of a quantum loop algebra; Category O fo
 For the Borel subalgebra A^≥ of a quantum loop (or quantum toroidal) algebra, category O consists of the A^≥-modules V that are direct sums of finite-dimensional weight spaces V_ω = {v : κ_i v = q^{(ω,ς_i)} v ∀i}, with ω ranging over a finite union of cones ω_s − N^I in C^I (for quantum toroidal gl_1: a C-grading with finite-dimensional pieces supported in finitely many translates of −N, compatible with the horizontal degree). Its simple objects are the simple modules L(ψ) of highest ℓ-weight ψ with ψ rational (Hernandez–Jimbo).
 
 Built on: Borel subalgebra of a quantum loop algebra; ℓ-weight.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrei Neguț, *Category O for quantum loop algebras*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0062): as Category O (Borel subalgebra A^≥ of a quantum loop algebra of arbitrary symmetrizable type; U_q(b̂+) in finite type); Category O for quantum toroidal gl_1 (quantum toroidal gl_1, together with its highest ℓ-weights (ψ(z),m), modules L(ψ) and q-characters)
@@ -219,6 +223,7 @@ Also: Skeleton category C_g^0; C_g^-; C_g^{<t}; C_g^N; σ(g), σ_0(g).
 Let σ(g)=(I_0×k^×)/∼ index the fundamental modules V(ϖ_i)_x up to isomorphism, viewed as a graph with an edge between two vertices when the corresponding fundamental modules do not commute, and let σ_0(g) be a chosen connected component. The Hernandez–Leclerc category C_g^0 is the smallest full subcategory of C_g containing the V(ϖ_i)_a, (i,a)∈σ_0(g), and stable under subquotients, extensions and tensor products; with a parametrization V(i,p), (i,p)∈Î_g, of these modules, C_g^−, C_g^{<t} and C_g^N are generated in the same way by the V(i,p) with p≤0, p<t, and −2N+1≤p≤0 respectively.
 
 Built on: Fundamental module of a quantum affine algebra; Real simple object; Category of finite-dimensional integrable modules over a quantum affine algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Hernandez-Leclerc category (C_g^0, C_g^-, C_g^{<t}, C_g^N for all affine types)
@@ -229,6 +234,7 @@ Also: Height-n cyclotomic extension; Chromatic cyclotomic extension; R[ω_{p^r}^
 Fix a prime p, a height n≥0 and r≥1, and let R be an algebra in a p-local ∞-semiadditive presentably symmetric monoidal stable ∞-category in which |B^nC_p| is invertible (e.g. T(n)- or K(n)-local spectra). R[ω^{(n)}_{p^r}] is the direct factor of the higher group algebra R[B^nC_{p^r}] complementary to R[B^nC_{p^{r−1}}]; equivalently R[ω^{(n)}_p] is the complement of the augmentation factor R split off by the normalized integral idempotent over B^nC_p, and R[ω^{(n)}_{p^r}]=R[B^nC_{p^r}]⊗_{R[B^nC_p]}R[ω^{(n)}_p]. It carries a (ℤ/p^r)^×-action from automorphisms of C_{p^r}, and R[ω^{(n)}_{p^∞}]=colim_r R[ω^{(n)}_{p^r}] carries a ℤ_p^×-action; for n=0 it is the classical cyclotomic extension R⊗ℚ(ζ_{p^r}).
 
 Built on: Monoid ring spectrum; Eilenberg–Mac Lane space; Higher semiadditive integral; Higher semiadditive infinity-category; Bousfield localization; Telescope spectrum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shay Ben-Moshe, Shachar Carmeli, Tomer Schlank, Lior Yanovski, *Descent and cyclotomic redshift for chromatically localized algebraic 𝐾-theory*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1052): as Higher cyclotomic extension (T(n)-local ring spectra R, finite levels p^r and the p^∞ colimit with ℤ_p^×-action)
@@ -239,6 +245,7 @@ Also: Primitive higher root of unity; Height-n p^r-th root of unity.
 For an E∞-ring R and integers n≥0, r≥1, a height-n p^r-th root of unity in R is a map of connective spectra Σ^nH(Z/p^r)→gl_1R, equivalently an E∞-map S[Σ^nH(Z/p^r)]→R from the spectral group algebra; for n=0 this is a p^r-th root of unity in π_0R. It is primitive if the base change of R along the map induced by the reduction Σ^nH(Z/p^r)→Σ^nH(Z/p^{r−1}) is the zero algebra.
 
 Built on: Spectrum of units; Eilenberg–Mac Lane spectrum; Monoid ring spectrum; E-n ring spectrum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Higher root of unity (height-n primitive p^r-th roots over a base E∞-ring)
@@ -249,6 +256,7 @@ Also: Ambidextrous integration; Higher semiadditive cardinality; |A|; ∫_A.
 Let A be a space that is ambidextrous in an ∞-category C, so that for q:A→pt the norm Nm_q:q_!→q_* is invertible. The integral of a map f:q^*X→q^*Y of constant A-diagrams is ∫_A f: X→q_*q^*X ≃(Nm_q^{−1}) q_!q^*X →(q_!f) q_!q^*Y→Y (unit, inverse norm, q_!f, counit). The cardinality |A|=∫_A id is a natural endomorphism of the identity (an element of π₀End(1) when C is symmetric monoidal); when |A| is invertible, |A|^{−1}∫_A yields idempotents such as the augmentation idempotent of the group algebra 1[A].
 
 Built on: Higher semiadditive infinity-category; π-finite space; Homotopy limit; Homotopy colimit.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ChromaticHomotopyTheory §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChromaticHomotopyTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Shay Ben-Moshe, Shachar Carmeli, Tomer Schlank, Lior Yanovski, *Descent and cyclotomic redshift for chromatically localized algebraic 𝐾-theory*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1052): as Higher semiadditive integral (normalized integral over B^nC_p in T(n)-local spectra, giving the augmentation idempotent of R[B^nC_p])
@@ -259,6 +267,7 @@ Also: Highest weight category; Quasi-hereditary category.
 A highest-weight category over a field k is a k-linear abelian category with finite-dimensional Hom spaces and objects of finite length (or, in Cline–Parshall–Scott's version, a locally finite category) whose simple objects L_λ are indexed by a poset Λ with finite lower sets, such that for each finite lower set the Serre subcategory it defines has projective covers P_λ and standard objects Δ_λ (projective covers of L_λ among objects with composition factors labelled ≤λ). The kernel of P_λ→Δ_λ must have a filtration with subquotients Δ_μ, μ>λ, End(Δ_λ) is a division ring, and the other composition factors of Δ_λ have labels <λ; dually for costandard objects ∇_λ and injective hulls.
 
 Built on: Projective cover; Injective hull.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SheafTheoreticSmithTheory §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory); [SheafTheoreticSmithTheory §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Highest-weight category (finite-length version; labels may be irreducible representations of component groups)
@@ -280,6 +289,7 @@ Also: Hochschild–Kostant–Rosenberg filtration; Fil^*_HKR; Beilinson filtrati
 For a map of commutative rings R → A, the HKR filtration on HH(A/R) is the functorial complete, exhaustive, multiplicative, T-equivariant filtration with gr^n ≃ LΛ^n L_{A/R}[n], obtained by left Kan extension of the Postnikov filtration from polynomial R-algebras. Antieau's (Beilinson-type) filtrations on HC⁻(A/R) and HP(A/R) have gr^n ≃ \hat{LΩ}^{≥n}_{A/R}[2n] and \hat{LΩ}_{A/R}[2n] (Hodge-completed derived de Rham complex).
 
 Built on: Derived Hochschild homology; Cotangent complex; Derived de Rham cohomology; Negative cyclic homology; Filtered object in a stable infinity-category.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RefinedTraceMethods §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [PrismaticCohomologyPartIII §7.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower); [RefinedTraceMethods §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Morin, *Topological Hochschild homology and zeta values*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0067): as HKR filtration (R = Z, with Antieau's filtrations on HC⁻ and HP)
@@ -332,6 +342,7 @@ Also: n-homogeneous functor; d-homogeneous functor; Homogeneous layer D_nF.
 A functor F (between ∞-categories as for n-excisive approximation) is n-homogeneous if it is n-excisive and P_{n−1}F is final (zero for a stable target). For any F the n-th layer of its Taylor tower, D_nF=fib(P_nF→P_{n−1}F), is n-homogeneous.
 
 Built on: n-excisive approximation; Homotopy fiber.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Homogeneous functor (reduced d-homogeneous functors and layers D_dF of functors from finite spectra)
@@ -353,6 +364,7 @@ Also: Cohomological functor; B-homological functor.
 An additive functor H from a triangulated category T to an abelian category is homological if it takes every distinguished triangle X → Y → Z → ΣX to an exact sequence H(X) → H(Y) → H(Z), hence (using shifts) to a long exact sequence; a cohomological functor is a contravariant functor with the dual property. For a full subcategory B closed under Σ^{±1}, a B-homological functor need only satisfy this for triangles with all vertices in B.
 
 Built on: Module over a linear category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [EtaleDualityAndPerverseSheaves §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves); [StableHomotopyKTheory §5.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory); [NoncommutativeFlatness §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeFlatness).  
 Needed by 1 paper (not checked):
 
 - [Amnon Neeman, *Triangulated categories with a single compact generator, and two Brown representability theorems*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01401-5): as Homological functor (R-linear B-homological and B-cohomological functors to R-Mod on a shift-closed subcategory B (e.g. T^c, T^b_c))
@@ -363,6 +375,7 @@ Also: Homological coherence.
 A group is homologically coherent (over a ring k, by default Z) if every finitely generated subgroup is of type FP₂(k).
 
 Built on: Coherent group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Homologically coherent group (over Z)
@@ -373,6 +386,7 @@ Also: K(Inj R); K Inj(kG); Stable derived category (Krause).
 For a ring R, K(Inj R) is the homotopy category of unbounded complexes of injective R-modules, a triangulated category with coproducts. For R noetherian it is compactly generated with compact part equivalent to D^b(mod R); for a finite group and R=kG with ⊗_k it is a rigidly-compactly generated tt-category with compact part D^b(kG).
 
 Built on: Derived category of an abelian category; Compact object; Rigidly-compactly generated tensor-triangulated category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Paul Balmer, Martin Gallauer, *The geometry of permutation modules*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01350-z): as Homotopy category of injectives (R=kG for a finite group, with the localization functor from the derived permutation category)
@@ -383,6 +397,7 @@ Also: Homotopy complete algebra.
 A dg algebra A over an operad P is homotopy complete if the completion map QA→(QA)^∧ is a quasi-isomorphism for a (equivalently any) cofibrant replacement QA. Then A and its homotopy completion have the same quasi-isomorphism type.
 
 Built on: Homotopy completion of an algebra over an operad; Cofibrant replacement.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Homotopy complete algebra (dg Lie algebras and other binary operadic algebras in characteristic zero)
@@ -393,6 +408,7 @@ Also: Homotopy completion.
 For a dg algebra A over an operad P, its homotopy completion is A^{h∧}=(QA)^∧, the operadic completion of a cofibrant replacement QA. Completion preserves quasi-isomorphisms between cofibrant algebras, so A^{h∧} is well defined up to quasi-isomorphism; for dg Lie algebras the completion is along the lower central series.
 
 Built on: Cofibrant replacement; Completion of an algebra over an operad; Quasi-isomorphism of differential graded algebras.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Homotopy completion (dg Lie algebras and binary Koszul operads over a characteristic-zero field)
@@ -403,6 +419,7 @@ Also: Homotopy t-structure on SH(k); Connective motivic spectrum; SH(k)_{≥0}; 
 On SH(S), the homotopy t-structure has connective part SH(S)_{≥0} generated under colimits and extensions by the Σ^{s,w}Σ^∞X_+ with X ∈ Sm_S and s − w ≥ 0. Over a field (Morel), E is connective iff its homotopy sheaves π_{s,w}(E) vanish for s < w, and the heart is the category of homotopy modules. The truncation E_{≥0} → E is the connective cover.
 
 Built on: t-structure; Stable motivic homotopy category; Motivic stable homotopy group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Homotopy t-structure on the stable motivic homotopy category (over a field F; connective covers E_{≥0})
@@ -413,6 +430,7 @@ Also: Honda formal group; Height-n Honda formal group law.
 For a prime p and n≥1, the Honda formal group law of height n is the p-typical one-dimensional formal group law over F_p with [p](x)=x^{p^n}; it is obtained from the universal p-typical (BP) formal group law by v_n↦1 and v_i↦0 for i≠n. It has height exactly n, every formal group law of height n over the algebraic closure of F_p is isomorphic to it, and its endomorphism ring over F_{p^n} is the maximal order in the central division algebra of invariant 1/n over Q_p.
 
 Built on: p-typical formal group law; Brown–Peterson coefficient ring.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Hood Chatham, Jeremy Hahn, Allen Yuan, *Wilson spaces, snaith constructions, and elliptic orientations*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01239-3): as Honda formal group law (over F_p)
@@ -423,6 +441,7 @@ Also: h_j; Hopf class; Kervaire class h_j^2.
 For j≥0, h_j∈Ext_A^{1,2^j}(F_2,F_2) is the class represented in the cobar complex of the mod 2 dual Steenrod algebra by the primitive element [ξ_1^{2^j}] (dually, by the indecomposable Sq^{2^j} of the Steenrod algebra); these classes form a basis of Ext^1. The products h_j^2 (Kervaire classes) and h_j^3 are Yoneda powers, and h_{j+1}=Sq^0(h_j).
 
 Built on: Dual Steenrod algebra; Ext group; Cobar complex; Yoneda algebra.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [BordismFormalGroups §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups); [TangentialBordism §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism); [StableHomotopyKTheory §7.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory).  
 Needed by 1 paper (not checked):
 
 - [Robert Burklund, Zhouli Xu, *The Adams differentials on the classes \(h_{j}^{3}\)*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01298-6): as Hopf class h_j (with h_j^2, h_j^3)
@@ -433,6 +452,7 @@ Also: Bialgebra pairing; Drinfeld pairing; Skew-Hopf pairing.
 A Hopf pairing between Hopf algebras A and B over k is a bilinear form ⟨·,·⟩: A ⊗ B → k with ⟨a, b_1b_2⟩ = ⟨Δ(a), b_1 ⊗ b_2⟩, ⟨a_1a_2, b⟩ = ⟨a_1 ⊗ a_2, Δ^op(b)⟩ (skew convention; the non-skew one uses Δ(b)), ⟨a,1⟩ = ε(a), ⟨1,b⟩ = ε(b), and compatibility with the antipodes. A pairing yields the Drinfeld double A ⊗ B with cross relations given by the pairing; quotienting by the radicals of a degenerate pairing is how quantum groups are obtained from their Borel halves.
 
 Built on: Topological Hopf algebra.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [QuantumEnvelopingAlgebras §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [QuantumEnvelopingAlgebras §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andrei Neguț, *Category O for quantum loop algebras*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0062): as Hopf pairing (skew pairing between the halves of (topological) quantum loop and toroidal algebras, compatible with antipodes)
@@ -443,6 +463,7 @@ Also: Hughes-free embedding; D_{K[G]}.
 For a locally indicable group G and a field K, an embedding φ:K[G]→D into a division ring D that is the division closure of φ(K[G]) is Hughes-free if for every N◁H≤G with H/N≅Z the multiplication map D_N⊗_{K[N]}K[H]→D is injective, where D_N is the division closure of φ(K[N]). By Hughes' theorem such an embedding is unique up to K[G]-isomorphism.
 
 Built on: Division closure; Locally indicable group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Hughes-free division ring (all pairs N◁H≤G, without finite generation of H)
@@ -494,6 +515,7 @@ Also: Operadic algebra ideal; P-algebra ideal.
 For an algebra A over an operad P, an ideal is a sub-object I⊆A (a subcomplex in the dg case) such that every operation of P with at least one input in I has its value in I. The quotient A/I inherits a P-algebra structure.
 
 Built on: Algebra over an operad.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Operadic algebra ideal (dg P-algebras, for the completion tower)
@@ -503,6 +525,7 @@ Needed by 1 paper (not checked):
 Also: G°; Algebraic identity component; Neutral component.  
 For a group scheme G locally of finite type over a field k, the identity component G° is the connected component of G containing the identity section; it is an open and closed normal subgroup scheme, geometrically connected, of finite index when G is of finite type, and its formation commutes with field extension. Over a local field the group G°(k) is in general not the topological identity component of G(k).
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GroupSchemesOverABase §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (same); [ReductiveGroups §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [GroupSchemesOverABase §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Loren Spice, *Explicit asymptotic expansions in \(p\)-adic harmonic analysis II*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01410-y): as Algebraic identity component (identity component of possibly disconnected algebraic groups over a nonarchimedean local field)
@@ -522,6 +545,7 @@ Also: Ind-constructible A∞-category.
 An ind-constructible A∞-category over a field of characteristic zero is an A∞-category whose objects form an ind-constructible set (a countable union of constructible sets of schemes), with morphism complexes forming constructible families of finite-dimensional complexes and with constructible A∞-operations. This permits motivic integration over spaces of objects.
 
 Built on: A-n category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Ind-constructible category (general)
@@ -532,6 +556,7 @@ Also: B_w; Self-dual indecomposable Soergel bimodule.
 For w ∈ W with a reduced expression (s_1,…,s_l), BS(s_1,…,s_l) has a unique indecomposable summand B_w, up to isomorphism, that does not occur up to shift as a summand of any shorter Bott–Samelson bimodule. It is independent of the reduced expression and self-dual under the graded duality, which fixes its grading shift. Every indecomposable Soergel bimodule is some B_w(k).
 
 Built on: Soergel bimodule; Bott–Samelson bimodule; Graded dual bimodule.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Matthew Hogancamp, *Categorical diagonalization of full twists*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0078): as Indecomposable Soergel bimodule (type A, S_n)
@@ -831,6 +856,7 @@ Also: Bar involution of a Hecke algebra; Kazhdan–Lusztig involution.
 For a Coxeter system (W,S) with Hecke algebra H over Z[v,v⁻¹], the bar involution is the ring involution with v ↦ v⁻¹ and H_w ↦ (H_{w⁻¹})⁻¹; it is semilinear and the Kazhdan–Lusztig basis is the unique bar-invariant basis congruent to the standard basis modulo v⁻¹Z[v⁻¹] (or vZ[v], by convention). Compatible bar involutions are transported to modules such as the spherical and antispherical modules, giving their canonical bases.
 
 Built on: Iwahori–Hecke algebra; Antispherical module.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SpringerResolutionAndCharacteristicCycles §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles).  
 Needed by 1 paper (not checked):
 
 - [Valentin Buciumas, Manish M. Patnaik, *Metaplectic covers of p-adic groups and quantum groups at roots of unity*, Duke Mathematical Journal 174 (2025), no. 16](https://doi.org/10.1215/00127094-2025-0022): as Kazhdan–Lusztig bar involution (affine Hecke algebra over Z[τ,τ⁻¹], extended to Gauss-sum parameters by g_k ↦ g_k⁻¹, transported to antispherical and spherical modules via a Gauss-rescaled basis)
@@ -841,6 +867,7 @@ Also: Canonical basis of the Hecke algebra; C′_w basis.
 For a Coxeter system (W,S) and its Hecke algebra over Z[v,v^{-1}] with standard basis H_w normalized by (H_s+v)(H_s−v^{-1})=0, the Kazhdan–Lusztig basis is the unique basis {H̲_w} with H̲_w invariant under the bar involution (v↦v^{-1}, H_w↦H_{w^{-1}}^{-1}) and H̲_w∈H_w+Σ_{y<w}vZ[v]H_y; its coefficients are the Kazhdan–Lusztig polynomials. For extended affine Weyl groups W_aff⋊Ω one puts H̲_{wω}=H̲_wH_ω.
 
 Built on: Iwahori–Hecke algebra; Extended affine Weyl group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [SpringerResolutionAndCharacteristicCycles §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Kazhdan–Lusztig basis (extended affine Hecke algebra, Soergel normalization)
@@ -851,6 +878,7 @@ Also: Left cell; Right cell; Two-sided cell; KL cell.
 For a Coxeter group W with Kazhdan–Lusztig basis {b_w} of its Hecke algebra, the left, right and two-sided KL preorders are generated by x ≤ y when b_x occurs with nonzero coefficient in h·b_y, b_y·h, or h·b_y·h' respectively. The cells are the equivalence classes. In type A, via the Robinson–Schensted correspondence, left and right cells are the sets with one of the two tableaux fixed, and two-sided cells are the sets with fixed shape, ordered by the dominance order.
 
 Built on: Iwahori–Hecke algebra; Indecomposable Soergel bimodule.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Matthew Hogancamp, *Categorical diagonalization of full twists*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0078): as Kazhdan–Lusztig cell (type A via Robinson–Schensted shapes and tableaux, with dominance order and Soergel cell subcategories)
@@ -861,6 +889,7 @@ Also: P^¡; Quadratic dual cooperad.
 For a quadratic operad P=F(E)/(R), its Koszul dual cooperad P^¡ is the sub-cooperad of the cofree conilpotent cooperad on the suspension sE that is universal among sub-cooperads whose weight-two part lies in s²R. This determines all higher weights by compatibility with decomposition.
 
 Built on: Quadratic operad; Cofree conilpotent cooperad; Cooperad.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Koszul dual cooperad (binary quadratic operads)
@@ -881,6 +910,7 @@ Needed by 1 paper (not checked):
 Also: g(λ,μ,ν); k(λ,μ,ν); Tensor-product multiplicity of the symmetric group.  
 For partitions λ,μ,ν of the same n, the Kronecker coefficient g(λ,μ,ν) is the multiplicity of the Specht module S^ν in S^λ⊗S^μ, i.e. ⟨χ^λχ^μ,χ^ν⟩=(1/n!)Σ_{σ∈S_n}χ^λ(σ)χ^μ(σ)χ^ν(σ). It is a nonnegative integer, symmetric in its three arguments, and the structure constant of the internal product of Schur functions s_λ*s_μ=Σ_ν g(λ,μ,ν)s_ν.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SymmetricFunctions §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (same).  
 Needed by 1 paper (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as Kronecker coefficient (equal-size triples of partitions)
@@ -900,6 +930,7 @@ Also: Krull–Schmidt additive category.
 An additive category is Krull–Schmidt if every object is a finite direct sum of objects with local endomorphism rings. Equivalently, it is idempotent complete and every object decomposes into finitely many indecomposables, each with local endomorphism ring. Such decompositions are then unique up to isomorphism and permutation.
 
 Built on: Idempotent completion.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArtinAlgebras §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ArtinAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Matthew Hogancamp, *Categorical diagonalization of full twists*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0078): as Krull–Schmidt category (graded Soergel bimodules with degree-zero morphisms, grading shifts included among objects)
@@ -910,6 +941,7 @@ Also: Landweber exactness; Landweber exact ring spectrum; Landweber exact BP_*-m
 A BP_*-module M at a prime p is Landweber exact if for every n≥0 multiplication by v_n is injective on M/(p,v_1,…,v_{n−1})M (with v_0=p); an MU_*-module is Landweber exact if this holds at every prime. By Landweber's exact functor theorem X↦BP_*X⊗_{BP_*}M is then a homology theory, and a homotopy commutative ring spectrum A with a ring map BP→A is called Landweber exact when π_*A is.
 
 Built on: Brown–Peterson coefficient ring; Brown–Peterson spectrum; Complex orientation.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hood Chatham, Jeremy Hahn, Allen Yuan, *Wilson spaces, snaith constructions, and elliptic orientations*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01239-3): as Landweber exactness (π_*R_h as a BP_*-module via homotopy commutative ring maps BP→R_h)
@@ -920,6 +952,7 @@ Also: Lang–Steinberg map; L_F(g) = g^{−1}F(g).
 For a connected algebraic group G over an algebraic closure of a finite field and a Steinberg (e.g. Frobenius) endomorphism F, the Lang map is L_F: G → G, g ↦ g^{−1}F(g). The Lang–Steinberg theorem says L_F is surjective.
 
 Built on: Steinberg endomorphism.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteReductiveGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (narrower); [ReductiveGroups §Layer 7a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [ReductiveGroupsPartII §RG2.3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Marc Cabanes, Britta Späth, *The McKay Conjecture on character degrees*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.5): as Lang map (Frobenius endomorphisms of Spin_{2l} and its regular embedding)
@@ -930,6 +963,7 @@ Also: Dual seed; Fock–Goncharov dual seed; Langlands dual exchange matrix; Lan
 Two seeds (I, I^uf, ε, d) and (Ĩ, Ĩ^uf, ε̃, d̃) are Langlands dual if there is a bijection I → Ĩ matching the unfrozen indices with ε̃_ij = −ε_ji and d̃_i = c d_i^{-1} for a constant c > 0. In Fomin–Zelevinsky terms the dual of a skew-symmetrizable B is −B^T; a skew-symmetric seed is its own dual. The Langlands dual cluster varieties A^∨ and X^∨ are those of the dual seed, and Fock–Goncharov duality pairs A with X^∨ and X with A^∨.
 
 Built on: Exchange matrix; Matrix mutation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Langlands dual seed (weave seeds for G and for G^∨; the dual braid variety X^∨(β))
@@ -939,6 +973,7 @@ Needed by 1 paper (not checked):
 Also: Largeness in the sense of Pride.  
 A group is large if some finite-index subgroup surjects onto a non-abelian free group, equivalently onto the free group of rank two.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Large group (general)
@@ -969,6 +1004,7 @@ Needed by 1 paper (not checked):
 Also: Lie coalgebra; Cobracket; Standard Lie bialgebra structure.  
 A Lie bialgebra is a Lie algebra b with a Lie coalgebra structure δ:b→Λ²b (antisymmetric, satisfying co-Jacobi) obeying the cocycle condition δ([x,y])=ad_x δ(y)−ad_y δ(x). For a symmetrizable Kac–Moody algebra the standard structure has δ|_h=0, δ(e_i)=d_ih_i∧e_i, δ(f_i)=d_ih_i∧f_i, with Borel subalgebras as sub-bialgebras arising from a Manin triple.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Lie bialgebra (standard structure on symmetrizable Kac–Moody g and its Borel parts b_∓)
@@ -979,6 +1015,7 @@ Also: Hermitian Lie group; Hermitian symmetric space G/K.
 A connected noncompact simple real Lie group G with finite center and maximal compact subgroup K is of Hermitian type if its Riemannian symmetric space G/K admits a G-invariant complex structure, i.e. is a Hermitian symmetric space; equivalently the Lie algebra of K has non-zero center, and G/K is biholomorphic to a bounded symmetric domain. Its restricted root system is of type C_r or BC_r.
 
 Built on: Riemannian symmetric space; Maximal compact subgroup; Cartan involution; Restricted root system.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ShimuraVarieties §P.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties); [DiscreteSeriesCoefficientsAndAutomorphicMetrics §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/DiscreteSeriesCoefficientsAndAutomorphicMetrics); [HolomorphicDiscreteSeriesOfUnitaryGroups §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/HolomorphicDiscreteSeriesOfUnitaryGroups).  
 Needed by 1 paper (not checked):
 
 - [Olivier Guichard, Anna Wienhard, *Generalizing Lusztig’s total positivity*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01303-y): as Lie group of Hermitian type (simple, finite center)
@@ -989,6 +1026,7 @@ Also: Lim-perfectoid injective singularities.
 A Noetherian ring R with p in its Jacobson radical is lim-perfectoid injective if for every maximal ideal m and every i the map H^i_m(R)→H^i_m(R_perfd) on local cohomology is injective. In characteristic p this is equivalent to F-injectivity.
 
 Built on: Perfectoidization; Local cohomology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Lim-perfectoid injective ring (mixed and positive characteristic)
@@ -999,6 +1037,7 @@ Also: Lim-perfectoid pure singularities.
 A Noetherian ring R with p in its Jacobson radical is lim-perfectoid pure if the canonical map R→R_perfd to its perfectoidization is pure in D(R). In characteristic p this is equivalent to F-purity.
 
 Built on: Perfectoidization; Pure morphism in the derived category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Lim-perfectoid pure ring (mixed and positive characteristic)

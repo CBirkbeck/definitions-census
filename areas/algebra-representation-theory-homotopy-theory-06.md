@@ -8,6 +8,7 @@ Also: Drinfeld–Yetter module; Yetter–Drinfeld module over a Lie bialgebra; D
 For a Lie bialgebra (b,[,],δ), a Drinfeld–Yetter module is a vector space V with a left b-action π:b⊗V→V and a right b-coaction π*:V→b⊗V (for the Lie coalgebra) satisfying π*∘π−(id⊗π)(12)(id⊗π*)=([,]⊗id)(id⊗π*)−(id⊗π)(δ⊗id). They form a symmetric tensor category DY_b, equivalent to modules over the Drinfeld double b⊕b* on which b* acts locally finitely.
 
 Built on: Lie bialgebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Drinfeld–Yetter module over a Lie bialgebra (b=b_− of a symmetrizable Kac–Moody algebra, integrable and ℏ-deformed variants)
@@ -18,6 +19,7 @@ Also: Du Bois ring; DB singularities; Du Bois variety.
 A reduced scheme X of finite type over a field of characteristic zero has Du Bois singularities if the natural map O_X→Ω^0_X to the zeroth graded piece of its Deligne–Du Bois complex is a quasi-isomorphism; a ring essentially of finite type over such a field is Du Bois if its spectrum is.
 
 Built on: Deligne–Du Bois complex.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Du Bois singularities (reduced rings essentially of finite type over a characteristic-zero field)
@@ -27,6 +29,7 @@ Needed by 1 paper (not checked):
 Also: Rational double point; ADE surface singularity; Kleinian singularity; Canonical surface singularity.  
 A Du Val singularity is a surface singularity over an algebraically closed field of characteristic zero (e.g. ℂ) analytically, equivalently formally, isomorphic to the germ at 0 of one of A_n: x²+y²+z^{n+1} (n≥1), D_n: x²+y²z+z^{n−1} (n≥4), E_6: x²+y³+z⁴, E_7: x²+y³+yz³, E_8: x²+y³+z⁵. Equivalently it is a rational double point, a canonical Gorenstein surface singularity, or over ℂ a quotient ℂ²/G by a finite G⊂SL₂(ℂ); the exceptional curves of the minimal resolution are (−2)-curves forming the corresponding ADE Dynkin diagram.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [NilpotentOrbits §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Du Val singularity (complex surface germs up to formal/analytic coordinate change)
@@ -37,6 +40,7 @@ Also: Upper global basis; B^up; Dual canonical basis of A_q(n).
 For a symmetrizable Kac–Moody type, Kashiwara's upper global basis B^up of the integral form A_q(n)_{Z[q^{±1}]} of the quantum unipotent coordinate ring (Lusztig's dual canonical basis) is the Z[q^{±1}]-basis dual, under the natural pairing, to the lower global basis (Lusztig's canonical basis) of the integral form of U_q^−(g)≅U_q^+(g).
 
 Built on: Quantum unipotent coordinate ring; Lusztig canonical basis.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Upper global basis (finite simply-laced type)
@@ -47,6 +51,7 @@ Also: Self-dual Haar measure; Fourier-dual measure.
 Let V be a finite-dimensional vector space over a nonarchimedean local field k (more generally a locally compact abelian group), Λ a nontrivial additive character of k, and V* the dual space with the evaluation pairing. For a Haar measure dv on V the dual Haar measure on V* is the unique Haar measure dv* for which Fourier inversion holds, i.e. f(v)=∫_{V*}f̂(v*)Λ(−⟨v*,v⟩)dv* with f̂(v*)=∫_V f(v)Λ(⟨v*,v⟩)dv; when V is identified with V* by a nondegenerate form, a measure equal to its dual is self-dual.
 
 Built on: Fourier transform on a p-adic vector space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyCompactAbelianGroups §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyCompactAbelianGroups) (wider); [AnalyticNumberTheoryPartII §5.3g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.0.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Loren Spice, *Explicit asymptotic expansions in \(p\)-adic harmonic analysis II*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01410-y): as Dual Haar measure (dual of a Haar measure on Lie(G) for the fixed character Λ and the evaluation pairing)
@@ -68,6 +73,7 @@ Also: Mod 2 dual Steenrod algebra; A_*; Milnor generators ξ_i; Steenrod algebra
 The mod 2 Steenrod algebra is the algebra of stable mod 2 cohomology operations, and its dual A_*=π_*(HF_2∧HF_2) is the graded commutative Hopf algebra F_2[ξ_1,ξ_2,…], |ξ_i|=2^i−1, with coproduct Δ(ξ_n)=Σ_{i=0}^nξ_{n−i}^{2^i}⊗ξ_i (ξ_0=1) (Milnor). At an odd prime A_*=F_p[ξ_1,ξ_2,…]⊗E(τ_0,τ_1,…) with the analogous coproduct.
 
 Built on: Eilenberg–Mac Lane spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TangentialBordism §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (same); [TangentialBordism §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (same); [BordismFormalGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Robert Burklund, Zhouli Xu, *The Adams differentials on the classes \(h_{j}^{3}\)*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01298-6): as Dual Steenrod algebra (p=2; Ext_A means Ext of A_*-comodules)
@@ -78,6 +84,7 @@ Also: Object with duals in a monoidal 2-category; Coherent dual pair.
 An object A of a monoidal bicategory has a right dual A* if there are 1-morphisms ev:A⊠A*→I and coev:I→A*⊠A and invertible 2-morphisms (cusps) from the two zigzag composites to identity 1-morphisms; the dual data are coherent if they also satisfy the swallowtail equations, and any dual data can be made coherent. A dualizable object has both left and right duals.
 
 Built on: Monoidal bicategory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Dualizable object in a monoidal bicategory (both dual orientations, with coherent (swallowtail) data)
@@ -88,6 +95,7 @@ Also: Metaplectic double cover of a coadjoint stabilizer.
 For a real Lie group G_R and a coadjoint element λ with stabilizer G_R(λ), the isotropy action on T_λO=g_R/g_R(λ) preserves the Kirillov–Kostant–Souriau form, giving a homomorphism G_R(λ)→Sp(T_λO). The Duflo double cover is the pullback of Mp(T_λO)→Sp(T_λO) along it, a central extension of G_R(λ) by {±1}; Duflo's admissible orbit data are genuine characters of it with differential determined by λ.
 
 Built on: Metaplectic group; Coadjoint orbit.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Harris, Yoshiki Oshima, *On the asymptotic support of Plancherel measures for homogeneous spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0061): as Duflo double cover (fibre product of G_R(λ) and Mp(T_λO) over Sp(T_λO))
@@ -439,6 +447,7 @@ Also: Field automorphism; Graph automorphism; Graph-field automorphism.
 Let G be a simple algebraic group over F̄_p with a fixed maximal torus and root elements x_α(a). The field automorphism F_p acts by x_α(a)↦x_α(a^p), and for a symmetry τ of the Dynkin diagram the graph automorphism acts by x_{±α}(a)↦x_{±τ(α)}(a) on simple roots α (with special forms for B_2, F_4 in characteristic 2 and G_2 in characteristic 3); those commuting with a Frobenius F induce automorphisms of G^F generating, with inner and diagonal automorphisms, all of Aut(G^F).
 
 Built on: Root subgroup; Root datum; Dynkin type of a root system; Finite reductive group.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ChevalleyGroups §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (same); [ChevalleyGroups §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (wider); [ChevalleyGroups §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Britta Späth, *Extensions of characters in type D and the inductive McKay condition, II*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01354-9): as Field and graph automorphisms (automorphisms of G and G^F defined on Chevalley generators)
@@ -470,6 +479,7 @@ Also: Filtered derived category DF(R); Complete filtration; Exhaustive filtratio
 For a stable ∞-category C (such as D(R) or Sp), a decreasing filtered object is a functor X^*: Z^op → C, with graded pieces gr^n = cofib(X^{n+1} → X^n). It is complete if lim X^* ≃ 0; it is exhaustive for an object X with a map colim X^* → X if that map is an equivalence; it is N-indexed if gr^n = 0 for n < 0. For C symmetric monoidal, DF(C) = Fun(Z^op, C) carries Day convolution and multiplicative filtrations are its E∞-algebras; bifiltrations are filtered objects of DF(C), and complete objects carry the completed tensor product.
 
 Built on: Stable infinity-category; Homotopy limit; Homotopy colimit; Monoidal infinity-category; E-infinity algebra.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DerivedDeRhamCohomology §1.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [DerivedDeRhamCohomology §1.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [DerivedDeRhamCohomology §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [AnalyticStacks §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower); [StableHomotopyKTheory §7.29](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower); [StableHomotopyKTheory §7.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Morin, *Topological Hochschild homology and zeta values*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0067): as Filtered derived category (D(R) and other presentable stable symmetric monoidal ∞-categories (e.g. T-equivariant objects), complete/exhaustive/multiplicative); Bifiltration (bifiltrations Z^op×Z^op → D(R), bicomplete, biexhaustive, multiplicative)
@@ -500,6 +510,7 @@ Also: Miller finite localization; Finite Bousfield localization; Finite localiza
 In a compactly generated triangulated (or stable) category T and for a set A of compact objects, the finite localization away from A is the localization functor whose acyclics are the localizing subcategory Loc⟨A⟩ generated by A (the localizing ⊗-ideal when T is tensor triangulated); it exists and is smashing, with triangles Γ_A X→X→L_A X, Γ_A X∈Loc⟨A⟩. A localization is called finite if it is of this form.
 
 Built on: Localization functor; Compact object; Thick tensor ideal; Smashing localization.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [BordismFormalGroups §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower); [GeneralAlgebraicKTheoryPartII §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Finite localization (compactly generated tensor triangulated categories; acyclics generated by compact objects as a localizing ⊗-ideal)
@@ -510,6 +521,7 @@ Also: Algebraic vector bundle; Locally free sheaf of finite rank; Invertible she
 A finite locally free sheaf on a scheme (or ringed space, or derived scheme) X is an O_X-module locally isomorphic to O_X^n for finite n, its rank being locally constant; rank one gives invertible sheaves (line bundles). On a derived scheme it is a quasi-coherent complex locally equivalent to O_X^n, and for a presheaf X on schemes it is a compatible family of such modules on all schemes mapping to X.
 
 Built on: Quasi-coherent module; Derived scheme.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [AdicSpacesPartIII §R3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [AlgebraicVectorBundles §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicVectorBundles) (narrower); [PrismaticCohomologyPartIII §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Toni Annala, Marc Hoyois, Ryomei Iwasa, *Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1045): as Finite locally free sheaf (on derived schemes and on presheaves (maps X → Vect), rank one = invertible sheaves)
@@ -520,6 +532,7 @@ Also: Semisimple 2-category; Finite semisimple bicategory.
 A finite semisimple 2-category over a field k is a k-linear bicategory whose Hom categories are finite semisimple with bilinear composition, in which every 1-morphism has left and right adjoints, finite direct sums of objects exist, and every separable monad splits (2-categorical Karoubi completeness, with local idempotent completeness), and which has finitely many equivalence classes of simple objects.
 
 Built on: Finite semisimple category; Direct sum in a bicategory; Separable algebra object; Simple object of a finite semisimple 2-category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Finite semisimple 2-category (over an algebraically closed field of characteristic zero)
@@ -529,6 +542,7 @@ Needed by 1 paper (not checked):
 Also: Finite semisimple linear category; Semisimple finite category.  
 A k-linear abelian category is finite semisimple if every object is a finite direct sum of simple objects, all Hom spaces are finite-dimensional, and there are only finitely many isomorphism classes of simple objects. Over an algebraically closed field it is equivalent to a finite product of copies of the category of finite-dimensional vector spaces.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [PivotalSpherical §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PivotalSpherical); [TemperleyLieb §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TemperleyLieb); [PivotalSpherical §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PivotalSpherical).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Finite semisimple category (over an algebraically closed field of characteristic zero)
@@ -549,6 +563,7 @@ Needed by 1 paper (not checked):
 Also: Flat left module; A-flat sheaf; Flatness over a noncommutative ring.  
 A left module M over a ring A, not necessarily commutative, is flat if the functor N↦N⊗_A M from right A-modules to abelian groups is exact, equivalently preserves injections, equivalently Tor_1^A(N,M)=0 for all (finitely presented) right modules N. A sheaf of modules with an A-action is A-flat if its stalks (or sections over affines) are flat A-modules.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LocallyAnalyticDistributionsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticDistributionsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Flat module (over finite-dimensional local noncommutative ℂ-algebras; A-flat families of sheaves)
@@ -558,6 +573,7 @@ Needed by 1 paper (not checked):
 Also: Flexible closure; Purely transcendental extension of infinite transcendence degree.  
 A field k is flexible if k=k_0(t_1,t_2,…) is a purely transcendental extension of some subfield k_0 by countably infinitely many independent indeterminates. The flexible closure of a field E is Ẽ=E(t_1,t_2,…)=E(P^∞), which is flexible.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Peng Du, Alexander Vishik, *On the Balmer spectrum of the Morel–Voevodsky category*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0051): as Flexible field (flexible fields and flexible closures)
@@ -568,6 +584,7 @@ Also: Small crepant contraction; Flop; Flopping curve.
 A flopping contraction is a proper birational morphism f:X→Y onto a normal variety, with f_*O_X=O_Y, that is small (its exceptional locus has codimension at least two, so no divisor is contracted) and crepant (K_X is f-numerically trivial). For a threefold it contracts finitely many curves to points; the flop is the other small contraction X⁺→Y for which a divisor anti-ample over Y on X becomes ample over Y on X⁺.
 
 Built on: Birational morphism; Crepant morphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Flopping contraction (from a smooth threefold to a complete local cDV base)
@@ -578,6 +595,7 @@ Also: Full Fock–Goncharov conjecture; Cluster duality; Canonical theta basis p
 Let V be a cluster variety (A or X) of a seed and V^∨ its Fock–Goncharov dual, the X- (resp. A-) variety of the Langlands dual seed. V satisfies the full Fock–Goncharov conjecture (cluster duality) if, for every integral tropical point q ∈ V^∨(Z^t), the theta function θ_q is a finite Laurent polynomial in every cluster chart, hence a regular function on V, and the θ_q for q ∈ V^∨(Z^t) form a k-basis of the ring of regular functions O(V) (the upper cluster algebra). The parametrisation is then compatible with cluster transformations, and the basis contains the cluster monomials.
 
 Built on: Theta function of a cluster variety; Tropical points of a positive space; Langlands dual seed; Cluster variety; Cluster ensemble; Upper cluster algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Fock-Goncharov cluster duality (C[X(β)], with theta basis parametrized by the integral tropical points of the dual braid variety X^∨(β))
@@ -610,6 +628,7 @@ Also: Quantum deformation of a module; Quantization of a representation.
 Let U_ℏ be a topological algebra over k[[ℏ]] with an isomorphism U_ℏ/ℏU_ℏ≅A. A deformation of an A-module V is a topologically free U_ℏ-module 𝒱 with an A-module isomorphism 𝒱/ℏ𝒱≅V, possibly required to lie in a prescribed subcategory (e.g. integrable category O_∞).
 
 Built on: Topologically free module; BGG category O; Quantized enveloping algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Quantum deformation of a module (U_ℏ g with U_ℏ g/ℏ≅Ug, integrable category O_∞ modules)
@@ -620,6 +639,7 @@ Also: Derived formal moduli problem; Spectral formal moduli problem; Relative fo
 A formal moduli problem is a functor X from Artinian test algebras (simplicial commutative or connective E∞ algebras over a field k, or over a complete local Noetherian base A with residue field k) to the ∞-category of spaces such that X(k) is contractible and X carries every pullback B×_D C with π₀B→π₀D and π₀C→π₀D surjective to a pullback of spaces. Formal moduli problems form a full subcategory of the functor ∞-category.
 
 Built on: Derived Artinian algebra; Complete local Noetherian derived ring; Infinity-category of spaces; Homotopy limit.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Formal moduli problem (derived: Artinian simplicial commutative k-algebras); Spectral formal moduli problem (spectral: Artinian connective E∞-k-algebras); Relative formal moduli problem (relative over a complete local Noetherian base A→k, derived and spectral)
@@ -630,6 +650,7 @@ Also: Functorial formality; Formality of a morphism; Formal CDGA.
 A diagram F: I → CDGA_Q indexed by a small category I is formal if it is connected to its cohomology diagram H*(F), with zero differentials, by a finite zigzag of natural transformations that are objectwise quasi-isomorphisms. A single CDGA is formal when I is a point, and a morphism is formal when I = [1], which is stronger than formality of its source and target; a space X is formal when A_PL(X) is.
 
 Built on: Commutative differential graded algebra; Quasi-isomorphism of differential graded algebras.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RationalHomotopyModels §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pedro Boavida de Brito, Joana Cirici, Geoffroy Horel, *Equivariant formality of the little disks operad*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10029): as Formality of a diagram (general small indexing categories, rational CDGAs)
@@ -640,6 +661,7 @@ Also: Oriented framed little disks operad; Unoriented framed little disks operad
 The framed little n-disks operad fD_n has fD_n(k) the space of embeddings of k disjoint copies of the open unit n-disk into the unit disk that are composites of a rotation (in SO(n), or O(n) for the unoriented version), a positive dilation and a translation, with composition of embeddings; it is the semidirect product D_n ⋊ SO(n) (resp. D_n ⋊ O(n)) of the little disks operad with the rotation group. Up to equivalence one may use the full spaces of smooth (orientation-preserving) embeddings Emb(⊔_k D, D).
 
 Built on: Little disks operad; Operad; Space of smooth embeddings.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pedro Boavida de Brito, Joana Cirici, Geoffroy Horel, *Equivariant formality of the little disks operad*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10029): as Framed little disks operad (smooth-embedding model Emb(⊔_k D, D), oriented and unoriented, through its complete dendroidal Segal space)
@@ -650,6 +672,7 @@ Also: Free P-algebra; Free operadic algebra.
 For an operad P and an object V (e.g. a chain complex), the free P-algebra is P(V)=⊕_n(P(n)⊗V^{⊗n})_{S_n}, with operations given by operadic composition. It is left adjoint to the forgetful functor from P-algebras.
 
 Built on: Operad; Algebra over an operad.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeneralizedCohomology §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology); [BordismFormalGroups §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups); [StableHomotopyKTheory §7.29](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Free algebra over an operad (reduced dg operads, sum over n≥1)
@@ -660,6 +683,7 @@ Also: k-linearisation k[X]; Free simplicial k-module on a simplicial set.
 For a simplicial set X and a commutative ring k, k[X] is the simplicial k-module obtained by applying the free k-module functor in each simplicial degree, and π_*(k[X]) = H_*(X;k). The functor is symmetric monoidal, k[X×Y] ≅ k[X]⊗k[Y], so it carries E_k-algebras in (graded) simplicial sets to E_k-algebras in (graded) simplicial modules.
 
 Built on: Graded simplicial module.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [DerivedModuleAlgebra §0.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra); [AlgebraicTopology §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [EllAdicHomotopyTypesAndWeights §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllAdicHomotopyTypesAndWeights).  
 Needed by 1 paper (not checked):
 
 - [Søren Galatius, Alexander Kupers, Oscar Randal-Williams, *E∞-cells and general linear groups of infinite fields*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0005): as Free simplicial module on a simplicial set (N-graded, applied to E_k-algebras in sSet^N)
@@ -669,6 +693,7 @@ Needed by 1 paper (not checked):
 Also: Sym(C).  
 For a category C, Sym(C) has as objects finite lists (c_1,…,c_n) of objects of C. A morphism (c_1,…,c_n) → (d_1,…,d_n) is a permutation σ ∈ S_n with morphisms c_i → d_{σ(i)}, and the tensor product is concatenation. It is strict symmetric monoidal, and restriction along C → Sym(C) gives an equivalence between strong symmetric monoidal functors Sym(C) → D and functors C → D.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology).  
 Needed by 1 paper (not checked):
 
 - [Basile Coron, *MATROIDS, FEYNMAN CATEGORIES, AND KOSZUL DUALITY*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0077): as Free symmetric monoidal category (C a groupoid (the vertex groupoid of a Feynman category))
@@ -679,6 +704,7 @@ Also: Σ\F; Deletion of a mutable index; Frozen subseed.
 For a seed Σ of rank n and a set F of mutable indices, the freezing Σ\F is the seed with the same cluster and the same extended exchange matrix restricted to the columns outside F, the variables x_c (c ∈ F) being declared frozen. It has rank n − |F| and the same dimension, and freezing commutes with mutation at indices outside F.
 
 Built on: Seed of a cluster algebra; Seed mutation.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ClusterAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, Melissa Sherman-Bennett, *Braid variety cluster structures, II: general type*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01390-5): as Freezing of a seed (general, with deletion Σ\s for a single index)
@@ -700,6 +726,7 @@ Also: First Frobenius kernel; G_1; r-th Frobenius kernel.
 For an affine group scheme G over a field k of characteristic p>0, the r-th Frobenius kernel G_r is the scheme-theoretic kernel of the r-th iterate of the relative Frobenius F:G→G^{(p^r)}. It is a finite infinitesimal normal subgroup scheme, and for smooth G the representations of G_1 are the restricted representations of Lie(G).
 
 Built on: Rational representation of an affine group scheme.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ModularCurves §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurves); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Frobenius kernel (first Frobenius kernel of a reductive group)
@@ -710,6 +737,7 @@ Also: Discrete subgroup of PSL₂(ℝ); Non-elementary Fuchsian group.
 A Fuchsian group is a discrete subgroup of PSL₂(ℝ) = Isom⁺(ℍ²); it is non-elementary if it is not virtually abelian (equivalently its limit set is infinite), and it is of finite covolume if ℍ²/Γ has finite area. A finitely generated Fuchsian group Γ is the orbifold fundamental group of the hyperbolic 2-orbifold ℍ²/Γ.
 
 Built on: Virtually abelian group; Locally symmetric orbifold.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FuchsianOrbifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifolds) (same); [FuchsianOrbifoldsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Martin R. Bridson, Alan W. Reid, Ryan Spitler, *Absolute profinite rigidity, direct products, and finite presentability*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0027): as Fuchsian group (finitely generated, non-elementary (not virtually abelian), finite covolume not required)
@@ -730,6 +758,7 @@ Also: Full rank exchange matrix; Really full rank seed; Principal coefficients c
 A seed of geometric type is of full rank if its (n+m)×n extended exchange matrix B̃ has rank n, and really full rank if the rows of B̃ span Z^n over Z. Both properties are invariant under mutation.
 
 Built on: Seed of a cluster algebra; Skew-symmetrizable matrix; Seed mutation.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClusterAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, Melissa Sherman-Bennett, *Braid variety cluster structures, II: general type*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01390-5): as Full rank seed (integral seeds; both full rank and really full rank)
@@ -751,6 +780,7 @@ Also: Fundamental representation V(ϖ_i); Level-zero fundamental representation;
 For a classical node i∈I_0 put ϖ_i=gcd(c_0,c_i)^{−1}cl(c_0Λ_i−c_iΛ_0)∈P_cl. The fundamental module V(ϖ_i) is the unique simple module in C_g with dominant extremal weight ϖ_i that is good in Kashiwara's sense (it has a bar involution, a crystal basis with simple crystal graph and a global basis), and the V(ϖ_i)_a, a∈k^×, are its spectral shifts. In Drinfeld-polynomial terms these are the simple modules whose Drinfeld polynomial has degree one at node i and is trivial elsewhere, up to the convention relating spectral parameters.
 
 Built on: Extremal weight vector; Spectral parameter shift; Category of finite-dimensional integrable modules over a quantum affine algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Fundamental module of a quantum affine algebra (V(ϖ_i) and its shifts V(ϖ_i)_a; V(ϖ_i)_x≅V(ϖ_i)_y iff x^{m_i}=y^{m_i})
@@ -761,6 +791,7 @@ Also: Braided fusion 2-category; Multifusion 2-category.
 A fusion 2-category is a finite semisimple 2-category with a monoidal bicategory structure (bilinear tensor) in which every object has left and right duals and the monoidal unit is simple; dropping simplicity of the unit gives a multifusion 2-category, and a braided fusion 2-category adds a braiding.
 
 Built on: Finite semisimple 2-category; Monoidal bicategory; Dualizable object in a monoidal bicategory; Braided monoidal bicategory; Simple object of a finite semisimple 2-category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Fusion 2-category (fusion and braided fusion 2-categories)
@@ -771,6 +802,7 @@ Also: Garside structure; Garside element; Garside monoid; Quasi-Garside group; G
 A Garside structure on a group G is a pair (S,Δ) with S⊂G a finite generating set and Δ in the submonoid G⁺ generated by S such that each element of G⁺ has bounded length as a product of elements of S∖{1}, the left and right divisibility orders on G⁺ are lattices, and S is both the set of left divisors and the set of right divisors of Δ in G⁺. Δ is the Garside element, the elements of S are the simple elements, and a Garside group is a group admitting such a structure (the group of fractions of a Garside monoid); allowing S infinite with weakly boundedly graded divisor posets gives quasi-Garside groups.
 
 Built on: Divisibility order in a monoid.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometricTopology §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Garside group (Garside structures (G,S,Δ) of finite type, quasi-Garside variant mentioned); Garside element (the Garside element Δ of a Garside structure)
@@ -802,6 +834,7 @@ Also: Δ_{uω_i,vω_i}; Principal generalized minor Δ_{ω_i,ω_i}; Fomin–Zele
 For a simply connected semisimple group G with a pinning, the principal generalized minor Δ_{ω_i,ω_i} is the regular function on G that on the open set U^-HU^+ sends x = [x]_-[x]_0[x]_+ to the character value [x]_0^{ω_i} of the torus part. For u, v in the Weyl group, Δ_{uω_i,vω_i}(x) = Δ_{ω_i,ω_i}(ū^{-1} x v̄) with fixed lifts ū, v̄ of u, v to N_G(H) built from the pinning; for SL_n these are the ordinary minors with row set u[1,i] and column set v[1,i].
 
 Built on: Pinning; Tits extended Weyl group; Simply connected almost simple algebraic group; Borel subgroup.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClusterAlgebras §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (wider).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, Melissa Sherman-Bennett, *Braid variety cluster structures, II: general type*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01390-5): as Generalized minor (complex simple simply connected G, with Fomin–Zelevinsky lifts of Weyl group elements)

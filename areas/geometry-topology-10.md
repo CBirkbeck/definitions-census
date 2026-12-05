@@ -8,6 +8,7 @@ Also: G_f; Graph of a multivalued function.
 For a Lipschitz Q-valued function f on Ω⊂R^m, its graph current G_f is the integer rectifiable m-current in Ω×R^n obtained by pushing forward [[Ω]]⌞Ω_j by the maps x↦(x,f_i^j(x)) and summing over i and over a countable measurable decomposition Ω=⋃Ω_j on which f=Σ_i[[f_i^j]] splits into Lipschitz branches. It is independent of the decomposition; its support is the set-theoretic graph and its multiplicity at (x,y) is the number of i with f_i(x)=y.
 
 Built on: Q-valued function; Integral current; Current.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jonas Hirsch, Luca Spolaor, *Dimension of the singular set for 2-valued stationary Lipschitz graphs*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0060): as Graph current of a Q-valued function (Q=2, Ω⊂R^m)
@@ -18,6 +19,7 @@ Also: Q-valued graph; Graph varifold of a Q-valued function; Graph current of a 
 For a Q-valued map u=Σ_j[[u_j]]:Ω→A_Q(R^m), Ω⊂R^n, its graph is the set {(x,u_j(x)) : x∈Ω, 1≤j≤Q}⊂R^n×R^m, with integer multiplicity #{j : u_j(x)=y} at (x,y). When u is Lipschitz (more generally, when the graph is countably n-rectifiable with locally finite H^n measure) this defines an integral varifold and, with the orientation induced from Ω, an integer rectifiable current.
 
 Built on: Unordered Q-tuple; Integral varifold; Integer rectifiable current.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Paul Minter, Neshan Wickramasekera, *A structure theory for stable codimension 1 integral varifolds with applications to area minimising hypersurfaces mod 𝑝*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1032): as Graph varifold of a Q-valued function (scalar values (m=1), written as {(u_j(x),x)} with the value coordinate first; varifold only)
@@ -27,6 +29,7 @@ Needed by 1 paper (not checked):
 Also: Bounded valency graph; Uniformly locally finite graph.  
 A graph has bounded degree if there is N such that every vertex has at most N neighbours. Connected graphs of bounded degree with their path metric are the basic discrete metric spaces of bounded geometry in coarse geometry.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ExpanderConstructions §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExpanderConstructions); [RamanujanGraphs §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RamanujanGraphs).  
 Needed by 1 paper (not checked):
 
 - [Anthony Genevois, Romain Tessera, *Asymptotic geometry of lamplighters over one-ended groups*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01278-w): as Graph of bounded degree (general)
@@ -37,6 +40,7 @@ Also: Affine Grassmannian; AGr_k(V); Space of affine k-flats.
 AGr_k(V) is the set of k-dimensional affine subspaces of a finite-dimensional real vector space V, a smooth manifold fibred over Gr_k(V) by taking directions, with fibre V/E. With a Euclidean structure it is the bundle of pairs (E,y), E∈Gr_k(V), y∈E^⊥, representing y+E; it is not the affine Grassmannian of loop groups.
 
 Built on: Grassmannian.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegralGeometryOfConvexBodies §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies) (narrower); [IntegralGeometryOfConvexBodies §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Affine Grassmannian (affine k-flats in a Euclidean space)
@@ -46,6 +50,7 @@ Needed by 1 paper (not checked):
 Also: Green's function; Positive Green function; Minimal positive Green function.  
 For a Riemann surface X and pole ζ, the Green function g(·,ζ) is the smallest positive harmonic function on X∖{ζ} which, in a chart at ζ, equals -log|z-ζ| plus a harmonic function. Equivalently it is the increasing limit of the Dirichlet Green functions of an exhaustion by relatively compact regular domains, and it exists exactly when that limit is finite.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ConformalMappingPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Green function (general Riemann surfaces)
@@ -56,6 +61,7 @@ Also: Green operator; Fibrewise Green operator; Δ^{−1}.
 On a closed connected Riemannian (or Kähler) manifold, the Laplacian is an isomorphism between smooth functions of zero mean, and the Green operator G=Δ^{−1} sends a mean-zero h to the unique mean-zero v with Δv=h; it is integration against the Green function and is extended by G(1)=0. For a smooth family of such manifolds, e.g. fibres of a submersion with fibrewise Ricci-flat metrics, it depends smoothly on the parameter.
 
 Built on: Complex Laplacian.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ComplexKahlerGeometry §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [ComplexHessianEquations §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower); [ComplexKahlerGeometry §5.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hans-Joachim Hein, Man-Chun Lee, Valentino Tosatti, *Collapsing immortal Kähler-Ricci flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10): as Green operator (fibrewise on Calabi–Yau fibres, complex Laplacian normalization)
@@ -66,6 +72,7 @@ Also: Ideal boundary of a hyperbolic group; Boundary at infinity of a hyperbolic
 For a proper geodesic Gromov-hyperbolic metric space X, its Gromov boundary ∂X is the set of geodesic rays modulo finite Hausdorff distance (equivalently, sequences converging at infinity modulo the Gromov-product relation), topologized so that X∪∂X is compact. For a hyperbolic group Γ, ∂Γ is the boundary of a Cayley graph, well defined up to Γ-equivariant homeomorphism because quasi-isometries extend to boundary homeomorphisms; for a closed hyperbolic surface group it is a circle with a Γ-invariant cyclic order.
 
 Built on: Quasi-isometric embedding.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [TeichmullerGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry); [ArithmeticFuchsianGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticFuchsianGroups); [CATZeroSpaces §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CATZeroSpaces).  
 Needed by 1 paper (not checked):
 
 - [Olivier Guichard, François Labourie, Anna Wienhard, *Positivity and representations of surface groups*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10022): as Gromov boundary (surface groups, identified with ∂ℍ² with cyclic order)
@@ -76,6 +83,7 @@ Also: Random group at density d; Density model; G_{S,d,L}.
 Fix a finite set S with k≥2 elements and a density d∈(0,1). For each length L a random group at density d is ⟨S|R_L⟩, where R_L consists of about (2k−1)^{dL} relators drawn independently and uniformly from the freely reduced words of length L over S^±; variants use cyclically reduced words, or |S^±|^{dL} samples from all |S^±|^L words. Properties are studied as L→∞; in the reduced model random groups are w.o.p. infinite hyperbolic for d<1/2 and trivial or Z/2 for d>1/2 (Gromov).
 
 Built on: With overwhelming probability.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Zachary Munro, *Random groups are not n-cubulated*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0031): as Gromov density model of random groups (plain words) (plain words: |S^±|^{dL} uniform samples among all words of length L); Gromov density model of random groups (reduced words) (reduced words: about (2k−1)^{dL} freely reduced words)
@@ -86,6 +94,7 @@ Also: Ball capacity; Lower capacity.
 The Gromov width of a symplectic manifold or subset A is sup{πr²: the ball B(r) of radius r embeds symplectically into A}; in the relative version on C^n, embeddings are restrictions of symplectomorphisms of C^n. By Gromov's non-squeezing theorem it is a normalized capacity, and it is the smallest one.
 
 Built on: Symplectic capacity; Symplectomorphism.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Gromov width (relative version on open subsets of C^n)
@@ -96,6 +105,7 @@ Also: Gromov hyperbolization; Cylinder construction; G(K).
 Gromov's hyperbolization of simplicial complexes is defined inductively: G(Δ¹)=Δ¹, and G(Δ^n) is obtained from G(∂Δ^n)×[−1,1] by identifying (u,1)∼(u,−1) for u in one closed half-space U determined by a reflection of G(∂Δ^n), with a map to Δ^n extending the boundary map by coning over a collar. For a foldable n-dimensional simplicial complex K, G(K) is the fibred product of its folding K→Δ^n with G(Δ^n)→Δ^n.
 
 Built on: Hyperbolization procedure; Foldable complex; Complex of simplices.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as Gromov's cylinder construction (foldable simplicial complexes)
@@ -106,6 +116,7 @@ Also: Category of elements of a diagram; Semiorthogonal gluing of a diagram; Gro
 For a functor F:I→Cat, its Grothendieck construction has objects (i,a) with a∈F(i) and morphisms (i,a)→(j,b) the pairs of u:i→j and F(u)(a)→b. For a strict poset-indexed diagram of A∞ (or dg) categories C_σ with transition functors F_{στ}, the linear version has objects (σ,A), morphism complexes hom_{C_τ}(F_{στ}A,B) from (σ,A) to (τ,B) when σ≤τ and 0 otherwise, and higher operations applying transition functors along increasing chains; it is a semiorthogonal gluing of the C_σ.
 
 Built on: A∞ category; A∞ functor.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Grothendieck construction of A∞ categories (strict poset-indexed diagrams of A∞ categories (linear version))

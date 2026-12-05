@@ -7,6 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Grading structure; Graded surface.  
 A line field on a surface S (possibly with marked points or punctures removed) is a continuous section of the projectivized tangent bundle P(TS), i.e. a continuous choice of an unoriented real tangent line at each point. A graded surface is a surface with a line field, used as grading structure for immersed curves and for Z-graded Fukaya categories of surfaces.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Line field (on S∖M, as grading structure for immersed curves)
@@ -17,6 +18,7 @@ Also: Linear part; Λ_Q; Goodwillie linearization of a quadratic functor.
 For a quadratic functor Q:C^op→Sp with symmetric bilinear part B_Q, the linear part is the exact functor Λ_Q(X)=cofib(B_Q(X,X)_{hC₂}→Q(X)), the map being the canonical one from the homotopy orbits of the diagonal of the bilinear part. Q is recovered as the pullback of Λ_Q(X)→B_Q(X,X)^{tC₂}←B_Q(X,X)^{hC₂}, and this classification of quadratic functors by (B_Q,Λ_Q, Λ_Q→B_Q^{tC₂}) is unique up to equivalence.
 
 Built on: Quadratic functor; Symmetric bilinear functor; Homotopy orbit; Tate construction; Homotopy cartesian square.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Fabian Hebestreit, Wolfgang Steimle, Yonatan Harpaz, *Stable moduli spaces of Hermitian forms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10032): as Linear part (general reduced quadratic functors on small stable ∞-categories)
@@ -27,6 +29,7 @@ Also: Geometric representation; Tits representation; Tits cone; Realization of W
 For a Coxeter system (W,S), a linear reflection representation is a faithful representation W→GL(V) on a finite-dimensional real vector space in which each s∈S acts as a linear reflection, together with a W-invariant open convex cone Ω (the interior of the Tits cone) on which W acts properly discontinuously with a closed polyhedral-cone fundamental chamber bounded by the reflection hyperplanes. Tits' geometric representation on R^S, with B(e_s,e_t)=−cos(π/m_st) and s acting by v↦v−2B(e_s,v)e_s (Tits cone taken in the dual), is the standard example; spherical, Euclidean and hyperbolic types recover reflection actions on a sphere, an affine space and a hyperbolic space.
 
 Built on: Real hyperbolic space.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RootSystems §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower); [RootSystems §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower); [KacMoody §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Linear reflection representation of a Coxeter group (faithful reflection representations with invariant cone, in spherical, Euclidean and hyperbolic types)
@@ -37,6 +40,7 @@ Also: Harish-Chandra–Howe local character expansion; Local character expansion
 For an admissible representation π of a reductive p-adic group G (characteristic zero, or under suitable hypotheses in positive characteristic), there are unique constants c_O(π), indexed by the nilpotent G(F)-orbits O in g, such that Θ_π(exp X)=Σ_O c_O(π)μ̂_O(X) for regular semisimple X in a sufficiently small neighbourhood of 0, equivalently Θ_π(f)=Σ_O c_O(π)μ̂_O(f∘exp) for f supported near 1. The coefficients depend on the normalizations of the orbital measures, the additive character and the pairing.
 
 Built on: Harish-Chandra character; Orbital integral; Fourier transform on a p-adic vector space; Nilpotent orbit; Matrix logarithm near the identity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Local character expansion coefficient (coefficients for p-adic U_7, with exp or the Cayley chart near 1)
@@ -56,6 +60,7 @@ Also: L-local stable ∞-category; L-local category; Cat_perf^L.
 For a localization L of spectra (for example a Bousfield localization), a small idempotent-complete stable ∞-category C is L-local if all its mapping spectra map_C(X,Y) are L-local. The L-local ones form a full subcategory of Cat_perf.
 
 Built on: Infinity-category of idempotent-complete stable infinity-categories; Mapping spectrum; Bousfield localization; Stable infinity-category; Idempotent completion.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Shay Ben-Moshe, Shachar Carmeli, Tomer Schlank, Lior Yanovski, *Descent and cyclotomic redshift for chromatically localized algebraic 𝐾-theory*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1052): as Local stable ∞-category (L=L_n^f (finite chromatic localization))
@@ -66,6 +71,7 @@ Also: Local system; ∞-categorical local system; Parametrized object; Local sys
 For a space A (viewed as an ∞-groupoid) and an ∞-category C, a C-valued local system on A is a functor A→C; its global sections are lim_A and its colimit colim_A plays the role of homology. A local system of modules over an algebra-valued local system R:A→Alg(C) assigns to each point a an R(a)-module with coherent transport; for A=BG a local system is an object with a coherent G-action.
 
 Built on: Spectrum with group action; Homotopy colimit; Module spectrum.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Local system (local systems of objects and of modules over varying coefficients)
@@ -76,6 +82,7 @@ Also: Reflective localization; Exact localization; Idempotent monad.
 A localization of a category or ∞-category C is an endofunctor L with a natural transformation η:id→L such that Lη and ηL:L→LL agree and are equivalences; equivalently L is the composite of the inclusion of a reflective full subcategory (the L-local objects) with its left adjoint. In the stable or triangulated setting L is exact, its acyclics are the X with LX≃0, and the local objects are those right orthogonal to all acyclics.
 
 Built on: Stable infinity-category.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [EnhancedDerivedSheaves §E3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [BordismFormalGroups §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Localization (exact localizations of stable ∞-categories, with their acyclics)
@@ -86,6 +93,7 @@ Also: Inverting a homotopy element; R[x^{-1}]; Telescope localization of a ring 
 For an E_n-ring spectrum R with n≥2 (or x central) and x∈π_kR, the localization R[x^{−1}] is the R-algebra universal among those in which x becomes invertible; its underlying spectrum is the telescope colim(R→Σ^{−k}R→Σ^{−2k}R→⋯) of multiplication by x, so π_*R[x^{−1}]=(π_*R)[x^{−1}]. It is again an E_n-ring (E∞ if R is).
 
 Built on: E-n ring spectrum; Telescope spectrum; Stable homotopy group.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeneralizedCohomology §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hood Chatham, Jeremy Hahn, Allen Yuan, *Wilson spaces, snaith constructions, and elliptic orientations*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01239-3): as Localization of a ring spectrum at a homotopy element (E_n-rings, n≥2, and E∞-rings)
@@ -94,6 +102,7 @@ Needed by 1 paper (not checked):
 
 A group is locally indicable if every nontrivial finitely generated subgroup admits a surjective homomorphism onto the infinite cyclic group Z.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Locally indicable group (general)
@@ -104,6 +113,7 @@ Also: Short root; Long simple restricted root.
 In an irreducible reduced root system with a W-invariant inner product, either all roots have the same length or there are exactly two lengths; in the latter case (types B_n, C_n, F_4, G_2) the roots of greater length are long and the others short, and simple roots are classified accordingly. In a nonreduced system of type BC_n there are three root lengths and the convention must be stated.
 
 Built on: Restricted root system; Simple root.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RootSystems §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Guichard, Anna Wienhard, *Generalizing Lusztig’s total positivity*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01303-y): as Long root (restricted root systems, inner product from the Killing form; Θ the long simple roots)
@@ -114,6 +124,7 @@ Also: ΩC; Endomorphism category of the tensor unit; End_C(I).
 For a monoidal bicategory C with unit I, ΩC=End_C(I) is the category of 1-endomorphisms of I and 2-morphisms between them; composition and ⊠ give it a braided monoidal structure (Eckmann–Hilton), which is symmetric when C is braided.
 
 Built on: Monoidal bicategory; Braided monoidal bicategory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Endomorphism category of the tensor unit (ΩZ(ΣB), identified with the Müger centre of B)

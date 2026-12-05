@@ -826,6 +826,7 @@ Also: Collection of local specifications; Local conditions.
 For a degree n, a collection of local specifications is a family Σ=(Σ_v) indexed by the places of Q (or of a number field), each Σ_v a nonempty set of isomorphism classes of étale degree-n Q_v-algebras. It is acceptable if for all sufficiently large primes p, Σ_p contains at least every étale algebra with p² not dividing its discriminant (some authors require all étale algebras). Fields K with K⊗Q_v∈Σ_v for all v form the associated family.
 
 Built on: Local field; Place of a global field.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticStatisticsPartV §Acceptable local specifications for cubic orders](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartV) (narrower); [ArithmeticStatisticsPartI §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartI) (wider).  
 Needed by 1 paper (not checked):
 
 - [Arul Shankar, Anders Södergren, Nicolas Templier, *Central values of zeta functions of non-Galois cubic fields*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01373-6): as Finite collection of local specifications (cubic étale algebras; Σ_p is everything for large p)

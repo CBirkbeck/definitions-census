@@ -484,6 +484,7 @@ Also: Hyperuniform point process; Superhomogeneity; Hyperuniform point set; Hype
 A stationary point process in ℝ^d is hyperuniform if the variance of the number of points in a ball of radius R is o(R^d) as R → ∞, i.e. grows more slowly than the volume; under integrability of the pair correlation this is equivalent to vanishing of the structure factor at the origin. Finite-volume versions require the same along sequences of bulk windows, and stronger classes require O(R^{d−1}).
 
 Built on: Point process; Stationary point process.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Thomas Leblé, *The two-dimensional one-component plasma is hyperuniform*, Duke Mathematical Journal 175 (2026), no. 5](https://doi.org/10.1215/00127094-2025-0036): as Hyperuniformity (finite-volume 2D plasma: Var of counts in bulk disks D(x_N,R_N) is o(R_N²) for every R_N → ∞; not the O(R_N) class)
@@ -494,6 +495,7 @@ Needed by 2 papers (not checked):
 Also: M^eq; Imaginary sort; Eq-expansion; Elimination of imaginaries.  
 For a structure M, M^eq is the many-sorted expansion with, for each ∅-definable equivalence relation E on some M^n, a new sort M^n/E and the quotient map M^n → M^n/E. Elements of the new sorts are imaginaries, and definable sets, types and closures can be taken in M^eq. A theory eliminates imaginaries if every imaginary is interdefinable with a tuple from the home sort.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LogicAndDefinabilityInNumberTheory §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Imaginary expansion (sorts D/E for definable equivalence relations on definable sets, with induced relations)
@@ -505,6 +507,7 @@ Also: Infinite renormalizability; Infinitely renormalizable diffeomorphism.
 A map f is infinitely renormalizable if it admits a nested sequence of renormalization domains D₁ ⊋ D₂ ⊋ ⋯ whose periods tend to infinity. In one-dimensional dynamics the domains are restrictive intervals around the critical point; for dissipative disk maps they are periodic disks, usually required to be trapped by their return maps.
 
 Built on: Renormalization domain; Trapping region.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Infinite renormalizability (nested attracting (trapped) periodic topological disks of a dissipative disk embedding with unbounded periods)
@@ -527,6 +530,7 @@ Also: cone field; stable cone field; unstable cone field; cone criterion.
 A cone field on a set U⊆M assigns to each x a closed cone C(x)⊆T_xM, typically C(x)={v₁+v₂∈E(x)⊕F(x): ‖v₁‖≤γ‖v₂‖} for a continuous splitting and γ>0. An unstable cone field is forward invariant if Df_x(C(x))⊆int C(f(x))∪{0} whenever x,f(x)∈U, and uniformly expanding if ‖Dfᵐv‖≥μ‖v‖ for some μ>1 and v∈C(x); stable cone fields are the corresponding notions for f⁻¹. Invariant expanding/contracting cone fields on a neighbourhood characterise hyperbolicity (and domination) of invariant sets in it.
 
 Built on: Tangent distribution; Hyperbolic set.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism); [HyperbolicDynamicsAndThermodynamicFormalism §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism).  
 Needed by 2 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Invariant cone field (continuous cones on a neighbourhood of a hyperbolic set, strictly invariant with uniform expansion/contraction; narrower strong cones C^ss, C^uu)
@@ -548,6 +552,7 @@ Also: KPZ equation; Hopf–Cole solution; Cole–Hopf solution.
 The KPZ equation ∂_t h = ½∂_x²h + ½(∂_x h)² + ξ, with space-time white noise ξ on ℝ_+ × ℝ, is classically ill-posed. Its Hopf–Cole solution is h = log z, with z the mild solution of the multiplicative stochastic heat equation ∂_t z = ½∂_x²z + zξ (Bertini–Giacomin); formally it solves KPZ with an infinite renormalisation constant. Initial data z₀ = δ₀ is called narrow wedge, and the coefficients of the terms vary between conventions.
 
 Built on: Mild solution of the stochastic heat equation.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Jeremy Quastel, Alejandro Ramírez, Bálint Virág, *KPZ fluctuations in the planar stochastic heat equation*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0058): as KPZ equation (Hopf–Cole solution, used only through its one-point law)
@@ -558,6 +563,7 @@ Needed by 2 papers (not checked):
 Also: Line-ensemble last passage percolation; Brownian last passage percolation; f[(x,k) → (y,1)].  
 For continuous functions f₁, f₂, … on ℝ, indices k ≥ ℓ and x ≤ y, the last passage value is f[(x,k) → (y,ℓ)] = sup over x = t_k ≤ t_{k−1} ≤ ⋯ ≤ t_{ℓ−1} = y of Σ_{i=ℓ}^k (f_i(t_{i−1}) − f_i(t_i)), the largest total increment collected by a path that runs along line i on [t_i, t_{i−1}] and jumps from line k up to line ℓ. With independent Brownian motions as lines this is Brownian last passage percolation.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Last passage value across a line ensemble (paths ending on the top line, ℓ = 1)
@@ -568,6 +574,7 @@ Needed by 2 papers (not checked):
 Also: LCD; Essential least common denominator.  
 For v ∈ ℝⁿ and parameters α, γ ∈ (0,1), the (essential) least common denominator is LCD_{α,γ}(v) = inf{θ > 0 : dist(θv, ℤⁿ) < min(γ‖θv‖₂, α)}; it measures arithmetic structure of v, and small-ball probabilities of Σ v_i ξ_i decay like 1/LCD. Variants change the threshold (e.g. √(αn) in place of α) or use a non-strict inequality.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Marcelo Campos, Matthew Jenssen, Marcus Michelen, Julian Sahasrabudhe, *The least singular value of a random symmetric matrix*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2023.29): as Least common denominator (threshold min(γφ‖v‖₂, √(αn)) with non-strict inequality)
@@ -590,6 +597,7 @@ Also: Path length; e-length; |γ|_e; Induced length of a curve.
 For a directed metric e of positive sign and a path γ: [a,b] → X, the length is |γ|_e = sup over partitions a = r₀ < ⋯ < r_k = b of Σ_i e(γ(r_{i−1}), γ(r_i)), which is at least e(γ(a), γ(b)); for a metric this is the usual length of a curve. For a directed metric of negative sign on space-time and a time-parametrized path γ: [s,t] → ℝ one takes the infimum of Σ_i e(γ(r_{i−1}), r_{i−1}; γ(r_i), r_i) instead, which is at most e(γ(s), s; γ(t), t).
 
 Built on: Directed metric.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Path length in a directed metric (negative-sign directed metrics on space-time, infimum over partitions)
@@ -600,6 +608,7 @@ Needed by 2 papers (not checked):
 Also: lift to the universal cover; lift of a torus map; lift of a circle map.  
 Given a covering p:X̃→X and a continuous map f:X→X, a lift of f is a continuous F:X̃→X̃ with p∘F=f∘p. For the universal cover of a connected, locally path-connected space, lifts exist and any two differ by a deck transformation; for f:𝕋^d→𝕋^d homotopic to the identity and p:ℝ^d→𝕋^d, a lift has the form F(x)=x+φ(x) with φ ℤ^d-periodic, unique up to adding an integer vector.
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MathematicalBilliards §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Marlies Gerber, Philipp Kunde, *Non-classifiability of ergodic flows up to time change*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01312-x): as Lift of a torus map (maps of T² homotopic to the identity, lifts to ℝ²)
@@ -611,6 +620,7 @@ Also: limit set; Λ_Γ; limit set of a Kleinian group; Limit set of a Kleinian g
 For a discrete group Γ of isometries of a proper Gromov hyperbolic space X (e.g. a rank one symmetric space), the limit set Λ_Γ⊆∂X is the set of accumulation points in ∂X of an orbit Γo; it does not depend on o and is closed and Γ-invariant.
 
 Built on: Gromov hyperbolic space; Rank one symmetric space of noncompact type.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FuchsianOrbifoldsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Limit set (discrete subgroups of Isom(H^d_K))
@@ -622,6 +632,7 @@ Also: attractor; IFS attractor; Hutchinson attractor.
 For a finite iterated function system of continuous maps v_j:D→D of a compact set D, the limit set is Λ=⋂_{m≥1}⋃_{|σ|=m}v_σ(D), a nonempty compact set with Λ=⋃_jv_j(Λ). If all v_j are contractions it is the unique nonempty compact set with this property and does not depend on D; for countable systems one uses the image of the coding map instead.
 
 Built on: Iterated function system.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FractalGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower); [FractalGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower); [ProbabilisticAndMetricNumberTheoryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheoryPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Polina L. Vytnova, Caroline L. Wormell, *Hausdorff dimension of the Apollonian gasket*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01311-y): as Limit set of an iterated function system (finite families of self-maps of a compact domain, no uniform contraction)
@@ -654,6 +665,7 @@ Also: Locally rigid action; KAM-rigidity; Tame local rigidity.
 A smooth action ρ of a finitely generated group Γ on a manifold M is locally rigid if every smooth action η that is sufficiently C^∞-close to ρ on a generating set is smoothly conjugate to ρ: there is a diffeomorphism h with h ∘ ρ(g) ∘ h⁻¹ = η(g) for all g ∈ Γ. Variants restrict the perturbations (e.g. volume-preserving), allow conjugacy up to an automorphism of Γ or a translation, or require tame estimates on h (KAM-type rigidity).
 
 Built on: Diffeomorphism; Cᵏ topology.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damjanović, Bassam Fayad, Maria Saprykina, *KAM-rigidity for parabolic affine Abelian actions*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01415-7): as Local rigidity of a group action (ℤ^k-actions on 𝕋^d, C^∞ topology on generators; the instance's theorems use tame KAM-rigidity under volume-preserving perturbations)
@@ -663,6 +675,7 @@ Needed by 2 papers (not checked):
 
 A smooth action of a Lie group H on a manifold X is locally free if every stabiliser is discrete, equivalently the infinitesimal action 𝔥→T_xX, Y↦d/dt|₀ exp(tY)·x, is injective at every x. The orbits are then immersed submanifolds of dimension dim H forming a foliation, the orbit foliation.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [HamiltonianReduction §R3.0e](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction); [SmoothBundlesConnections §B1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections); [FoliationCStarAlgebras §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Locally free action (general)
@@ -686,6 +699,7 @@ Also: marking; marked surface; H_m(r).
 Fix a compact model surface S of genus g with a set Σ of k labelled points. A marking of a translation surface M of the same type is a label-preserving homeomorphism φ: (S,Σ)→(M,Σ_M). Markings (M,φ), (M′,φ′) are equivalent if some translation equivalence h: M→M′ makes h∘φ isotopic to φ′ relative to Σ. A marked translation surface is an equivalence class; forgetting the marking maps H_m(r) onto the stratum H(r).
 
 Built on: Translation surface; Translation equivalence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Marked translation surface (general, labelled singularities)
@@ -696,6 +710,7 @@ Needed by 2 papers (not checked):
 Also: Markov family; time-homogeneous Markov process; transition function; Markov semigroup.  
 A time-homogeneous Markov process on a measurable state space S is a family (P^z)_{z∈S} of probability measures on a path space (e.g. continuous or càdlàg paths) such that z↦P^z(A) is measurable, X₀=z P^z-a.s., and P^z(X_{s+·}∈A | ℱ_s)=P^{X_s}(A) almost surely for all s≥0 and measurable A (Markov property). Its transition kernels P_t(z,·)=P^z(X_t∈·) form a semigroup (Chapman–Kolmogorov).
 
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StochasticCalculus §6.1 restart](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower); [MarkovChainsAndRenewal §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainsAndRenewal) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Markov process (continuous paths in a non-Hausdorff topological state space with its Borel σ-algebra)
@@ -707,6 +722,7 @@ Also: mass scalar product; mass metric; kinetic metric.
 On (ℝ^d)^N with masses m_i>0 the mass inner product is ⟨x,y⟩_M=∑_im_i⟨r_i,s_i⟩, i.e. given by M=diag(m₁I_d,…,m_NI_d), with norm ‖x‖_M; the kinetic energy of a motion is ½‖ẋ‖²_M. The centred configuration space is the M-orthogonal complement of the diagonal translations.
 
 Built on: Configuration space of the N-body problem.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Davide Polimeni, Susanna Terracini, *On the existence of minimal expansive solutions to the \(N\)-body problem*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01289-7): as Mass inner product (on the centred configuration space)
@@ -718,6 +734,7 @@ Also: Base polytope; Basis polytope; Matroid polytope.
 For a matroid M on a finite set E, P(M) = conv{e_B : B a basis of M} ⊆ ℝ^E, where e_B is the indicator vector of B. Its edges are parallel to vectors e_i − e_j (Gelfand–Goresky–MacPherson–Serganova), and its dimension is |E| minus the number of connected components of M.
 
 Built on: Convex polytope.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MatroidOptimization §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Base polytope (with its affine dimension d(M))
@@ -729,6 +746,7 @@ Also: Matroid decomposition; Matroid polytope subdivision.
 A matroid subdivision of a matroid M on E is a polyhedral subdivision of the base polytope P(M) all of whose cells are base polytopes P(N) of matroids N on E. Equivalently it is a polyhedral subdivision of P(M) in which every edge of every cell is parallel to some e_i − e_j.
 
 Built on: Matroid base polytope; Polyhedral subdivision.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Matroid subdivision (internal cells and dimensions inherited from the polytopes)
@@ -739,6 +757,7 @@ Needed by 2 papers (not checked):
 Also: Maximum vertex degree; Δ(H).  
 The degree of a vertex v of a hypergraph H is the number of edges containing v, and the maximum degree Δ(H) is the maximum of the vertex degrees (0 for an edgeless hypergraph).
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GraphColouring §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphColouring); [LaplacianEigenvaluesOfGraphs §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LaplacianEigenvaluesOfGraphs).  
 Needed by 2 papers (not checked):
 
 - [Nicholas A. Cook, Amir Dembo, Huy Tuan Pham, *Regularity method and large deviation principles for the Erdős–Rényi hypergraph*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0029): as Maximum vertex degree (uniform hypergraphs with nonempty edge sets)
@@ -773,6 +792,7 @@ Also: measure-preserving system; commuting measure-preserving system; measure-pr
 A measure-preserving action of a locally compact second countable group G on a measure space (X,μ) is an action (g,x)↦T_gx that is jointly measurable G×X→X with each T_g preserving μ. For G=ℤ^l this amounts to l commuting invertible measure-preserving maps T₁,…,T_l; for G=ℝ it is a measure-preserving flow (T_t) with T_{t+s}=T_t∘T_s.
 
 Built on: Standard probability space.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalErgodicTheory §Actions and flows](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (wider); [ClassicalErgodicTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nikos Frantzikinakis, Borys Kuca, *Joint ergodicity for commuting transformations and applications to polynomial sequences*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01313-w): as Commuting measure-preserving system (ℤ^l given by an ordered family of commuting invertible maps on a regular probability space)
@@ -784,6 +804,7 @@ Also: Multiplicative stochastic heat equation; Itô solution of the SHE; Fundame
 For space-time white noise ξ on ℝ_+ × ℝ, ν, β > 0 and an initial finite measure z₀, a mild solution of ∂_t z = (ν/2)∂_x² z + β z ξ is a predictable random field z on (0,T] × ℝ with z(t,x) = ∫ p_t(x−y) z₀(dy) + β ∫₀ᵗ∫ p_{t−s}(x−y) z(s,y) ξ(ds,dy) a.s. for each (t,x). Here p is the heat kernel of (ν/2)∂_x² and the integral is Walsh's. With z₀ = δ_{x₀} at time t₀ (narrow wedge) one obtains the point-to-point partition function z(x₀,t₀; x,t).
 
 Built on: Walsh stochastic integral; Gaussian white noise.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Jeremy Quastel, Alejandro Ramírez, Bálint Virág, *KPZ fluctuations in the planar stochastic heat equation*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0058): as Mild solution of the one-dimensional stochastic heat equation (1+1 dimensions, delta initial data, parameters ν and β, four-parameter field z(x₀,t₀;x,t))
@@ -794,6 +815,7 @@ Needed by 2 papers (not checked):
 Also: Integral model; Model of a line bundle; Model of a variety over a discrete valuation ring; Model; SNC model; Model metric; Metric induced by a model; Standard metric on O(1).  
 For a projective variety X over the fraction field K of a valuation ring or Dedekind domain R, a model of X is a flat projective R-scheme 𝒳 with an isomorphism of its generic fibre with X; a model of a line bundle L (or of L^e for some e ≥ 1) is a line bundle on 𝒳 restricting to L (resp. L^e). Over a number field one uses models over O_K or over the ring of integers away from finitely many places.
 
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RelativeJacobiansAndIntegralCurveModels §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativeJacobiansAndIntegralCurveModels) (narrower); [TropicalAndBerkovichArithmetic §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [StableReduction §A model carries its generic-fibre identification.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower); [TropicalAndBerkovichArithmetic §0.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArithmeticDynamics §4.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Model of a variety (flat projective models over valuation rings or over O_K away from finitely many primes, with models of L or L^e); Model metric (models of L^e over valuation rings and the standard metric on O(1))
@@ -817,6 +839,7 @@ Also: Floquet multiplier; characteristic multiplier; multiplier; Floquet multipl
 For a periodic point p of least period n of a C¹ map f, the multipliers of its orbit are the eigenvalues, with algebraic multiplicity, of Dfⁿ(p); they do not depend on the chosen orbit point. For a periodic orbit of a C¹ flow they are the eigenvalues of the derivative at p of the Poincaré (first-return) map of a transverse section through p, i.e. of the time-T derivative acting on T_pM/ℝX(p), the trivial multiplier 1 of the flow direction being omitted.
 
 Built on: First return map.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticDynamics §2.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ArithmeticDynamics §0.33](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Multiplier (eigenvalues of the derivative of the return map at a periodic point; transverse return map for flows)
@@ -862,6 +885,7 @@ Needed by 2 papers (not checked):
 Also: Gravitational N-body problem; Planetary N-body problem; Planetary regime.  
 For N bodies with positive masses m_j at pairwise distinct positions x_j ∈ ℝ^d (usually d = 3) and gravitational constant 1, the Newtonian N-body problem is the system ẍ_j = Σ_{i≠j} m_i(x_i − x_j)/|x_i − x_j|³. Equivalently it is the Hamiltonian system of H(x,y) = Σ_j |y_j|²/(2m_j) − Σ_{i<j} m_i m_j/|x_i − x_j|, y_j = m_j ẋ_j, on the collision-free phase space. In the planetary regime one mass m₀ (the sun) is fixed and the others are m_j = ρ m̃_j with fixed m̃_j > 0 and ρ → 0⁺.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 2 papers (not checked):
 
 - [Andrew Clarke, Jacques Fejoz, Marcel Guardia, *Why are inner planets not inclined?*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00151-z): as Newtonian N-body problem (four bodies in ℝ³, Hamiltonian form on the collision-free phase space); Planetary regime (planetary regime: m₀ fixed, m_j = ρm̃_j with ρ → 0⁺, hierarchical semimajor axes chosen independently of small ρ)
@@ -872,6 +896,7 @@ Needed by 2 papers (not checked):
 Also: compact nilmanifold; s-step nilmanifold.  
 A nilmanifold is a quotient X=G/Γ of a finite-dimensional real nilpotent Lie group G by a discrete cocompact subgroup Γ; it is s-step if G has nilpotency class at most s. G acts on X by left translations, and with the Haar probability these translations give nilsystems.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ComplexKahlerGeometry §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry); [ArithmeticLocallySymmetricSpaces §ALS.2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces); [NilpotentLieHeightsAndFiltrations §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentLieHeightsAndFiltrations).  
 Needed by 2 papers (not checked):
 
 - [Nikos Frantzikinakis, Borys Kuca, *Joint ergodicity for commuting transformations and applications to polynomial sequences*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01313-w): as Nilmanifold (no connectedness or simple connectedness of G assumed)

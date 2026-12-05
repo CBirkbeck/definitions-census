@@ -146,6 +146,7 @@ Also: Perfect form.
 A positive definite quadratic form Q on R^g is perfect if it is determined up to scaling by its set of minimal vectors, equivalently if the rank-one forms λλ^T, λ∈M_Q, span the space of symmetric matrices (of dimension g(g+1)/2).
 
 Built on: Minimal vector of a positive definite quadratic form.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LatticePackingsAndPerfectForms §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (same); [LatticePackingsAndPerfectForms §Perfection and eutaxy.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (same).  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Perfect quadratic form (general)
@@ -156,6 +157,7 @@ Also: Graph Laplacian on H_1(G); Laplacian quadratic form Λ_G; Tropical period 
 For a finite multigraph G with edge variables or lengths x_e, give Z^{E_G} the diagonal form ⟨e,e′⟩=δ_{e,e′}x_e; its restriction to the cycle space H_1(G;Z) is a quadratic form Λ_G with coefficients in Z[x_e], the period matrix of the metric graph. For positive lengths it is positive definite on H_1 (semi-definite with rational kernel when lengths may vanish), and det Λ_G is the Kirchhoff (first Symanzik) graph polynomial.
 
 Built on: First Betti number of a graph; Multigraph.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [NeronModelsAndSemistableAbelianVarieties §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Graph Laplacian (formal and metric edge variables)
@@ -176,6 +178,7 @@ Needed by 1 paper (not checked):
 Also: Survival to the E_r-page; d_r-cycle; d_r(x)=y on E_2-classes.  
 In a spectral sequence (E_r,d_r)_{r≥2}, x∈E_2 survives to E_r if d_2x=0, the class of x in E_3 has d_3=0, and so on through d_{r−1}, so that x defines a class [x]∈E_r; it is a permanent cycle if it survives to every page. For x,y∈E_2, 'd_r(x)=y' means both survive to E_r and d_r[x]=[y], and 'y is non-zero' is meant in E_r.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpectralSequencesAndConvergence §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpectralSequencesAndConvergence) (same); [SpectralSequencesAndConvergence §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpectralSequencesAndConvergence) (same).  
 Needed by 1 paper (not checked):
 
 - [Robert Burklund, Zhouli Xu, *The Adams differentials on the classes \(h_{j}^{3}\)*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01298-6): as Survival of a class to the E_r-page (Adams spectral sequence of the sphere)
@@ -185,6 +188,7 @@ Needed by 1 paper (not checked):
 Also: Linearization of a G-set; k[X]; k(X).  
 For a group G, a commutative ring k and a G-set X, the permutation module k(X) is the free k-module on X with G acting by permuting the basis; a kG-module is a permutation module if it is isomorphic to some k(X). Linearization takes disjoint unions to direct sums and products of G-sets to tensor products over k.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [CohomologyOfGroups §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CohomologyOfGroups); [SchurWeyl §Layer 1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl); [PolynomialGaloisGroupsPartIII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolynomialGaloisGroupsPartIII).  
 Needed by 1 paper (not checked):
 
 - [Paul Balmer, Martin Gallauer, *The geometry of permutation modules*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01350-z): as Permutation module (finite group over a field of characteristic p; finitely generated and arbitrary permutation modules)
@@ -194,6 +198,7 @@ Needed by 1 paper (not checked):
 Also: Strict symmetric monoidal category; Small permutative category.  
 A permutative category is a symmetric monoidal category whose tensor product ⊕ is strictly associative and strictly unital (unit 0), with symmetry π_{u,u′}: u ⊕ u′ ≅ u′ ⊕ u satisfying π_{u′,u}π_{u,u′} = id, π_{u,0} = π_{0,u} = id and (π_{u,u″} ⊕ id)(id ⊕ π_{u′,u″}) = π_{u⊕u′,u″}. Permutative (strict) functors preserve ⊕, 0 and π on the nose; every symmetric monoidal category is equivalent to a permutative one.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [StableHomotopyKTheory §4.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory); [GeneralizedCohomology §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology).  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Permutative category (small permutative categories with strict permutative functors)
@@ -204,6 +209,7 @@ Also: Coherent IC sheaf; Perverse-coherent intersection cohomology sheaf; Cohere
 For a perverse-coherent t-structure on D^b Coh^G(X), an orbit O and an irreducible G-equivariant vector bundle E on O, the coherent IC complex IC(O,E) is the unique simple object of the heart supported on the closure of O whose restriction to O is E[−p(O)] (Deligne's coherent intermediate extension). Every simple object of the heart has this form; in the G×G_m-equivariant setting a grading normalization is fixed.
 
 Built on: Perverse-coherent t-structure; Nilpotent orbit; Equivariant coherent sheaf; Levi subgroup; Grading shift.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Perverse-coherent intersection cohomology sheaf (nilpotent cone, middle perversity, bundles from irreducible representations of the reductive stabilizer)
@@ -214,6 +220,7 @@ Also: Picard group; K(h)-local Picard group; Pic_{K(n)}; Invertible spectrum; Pi
 In a symmetric monoidal (∞-)category (C,⊗,1) an object Z is invertible if Z⊗W≃1 for some W; the Picard group Pic(C) is the group of equivalence classes of invertible objects under ⊗, the π_0 of the Picard ∞-groupoid. For the K(n)-local category, with tensor L_{K(n)}(X∧Y) and unit L_{K(n)}S, this is Hopkins–Mahowald–Sadofsky's Pic_{K(n)}; homotopy classes of maps Z→A from invertible Z give Picard-graded homotopy π_Z(A).
 
 Built on: Bousfield localization; Morava K-theory; Monoidal infinity-category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [EnhancedDerivedSheaves §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hood Chatham, Jeremy Hahn, Allen Yuan, *Wilson spaces, snaith constructions, and elliptic orientations*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01239-3): as K(h)-local Picard group (K(h)-local spectra; Picard-graded homotopy and inverting Picard-graded elements)
@@ -224,6 +231,7 @@ Also: +-rational ring; Plus-rational singularities.
 A Cohen–Macaulay local domain (R,m,k) with char k>0 is +-rational if H^{dim R}_m(R)→H^{dim R}_m(S) is injective for every finite extension domain R⊆S (equivalently for S=R^+).
 
 Built on: Local cohomology; Absolute integral closure.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as +-rational ring (local domains with positive residue characteristic)
@@ -234,6 +242,7 @@ Also: Pointwise tensor product of functors; Objectwise monoidal structure.
 For an ∞-category A and a symmetric monoidal ∞-category C, the pointwise symmetric monoidal structure on Fun(A,C) has (F⊗G)(a)=F(a)⊗G(a), unit the constant functor at 1_C, and structure equivalences induced pointwise; its commutative algebras are functors A→CAlg(C). It differs from Day convolution, which uses a monoidal structure on A.
 
 Built on: Monoidal infinity-category.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [BordismFormalGroups §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Pointwise monoidal structure (local systems on a space with values in a symmetric monoidal ∞-category)
@@ -244,6 +253,7 @@ Also: Poisson scheme; Poisson morphism.
 A Poisson scheme over a field k is a k-scheme X with a k-bilinear Lie bracket {−,−} on O_X that is a derivation in each variable (Leibniz rule). A Poisson morphism is one whose comorphism preserves the brackets. A symplectic form ω on a smooth variety gives a Poisson bracket {f,g} = ω^{−1}(df,dg); sign conventions vary.
 
 Built on: Algebraic differential form.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [FormalConnectionsOpers §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [LieGroupoidsPoisson §G4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower); [LieGroupoidsPoisson §G4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Poisson variety (complex varieties with symplectic smooth locus; Poisson morphisms)
@@ -253,6 +263,7 @@ Needed by 1 paper (not checked):
 Also: Karp reduction; Polynomial-time mapping reduction.  
 A polynomial-time many-one reduction from a language A⊆Σ* to a language B⊆Γ* is a function f:Σ*→Γ* computable by a deterministic Turing machine in time polynomial in the input length such that x∈A iff f(x)∈B for every x.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SatisfiabilityComplexity §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatisfiabilityComplexity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as Polynomial-time many-one reduction (general)
@@ -274,6 +285,7 @@ Also: Pontryagin ring; Homology ring of an H-space; K-theoretic Pontryagin produ
 For an H-space X (for example a topological monoid or a loop space) with multiplication μ, and a multiplicative homology theory E with exterior product, the Pontryagin product on E_*(X) is E_*(X)⊗E_*(X) → E_*(X×X) → E_*(X), the second map induced by μ. For a double loop space, or for ΩK with K compact Lie, it is graded-commutative.
 
 Built on: Generalized homology; Equivariant Grothendieck group of coherent sheaves.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CohomologyOfGroups §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CohomologyOfGroups) (narrower); [ArithmeticKTheoryPartII §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticKTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Syu Kato, *Loop structure on equivariant $K$-theory of semi-infinite flag manifolds*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.2): as Pontryagin product on the K-group of the affine Grassmannian (equivariant K-homology of the affine Grassmannian ≃ ΩK, transported to an algebraic model in C(P)⊗CQ^∨)
@@ -284,6 +296,7 @@ Also: PDS; Rightmost subexpression; w_0-subexpression; Solid and hollow crossing
 For a word (s_{i_1},…,s_{i_m}) in the simple reflections of a Coxeter group and an element v, a subexpression for v is a sequence v_0 = e, v_1, …, v_m = v with v_k ∈ {v_{k-1}, v_{k-1}s_{i_k}}. It is positive distinguished if v_{k-1} < v_{k-1}s_{i_k} for every k, i.e. right multiplication by s_{i_k} never decreases length along the sequence; for a reduced word of w and v ≤ w such a subexpression exists and is unique (Marsh–Rietsch), and it is the rightmost reduced subexpression for v. The positions k with v_k = v_{k-1} are its solid (non-crossing) positions, used to index the open Deodhar torus.
 
 Built on: Demazure product; Weyl group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, Melissa Sherman-Bennett, *Braid variety cluster structures, II: general type*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01390-5): as Positive distinguished subexpression (w_0-subexpression of a double braid word with Demazure product w_0, built from the right by u_{c-1} = min(u_c, s^-_{i_c}u_c s^+_{i_c}); solid crossings J_β, |J_β| = m − ℓ(w_0))
@@ -326,6 +339,7 @@ Also: τ_{≤n}; Postnikov section; n-truncation.
 For a t-structure in homological indexing and an object X, the truncation τ_{≤n}X is the initial map from X to an object of C_{≤n}, sitting in a fiber sequence τ_{≥n+1}X→X→τ_{≤n}X with the connective cover; for spectra τ_{≤n}X keeps π_k for k≤n and kills π_k for k>n. For spaces (or objects of an ∞-topos) τ_{≤n} is the left adjoint to the inclusion of n-truncated objects, killing homotopy groups above n at every basepoint.
 
 Built on: t-structure; Connective cover.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianKTheoryOfPoincareCategories §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (same); [GeneralizedCohomology §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [StableHomotopyKTheory §3.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Postnikov truncation of a spectrum (truncations of spectra and of the space of units; τ_{≥0} recorded via the connective cover)
@@ -336,6 +350,7 @@ Also: Pre-Tannakian tensor category; Symmetric tensor category (Deligne).
 Over a field k, a pre-Tannakian category is a k-linear abelian symmetric monoidal category, with bilinear tensor product, in which every object has finite length, all Hom spaces are finite-dimensional, every object has a dual, and End(1)=k. Representation categories of affine group schemes and Deligne's interpolation categories Rep(S_t) for t not a natural number are examples, and objects have categorical dimensions in k.
 
 Built on: Monoidal infinity-category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [MotivesAndAlgebraicCycles §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nate Harman, Andrew Snowden, Noah Snyder, *The Delannoy category*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0012): as Pre-Tannakian category (including semisimple ones such as the Delannoy category)
@@ -346,6 +361,7 @@ Also: Standard presentation 2-complex.
 For a group presentation ⟨S|R⟩, the presentation complex has one vertex, one oriented loop for each generator and one face for each relator, attached along the closed edge path spelling it; its fundamental group is the presented group. Variants use cyclically reduced relators and subdivide so that the attaching maps are immersions.
 
 Built on: Combinatorial 2-complex.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ClassifyingSpaces §From Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassifyingSpaces); [AlgebraicTopology §8.8c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology); [FinitenessAndDualityOfGroups §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FinitenessAndDualityOfGroups).  
 Needed by 1 paper (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Presentation complex (one-relator ⟨S|w⟩, reduced cyclic attaching words, attaching circles immersed)
@@ -376,6 +392,7 @@ Also: Pretty good characteristic.
 A prime p is pretty good for a root datum (X,Φ,Y,Φ∨), or for a reductive group with that root datum, if for every subset Φ′⊆Φ the groups X/ZΦ′ and Y/ZΦ′∨ have no p-torsion; characteristic zero counts as pretty good. Pretty good primes are good, and the condition depends on the lattices, not only on the root system: every prime is pretty good for GL_n, while for SL_n or PGL_n one needs p∤n.
 
 Built on: Root datum.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Pretty good prime (general)
@@ -385,6 +402,7 @@ Needed by 1 paper (not checked):
 Also: Primitive word; Primitive element.  
 An element w of a free group F is primitive if it belongs to some free basis of F; for a subgroup H≤F (itself free) containing w, w is primitive in H if it belongs to a free basis of H.
 
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeGroupsAndLimitGroups §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Primitive element (also relative to subgroups)
@@ -395,6 +413,7 @@ Also: Puder primitivity rank; π(w).
 For w in a free group F, π(w)=min{rk(H): H≤F finitely generated, w∈H, w not primitive in H}, with π(w)=∞ if there is no such H. Thus π(1)=0, π(w)=∞ exactly when w is primitive in F, and otherwise 1≤π(w)≤rk(F).
 
 Built on: Primitive element of a free group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Primitivity rank (general, with the extension to ∞ and to the identity)
@@ -405,6 +424,7 @@ Also: Principal block of a Hopf algebra; Block of the trivial module; B_0.
 For a finite-dimensional algebra A over a field with an augmentation ε: A → k (e.g. a group algebra kG, or a finite-dimensional Hopf algebra with its counit), the principal block is the indecomposable two-sided ideal summand Ae_0, where e_0 is the unique primitive central idempotent with ε(e_0) = 1. Equivalently, it is the block containing the trivial module. Primitivity is taken in the centre Z(A), not in A.
 
 Built on: Central idempotent; Block of a finite group.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ModularCharactersAndBlocks §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Principal block (small quantum group u_ε with its counit; the paper uses the centre of this block)
@@ -425,6 +445,7 @@ Needed by 1 paper (not checked):
 Also: Proalgebraic group; Pro-group.  
 A pro-algebraic group over a field k is an affine group scheme G presented as a cofiltered limit lim_i G_i of affine algebraic groups (affine group schemes of finite type) along surjective homomorphisms; every affine group scheme over a field admits such a presentation. The chosen presentation, e.g. by the congruence quotients of G[[t]], is often part of the data.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ReductiveGroupsPartII §RG2.3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII); [RamificationOfCompleteDiscretelyValuedFields §3a.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RamificationOfCompleteDiscretelyValuedFields).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Proalgebraic group (with a chosen finite-type quotient presentation; G[[t]] via congruence quotients)
@@ -435,6 +456,7 @@ Also: Prounipotent group.
 A pro-unipotent group is a pro-algebraic group isomorphic to a cofiltered limit of unipotent algebraic groups; over a field, equivalently, an affine group scheme each nonzero representation of which has a nonzero fixed vector. Examples are the congruence subgroups ker(G[[t]]→G(k[t]/t^n)), n≥1, and the pro-unipotent radical of an Iwahori subgroup.
 
 Built on: Pro-algebraic group.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AnabelianGeometryAndNonabelianChabauty §Unipotent groups and their homogeneous quotients in characteristic zero](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty); [AnabelianGeometryAndNonabelianChabauty §Invariant vectors and unipotence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty); [ReductiveGroupsPartII §Pro-unipotent radicals, reduction and nested facets.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Pro-unipotent group (pro-unipotent compact open subgroups of G((t)))
@@ -454,6 +476,7 @@ Also: Procesi sheaf.
 For a finite group W acting on h by reflections, with symplectic quotient singularity Y = (h⊕h^*)/W and a (partial) symplectic resolution or Q-factorial terminalization X → Y, a Procesi bundle is a W×C^×-equivariant vector bundle (or maximal Cohen–Macaulay sheaf) P on X with a graded identification End_{O_X}(P) ≅ C[h⊕h^*]#W over C[Y], such that Ext^i(P,P) = 0 for i > 0 and P^W ≅ O_X. Haiman's example, for W = S_n, is the pushforward of the structure sheaf of the isospectral Hilbert scheme to Hilb^n(C^2).
 
 Built on: Maximal Cohen–Macaulay module; Equivariant coherent sheaf; Q-factorial terminalization; Symplectic singularity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Procesi sheaf (MCM sheaf on a Q-factorial terminalization, with chosen identification End ≅ H and two scaling-torus equivariance; pushed forward to X)
@@ -464,6 +487,7 @@ Also: Genus of a residually finite group.
 For a finitely generated residually finite group G, its profinite genus is the set of isomorphism classes of finitely generated residually finite groups H with Ĥ ≅ Ĝ; G is absolutely profinitely rigid iff its genus is a singleton, and relative genera restrict to a class of groups. It is a set because finitely generated groups are quotients of finitely generated free groups.
 
 Built on: Profinite rigidity.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Martin R. Bridson, Alan W. Reid, Ryan Spitler, *Absolute profinite rigidity, direct products, and finite presentability*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0027): as Profinite genus (general)
@@ -473,6 +497,7 @@ Needed by 1 paper (not checked):
 Also: Absolute profinite rigidity; Profinite rigidity relative to a class; Profinitely rigid group.  
 A finitely generated residually finite group G is profinitely rigid within a class C of finitely generated residually finite groups if every H ∈ C whose profinite completion Ĥ is isomorphic to Ĝ (as topological groups; for finitely generated groups abstract isomorphism suffices by Nikolov–Segal) is isomorphic to G. Absolute profinite rigidity takes C to be all finitely generated residually finite groups; common variants restrict C, e.g. to finitely presented groups.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Martin R. Bridson, Alan W. Reid, Ryan Spitler, *Absolute profinite rigidity, direct products, and finite presentability*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0027): as Profinite rigidity (absolute version and the finitely presented variant)

@@ -397,6 +397,7 @@ Also: Aut(R,<); Group of order-preserving bijections of R; Homeo_+(R) as an abst
 G=Aut(R,<) is the group of order-preserving bijections of R, viewed as a permutation group of R with the topology in which the pointwise stabilizers G(a) of finite subsets a⊂R form a basis of open subgroups. It is oligomorphic, since orbits on R^n are given by order types, and the stabilizer of an n-element set is isomorphic to G^{n+1}.
 
 Built on: Oligomorphic group; Roelcke precompact group.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Nate Harman, Andrew Snowden, Noah Snyder, *The Delannoy category*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0012): as Automorphism group of the ordered real line (with the pointwise-stabilizer topology; every open subgroup is some G(a))
@@ -429,6 +430,7 @@ Also: Operadic bar construction; BP.
 For an augmented dg operad P with augmentation ideal P̄, BP is the cofree conilpotent cooperad on the suspension sP̄ (trees with vertices decorated by sP̄). Its differential is the internal differential plus the coderivation that contracts one internal edge using the partial composition of P, with Koszul signs; associativity gives d² = 0. For operads over a cubical Feynman category, BP is an odd cooperad built from decorations over degree-one decompositions (for LBS-operads, nested-set decompositions with oriented cuts).
 
 Built on: Operad; Cooperad; Cofree conilpotent cooperad; Odd Feynman category; Cubical Feynman category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Basile Coron, *MATROIDS, FEYNMAN CATEGORIES, AND KOSZUL DUALITY*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0077): as Bar construction (LBS-operads: odd cooperad of decorations over nested-set decompositions, signed contraction of one cut)
@@ -439,6 +441,7 @@ Also: Base orbifold; Seifert base orbifold.
 For a Seifert fibred 3-manifold M, the base orbifold is the space of fibres B with a cone point of order q at the image of each exceptional fibre of multiplicity q (and reflector curves when fibres are not coherently orientable), so that M is an orbifold circle bundle over B. Statements such as 'the base is ℍ²/F' or 'S²(p,q,r)' mean an isomorphism of 2-orbifolds preserving cone orders, not just a homeomorphism of underlying surfaces.
 
 Built on: Locally symmetric orbifold.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
 Needed by 1 paper (not checked):
 
 - [Martin R. Bridson, Alan W. Reid, Ryan Spitler, *Absolute profinite rigidity, direct products, and finite presentability*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0027): as Base orbifold of a Seifert fibration (closed orientable Seifert fibred 3-manifolds with hyperbolic base such as S²(p,q,r))
@@ -449,6 +452,7 @@ Also: P-functor; Π; Π_j; Left adjoint of the forgetful functor on (g,K)-module
 For a map of pairs (g,K_L)→(g,K) with K_L⊂K a closed subgroup (e.g. K_L=K∩L for a θ-stable Levi), the Bernstein functor Π is the left adjoint of the forgetful functor from (g,K)-modules to (g,K_L)-modules, given by R(g,K)⊗_{R(g,K_L)}(−) with R the Hecke algebras of the pairs; its left derived functors are Π_j. It is the left counterpart of the Zuckerman functor and defines left cohomological induction.
 
 Built on: Harish-Chandra module; Zuckerman functor.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Dougal Davis, Lucas Mason-Brown, *The fundamental parallelepiped conjecture for real reductive groups*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2025-0088): as Bernstein functor (Π from M(g,K_L) to M(g,K) and its derived functors Π_j)
@@ -470,6 +474,7 @@ Also: Local Betti number; β_i^R(M); Betti number.
 For a finitely generated module M over a Noetherian local ring (R,m,k), its i-th Betti number is β_i^R(M) = dim_k Tor_i^R(M,k), equal to the rank of the i-th term of a minimal free resolution of M. For a bounded complex P of finite free modules one sets β_i(P) = dim_k H_i(P ⊗_R k), which equals rank P_i when P is minimal.
 
 Built on: Tor functor; Minimal complex.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DeformationAndDerivedPatchingAlgebra §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (same); [DeformationAndDerivedPatchingAlgebra §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (same); [DeformationAndDerivedPatchingAlgebra §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Keller VandeBogert, Mark E. Walker, *The total rank conjecture in characteristic 2*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0027): as Betti number (finite modules and bounded finite free complexes over a local ring)
@@ -479,6 +484,7 @@ Needed by 1 paper (not checked):
 Also: Equivalence of bicategories; Weak equivalence of bicategories.  
 A pseudofunctor F:A→B is a biequivalence if each functor A(X,Y)→B(FX,FY) is an equivalence of categories and every object of B is equivalent to an object FX. Equivalently, using choice, there is a pseudofunctor G:B→A with pseudonatural equivalences GF≃id_A and FG≃id_B.
 
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricRepresentationCategories §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricRepresentationCategories); [CategoricalOperatorAlgebras §CA9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Biequivalence (general)
@@ -500,6 +506,7 @@ Also: Bigraded synthetic sphere S^{k,s}; π_{k,s}; π_{*,*}.
 In Syn_E the bigraded spheres are S^{k,s}=Σ^{−s}ν(S^{k+s}), with unit S=S^{0,0}, and for a synthetic spectrum X, π_{k,s}(X) is the group of homotopy classes of maps S^{k,s}→X. In the instance's convention k is the stem and s the Adams filtration, matching Adams-chart coordinates.
 
 Built on: Synthetic spectrum; Synthetic analogue functor; Sphere spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableHomotopyKTheory §7.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (same); [EllipticCohomology §E4.A](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Robert Burklund, Zhouli Xu, *The Adams differentials on the classes \(h_{j}^{3}\)*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01298-6): as Bigraded synthetic homotopy group (E=HF_2, (stem, filtration) indexing)
@@ -510,6 +517,7 @@ Also: Global birational derived splinter.
 A Noetherian reduced ring R is a birational derived splinter if for every proper birational morphism π:Y→Spec R the map R→RΓ(Y,O_Y) splits (has a left inverse) in D(R). A Noetherian reduced scheme X is a global birational derived splinter if O_X→Rπ_*O_Y splits in D(X) for every proper birational π:Y→X.
 
 Built on: Birational morphism; Derived direct image; Derived category of an A-infinity algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Birational derived splinter (rings and schemes, global version)
@@ -520,6 +528,7 @@ Also: A(X); Bloch's conductor.
 For X regular, flat and proper over Z, Bloch's conductor is A(X) = ∏_p p^{a_p}, a positive integer, where a_p is minus the degree of the localized top Chern class of Ω^1_{X/Z} supported on the fibre over p (so a_p = 0 at good reduction). Bloch's conductor formula, proved in some cases, identifies a_p with the Artin conductor (Euler characteristic difference plus Swan conductor) of the ℓ-adic cohomology of the generic fibre.
 
 Built on: Arithmetic scheme.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Morin, *Topological Hochschild homology and zeta values*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0067): as Bloch conductor (X regular, flat and proper over Z; for X over F_q the paper sets A(X) := q^{−χ(X/F_q)} (Milne's χ))
@@ -541,6 +550,7 @@ Also: Indecomposable summand of a multifusion category; Indecomposable component
 A multifusion category decomposes uniquely as a finite direct sum of indecomposable multifusion categories (monoidal summands), according to the classes of simple summands 1_i of the unit under the relation 1_i⊗C⊗1_j≠0; these summands are its blocks. Equivalently they correspond to the connected components of the 2-category ΣC.
 
 Built on: Fusion category; Suspension of a multifusion category; Connected component of a finite semisimple 2-category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Block of a multifusion category (applied to Z(B) with its annular tensor product)
@@ -551,6 +561,7 @@ Also: Embedding into a finitely presented simple group; Satisfying the Boone–H
 A Boone–Higman embedding of a group G is an injective homomorphism from G into a finitely presented simple group. The Boone–Higman conjecture asserts that a finitely generated group has solvable word problem iff it admits such an embedding; Boone and Higman proved the equivalence with embedding into a simple subgroup of a finitely presented group.
 
 Built on: Solvable word problem.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [James Belk, Collin Bleak, Francesco Matucci, Matthew C. B. Zaremsky, *Hyperbolic groups satisfy the Boone–Higman conjecture*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0055): as Boone–Higman embedding (finitely generated groups; 'satisfies the conjecture' means solvable word problem plus such an embedding)
@@ -561,6 +572,7 @@ Also: Borel subalgebra of a quantum affine algebra; U_q(b̂_+); A^≥; Hernandez
 For the quantum affine algebra U_q(ĝ) of finite type, the Borel subalgebra U_q(b̂_+) is the subalgebra generated by the Drinfeld–Jimbo generators e_i and κ_i^{±1} (i ∈ Î = I ⊔ {0}); under Drinfeld's isomorphism with U_q(Lg) it contains the e_{i,d} (d ≥ 0), f_{i,d} (d ≥ 1) and φ^+_{i,d}. For quantum loop algebras of general type and for quantum toroidal algebras the analogous subalgebra A^≥ is defined in the shuffle (Drinfeld double) realization as the product of the nonnegative-slope part of the positive half, the φ^+ part and the negative-slope part of the negative half.
 
 Built on: Quantum loop algebra; Quantized enveloping algebra; Feigin–Odesskii shuffle algebra.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrei Neguț, *Category O for quantum loop algebras*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0062): as Borel subalgebra of a quantum affine algebra (finite type: U_q(b̂+) at c = 1, generated by e_i and κ_i^{±1}, i ∈ Î); Borel subalgebra of quantum toroidal gl_1 (quantum toroidal gl_1, defined via its shuffle algebra with wheel conditions and slopes)
@@ -571,6 +583,7 @@ Also: Borel map; Matsushima homomorphism; j:Ω_can^n⊗R→H^n(GL_g(Z);R).
 For an arithmetic group Γ in a real reductive group G with symmetric space X, the Borel–Matsushima homomorphism sends a G-invariant closed differential form on X (equivalently a class in relative Lie algebra cohomology) to the de Rham cohomology class it defines on Γ\X, giving a map to H^*(Γ;R). Borel proved it is an isomorphism in a stable range growing linearly in the rank.
 
 Built on: Canonical invariant form; Locally symmetric orbifold; Riemannian symmetric space.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ArithmeticKTheory §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticKTheory) (narrower); [BorelRegulators §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelRegulators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Borel map (Γ=GL_g(Z), from canonical forms on P_g)
@@ -601,6 +614,7 @@ Also: Braided module category over a braided monoidal category; BrMod-B; Module 
 For a braided monoidal category B, a braided right B-module category is a right B-module category M with a natural automorphism σ_{m,x} of m·x, trivial for x the unit, satisfying two compatibility axioms with the braiding of B (one expressing σ_{m·x,y} through σ_{m,y} and braidings, the other σ_{m,x⊗y}). Module functors must intertwine σ.
 
 Built on: Module category over a monoidal category; Braided tensor category.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Braided module category (right modules over a braided fusion category, with the paper's two axioms)
@@ -611,6 +625,7 @@ Also: Braided monoidal 2-category.
 A braided monoidal bicategory is a monoidal bicategory with a pseudonatural adjoint equivalence b_{X,Y}:X⊠Y→Y⊠X and invertible modifications filling the two hexagons, subject to coherence axioms for three and four objects and the unit. Pseudonaturality of b supplies the braiding 2-cells between an object and a 1-morphism.
 
 Built on: Monoidal bicategory.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Braided monoidal bicategory (k-linear braided monoidal bicategories (braided fusion 2-categories))
@@ -621,6 +636,7 @@ Also: Braided monoidal 2-functor; Braided equivalence of braided monoidal bicate
 A braided monoidal pseudofunctor between braided monoidal bicategories is a pseudofunctor F with pseudonatural equivalences F(X)⊠F(Y)≃F(X⊠Y) and I≃F(I), invertible associativity and unit modifications (a monoidal pseudofunctor), and an invertible modification comparing F of the braiding with the braiding of the images, subject to coherence with the hexagonators. It is a braided equivalence if the underlying pseudofunctor is a biequivalence.
 
 Built on: Braided monoidal bicategory; Biequivalence.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Braided monoidal pseudofunctor (braided monoidal 2-functors and braided equivalences)
@@ -642,6 +658,7 @@ Also: IBr_ℓ(G); Irreducible Brauer character; Modular character.
 Let G be a finite group, ℓ a prime and (K,O,k) an ℓ-modular system with a fixed isomorphism between the ℓ′-roots of unity of k^× and of O^×. The Brauer character of a finite-dimensional kG-module V is the function on ℓ-regular elements g (of order prime to ℓ) given by the sum of the lifts of the eigenvalues of g on V; IBr_ℓ(G) is the set of Brauer characters of simple kG-modules, a basis of class functions on ℓ-regular classes. Brauer characters are additive on short exact sequences and determine composition factors.
 
 Built on: Splitting modular system.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularCharactersAndBlocks §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (wider); [GL2AutomorphicRepresentationsAndTransfer §R17.5.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2AutomorphicRepresentationsAndTransfer) (same).  
 Needed by 1 paper (not checked):
 
 - [Robert M. Guralnick, Michael Larsen, Pham Huu Tiep, *Character levels and character bounds for finite classical groups*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01221-5): as Brauer character (algebraically closed coefficient field of characteristic ℓ; IBr_0 means ordinary irreducible characters)
@@ -652,6 +669,7 @@ Also: Brauer quotient; M[P]; M(P); Brauer morphism.
 For a finite group G, a field k of characteristic p, a kG-module M and a p-subgroup P, the Brauer quotient is M[P]=M^P/Σ_{Q<P}Tr_Q^P(M^Q), Tr the relative trace; it is a module over k[N_G(P)/P]. For permutation modules k(X)[P]≅k(X^P), and for kG under conjugation it gives the Brauer morphism Br_P:(kG)^P→kC_G(P).
 
 Built on: Weyl group; Permutation module.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ModularCharactersAndBlocks §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Paul Balmer, Martin Gallauer, *The geometry of permutation modules*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01350-z): as Brauer quotient (kG-modules and p-subgroups H, k(X)[H]=k(X^H))
@@ -673,6 +691,7 @@ Also: Pontryagin dual spectrum; Brown–Comenetz duality; I_{Q/Z}; I_{Q_p/Z_p}; 
 The Brown–Comenetz dualizing spectrum I_{Q/Z} represents the cohomology theory X↦Hom(π_0X,Q/Z), which is exact because Q/Z is injective; the Brown–Comenetz dual of a spectrum X is IX=F(X,I_{Q/Z}), with π_kIX≅Hom(π_{−k}X,Q/Z). The p-primary version uses Q_p/Z_p, and for HZ-module spectra the same duality is computed internally as M*=F_{HZ}(M,H(Q/Z)) (Pontryagin duality of complexes); shifted connective variants τ_{≥0}F(M,Σ^nI) are also used.
 
 Built on: Spectrum; Mapping spectrum; Stable homotopy group; Eilenberg–Mac Lane spectrum; Module spectrum.  
+Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ChromaticHomotopyTheory §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChromaticHomotopyTheory).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Pontryagin dual spectrum (Pontryagin dual F_{HZ}(M,H(Q/Z)) of HZ-module spectra); Brown–Comenetz dual (p-primary dual and its n-shifted connective version I_p^{(n)})
@@ -683,6 +702,7 @@ Also: BP_*; BP=Z_(p)[v_1,v_2,…]; Ring of p-typical formal group laws; Landwebe
 For a prime p, BP_* is the graded Z_(p)-algebra carrying the universal p-typical formal group law; it is a polynomial ring Z_(p)[v_1,v_2,…] on (e.g. Hazewinkel or Araki) generators, |v_i|=2(p^i−1) in topological grading, and equals π_*BP. With v_0=p, Landweber's invariant prime ideals are I(n)=(p,v_1,…,v_{n−1}), independent of the choice of generators, and P(n)_*=BP_*/I(n).
 
 Built on: p-typical formal group law; Brown–Peterson spectrum.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same); [BordismFormalGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same); [BordismFormalGroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Peng Du, Alexander Vishik, *On the Balmer spectrum of the Morel–Voevodsky category*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0051): as Brown-Peterson coefficient ring (algebraic grading deg v_i=p^i−1; splitting of L_(p); ideals I(m) and quotients P(m))
@@ -692,6 +712,7 @@ Needed by 1 paper (not checked):
 Also: L-complex; L^k(f); Buchsbaum–Eisenbud complex of a power of an ideal.  
 For elements f_1,…,f_n of a commutative ring R, F=R^n with basis e_i↦f_i, and k≥1, the complex L^k(f): 0→L_n^k(F)→⋯→L_1^k(F)→R→0 has L_i^k(F) the image of the Koszul-type map Λ^iF⊗S_{k−1}F→Λ^{i−1}F⊗S_kF, differentials induced by the Koszul differential of f, and L_1^k=S_kF→R sending monomials in the e_i to monomials in the f_i. Its terms are finite free, H_0=R/(f_1,…,f_n)^k, it is the Koszul complex for k=1, and it resolves R/(f)^k when f is a regular sequence.
 
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Buchsbaum-Eisenbud complex (powers (f_1,…,f_n)^k of ideals generated by arbitrary sequences)
@@ -702,6 +723,7 @@ Also: Building set of a lattice; Built lattice.
 For a finite lattice L (usually geometric), G ⊆ L∖{0̂} is a building set if for every x ∈ L the join map ∏_{g ∈ max G_{≤x}} [0̂,g] → [0̂,x] is a poset isomorphism, where max G_{≤x} is the set of maximal elements of G below x (the G-factors of x). The maximal building set is L∖{0̂}, and the minimal one consists of the irreducible elements.
 
 Built on: Geometric lattice.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Basile Coron, *MATROIDS, FEYNMAN CATEGORIES, AND KOSZUL DUALITY*, Duke Mathematical Journal 174 (2025), no. 11](https://doi.org/10.1215/00127094-2024-0077): as Building set (geometric lattices)
@@ -722,6 +744,7 @@ Also: nCY category; 3CY category; Cyclic A∞-category.
 An n-Calabi–Yau (cyclic) A∞-category over a field k is a proper A∞-category with a nondegenerate pairing ⟨−,−⟩: Hom(X,Y)⊗Hom(Y,X) → k[−n] that is cyclically symmetric with respect to the operations, ⟨m_k(a_1,…,a_k),a_0⟩ = ±⟨m_k(a_0,…,a_{k−1}),a_k⟩. On cohomology this gives Ext^i(X,Y) ≅ Ext^{n−i}(Y,X)^*. Weak versions ask only for a Serre functor isomorphic to [n].
 
 Built on: A-n category; Proper triangulated category; Pretriangulated A-infinity category.  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DGAInfinity §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Three-dimensional Calabi–Yau category (n = 3, triangulated and proper, with pairing odd in an extra Z/2-grading)
@@ -732,6 +755,7 @@ Also: Canonical form; Borel–Cartan primitive invariant form; ω^{4k+1}_X=tr((X
 For an invertible symmetric matrix X with entries in a graded-commutative differential graded algebra (e.g. coordinates on positive definite matrices or on projective space of symmetric matrices minus the determinant locus), ω^{4k+1}_X=tr((X^{−1}dX)^{4k+1}), k≥1; these forms are closed, invariant under X↦AXB for constant invertible A,B, projectively invariant and additive under block sums, and vanish when 4k+1>2g. Canonical forms are the elements of the graded exterior algebra Ω_can over Q generated by the ω^{4k+1} in degree 4k+1, a Hopf algebra with primitive generators.
 
 Built on: Algebraic differential form.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Canonical form (forms on P_g and on P(Q(V)) minus Det); Graded exterior algebra of canonical forms (the exterior algebra Ω_can and its degree-n part)
@@ -742,6 +766,7 @@ Also: Rational Casimir connection; Normally ordered Casimir connection; ∇_K.
 For a symmetrizable Kac–Moody algebra g, a module V in category O (or O_∞) and a parameter h∈C, the Casimir connection is the connection ∇_K=d−hΣ_{α∈Δ_+}(dα/α)K_α^+ on the trivial bundle with fibre V over the regular locus of the complexified Tits cone, a locally finite sum on V. It is flat for every h (a theorem needed for its monodromy to be defined), and its monodromy is compared with quantum Weyl group actions of the generalized braid group. For finite-dimensional g the classical form is d−(h/2)Σ_{α>0}(dα/α)K_α.
 
 Built on: Truncated Casimir operator; Tits cone; BGG category O; Principal connection.  
+Tau Ceti roadmaps: no roadmap defines it (one reading).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Casimir connection (normally ordered version for symmetrizable Kac–Moody algebras on category O_∞)
