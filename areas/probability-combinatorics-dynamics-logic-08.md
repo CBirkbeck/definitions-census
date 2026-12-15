@@ -8,7 +8,8 @@ Also: Demazure character; κ_α; Laurent key polynomial.
 For α∈ℕ^ℓ (or α∈ℤ^ℓ for Laurent keys), the key polynomial is κ_α=π_w x^{α⁺}, where α⁺ is the weakly decreasing rearrangement of α and w is the shortest permutation carrying α⁺ to α. These are the characters of Demazure modules of GL_ℓ and form a ℤ-basis of the polynomial ring (of the Laurent ring in the Laurent case). For decreasing α, κ_α=x^α, and for increasing α it is the Schur polynomial s_{α⁺}(x₁,…,x_ℓ).
 
 Built on: Demazure operator.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SchubertGeometry §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry); [SchubertGeometry §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SchubertGeometry §3.4 Demazure and Weyl characters (S3.4)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry).  
+Status of the work: planned for SchubertGeometry, after §3.4.  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Key polynomial (polynomial and Laurent keys)
@@ -19,7 +20,8 @@ Also: key positive; Demazure character positivity.
 A polynomial f∈R[x₁,…,x_ℓ], R=ℤ or ℤ[q], is key positive if its unique finite expansion in the basis of key polynomials κ_α, α∈ℕ^ℓ, has all coefficients in ℕ (respectively ℕ[q]). For symmetric f this is Schur positivity, since Schur polynomials are key polynomials of increasing weights.
 
 Built on: Key polynomial; Schur positivity.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for SchubertGeometry, after §3.4.  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Key positivity (coefficients in ℕ[q])
@@ -30,7 +32,8 @@ Also: KR crystal; B^{r,s}; single-row KR crystal.
 Kirillov–Reshetikhin crystals B^{r,s} are the finite crystals of the derived quantum affine algebra U′_q(𝔤) attached to Kirillov–Reshetikhin modules. In type A_{ℓ−1}^{(1)}, B^{1,s} is the set of weakly increasing words of length s in {1,…,ℓ}. For 1≤i<ℓ, f_i changes an i into i+1 (if there is one), f₀ changes an ℓ into 1 and re-sorts, e_i are the inverse partial maps, and weights are given by content.
 
 Built on: Seminormal crystal.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: quantum affine and quantum loop algebras: finite-dimensional modules, R-matrix invariants, shuffle algebras and category O.  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Kirillov–Reshetikhin crystal (single-row B^{1,s} in type A_{ℓ−1}^{(1)})
@@ -40,7 +43,8 @@ Needed by 1 paper (not checked):
 Also: Klein curve.  
 The Klein quartic is the smooth plane curve x³y + y³z + z³x = 0 in P²(ℂ), a compact Riemann surface of genus 3 whose automorphism group PSL(2,7) of order 168 attains the Hurwitz bound 84(g − 1). Permuting coordinates gives the equivalent equation xy³ + yz³ + zx³ = 0.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CanonicalModelsAndGonality §Worked examples (acceptance criteria)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GroupActionsOnRiemannSurfaces §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupActionsOnRiemannSurfaces); [GroupActionsOnRiemannSurfaces §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupActionsOnRiemannSurfaces); [GroupActionsOnRiemannSurfaces §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupActionsOnRiemannSurfaces).  
+Status of the work: planned for GroupActionsOnRiemannSurfaces, after §4.3.  
 Needed by 1 paper (not checked):
 
 - [Aurélien Alvarez, Bertrand Deroin, *Stabilité structurelle du feuilletage de Jouanolou de degré 2*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00153-x): as Klein quartic (equation xy³ + yz³ + zx³ = 0, as a compact Riemann surface)
@@ -50,7 +54,7 @@ Needed by 1 paper (not checked):
 Also: plactic equivalence; plactic congruence; ≡_K.  
 Knuth equivalence is the congruence on words over a totally ordered alphabet generated by the elementary Knuth relations xzy≡zxy for x≤y<z and yxz≡yzx for x<y≤z; its quotient monoid is the plactic monoid. Two words are Knuth equivalent iff they have the same Schensted row-insertion tableau.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchurWeyl §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (same).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Knuth equivalence (general)
@@ -61,7 +65,8 @@ Also: F_KPZ; One-point distribution of the narrow-wedge KPZ equation; Crossover 
 For t > 0, the KPZ crossover distribution is the one-point distribution of the narrow-wedge Hopf–Cole solution: the distribution function of log z(t,0), or of z(t,0), for z the mild solution of the multiplicative stochastic heat equation with z(0,·) = δ₀ (Amir–Corwin–Quastel). Authors apply various deterministic shifts (by t/24 and the heat-kernel normalisation) and scalings by t^{1/3}, all monotone reparametrisations. It interpolates between Gaussian (t → 0) and GUE Tracy–Widom (t → ∞) and has a Fredholm determinant formula.
 
 Built on: Mild solution of the stochastic heat equation; Kardar–Parisi–Zhang equation.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
 Needed by 1 paper (not checked):
 
 - [Jeremy Quastel, Alejandro Ramírez, Bálint Virág, *KPZ fluctuations in the planar stochastic heat equation*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0058): as KPZ crossover distribution (F_KPZ(t,a) = P(z(0,t) ≤ a), unshifted and unscaled)
@@ -72,7 +77,8 @@ Also: KP; KPω; Admissible set; Admissible ordinal.
 KP is the first-order set theory with Extensionality, Foundation (as a scheme), Pairing, Union, Δ₀-Separation and Δ₀-Collection; KPω adds Infinity. An admissible set is a transitive set model of KP, and an ordinal α is admissible if L_α is a model of KP.
 
 Built on: Constructible universe.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [Forcing §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing); [CountableStructureSpaces §Out of scope for this roadmap](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpaces).  
+Status of the work: planned for Forcing, after Layer 4.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Kripke–Platek set theory (with Infinity as in the instance; admissible ordinals via L_α)
@@ -82,7 +88,7 @@ Needed by 1 paper (not checked):
 Also: Absolute dimension of a field.  
 For a field K of finite transcendence degree over its prime field, its Kronecker dimension is trdeg_Q K + 1 in characteristic zero and trdeg_Fp K in characteristic p > 0. For a finitely generated field this is the Krull dimension of an integral finite-type arithmetic model with function field K.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QuadraticFormInvariantsPartII §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuadraticFormInvariantsPartII) (wider); [LogicAndDefinabilityInNumberTheoryPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheoryPartII) (wider).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Philip Dittmann, Florian Pop, *Characterizing finitely generated fields by a single field axiom*, Annals of Mathematics 198 (2023), no. 3](https://annals.math.princeton.edu/2023/198-3/p04): as Kronecker dimension (Fields of finite absolute transcendence degree, in particular finitely generated fields)
@@ -93,7 +99,8 @@ Also: Kupka–Smale condition; Kupka–Smale transversality condition.
 A diffeomorphism or flow is Kupka–Smale if all its periodic orbits are hyperbolic and, for any two of them, the stable manifold of one meets the unstable manifold of the other transversely. For Hamiltonian or Reeb flows the transversality part is often used alone or together with nondegeneracy of closed orbits.
 
 Built on: Hyperbolic periodic orbit; Stable manifold; Transverse intersection.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HeegaardFloer §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer).  
+Status of the work: planned for HyperbolicDynamicsAndThermodynamicFormalism, after §8.5.  
 Needed by 1 paper (not checked):
 
 - [Gonzalo Contreras, Marco Mazzucchelli, *Proof of the C2-stability conjecture for geodesic flows of closed surfaces*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0010): as Kupka-Smale condition (transversality part only, for closed Reeb orbits all hyperbolic under the paper's hypothesis)
@@ -104,7 +111,8 @@ Also: L^q-dimension; Rényi dimension; generalised dimension D_q; correlation di
 For a Borel probability μ on ℝ^d, D_k the dyadic cubes of side 2^{−k} and q∈(1,∞), the (lower) L^q dimension is dim_q μ=liminf_{k→∞} −log₂(Σ_{P∈D_k}μ(P)^q)/((q−1)k), with limsup for the upper version. For q=∞, dim_∞ μ=liminf_k −log₂(max_{P∈D_k}μ(P))/k, the Frostman exponent: the supremum of α with μ(B(x,r))≤C r^α for all x and r; dim_q μ is non-increasing in q.
 
 Built on: Hölder continuous measure.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for DimensionOfMeasuresAndDigitSets, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as L^q dimension of a measure (q>1, lower (liminf) version, dyadic partitions); Frostman exponent (q=∞ (Frostman exponent / L^∞ dimension))
@@ -114,7 +122,8 @@ Needed by 1 paper (not checked):
 Also: action functional; A_L.  
 For a Lagrangian L on the tangent bundle of a configuration space and an absolutely continuous curve γ:[a,b]→X, the Lagrangian action is A_L(γ)=∫_a^bL(γ(t),γ̇(t))dt, with values in (−∞,+∞] (in [0,+∞] for nonnegative L). Critical points among curves with fixed endpoints and fixed time interval solve the Euler–Lagrange equations.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [IntegrableSystems §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [IntegrableSystems §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems) (narrower); [OptimalTransport §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower).  
+Status of the work: planned for ClassicalCalculusOfVariations, after §3.3.  
 Needed by 1 paper (not checked):
 
 - [Davide Polimeni, Susanna Terracini, *On the existence of minimal expansive solutions to the \(N\)-body problem*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01289-7): as Lagrangian action (N-body Lagrangian L(x,v)=½‖v‖²_M+U(x), values in [0,+∞])
@@ -125,7 +134,8 @@ Also: Wada continuum; Lakes of Wada; common boundary of three domains.
 A plane (or spherical) continuum that is the common boundary of at least three pairwise disjoint domains (connected open sets). The classical construction gives three disjoint simply connected open 'lakes' with the same boundary.
 
 Built on: Continuum.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
 Needed by 1 paper (not checked):
 
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Lakes of Wada continuum (compact connected subsets of the plane)
@@ -136,7 +146,8 @@ Also: language of a shift space; allowed words; blocks; W(X); W_n(X); B(X).
 A word (block) over an alphabet A is a finite string a₁⋯a_n, n≥0, the empty word included. A word is allowed in a subshift X if it occurs as a block x_i⋯x_j of some x∈X. The language W(X) (also written B(X)) is the set of allowed words, and W_n(X) the set of those of length n. A subshift is the set of sequences all of whose blocks are allowed, so it is determined by its language.
 
 Built on: Subshift.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [ClassicalErgodicTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ClassicalErgodicTheory §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory).  
+Status of the work: planned for ClassicalErgodicTheory, after §8.4.  
 Needed by 1 paper (not checked):
 
 - [Wen Huang, Oliver Jenkinson, Leiye Xu, Yiwei Zhang, *Typical periodic optimization for dynamical systems: symbolic dynamics*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01411-x): as Language of a shift space (one-sided subshifts)
@@ -146,7 +157,8 @@ Needed by 1 paper (not checked):
 Also: L₂; Σ¹ₙ formula; Π¹ₙ formula; Arithmetical formula; Analytical hierarchy of formulas.  
 L₂ is the two-sorted first-order language with number variables, set variables, constants 0, 1, operations +, ·, the relation <, equality of numbers, and membership n ∈ X. A formula is arithmetical if it has no set quantifiers; Σ¹ₙ (Π¹ₙ) formulas consist of n alternating blocks of set quantifiers, the first existential (universal), in front of an arithmetical matrix.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Formula of second-order arithmetic (general)
@@ -156,7 +168,7 @@ Needed by 1 paper (not checked):
 Also: three-sorted valued-field language; valued-field language; L_val; Denef–Pas language (variant with angular component).  
 A first-order language for valued fields. In the common three-sorted form it has a field sort with the ring language {0,1,+,−,·}, a residue-field sort with the ring language, a value-group sort Γ∪{∞} with {0,+,<,∞}, and function symbols for the valuation and the residue map (totalised, e.g. res=0 off the valuation ring); one-sorted variants use a divisibility predicate or a predicate for the valuation ring, and constants for a uniformiser or a base field may be added.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LogicAndDefinabilityInNumberTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower); [LogicAndDefinabilityInNumberTheory §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower); [AxKochenErshov §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AxKochenErshov) (narrower); [RigidAnalyticGeometry §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RigidAnalyticGeometry) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Franziska Jahnke, Konstantinos Kartas, *Beyond the Fontaine-Wintenberger theorem*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1056): as Valued-field language (three-sorted, with constants for ϖ or a base valued field)
@@ -167,7 +179,7 @@ Also: Dirichlet spectrum; Neumann spectrum; Laplacian spectrum; isospectrality; 
 For a bounded domain Ω⊆ℝⁿ (with Lipschitz or smoother boundary in the Neumann case), the Dirichlet (respectively Neumann) Laplacian is the nonnegative self-adjoint operator −Δ on L²(Ω) defined by the form ∫∇u·∇v on H¹₀(Ω) (respectively H¹(Ω)). It has compact resolvent, and its spectrum is a nondecreasing sequence 0≤λ₁≤λ₂≤⋯→∞ of eigenvalues repeated with multiplicity (λ₁=0 in the Neumann case). Two domains are Dirichlet- or Neumann-isospectral if these sequences coincide.
 
 Built on: Neumann boundary condition; Sobolev space H¹₀; Domain with smooth boundary.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Laplace spectrum (bounded smooth planar domains, Dirichlet or Neumann)
@@ -177,7 +189,7 @@ Needed by 1 paper (not checked):
 Also: one-sided Laplace transform; ρ̂(z); Laplace–Stieltjes transform.  
 For a locally integrable function ρ on [0,∞), the one-sided Laplace transform is ρ̂(z)=∫_0^∞e^{−zt}ρ(t)dt for complex z in the half-plane where the integral converges absolutely (Re z>0 when ρ is bounded); it is holomorphic there. The Laplace–Stieltjes version integrates against a measure instead of ρ(t)dt.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDirichletSeriesPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDirichletSeriesPartII) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Laplace transform (bounded measurable ρ on [0,∞), Re z>0)
@@ -188,7 +200,7 @@ Also: LDP; LDP with speed a_ε and rate function I.
 A family of Borel probability measures (P_ε) on a topological space X satisfies a large deviation principle with speed a_ε → ∞ and rate function I: X → [0,∞] if for every Borel set A, −inf_{int A} I ≤ liminf a_ε^{−1} log P_ε(A) ≤ limsup a_ε^{−1} log P_ε(A) ≤ −inf_{cl A} I. Usually I is required to be a (good) rate function; sequences use speed n or similar.
 
 Built on: Good rate function.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RandomMatrices §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Large deviation principle (laws of rescaled directed landscapes, written as exp((o(1) − inf I)a_ε) bounds)
@@ -198,7 +210,8 @@ Needed by 1 paper (not checked):
 Also: LPP; Directed last-passage percolation; Geometric last-passage percolation; Corner growth model.  
 Given weights ω(v) ≥ 0 on the vertices of a domain of ℤ², typically independent, the last-passage time to a vertex (n, m) is G(n, m) = max_π Σ_{v∈π} ω(v) over up-right lattice paths π from a starting vertex to (n, m); with initial data G₀ on an initial path P, it is the maximum over paths starting on P of G₀ at the starting vertex plus the weights at the later vertices. Equivalently G(n, m) = ω(n, m) + max(G(n−1, m), G(n, m−1)) in the bulk, with exponential or geometric weights the classical choices.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for SubadditiveAndMultiplicativeErgodicTheorems, after §7.2.  
 Needed by 1 paper (not checked):
 
 - [Guillaume Barraquand, Ivan Corwin, Zongrui Yang, *Stationary measures for integrable polymers on a strip*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01277-x): as Last-passage percolation (geometric weights Geo(a²) in the bulk and boundary-modified Geo(ac₁), Geo(ac₂) on a diagonal strip, with independent initial heights on an initial path)
@@ -208,7 +221,7 @@ Needed by 1 paper (not checked):
 Also: Properly edge-coloured complete bipartite graph; Latin square (n symbols).  
 An n × n Latin array is an n × n array each of whose cells contains a symbol from an arbitrary symbol set, such that each symbol occurs at most once in each row and at most once in each column (equivalently, a proper edge-colouring of K_{n,n}). A Latin square of order n is a Latin array using exactly n symbols.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GraphColouring §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphColouring) (wider); [GraphConnectivityAndFlows §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphConnectivityAndFlows) (wider).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Alp Müyesser, Alexey Pokrovskiy, *A random Hall-Paige conjecture*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01328-x): as Latin array (general)
@@ -218,7 +231,8 @@ Needed by 1 paper (not checked):
 Also: Higher-dimensional permutation; Unique-completion relation; Latin square (s=3).  
 For s ≥ 2 and nonempty sets X₁,…,X_s, an (s−1)-dimensional Latin hypercube is a relation Q ⊆ X₁ × ⋯ × X_s such that for every i and every choice of coordinates x_j ∈ X_j (j ≠ i) there is exactly one x_i ∈ X_i with (x₁,…,x_s) ∈ Q. For s = 2 it is the graph of a bijection, and for s = 3 with all X_i = [n] a Latin square of order n.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
+Status of the work: planned for SteinerTripleSystemsAndQuasigroups, after §2.3.  
 Needed by 1 paper (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Latin hypercube (different nonempty coordinate sets X_i allowed)
@@ -229,7 +243,8 @@ Also: T_P; Λ_P; face-to-face tiling of a parallelohedron; lattice of the tiling
 For a parallelohedron P⊆ℝ^d centred at the origin, there is a unique face-to-face tiling T_P of ℝ^d by translates of P that contains P. The set Λ_P of centres of its tiles is a full-rank lattice with T_P={P+x: x∈Λ_P}, and it is generated by the facet vectors 2c_F, c_F the centre of a facet F. Λ_P is the lattice of P and T_P its tiling.
 
 Built on: Parallelohedron; Face-to-face tiling; Lattice in a locally compact group; Centrally symmetric set.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
 Needed by 1 paper (not checked):
 
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Tiling and lattice associated with a parallelohedron (general)
@@ -240,7 +255,8 @@ Also: Integral polytope; Lattice simplex.
 A lattice polytope is a polytope in ℝ^n all of whose vertices lie in a fixed lattice, by default ℤ^n. A lattice simplex is a lattice polytope that is a simplex, of any dimension at most n.
 
 Built on: Convex polytope.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory); [KloostermanMomentsAndPotentialAutomorphy §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [UnimodularTriangulationsAndKnudsenMumfordWaterman §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/UnimodularTriangulationsAndKnudsenMumfordWaterman) (wider); [ConeComplexesAndSubdivisions §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConeComplexesAndSubdivisions) (wider).  
+Status of the work: defined in UnimodularTriangulationsAndKnudsenMumfordWaterman (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Spencer Backman, Gaku Liu, *A regular unimodular triangulation of the matroid base polytope*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0015): as Lattice polytope (vertices in ℤ^n); Lattice simplex (simplices, possibly lower-dimensional)
@@ -250,7 +266,7 @@ Needed by 1 paper (not checked):
 Also: Lattice cutoff; ultraviolet cutoff; finite-volume cutoff; infrared cutoff.  
 A lattice regularization replaces a continuum domain by sites of a lattice of spacing a>0, and a finite-volume regularization restricts those sites to a bounded region of physical size R_phys. For a box this is aℤᵈ∩[−R_phys,R_phys]ᵈ; removing the ultraviolet cutoff means a↓0 and removing the infrared cutoff means R_phys→∞, with the order of limits part of the specified regularization.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ConstructiveFieldTheoryPhi4 §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Lattice cutoff (finite boxes, infinite-volume limit followed by a=1/L→0)
@@ -261,7 +277,7 @@ Also: δ_n; optimal lattice packing density; δ_L(Bⁿ); maximal lattice sphere 
 δ_n is the supremum of the densities of lattice sphere packings in ℝⁿ: δ_n=sup_L Vol((λ₁(L)/2)Bⁿ)/covol(L) over full-rank lattices L⊆ℝⁿ, λ₁(L) the minimal norm of a nonzero lattice vector. It satisfies 0<δ_n≤1 and is attained by some lattice (Mahler compactness). In terms of the Hermite constant γ_n, δ_n=2^{−n}Vol(Bⁿ)γ_n^{n/2}.
 
 Built on: Density of a sphere packing; Sphere packing; Lattice in a locally compact group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LatticePackingsAndPerfectForms §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower); [LatticePackingsAndPerfectForms §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Boaz Klartag, *Lattice packing of spheres in high dimensions using a stochastically evolving ellipsoid*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01412-w): as Lattice packing constant δ_n (general)
@@ -272,7 +288,7 @@ Also: λφ₄⁴ model; lattice phi-four field; φ⁴ spin system.
 A scalar lattice φ⁴ model has real spins and finite-volume density proportional to exp(∑_{unordered {x,y}}J_xyφ_xφ_y+∑_x h_xφ_x)∏_x exp(−λ_xφ_x⁴+b_xφ_x²)dφ_x, with λ_x>0. Couplings, single-site parameters and boundary terms specify the model, with inverse temperature either explicit in the Hamiltonian or absorbed into these coefficients; infinite-volume laws satisfy its Gibbs specification.
 
 Built on: Gibbs measure; Lattice regularization; Partition function; Quartic single-site measure.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ConstructiveFieldTheoryPhi4 §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Lattice φ⁴ model (dimension four, λ>0, uniform b, nearest-neighbor ferromagnetic J, h=0, varying cutoffs)
@@ -282,7 +298,8 @@ Needed by 1 paper (not checked):
 Also: μ-lazy random vector; Lazy random sign vector; Lazy Rademacher variable; Q(m, μ).  
 For μ ∈ (0, 1] and m ≥ 1, a μ-lazy Rademacher vector is a random vector τ ∈ {−1, 0, 1}^m with independent coordinates, each equal to 0 with probability 1 − μ and to −1 and +1 with probability μ/2 each. For μ = 1 it is a Rademacher vector; its coordinates are increments of lazy simple random walks.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for RandomMatrices, after §10.1.  
 Needed by 1 paper (not checked):
 
 - [Marcelo Campos, Matthew Jenssen, Marcus Michelen, Julian Sahasrabudhe, *The singularity probability of a random symmetric matrix is exponentially small*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1042): as Lazy random sign vector (μ = 1/4 in the main theorem)
@@ -293,7 +310,8 @@ Also: central multiplier; weak multiplier; leading eigenvalue; strong multiplier
 For a hyperbolic periodic orbit, the leading stable multipliers are the multipliers of modulus <1 of largest modulus and the leading unstable multipliers those of modulus >1 of smallest modulus; the other stable/unstable multipliers are strong (non-leading). The usual nondegeneracy condition is that each leading group is a single simple real multiplier or a single simple complex-conjugate pair, strictly separated in modulus from the strong multipliers of the same type.
 
 Built on: Multiplier of a periodic orbit; Hyperbolic periodic orbit.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for PeriodicOrbitsAndThePoincareMap, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Central multiplier (leading stable multipliers at L₁ and leading unstable multipliers at L₂, called central, with the simplicity/separation condition built in)
@@ -304,7 +322,8 @@ Also: Leaf.
 A leaf of a (possibly singular) foliation is a maximal connected integral submanifold of its regular part, obtained by continuing plaques; with its intrinsic leaf topology it is an injectively immersed manifold, whose topology may be finer than the subspace topology. For a singular holomorphic foliation by curves the leaves are Riemann surfaces, and singular points are not leaves.
 
 Built on: Foliation; Singular holomorphic foliation.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [DifferentialGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [LieGroupoidsPoisson §G2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DifferentialGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [LieGroupoidsPoisson §G2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower).  
+Status of the work: planned for ComplexKahlerGeometry, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Aurélien Alvarez, Bertrand Deroin, *Stabilité structurelle du feuilletage de Jouanolou de degré 2*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00153-x): as Leaf (singular holomorphic foliations of P², immersed Riemann-surface topology)
@@ -315,7 +334,8 @@ Also: outer boundary of an SLE curve; left and right outer boundaries; η_L and 
 For a non-simple chordal curve η in ℍ from 0 to ∞, the left boundary η_L (right boundary η_R) is the boundary in ℍ of the region to the left (right) of η: the union of the components of ℍ∖η whose boundary meets (−∞,0) (respectively (0,∞)). For chordal SLE_κ′ with κ′∈(4,8), these are simple curves from 0 to ∞ whose laws are SLE_κ(κ−4;κ/2−2), κ=16/κ′ (Miller–Sheffield duality), and η_L∩η_R is the cut-point set.
 
 Built on: Schramm–Loewner evolution; Cut point of a curve.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Outer boundary of an SLE curve (chordal SLE_κ′, κ′∈(4,8))
@@ -326,7 +346,8 @@ Also: billiard length spectrum; length spectrum of a Riemannian manifold.
 The length spectrum of a closed Riemannian manifold is the set of lengths of its closed geodesics. The length spectrum of a planar billiard table Ω is the closure in ℝ of the set of lengths of its periodic billiard orbits, iterates included; for strictly convex tables it contains the integer multiples of the perimeter |∂Ω| as limit points. Variants record multiplicities, keep only primitive orbits, or attach rotation numbers (marked length spectrum).
 
 Built on: Periodic billiard orbit; Primitive closed geodesic.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [AnalyticNumberTheoryPartII §6.17a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AnalyticNumberTheoryPartII §6.17a Compact geodesic-series majorant.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII).  
+Status of the work: planned for MathematicalBilliards, after §6.4.  
 Needed by 1 paper (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Length spectrum (planar billiard tables; closure of the set of lengths, unmarked, without multiplicity, iterates included)
@@ -336,7 +357,8 @@ Needed by 1 paper (not checked):
 Also: Automorphism of a Lie group; Aut(G).  
 An automorphism of a Lie group G is a group automorphism of G that is a diffeomorphism; by automatic smoothness of continuous homomorphisms, the same as a group automorphism that is a homeomorphism. They form the group Aut(G), acting on G by evaluation; for connected G each automorphism is determined by its differential, an automorphism of the Lie algebra.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [LieGroups §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups); [NoncompactQuantumSymmetry §P.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncompactQuantumSymmetry); [SpinRepresentations §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [RealSemisimpleLieGroups §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups); [AdelicAlgebraicGroups §Arithmetic lattices in a real Lie group.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups).  
+Status of the work: planned for LieGroups, after §5.3.  
 Needed by 1 paper (not checked):
 
 - [Ralf Spatzier, Kurt Vinhage, *Cartan actions of higher rank abelian groups and their classification*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1033): as Lie group automorphism (smooth automorphisms, Aut(G) acting by evaluation)
@@ -346,7 +368,8 @@ Needed by 1 paper (not checked):
 Also: lifted action.  
 Given a covering map p: X̃→X and an action of a group G on X, a lift is an action of G on X̃ for which p is equivariant: p(g·x̃)=g·p(x̃). A lift need not exist for G itself. For a connected Lie group G, the action of its universal cover G̃ always lifts uniquely to X̃ with the identity acting trivially.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for AlgebraicTopology, after §5.8.  
 Needed by 1 paper (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Lift of an action to a cover (lifts to finite covers)
@@ -357,7 +380,8 @@ Also: Effective pointclass; Σ⁰ₙ(x); Relativized pointclass Γ(x); Effective
 Lightface (effective) pointclasses are the analogues of the boldface classes in which the countable operations are given recursively: Σ⁰₁ consists of the sets ⋃_{n∈W} N_{s_n} with W recursively enumerable (N_s the basic neighbourhoods of Baire space), and the hierarchy continues by complements and recursive unions along recursive ordinals; Σ¹ₙ, Π¹ₙ arise by real quantification over recursive matrices. Γ(x) denotes relativization to a real parameter x, and the boldface class is ⋃_x Γ(x).
 
 Built on: Borel hierarchy; Projective hierarchy; Recursive ordinal; Decidable decision problem.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [ComputabilityTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ComputabilityTheory §3.2 The arithmetical hierarchy and index sets (L3.2)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory) (narrower).  
+Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Lightface pointclass (effective Borel and effective Wadge classes, relativized to a real x; effective classes closed under recursive preimages)
@@ -368,7 +392,8 @@ Also: limit function; limit function of a Fatou component.
 For a holomorphic dynamical system f and a Fatou component U, a limit function is a map g: U→Ĉ such that f^{n_k}|_U→g locally uniformly in the spherical metric for some strictly increasing sequence (n_k). By normality every sequence of iterates has a subsequence with a limit function, which is holomorphic or identically ∞; on wandering domains of entire functions all limit functions are constant.
 
 Built on: Fatou component; Spherical metric; Normal family.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ArithmeticDynamics §2.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics).  
+Status of the work: planned for ArithmeticDynamics, after §2.18.  
 Needed by 1 paper (not checked):
 
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Limit function of iterates on a domain (wandering domains of transcendental entire functions, constant limits)
@@ -379,7 +404,8 @@ Also: J_G; limit dynamical system; asymptotic equivalence; limit space.
 Let (G,B) be a contracting self-similar group with basis X and nucleus N. Two left-infinite sequences …x₂x₁ and …y₂y₁ in X^{−ω} (product topology) are asymptotically equivalent if some g_n∈N satisfy g_n(x_n…x₁)=y_n…y₁ for all n. The limit space J_G is the quotient of X^{−ω} by this relation: a compact metrizable space of finite topological dimension, independent of X up to homeomorphism. The shift …x₂x₁↦…x₃x₂ induces the limit dynamical system s:J_G→J_G.
 
 Built on: Contracting self-similar group.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: self-similar groups, contracting actions and limit spaces.  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Limit space of a contracting self-similar group (general)
@@ -389,7 +415,8 @@ Needed by 1 paper (not checked):
 Also: Σ×I-indexed line ensemble; ℕ-indexed line ensemble.  
 For an interval Σ of integers (discrete topology) and an interval I⊆ℝ, a Σ×I-indexed line ensemble is a random variable L with values in C(Σ×I,ℝ), carrying the topology of uniform convergence on compact sets and its Borel σ-algebra. Its curves are L_i=L(i,·). It is non-intersecting if almost surely L_i(t)>L_{i+1}(t) for all i and t; this ordering is not part of the definition.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Line ensemble (general; main results use Σ=ℕ_{≥1}, I=ℝ)
@@ -400,7 +427,8 @@ Also: semifocal distance; half focal distance; c.
 For an ellipse with semiaxes a≥b>0, the linear eccentricity is c=√(a²−b²)=ae, half the distance between its foci. In standard position x²/a²+y²/b²=1 the foci are (±c,0), and the distances from any point of the ellipse to the two foci sum to 2a.
 
 Built on: Ellipsoid.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SpecialFunctionsMathieu §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsMathieu).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CapacityAndFinePotentialTheory §3.2 Equilibrium measures and the capacity of compact sets](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CapacityAndFinePotentialTheory) (narrower).  
+Status of the work: planned for EllipticIntegrals, after §8.1.  
 Needed by 1 paper (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Semifocal distance (general; kept as a separate scale parameter)
@@ -410,7 +438,7 @@ Needed by 1 paper (not checked):
 Also: linear extension of a poset.  
 A linear extension of a partial order ≺ on a set X is a linear order on X containing ≺; for a finite n-element poset it is equivalently a bijection f:X→{1,…,n} with f(x)<f(y) whenever x≺y. The number of linear extensions is a basic counting invariant.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SymmetricFunctions §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Swee Hong Chan, Igor Pak, *Equality cases of the Alexandrov–Fenchel inequality are not in the polynomial hierarchy*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.20): as Linear extension (finite posets; the set of all extensions)
@@ -420,7 +448,8 @@ Needed by 1 paper (not checked):
 Also: Total linear momentum; Momentum of a system of particles.  
 For particles of masses m_i > 0 with positions q_i(t) ∈ ℝ^d, the total linear momentum is P = Σ_i m_i q̇_i, the total mass times the velocity of the centre of mass. It is conserved under translation-invariant interactions such as Newtonian gravity, so one may pass to the frame Σ m_i q_i = 0, P = 0.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [HardSphereDynamicsAndKineticLimits §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [NBodyProblemAndCentralConfigurations §D.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NBodyProblemAndCentralConfigurations) (same); [HardSphereDynamicsAndKineticLimits §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
+Status of the work: defined in NBodyProblemAndCentralConfigurations §D.2.  
 Needed by 1 paper (not checked):
 
 - [Richard Moeckel, Richard Montgomery, *No infinite spin for planar total collision*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1044): as Linear momentum (planar n-body problem; translation-reduced frame with P = 0)
@@ -431,7 +460,8 @@ Also: Representable polymatroid; Polymatroid linear over a field; Rank function 
 A polymatroid r on E is linear (representable) over a field F if there are a finite-dimensional F-vector space V and subspaces W_e ⊆ V (e ∈ E) with r(S) = dim_F Σ_{e∈S} W_e for every S ⊆ E. Matroids representable over F are the case dim W_e ≤ 1; some authors also allow positive multiples of such functions.
 
 Built on: Polymatroid; Representable matroid.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for MatroidOptimization, after §4.3.  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Linear polymatroid (general)
@@ -442,7 +472,8 @@ Also: Link.
 The link of a face τ in a simplicial complex X is the subcomplex lk(τ) = {σ ∈ X : σ ∩ τ = ∅, σ ∪ τ ∈ X}, which contains the empty face. For a pure complex with facets of size d, the link of τ is pure with facets of size d − |τ|.
 
 Built on: Abstract simplicial complex.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GeometricTopology §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [GeometricTopology §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [GeometricTopology §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ConnectedLayerFamilies §1.1 Connected layer families and their links](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConnectedLayerFamilies) (narrower).  
+Status of the work: left out: already in the Lean libraries.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Link (empty face included)
@@ -453,7 +484,7 @@ Also: rational linking number; lk(K₁,K₂).
 For disjoint oriented knots K₁, K₂ in a closed oriented 3-manifold M, both rationally null-homologous, choose m≥1 and an integral 2-chain C with ∂C=mK₂ transverse to K₁, and set lk(K₁,K₂)=(K₁·C)/m∈ℚ. This is independent of the choices and symmetric. In S³ it is the classical integer linking number.
 
 Built on: Algebraic intersection number.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Nguyen Viet Dang, Gabriel Rivière, *Poincaré series and linking of Legendrian knots*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2023-0008): as Rational linking number (in S*X with the α∧dα orientation; push-off convention for coinciding conormal knots)
@@ -464,7 +495,8 @@ Also: Liouville n-point function; Insertion at infinity; Vertex insertion at inf
 For distinct points z₁, …, z_n ∈ ℂ and real charges satisfying the Seiberg bounds, the Liouville correlation function is ⟨∏_i V_{α_i}(z_i)⟩_{γ,μ} = lim_{ε→0} ⟨∏_i V_{α_i,ε}(z_i)⟩_{γ,μ}; that the limit is finite, positive and independent of the regularization is needed for well-definedness. An insertion at ∞ is defined by the normalized limit lim_{|u|→∞} |u|^{4Δ_α} ⟨V_α(u)∏_i V_{α_i}(z_i)⟩, which gives for example the four-point function ⟨V_{α₁}(0)V_{α₂}(z)V_{α₃}(1)V_{α₄}(∞)⟩.
 
 Built on: Liouville vertex operator; Liouville path integral; Seiberg bounds; Conformal weight.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Liouville correlation function (distinct finite insertion points); Insertion at infinity (one insertion at ∞ via the |u|^{4Δ_α} normalized limit)
@@ -475,7 +507,8 @@ Also: Liouville field on the Riemann sphere.
 In probabilistic Liouville conformal field theory on the Riemann sphere, the Liouville field is the random generalized function φ = c + X − 2Q log|·|₊, where X is the whole-plane Gaussian free field pinned to zero average on the unit circle, |z|₊ = max(1,|z|) and c ∈ ℝ is the zero mode, integrated in the Liouville path integral rather than drawn from a probability law. The deterministic logarithmic term fixes the behaviour at infinity.
 
 Built on: Gaussian free field; Background charge.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Liouville field (flat coordinate with |z|₊ metric term)
@@ -486,7 +519,8 @@ Also: Hamiltonian of Liouville CFT.
 The Liouville Hamiltonian is the nonnegative self-adjoint operator H on L²(ℝ × Ω_T, dc ⊗ P_T), with Ω_T the probability space of the circle Gaussian free field, whose negative generates the dilation semigroup T_t = e^{−tH} defined by the Liouville path integral on disks; its domain consists of the f for which (T_t f − f)/t converges in L² as t ↓ 0. Formally H = −½∂_c² + Q²/2 + P + μe^{γc}V, with P the free-field number operator and V a multiplicative-chaos potential on the circle, but for γ ≥ √2 this expression is only formal.
 
 Built on: Number operator; Gaussian multiplicative chaos; Gaussian free field; Liouville path integral.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Liouville Hamiltonian (all 0<γ<2 and μ>0, defined through the semigroup generator)
@@ -497,7 +531,8 @@ Also: Liouville expectation; Probabilistic Liouville measure; Liouville function
 For coupling γ ∈ (0, 2) and cosmological constant μ > 0, the Liouville path integral of a nonnegative measurable functional F of the field is ⟨F⟩_{γ,μ} = ∫_ℝ e^{−2Qc} E[F(c + X − 2Q log|·|₊) exp(−μe^{γc}M_γ(ℂ))] dc, with X the pinned whole-plane GFF and M_γ its Gaussian multiplicative chaos with base measure |z|₊^{−4}d²z; it extends linearly to integrable complex F. It is an infinite measure on field configurations (⟨1⟩ = ∞), from which correlation functions are obtained by inserting regularized vertex operators.
 
 Built on: Liouville field; Gaussian multiplicative chaos; Background charge.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Liouville expectation (flat-coordinate convention without an extra factor 2)
@@ -508,7 +543,8 @@ Also: Liouville random walk; trivial Poisson boundary; trivial Poisson–Fursten
 A probability measure μ on a countable group G (or its random walk) has the Liouville property if every bounded μ-harmonic function on G is constant on every left coset xH of the subgroup H generated by supp μ. Equivalently, the random walk on H has only constant bounded harmonic functions. Equivalently again, the Poisson–Furstenberg boundary of (H,μ) is trivial.
 
 Built on: μ-harmonic function; Random matrix product.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for KestenAmenabilityAndSpectralRadius, after §3.4.  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Liouville property (countable groups, constant on ⟨supp μ⟩)
@@ -519,7 +555,8 @@ Also: LQG area measure; γ-LQG measure; Gaussian multiplicative chaos; quantum a
 For γ∈(0,2) and a GFF-type field h on a domain D⊆ℂ (a GFF plus a continuous function), the γ-LQG area measure is the almost sure weak limit μ_h=lim_{ε→0}ε^{γ²/2}e^{γh_ε(z)}dz, h_ε the circle average. The boundary length on boundary segments is ν_h=lim ε^{γ²/4}e^{γh_ε(x)/2}dx, using semicircle averages. For a conformal ψ:D→D̃ and h=h̃∘ψ+Q log|ψ′|, Q=2/γ+γ/2, they satisfy μ_h(A)=μ_{h̃}(ψ(A)) (likewise ν), and they are instances of Kahane's Gaussian multiplicative chaos.
 
 Built on: Gaussian free field; Circle average of a distribution.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Liouville quantum gravity area measure (area and boundary measures for GFF-type fields)
@@ -530,7 +567,8 @@ Also: Vertex operator; Regularized vertex operator; Primary field V_α.
 For a charge α and z ∈ ℂ, the regularized Liouville vertex operator is V_{α,ε}(z) = |z|₊^{−4Δ_α} e^{αc} exp(αX_ε(z) − (α²/2)E[X_ε(z)²]), the Wick exponential of the regularized Liouville field up to normalization. V_α(z) itself is not a random variable: it denotes the insertion defined by the ε → 0 limit of path-integral expectations containing V_{α,ε}(z).
 
 Built on: Wick exponential; Liouville field; Conformal weight; Liouville path integral.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Vertex operator (finite insertion points, mollified pinned whole-plane GFF)
@@ -540,7 +578,8 @@ Needed by 1 paper (not checked):
 Also: Lip(f); best Lipschitz constant; Lipschitz seminorm.  
 For a map f between metric spaces, Lip(f)=sup_{x≠y}d(f(x),f(y))/d(x,y)∈[0,∞], taken to be 0 on a space with at most one point. It is the least K for which f is K-Lipschitz, and it is a seminorm on real-valued Lipschitz functions.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [CompactQuantumMetricSpaces §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompactQuantumMetricSpaces) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CompactQuantumMetricSpaces §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompactQuantumMetricSpaces) (narrower); [GlauberDynamicsOfTheIsingModel §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlauberDynamicsOfTheIsingModel) (narrower).  
+Status of the work: planned for CompactQuantumMetricSpaces, after §3.1.  
 Needed by 1 paper (not checked):
 
 - [Anton Gorodetski, Victor Kleptsyn, Grigorii Monakov, *Hölder regularity of stationary measures*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01389-y): as Lipschitz constant (maps between closed Riemannian manifolds and their diffeomorphisms)
@@ -551,7 +590,8 @@ Also: Baby Mandelbrot set; Renormalization combinatorics; Combinatorial type of 
 For a superattracting parameter s ≠ 0 of period p of the quadratic family, the little Mandelbrot copy M_s is the set of parameters c for which z² + c is renormalizable with period p with the same combinatorics as s, i.e. with its cycle of little Julia sets arranged as the critical cycle of z² + s (encoded by the marked Hubbard tree of s); straightening the renormalization gives a homeomorphism M_s → M (Douady–Hubbard tuning). The renormalization combinatorics of a map is the copy, equivalently its centre s, describing its first renormalization, and successive renormalizations of c give nested copies M_n(c).
 
 Built on: Mandelbrot set; Quadratic-like renormalization; Straightening map; Hubbard tree.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: renormalization of interval maps, quadratic-like maps and dissipative disc maps.  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Renormalization combinatorics (renormalization combinatorics: arrangement of the cycle of little filled Julia sets, encoded by the marked Hubbard tree of the superattracting centre); Little Mandelbrot copy (little copy of a given combinatorics and the nested copies M_n(c) of the first n renormalizations)
@@ -562,7 +602,8 @@ Also: Lascoux–Leclerc–Thibon polynomial; G_ν(X; q).
 For a tuple ν of skew diagrams, the LLT polynomial is G_ν(X; q) = Σ_T q^{inv(T)} x^T over semistandard fillings T of ν, inv counting attacking inversions; it is a symmetric function with coefficients in ℤ[q] (Lascoux–Leclerc–Thibon in the ribbon-tableau formulation, Haglund–Haiman–Loehr in this one). At q = 1 it is the product of the skew Schur functions of the components.
 
 Built on: Attacking inversion; Semistandard Young tableau; Ring of symmetric functions.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SymmetricFunctions §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions); [MacdonaldParkingFunctions §1.2 Dyck-attack characteristic functions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MacdonaldParkingFunctions).  
+Status of the work: planned for MacdonaldParkingFunctions, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [J. Blasiak, M. Haiman, J. Morse, A. Pun, G. Seelinger, *Dens, nests and the Loehr-Warrington conjecture*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1057): as LLT polynomial (tuples of skew diagrams; evaluated in l variables at q^{−1})
@@ -571,7 +612,8 @@ Needed by 1 paper (not checked):
 
 For a convex body (or measurable set) K⊆ℝⁿ and δ>0, the local conductance at x∈K is ℓ(x)=vol(K∩B(x,δ))/vol(B(0,δ)): the probability that a uniform proposal from B(x,δ) stays in K, i.e. that a ball-walk step from x is proper.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for LangevinAndHamiltonianMonteCarlo, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Local conductance (convex bodies)
@@ -581,7 +623,8 @@ Needed by 1 paper (not checked):
 Also: Locally connected at a point; Connected im kleinen.  
 A topological space X is locally connected at a point x if every neighbourhood of x contains a connected neighbourhood of x, so x has arbitrarily small connected, not necessarily open, neighbourhoods (also called connected im kleinen); requiring the connected neighbourhoods to be open gives a stronger pointwise variant. Both variants holding at every point are equivalent to X being locally connected; for a subspace the neighbourhoods are taken in the subspace topology.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for PeanoContinuaAndHahnMazurkiewicz, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Local connectedness at a point (the Mandelbrot set at a parameter c, in the subspace topology)
@@ -592,7 +635,7 @@ Also: Local convergence of tilings; Convergence of local statistics.
 A sequence of probability laws on tilings converges locally if the probabilities of all cylinder events specifying finitely many tile occupancies converge to those of the limiting law. In a discrete locally finite tiling model this is weak convergence for the product topology on occupancy indicators; for expanding finite domains, only windows eventually contained in the domains are tested, after any chosen recentering.
 
 Built on: Lozenge tiling.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DimerModelsAndLozengeTilings §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Local convergence of tilings (lozenge laws translated by −v_N and tested on fixed finite windows)
@@ -602,7 +645,8 @@ Needed by 1 paper (not checked):
 Also: pointwise dimension; upper local dimension; lower local dimension.  
 For a locally finite Borel measure ν on a metric space and x in its support, the lower and upper local dimensions of ν at x are the liminf and limsup as r↓0 of log ν(B(x,r))/log r; when they agree the common value is the local (pointwise) dimension at x. Open and closed balls give the same values.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
+Status of the work: planned for DimensionOfMeasuresAndDigitSets, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Ian D. Morris, Cagri Sert, *Projections of self-affine fractals*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01439-z): as Local dimension of a measure (Borel probability measures on ℝ^d, closed balls)
@@ -613,7 +657,8 @@ Also: Local function; Λ-local function; Cylinder function.
 A measurable function G on a configuration space (point configurations, or spin configurations Ω^{ℤ^d}) is Λ-local if G(X) depends only on the restriction of X to the set Λ, and local if it is Λ-local for some bounded Λ; usually G is also required to be bounded. Convergence of expectations of bounded local observables is local convergence of laws.
 
 Built on: Point configuration.  
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [GibbsSpecificationsGeneralSpinAndPseudolikelihood §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsSpecificationsGeneralSpinAndPseudolikelihood); [GibbsMeasuresAndTheIsingModel §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel); [GibbsSpecificationsGeneralSpinAndPseudolikelihood §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsSpecificationsGeneralSpinAndPseudolikelihood).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [InfiniteVolumeGibbsPointProcesses §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InfiniteVolumeGibbsPointProcesses) (narrower).  
+Status of the work: defined in InfiniteVolumeGibbsPointProcesses §1.2.  
 Needed by 1 paper (not checked):
 
 - [Thomas Leblé, *The two-dimensional one-component plasma is hyperuniform*, Duke Mathematical Journal 175 (2026), no. 5](https://doi.org/10.1215/00127094-2025-0036): as Local observable (bounded measurable functions of configurations in ℝ², with Λ and G fixed independently of N)
@@ -623,7 +668,8 @@ Needed by 1 paper (not checked):
 Also: (U,V)-local orbit; O(x,U,V).  
 For a continuous action of a topological group G on a space X, an open U⊆X containing x and an open neighbourhood V of the identity, the local orbit O(x,U,V) is the set of y reachable by a finite chain x=x₀,…,x_n=y of points of U with x_(i+1)=g_i·x_i for some g_i∈V.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Local orbit (actions of homeomorphism groups on spaces of chains)
@@ -634,7 +680,8 @@ Also: λ-local spectral expander; Local spectral expansion.
 A pure weighted simplicial complex with facets of size d and balanced weight w is a (one-sided) λ-local spectral expander if, for every face τ with |τ| ≤ d − 2 including ∅, the non-lazy random walk on the 1-skeleton of the link of τ, with transition probabilities P(i, j) = w(τ ∪ {i, j})/w(τ ∪ {i}), has second largest eigenvalue at most λ. Two-sided versions bound all nontrivial eigenvalues in absolute value.
 
 Built on: Balanced weight function; Link of a face; Pure simplicial complex; Spectral gap of a Markov chain.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: high-dimensional expanders: weighted complexes, local spectral expansion, coboundary and cosystolic expansion.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Local spectral expander (one-sided, λ=0)
@@ -645,7 +692,8 @@ Also: (q,κ)-tester; Strong local tester; Linear tester.
 A (q, κ)-tester for a code C ⊆ Σ^n is a randomized procedure with oracle access to a word f that reads at most q coordinates, accepts every codeword with probability one, and rejects every f with probability at least κ·dist(f, C). For a linear code one may take it to be a distribution over parity checks of C of weight at most q.
 
 Built on: Distance to a code; Parity check.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [BooleanFunctionAnalysis §6.1 The linearity test](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BooleanFunctionAnalysis).  
+Status of the work: planned for a new roadmap: asymptotically good, explicit, decodable and locally testable families of codes.  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Local tester (binary linear codes, distribution on q-sparse linear tests)
@@ -656,7 +704,8 @@ Also: local time at a point; Bessel local time; semimartingale local time; L^a_t
 For a continuous semimartingale X and a∈ℝ, the local time L^a_t is the continuous nondecreasing process, increasing only on {t: X_t=a}, given by Tanaka's formula |X_t−a|=|X₀−a|+∫₀^t sgn(X_s−a)dX_s+L^a_t. Equivalently it is the occupation density: ∫₀^t f(X_s)d⟨X⟩_s=∫f(a)L^a_t da. For a Markov process at a regular recurrent point (e.g. a Bessel process of dimension δ∈(0,2) at 0) one uses the local time of excursion theory, unique up to a constant factor, whose right-continuous inverse indexes the excursions away from the point.
 
 Built on: Brownian motion; Markov process; Bessel process.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StochasticCalculus §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [StochasticCalculus §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower); [StableSupremumLadder §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableSupremumLadder) (narrower); [SpectrallyPositiveLevyProcesses §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpectrallyPositiveLevyProcesses) (narrower).  
+Status of the work: planned for StochasticCalculus, after §9.4.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Local time of a process at a point (Bessel process of dimension δ∈(1,2) at 0)
@@ -665,7 +714,8 @@ Needed by 1 paper (not checked):
 
 A graph is locally countable if every vertex has at most countably many neighbours (locally finite if finitely many); no uniform bound on degrees is required.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Locally countable graph (general)
@@ -675,7 +725,7 @@ Needed by 1 paper (not checked):
 Also: isolated invariant set; locally maximal set; isolating neighbourhood.  
 An invariant set Λ of a homeomorphism f (or of a flow) is locally maximal (isolated) if it has a neighbourhood U such that Λ=⋂_{n∈ℤ}fⁿ(U), i.e. Λ is the set of points whose entire orbit stays in U; such U is an isolating neighbourhood. For compact Λ one may take U with compact closure.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (wider); [HyperbolicDynamicsAndThermodynamicFormalism §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (wider).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Locally maximal invariant set (invariant sets of diffeomorphisms and flows)
@@ -686,7 +736,8 @@ Also: Local modularity; Locally modular structure; Non-locally modular strongly 
 A strongly minimal set D, in a sufficiently saturated structure, with acl-dimension dim, is modular if dim(A ∪ B) + dim(A ∩ B) = dim A + dim B for all finite-dimensional acl-closed A, B ⊆ D. It is locally modular if this holds whenever dim(A ∩ B) > 0, equivalently if D becomes modular after naming one generic point. Equivalently (Zilber, Hrushovski), D is not locally modular iff there is a definable almost faithful family of plane curves in D of rank 2.
 
 Built on: Strongly minimal structure; Model-theoretic algebraic closure; Almost faithful definable family; Plane curve in a strongly minimal structure; Morley rank.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: stable theories, forking, Morley rank, strongly minimal sets and stable groups.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Castle, *Zilber’s restricted trichotomy in characteristic zero*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1037): as Local modularity (formulation via absence of an almost faithful rank-2 family of plane curves, for arbitrary strongly minimal M)
@@ -697,7 +748,8 @@ Also: nowhere planar space.
 A topological space is locally non-planar if none of its nonempty open subspaces is planar. A space has a nonempty locally non-planar open subset when some nonempty open subspace has this property.
 
 Built on: Planar space.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Locally non-planar space (nonempty open subsets of Peano continua)
@@ -707,7 +759,8 @@ Needed by 1 paper (not checked):
 Also: locally separating subset; local separator; locally separating point; local cut point (singleton case).  
 A subset K of a topological space X is locally separating if some connected open U⊆X has U∖K disconnected, i.e. U∖K is the union of two disjoint nonempty relatively open sets; an empty U∖K does not count as disconnected. A point x is locally separating if {x} is.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Locally separating subset (subsets and points of Peano continua)
@@ -718,7 +771,8 @@ Also: LTC; (q,κ)-LTC.
 A code is (q, κ)-locally testable if it admits a (q, κ)-tester. A family of codes (C_i) with blocklengths n_i → ∞ is locally testable if a query number q and a constant κ > 0, independent of i, work for every member.
 
 Built on: Local tester.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: asymptotically good, explicit, decodable and locally testable families of codes.  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Locally testable code (families with fixed q and κ)
@@ -727,7 +781,8 @@ Needed by 1 paper (not checked):
 
 An action of a group G by homeomorphisms of a space X is locally transitive if, for every x∈X and every neighbourhood V of x, the orbit of x under the rigid stabiliser G_V={g∈G: g fixes X∖V pointwise} contains a neighbourhood of x.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Locally transitive action (subgroups of Homeo(X) for Peano continua X)
@@ -738,7 +793,8 @@ Also: log-isoperimetric constant.
 For a Borel probability μ on ℝⁿ, κ(μ)=inf μ⁺(S)/(min(μ(S),1−μ(S))·√(log(1/μ(S)))) over measurable S with 0<μ(S)<1, μ⁺ the outer Minkowski content. Passing to complements, the infimum may be restricted to μ(S)≤1/2. Lower bounds on κ express Gaussian-type isoperimetry.
 
 Built on: Outer Minkowski content.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for IsotropicConvexBodies, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Log-Cheeger constant (log-concave densities on ℝⁿ)
@@ -748,7 +804,8 @@ Needed by 1 paper (not checked):
 Also: Log-concavity at a point; Log-concave on the positive orthant.  
 A polynomial p with nonnegative coefficients is log-concave at a point a of the open positive orthant if p(a) > 0 and the Hessian of log p at a is negative semidefinite; the zero polynomial is declared log-concave. It is log-concave on a set K ⊆ ℝ^n_{>0} if it is log-concave at every point of K, the unqualified meaning being K = ℝ^n_{>0}.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Log-concavity at a point (pointwise condition at the all-ones point 1)
@@ -759,7 +816,8 @@ Also: Log-correlated field.
 A log-correlated Gaussian field on a domain U ⊆ ℝ^d is a centered Gaussian generalized random field X whose covariance kernel is K(x,y) = c log(1/|x − y|) + g(x,y) with c > 0 and g continuous on U × U, meaning E[X(f)X(h)] = ∬ f(x)K(x,y)h(y) dx dy for test functions. The normalisation c = 1 is standard; the two-dimensional Gaussian free field is an example.
 
 Built on: Generalized random field.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
 Needed by 1 paper (not checked):
 
 - [Promit Ghosal, Guillaume Remy, Xin Sun, Yi Sun, *Probabilistic conformal blocks for Liouville CFT on the torus*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0031): as Log-correlated Gaussian field (general c > 0 and d; the paper uses fields on [0,1] with c = 2)
@@ -769,7 +827,8 @@ Needed by 1 paper (not checked):
 Also: Log-gamma increment law; log Gamma⁻¹(θ); Log-gamma distribution (one convention).  
 For θ > 0 the log-inverse-gamma distribution is the law of log X for X with inverse-gamma law Gamma⁻¹(θ), i.e. 1/X ~ Gamma(θ, 1); equivalently the law of −log Y for Y ~ Gamma(θ, 1). It has density exp(−θy − e^{−y})/Γ(θ) on ℝ.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [StandardDistributions §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StandardDistributions) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [StandardDistributions §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StandardDistributions) (narrower).  
+Status of the work: planned for StandardDistributions, after §3.6.  
 Needed by 1 paper (not checked):
 
 - [Guillaume Barraquand, Ivan Corwin, Zongrui Yang, *Stationary measures for integrable polymers on a strip*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01277-x): as Log-inverse-gamma distribution (increments of random walks in the log-gamma polymer setting)
@@ -779,7 +838,8 @@ Needed by 1 paper (not checked):
 Also: capacity; transfinite diameter; polar set; Robin constant.  
 For a compact set E⊆ℂ, the logarithmic energy of a Borel probability μ on E is I(μ)=∬log(1/|z−w|)dμ(z)dμ(w), and cap(E)=exp(−inf_μ I(μ)); cap(E)=0 iff every such μ has infinite energy, i.e. E is polar. It equals the transfinite diameter (Fekete–Szegő), and for Borel sets one takes the supremum over compact subsets.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [RandomMatrices §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices); [ClassicalArithmeticCompletion §6.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion); [DiophantineApproximationAndTranscendencePartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendencePartII).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [ClassicalArithmeticCompletion §6.18 Finite Fekete diameters and transfinite diameter](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [CoulombAndRieszGases §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoulombAndRieszGases) (narrower).  
+Status of the work: defined in ClassicalArithmeticCompletion §6.18.  
 Needed by 1 paper (not checked):
 
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Logarithmic capacity (compact subsets of the unit circle; only 'capacity zero')
@@ -789,7 +849,8 @@ Needed by 1 paper (not checked):
 Also: log-Sobolev constant; ρ_μ.  
 For a probability μ on ℝⁿ, the log-Sobolev constant ρ(μ) is the largest ρ≥0 with (ρ/2)Ent_μ(f²)≤∫|∇f|²dμ for all smooth f, where Ent_μ(g)=∫g log g dμ−∫g dμ·log∫g dμ and 0 log 0=0. For ∫f²dμ=1 the left side is (ρ/2)∫f² log f² dμ. The standard Gaussian has ρ=1.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [RandomMatrices §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower); [MarkovDiffusionOperators §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [LogConcaveFunctionalInequalities §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogConcaveFunctionalInequalities) (narrower); [RandomMatrices §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower); [LogSobolevForMarkovChains §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogSobolevForMarkovChains) (narrower); [MarkovDiffusionOperators §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
+Status of the work: planned for LogConcaveFunctionalInequalities, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Log-Sobolev constant (inverse-constant convention, normalised f)
@@ -798,7 +859,7 @@ Needed by 1 paper (not checked):
 
 For a countable finitary language L on a fixed countable universe A, identify a structure with its relation truth values in {0,1} and its function values in A, and give the resulting coordinate product its product topology with discrete factors. Basic open sets fix finitely many relation values or function values; constants are treated as zero-arity functions.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CountableStructureSpaces §Layer 0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpaces) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Paolini, Saharon Shelah, *Torsion-free abelian groups are Borel complete*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.4): as Logic topology (A=ω, including groups, graphs and order-theoretic trees)
@@ -809,7 +870,8 @@ Also: Classical Lorenz attractor.
 The classical Lorenz attractor is the attractor containing the equilibrium at the origin of the Lorenz flow ẋ = σ(y − x), ẏ = ρx − y − xz, ż = xy − βz at σ = 10, ρ = 28, β = 8/3. It is the maximal invariant set in a classical trapping region, and Tucker proved it is a robust transitive singular attractor of geometric Lorenz type.
 
 Built on: Attractor.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for HyperbolicDynamicsAndThermodynamicFormalism, after §10.1.  
 Needed by 1 paper (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Classical Lorenz attractor (classical parameters (10, 28, 8/3))
@@ -820,7 +882,7 @@ Also: Lozenge tile; Rhombus tile; Lozenge of type 1, 2, 3.
 A lozenge is the union of two faces of the triangular lattice that share an edge; it is a rhombus, and there are three types according to the direction of the shared edge. In the sheared embedding with faces {u, u+e₁, u+e₁+e₂} and {u, u+e₂, u+e₁+e₂}, the three types are the parallelograms spanned by {e₂, e₁+e₂}, {e₁, e₁+e₂} and {e₁, e₂}.
 
 Built on: Triangular lattice.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DimerModelsAndLozengeTilings §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same); [DimerModelsAndLozengeTilings §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Edge Statistics for Lozenge Tilings of Polygons, II: Airy Line Ensemble*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.16): as Lozenge (sheared lattice on ℤ²; types 1, 2, 3 with horizontal, vertical and diagonal shared edges)
@@ -830,7 +892,8 @@ Needed by 1 paper (not checked):
 Also: Lyapunov stability; Lyapunov instability; forward Lyapunov unstable point.  
 A point x is (forward) Lyapunov stable for a continuous map F of a metric space if (Fⁿ)_{n≥0} is equicontinuous at x: for every ε>0 there is δ>0 with d(Fⁿy,Fⁿx)<ε for all n≥0 whenever d(y,x)<δ. Otherwise x is Lyapunov unstable. For invertible F, backward stability uses F⁻¹.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [LyapunovStabilityOfODEs §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LyapunovStabilityOfODEs) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [LyapunovStabilityOfODEs §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LyapunovStabilityOfODEs) (narrower).  
+Status of the work: being added to PoincareBendixson (§2.8) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
 Needed by 1 paper (not checked):
 
 - [Pierre Berger, *Analytic pseudo-rotations*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.3): as Lyapunov instability (forward and backward instability for an automorphism of (ℂ/ℤ)×ℂ)
@@ -841,7 +904,8 @@ Also: Valuated polymatroid; Valuated matroid.
 A function ν: ℤⁿ → ℝ ∪ {+∞} with nonempty effective domain J = {ν < ∞} is M-convex if for all α, β ∈ J and k with α_k > β_k there is l with α_l < β_l and ν(α) + ν(β) ≥ ν(α − e_k + e_l) + ν(β + e_k − e_l); its domain J is then an M-convex set. When J consists of 0/1 vectors this is a valuated matroid in the minimum convention (Dress–Wenzel use the opposite sign).
 
 Built on: M-convex set.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for MatroidOptimization, after §4.3.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as M-convex function (on Δ_n^d, minimum convention; the logarithmic Dressian uses −ν)
@@ -852,7 +916,8 @@ Also: Integral polymatroid (base set); Set of integer bases of an integral polym
 A nonempty set J ⊆ ℤⁿ is M-convex if for all α, β ∈ J and every i with α_i > β_i there is j with α_j < β_j such that α − e_i + e_j ∈ J and β + e_i − e_j ∈ J (symmetric exchange). An M-convex set lies in a hyperplane Σ_i α_i = d; those in ℕⁿ are exactly the sets of integer bases of integral polymatroids of rank d, i.e. the lattice points of integral generalized permutahedra, and the 0/1 ones are the sets of basis indicator vectors of matroids.
 
 Built on: Polymatroid; Generalized permutahedron.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for MatroidOptimization, after §4.3.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Integral polymatroid (subsets of Δ_n^d = {α ∈ ℕⁿ : Σ α_i = d}, an integral polymatroid represented by its base set)
@@ -863,7 +928,8 @@ Also: maximal real curve; Harnack-maximal curve.
 A compact real Riemann surface (R,τ) of genus g is an M-curve if its real part R^τ has the maximal number g+1 of components (Harnack’s bound). Then R∖R^τ has exactly two connected components, exchanged by τ.
 
 Built on: Genus of a surface; Antiholomorphic involution; Real oval.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: real algebraic curves and real Riemann surfaces.  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as M-curve (with a distinguished oval X₀ and a chosen half R₊)
@@ -873,7 +939,7 @@ Needed by 1 paper (not checked):
 Also: Mahler measure of a polynomial; Mahler measure of an algebraic number.  
 For a nonzero polynomial P(x) = a ∏_i (x − α_i) ∈ ℂ[x], M(P) = |a| ∏_i max(1, |α_i|) = exp ∫₀¹ log|P(e^{2πit})| dt. For an algebraic number α, M(α) is the Mahler measure of its minimal polynomial over ℤ (primitive, with its leading coefficient), i.e. |a| times the product of max(1,|α′|) over the conjugates α′.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DiophantineApproximationAndTranscendence §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower); [ClassicalArithmeticCompletion §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Ariel Rapaport, Péter P. Varjú, *Self-similar measures associated to a homogeneous system of three maps*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0019): as Mahler measure (algebraic numbers via the primitive integer minimal polynomial; M(λ) = +∞ for transcendental λ by convention)
@@ -884,7 +950,8 @@ Also: noise derivative; Malliavin gradient; cylindrical derivative; H-derivative
 On smooth cylindrical functionals F=f(⟨ξ,ζ₁⟩,…,⟨ξ,ζ_N⟩) the Malliavin derivative is DF=∑_j∂_jf(⟨ξ,ζ₁⟩,…,⟨ξ,ζ_N⟩)ζ_j, regarded in a Hilbert space H* of directions, so that pairing DF with h gives the derivative of F along h. When this operator is closable from Lᵖ(law of ξ) to Lᵖ(law of ξ;H*), its closure is again denoted D; for Gaussian ξ with Cameron–Martin space H it is the classical Malliavin derivative and closability is automatic.
 
 Built on: Cylindrical functional.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [WienerChaosAndMalliavinCalculus §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower); [WienerChaosAndMalliavinCalculus §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [WienerChaosAndMalliavinCalculus §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower); [WienerChaosAndMalliavinCalculus §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower).  
+Status of the work: planned for WienerChaosAndMalliavinCalculus, after §5.1.  
 Needed by 1 paper (not checked):
 
 - [Pablo Linares, Felix Otto, Markus Tempelmayr, Pavlos Tsatsoulis, *A diagram-free approach to the stochastic estimates in regularity structures*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01275-z): as Malliavin derivative (non-Gaussian noise law; H* the dual anisotropic homogeneous Sobolev space; L² closure assumed to exist)
@@ -895,7 +962,7 @@ Also: M.
 The Mandelbrot set M is the set of parameters c ∈ ℂ for which the forward orbit of the critical point 0 under z ↦ z² + c is bounded, equivalently for which the filled Julia set of z² + c is connected.
 
 Built on: Filled Julia set.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamics §4.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (wider).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Mandelbrot set (quadratic family z² + c)
@@ -905,7 +972,8 @@ Needed by 1 paper (not checked):
 Also: telescope; sequential homotopy colimit.  
 For a sequence of maps η_n:X_n→X_{n+1}, the mapping telescope is the quotient of ⊔_n X_n×[n,n+1] identifying (x,n+1)∈X_n×[n,n+1] with (η_n(x),n+1)∈X_{n+1}×[n+1,n+2], with the quotient topology. It is the union of the successive mapping cylinders and a model of the homotopy colimit of the sequence.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeneralizedCohomology §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [AlgebraicTopology §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [GeneralizedCohomology §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [AlgebraicTopology §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower).  
+Status of the work: planned for AlgebraicTopology, after §4.5.  
 Needed by 1 paper (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Mapping telescope (general)
@@ -916,7 +984,8 @@ Also: b-marginally bounded distribution; Bounded marginal condition.
 A probability measure ν on a finite product space Ω^V is b-marginally bounded (0 < b ≤ 1) if for every feasible pinning τ, every free site v and every spin a, the pinned marginal ν^τ(σ_v = a) is either 0 or at least b. For ±1 spins this is often stated through pinned barycenters, |E_{ν^τ}σ_v| ≤ 1 − b′, which means both marginals are at least b′/2.
 
 Built on: Pinning.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for MarkovChainMixing, after §6.1.  
 Needed by 1 paper (not checked):
 
 - [Yuansi Chen, Ronen Eldan, *Localization schemes: A framework for proving mixing bounds for Markov chains*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0063): as Bounded marginal condition (±1 spins, barycenter form |b_i(R_uν)| ≤ 1 − b, i.e. marginals at least b/2)
@@ -926,7 +995,7 @@ Needed by 1 paper (not checked):
 Also: Γ-extension; G-extension.  
 For a field K and a fixed finite group Γ, a marked Galois extension is a finite Galois extension L/K together with a chosen isomorphism ι:Gal(L/K) → Γ. An isomorphism of two marked extensions is a K-field isomorphism α:L → L′ satisfying ι′(ασα⁻¹) = ι(σ) for every σ ∈ Gal(L/K). Thus the marking is part of the object, rather than only the assertion that its Galois group is abstractly isomorphic to Γ.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
+Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
 Needed by 1 paper (not checked):
 
 - [Yuan Liu, Melanie Matchett Wood, David Zureick-Brown, *A predicted distribution for Galois groups of maximal unramified extensions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/237-1): as Γ-extension (Marked Γ-extensions of Q or F_q(t) used in arithmetic counting)
@@ -937,7 +1006,8 @@ Also: ∂_M X; Thomsen's Markov boundary; boundary of a shift space.
 For a subshift X, let W_∞(X) be the set of allowed words w for which the family {F_X(uw): u∈P_X(w)} of follower sets of left extensions of w is infinite. The Markov boundary ∂_M X is the set of x∈X all of whose finite blocks lie in W_∞(X). It is a possibly empty subshift of X (Thomsen), empty exactly when X is sofic, so the boundary operation can be iterated.
 
 Built on: Follower set; Language of a subshift; Sofic shift; Subshift.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: symbolic dynamics: languages of subshifts, countable Markov shifts and Markov partitions.  
 Needed by 1 paper (not checked):
 
 - [Wen Huang, Oliver Jenkinson, Leiye Xu, Yiwei Zhang, *Typical periodic optimization for dynamical systems: symbolic dynamics*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01411-x): as Markov boundary (one-sided subshifts)
@@ -948,7 +1018,8 @@ Also: geometric Markov partition; Markov rectangles.
 For a hyperbolic basic set Λ of a diffeomorphism f, a Markov partition is a finite cover of Λ by proper rectangles R₁,…,R_m (closed sets with local product structure [x,y]=W^s_ε(x)∩W^u_ε(y), each the closure of its interior in Λ) with pairwise disjoint interiors, such that f(W^u(x,R_i))⊇W^u(fx,R_j) and f(W^s(x,R_i))⊆W^s(fx,R_j) whenever x∈int R_i, fx∈int R_j. It yields a finite-to-one semiconjugacy from the subshift of finite type with transitions i→j allowed iff f(int R_i)∩int R_j≠∅ onto f|Λ.
 
 Built on: Hyperbolic basic set; Stable manifold; Invariant cone field.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism); [ClassicalErgodicTheory §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory); [PeriodicPointsOfHyperbolicToralAutomorphisms §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodicPointsOfHyperbolicToralAutomorphisms).  
+Status of the work: planned for a new roadmap: symbolic dynamics: languages of subshifts, countable Markov shifts and Markov partitions.  
 Needed by 1 paper (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Markov partition (geometric variant for a zero-dimensional basic set: disjoint boxes ≅X_j×Y_j in stable/unstable coordinates with complete crossings of discs, so itineraries give a conjugacy)
@@ -958,7 +1029,8 @@ Needed by 1 paper (not checked):
 Also: Symmetric Markov semigroup; Reversible Markov semigroup; Transition semigroup.  
 A Markov semigroup on a measurable space E is a family (P_t)_{t≥0} of operators P_t f(x) = ∫ f(y) p_t(x, dy) given by Markov kernels, with P₀ = I and P_{t+s} = P_tP_s, which preserve positivity and satisfy P_t1 = 1. A probability measure μ is invariant if ∫ P_t f dμ = ∫ f dμ and reversible if each P_t is self-adjoint on L²(μ); in the L² framework one requires strong continuity, and the generator is Lf = lim_{t→0} (P_t f − f)/t.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [MarkovDiffusionOperators §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators); [ContinuousTimeMarkovChains §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ContinuousTimeMarkovChains); [OptimalTransport §11.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [MarkovDiffusionOperators §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
+Status of the work: planned for MarkovDiffusionOperators, after §2.3.  
 Needed by 1 paper (not checked):
 
 - [Justin Salez, *Cutoff for non-negatively curved diffusions*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01431-7): as Markov semigroup (self-adjoint strongly continuous semigroup on L²(μ) for a probability μ)
@@ -969,7 +1041,8 @@ Also: cone measure; cone filter; Martin ultrafilter; U_M.
 The Martin measure is the family U_M of sets of Turing degrees that contain a cone. With countable choice for reals it is a countably complete filter on D_T, and under AD it is an ultrafilter (Martin's cone theorem), i.e. a countably additive two-valued measure on all sets of degrees.
 
 Built on: Cone of Turing degrees; Turing degree; Axiom of determinacy.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for ComputabilityTheory, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Patrick Lutz, Benjamin Siskind, *Part 1 of Martin’s Conjecture for order-preserving and measure-preserving functions*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1046): as Martin measure (on D_T, ultrafilter under AD)
@@ -980,7 +1053,8 @@ Also: ≤_M; Martin equivalence; ≡_M; constant on a cone; above the identity o
 For f,g: 2^ω→2^ω, f≤_M g if f(x)≤_T g(x) for all x in some cone, and f≡_M g if f(x)≡_T g(x) for all x in some cone. In particular f is above the identity on a cone if id≤_M f, and f is constant on a cone if f≡_M some constant function, i.e. f(x)≡_T e for a fixed e and all x in a cone.
 
 Built on: Cone of Turing degrees; Turing reducibility.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for ComputabilityTheory, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Patrick Lutz, Benjamin Siskind, *Part 1 of Martin’s Conjecture for order-preserving and measure-preserving functions*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1046): as Constant on a cone (constant on a cone (f ≡_M a constant)); Above the identity on a cone (above the identity on a cone (id ≤_M f); Martin order and equivalence)
@@ -991,7 +1065,8 @@ Also: Independent set polytope; Independence polytope.
 For a matroid M on E, the independence polytope is conv{e_I : I independent in M} ⊆ ℝ^E. By Edmonds it equals {x ∈ ℝ^E_{≥0} : Σ_{e∈A} x_e ≤ rk(A) for all A ⊆ E}.
 
 Built on: Convex polytope.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MatroidOptimization §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization).  
+Status of the work: planned for MatroidOptimization, after §4.3.  
 Needed by 1 paper (not checked):
 
 - [Spencer Backman, Gaku Liu, *A regular unimodular triangulation of the matroid base polytope*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0015): as Matroid independence polytope (matroids on [n])
@@ -1002,7 +1077,8 @@ Also: maximal connected chain; space of maximal chains Φ(X); maximal order arc.
 For a continuum X, a maximal connected chain is a subset of C(X) linearly ordered by inclusion and maximal with this property; it contains X and a singleton and is a compact subset of C(X). The space Φ(X) of maximal chains carries the subspace topology of the hyperspace of nonempty compact subsets of C(X).
 
 Built on: Hyperspace of subcontinua; Continuum.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Maximal connected chain (Peano continua; chains acted on by Homeo(X))
@@ -1012,7 +1088,8 @@ Needed by 1 paper (not checked):
 Also: f-maximizing measure; maximum ergodic average β(f); M_max(f); ergodic optimization; ground state (zero temperature).  
 Let T be a continuous map of a compact metric space X and f:X→ℝ continuous. The maximum ergodic average is β(f)=sup∫f dμ over the set M(X,T) of T-invariant Borel probability measures, and μ is f-maximizing if ∫f dμ=β(f); M_max(f) is the set of these. Since M(X,T) is nonempty, convex and weak-* compact, the supremum is attained, and M_max(f) is a nonempty compact face of M(X,T) whose extreme points are ergodic.
 
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
+Status of the work: planned for ClassicalErgodicTheory, after §8.1.  
 Needed by 1 paper (not checked):
 
 - [Wen Huang, Oliver Jenkinson, Leiye Xu, Yiwei Zhang, *Typical periodic optimization for dynamical systems: symbolic dynamics*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01411-x): as Maximizing measure (general compact dynamical systems)
@@ -1023,7 +1100,8 @@ Also: McGehee blow-up; Collision blow-up; Collision manifold.
 Near total collision of the n-body problem, McGehee's coordinates replace (q, q̇) by the size r = ‖q‖_m, the normalized configuration s = q/r and rescaled velocities v = r^{1/2} ṙ, w = r^{3/2} ṡ, with the time change dτ = r^{−3/2} dt. The transformed equations extend analytically to r = 0, adjoining an invariant collision manifold {r = 0}, and total-collision orbits become asymptotic to equilibria on it corresponding to central configurations.
 
 Built on: Total collision; Mass inner product; Shape space of the planar n-body problem; Central configuration.  
-Tau Ceti roadmaps: no roadmap defines it (one reading).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for NBodyProblemAndCentralConfigurations, after §3.3.  
 Needed by 1 paper (not checked):
 
 - [Richard Moeckel, Richard Montgomery, *No infinite spin for planar total collision*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1044): as McGehee blow-up (planar zero-angular-momentum rotation-reduced version on shape space with the mass Fubini–Study metric)
@@ -1033,7 +1111,8 @@ Needed by 1 paper (not checked):
 Also: Multiplicative coboundary; Coboundary; Cohomologically trivial cocycle.  
 Over a measure-preserving map T of (X, μ), a measurable cocycle φ: X → G into an abelian group, written multiplicatively, is a measurable coboundary if φ = ξ/(ξ ∘ T) almost everywhere for some measurable ξ: X → G. A real function g is a multiplicative coboundary over T if e^{2πig} is a coboundary in the circle group, that is e^{2πig(x)} = ξ(x)/ξ(Tx) a.e. with |ξ| = 1.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [SpecialFunctionsGroupModels §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsGroupModels); [ClassicalErgodicTheory §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ClassicalErgodicTheory §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
+Status of the work: planned for ClassicalErgodicTheory, after §0.8.  
 Needed by 1 paper (not checked):
 
 - [Adam Kanigowski, Mariusz Lemańczyk, Maksym Radziwiłł, *Prime number theorem for analytic skew products*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.2): as Multiplicative coboundary (over an irrational rotation R_α of 𝕋 with Haar measure)
@@ -1044,7 +1123,8 @@ Also: subordinate measurable partition; partition subordinate to Wᵘ; unstable 
 Let f be a diffeomorphism preserving a Borel probability μ. A measurable partition ξ (mod 0, its atoms are the classes of a countable family of measurable sets) is subordinate to the unstable manifolds if, for μ-almost every x, the atom ξ(x) is contained in the unstable manifold Wᵘ(x) and contains a neighbourhood of x in Wᵘ(x) for its intrinsic topology. Such partitions exist (Ledrappier–Strelcyn, Ledrappier–Young) and are used to disintegrate μ along unstable leaves.
 
 Built on: Stable manifold.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Status of the work: planned for a new roadmap: Dynamics beyond Uniform Hyperbolicity.  
 Needed by 1 paper (not checked):
 
 - [David Burguet, *SRB measures for \(C^{\infty }\) surface diffeomorphisms*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-024-01235-7): as Subordinate measurable partition (Pesin unstable manifolds of a C^{1+α} diffeomorphism on a full-measure regular set)
@@ -1054,7 +1134,8 @@ Needed by 1 paper (not checked):
 Also: median of a random variable.  
 A median of a real random variable Y, or of its law, is any m∈ℝ with P(Y≤m)≥1/2 and P(Y≥m)≥1/2. The medians form a nonempty compact interval; a canonical choice is its left endpoint inf{t: P(Y≤t)≥1/2}.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (one reading). Places: [StandardDistributions §13.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StandardDistributions); [MathematicalStatisticsAsymptotic §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsAsymptotic); [OptimalStopping §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalStopping).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [StandardDistributions §13.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StandardDistributions); [MathematicalStatisticsAsymptotic §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsAsymptotic); [GaussianIsoperimetryAndClusters §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters).  
+Status of the work: planned for StandardDistributions, after §7.2.  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Median (median of g(X); any median allowed)

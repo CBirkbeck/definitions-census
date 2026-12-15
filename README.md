@@ -33,20 +33,56 @@ In this repository: [`areas/`](areas/README.md) has the list by area, [`papers.m
 
 The [Tau Ceti roadmaps](https://github.com/TauCetiProject/TauCetiRoadmap) are plans for formalising areas of
 mathematics, and many of them define notions of this list. For 8,235 entries the list says whether a roadmap
-defines the notion and where, with a link to the roadmap and the section number. 670 of these comparisons were
-read twice; the other 7,565 rest on a single reading, and say so:
+defines the notion and where, with a link to the roadmap and the section number. 8,235 of these comparisons rest
+on two or more readings; the other 0 rest on a single reading, and say so. 4,867 entries were read
+once more without the earlier verdict, and every finding of that reading that a roadmap defines the notion, in full or
+for some of the cases, was checked by a further reading; for these entries the table counts the latest outcome.
+
+Roadmap comparison last updated: 15 December 2026.
 
 | Outcome | Entries |
 |---|---|
-| A roadmap defines it, in the generality or for the cases these papers need | 2,843 |
-| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 1,742 |
-| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 138 |
-| No roadmap defines it | 3,512 |
+| A roadmap defines it, in the generality or for the cases these papers need | 575 |
+| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 1,305 |
+| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 3,265 |
+| No roadmap defines it | 3,090 |
 | Not compared with the roadmaps | 0 |
 
 Beside each place the list says whether the roadmap's notion is the same as, narrower than or wider than the entry.
-A single reading is less reliable than two: among the entries read twice, the second reader changed the first
-reader's verdict on roadmap coverage in a noticeable share of cases.
+An entry can be covered although every place listed is narrower: the places together cover the cases these papers use,
+and the entry says so (108 entries). A single reading is less reliable than two: among the entries read twice,
+the second reader changed the first reader's verdict on roadmap coverage in a noticeable share of cases.
+
+## What is being done about the gaps
+
+Each entry shows the status of the work on it, where there is one:
+
+| Status of the work | Entries |
+|---|---|
+| Found defined in a roadmap on `main` after all | 476 |
+| Being added to an existing roadmap, in an open pull request | 114 |
+| In a new roadmap that an open pull request adds | 64 |
+| Planned for a new roadmap that is in preparation | 213 |
+| Planned for a proposed new roadmap | 1,051 |
+| Planned for an existing roadmap | 2,821 |
+| Left out: the same notion is defined or planned elsewhere, it is specific to one paper, or the Lean libraries have it | 65 |
+| No status: found defined only at places not on `main` | 60 |
+| No status: covered for some of the cases or not settled, and not in the plan | 3,314 |
+
+- **Sections added to existing roadmaps.** Where an existing roadmap is the natural home of a definition, the
+  definition becomes a section of that roadmap, with a few basic checks; open pull requests do this for
+  29 entries in geometric analysis ([#6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212)), 34 in arithmetic geometry
+  ([#6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292)) and 51 in dynamics and ergodic theory ([#6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303)).
+- **New "dictionary" roadmaps.** Where no roadmap is the natural home, a new roadmap states the definitions of one
+  subject, each with a few basic checks and nothing else; 6 have open pull requests
+  ([#6314](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6314) LengthSpacesAndPointedLimitsDictionary, [#6318](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6318) LanglandsParametersAndPacketsDictionary, [#6329](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6329) MeanCurvatureFlowDictionary, [#6372](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6372) CoarseGeometryOfGroupsDictionary, [#6376](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6376) HigherTeichmullerTheoryDictionary, [#6414](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6414) PolyhedralAndCubicalComplexesDictionary), and 12 more are in preparation.
+
+In [`data/definitions.json`](data/definitions.json) the field `plan` of an entry holds this status: `null` where none
+applies, else an object with the keys that apply. `state` is `defined`, `adding`, `new-roadmap`, `in-preparation`,
+`planned-new`, `planned` or `left-out`, in the order of the table; `roadmap` is the roadmap that defines the notion,
+gains it or is planned for it, or the new roadmap; `section` is the section that defines it or is being added (for
+`planned`, the section it is to follow; several are separated by commas); `pull` is the number of the pull request of
+TauCetiProject/TauCetiRoadmap; `title` is the subject of a proposed new roadmap; `reason` says why an entry is left out.
 
 ## How it was made, and how far to trust it
 

@@ -70,10 +70,12 @@
   reader, and each entry says whether it has. Definitions are restatements, not quotations. See the
   <a href="https://github.com/CBirkbeck/definitions-census#readme">notes on how it was made</a>; corrections are welcome
   as <a href="https://github.com/CBirkbeck/definitions-census/issues">issues</a>.
+  Roadmap comparison last updated: 15 December 2026.
 </footer>
 <script>
 "use strict";
 const PAGE = 60, SITE = "https://cbirkbeck.github.io/definitions-census/", ISSUES = "https://github.com/CBirkbeck/definitions-census/issues";
+const PULL = "https://github.com/TauCetiProject/TauCetiRoadmap/pull/";
 let DEFS = [], PAPERS = [], BYID = new Map(), view = "defs", shown = PAGE, paper = "";
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
@@ -84,6 +86,21 @@ function paperLine(p) {
   const text = p.authors + ", " + p.title + ", " + p.venue;
   if (p.link) { const a = el("a", "", text); a.href = p.link; a.rel = "noopener"; frag.append(a); } else frag.append(text);
   return frag;
+}
+
+const secText = s => s.split(", ").map(x => /[0-9]/.test(x) && !/^(Layer|Stage) /.test(x) ? "§" + x : x).join(", ");
+
+function planLine(p) {
+  const f = document.createDocumentFragment(), rm = p.roadmap || "", sec = p.section || "";
+  const pr = () => { const l = el("a", "", "pull request #" + p.pull); l.href = PULL + p.pull; l.rel = "noopener"; return l; };
+  if (p.state === "defined") f.append("defined in " + rm + (sec ? (secText(sec).startsWith("§") ? " " + secText(sec) : " (" + sec + ")") : ""));
+  else if (p.state === "adding") f.append("being added to " + rm + (sec ? " (" + secText(sec) + ")" : "") + " in ", pr(), " (open)");
+  else if (p.state === "new-roadmap") f.append("in the new roadmap " + rm + " (", pr(), ", open)");
+  else if (p.state === "in-preparation") f.append("planned for the new roadmap " + rm + " (in preparation)");
+  else if (p.state === "planned-new") f.append("planned for a new roadmap: " + p.title);
+  else if (p.state === "planned") f.append("planned for " + rm + (sec ? ", after " + secText(sec) : ""));
+  else f.append("left out: " + p.reason);
+  return f;
 }
 
 function card(d) {
@@ -110,6 +127,7 @@ function card(d) {
     }
     a.append(r);
   } else a.append(el("div", "meta", "Tau Ceti roadmaps: not compared."));
+  if (d.plan) { const w = el("div", "meta"); w.append("Status of the work: ", planLine(d.plan), "."); a.append(w); }
   const det = el("details"); det.append(el("summary", "", "Papers that need it (" + d.papers.length + ")"));
   det.addEventListener("toggle", () => {
     if (!det.open || det.dataset.done) return;
@@ -127,7 +145,7 @@ function card(d) {
   a.append(det);
   const fb = el("div", "meta fb"), l = el("a", "", "Report a problem with this entry");
   l.href = ISSUES + "/new?title=" + encodeURIComponent("Entry: " + d.name) + "&body=" + encodeURIComponent(
-    "Entry: " + d.name + "\n" + SITE + "#" + d.id + "\n\nWhat is wrong? (the definition, the other names, the area, a paper that does or does not need it, or what is said about the Tau Ceti roadmaps)\n\n\nWhat should it say? A reference helps.\n");
+    "Entry: " + d.name + "\n" + SITE + "#" + d.id + "\n\nWhat is wrong? (the definition, the other names, the area, a paper that does or does not need it, what is said about the Tau Ceti roadmaps, or the status of the work)\n\n\nWhat should it say? A reference helps.\n");
   l.rel = "noopener"; fb.append(l); a.append(fb);
   return a;
 }
@@ -179,6 +197,9 @@ async function main() {
   for (const d of DEFS) { d._s = norm(d.name + " " + d.aka.join(" ") + " " + d.definition); areas.set(d.area, (areas.get(d.area) || 0) + 1); }
   DEFS.sort((a, b) => b.papers.length - a.papers.length || a.name.localeCompare(b.name));
   for (const [a, n] of [...areas].sort((x, y) => y[1] - x[1])) { const o = el("option", "", a + " (" + n + ")"); o.value = a; $("area").append(o); }
+  const classes = new Map();
+  for (const d of DEFS) { const c = d.roadmaps ? d.roadmaps.class : "unchecked"; classes.set(c, (classes.get(c) || 0) + 1); }
+  for (const o of $("rm").options) if (o.value) o.textContent += " (" + (classes.get(o.value) || 0) + ")";
   $("lead").textContent = DEFS.length.toLocaleString("en") + " definitions needed to state the main theorems of " + PAPERS.length + " research papers, with the papers that need each.";
   for (const id of ["q", "area", "min", "rm"]) $(id).addEventListener("input", () => { shown = PAGE; render(); });
   $("tab-defs").addEventListener("click", () => { view = "defs"; shown = PAGE; render(); });
