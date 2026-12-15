@@ -51,7 +51,7 @@ Needed by 1 paper (not checked):
 
 For a cooriented embedded hypersurface, the signed distance equals the Riemannian distance to it on one side and its negative on the other. On an injective normal tubular neighborhood it is the smooth normal coordinate with |∇d|=1; away from such a neighborhood smoothness need not hold.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [RiemannianManifoldsWithConvexBoundary §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Signed distance function (local boundary and convex-foliation coordinates)
@@ -62,7 +62,7 @@ Also: Double-point loop; Double-point label; Group element of a double point.
 For a generic immersion f:X^k→M^(2k) of a connected oriented manifold with a whisker, and a double point p=f(a)=f(b) with ordered sheets, its group element g_p∈π₁M is the image of a domain path from the basepoint to a followed by the reverse of one to b. Its sign ε_p=±1 compares the orientation of df(T_a)⊕df(T_b) with that of M. Swapping the sheets replaces (ε_p,g_p) by ((−1)^k ε_p,g_p⁻¹).
 
 Built on: Generic immersion.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Signed double-point loop (k=2 immersions and the k=3 Dax track; sheet order by θ)
@@ -232,7 +232,7 @@ Needed by 1 paper (not checked):
 Also: Complex vector bundle; Complex line bundle.  
 A smooth complex vector bundle of rank r over a smooth manifold B is a smooth real vector bundle E→B whose fibres are complex vector spaces and which admits local trivializations E|_U≅U×ℂ^r that are ℂ-linear on fibres, so its transition functions are smooth maps into GL_r(ℂ); equivalently a smooth real vector bundle with a fibrewise complex structure J, J²=−1. A complex line bundle has rank one.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same).  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, *The homology of moduli spaces of 4-manifolds may be infinitely generated*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.26): as Smooth complex vector bundle (general)
@@ -254,7 +254,7 @@ Needed by 1 paper (not checked):
 Also: Smooth path of metrics.  
 A smooth family of Riemannian metrics on M parametrized by an interval I is a family g_t, t∈I, of Riemannian metrics such that (t,x)↦(g_t)_x is a smooth section of the pullback of the bundle of symmetric bilinear forms to I×M. At endpoints of a closed interval, smoothness is meant in the manifold-with-boundary sense.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RicciFlow §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (same).  
 Needed by 1 paper (not checked):
 
 - [Elia Bruè, Aaron Naber, Daniele Semola, *Fundamental groups and the Milnor conjecture*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.4): as Smooth family of Riemannian metrics (t∈[0,1])
@@ -390,7 +390,7 @@ Needed by 1 paper (not checked):
 Also: Test-form space; D^k(N); Space of compactly supported smooth forms.  
 For a smooth manifold N, D^k(N) is the space of compactly supported smooth k-forms with its locally convex inductive-limit topology over the Fréchet spaces of forms supported in compact sets K, whose seminorms are suprema over K of coordinate derivatives. A sequence converges iff the supports stay in a fixed compact set and all derivatives converge uniformly; continuous linear functionals on D^k(N) are the k-currents.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same); [ComplexKahlerGeometry §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (wider).  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Generic regularity for minimizing hypersurfaces in dimensions $9$ and $10$*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.25): as Test-form space (smooth manifolds, closed or Euclidean)
@@ -424,7 +424,7 @@ Needed by 1 paper (not checked):
 Also: Riemannian Schwarzschild metric; Schwarzschild manifold; Schwarzschild metric.  
 For mass m>0 the spatial Schwarzschild metric is g_m=(1+m/(2|x|))⁴g_Eucl on R³∖{0}, often restricted to the exterior |x|≥m/2; it is the induced metric on a time-symmetric slice of the Schwarzschild spacetime in isotropic coordinates. It is scalar-flat, the coordinate sphere |x|=m/2 is a minimal horizon, and x↦(m²/4)x/|x|² is an isometry.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PositiveMass §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (wider); [PositiveMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (wider).  
 Needed by 1 paper (not checked):
 
 - [Michael Eichmair, Thomas Koerber, Jan Metzger, Felix Schulze, *Huisken–Yau-type uniqueness for area-constrained Willmore spheres*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0045): as Schwarzschild metric (m>0 on |x|>m/2, also as comparison metric in an exterior chart)
@@ -447,7 +447,7 @@ Also: Special Lagrangian.
 In C^n with Ω=dz₁∧…∧dz_n, or in a Calabi–Yau n-fold, an oriented Lagrangian submanifold is special Lagrangian of phase θ₀ if Im(e^{−iθ₀}Ω)|_L=0, equivalently its Lagrangian angle is constantly θ₀; it is then calibrated by Re(e^{−iθ₀}Ω), hence volume minimizing and minimal, and static under mean curvature flow.
 
 Built on: Lagrangian angle; Calibration; Calabi–Yau manifold.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CalibratedGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (same); [CalibratedGeometry §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (same); [CalibratedGeometry §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jason D. Lotay, Felix Schulze, Gábor Székelyhidi, *Ancient solutions and translators of Lagrangian mean curvature flow*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-023-00143-5): as Special Lagrangian submanifold (immersed, componentwise constant phase in C^n)
@@ -457,7 +457,7 @@ Needed by 1 paper (not checked):
 For a barotropic fluid, specific enthalpy is a primitive h of p′(ρ)/ρ, defined up to an additive constant on the positive-density range. When p=Kρ^γ with γ>1, the normalization h(0)=0 gives h=Kγρ^(γ-1)/(γ-1)=c²/(γ-1).
 
 Built on: Polytropic equation of state; Sound speed.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [CompressibleEulerEquationsPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Specific enthalpy (positive-density polytropic Euler)
@@ -490,7 +490,7 @@ Needed by 1 paper (not checked):
 Also: Spherical harmonics; Spherical harmonic mode; l-mode projection.  
 A spherical harmonic of degree l on S^(n−1) is the restriction of a harmonic homogeneous polynomial of degree l on R^n, equivalently an eigenfunction of the round Laplace–Beltrami operator with eigenvalue −l(l+n−2). L²(S^(n−1)) is the orthogonal direct sum of the degree-l spaces, and the l-mode of f is its orthogonal projection; on S² each space has dimension 2l+1 with basis Y^(lm), m=−l,…,l.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianGeometry §R8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (same); [RiemannianGeometry §R8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (same); [SpecialFunctionsHigherSpheres §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsHigherSpheres) (same); [SpecialFunctionsLegendre §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsLegendre) (narrower); [SpecialFunctionsLegendre §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsLegendre) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefanos Aretakis, Stefan Czimek, Igor Rodnianski, *The characteristic gluing problem for the Einstein equations and applications*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0030): as Spherical harmonics (round S², projections onto l=0 and l=1)
@@ -513,7 +513,7 @@ Also: s_z(x); Spinᶜ grading of Heegaard generators.
 For a pointed Heegaard diagram (Σ,α,β,z) of Y compatible with a self-indexing Morse function and gradient-like vector field v, and an intersection point x of T_α∩T_β, s_z(x)∈Spinᶜ(Y) is the homology class of the nowhere-zero vector field obtained from v by modifying it near the g flow lines through the points of x and the flow line through z. For two generators s_z(x)−s_z(y)=PD[ε(x,y)], ε(x,y) the 1-cycle of α-arcs from x to y and β-arcs back, and the Floer differential preserves s_z.
 
 Built on: Spinᶜ structure; Heegaard diagram; Poincaré duality isomorphism.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Spin-c grading of Heegaard generators (pointed diagrams of closed 3-manifolds)
@@ -524,7 +524,7 @@ Also: s_w(x); Basepoint Spinᶜ map.
 In a pointed Heegaard diagram (Σ,α,β,w) of Y compatible with a self-indexing Morse function f and gradient-like vector field, an intersection point x∈T_α∩T_β gives g flow lines joining index-1 and index-2 critical points. s_w(x) is the Spinᶜ structure (Turaev's homology class of nonvanishing vector fields) obtained by modifying the gradient-like field in neighbourhoods of these flow lines and of the flow line through w joining the index-0 and index-3 critical points.
 
 Built on: Heegaard diagram; Spinᶜ structure; Symmetric product of a surface.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Spin^c structure of an intersection point (pointed Heegaard diagrams of closed oriented 3-manifolds)
@@ -535,7 +535,7 @@ Also: Canonical Spinᶜ structure of a contact structure; Contact Spin-c structu
 On a closed oriented 3-manifold an oriented 2-plane field ξ (e.g. a cooriented contact structure) determines the Spinᶜ structure s_ξ, represented in Turaev's vector-field model by any nowhere-zero vector field positively transverse to ξ, and in the frame-bundle model by the spinor bundle C⊕ξ with ξ a complex line bundle via a compatible complex structure; c₁(s_ξ)=c₁(ξ).
 
 Built on: Spinᶜ structure.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TaubesGromov §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov) (same).  
 Needed by 1 paper (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Contact Spin-c structure (cooriented contact structures; s_ξ+PD(A) via the H² torsor action)
@@ -546,7 +546,7 @@ Also: Split generators; Split-generated category.
 A set G of objects of an A∞-category (or triangulated category) split-generates an object X if X is quasi-isomorphic to an object of the split closure Tw^π of the full subcategory on G, i.e. X is a direct summand of an iterated cone on shifts of objects of G; G split-generates the category if it split-generates every object. For a Fukaya category not containing all branes one asks this in the category with the additional brane adjoined.
 
 Built on: Twisted complex; Fukaya category.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DGAInfinity §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [GeneralAlgebraicKTheoryPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Split generation (finite collection of Lagrangian branes split-generating the monotone Fukaya category)
@@ -557,7 +557,7 @@ Also: D^π(A); Derived Fukaya category; Split-closed triangulated envelope.
 For an A∞-category A, its split-closed derived category is D^π(A)=H⁰(Tw^π A), the degree-zero cohomology category of the idempotent completion of the A∞-category of twisted complexes. It is a K-linear triangulated idempotent-complete category, invariant under quasi-equivalence; for the Fukaya category it is the derived Fukaya category D^πF(M).
 
 Built on: Twisted complex; A∞-category.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGAInfinity §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (same); [FukayaTheory §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Derived Fukaya category (A=F(M,Λ))
@@ -627,7 +627,7 @@ Needed by 1 paper (not checked):
 Also: Stably framed manifold.  
 A stable framing of a manifold M (or of a vector bundle E) is a vector-bundle isomorphism TM⊕ε^r≅ε^(n+r) for some r, considered up to stabilisation and homotopy of bundle isomorphisms.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HomotopySpheres §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomotopySpheres) (same); [HomotopySpheres §6B.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomotopySpheres) (narrower); [HomotopySpheres §4A.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomotopySpheres) (same).  
 Needed by 1 paper (not checked):
 
 - [Matthias Kreck, Yang Su, *Mapping class group of manifolds which look like 3-dimensional complete intersections*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0036): as Stable framing (stably framed #^g(S³×S³), determining a quadratic refinement)
@@ -674,7 +674,7 @@ Also: Stably isotopic; Stable triviality of a pseudo-isotopy; Stabilization by S
 Diffeomorphisms or smooth pseudo-isotopies of a smooth 4-manifold M, first isotoped to be the identity on (the cylinder over) an interior ball, are stably isotopic if for some k≥0 their extensions by the identity over M#k(S²×S²) (resp. (M#k(S²×S²))×I) are smoothly isotopic, relative to the boundary (for pseudo-isotopies: rel bottom and lateral boundary). The preliminary straightening near the ball is needed for the extension to be defined.
 
 Built on: Pseudo-isotopy; Connected sum; Smooth isotopy.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FourManifolds §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Gabai, David Gay, Daniel Hartman, Vyacheslav Krushkal, Mark Powell, *Pseudo-isotopies of simply connected 4-manifolds*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10026): as Stable isotopy (pseudo-isotopies stably isotopic to the identity)
@@ -860,7 +860,7 @@ Also: α-strict contactomorphism; G_α.
 For a contact form α, a strict contactomorphism is a contactomorphism φ with φ*α=α; such maps form a subgroup, whose intersection with Cont_0 is often denoted G_α. A contact vector field preserves α exactly when its contact Hamiltonian is invariant under the Reeb flow of α.
 
 Built on: Contactomorphism; Contactomorphism group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ContactGeometry §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (same); [ContactGeometry §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jakob Hedicke, Egor Shelukhin, *Nonorderability and the contact Hofer norm*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0001): as Strict contactomorphism (subgroup G_α of Cont_0 and its full preimage in the universal cover)
@@ -940,7 +940,7 @@ Needed by 1 paper (not checked):
 Also: Strongly positive (p,p)-form; Strongly positive differential form.  
 A real (p,p)-form on a complex n-manifold is strongly positive at a point if it is a nonnegative combination of forms (iα₁∧ᾱ₁)∧…∧(iα_p∧ᾱ_p) with α_j of type (1,0) at that point; it is (weakly) positive if its wedge with every strongly positive (n−p,n−p)-form is a nonnegative multiple of the volume form. For p∈{0,1,n−1,n} the two notions coincide.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Strongly positive differential form ((n−1,n−1) test forms)
@@ -1033,7 +1033,7 @@ Also: Closed surface group.
 A surface group is a group isomorphic to the fundamental group of a closed connected orientable surface of genus g≥2; equivalently it has the presentation ⟨a₁,b₁,…,a_g,b_g | [a₁,b₁]⋯[a_g,b_g]=1⟩. Some authors also include genus one or non-orientable closed surfaces, which must then be stated.
 
 Built on: Surface; Genus of a surface.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeGroupsAndLimitGroups §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (wider); [TeichmullerGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Jeremy Kahn, François Labourie, Shahar Mozes, *Surface groups in uniform lattices of some semi-simple groups*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a2): as Surface group (closed orientable genus g≥2, presentation form)
@@ -1079,7 +1079,7 @@ Also: Sym^g(Σ); Symmetric product; Heegaard tori T_α, T_β.
 For a closed Riemann surface Σ and g≥1, Sym^g(Σ)=Σ^g/S_g is a smooth complex g-dimensional manifold, with local coordinates the elementary symmetric functions of local coordinates of the points. For a genus-g Heegaard diagram the products T_α=α₁×⋯×α_g and T_β=β₁×⋯×β_g map to totally real tori in Sym^g(Σ) whose intersection points generate Heegaard Floer complexes.
 
 Built on: Heegaard diagram.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Symmetric product of a surface (with the Heegaard tori T_α, T_β)

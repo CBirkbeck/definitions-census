@@ -8,7 +8,7 @@ Also: Pushforward of a current; Pullback of a current; Push-forward of a current
 For a smooth map π: X → Y that is proper on the support of a current T, the pushforward π_*T is defined by ⟨π_*T, φ⟩ = ⟨T, π*φ⟩ for test forms φ on Y. Pullback extends the pullback of smooth forms to positive closed (1,1)-currents under holomorphic maps f: if T = dd^c u locally with u plurisubharmonic and u ∘ f not identically −∞, then f*T = dd^c(u ∘ f), independent of the local potential.
 
 Built on: Current; Plurisubharmonic function; dd^c operator; Positive closed current.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricCurrents §G2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower); [SingularHermitianMetricsAndL2Methods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Pushforward of a current (pushforward by smooth maps proper on the support); Pullback of a current (pullback of smooth forms and of positive closed (1,1)-currents with continuous psh potentials by holomorphic maps)
@@ -20,7 +20,7 @@ Also: Essential invariant circle; Invariant rotational curve.
 A rotational invariant curve for a homeomorphism T of an annulus is an embedded essential circle C with T(C)=C, where essential means not null-homotopic in the annulus. If T restricted to C preserves orientation it has a circle rotation number; an orientation of C selects its positive winding convention.
 
 Built on: Rotation number.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MathematicalBilliards §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (wider).  
 Needed by 2 papers (not checked):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Rotational invariant curve (billiard invariant circle winding once around the phase cylinder)
@@ -43,7 +43,7 @@ Needed by 2 papers (not checked):
 Also: κ-saturated model; Saturated model; Monster model.  
 For an infinite cardinal κ, a structure M is κ-saturated if every complete type in finitely many variables over a subset A ⊆ M with |A| < κ that is consistent with the theory of M with constants for A is realized in M. M is saturated if it is |M|-saturated. A monster model of a complete theory is a κ̄-saturated and strongly κ̄-homogeneous model for a very large κ̄, and sets of size < κ̄ are called small.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SaturationAndQuantifierElimination §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SaturationAndQuantifierElimination) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Saturated structure (κ-saturated structures and a monster model; in §§4–5 'small' means cardinality ≤ |L|)
@@ -55,7 +55,7 @@ Also: SFT; subshift of finite type; M-step shift of finite type; Subshift of fin
 A shift of finite type is a subshift X_F consisting of all sequences in A^ℕ (or A^ℤ) in which no word of a fixed finite set F of forbidden words occurs. It is M-step if F can be chosen with all its words of length M+1. Every SFT is conjugate to a 1-step SFT, which is the vertex shift (topological Markov shift) of a finite directed graph.
 
 Built on: Subshift; Language of a subshift; Countable-state Markov shift.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalErgodicTheory §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Wen Huang, Oliver Jenkinson, Leiye Xu, Yiwei Zhang, *Typical periodic optimization for dynamical systems: symbolic dynamics*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01411-x): as Shift of finite type (one-sided, finite alphabet)
@@ -66,7 +66,7 @@ Needed by 2 papers (not checked):
 Also: Skew shape; Skew Young diagram; λ/μ.  
 A skew partition λ/μ is a pair of integer partitions with μ ⊆ λ (μ_i ≤ λ_i for all i), identified with the skew Young diagram λ ∖ μ; its size is |λ| − |μ|. Different pairs may give the same diagram.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchurWeyl §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (same); [SymmetricFunctions §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (same).  
 Needed by 2 papers (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Skew partition (general)
@@ -116,7 +116,7 @@ Also: ℤ² lattice graph; square grid.
 The square lattice is the plane graph with vertex set ℤ² and edges between points at Euclidean distance one, its faces being the unit squares. It is bipartite, coloured by the parity of the coordinate sum; rotated and rescaled embeddings are common.
 
 Built on: Plane graph.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BernoulliPercolation §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BernoulliPercolation) (narrower); [BernoulliPercolation §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BernoulliPercolation) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Square lattice (diagonally embedded, rescaled)
@@ -217,7 +217,7 @@ Also: symplectic diffeomorphism; symplectic map.
 A diffeomorphism φ: (M,ω)→(M′,ω′) of symplectic manifolds is a symplectomorphism if φ*ω′=ω. On a surface, where a symplectic form is an area form, this means preserving area and orientation. Cʳ, C^∞ and real-analytic symplectomorphisms are those of the corresponding regularity.
 
 Built on: Diffeomorphism.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGFloer §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (wider); [CotangentLagrangian §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower); [FukayaTheory §From Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Pierre Berger, *Analytic pseudo-rotations*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.3): as Symplectomorphism (smooth and analytic, cylinder and sphere)
@@ -228,7 +228,7 @@ Needed by 2 papers (not checked):
 Also: continuous distribution; continuous subbundle of the tangent bundle; plane field; invariant distribution.  
 A rank-k Cʳ distribution (r≥0) on a smooth manifold X is a choice of k-dimensional subspace E(x)⊆T_xX for each x forming a Cʳ subbundle of TX, i.e. locally spanned by k pointwise independent Cʳ vector fields; r=0 means continuous. It is invariant under a diffeomorphism f if Df_x(E(x))=E(f(x)) for all x. No integrability is assumed.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DifferentialGeometry §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (same); [ContactGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (same); [HyperbolicDynamicsAndThermodynamicFormalism §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Continuous distribution (continuous (in practice Hölder) subbundles, invariance under diffeomorphisms)
@@ -240,7 +240,7 @@ Also: Tangent line; Tangent at a nonsingular point; Tangent cone.
 At a nonsingular point p of a plane curve {F = 0} the tangent line is {q : ∇F(p)·(q − p) = 0}, the line through p orthogonal to the gradient. At a singular point the tangent lines are the linear factors of the lowest-degree homogeneous part of F at p (the tangent cone).
 
 Built on: Singular point of a plane curve.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CanonicalModelsAndGonality §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Edge Statistics for Lozenge Tilings of Polygons, II: Airy Line Ensemble*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.16): as Tangent line to a plane curve (nonsingular points of real curves; slope in ℝ ∪ {∞})
@@ -273,7 +273,7 @@ Needed by 2 papers (checked):
 
 A translation atlas on an oriented surface away from specified singularities is an atlas of charts into ℂ whose transition maps are z↦z+c on each connected overlap. It determines the globally consistent differential dz there, and an equivalent atlas has the same translation transition property with the original charts.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MathematicalBilliards §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same); [MathematicalBilliards §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, Giovanni Forni, *Weakly mixing polygonal billiards*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.1): as Translation atlas (local primitives of a holomorphic one-form away from its zeros)
@@ -285,7 +285,7 @@ Also: Directional flow; Straight-line flow.
 For a translation surface and direction θ, the unit-speed translation flow has local expression z(Fᵗx)=z(x)+te^(iθ) in translation coordinates for as long as the trajectory avoids singularities. For a compact translation surface it defines a measure-preserving flow on the full-area invariant set of trajectories that never hit a singularity in either time direction.
 
 Built on: Flat area measure of a translation surface; Translation atlas; Translation surface.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MathematicalBilliards §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, Giovanni Forni, *Weakly mixing polygonal billiards*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.1): as Translation flow (vertical direction θ=π/2, normalized flat area)
@@ -319,7 +319,7 @@ Needed by 2 papers (checked):
 
 The triangular lattice is the planar graph with vertices indexed by ℤ² and edges of differences ±e₁, ±e₂, ±(e₁+e₂), with the natural triangular faces. It may be drawn equilateral by choosing basis vectors at angle 120°, or sheared with e₁=(1,0), e₂=(0,1), in which the faces are {u,u+e₁,u+e₁+e₂} and {u,u+e₂,u+e₁+e₂}.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DimerModelsAndLozengeTilings §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same); [DimerModelsAndLozengeTilings §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same).  
 Needed by 2 papers (not checked):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Triangular lattice (sheared embedding on ℤ² used to specify lozenge types)
@@ -355,7 +355,7 @@ Needed by 2 papers (checked):
 Also: Uniform family of definable sets.  
 In a fixed first-order language, a formula φ(x;y) with fixed finite tuples of object variables x and parameter variables y defines in each structure M the family of fibers φ(M;b) = {a ∈ M^|x| : M ⊨ φ(a;b)}. A prescribed family is uniformly definable over a class of structures when the same formula, with a specified parameter domain in each structure, gives exactly that family in every structure of the class. Allowing an empty fiber or restricting the parameters is part of the stated convention.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [LogicAndDefinabilityInNumberTheoryPartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheoryPartII) (narrower); [LogicAndDefinabilityInNumberTheoryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheoryPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Philip Dittmann, Florian Pop, *Characterizing finitely generated fields by a single field axiom*, Annals of Mathematics 198 (2023), no. 3](https://annals.math.princeton.edu/2023/198-3/p04): as Uniformly definable family (Valuation-ring families across the specified class of fields of each fixed Kronecker dimension d; an empty fiber is permitted)
@@ -403,7 +403,7 @@ Needed by 2 papers (checked):
 Also: vertex-homogeneous graph.  
 A graph is vertex-transitive if its automorphism group acts transitively on vertices: for all u, v some automorphism maps u to v. Such a graph is regular.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GraphSymmetryAndCayleyGraphs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphSymmetryAndCayleyGraphs) (same); [GraphSymmetryAndCayleyGraphs §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphSymmetryAndCayleyGraphs) (same).  
 Needed by 2 papers (checked):
 
 - [Philip Easo, Tom Hutchcroft, *Supercritical percolation on finite transitive graphs I: Uniqueness of the giant component*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0066): as Vertex-transitive graph (finite simple connected graphs)
@@ -476,7 +476,7 @@ Needed by 2 papers (not checked):
 Also: Real symmetric Wigner matrix; Symmetric iid-entry random matrix; Sym_n(ζ).  
 A real symmetric Wigner matrix of size n is a random symmetric matrix A whose entries on and above the diagonal are independent and centered, the off-diagonal ones identically distributed with variance one and the diagonal ones with a fixed law, and A_ji = A_ij. It is often normalized by n^{−1/2}; the ensemble Sym_n(ζ) takes all entries on and above the diagonal i.i.d. with one law ζ.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [RandomMatrices §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (wider); [RandomMatrices §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (wider).  
 Needed by 2 papers (checked):
 
 - [Marcelo Campos, Matthew Jenssen, Marcus Michelen, Julian Sahasrabudhe, *The least singular value of a random symmetric matrix*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2023.29): as Wigner matrix (unnormalized; all upper entries including the diagonal i.i.d. with a mean-zero variance-one law ζ)
@@ -487,7 +487,7 @@ Needed by 2 papers (checked):
 Also: algebraic hull; Zariski hull.  
 For a subset S of affine space kⁿ over a field k, its Zariski closure is the common zero set of all polynomials over k vanishing on S, the smallest Zariski-closed set containing S. In GL_n(k) one takes the closure in the induced topology of {det≠0}, and in projective space one uses homogeneous polynomials. The Zariski closure of a subsemigroup of GL_n(k) is a subgroup.
 
-Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it.  
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [Neuromanifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Neuromanifolds) (same); [ArithmeticGaloisRepresentations §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower).  
 Needed by 2 papers (checked):
 
 - [Richard Aoun, Cagri Sert, *Stationary probability measures on projective spaces 2: The critical case*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0056): as Zariski closure (real Zariski closure in ℝⁿ, GL(V) and P(V)); Algebraic hull (algebraic hull H_μ: Zariski closure in GL(V) of the closed semigroup generated by supp μ)
@@ -498,7 +498,7 @@ Needed by 2 papers (checked):
 Also: ZF; ZFC; ZF+DC.  
 The first-order theory in the language {∈} with the axioms of extensionality, empty set, pairing, union, power set, infinity and foundation, and the schemes of separation and replacement; ZFC adds the axiom of choice. A model is a structure (M,E), often a transitive class with E=∈, and extensions such as ZF+AD+DC_ℝ add further axioms over ZF.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [Forcing §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing) (narrower).  
 Needed by 2 papers (checked):
 
 - [Dominik Adolf, Grigor Sargsyan, Nam Trang, Trevor M. Wilson, Martin Zeman, *Ideals and strong axioms of determinacy*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1041): as Zermelo–Fraenkel set theory (ZF without choice (for determinacy models) and ZFC)
@@ -509,7 +509,7 @@ Needed by 2 papers (checked):
 Also: good function; Kleinbock–Margulis good function.  
 For C,α>0 and an interval (more generally an open subset) U of ℝ^d, a function f is (C,α)-good on U if for every ball B⊆U and every ε>0, Leb({t∈B: |f(t)|<ε})≤C(ε/sup_B|f|)^α·Leb(B). Polynomials of degree at most k in one variable are (C_k,1/k)-good on ℝ for a constant C_k depending only on k.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Bersudsky, Nimish A. Shah, Hao Xing, *Equidistribution of polynomially bounded o-minimal curves in homogeneous spaces*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0033): as (C, α)-good function (functions on a tail [T₀,∞), multiplied form for a zero supremum)
@@ -578,7 +578,7 @@ Needed by 1 paper (not checked):
 Also: Purely absolutely continuous spectrum; Absolutely continuous subspace.  
 For a self-adjoint operator H with projection-valued spectral measure E, the absolutely continuous subspace consists of the vectors u whose spectral measure ⟨u, E(·)u⟩ is absolutely continuous with respect to Lebesgue measure on ℝ, and the absolutely continuous spectrum is the spectrum of H restricted to it. H has purely absolutely continuous spectrum if this subspace is the whole Hilbert space, so no point or singular continuous part remains.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchrodingerOperatorsAndSpectralTypes §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (same); [SchrodingerOperatorsAndSpectralTypes §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (same).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Absolutely continuous spectrum (purely absolutely continuous spectrum of a self-adjoint operator)
@@ -588,7 +588,7 @@ Needed by 1 paper (not checked):
 Also: Simplicial complex; Downward-closed set family.  
 An abstract simplicial complex on a finite vertex set V is a family of subsets of V, its faces, closed under taking subsets; here the empty face is included. Conventionally a face with k vertices has dimension k − 1.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Regularity §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Regularity) (same).  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Simplicial complex (finite vertex set with the empty face; faces indexed by size k rather than dimension k−1)
@@ -598,7 +598,7 @@ Needed by 1 paper (not checked):
 Also: Monotone access structure; Connected access structure.  
 An access structure on a finite set P of participants is a family Γ of subsets of P, the authorized sets, that is monotone: A ∈ Γ and A ⊆ B ⊆ P imply B ∈ Γ. It is determined by its minimal authorized sets and is connected if every participant lies in some minimal authorized set.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [InformationTheoreticCryptography §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InformationTheoreticCryptography) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Access structure (general, with connectedness)
@@ -620,7 +620,7 @@ Needed by 1 paper (not checked):
 Also: invariant inner product on a Lie algebra; adjoint-invariant inner product; bi-invariant metric.  
 For a Lie group G with Lie algebra 𝔤, an Ad-invariant inner product is a positive definite symmetric bilinear form on 𝔤 with ⟨Ad_g x,Ad_g y⟩=⟨x,y⟩ for all g∈G; differentiating gives ⟨[z,x],y⟩=−⟨x,[z,y]⟩. Such inner products exist for compact G (average any inner product over Haar measure) and correspond to bi-invariant Riemannian metrics on G; for compact semisimple G the negative of the Killing form is one.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [YangMillsConnectionsAndCaloricGauge §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [LieGroups §5A.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Ad-invariant inner product on a Lie algebra (compact Lie group G; fixes the norms, the white-noise covariance and the map B)
@@ -642,7 +642,7 @@ Also: Adelic line bundle; Adelic metric.
 An adelic metrized line bundle L̄ on a projective variety X over a number field K is a line bundle L together with, for every place v, a continuous metric ‖·‖_v on L over X_v^an, compatible with complex conjugation at real places, such that for all but finitely many v the metrics are induced by one model of L over the ring of integers. Tensor products, powers, pullbacks and ℚ-line bundles carry induced adelic metrics.
 
 Built on: Berkovich analytification; Model metric; Model of a variety.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeightsRationalPointsAndObstructions §5.17b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (same); [ArakelovGeometryAndAbelianHeightsPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (wider); [ArithmeticDynamics §4.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Adelic metrized line bundle (continuous metrics at all places, model metrics at almost all finite places)
@@ -676,7 +676,7 @@ Needed by 1 paper (not checked):
 Also: dim A; dimension of a finite subset of a lattice; dimension of the affine span.  
 For a nonempty subset A of a real affine space, e.g. A⊆ℤᴰ⊆ℝᴰ, dim A is the dimension of its affine span, i.e. of the linear span of A−A; a point has dimension 0. For A⊆ℤᴰ it equals the rank of the subgroup generated by A−A.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ConvexAnalysisAndDuality §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConvexAnalysisAndDuality) (narrower).  
 Needed by 1 paper (not checked):
 
 - [W. T. Gowers, Ben Green, Freddie Manners, Terence Tao, *On a conjecture of Marton*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.5): as Dimension of a finite subset of a lattice (finite nonempty A⊆ℤᴰ)
@@ -814,7 +814,7 @@ Needed by 1 paper (not checked):
 Also: Chern class.  
 For an algebraic vector bundle E of rank r, its ith Chern class is the natural operation cᵢ(E):CH_m(X)→CH_(m−i)(X), with c₀=identity and cᵢ=0 for i>r, characterized by the projective-bundle relation and normalized by c₁(L)∩[X] being the divisor class of a line bundle L. The total class obeys the Whitney product formula for short exact sequences, and on a smooth variety the operators are represented by classes in its Chow ring.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [SchemeAndStackFoundations §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Chern class (operators on normal projective varieties and Chow classes on smooth models)
@@ -859,7 +859,7 @@ Also: algebraically maximal field.
 A valued field is algebraically maximal if it has no proper immediate algebraic extension, equivalently no proper finite immediate extension. Algebraically maximal fields are henselian, and henselian defectless fields are algebraically maximal.
 
 Built on: Immediate extension.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AxKochenErshov §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AxKochenErshov) (same).  
 Needed by 1 paper (not checked):
 
 - [Franziska Jahnke, Konstantinos Kartas, *Beyond the Fontaine-Wintenberger theorem*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1056): as Algebraically maximal valued field (applied to the coarsening with valuation ring O_v[ϖ⁻¹])
@@ -953,7 +953,7 @@ Needed by 1 paper (not checked):
 Also: Two-dimensional Jacobian; k-dimensional Jacobian of a linear map; Volume expansion factor.  
 For a linear map A between inner product spaces and a k-dimensional subspace V on which A is injective, J_k(A|V) = √det(⟨Ae_i, Ae_j⟩)_{i,j≤k} for an orthonormal basis e₁,…,e_k of V, the factor by which A multiplies k-dimensional volume on V. It is independent of the basis. The area Jacobian is the case k = 2.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [GeometricMeasureTheory §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Area Jacobian (k = 2, derivative of a flow on a Riemannian manifold)
@@ -963,7 +963,7 @@ Needed by 1 paper (not checked):
 Also: Triangle area.  
 For points p₁, p₂, p₃ ∈ ℝ², the area of the triangle they form is |det(p₂ − p₁, p₃ − p₁)|/2, the Lebesgue measure of their convex hull; it vanishes exactly when the points are collinear.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (wider).  
 Needed by 1 paper (not checked):
 
 - [Alex Cohen, Cosmin Pohoata, Dmitrii Zakharov, *Lower bounds for incidences*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01331-2): as Area of a triangle (general)
@@ -1139,7 +1139,7 @@ Also: CD(κ, ∞); Γ₂-criterion; Bakry–Émery criterion; Non-negative curva
 A Markov semigroup with carré du champ Γ satisfies CD(κ, ∞), κ ∈ ℝ, if Γ₂(f) ≥ κΓ(f) for all f in a suitable algebra; under standard regularity (e.g. for diffusions) this is equivalent to the sub-commutation Γ(P_t f) ≤ e^{−2κt}P_t(Γf) for all t ≥ 0. The dimensional version CD(κ, n) requires Γ₂(f) ≥ κΓ(f) + (Lf)²/n.
 
 Built on: Carré du champ operator; Markov semigroup.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MarkovDiffusionOperators §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Justin Salez, *Cutoff for non-negatively curved diffusions*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01431-7): as Bakry-Émery curvature-dimension condition CD(kappa, infinity) (stated as the sub-commutation inequality; κ = 0 and κ > 0)

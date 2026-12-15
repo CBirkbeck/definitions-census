@@ -8,7 +8,7 @@ Also: Distributional exterior derivative; Maximal closed extension of d; d_max.
 A locally integrable (q−1)-form η on a Riemannian manifold has weak exterior derivative θ, a locally integrable q-form, if ∫⟨η,δφ⟩=∫⟨θ,φ⟩ for all compactly supported smooth q-forms φ (on oriented manifolds: ∫η∧dψ=(−1)^q∫θ∧ψ for compactly supported smooth (n−q)-forms ψ). On L² forms the maximal extension d_max has domain {η∈L²Ω^{q−1}: dη∈L²Ω^q} and is a closed densely defined operator.
 
 Built on: L² differential form; Codifferential.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SobolevMapsBetweenManifolds §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (wider); [SobolevDifferentialForms §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevDifferentialForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Weak exterior derivative (L² and locally integrable forms)
@@ -100,7 +100,7 @@ Also: Weighted strict stability; Coercive stability inequality.
 For a smooth hypersurface regular locus M in Euclidean space and a positive weight r̃ on M, weighted strict stability means that some κ>0 satisfies ∫_M|A|²ζ²+κ∫_M(|∇_Mζ|²+r̃⁻²ζ²)≤∫_M|∇_Mζ|² for every compactly supported ambient smooth ζ. All terms use Euclidean geometry and are interpreted as nonnegative integrals with finite right-hand side, so tests may meet the singular closure.
 
 Built on: Regular locus of a hypersurface closure; Second fundamental form.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (wider).  
 Needed by 1 paper (not checked):
 
 - [Leon Simon, *Stable minimal hypersurfaces in ℝ^{N+1+ℓ} with singular set an arbitrary closed K⊂{0}×ℝ^ℓ*, Annals of Mathematics 197 (2023), no. 3](https://doi.org/10.4007/annals.2023.197.3.4): as Strict weighted stability (r̃=|x|+|ξ| near a cylindrical singular axis)
@@ -219,7 +219,7 @@ Also: t-twisted Whitehead double; Wh^±(K,t); D_±(K,t).
 The t-twisted positive (negative) Whitehead double of a knot K is the satellite of K with framing t whose pattern is the Whitehead curve in the solid torus, a curve of winding number zero that goes once around and back with a single positive (negative) clasp.
 
 Built on: Satellite knot.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same); [GeometricTopology §4.11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
 Needed by 1 paper (not checked):
 
 - [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Whitehead double (companion the right-handed trefoil T_{2,3}, t=2, both clasp signs)
@@ -273,7 +273,7 @@ Needed by 1 paper (not checked):
 Also: ∂/∂z and ∂/∂z̄; Complex partial derivatives.  
 For a real-differentiable function f on an open subset of C, z=x+iy, f_z=(f_x−if_y)/2 and f_z̄=(f_x+if_y)/2, so that df=f_zdz+f_z̄dz̄. Then f is holomorphic iff f_z̄=0, and conj(f_z̄)=(f̄)_z; weak versions apply to Sobolev functions.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [QSeriesPartitionsAndMockModularForms §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QSeriesPartitionsAndMockModularForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Kalaj, Petar Melentijević, *Gaussian Curvature Conjecture For Minimal Graphs*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0034): as Wirtinger derivatives (real-differentiable functions on planar domains)
@@ -296,7 +296,7 @@ Also: Maslov-zero Lagrangian; Graded Lagrangian.
 An oriented Lagrangian immersion in C^n (or a Calabi–Yau manifold) is zero-Maslov if its Lagrangian phase e^{iθ}:L→S¹ has a global continuous, hence smooth, real lift θ:L→R; equivalently its Maslov class vanishes in H¹(L;Z).
 
 Built on: Lagrangian angle; Maslov index.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CalibratedGeometry §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Jason D. Lotay, Felix Schulze, Gábor Székelyhidi, *Ancient solutions and translators of Lagrangian mean curvature flow*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-023-00143-5): as Zero-Maslov Lagrangian (immersed Lagrangians and immersed flows, lift on sheets)
@@ -318,7 +318,7 @@ Needed by 1 paper (not checked):
 Also: Étale cohomology local system.  
 For a smooth proper morphism π:Y→S and a prime ℓ invertible on S, the higher direct image R^iπ_*Q̄_ℓ is the lisse ℓ-adic sheaf whose geometric stalk is H^i_ét(Y_s̄,Q̄_ℓ). Its coefficients are obtained by compatible finite ℓ-power systems, inverse limit and inversion of ℓ followed by coefficient extension, with transport given by étale monodromy.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GaloisSectionsPadicPeriodMaps §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisSectionsPadicPeriodMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Étale cohomology local system (characteristic-zero curve-related families, ℓ denoted p)

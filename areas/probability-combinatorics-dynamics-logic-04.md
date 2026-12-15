@@ -20,7 +20,7 @@ Also: block; definable block.
 In an o-minimal expansion of the real field, a basic block of dimension d is a connected regular definable set B⊆ℝⁿ of dimension d contained in a connected regular semialgebraic set of the same dimension; zero-dimensional blocks are points. The containing semialgebraic set is part of the data, not canonically determined. Block families are used to cover definable sets in Pila–Wilkie-type counting.
 
 Built on: Regular definable set.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §6.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Gal Binyamini, Dmitry Novikov, Benny Zak, *Wilkie’s conjecture for Pfaffian structures*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.5): as Basic block (general, zero-dimensional blocks allowed)
@@ -90,7 +90,7 @@ Also: Berkovich analytic space; X_v^an.
 For a variety X over a complete non-archimedean valued field (K, |·|), the Berkovich analytification X^an is obtained by gluing, over affine charts Spec A, the sets of multiplicative seminorms on A extending |·| on K, each with the coarsest topology making the evaluations x ↦ |f(x)| continuous. A point x has completed residue field H(x), the completion of the fraction field of A/ker(x) for the induced absolute value.
 
 Built on: Complex analytification.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TropicalAndBerkovichArithmetic §0.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (same); [ArakelovGeometryAndAbelianHeightsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Berkovich analytification (at every place of a number field, with complex analytification modulo conjugation at archimedean places)
@@ -100,7 +100,7 @@ Needed by 1 paper (not checked):
 Also: Bernoulli path; Lattice path with 0/1 steps.  
 A Bernoulli walk on an integer time interval [s,t] is a function q: {s,…,t} → ℤ with q(r+1) − q(r) ∈ {0,1} for every s ≤ r < t; each step is a non-jump or a unit right-jump. A Bernoulli random walk with parameter p takes independent steps equal to 1 with probability p.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [NonintersectingPathsAndLGV §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonintersectingPathsAndLGV) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Edge Statistics for Lozenge Tilings of Polygons, II: Airy Line Ensemble*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.16): as Bernoulli walk (nonnegative integer values)
@@ -158,7 +158,7 @@ Also: Big class.
 A real numerical Cartier divisor class on a projective variety is big if it lies in the interior of the pseudo-effective divisor cone. The interior is taken in the finite-dimensional real numerical divisor space.
 
 Built on: Numerical cycle space; Pseudo-effective numerical cycle class.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [DynamicalDegreesOfRationalMaps §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower); [AlgebraicModuliForArithmeticGeometry §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Big class (big and nef divisor polarization)
@@ -169,7 +169,7 @@ Also: Billiard phase cylinder; Billiard phase space; Space of oriented chords.
 The collision space of a piecewise smooth table consists of pairs (q,v) with q a regular boundary point and v an inward-pointing unit vector transverse to the boundary. For a smooth strictly convex planar table of perimeter L it is (ℝ/Lℤ)×(0,π), where the angle is measured counterclockwise from the positively oriented tangent, equivalently the space of oriented lines crossing the interior.
 
 Built on: Billiard table.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Billiard phase cylinder (phase cylinder of a positively curved planar table)
@@ -180,7 +180,7 @@ Also: Billiard phase space; Unit tangent bundle of a billiard; T¹(P).
 The unit-speed phase space of a piecewise smooth Euclidean table Q is (Q×S^(d−1))/∼, where incoming and specularly reflected outgoing vectors over each regular boundary point are identified. To obtain an everywhere-time dynamical system one restricts to the invariant subset admitting complete nonsingular trajectories; singular boundary points have no prescribed reflection.
 
 Built on: Billiard table.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jon Chaika, Giovanni Forni, *Weakly mixing polygonal billiards*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.1): as Billiard phase space (polygon P and circle of directions, with vertex-hitting trajectories removed)
@@ -203,7 +203,7 @@ Also: Convex billiard table; Birkhoff billiard table.
 A Euclidean billiard table is a domain, usually taken together with its boundary, with nonempty interior and piecewise smooth boundary at whose regular points specular reflection is defined. A smooth convex planar billiard table has a simple closed smooth boundary enclosing a convex body; positive signed curvature in counterclockwise orientation is a stronger regularity and convexity hypothesis often imposed.
 
 Built on: Signed curvature.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Billiard table (bounded C² planar table with positive curvature and central symmetry)
@@ -249,7 +249,7 @@ Also: Bloch–Wigner function; D(z).
 D(z)=Im Li₂(z)+arg(1−z)·log|z| on ℂ∖{0,1}, with principal branches; it is single-valued and real-analytic there, extends continuously to ℂP¹ with value 0 at 0, 1 and ∞, vanishes on the real line, satisfies D(conj z)=−D(z), and is positive on the upper half-plane, where it equals the volume of the ideal tetrahedron with vertices 0,1,∞,z.
 
 Built on: Dilogarithm.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PolylogarithmFunctions §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolylogarithmFunctions) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Bloch–Wigner dilogarithm (general)
@@ -282,7 +282,7 @@ Needed by 1 paper (not checked):
 For a countable finitary language L, a Borel class of countable structures is a Borel subset K of the space of L-structures with universe ℕ, equipped with its induced Borel structure. In the isomorphism-invariant convention, additionally require K to be closed under transport of structure by permutations of ℕ.
 
 Built on: Logic topology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CountableStructureSpacesPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII) (narrower); [CountableStructureSpacesPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Paolini, Saharon Shelah, *Torsion-free abelian groups are Borel complete*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.4): as Borel class of countable structures (isomorphism-invariant classes on ω)
@@ -305,7 +305,7 @@ Also: Borel completeness; S∞-completeness.
 An isomorphism-invariant Borel class K of countable structures is Borel complete if every such class K′ in any countable finitary language admits a Borel map f:K′→K with A≅B if and only if f(A)≅f(B). Thus its isomorphism relation is universal under Borel reductions among isomorphism relations of countable structures.
 
 Built on: Borel class of countable structures.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CountableStructureSpacesPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII) (same); [CountableStructureSpacesPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Paolini, Saharon Shelah, *Torsion-free abelian groups are Borel complete*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.4): as Borel completeness (countable torsion-free abelian groups and comparison classes)
@@ -328,7 +328,7 @@ Also: homotopy quotient; homotopy orbit space; X_G; EG×_G X.
 For a G-space X and a universal principal bundle EG→BG, the Borel construction is X_G=EG×_G X, the quotient of EG×X by the free diagonal action (e,x)·g=(eg,g⁻¹x) (or its left-action variant). It fibres over BG with fibre X, its homotopy type does not depend on the chosen EG, and for X a point it is BG.
 
 Built on: Universal principal bundle.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroupsPartII §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Borel construction (torus actions)
@@ -360,7 +360,7 @@ Also: Borel graph homomorphism.
 A Borel homomorphism from a Borel graph G on X to a Borel graph H on Y is a Borel map f:X→Y such that f(x) and f(y) are adjacent in H whenever x and y are adjacent in G. A countable target carries its discrete Borel structure, so Borel proper n-colourings are Borel homomorphisms to the complete graph K_n.
 
 Built on: Borel graph.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BorelEquivalenceRelations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelEquivalenceRelations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Borel homomorphism (including finite targets)
@@ -416,7 +416,7 @@ Needed by 1 paper (not checked):
 Also: Dynamical metric; (t,ε)-separated set; Bowen ball.  
 For a continuous flow (f_t) on a metric space (X,d) and t > 0, d_t(x,y) = sup_{0≤s≤t} d(f_s x, f_s y); for a map, d_n(x,y) = max_{0≤k<n} d(f^k x, f^k y). A set E is (t,ε)-separated if d_t(x,y) > ε for distinct x, y ∈ E, and B_t(x,ε) = {y : d_t(x,y) < ε} is a Bowen ball.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same); [HyperbolicDynamicsAndThermodynamicFormalism §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same); [ClassicalErgodicTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Bowen metric (flows; finite separated sets)
@@ -450,7 +450,7 @@ Needed by 1 paper (not checked):
 Also: strong Bruhat order; Bruhat–Chevalley order; Bruhat order on weights.  
 For a Coxeter system (W,S) with length function ℓ, the (strong) Bruhat order is the partial order generated by w<wt whenever t is a reflection (a conjugate of an element of S) with ℓ(w)<ℓ(wt). Equivalently, u≤v iff some (every) reduced word of v contains a subword that is a reduced word of u. On the W-orbit of a weight one uses the induced order on minimal-length coset representatives, and different orbits are incomparable.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ReductiveGroupsPartII §RG2.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Bruhat order (symmetric group, and the induced order on the orbit of α⁺ via shortest coset representatives)
@@ -461,7 +461,7 @@ Also: Affine building of PGL_n(F); Building of type Ã_{n−1}; Lattice building
 For a nonarchimedean local field F with valuation ring O, uniformizer π and residue field of size q, the Bruhat–Tits building of PGL_n(F) is the simplicial complex whose vertices are homothety classes [L] of O-lattices L ⊂ Fⁿ (free O-submodules of rank n), a set of vertices being a simplex iff it has representatives with πL_0 ⊊ L_r ⊊ ⋯ ⊊ L_1 ⊊ L_0. It is an (n − 1)-dimensional affine building of type Ã_{n−1} with every panel in q + 1 chambers, on which PGL_n(F) acts and SL_n(F) acts strongly transitively by type-preserving automorphisms; the colour of [gOⁿ] is v(det g) mod n.
 
 Built on: Building; Thickness of a chamber complex.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroupsPartII §gl-building-lattice-chains](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §building](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider); [ReductiveGroupsPartII §sl2-tree](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Bruhat–Tits building (vertices homothety classes of lattices, chains between L_0 and πL_0; thickness q + 1)
@@ -554,7 +554,7 @@ Also: Canonical metric of a polarized endomorphism; Zhang's canonical metric; In
 Let f be an endomorphism of a projective variety X over a number field with an isomorphism φ: f*L ≅ L^d for an ample L and d ≥ 2 (for Pᵏ, L = O(1) and φ given by a homogeneous lift). Starting from any adelic metric on L, the metrics obtained by pulling back by fⁿ, transporting through φ and taking the dⁿ-th root converge uniformly at every place to a metric independent of the starting one, the canonical metric L̄_f; it is semipositive and f*L̄_f ≅ L̄_f^d isometrically.
 
 Built on: Adelic metrized line bundle; Semipositive metric; Endomorphism of projective space; Model metric.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (wider); [ArakelovGeometryAndAbelianHeightsPartII §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower); [HeightsRationalPointsAndObstructions §5.17g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (same); [HeightsRationalPointsAndObstructions §0.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (wider).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Canonical adelic metric (O(1) on Pᵏ with the standard initial model metric and polarization from a homogeneous lift)
@@ -565,7 +565,7 @@ Also: Liouville form; Hilbert form; Tautological one-form (restricted).
 On the unit tangent bundle S_gM, the canonical one-form is λ_{(x,v)}(ξ) = g_x(v, dπ(ξ)), with π: S_gM → M the projection; it is the pullback by the musical isomorphism of the tautological one-form p dq of T*M. It is a contact form whose Reeb vector field is the geodesic vector field.
 
 Built on: Unit tangent bundle.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CotangentLagrangian §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (same); [CotangentLagrangian §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (wider).  
 Needed by 1 paper (not checked):
 
 - [Gonzalo Contreras, Marco Mazzucchelli, *Proof of the C2-stability conjecture for geodesic flows of closed surfaces*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0010): as Canonical contact form of the unit tangent bundle (unit tangent bundles of closed surfaces)
@@ -576,7 +576,7 @@ Also: symplectic homology basis; canonical basis of H₁; a- and b-cycles.
 On a closed oriented surface of genus g, a canonical homology basis is a basis a₁,…,a_g,b₁,…,b_g of H₁(R;ℤ) with intersection numbers a_i·a_j=b_i·b_j=0 and a_i·b_j=δ_ij, i.e. a symplectic basis for the intersection pairing. Such bases exist and any two differ by an element of Sp(2g,ℤ).
 
 Built on: Algebraic intersection number; Genus of a surface.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MordellLawrenceVenkatesh §5.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Canonical homology basis (compact Riemann surfaces (M-curves))
@@ -867,7 +867,7 @@ Also: natural projection; address map; Π: I^ℕ → X; symbolic coding of an at
 For a finite iterated function system (T_i)_{i∈I} of contractions of a complete metric space X, the coding map Π: I^ℕ→X sends (i_1,i_2,…) to lim_{n→∞} T_{i_1}∘⋯∘T_{i_n}(x), which exists and does not depend on x by contractivity. Π is continuous for the product topology on I^ℕ, satisfies Π(iω)=T_i(Π(ω)), and its image is the attractor.
 
 Built on: Iterated function system; Limit set of an iterated function system; Subshift.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FractalGeometry §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Ian D. Morris, Cagri Sert, *Projections of self-affine fractals*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01439-z): as Coding map (finite contracting IFS on ℝ^d, one-sided full shift I^ℕ)
@@ -994,7 +994,7 @@ Needed by 1 paper (not checked):
 Also: Full regular rooted tree; Perfect d-ary tree; Regular rooted tree of depth r.  
 For d ≥ 1 and r ≥ 0, the complete d-ary tree of depth r is the rooted tree on the words of length at most r over a d-letter alphabet, rooted at the empty word, with each word joined to its d one-letter extensions. Every non-leaf has d children and all dʳ leaves are at depth r.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticDynamics §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (wider); [BranchingProcessesAndRandomGraphs §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BranchingProcessesAndRandomGraphs) (wider).  
 Needed by 1 paper (not checked):
 
 - [Eliran Subag, *Free energy landscapes in spherical spin glasses*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0033): as Full regular rooted tree (d called the degree (branching number))
@@ -1060,7 +1060,7 @@ Needed by 1 paper (not checked):
 Also: complexification; complex neighbourhood of a real-analytic manifold; Grauert tube.  
 A complexification of a real-analytic manifold M of dimension d is a complex manifold M_ℂ of complex dimension d with a real-analytic embedding M↪M_ℂ that, in suitable holomorphic charts, is the inclusion ℝ^d⊆ℂ^d; it exists and its germ along M is unique up to biholomorphism. Real-analytic maps of M extend holomorphically to some neighbourhood of M in M_ℂ (a complex neighbourhood).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Complexification of a real-analytic manifold (a fixed complex neighbourhood on which the given real-analytic system extends holomorphically)
@@ -1070,7 +1070,7 @@ Needed by 1 paper (not checked):
 Also: P; polynomial-time decision class; PTIME.  
 P is the class of languages L⊆{0,1}* (decision problems under a fixed encoding) decided by a deterministic Turing machine in time polynomial in the input length, i.e. whose characteristic function is polynomial-time computable.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SatisfiabilityComplexity §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatisfiabilityComplexity) (same).  
 Needed by 1 paper (not checked):
 
 - [Swee Hong Chan, Igor Pak, *Equality cases of the Alexandrov–Fenchel inequality are not in the polynomial hierarchy*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.20): as Polynomial-time decision class (general)
@@ -1081,7 +1081,7 @@ Also: Born rule; measurement in the computational basis; projective measurement.
 Measuring an n-qubit state ψ=∑_x a_x|x⟩ in the computational basis yields the outcome x∈{0,1}ⁿ with probability |a_x|² (Born rule) and leaves the state |x⟩. Measuring a subset of the qubits yields the corresponding marginal distribution, with the normalised projection as post-measurement state. It is the projective measurement given by the projections onto the basis vectors.
 
 Built on: Qubit.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QuantumFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (wider); [QuantumFoundations §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Cédric Pilatte, *Unconditional correctness of recent quantum algorithms for factoring and computing discrete logarithms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10023): as Measurement in the computational basis (full-register outcome distribution |a_x|²)
@@ -1104,7 +1104,7 @@ Also: CI statement; (A ⊥ B | C); Conditional independence constraint.
 For a finite index set E, a conditional independence statement is a triple (A ⊥ B | C) of subsets of E; a family (X_e)_{e∈E} of jointly distributed random variables satisfies (realizes) it if X_A and X_B are conditionally independent given X_C, where X_S = (X_e)_{e∈S}. For discrete variables of finite entropy this is h(A∪C) + h(B∪C) − h(A∪B∪C) − h(C) = 0 for the entropy function h.
 
 Built on: Shannon entropy.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GraphicalModelsAndConditionalIndependence §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphicalModelsAndConditionalIndependence) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Conditional independence statement (discrete random variables; A, B, C not required disjoint)

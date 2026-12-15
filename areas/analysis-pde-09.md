@@ -8,7 +8,7 @@ Also: Stein manifold.
 A Stein space is a reduced (Hausdorff, second-countable) complex space X that is holomorphically convex and holomorphically separable. A Stein manifold is a Stein space that is a complex manifold; classical definitions add that global holomorphic functions give local coordinates at each point, and Stein manifolds are exactly the complex manifolds admitting a proper holomorphic embedding into some C^N.
 
 Built on: Reduced complex space; Holomorphically convex complex space; Holomorphic separability.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower); [RealAnalyticGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Stein manifold (complex manifolds, with the local-coordinate clause); Stein space (reduced complex spaces, singularities allowed)
@@ -18,7 +18,7 @@ Needed by 1 paper (not checked):
 Also: Critical exponent q_c; Sogge critical exponent; q_c=2(n+1)/(n−1).  
 For n≥2 the Stein–Tomas exponent is q_c=2(n+1)/(n−1), the endpoint exponent of the Stein–Tomas restriction (extension) theorem for the unit sphere of R^n. It is also the exponent at which Sogge's L²→L^q spectral cluster bounds on compact n-dimensional manifolds change form.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DispersiveHarmonicAnalysis §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (same).  
 Needed by 1 paper (not checked):
 
 - [Xiaoqi Huang, Christopher D. Sogge, *Curvature and sharp growth rates of log-quasimodes on compact manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-025-01315-2): as Critical exponent (n-dimensional manifold, n≥2)
@@ -76,7 +76,7 @@ Also: Stratonovich stochastic integral; Stratonovich SDE; Fisk–Stratonovich in
 For continuous semimartingales X and W, the Stratonovich integral is ∫_0^tX_s∘dW_s=∫_0^tX_sdW_s+½⟨X,W⟩_t, the Itô integral plus half the quadratic covariation, equivalently the limit in probability of the trapezoidal sums Σ½(X_{t_i}+X_{t_{i+1}})(W_{t_{i+1}}−W_{t_i}). A Stratonovich SDE dX=X∘dW (matrix products, W Lie-algebra-valued) means X_t=X_0+∫_0^tX_s∘dW_s; Stratonovich calculus obeys the classical chain rule, so solutions started in a matrix Lie group stay in it.
 
 Built on: Itô integral.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StochasticCalculus §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bjoern Bringmann, *Invariant Gibbs measures for \((1+1)\)-dimensional wave maps into Lie groups*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01414-8): as Stratonovich stochastic differential equation (matrix-valued X driven by a g-valued Brownian motion, dX=X∘dW)
@@ -108,7 +108,7 @@ Needed by 1 paper (not checked):
 
 For a C*-algebra A with multiplier algebra M(A), the strict topology on M(A) is the locally convex topology given by the seminorms m↦‖ma‖ and m↦‖am‖, a∈A. A map into M(A) is strictly continuous iff its products with each a∈A on either side are norm continuous; M(A) is the strict completion of A.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarAlgebras §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Strict topology (general; strict continuity of multiplier-valued maps)
@@ -199,7 +199,7 @@ Also: Nonlinear Fourier transform; Non-linear Fourier transform; Reflection coef
 For a real potential f∈L²([0,∞)), let a(t,z),b(t,z) be its SU(1,1) scattering coefficients with off-diagonal phases exp(±2izt). The nonlinear Fourier transform in the reflection-coefficient convention is b_∞(z)/a_∞(z) in the upper half-plane, using the locally uniform limits, and on the real axis is its almost-everywhere nontangential boundary value.
 
 Built on: Dirac scattering coefficient; Nontangential boundary value.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (wider); [DiracScatteringAndNonlinearFourierTransform §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (wider).  
 Needed by 1 paper (not checked):
 
 - [Alexei Poltoratski, *Pointwise convergence of the non-linear Fourier transform*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.4): as Nonlinear Fourier transform (real half-line L² potentials and finite truncations)
@@ -446,7 +446,7 @@ Also: Topologically trivial connection.
 For a compact Lie group G, a connection a∈H¹_loc on R⁴ with L² curvature is topologically trivial at infinity if its asymptotic clutching map O_∞ restricted to S³ is homotopic to a constant map, where a good gauge writes the connection as −χ(dO_∞)O_∞^{-1}+b with b∈dot H¹, O_∞ homogeneous of degree zero and χ a smooth cutoff vanishing near zero and equal to one outside a compact set. For the compact-group finite-energy Sobolev class this is equivalently the existence of an admissibly gauge-equivalent representative in dot H¹(R⁴).
 
 Built on: Connection form; Gauge equivalence; Homogeneous Sobolev space; Yang–Mills energy.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [YangMillsConnectionsAndCaloricGauge §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (wider); [YangMillsConnectionsAndCaloricGauge §5.5 The trivial class.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (wider); [YangMillsConnectionsAndCaloricGauge §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (wider).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Topologically trivial connection (finite-energy Yang–Mills connections on R⁴)
@@ -467,7 +467,7 @@ Needed by 1 paper (not checked):
 Also: Totally geodesic embedding; Affine map of Riemannian manifolds.  
 A smooth map f:(M,g)→(N,h) is totally geodesic if it takes constant-speed geodesics to constant-speed geodesics, equivalently if its second fundamental form ∇df vanishes; for an isometric immersion this means a totally geodesic image. For geodesic metric spaces the analogous notion maps geodesic segments to geodesic segments.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealSemisimpleLieGroups §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [RiemannianGeometry §R5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Totally geodesic map (Riemannian (and possibly Kobayashi-metric) geodesics)
@@ -478,7 +478,7 @@ Also: Trace pairing on K_0; Induced state on K_0.
 A tracial state τ on a C*-algebra A induces the homomorphism τ̂:K₀(A)→R given by [p]−[q]↦(τ⊗Tr)(p)−(τ⊗Tr)(q), with the unnormalized finite matrix trace Tr. For nonunital A extend τ to the unitization and restrict the pairing to the kernel defining K₀(A).
 
 Built on: K₀ group of a C*-algebra; Tracial state.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorKTheory §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Trace pairing on K_0 (general)
@@ -489,7 +489,7 @@ Also: Trace 2-norm; Tracial 2-seminorm.
 For a positive tracial functional τ on a C*-algebra, the tracial 2-seminorm is ‖a‖_{2,τ}=τ(a*a)^{1/2}. It is a norm when τ is faithful; for matrices equipped with the normalized trace tr_n=Tr/n it equals (n^{-1}∑_{i,j}|a_ij|²)^{1/2}.
 
 Built on: Faithful tracial state; Tracial state.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AmenableTracesOnCStarAlgebras §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (narrower); [AmenableTracesOnCStarAlgebras §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (narrower); [FactorRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Tracial 2-norm (normalized matrix traces in finite-dimensional approximations)
@@ -500,7 +500,7 @@ Also: (M,τ); Finite von Neumann algebra with a faithful normal trace; Discrete 
 A tracial von Neumann algebra is a pair (M,τ) of a von Neumann algebra M and a faithful normal tracial state τ; isomorphisms (and embeddings) of such pairs are normal unital *-homomorphisms intertwining the traces. Examples are group von Neumann algebras with the canonical trace, II₁ factors, and atomic abelian algebras ℓ^∞(I) with τ(f)=Σ_ip_if(i), p_i>0, Σp_i=1 (I at most countable).
 
 Built on: Faithful tracial state; Normal positive map; Trace-preserving homomorphism.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FactorRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (same); [FreeProbability §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeProbability) (wider).  
 Needed by 1 paper (not checked):
 
 - [Milan Donvil, Stefaan Vaes, *\(\mathrm{W}^{*}\)-Superrigidity for cocycle twisted group von Neumann algebras*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01320-5): as Tracial von Neumann algebra (general); Discrete abelian von Neumann algebra (atomic abelian ℓ^∞(I) with τ(f)=Σ_ip_if(i))
@@ -534,7 +534,7 @@ Needed by 1 paper (not checked):
 Also: Material derivative; Free-streaming operator.  
 For a time-dependent vector field b on a phase space, its transport or material derivative is D_t=∂_t+b·∇. In kinetic free streaming b(x,v)=(v,0), so D_t=∂_t+v·∇_x and the homogeneous solution is f(t,x,v)=f(0,x−tv,v), with positions interpreted periodically on a torus.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HardSphereDynamicsAndKineticLimits §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [HardSphereDynamicsAndKineticLimits §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [CompressibleEulerEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Transport operator (free streaming on T^d×R^d)
@@ -567,7 +567,7 @@ Needed by 1 paper (not checked):
 Also: Topological triangulation; Locally finite triangulation; Generalised triangulation.  
 A triangulation of a surface X is a countable locally finite family of closed topological triangles (homeomorphic images of a closed 2-simplex) covering X such that any two are disjoint or meet in exactly one common vertex or one common full edge; equivalently, a homeomorphism onto X from the realization of a locally finite 2-dimensional simplicial complex. In generalised triangulations two triangles may share several edges or vertices.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §0.0b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [QuasiregularMaps §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuasiregularMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, Lasse Rempe, *Non-compact Riemann surfaces are equilaterally triangulable*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01375-4): as Triangulation of a surface (Riemann surfaces, including generalised triangulations from gluing)
@@ -590,7 +590,7 @@ Also: Z̃; Twisted integer coefficients; Orientation local system.
 For a double cover p:X̃→X, the associated twisted integer local system Z̃ on X has fibre Z, and a loop acts by −1 if its lift is not closed and by +1 otherwise. Homology with coefficients in Z̃ is computed by the chains on X̃ that are anti-invariant under the deck involution. The orientation local system of a manifold is the case of its orientation double cover.
 
 Built on: Grassmannian.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicTopologyPartII §14.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (narrower); [AlgebraicTopology §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AlgebraicTopology §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.0.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregory Berkolaiko, Igor Zelenko, *Morse inequalities for ordered eigenvalues of generic self-adjoint families*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01284-y): as Twisted integer coefficients on the real Grassmannian (real Grassmannian Gr_R(k,n) with the double cover by the oriented Grassmannian)
@@ -601,7 +601,7 @@ Also: Postliminal C*-algebra; GCR C*-algebra.
 In the sense used here, a C*-algebra B is of type I if π(B) contains the compact operators K(H_π) for every irreducible representation π of B. For separable B, Glimm's theorem shows this is equivalent to postliminality (every nonzero quotient has a nonzero liminal ideal) and to type I in the von Neumann sense (every factor representation generates a type I factor).
 
 Built on: Irreducible representation of a C*-algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModules §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (same); [NoncompactQuantumSymmetry §M0a.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncompactQuantumSymmetry); [OperatorAlgebraDynamics §D2.BoundedSequenceTranslation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (same).  
 Needed by 1 paper (not checked):
 
 - [Boris Bilich, Adam Dor-On, *Arveson’s hyperrigidity conjecture is false*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10041): as Type I C*-algebra (GCR characterisation)
@@ -612,7 +612,7 @@ Also: Purely infinite von Neumann algebra; Type III factor.
 A von Neumann algebra is of type III (purely infinite) if it has no nonzero finite projection, a projection being finite if it is not Murray–von Neumann equivalent to a proper subprojection. Equivalently it has no nonzero semifinite direct summand, i.e. admits no nonzero normal semifinite trace on any of its corners.
 
 Built on: Murray–von Neumann equivalence.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Type III von Neumann algebra (general)
@@ -623,7 +623,7 @@ Also: Type III_1 factor; Type III₁ factor.
 A type III von Neumann algebra is of type III₁ if its flow of weights is trivial, i.e. the centre of its continuous core equals its own centre; for a factor this means c(M) is a factor, equivalently Connes' invariant S(M) is [0,∞). A general type III algebra decomposes into summands of types III_λ, 0≤λ≤1, which gives meaning to having no type III₁ summand.
 
 Built on: Type III von Neumann algebra; Flow of weights; Continuous core of a von Neumann algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Type III_1 von Neumann algebra (general, factors and summands)
@@ -633,7 +633,7 @@ Needed by 1 paper (not checked):
 Also: UHF-algebra; Uniformly hyperfinite C*-algebra.  
 A uniformly hyperfinite C*-algebra is an infinite-dimensional unital C*-algebra that is the norm closure of an increasing sequence of full matrix subalgebras, each containing the same unit. Equivalently it is a unital inductive limit of full matrix algebras, and the matrix-size divisibility is encoded by a supernatural number.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarClassification §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (wider); [CStarClassification §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as UHF-algebra (general)
@@ -656,7 +656,7 @@ Also: C*-ultrapower; Norm ultrapower; A^U.
 For a free ultrafilter U on N, the ultrapower of a C*-algebra A is A^U=ℓ^∞(N,A)/c_U(A), where c_U(A) is the ideal of bounded sequences with lim_U‖x_n‖=0; it is a C*-algebra with ‖(x_n)_U‖=lim_U‖x_n‖ containing A as constant sequences. A state ρ induces the state ρ^U((x_n)_U)=lim_Uρ(x_n).
 
 Built on: State on a C*-algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarClassification §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification).  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as C*-ultrapower (free ultrafilters on N)
@@ -666,7 +666,7 @@ Needed by 1 paper (not checked):
 Also: σ-weak topology; Weak* topology of a von Neumann algebra.  
 On B(H) the ultraweak topology is the locally convex topology of the seminorms x↦|Σ_n⟨xξ_n,η_n⟩| with Σ‖ξ_n‖², Σ‖η_n‖²<∞, i.e. the weak* topology of B(H) as the dual of the trace-class operators. On a von Neumann algebra M it is the relative topology, which is the weak* topology σ(M,M_*) of its predual; positive maps are normal exactly when ultraweakly continuous.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Ultraweak topology (general)
@@ -736,7 +736,7 @@ Needed by 1 paper (not checked):
 Also: Uniform ellipticity; Uniformly elliptic matrix field; Ellipticity ratio Λ/λ.  
 A measurable field a:U→R^{d×d}, not necessarily symmetric, is uniformly elliptic if there are 0<λ≤Λ with e·a(x)e≥λ|e|² and |a(x)e|≤Λ|e| for a.e. x∈U and all e∈R^d. A common variant replaces the upper bound by e·a(x)^{−1}e≥Λ^{−1}|e|², which is equivalent up to the values of the constants; Λ/λ is the ellipticity ratio.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE).  
 Needed by 1 paper (not checked):
 
 - [Scott Armstrong, Tuomo Kuusi, *Renormalization group and elliptic homogenization in high contrast*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01370-9): as Uniform ellipticity (variant λ|e|²≤e·ae and Λ^{−1}|e|²≤e·a^{−1}e, i.e. s^{−1}≤λ^{−1}I and s+kᵀs^{−1}k≤ΛI for a=s+k)
@@ -828,7 +828,7 @@ Needed by 1 paper (not checked):
 Also: Dilation operator; L²-normalized dilation; Dilation group.  
 For T∈R the L²-normalized dilation on L²(0,∞) is (V_Tf)(t)=e^{−T/2}f(e^{−T}t), and on L²(R^d) (V_Tf)(x)=e^{−dT/2}f(e^{−T}x). Each V_T is unitary and T↦V_T is a strongly continuous one-parameter unitary group with generator −(x·∇+d/2).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [UnboundedOperators §Invariant position domains and the dilation generator](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Pushnitski, Alexander Sobolev, *Hankel operators with band spectra and elliptic functions*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0043): as Dilation operator (L²(0,∞), T>0)
@@ -886,7 +886,7 @@ Needed by 1 paper (not checked):
 Also: Universal cover of SL₂(R); SL₂(R)-tilde; Universal covering group of PSL₂(R).  
 The universal covering group of SL(2,R), equivalently of PSL(2,R): a connected, simply connected Lie group with center ≅Z that is not a matrix group. It can be realized as the group of homeomorphisms g of R lifting elements A∈PSL(2,R), i.e. π∘g=A∘π for the universal covering π:R→P¹(R). It acts on R by these homeomorphisms.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (wider); [BridgelandStability §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (wider).  
 Needed by 1 paper (not checked):
 
 - [Javier Parcet, Mikael de la Salle, Eduardo Tablate, *The local geometry of idempotent Schur multipliers*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.6): as Universal covering group of PSL_2(R) (realized by lifts of the projective action; model domain {g: g·0>0})
@@ -897,7 +897,7 @@ Also: Rational UHF algebra; Universal UHF-algebra; Q.
 The universal UHF algebra Q is the unital inductive limit of M_{n!}(C) under x↦x⊗I_{n+1}. Equivalently it has supernatural number ∏_p p^∞ and may be realized as the completed infinite tensor product ⊗_{n≥1}M_n(C), with the tracial state induced by the compatible normalized matrix traces.
 
 Built on: Minimal C*-tensor product; Tracial state; UHF algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarClassification §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Universal UHF-algebra (the algebra Q with its distinguished trace)
@@ -1000,7 +1000,7 @@ Also: Spatial tensor product of von Neumann algebras; W*-tensor product; M⊗̄N
 For von Neumann algebras M⊂B(H) and N⊂B(K), their tensor product M⊗̄N is the von Neumann algebra on the Hilbert tensor product H⊗K generated by the operators x⊗y, x∈M, y∈N; up to isomorphism it does not depend on the representations.
 
 Built on: Hilbert tensor product.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Tensor product of von Neumann algebras (general)
@@ -1058,7 +1058,7 @@ Also: Continuous action of a locally compact group on a von Neumann algebra; G-v
 A W*-dynamical system (M,G,α) consists of a von Neumann algebra M, a locally compact group G and a homomorphism α:G→Aut(M) such that g↦α_g(x) is ultraweakly continuous for every x, equivalently g↦φ∘α_g is norm continuous for every φ in the predual. Its fixed-point algebra is M^α and the action is ergodic if M^α=C1.
 
 Built on: Predual of a von Neumann algebra; Ultraweak topology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §V8.LCHRegularNormalBridge](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §V8.CompactErgodicActions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Continuous action of a locally compact group on a von Neumann algebra (general)

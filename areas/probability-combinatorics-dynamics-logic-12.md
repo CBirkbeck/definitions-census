@@ -19,7 +19,7 @@ Needed by 1 paper (not checked):
 Also: Strictly convex oval; Oval.  
 A closed Jordan curve in ℝ², or in ℝP² lying in some affine chart, is strictly convex if it bounds a strictly convex domain (no segment of the curve lies on a line). Its concave side is the side away from that domain.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MathematicalBilliards §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexey Glutsyuk, *On rationally integrable planar dual and projective billiards*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01422-8): as Strictly convex closed curve (in ℝP², C⁴-smooth in the instance's theorems)
@@ -180,7 +180,7 @@ Needed by 1 paper (not checked):
 Also: H-moment; Surjective-homomorphism moment.  
 For a probability law μ on groups and a fixed finite target group H, its H-surjection moment is the extended nonnegative expectation ∫ #Sur(G,H) dμ(G), assuming the counting function is measurable and taking an infinite count to be +∞. For topological groups count continuous surjective homomorphisms, and for groups with operators count only homomorphisms commuting with the given operator action. Maps are counted individually, without quotienting by automorphisms of H; for a uniform law on a finite indexed family this integral is the arithmetic mean of the counts.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticStatisticsPartIV §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartIV) (narrower); [ArithmeticStatisticsPartVIII §5.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuan Liu, Melanie Matchett Wood, David Zureick-Brown, *A predicted distribution for Galois groups of maximal unramified extensions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/237-1): as Surjection moment (Γ-equivariant continuous surjection counts to finite Γ-groups, for random-group laws and normalized arithmetic averages)
@@ -284,7 +284,7 @@ Also: crystal tensor product; signature rule.
 For crystals B and C, the tensor product B⊗C is the set B×C with wt(b⊗c)=wt(b)+wt(c). In the convention of Bump–Schilling, f_i(b⊗c)=f_ib⊗c if φ_i(c)≤ε_i(b) and b⊗f_ic otherwise, and e_i(b⊗c)=e_ib⊗c if φ_i(c)<ε_i(b) and b⊗e_ic otherwise, with results involving 0 equal to 0; Kashiwara's original convention reverses the order of the factors. The product is associative but not commutative.
 
 Built on: Seminormal crystal.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KacMoodyPartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (same); [KacMoody §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Tensor product of crystals (the convention stated above (operators act on the left factor when ε_i(left) exceeds or equals φ_i(right)))
@@ -414,7 +414,7 @@ Also: Slope; Slope triangle.
 For a translation-invariant law of lattice height functions with integrable increments, its slope is the vector of expected height increments in a chosen lattice basis. With the lozenge 0/1 height convention it is (s,t)=(E[H(e₁)−H(0)],E[H(e₂)−H(0)]), and the three tile densities are s,t,1−s−t, so allowed slopes form the closed triangle s,t≥0, s+t≤1.
 
 Built on: Tiling height function.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DimerModelsAndLozengeTilings §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [DimerModelsAndLozengeTilings §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Slope (liquid slopes in the open triangle and subsets at positive Euclidean distance from its boundary)
@@ -424,7 +424,7 @@ Needed by 1 paper (not checked):
 Also: tilt; K^♭; tilting; tilting map.  
 For a perfectoid field K with residue characteristic p, its tilt K^♭ is the set of sequences (x_n)_{n≥0} in K with x_{n+1}^p=x_n, with coordinatewise multiplication and addition (x+y)_n=lim_m (x_{n+m}+y_{n+m})^{p^m}. It is a perfectoid field of characteristic p with valuation v^♭(x)=v(x_0), the same value group and the same residue field; continuous embeddings of valued fields induce embeddings of their tilts.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PerfectoidSpaces §P1.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (same); [PerfectoidSpaces §P1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (wider); [PerfectoidSpaces §P1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (wider); [PerfectoidSpaces §P2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (wider); [PerfectoidSpaces §P1.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (wider).  
 Needed by 1 paper (not checked):
 
 - [Franziska Jahnke, Konstantinos Kartas, *Beyond the Fontaine-Wintenberger theorem*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1056): as Tilt (perfectoid fields and the tilting map on embeddings)
@@ -447,7 +447,7 @@ Also: Chern class of a complex vector bundle; first Chern class; c₁; equivaria
 For a complex vector bundle E over a paracompact space X, the Chern classes c_i(E)∈H^{2i}(X;ℤ) are the natural classes with c₀=1, c_i=0 for i>rank E, the Whitney formula c(E⊕F)=c(E)c(F), and c₁(L) equal to the Euler class of the underlying oriented real plane bundle for a line bundle L (Milnor–Stasheff normalisation). For a G-equivariant bundle E→X, the equivariant Chern classes are c_i^G(E)=c_i(EG×_G E→EG×_G X)∈H_G^{2i}(X).
 
 Built on: Borel construction; Equivariant vector bundle.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CharacteristicClasses §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower); [CharacteristicClasses §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower); [ConvexityToric §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ConvexityToric) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as First Chern class (first Chern class of complex line bundles and its torus-equivariant version; x_i=−c₁^T(F_i/F_{i−1}))
@@ -695,7 +695,7 @@ Also: Ergodic Gibbs measure of prescribed slope; Translation-invariant extremal 
 For a periodic planar tiling model with a height function, a translation-invariant ergodic Gibbs measure of slope s is a Gibbs law invariant and ergodic under lattice translations whose expected height increments equal s. For unweighted lozenge tilings the slope is (s,t) with tile densities s,t,1−s−t; notation μ_(s,t) for a unique such measure is used only in the open triangle s>0,t>0,s+t<1, where uniqueness holds.
 
 Built on: Gibbs measure; Lozenge tiling; Tiling slope.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DimerModelsAndLozengeTilings §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [DimerModelsAndLozengeTilings §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Ergodic Gibbs measure of prescribed slope (unweighted full-plane lozenge tilings with liquid slope)
@@ -718,7 +718,7 @@ Also: Transversal; Transverse disc; Transverse section.
 A transversal to a foliation is a submanifold of complementary dimension, contained in the regular part, whose tangent space at each point is complementary to the tangent space of the foliation. For a holomorphic foliation by curves on a complex surface it is a real two-dimensional surface, often a holomorphic disc, which inherits a transverse holomorphic structure from local holomorphic first integrals.
 
 Built on: Foliation; Singular holomorphic foliation.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FoliationCStarAlgebras §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aurélien Alvarez, Bertrand Deroin, *Stabilité structurelle du feuilletage de Jouanolou de degré 2*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00153-x): as Transversal (real two-dimensional submanifolds in the regular locus of foliations of P²; local holomorphic transverse discs)
@@ -825,7 +825,7 @@ Also: relative computability; Turing equivalence; ≤_T; relative decidability; 
 For sets (or functions) A,B⊆ℕ, A is Turing reducible to B, A≤_T B, if the characteristic function of A is computed by an oracle Turing machine with oracle B (equivalently, is partial recursive relative to B); A≡_T B if A≤_T B and B≤_T A. ≤_T is a preorder; countable objects such as first-order theories in countable languages are compared through a fixed effective coding.
 
 Built on: Oracle Turing machine.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComputabilityTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory) (same); [ComputabilityTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Franziska Jahnke, Konstantinos Kartas, *Beyond the Fontaine-Wintenberger theorem*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1056): as Relative decidability (decision problems of two complete theories in countable languages, via effective encodings)
@@ -860,7 +860,7 @@ Also: Decay of the two-point function; two-point clustering; cluster property.
 A random field with a covariance kernel C(x,y) has two-point clustering if C(x,y) tends to zero as the separation |x−y| tends to infinity, in the specified spatial limit. For a translation-invariant field this means C(0,z)→0 as |z|→∞; for a centered field C is its second Schwinger function when that function exists.
 
 Built on: Schwinger function.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ConstructiveFieldTheoryPhi4 §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Decay of the two-point function (centered continuum scaling limit with a locally integrable second Schwinger function)
@@ -940,7 +940,7 @@ Needed by 1 paper (not checked):
 Also: uniformizing conformal metric; Poincaré metric; hyperbolic metric of a Riemann surface.  
 On a Riemann surface S whose universal cover is the disc, the plane or the sphere, the uniformizing metric is the conformal Riemannian metric whose pullback to the universal cover is the standard metric of curvature −1, 0 or +1 there (Poincaré metric on the disc, Euclidean metric on ℂ, spherical metric), so that the covering map is a local isometry. In the Euclidean case it is determined only up to a constant factor.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexCurveModuli §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sergei Merenkov, *On a question of Kwakkel and Markovic on existence of wandering domains with bounded geometry*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0072): as Uniformizing metric (nonspherical surfaces: Euclidean or Poincaré model)
@@ -975,7 +975,7 @@ Also: covolume-one lattice; space of unimodular lattices SL_d(ℝ)/SL_d(ℤ).
 A unimodular lattice in ℝᵈ is a discrete subgroup Λ of rank d with covolume vol(ℝᵈ/Λ)=1, i.e. Λ=gℤᵈ with g∈SL_d(ℝ). The space of unimodular lattices is identified with SL_d(ℝ)/SL_d(ℤ) by gSL_d(ℤ)↦gℤᵈ, since for g,h∈SL_d(ℝ), gℤᵈ=hℤᵈ iff g⁻¹h∈SL_d(ℤ).
 
 Built on: Homogeneous space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ProbabilisticAndMetricNumberTheory §4.9b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wooyeon Kim, *Effective equidistribution of expanding translates in the space of affine lattices*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0001): as Unimodular lattice (space X=SL_d(ℝ)/SL_d(ℤ))
@@ -1008,7 +1008,7 @@ Needed by 1 paper (not checked):
 Also: Unit sphere bundle; S_gM; SM.  
 For a Riemannian manifold (M, g), the unit tangent bundle is S_gM = {(x, v) ∈ TM : g_x(v, v) = 1}, a smooth codimension-one submanifold of TM fibred over M by unit spheres. It depends on g and is a closed (2n − 1)-manifold when M is a closed n-manifold.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianManifoldsWithConvexBoundary §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (same).  
 Needed by 1 paper (not checked):
 
 - [Gonzalo Contreras, Marco Mazzucchelli, *Proof of the C2-stability conjecture for geodesic flows of closed surfaces*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0010): as Unit tangent bundle (closed surfaces, giving a closed 3-manifold)
@@ -1088,7 +1088,7 @@ Also: Virasoro highest-weight module; Universal highest-weight module.
 For a Lie algebra g with triangular decomposition g = n₋ ⊕ h ⊕ n₊ and a linear form λ on h, the Verma module M(λ) = U(g) ⊗_{U(h⊕n₊)} ℂ_λ is the quotient of U(g) by the left ideal generated by n₊ and the elements H − λ(H), H ∈ h; it is free over U(n₋) on a highest-weight vector. For the Virasoro algebra, with h = span(L₀, K) and n₊ = span{L_n : n > 0}, this gives M(c, h), with basis the descendants of the generator indexed by partitions.
 
 Built on: Virasoro algebra; Highest-weight vector.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (same); [KacMoody §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Verma module (Virasoro algebra, M(c,h))
@@ -1098,7 +1098,7 @@ Needed by 1 paper (not checked):
 Also: k-connected digraph; k-strong digraph; strong k-connectivity; directed vertex connectivity.  
 For an integer k≥1, a digraph D is k-connected (k-strong) if |V(D)|≥k+1 and D−X is strongly connected for every X⊆V(D) with |X|<k. Its vertex connectivity κ(D) is the largest such k; k=1 is strong connectivity.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GraphConnectivityAndFlows §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphConnectivityAndFlows) (wider).  
 Needed by 1 paper (not checked):
 
 - [Dániel Garamvölgyi, Tibor Jordán, Csaba Király, Soma Villányi, *Highly connected orientations from edge-disjoint rigid subgraphs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.4): as Directed vertex connectivity (general)
@@ -1120,7 +1120,7 @@ Needed by 1 paper (not checked):
 Also: Very ample invertible sheaf.  
 A line bundle L on a variety X over a field k is very ample if there is an immersion i:X → P^N_k for some finite N with L ≅ i*O(1). Equivalently a finite-dimensional space of global sections generates L and its associated map is an immersion; for proper X the immersion is closed.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicModuliForArithmeticGeometry §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (wider); [CanonicalModelsAndGonality §Normalizations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laura DeMarco, Niki Myrto Mavraki, Hexi Ye, *Bounded geometry for PCF-special subvarieties*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/listing?aggs%5BproductJournalArticleTopic%5D%5Bfilters%5D=D9FE9DA61495B9129119121E83F5C56B): as Very ample line bundle (A fixed projective immersion of a quasiprojective variety, with its pullback of O(1))

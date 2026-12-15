@@ -8,7 +8,7 @@ Also: Weak time derivative; Distributional time derivative.
 For u∈L¹_loc(I;X), X a Banach space, a function w∈L¹_loc(I;X) is the weak derivative u′ if ∫_Iu(t)η′(t)dt=−∫_Iw(t)η(t)dt in X for every scalar η∈C_c^∞(I). It is unique when it exists; for local spaces such as L²_loc(Ω) the identity is imposed in each L²(Ω′), Ω′ compactly contained in Ω.
 
 Built on: Bochner space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorsOnBochnerSpaces §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorsOnBochnerSpaces) (wider).  
 Needed by 1 paper (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Weak time derivative (X=L²_loc(Ω))
@@ -18,7 +18,7 @@ Needed by 1 paper (not checked):
 For a continuous locally W^{1,p} map between smooth manifolds, the weak differential is the almost-everywhere linear map Df_x:T_xM→T_{f(x)}N whose matrix in coordinates is the matrix of distributional first derivatives of the coordinate representative. The weak chain rule makes these coordinate descriptions agree almost everywhere.
 
 Built on: Sobolev map.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SobolevMapsBetweenManifolds §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Susanna Heikkilä, Pekka Pankka, *De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.3): as Weak differential (quasiregular locally W^{1,n} map)
@@ -51,7 +51,7 @@ Also: Weak solution of −∇·a∇u=f; Weak solution of the Dirichlet problem; 
 For an open U⊂R^d, a measurable coefficient field a:U→R^{d×d} and f in the dual of H¹_0(U), u∈H¹(U) (or H¹_loc(U)) is a weak solution of −∇·(a∇u)=f in U if ∫_U∇ψ·a∇u dx=⟨f,ψ⟩ for every ψ∈C_c^∞(U); it solves the Dirichlet problem with data g∈H¹(U) if moreover u−g∈H¹_0(U). Solutions with f=0 are called a-harmonic and form the linear space A(U;a); for uniformly elliptic a the Dirichlet problem is uniquely solvable by the Lax–Milgram lemma.
 
 Built on: Sobolev space; Local Sobolev space; Uniformly elliptic coefficient field; Negative-order Sobolev space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PDE §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (wider); [PDE §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Scott Armstrong, Tuomo Kuusi, *Renormalization group and elliptic homogenization in high contrast*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01370-9): as Weak solution of a divergence-form elliptic equation (general f and Dirichlet data, including degenerate fields with weighted spaces H¹_{a,0}, H¹_{s,0}); Space of a-harmonic functions (f=0: the space A(U;a) of a-harmonic functions in the weighted space H¹_s(U), and A_*(U;a)=A(U;aᵀ))
@@ -133,7 +133,7 @@ Also: Weighted L^p space; Polynomially weighted L^p space; L^p_q space.
 For a measure space (X,μ), a measurable weight w:X→(0,∞) and 1≤p≤∞, the weighted Lebesgue space consists of the measurable f (modulo μ-a.e. equality) with ‖f‖=‖wf‖_{L^p(μ)}<∞; for p<∞ this is L^p of the measure w^p dμ. In kinetic theory L^p_q(R^d) uses w(v)=⟨v⟩^q=(1+|v|²)^{q/2}; other authors put the weight into the measure, ∫|f|^p w dμ, so the convention must be fixed.
 
 Built on: Japanese bracket.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PositiveMass §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Cyril Imbert, Luis Silvestre, Cédric Villani, *On the monotonicity of the Fisher information for the Boltzmann equation*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01376-3): as Weighted Lebesgue space L^infinity_q (p=∞ (and general p) on R^d with weight ⟨v⟩^q, q≥0)
@@ -144,7 +144,7 @@ Also: Gagliardo–Nirenberg quotient; Weinstein quotient J(u).
 For d≥1 and 0<σ<2/(d−2) (any σ>0 if d≤2), the Weinstein functional on H¹(R^d)∖{0} is J(u)=‖∇u‖_2^{dσ}‖u‖_2^{2+σ(2−d)}/‖u‖_{2σ+2}^{2σ+2}. Its infimum is the reciprocal of the sharp constant in the Gagliardo–Nirenberg inequality ‖u‖_{2σ+2}^{2σ+2}≤C‖∇u‖_2^{dσ}‖u‖_2^{2+σ(2−d)} and is attained at the ground state of −ΔQ+Q=Q^{2σ+1}; for d=3, σ=1 it is ‖∇u‖_2³‖u‖_2/‖u‖_4⁴.
 
 Built on: Sobolev space; Standing wave.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SolitaryWavesAndBlowUp §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (same).  
 Needed by 1 paper (not checked):
 
 - [Dong Li, Kai Yang, *The linearized cubic NLS has no embedded eigenvalue*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01419-3): as Weinstein functional (d=3, cubic (σ=1))
@@ -166,7 +166,7 @@ Needed by 1 paper (not checked):
 Also: A(T); Absolutely convergent Fourier series; ℓ¹ Fourier norm.  
 The Wiener algebra A(T) is the space of continuous periodic functions (of a fixed period, or on a torus) whose Fourier coefficients are absolutely summable, with norm ‖u‖_A=Σ_n|û(n)|. It is a Banach algebra under pointwise multiplication, ‖uv‖_A≤‖u‖_A‖v‖_A, with ‖u‖_∞≤‖u‖_A, and the norm is unchanged by rescaling the period.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [BanachAlgebras §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Otávio M. L. Gomide, Marcel Guardia, Tere M. Seara, Chongchun Zeng, *On small breathers of nonlinear Klein-Gordon equations via exponentially small homoclinic splitting*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01327-y): as Wiener algebra norm (periodic functions of t; also used to build the spatial-dynamics phase space)
@@ -177,7 +177,7 @@ Also: Harmonic Yang–Mills connection; Stationary Yang–Mills connection.
 A Yang–Mills connection on a Riemannian manifold is a connection A whose curvature satisfies D_A*F_A=0, equivalently a stationary point of the Yang–Mills energy under compactly supported variations. In flat coordinates this is ∑_j D_j F_{jk}=0, interpreted distributionally for weak connections.
 
 Built on: Connection form; Covariant derivative; Curvature form; Yang–Mills energy.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [YangMillsConnectionsAndCaloricGauge §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [FourManifolds §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Harmonic Yang–Mills connection (nonflat finite-energy H¹_loc connections on R⁴)
@@ -188,7 +188,7 @@ Also: Static Yang–Mills energy; Local Yang–Mills energy.
 For a spatial connection with curvature F and an invariant inner product on its Lie algebra, fix the static energy convention E_stat=∫|F|²=∫∑_{j<k}|F_{jk}|², where the 2-form norm uses orthonormal frames. On a Minkowski time slice the hyperbolic energy is E=∫(∑_{j<k}|F_{jk}|²+∑_j|F_{0j}|²), and restricting the integral to a region defines local energy.
 
 Built on: Curvature form; Minkowski space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [YangMillsConnectionsAndCaloricGauge §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [FourManifolds §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Yang–Mills energy (four spatial dimensions and the chosen compact-group invariant inner product)
@@ -211,7 +211,7 @@ Also: Ground-state energy.
 For a specified base manifold, structure group, invariant inner product and admissible finite-energy class, the Yang–Mills ground-state energy is the infimum of the static energies of nonflat stationary Yang–Mills connections. An attaining connection is a ground state; the infimum of an empty class is +∞, and existence of a nonflat minimizer is an additional theorem.
 
 Built on: Yang–Mills connection; Yang–Mills energy.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [YangMillsConnectionsAndCaloricGauge §7.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Ground-state energy (nontrivial harmonic Yang–Mills connections on R⁴)
@@ -221,7 +221,7 @@ Needed by 1 paper (not checked):
 On a Riemannian manifold the Yang–Mills heat flow is ∂_s A=−D_A*F_A in heat temporal gauge A_s=0. In flat coordinates it reads ∂_sA_j=∑_ℓD_ℓF_{ℓj}, with the forward sign that decreases the Yang–Mills energy; a gauge-covariant version writes F_{sj}=D^ℓF_{ℓj}.
 
 Built on: Covariant derivative; Curvature form; Yang–Mills energy.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [YangMillsConnectionsAndCaloricGauge §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Yang–Mills heat flow (spatial connections on R⁴)

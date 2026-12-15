@@ -7,7 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Entropy functional; Ent_ν(f); Boltzmann entropy functional.  
 For a probability measure ν and a measurable f ≥ 0 with f and f log f ν-integrable, Ent_ν(f) = ∫ f log f dν − (∫ f dν) log(∫ f dν), with 0 log 0 = 0 and natural logarithms. It is nonnegative by Jensen's inequality and positively homogeneous of degree one, and for a probability density f = dμ/dν it equals the relative entropy (Kullback–Leibler divergence) of μ with respect to ν.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EntropyMethodAndProductConcentration §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EntropyMethodAndProductConcentration) (same); [RandomMatrices §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuansi Chen, Ronen Eldan, *Localization schemes: A framework for proving mixing bounds for Markov chains*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0063): as Entropy functional (nonnegative f with finite integrals)
@@ -54,7 +54,7 @@ Also: equivariant degree; equivariant pushforward to a point; ∫_Z.
 For a torus T, a T-invariant compact (e.g. projective) complex subvariety Z⊆X of pure dimension d and a class f∈H_T^*(X), the equivariant integral ∫_Z f is the equivariant pushforward to a point of f|_Z capped with the equivariant fundamental class [Z]_T. It lies in H_T^*(pt)=ℤ[t] and lowers degree by 2d, and it can be computed by ordinary pushforward on the finite-dimensional approximations of the Borel construction. At t=0, for smooth Z, it is the ordinary pairing ⟨f,[Z]⟩.
 
 Built on: Equivariant cohomology; Equivariant fundamental class.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EquivariantIntersectionTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Equivariant degree (T-invariant projective subvarieties of the flag variety, via approximations Z_m over (P^m)^n)
@@ -86,7 +86,7 @@ Needed by 1 paper (not checked):
 
 For a measurable map or flow T of a standard Borel space preserving a probability μ, an ergodic decomposition is a measurable, T-invariant, μ-a.e. defined assignment x↦μ_x of T-invariant ergodic probabilities with μ=∫μ_x dμ(x); it is unique μ-a.e. For continuous T on a compact metric space, μ_x can be taken as the weak* limit of the empirical measures (1/n)Σ_{k<n}δ_{Tᵏx}. The pushforward ê of μ under x↦μ_x is a probability on the space of invariant probabilities.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pierre Berger, *Analytic pseudo-rotations*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.3): as Ergodic decomposition (area-preserving map; ê=e_*μ via a.e. empirical limits e(x))
@@ -120,7 +120,7 @@ Also: Probability of no return; Non-return probability.
 For a Markov chain started at v, typically simple random walk on a graph, the escape probability is P_v(X_t ≠ v for all t ≥ 1). A connected locally finite graph is transient iff it is positive for some (equivalently every) vertex, and deg(v) times it equals the effective conductance from v to infinity with unit edge conductances.
 
 Built on: Simple random walk on a graph.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MarkovChainsAndRenewal §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainsAndRenewal) (wider); [SubadditiveAndMultiplicativeErgodicTheorems §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Philip Easo, Franco Severo, Vincent Tassion, *Counting minimal cutsets and $p_c<1$*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10011): as Escape probability (simple random walk)
@@ -141,7 +141,7 @@ Needed by 1 paper (not checked):
 Also: Essential minimum of a height.  
 For an irreducible variety X over an algebraically closed field and a real-valued height function h on its points, the essential minimum is sup_{Z ⊊ X closed} inf_{x ∈ X\Z} h(x). Equivalently it is the infimum of real t for which {x : h(x) ≤ t} is Zariski dense, using extended real values and inf ∅ = +∞. Thus the definition measures the threshold for dense small points and does not assert density at the threshold itself.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower); [HeightsRationalPointsAndObstructions §5.17f](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [HeightsRationalPointsAndObstructions §5.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [HeightsRationalPointsAndObstructionsPartII §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructionsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laura DeMarco, Niki Myrto Mavraki, Hexi Ye, *Bounded geometry for PCF-special subvarieties*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/listing?aggs%5BproductJournalArticleTopic%5D%5Bfilters%5D=D9FE9DA61495B9129119121E83F5C56B): as Essential minimum (Critical height on irreducible Qbar-defined subvarieties of M_d)
@@ -152,7 +152,7 @@ Also: inessential set; essential set; essential simple closed curve; essential c
 A subset of the open annulus A (more generally of a surface) is inessential if it is contained in an open topological disk in A, and essential otherwise. An essential simple closed curve is a subset homeomorphic to a circle that is essential, equivalently not null-homotopic in A, equivalently separating the two ends of A. For compact subsets of A, being essential is equivalent to separating the two ends.
 
 Built on: Topological disk.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PoincareBendixson §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (narrower); [MathematicalBilliards §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alejandro Passeggi, Fábio Armando Tal, *Conditions implying annular chaos*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01438-0): as Inessential set (subsets of the open annulus); Essential simple closed curve (essential simple closed curves)
@@ -197,7 +197,7 @@ Needed by 1 paper (not checked):
 Also: Expansivity; Expansive set; Expansivity constant.  
 A homeomorphism f of a metric space X, or its restriction to an invariant subset Λ, is expansive if there is c > 0 such that for any distinct x, y (in Λ) there is n ∈ ℤ with d(fⁿx, fⁿy) > c; c is an expansivity constant. Positive expansivity of a continuous map uses only n ≥ 0.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalErgodicTheory §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christian Bonatti, Katsutoshi Shinohara, *Aperiodic chain recurrence classes of \(C^{1}\)-generic diffeomorphisms*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01290-0): as Expansive homeomorphism (restriction of a diffeomorphism to a compact invariant set; both positive and negative iterates)
@@ -288,7 +288,7 @@ Also: Face degree; Pentagonal face; Hexagonal face.
 A face of a map is a connected component of the complement of the embedded graph (an open disc), equivalently an orbit of the face permutation in the combinatorial model. Its degree is the length of its boundary walk, an edge being counted twice when both its sides lie on the face.
 
 Built on: Map on a surface.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TemperleyLiebOperatorAlgebras §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TemperleyLiebOperatorAlgebras) (narrower); [BelyiMaps §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [GeometricTopology §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Philip Engel, Peter Smillie, Jan Goedgebeur, *Exact enumeration of fullerenes*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0037): as Face of a map (maps on S²; pentagons and hexagons as faces of degree 5 and 6)
@@ -311,7 +311,7 @@ Also: measure-theoretic factor; invariant sub-σ-algebra; factor map.
 A factor of a measure-preserving system (X,ℬ,μ,T) is a T-invariant sub-σ-algebra 𝒜⊆ℬ (T⁻¹𝒜=𝒜 mod μ) considered modulo null sets; equivalently, on standard spaces, a measure-preserving map π:X→Y onto another system intertwining the actions, or the closed T-invariant subspace L²(𝒜). The conditional expectation E(·|𝒜) is the orthogonal projection onto L²(𝒜).
 
 Built on: Measure-preserving action; Standard probability space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalErgodicTheory §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same); [ClassicalErgodicTheory §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Nikos Frantzikinakis, Borys Kuca, *Joint ergodicity for commuting transformations and applications to polynomial sequences*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01313-w): as Measure-theoretic factor (invariant sub-σ-algebra mod null sets, or its closed L² subspace)
@@ -333,7 +333,7 @@ Needed by 1 paper (not checked):
 Also: Farey pair; Farey neighbours; Mediant; Farey tessellation; Stern–Brocot subdivision.  
 A Farey interval is [p/q, r/s] with integers p, q, r, s, q, s > 0 and |ps − qr| = 1; its mediant (p+r)/(q+s) splits it into two Farey intervals, and every Farey interval arises from some [n, n+1] by finitely many such splittings (its level). The hyperbolic geodesics joining Farey neighbours, together with the vertical geodesics from the integers to ∞, form the Farey tessellation, an SL₂(ℤ)-orbit.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalArithmeticCompletion §2.36](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [ClassicalArithmeticCompletion §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [NoncongruenceModularForms §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncongruenceModularForms) (narrower); [ModularSymbolsPadicLFunctions §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularSymbolsPadicLFunctions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Curtis T. McMullen, *The question mark function, welding, and complex dynamics*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01405-9): as Farey interval (general, with levels and the Farey tessellation)
@@ -380,7 +380,7 @@ Also: Non-escaping set; Filled-in Julia set; K(f).
 For a polynomial P of degree at least 2 the filled Julia set K(P) is the set of z ∈ ℂ whose forward orbit (Pⁿ(z))_{n≥0} is bounded. For a polynomial-like map f: U → V it is K(f) = {z ∈ U : fⁿ(z) ∈ U for all n ≥ 0}, a nonempty compact subset of U; for a polynomial, restriction to the preimage of a large disc gives a polynomial-like map with the same filled Julia set.
 
 Built on: Polynomial-like map.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §2.52](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Filled Julia set (quadratic-like maps and quadratic polynomials)
@@ -401,7 +401,7 @@ Needed by 1 paper (not checked):
 Also: finite logarithmic first moment; log-moment condition.  
 A Borel probability μ on GL(V), V a finite-dimensional real vector space, has a finite first moment if ∫log max(‖g‖,‖g⁻¹‖)dμ(g)<∞ for an operator norm; the condition does not depend on the norm. It is a logarithmic moment, not ∫‖g‖dμ<∞, and is the integrability hypothesis for the law of large numbers of random matrix products.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SubadditiveAndMultiplicativeErgodicTheorems §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same); [SubadditiveAndMultiplicativeErgodicTheorems §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 1 paper (not checked):
 
 - [Richard Aoun, Cagri Sert, *Stationary probability measures on projective spaces 2: The critical case*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0056): as Finite logarithmic first moment (general)
@@ -433,7 +433,7 @@ Needed by 1 paper (not checked):
 Also: H¹ path; Cameron–Martin path; Path of finite Dirichlet energy; Dirichlet path.  
 A continuous path γ: [s,t] → ℝ^d has finite (Dirichlet) energy if it is absolutely continuous with ∫_s^t |γ′(r)|² dr < ∞, i.e. γ ∈ H¹([s,t]); the integral is its Dirichlet energy. Those with γ(s) = 0 form the Cameron–Martin space of Brownian motion on [s,t].
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OptimalTransport §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (wider); [StochasticCalculus §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower); [StochasticCalculus §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower); [OptimalTransport §13.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Finite Dirichlet energy path (real-valued, characterized by |γ|_d > −∞ for the Dirichlet directed metric, with |γ|_d = −∫γ′²)
@@ -479,7 +479,7 @@ Needed by 1 paper (not checked):
 Also: focusing cubic NLS; fNLS; 1D cubic focusing NLS.  
 The one-dimensional focusing cubic nonlinear Schrödinger equation is iψ_t+½ψ_xx+|ψ|²ψ=0 for complex ψ(x,t), x∈ℝ; the normalization iψ_t+ψ_xx+2|ψ|²ψ=0 is obtained by rescaling time by 2. A classical solution is C² in x and C¹ in t and satisfies it pointwise; the equation is integrable through the Zakharov–Shabat Lax pair.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [NonlinearSchrodingerEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (wider); [NonlinearSchrodingerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower); [SolitaryWavesAndBlowUp §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (wider).  
 Needed by 1 paper (not checked):
 
 - [Manuela Girotti, Tamara Grava, Kenneth D. T.-R. McLaughlin, Joseph Najnudel, *Law of Large Numbers and Central Limit Theorem for random sets of solitons of the focusing nonlinear Schrödinger equation*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0050): as Focusing nonlinear Schrödinger equation (paper’s normalization (1.1), t≥0)
@@ -514,7 +514,7 @@ Also: generic extension; M[G]; V[G].
 For a transitive model M, a forcing notion P∈M and an M-generic filter G, M[G] is the class of values of the P-names in M: names are sets of pairs (name, condition) built by ∈-recursion, and val(τ,G)={val(σ,G): (σ,p)∈τ, p∈G}. M[G] is the least transitive model of ZF containing M and G with the same ordinals; over V the construction is made precise by Boolean-valued models or countable transitive models.
 
 Built on: Generic filter; Transitive class; Zermelo–Fraenkel set theory.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Forcing §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing) (same); [Forcing §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing) (same).  
 Needed by 1 paper (not checked):
 
 - [Dominik Adolf, Grigor Sargsyan, Nam Trang, Trevor M. Wilson, Martin Zeman, *Ideals and strong axioms of determinacy*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1041): as Forcing extension (V[G] for ideal quotient forcing)
@@ -560,7 +560,7 @@ Needed by 1 paper (not checked):
 A free lozenge tiling of a triangular-face domain R is a disjoint collection of lozenges covering every face of R exactly once, with each lozenge containing at least one face of R. A boundary lozenge may have its other face outside R; equivalently the collection is an ordinary tiling of its union R′⊇R with no tile disjoint from R.
 
 Built on: Lozenge tiling.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DimerModelsAndLozengeTilings §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (wider); [DimerModelsAndLozengeTilings §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Free lozenge tiling (finite lattice domains with permitted boundary-crossing tiles)
@@ -664,7 +664,7 @@ Needed by 1 paper (not checked):
 Also: C^{2,1}_{x,t}; parabolic C²; C^{2,1} regularity.  
 A function u(x,t) on an open subset of ℝ^d×ℝ is of class C^{2,1} if u, its spatial derivatives ∂_{x_i}u and ∂_{x_i}∂_{x_j}u, and its time derivative ∂_tu exist and are continuous; no further time or mixed derivatives are required. It is the natural regularity of classical solutions of second-order parabolic equations, one time derivative counting as two space derivatives.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FinancialMathematics §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FinancialMathematics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pablo Linares, Felix Otto, Markus Tempelmayr, Pavlos Tsatsoulis, *A diagram-free approach to the stochastic estimates in regularity structures*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01275-z): as Parabolic differentiability (d=1 on ℝ²; called C² in the paper)
@@ -721,7 +721,7 @@ Also: gauge equivalence; gauge transformation.
 Two edge-weight functions ν,ν′ on a bipartite graph are gauge equivalent if ν′(wb)=λ(w)ν(wb)λ(b) for nonzero vertex factors λ. A positive gauge leaves the dimer measure unchanged, since every perfect matching’s weight is multiplied by ∏_vλ(v). Face weights, the alternating products of edge weights around faces, are gauge invariant and determine the gauge class on planar graphs.
 
 Built on: Dimer model.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DimerModelsAndLozengeTilings §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Gauge equivalence (positive and complex nonzero vertex factors)
@@ -731,7 +731,7 @@ Needed by 1 paper (not checked):
 Also: q-binomial coefficient; Gaussian polynomial; [m choose k]_q.  
 For integers 0 ≤ k ≤ m, the Gaussian binomial coefficient is [m choose k]_q = ∏_{j=0}^{k−1} (1 − q^{m−j})/(1 − q^{j+1}), a polynomial in q with nonnegative integer coefficients, equal to 1 for k = 0 (and set to 0 for k > m). For q a prime power it is the number of k-dimensional subspaces of 𝔽_q^m, and at q = 1 it specializes to the binomial coefficient.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArithmeticStatisticsPartIV §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartIV) (wider); [QuantumEnvelopingAlgebras §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Gaussian binomial coefficient (q a prime power, counting k-subspaces of 𝔽_q^m)
@@ -778,7 +778,7 @@ Also: V-generic filter; M-generic filter; generic ultrafilter.
 For a partial order P in a ground model M, a filter G⊆P (nonempty, upward closed, any two members having a common lower bound in G) is M-generic if it meets every dense subset of P that belongs to M. For P the nonzero part of P(X)/I, G induces the M-ultrafilter {A∈P(X)^M: [A]∈G} on the ground-model subsets of X.
 
 Built on: Quotient Boolean algebra by an ideal.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Forcing §Layer 0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing) (wider); [Forcing §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Forcing) (same).  
 Needed by 1 paper (not checked):
 
 - [Dominik Adolf, Grigor Sargsyan, Nam Trang, Trevor M. Wilson, Martin Zeman, *Ideals and strong axioms of determinacy*, Journal of the American Mathematical Society 37 (2024), no. 4](https://doi.org/10.1090/jams/1041): as Generic filter (forcing with P(X)/I over V)
@@ -904,7 +904,7 @@ Needed by 1 paper (not checked):
 
 For an action of an algebraic group G on a scheme X over a base S, a geometric quotient is a G-invariant surjective morphism q:X → Y whose geometric fibers are precisely G-orbits, whose topology is the quotient topology, and for which O_Y = (q_*O_X)^G. We use the universal quotient-topology convention: every base change of q is submersive, meaning a subset of the target is open exactly when its inverse image is open.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchemeAndStackFoundations §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
 Needed by 1 paper (not checked):
 
 - [Laura DeMarco, Niki Myrto Mavraki, Hexi Ye, *Bounded geometry for PCF-special subvarieties*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/listing?aggs%5BproductJournalArticleTopic%5D%5Bfilters%5D=D9FE9DA61495B9129119121E83F5C56B): as Geometric quotient (Conjugation quotient Rat_d/PGL₂)
@@ -984,7 +984,7 @@ Needed by 1 paper (not checked):
 Also: Heat-bath dynamics; Single-site Gibbs sampler; Block Glauber dynamics; k-Glauber dynamics; Uniform block dynamics.  
 For a probability measure ν on a finite product space Ω^V, the (heat-bath) Glauber dynamics is the Markov chain on the support of ν that picks a site v ∈ V uniformly at random and resamples the spin at v from its conditional law under ν given all other spins. Its k-block version picks a uniformly random k-subset S ⊆ V and resamples σ_S jointly from its conditional law given σ_{V∖S}; both chains are reversible with respect to ν.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MarkovChainMixing §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainMixing) (narrower); [MarkovRandomFieldsAndAutoModels §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovRandomFieldsAndAutoModels) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuansi Chen, Ronen Eldan, *Localization schemes: A framework for proving mixing bounds for Markov chains*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0063): as Glauber dynamics (single-site heat bath for laws on {−1,+1}ⁿ, restricted to the support); Block Glauber dynamics (uniform k-subset blocks (k-Glauber), update probabilities fixed by the ambient coordinate count even when spins are pinned)
@@ -994,7 +994,7 @@ Needed by 1 paper (not checked):
 Also: Rate function; Lower semicontinuous function with compact sublevel sets.  
 A rate function on a topological space X is a lower semicontinuous function I: X → [0,∞]; it is good if every sublevel set {x : I(x) ≤ a}, a ∈ [0,∞), is compact.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LargeDeviations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LargeDeviations) (same); [LargeDeviations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LargeDeviations) (same); [RandomMatrices §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (same).  
 Needed by 1 paper (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Good rate function (general)
@@ -1004,7 +1004,7 @@ Needed by 1 paper (not checked):
 Also: Gowers U^s-norm; Localised Gowers norm; U^1-seminorm.  
 For s ≥ 1 and f on a finite abelian group G, ‖f‖_{U^s}^{2^s} = E_{x,h₁,…,h_s∈G} Δ_{h₁}⋯Δ_{h_s} f(x) with the multiplicative derivative Δ_h f(x) = f(x) · conj f(x + h); this is a seminorm for s = 1, where ‖f‖_{U¹} = |E f|, and a norm for s ≥ 2. For finitely supported f: ℤ → ℂ the averages are replaced by sums (counting measure), and the norm localised to a set S is ‖f · 1_S‖_{U^s}.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GowersUniformityNorms §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GowersUniformityNorms) (narrower); [GowersUniformityNorms §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GowersUniformityNorms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sarah Peluse, Sean Prendiville, *Quantitative bounds in the nonlinear Roth theorem*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01293-x): as Gowers uniformity norm (finitely supported f: ℤ → ℂ with unnormalised sums, localised to sets S; U¹ = |Σ f|)
@@ -1014,7 +1014,7 @@ Needed by 1 paper (not checked):
 Also: minor; H-minor-free graph; model of H in G; K_t minor; minor containment.  
 A graph H is a minor of a graph G if a graph isomorphic to H can be obtained from a subgraph of G by contracting edges (removing loops and parallel edges that arise); equivalently there are pairwise disjoint connected vertex sets X_v⊆V(G), v∈V(H), such that for every edge uv of H some edge of G joins X_u to X_v. G is H-minor-free if H is not a minor of G.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LaplacianSpectraAndSpanningTrees §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LaplacianSpectraAndSpanningTrees) (same).  
 Needed by 1 paper (not checked):
 
 - [Michelle Delcourt, Luke Postle, *Reducing linear Hadwiger’s conjecture to coloring small graphs*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1047): as Graph minor (finite simple graphs, H=K_t)
@@ -1084,7 +1084,7 @@ Also: Homeo_0(X); identity isotopy subgroup.
 For a space X, Homeo_0(X) is the subgroup of Homeo(X) consisting of homeomorphisms joined to the identity by an isotopy, i.e. by a continuous path t↦h_t in Homeo(X) with the compact-open topology; it carries the subspace topology. For compact X it is the path component of the identity.
 
 Built on: Homeomorphism group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SurfaceGroupCharacterVarieties §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (same); [TeichmullerGeometry §0.0h](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Identity isotopy subgroup (closed surfaces)

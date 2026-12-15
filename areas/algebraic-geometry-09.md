@@ -43,7 +43,7 @@ Also: Invariant prime ideal of BP; I(m); I_n.
 For a prime p and 0≤m≤∞, I(m)⊂BP_*=Z_(p)[v_1,v_2,…] is the ideal (v_0,v_1,…,v_{m−1}) with v_0=p; I(0)=0 and I(∞)=(p,v_1,v_2,…). These ideals are prime and invariant under the Landweber–Novikov operations, do not depend on the choice of generators v_i, and (Landweber's theorem) are the only invariant prime ideals.
 
 Built on: Brown–Peterson theory.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BordismFormalGroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Landweber ideal (1≤m≤∞ in BP_*)
@@ -54,7 +54,7 @@ Also: Horospherical decomposition.
 Given a rational parabolic P of a reductive Q-group and a maximal compact subgroup K of its real points, use the Cartan involution to lift the Levi quotient to a θ-stable Levi subgroup. Writing N_P for the unipotent radical, A_P for the positive real points of the Q-split central torus of the Levi quotient, and M_P for the real points of the intersection of kernels of squared rational characters, gives P(R)=N_P(R)A_PM_P and the associated horospherical decomposition G(R)=N_P(R)A_PM_PK.
 
 Built on: Cartan involution.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AdelicAlgebraicGroups §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (same); [RealSemisimpleLieGroups §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Bakker, Bruno Klingler, Jacob Tsimerman, *Tame topology of arithmetic quotients and algebraicity of Hodge loci*, Journal of the American Mathematical Society (2020)](https://www.math.toronto.edu/jacobt/): as Langlands decomposition (rational parabolic, Q-split central factor and Cartan-stable Levi lift)
@@ -100,7 +100,7 @@ Also: Verdier pairing; Cohomological trace.
 For a correspondence c=(c₁,c₂):C→X×_S X and a cohomological correspondence u:c₂^*F→c₁^!F, the Lefschetz–Verdier trace is the class on Fix(c)=C×_{X×_S X}X obtained by restricting the kernel corresponding to u to the diagonal and applying the evaluation F⊗D_X/S F→K_X/S. It lies in H⁰(Fix(c),K_Fix(c)/S) whenever the duality and base-change identifications hold, for example for the constructible finite-Tor ULA objects in the relative setting.
 
 Built on: Verdier dual; Relative dualizing object; Universal local acyclicity; Derived tensor product; Exceptional inverse image.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EtaleDualityAndPerverseSheaves §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [VStackSheavesAndLisseCategoriesPartII §8.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Lefschetz–Verdier trace (general)
@@ -123,7 +123,7 @@ Also: Left-completed derived category.
 For a stable infinity-category C with a t-structure, its left completion consists of towers X_n∈C_{≥−n} with compatible equivalences τ_{≥−n}X_{n+1}≃X_n. The natural functor sends X to its truncation tower; when the relevant limits exist, left completeness says X≃lim_n τ_{≥−n}X for every X.
 
 Built on: Stable infinity-category; Limit in an infinity category.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [EnhancedDerivedSheaves §E2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Étale cohomology of diamonds*, arXiv:1709.07343](https://arxiv.org/abs/1709.07343): as Left-completed derived category (standard t-structure on a derived infinity-category)
@@ -217,7 +217,7 @@ Needed by 1 paper (not checked):
 Also: Liouville cobordism; Liouville filling; Liouville vector field; exact symplectic filling.  
 A Liouville cobordism is a compact manifold W with a 1-form λ such that dλ is symplectic and the Liouville vector field X_λ (ι_{X_λ}dλ=λ) is transverse to ∂W, pointing outward along ∂_+W and inward along ∂_−W, with ∂W=−∂_−W⊔∂_+W; λ then restricts to contact forms on ∂_±W. A Liouville domain is a Liouville cobordism with ∂_−W=∅, and a Liouville filling of a contact manifold (M,ξ) is a Liouville domain with ∂W=M and ker(λ|_M)=ξ; its completion attaches the positive half of the symplectisation of M.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SymplecticFieldTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory) (same); [DGFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as Liouville filling (Liouville cobordisms and fillings of contact manifolds (M,ξ))
@@ -238,7 +238,7 @@ Needed by 1 paper (not checked):
 A morphism f:X→Y is locally acyclic relative to an étale complex F if for every geometric point x of X and every geometric generization t of f(x) in its strict localization, the specialization map F_x→RΓ(X_(x)×_{Y_(f(x))}t,F) is an equivalence. Here X_(x) and Y_(f(x)) are strict localizations, and the condition ranges over all such local geometric fibers.
 
 Built on: Derived global sections; Derived inverse image.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [EtaleCohomologyFoundations §F.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [VStackSheavesAndLisseCategories §VS1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (narrower); [LefschetzPencilsAndVanishingCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Local acyclicity (general)
@@ -258,7 +258,7 @@ Needed by 1 paper (not checked):
 
 A finite group scheme over a field is local if its finite-dimensional coordinate algebra is a local Artinian ring. Equivalently its underlying finite scheme has one point; for a group scheme its unique residue field is the ground field because of the identity section.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Local finite group scheme (finite local group schemes in characteristic two)
@@ -293,7 +293,7 @@ Also: Local system arising from geometry; Local system of geometric origin (BBD)
 A complex local system V on a smooth complex algebraic variety X is of geometric origin if there are a dense Zariski-open U⊂X and a smooth proper morphism f:Y→U such that V|_U is a direct summand, as a local system, of R^if_*C for some i≥0. Variants allow subquotients or the class stable under standard operations (as in Beilinson–Bernstein–Deligne's 'd'origine géométrique' for perverse sheaves).
 
 Built on: Derived direct image; Smooth morphism; Algebraic variety; Analytification; Monodromy representation of a local system.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same); [EtaleDualityAndPerverseSheaves §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (wider).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Geometric local systems on very general curves and isomonodromy*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1038): as Local system of geometric origin (direct summand of R^if_*C over a dense Zariski-open subset)
@@ -359,7 +359,7 @@ Needed by 1 paper (not checked):
 Let C be a stable category with sequential colimits and an invertible tensor object L. A twisted endomorphism N:M→M⊗L is locally nilpotent in the telescope convention if the colimit of M→M⊗L→M⊗L²→⋯, using the iterates of N, is zero; if N is defined only after rationalization, impose this condition on M_Q.
 
 Built on: Stable infinity-category; Tensor-invertible object; Rationalization; Limit in an infinity category.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MotivesAndAlgebraicCyclesPartII §11.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Locally nilpotent monodromy operator (rational Tate-twisted monodromy N:M→M⊗Q(−1))
@@ -439,7 +439,7 @@ Also: Logarithmically étale morphism.
 A morphism of fine log schemes is log étale if it is locally of finite presentation and has the infinitesimal lifting property with unique lifts for strict square-zero thickenings; equivalently, étale locally it has a chart P→Q with kernel and cokernel of P^gp→Q^gp finite of order invertible on the base and X→Y×_{Spec Z[P]}Spec Z[Q] étale.
 
 Built on: Log smooth morphism; Étale morphism; Toric monoid.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.5:log-algebra.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (same); [HodgeTateAndCanonicalSubgroups §6.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Logarithmically étale morphism (fs log schemes over C, chart criterion in characteristic zero)
@@ -450,7 +450,7 @@ Also: log canonical bundle; ω^log; ω_{C/S}(Σx_i); log dualizing sheaf.
 For a pointed prestable curve π:C→S with markings x_1,…,x_n, the log canonical bundle is ω^log=ω_{C/S}(x_1+⋯+x_n), the relative dualizing sheaf (invertible since π is lci) twisted by the marking divisor; its degree on a component v of a fibre is 2g(v)−2+n(v), n(v) counting node branches and markings. It is the determinant of the log cotangent sheaf of the associated log curve, and a pointed prestable curve is stable iff ω^log is relatively ample.
 
 Built on: Dualizing sheaf; Prestable curve; Stable pointed curve.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StableReductionPartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Log canonical bundle (pointed prestable curves, relative dualizing sheaf twisted by markings)
@@ -473,7 +473,7 @@ Also: Connection with logarithmic poles; Logarithmic flat bundle.
 For a complex manifold (or smooth variety) X with a normal crossings divisor D, a logarithmic connection on a vector bundle E is a C-linear map ∇:E→E⊗Ω^1_X(log D) satisfying the Leibniz rule; near a component {z=0} its connection matrix has at most a simple pole of the form A(z)dz/z. It is integrable if ∇^2=0; integrable logarithmic connections have regular singularities, and a fixed meromorphic connection may have many logarithmic lattices (Deligne's canonical extension is one choice).
 
 Built on: Connection on a vector bundle; Logarithmic de Rham complex; Simple normal crossing divisor.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (wider).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Geometric local systems on very general curves and isomonodromy*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1038): as Logarithmic connection (pointed curves (C,D), the specified logarithmic lattice)
@@ -484,7 +484,7 @@ Also: log derivation; logarithmic tangent sheaf; D_{Y/Z}; T_{Y/Z}(−log).
 For a morphism of log schemes f:(Y,M_Y)→(Z,M_Z) and an O_Y-module L, a log derivation is a pair (∂,δ) of an f^{−1}O_Z-linear derivation ∂:O_Y→L and a monoid homomorphism δ:M_Y→L vanishing on the image of f^{−1}M_Z, with ∂(α(m))=α(m)δ(m). The sheaf D_{Y/Z} of log derivations with values in O_Y is dual to the log differentials Ω^1_{Y/Z}(log); for a normal-crossing divisor it is the sheaf of vector fields tangent to the divisor.
 
 Built on: Log structure; Sheaf of Kähler differentials; Logarithmic de Rham complex.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CrystallineCohomology §CR.DDR.6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [CrystallineCohomology §CR.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [ComplexComparisonPartII §C5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [HodgeTateAndCanonicalSubgroups §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Logarithmic derivation (étale sheaf of relative log derivations on possibly non-finite-type log schemes)
@@ -590,7 +590,7 @@ Needed by 1 paper (not checked):
 Also: Maslov index of a symplectic loop; µ(ψ).  
 For a loop ψ:S¹→Sp(2n,R), its Maslov index µ(ψ)∈Z is the degree of the composite S¹→Sp(2n,R)→U(n)→U(1)=S¹, where the middle map is a retraction of Sp(2n,R) onto its maximal compact subgroup U(n) (e.g. via polar decomposition) and the last map is det_C. It is a homotopy invariant, additive under pointwise products and direct sums, and identifies π_1(Sp(2n,R)) with Z.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGFloer §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as Maslov index of a loop of symplectic matrices (general)
@@ -599,7 +599,7 @@ Needed by 1 paper (not checked):
 
 For a local ring (R,m) with injective hull E of its residue field, the Matlis dual of an R-module M is Hom_R(M,E). A graded version uses the graded injective hull and graded Hom, retaining the chosen grading and degree convention.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DerivedModuleAlgebra §1.M.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower); [DerivedModuleAlgebra §1.M.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Matlis dual (ordinary and graded local duality)
@@ -714,7 +714,7 @@ Needed by 1 paper (not checked):
 Also: Metric graph with legs; Abstract tropical curve; Abstract 1-complex.  
 A metric graph with legs is a finite graph (vertices, bounded edges, and legs: unbounded rays attached to vertices) with a positive real length for each bounded edge; its realization glues intervals [0,ℓ(e)] and half-lines R_{≥0} at the vertices, giving both a metric space and a one-dimensional polyhedral complex. Variants allow loops and multiple edges, vertex weights (genera) and integral lengths.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [TropicalAndBerkovichArithmetic §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [LaplacianSpectraAndSpanningTrees §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LaplacianSpectraAndSpanningTrees) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Metric graph with legs (finite simple graphs with legs and positive real edge lengths)
@@ -782,7 +782,7 @@ Needed by 1 paper (not checked):
 Also: Excision datum; Excision square.  
 A Milnor square is a cartesian square of rings A→A/I, B→B/J with the horizontal arrows surjective and a map A→B identifying I with J as nonunital rings. Equivalently it is the pullback along a surjective ring map B→B/J, with A/I mapping to B/J; the square is also a pushout.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicKTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicKTheory) (wider); [RefinedTraceMethodsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethodsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *The arc-topology*, Duke Mathematical Journal (2021)](https://math.uchicago.edu/~amathew/): as Excision datum (general)
@@ -840,7 +840,7 @@ Needed by 1 paper (not checked):
 A coweight µ of a reduced root datum is minuscule if ⟨α,µ⟩∈{−1,0,1} for every root α. When a positive system is fixed one normally chooses the dominant representative; the condition is invariant under the Weyl group and allows central coweights with all pairings zero.
 
 Built on: Based root datum; Dominant coweight.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §Minuscule coweights and the dominance order](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Xinwen Zhu, *Affine Grassmannians and the geometric Satake in mixed characteristic*, Annals of Mathematics 185 (2017), no. 2](https://annals.math.princeton.edu/2017/185-2/p02): as Minuscule coweight (general)
@@ -910,7 +910,7 @@ Also: Module over a ring spectrum; MGL-module.
 For an associative (homotopy coherently, e.g. E∞) ring spectrum E in a symmetric monoidal stable model or ∞-category of spectra, such as motivic spectra, an E-module is an object M with an action E∧M→M satisfying coherent unit and associativity conditions. The E-modules form a stable category (symmetric monoidal when E is commutative), and extension of scalars M↦E∧M is left adjoint to the forgetful functor.
 
 Built on: Commutative ring spectrum; Symmetric monoidal infinity-category.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:abstract.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [EnhancedDerivedSheaves §E5:spectra-comparison](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Module spectrum (MGL-modules and isotropic MGL-modules; v_m acting nilpotently)
@@ -921,7 +921,7 @@ Also: Local shtuka space; Moduli space of p-adic shtukas.
 For a local shtuka datum (G,b,{μ}), the infinite-level local shtuka v-sheaf over the completed reflex field classifies an untilt divisor and a modification of the b-associated G-bundle on the relative Fargues–Fontaine curve of relative position bounded by μ, together with a trivialization of the resulting fiberwise trivial bundle. Equivalently it is the torsor of trivializations of the universal G(Q_p)-local system on the b-admissible de Rham Grassmannian. For compact open K⊂G(Q_p), level K is the quotient by K; μ need not be minuscule.
 
 Built on: Local shtuka datum; de Rham affine Grassmannian; Fargues–Fontaine curve; Torsor.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeckeStacksAndLocalShtukas §HS2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (same); [HeckeStacksAndLocalShtukas §HS2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (wider); [HeckeStacksAndLocalShtukas §HS2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (same); [HeckeStacksAndLocalShtukas §HS2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (wider).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, Dong Gyu Lim, Yujie Xu, *The connected components of affine Deligne–Lusztig varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-2): as Moduli space of p-adic shtukas (one-leg p-adic shtukas of arbitrary cocharacter bound and all compact-open levels)
@@ -1100,7 +1100,7 @@ Also: affine monodromy; monodromy transformation T_γ; κ_{ωρ}; monodromy of t
 For an integral affine manifold with singularities, the monodromy along a loop γ in B_0 based at x is parallel transport T_γ∈GL(Λ_x) of integral tangent vectors (the monodromy representation of Λ). For an integral tropical manifold, a loop through two vertices of an edge ω and two maximal cells adjacent along a codimension-one cell ρ⊇ω has monodromy m↦m+κ_{ωρ}⟨m,ď_ρ⟩d_ω, defining integers κ_{ωρ}; the vectors m^ρ_{vv′} and n^{σσ′}_ω record the corresponding transvection data.
 
 Built on: Integral affine manifold with singularities; Integral tropical manifold.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ScatteringDiagrams §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Monodromy of an integral affine structure (parallel transport along loops through vertices and maximal cells; κ_{ωρ}, m^ρ_{vv′}, n^{σσ′}_ω)
@@ -1111,7 +1111,7 @@ Also: Monodromy operator.
 Let V be a continuous l-adic representation of a local Galois group, l different from the residue characteristic, whose inertia action is quasi-unipotent. Its monodromy operator is the nilpotent map N:V→V(−1) characterized on a sufficiently small open inertia subgroup by ρ(σ)=exp(t_l(σ)N), where t_l:I→Z_l(1) is the tame character defined from compatible l-power roots of a uniformizer. It is independent of the chosen small subgroup; choosing a generator of Z_l(1) turns it into a scalar-normalized nilpotent endomorphism.
 
 Built on: Tate twist.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LefschetzPencilsAndVanishingCycles §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (same).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Perfectoid spaces*, Publications mathématiques de l'IHÉS 116 (2012), 245–313](https://arxiv.org/abs/1111.4914): as Monodromy operator (l-adic inertia logarithm N:V→V(−1) for l distinct from residue characteristic)

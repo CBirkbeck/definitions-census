@@ -111,7 +111,7 @@ Also: Compact open subgroup; Open compact subgroup of G((t)).
 For a reductive group G over k, a compact open subgroup of G((t)) is a closed pro-algebraic group subfunctor K⊂G((t)) that contains some congruence subgroup K_n=ker(G[[t]]→G(k[t]/t^n)) with K/K_n of finite type, so that K is commensurable with G[[t]]; examples are G[[t]], Iwahori subgroups and the K_n. The terminology imitates locally profinite groups and involves no topology on k.
 
 Built on: Loop group; Arc group; Pro-algebraic group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FormalConnectionsOpers §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [ReductiveGroupsPartII §RG2.3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Compact open subgroup (pro-unipotent subgroups supplying the Lie algebras used for induction)
@@ -121,7 +121,7 @@ Needed by 1 paper (not checked):
 Also: Compactly supported modulo H; Compact support modulo the centre.  
 For a topological group G and a closed subgroup H, a function f on G has compact support modulo H if the image of its support in H\G (or G/H) has compact closure, i.e. supp f⊆HC for some compact C. When H is open this means that f is supported on finitely many cosets.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [SmoothRepresentationsOfLocalGroups §SR.3a.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Compact support modulo a subgroup (H an open subgroup K (compact induction) or H the centre (supercuspidal matrix coefficients))
@@ -190,7 +190,7 @@ Needed by 1 paper (not checked):
 Also: CP^n; CP^∞; Infinite complex projective space.  
 CP^m is the space of complex lines through the origin in C^{m+1}, a compact complex manifold of complex dimension m with a CW structure having one cell in each even dimension 0,2,…,2m. CP^∞=colim_m CP^m along the standard inclusions, with the colimit (CW) topology, is a model of BU(1)=K(Z,2).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicTopology §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [ComplexKahlerGeometry §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [TopologicalKTheory §T1.6d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (narrower); [CharacteristicClasses §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (same).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Complex projective space (CP^m and CP^∞ with the CW topology)
@@ -284,7 +284,7 @@ Also: Algebraic conjugacy class; Geometric conjugacy class; Conjugacy class as a
 For an algebraic group G over an algebraically closed field and g∈G, its conjugacy class G·g={xgx^{−1}} is the orbit of g under conjugation, a smooth locally closed subvariety (with reduced structure) of dimension dim G−dim C_G(g). Semisimple and unipotent classes, and adjoint orbits in the Lie algebra, are special cases.
 
 Built on: Centralizer subgroup scheme.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroups §3A.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (wider); [NilpotentOrbits §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Robert M. Guralnick, Michael Larsen, Pham Huu Tiep, *Character levels and character bounds for finite classical groups*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01221-5): as Algebraic conjugacy class (connected reductive groups)
@@ -306,7 +306,7 @@ Needed by 1 paper (not checked):
 Also: Quadratic conjugation; Galois conjugation; y↦ȳ.  
 For a separable quadratic extension E/F (more generally a quadratic étale F-algebra), the conjugation is the unique non-identity F-algebra automorphism y↦ȳ of E; it is an involution generating Gal(E/F), with trace y+ȳ and norm yȳ in F. It extends to E⊗_F L for any F-algebra L by acting on the first factor.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianFormsAndLattices §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (same).  
 Needed by 1 paper (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Quadratic conjugation (ramified quadratic extension of a p-adic field)
@@ -341,7 +341,7 @@ Also: Total content; Content of a partition; Content of a box.
 The content of the box in row i and column j of a Young diagram is j − i. The content sum of λ is x(λ) = Σ_{boxes} (j − i) = n(λ') − n(λ). It is, for example, the scalar by which the sum of all transpositions acts on the irreducible S_n-representation indexed by λ.
 
 Built on: Partition statistic n(λ).  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RandomWalksOnFiniteGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (same); [RandomWalksOnFiniteGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Matthew Hogancamp, *Categorical diagonalization of full twists*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0078): as Total content (zero-based coordinates, x(λ) = c(λ) − r(λ))
@@ -460,7 +460,7 @@ Also: Groupoid core; Maximal sub-∞-groupoid; cr(C); C^≃; Interior.
 The core of an ∞-category C is its largest sub-∞-groupoid: it has all objects of C and only the equivalences as morphisms, with all higher simplices whose edges are equivalences. For a quasicategory it is the largest Kan complex contained in C, and it is right adjoint to the inclusion of ∞-groupoids into ∞-categories.
 
 Built on: Infinity-category of spaces.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Fabian Hebestreit, Wolfgang Steimle, Yonatan Harpaz, *Stable moduli spaces of Hermitian forms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10032): as Groupoid core (general ∞-categories, e.g. cr(P(R)) in algebraic K-theory and cores of hermitian categories)
@@ -470,7 +470,7 @@ Needed by 1 paper (not checked):
 In a root datum, the coroot of a root α is its paired element α∨ in the dual lattice, with ⟨α,α∨⟩=2 and the prescribed dual reflection. For a split reductive group this is the cocharacter G_m→T determined by the rank-one root subgroup pair, and H_α denotes its differential at 1.
 
 Built on: Root datum; Cocharacter.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ReductiveGroups §Layer 7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [ReductiveGroups §Layer 7C](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [ChevalleyGroups §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Coroot (split reductive groups over local splitting fields)
@@ -480,7 +480,7 @@ Needed by 1 paper (not checked):
 Also: Head.  
 The cosocle of a finite-length module or representation is its largest semisimple quotient, obtained by dividing by the intersection of its maximal proper submodules. It is also called the head, and its universal quotient map factors every map to a semisimple object.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (same); [MetaplecticAutomorphicForms §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (same); [ModpRepresentationsOfGL2OverLocalFields §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModpRepresentationsOfGL2OverLocalFields) (same).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Cosocle (finite-length big theta lifts)
@@ -551,7 +551,7 @@ Also: Spherical type; Finite-type Coxeter or Artin group; Artin group of spheric
 A Coxeter system (W,S), its Coxeter presentation graph Γ, or the associated Artin group A_Γ, is of spherical type if W is finite, equivalently W acts as a reflection group of a round sphere, equivalently its Tits bilinear form is positive definite. A subset T⊆S is spherical if the standard parabolic subgroup W_T is finite.
 
 Built on: Linear reflection representation of a Coxeter group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RootSystems §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower); [RootSystems §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Spherical type (Coxeter graphs, Artin groups and subsets T⊆S)
@@ -607,7 +607,7 @@ Needed by 1 paper (not checked):
 Crystalline Frobenius is the map on crystalline cohomology induced by absolute Frobenius in characteristic p, semilinear over the corresponding Frobenius on the base. On the universal crystalline thickening A_crys(S) it is the lift induced from Witt Frobenius; via crystalline–derived-de-Rham identifications and descent it also defines the Frobenius on the associated p-adic derived de Rham complex.
 
 Built on: Crystalline cohomology; Fontaine crystalline period ring; Derived de Rham cohomology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomology §CR.3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (same); [CrystallineCohomology §CR.DDR.4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [PrismaticCohomology §2.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower); [PrismaticCohomologyPartIII §6.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Antieau, Akhil Mathew, Matthew Morrow and Thomas Nikolaus, *On the Beilinson fiber square*, Duke Mathematical Journal (2022)](https://math.uchicago.edu/~amathew/): as Crystalline Frobenius (Frobenius extended from p-torsion-free quasiregular semiperfectoid rings)
@@ -617,7 +617,7 @@ Needed by 1 paper (not checked):
 Also: Jordan algebra of degree three; Freudenthal–Jordan algebra of rank 3.  
 A cubic Jordan algebra in characteristic different from two is a unital Jordan algebra of degree three equipped with its generic cubic norm N. Equivalently its cubic norm structure has basepoint 1, trace pairing and quadratic adjoint x↦x# satisfying x##=N(x)x and the usual polarized adjoint identities, which recover the Jordan operations.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Cubic Jordan algebra (D⁺, M₃(F)⁺ and H₃ of the split quaternion algebra)
@@ -650,7 +650,7 @@ Needed by 1 paper (not checked):
 For a locally compact space X and coefficient ring R, the relative cochain cup products induce H_c^p(X;R)×H^q(X;R)→H_c^{p+q}(X;R). On representatives the first factor’s compact support remains a valid support for the product; the convention gives the usual (−1)^{pq} graded-commutativity sign when swapping factors.
 
 Built on: Compactly supported singular cohomology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicTopology §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (wider).  
 Needed by 1 paper (not checked):
 
 - [Tim Browning, Will Sawin, *A geometric version of the circle method*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.4): as Cup product with compact support (rational singular cohomology)
@@ -684,7 +684,7 @@ Needed by 1 paper (not checked):
 A cyclic object in a category or infinity-category C is a functor Λ^op→C, where Λ is Connes’ cyclic category extending the simplex category. In an ordinary category this is a simplicial object with operators t_n of order n+1 satisfying the cyclic relations with faces and degeneracies; the infinity-categorical version retains all coherences. Its geometric realization carries the induced circle action when the relevant colimit exists.
 
 Built on: Homotopy colimit.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [RefinedTraceMethods §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [RefinedTraceMethods §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Cyclic object (cyclic bar objects of associative ring spectra)
@@ -706,7 +706,7 @@ Needed by 1 paper (not checked):
 The cyclotomic sphere is the sphere spectrum with trivial circle action and Frobenius maps S→S^{hC_p}→S^{tC_p}, where the first map comes from the constant equivariant unit. Their quotient-circle equivariance is specified by the lift through S^{hS¹}≃(S^{hC_p})^{h(S¹/C_p)}; in the genuine model the structure maps are the canonical identifications Φ^{C_n}S≃S. This is the unit object used to define cyclotomic mapping spectra and topological cyclic homology.
 
 Built on: Sphere spectrum; Cyclotomic spectrum; Homotopy fixed point; Tate construction; Genuine cyclotomic spectrum.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RefinedTraceMethods §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [RefinedTraceMethods §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Cyclotomic sphere (the unit sphere in both Frobenius–Tate and genuine cyclotomic theories)
@@ -729,7 +729,7 @@ Also: ell-decomposition matrix.
 For a finite group and a splitting p-modular system, its decomposition matrix has rows indexed by ordinary irreducible characters and columns by simple modular representations. The entry d_{χ,φ} is the multiplicity of φ in the semisimplified modular reduction of χ; restricting to blocks gives the corresponding block submatrices.
 
 Built on: Block of a finite group; Modular reduction of a representation; Splitting modular system.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ModularCharactersAndBlocks §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (same); [ModularCharactersAndBlocks §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (same); [ModularCharactersAndBlocks §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (same).  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Decomposition matrix (union of unipotent blocks)
@@ -752,7 +752,7 @@ Also: Degree-zero Wu class; Zeroth Wu class.
 For a symmetric Poincaré complex, the degree-zero algebraic Wu class is its diagonal evaluation invariant in the degree-zero Tate quotient of the duality coefficient, transported along Poincaré duality. In degree zero it sends x to b(x,x) modulo elements a+ā, and the relative version uses the relative symmetric class of a Poincaré pair; vanishing is the evenness condition.
 
 Built on: Symmetric Poincaré chain complex; Symmetric Poincaré pair; Tate construction.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HermitianKTheoryOfPoincareCategories §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (same).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable ∞-categories III: Grothendieck–Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://annals.math.princeton.edu/2026/204-1/p02): as Degree-zero Wu class (v₀ and relative v₀ defining short even L-groups)
@@ -798,7 +798,7 @@ Also: Green function.
 For an F-stable maximal torus T in a connected reductive group G, its Green function Q_T is the restriction of R_T^G(1) to the unipotent elements of G^F. The notation Q_w uses a rational torus of Weyl-group type w, with the same alternating-cohomology normalization as R_T^G(1).
 
 Built on: Deligne–Lusztig induction; Rational maximal torus of Weyl-group type.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteReductiveGroups §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Meinolf Geck, *Green functions and Glauberman degree-divisibility*, Annals of Mathematics 192 (2020), no. 1](https://doi.org/10.4007/annals.2020.192.1.4): as Green function (integer-valued Green functions for Frobenius and its powers)
@@ -879,7 +879,7 @@ Needed by 1 paper (not checked):
 For a covector λ in the Lie algebra dual of a reductive local group, its depth at a building point x is sup{r:λ∈g*_{x,r}}, with depth of zero equal to infinity. Its global depth is the supremum of these values over the building; for nonzero λ the usual discrete lattice jumps make the local supremum a maximum.
 
 Built on: Moy–Prasad filtration.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ReductiveGroupsPartII §RG2.3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Depth of a covector (base-field-normalized dual filtration)
@@ -1063,7 +1063,7 @@ Needed by 1 paper (not checked):
 Also: p-adic distribution; Distribution on an ℓ-space; Generalized function; C_c^∞(X)^*.  
 For a locally compact totally disconnected Hausdorff space X (an ℓ-space, e.g. a p-adic analytic manifold), let C_c^∞(X) be the space of locally constant compactly supported complex functions; a distribution on X is a linear functional on C_c^∞(X). No continuity condition is needed, since every linear functional is continuous for the inductive-limit topology.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VStackSheavesAndLisseCategoriesPartII §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (wider); [AutomorphicLFunctionsAndLocalFactors §AL.0.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as p-adic distribution (test functions on a p-adic analytic space such as G(F) or g(F))

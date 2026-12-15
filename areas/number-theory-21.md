@@ -31,7 +31,7 @@ Also: N(σ,T).
 For 1/2≤σ≤1 and T>0, N(σ,T) is the number of zeros ρ=β+iγ of the Riemann zeta function, counted with multiplicity, with β≥σ and |γ|≤T. Analogous counts N(σ,T,χ) are formed for other L-functions; sources differ on |γ|≤T versus 0<γ≤T and on strict versus non-strict inequalities.
 
 Built on: Dedekind zeta function.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticNumberTheoryPartI §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (wider); [ExplicitZetaBounds §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitZetaBounds) (narrower); [ExplicitPrimeCounting §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExplicitPrimeCounting) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Larry Guth, James Maynard, *New large value estimates for Dirichlet polynomials*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.6): as Zero-density counting function (Riemann zeta; β≥σ and |γ|≤T, both inclusive)
@@ -41,7 +41,7 @@ Needed by 1 paper (not checked):
 For a vector bundle E on X and an integer n invertible on X, the étale Chern classes are c_i(E)∈H_et^(2i)(X,μ_n^⊗i). The first class of a line bundle is its Kummer boundary, and the higher classes are characterized by the splitting principle as elementary symmetric polynomials in the first classes of line-bundle quotients; the construction also applies on quotient stacks or equivariant étale sites.
 
 Built on: Roots-of-unity sheaf; Equivariant sheaf cohomology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [EtaleDualityAndPerverseSheaves §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [KTheoryFiniteLocalFields §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryFiniteLocalFields) (narrower); [EtaleCohomologyFoundations §0.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amina Abdurrahman, Akshay Venkatesh, *Symplectic L-functions and symplectic Reidemeister torsion (mod squares)*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-3): as Second étale Chern class (second Chern class modulo 2, including equivariant bundles); First étale Chern class (first Chern class modulo 2)
@@ -52,7 +52,7 @@ Also: Algebraic local coordinate system.
 On a smooth n-dimensional variety over a field, an étale coordinate system on an open set U is a tuple of regular functions z_1,...,z_n whose map U→A^n is étale. Equivalently their differentials are a basis of the cotangent sheaf there; over C the map is a local holomorphic coordinate chart after restricting analytically, and rational coordinates are treated on their regularity domain.
 
 Built on: Kähler differential; Complex analytification.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CohomologyOfFunctorsOnTestRings §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/CohomologyOfFunctorsOnTestRings) (narrower); [AbelianSchemesWithThetaStructuresAndTheirCohomology §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/AbelianSchemesWithThetaStructuresAndTheirCohomology) (narrower); [CohomologyOfFunctorsOnTestRings §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/CohomologyOfFunctorsOnTestRings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Algebraic coordinate system (algebraic local coordinates on the compact dual restricted to the domain)
@@ -62,7 +62,7 @@ Needed by 1 paper (not checked):
 When geometric ell-adic cohomology is finite dimensional and vanishes in high degrees, the ordinary étale Euler characteristic of X is sum_i (-1)^i dim_(Q_ell) H^i_et(X_kbar,Q_ell). The compact-support version replaces H^i by H_c^i and must be specified separately. For a smooth curve of completion genus g with r geometric punctures, the ordinary value is 2-2g-r.
 
 Built on: Étale cohomology of an adic space; Compactly supported cohomology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [NeronModelsAndSemistableAbelianVarieties §5.3c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties) (narrower); [EtaleCohomologyFoundations §F.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Schmidt, Jakob Stix, *Anabelian geometry with étale homotopy types*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p05): as Étale Euler characteristic (ordinary geometric cohomology of curves, ell invertible in k)
@@ -95,7 +95,7 @@ Needed by 1 paper (not checked):
 For two geometric points b,x of a connected scheme, the étale path torsor is the sheaf of isomorphisms between their fiber functors on finite étale covers, with its commuting fundamental-group actions. With unipotent local systems use tensor isomorphisms of the corresponding fiber functors, and push this torsor to any chosen nilpotent quotient; rational points give Galois-equivariant torsors.
 
 Built on: Étale fundamental group; Unipotent étale fundamental group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EtaleCohomologyFoundations §F.0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [AnabelianGeometryAndNonabelianChabauty §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower); [AnabelianGeometryAndNonabelianChabauty §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jennifer S. Balakrishnan, Netan Dogra, J. Steffen Müller, Jan Tuitman and Jan Vonk, *Explicit Chabauty–Kim for the split Cartan modular curve of level 13*, Annals of Mathematics 189 (2019)](https://arxiv.org/abs/1711.05846): as Étale path torsor (general)
@@ -105,7 +105,7 @@ Needed by 1 paper (not checked):
 An étale sheaf on a scheme is a sheaf on its small étale site, with a specified category of values such as sets, abelian groups or modules; the same definition applies to a Deligne–Mumford stack using its étale site. An adic coefficient sheaf is specified by a compatible inverse system of torsion coefficient sheaves with reduction isomorphisms, with the chosen constructibility or finiteness conditions stated separately. Rational ell-adic coefficients for ell invertible on the base are obtained in the adic coefficient formalism by inverting ell and extending scalars; they are not identified with a discrete constant Q_ell sheaf.
 
 Built on: Étale site; Deligne–Mumford stack.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EtaleCohomologyFoundations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [EtaleCohomologyFoundations §F.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [EtaleCohomologyFoundations §F.4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [GlobalShtukasAndFunctionFieldLanglands §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower); [DeligneWeightsAndPurity §8.24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Zhiwei Yun, Wei Zhang, *Shtukas and the Taylor expansion of L-functions (II)*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p02): as Étale sheaf (Étale sheaves on Deligne–Mumford stacks and compatible Z/ell^n coefficient systems, then rational and algebraic coefficient extension)

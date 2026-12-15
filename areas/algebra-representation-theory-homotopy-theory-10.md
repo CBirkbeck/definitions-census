@@ -20,7 +20,7 @@ Also: Frobenius-twisted torus.
 Fix an F-stable maximal torus T₀ in an F-stable Borel of a connected reductive group and let w∈W=N_G(T₀)/T₀. Choose a representative ẇ and g with g⁻¹F(g)=ẇ; then T_w=gT₀g⁻¹ is the rational maximal torus of type w, defined up to G^F-conjugacy by the F-twisted conjugacy class of w.
 
 Built on: Finite reductive group; Weyl group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteReductiveGroups §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Meinolf Geck, *Green functions and Glauberman degree-divisibility*, Annals of Mathematics 192 (2020), no. 1](https://doi.org/10.4007/annals.2020.192.1.4): as Frobenius-twisted torus (Frobenius-twisted tori for Green functions)
@@ -30,7 +30,7 @@ Needed by 1 paper (not checked):
 Also: Local point group; p-adic group.  
 For a group scheme G over a field k, its rational point group is G(k)=Hom_k(Spec k,G) with multiplication induced by the group-scheme laws. If k is a local field and G is affine of finite type, give G(k) the topology induced by any closed affine embedding; this topology is independent of the embedding.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider); [ReductiveGroupsPartII §RG2.0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Rational point group (reductive groups over nonarchimedean local fields)
@@ -64,7 +64,7 @@ Also: G_R; Real reductive Lie group; Nonlinear real reductive group; Group of Ha
 In the convention of Adams–Vogan and Knapp–Vogan, a real reductive group is a Lie group G_R with a homomorphism with finite kernel and open image G_R→G(R) into the real points of a real form σ of a complex connected reductive algebraic group G; nonlinear finite covers such as metaplectic groups are allowed. Narrower conventions take G_R to be an open subgroup of G(R), or a group between G(R)_0 and G(R); Harish-Chandra class and Knapp's axioms for reductive groups are alternative axiomatizations.
 
 Built on: Real form of a complex Lie algebra or group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroups §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (same); [SurfaceGroupCharacterVarieties §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dougal Davis, Lucas Mason-Brown, *The fundamental parallelepiped conjecture for real reductive groups*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2025-0088): as Real reductive group (finite covers of open subgroups of G(R), allowing nonlinear groups)
@@ -87,7 +87,7 @@ Also: Realisation of a generalized Cartan matrix; Cartan realization (h,Π,Π^�
 For an n×n matrix A=(a_ij) over a field k of characteristic 0, a realization is a triple (h,Π,Π^∨) with h a finite-dimensional k-vector space, Π={α_i}⊂h* and Π^∨={h_i}⊂h linearly independent, and α_j(h_i)=a_ij. It is minimal if dim h=2n−rank A, in which case it is unique up to isomorphism; non-minimal realizations add central/derivation directions. Associated are the derived subalgebra h′=span{h_i} and the essential quotient h/Π^⊥.
 
 Built on: Cartan datum.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [KacMoody §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Realisation of a matrix (non-minimal realizations allowed, over R and its complexification)
@@ -109,7 +109,7 @@ Needed by 1 paper (not checked):
 The reduced Bruhat–Tits building of a reductive group is the building of its adjoint semisimple part, obtained from the enlarged building by quotienting its real split-central translation space. The image [x] of an enlarged point has a stabilizer that contains the full center, so this stabilizer need not be compact.
 
 Built on: Bruhat–Tits building.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Reduced Bruhat–Tits building (general)
@@ -166,7 +166,7 @@ Needed by 1 paper (not checked):
 Also: surface-group character variety; Betti moduli space.  
 For a finitely generated group Γ and a real reductive group G, its reductive character variety is Hom_red(Γ,G)/G with conjugation and the quotient of the finite-generator representation-space topology. Here reductive means that Ad∘ρ on g is completely reducible, equivalently the corresponding reductive-orbit condition in the standard real reductive setting.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SurfaceGroupCharacterVarieties §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (same).  
 Needed by 1 paper (not checked):
 
 - [Steven Bradlow, Brian Collier, Oscar García-Prada, Peter B. Gothen, André Oliveira, *A general Cayley correspondence and higher rank Teichmüller spaces*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.1): as Reductive character variety (closed oriented surface group and all allowed topological components)
@@ -177,7 +177,7 @@ Also: Dual pair.
 A reductive dual pair in an ambient algebraic or local group is a pair of reductive subgroups G,H such that G is the full centralizer of H and H is the full centralizer of G. The ambient group and whether algebraic subgroups or local point groups are meant are part of the data, and full centralizers retain disconnected components.
 
 Built on: Algebraic centralizer.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower); [MetaplecticAutomorphicForms §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Reductive dual pair (exceptional dual pairs, allowing an outer component)
@@ -211,7 +211,7 @@ Also: Regular semisimple element.
 For a maximal split Cartan subspace a of a real semisimple Lie algebra, an element exp(H) of A=exp(a) is restricted-regular if α(H)≠0 for every restricted root α. Equivalently no restricted-root character of exp(H) is one, and choosing a chamber specifies the signs of these values.
 
 Built on: Maximal split Cartan subspace; Restricted root system.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [LieGroupsPartII §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (narrower); [LieGroupsPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mikolaj Fraczyk, Tsachik Gelander, *Infinite volume and infinite injectivity radius*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.6): as Regular semisimple element (expanding element chosen far inside a Weyl chamber)
@@ -257,7 +257,7 @@ Needed by 1 paper (not checked):
 Also: H_d(G,H;k); Homology of the pair (BG,BH).  
 For a group G, a subgroup H and coefficients k, H_*(G,H;k) is the homology of the mapping cone of the chain map C_*(H;k) → C_*(G;k) induced by the inclusion on group-homology chain complexes, equivalently the relative homology of the pair (BG,BH). It fits into a long exact sequence … → H_d(H) → H_d(G) → H_d(G,H) → H_{d−1}(H) → ….
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HomologicalStabilityOfGeneralLinearGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomologicalStabilityOfGeneralLinearGroups) (wider); [HomologicalStabilityOfGeneralLinearGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomologicalStabilityOfGeneralLinearGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Søren Galatius, Alexander Kupers, Oscar Randal-Williams, *E∞-cells and general linear groups of infinite fields*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0005): as Relative group homology (G = GL_n(A), H = GL_{n−1}(A) embedded by g ↦ diag(g,1))
@@ -280,7 +280,7 @@ Also: S^V; RO(G)-graded suspension; Virtual representation sphere.
 For a finite-dimensional real orthogonal representation V of a group G, the representation sphere S^V is the one-point compactification of V with the induced G-action fixing the point at infinity. In genuine G-spectra its suspension spectrum is invertible, giving virtual spheres S^{V−W} and RO(G)-graded suspensions; for G=C₂, σ is the sign representation.
 
 Built on: Genuine equivariant spectrum; Suspension spectrum; Smash product of spectra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §2.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [StableHomotopyKTheoryPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheoryPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Representation sphere (G=C₂, with σ the sign representation and V-periodicity E≃S^V∧E)
@@ -326,7 +326,7 @@ Also: Reduction; G_U^U; G|_U.
 For a topological groupoid G and U ⊆ G^(0), the restriction G|_U = G_U^U = {g ∈ G : r(g), s(g) ∈ U} is the full subgroupoid with unit space U, with the subspace topology. If G is étale and U open (e.g. U compact open in an ample groupoid), G|_U is again étale (ample).
 
 Built on: Topological groupoid.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroupoidsPoisson §G0.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (same); [LieGroupoidsPoisson §G3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower); [FoliationCStarAlgebras §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Restriction of a groupoid to a subset of the unit space (compact open U in an ample groupoid)
@@ -371,7 +371,7 @@ Needed by 1 paper (not checked):
 A valuation on a relative root datum assigns subgroups U_{α,r}={u∈U_α:φ_α(u)≥r} to each root α and real level r, satisfying the valued-root-datum compatibility axioms. In a split pinned group φ_α(x_α(t))=v(t), and after choosing an apartment origin the depth-r group at x is U_{α,r−α(x)}; nonsplit groups use their intrinsic root valuations.
 
 Built on: Root subgroup; Apartment of a Bruhat–Tits building.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ReductiveGroupsPartII §RG2.1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Root subgroup filtration (split root coordinates and filtrations descended through a tame extension)
@@ -393,7 +393,7 @@ Also: Roots of a Kac–Moody algebra; Root space decomposition; Real and imagina
 For a Kac–Moody algebra g(A) with realization h, the root spaces are g_α={x: [h,x]=α(h)x for all h∈h} for α in the root lattice Q=⊕Zα_i; g=n_−⊕h⊕n_+ with n_±=⊕_{α∈Q_+∖0}g_{±α}, the roots are the α≠0 with g_α≠0, all positive or negative, with finite multiplicities m_α=dim g_α. Real roots are the Weyl-group translates of simple roots (multiplicity one); the remaining roots are imaginary, and Q_+ defines the partial order μ≤λ iff λ−μ∈Q_+.
 
 Built on: Kac–Moody algebra; Weyl group; Realization of a matrix.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KacMoody §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [KacMoody §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (same).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Root system of a Kac–Moody algebra (symmetrizable Kac–Moody algebras, with heights and the order on h*)
@@ -628,7 +628,7 @@ Needed by 1 paper (not checked):
 For a root system with chosen positive system, a simple root is a positive root that cannot be expressed as a sum of two positive roots. The simple roots form the base used to describe standard parabolics; in a nonreduced system this convention selects the indivisible simple roots.
 
 Built on: Positive root system.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RealSemisimpleLieGroups §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [LieGroupsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (narrower); [AdelicAlgebraicGroups §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Brown, Federico Rodriguez Hertz, Zhiren Wang, *Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.2): as Simple root (simple restricted roots indexing omitted parabolic directions)
@@ -639,7 +639,7 @@ Also: Universal cover of a semisimple group; Simply connected central isogeny.
 For a connected semisimple algebraic group H, a simply connected cover is a central isogeny π:H_sc→H with H_sc simply connected (its coroots span the cocharacter lattice). It exists and is unique up to unique isomorphism over H; its kernel is a finite central subgroup, equal to Z(H_sc) when H is adjoint.
 
 Built on: Simply connected almost simple algebraic group; Central quotient of an algebraic group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ChevalleyGroups §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (narrower); [ReductiveGroups §9B.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Britta Späth, *Extensions of characters in type D and the inductive McKay condition, II*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01354-9): as Simply connected covering (H adjoint semisimple, kernel Z(H_0))
@@ -661,7 +661,7 @@ Needed by 1 paper (not checked):
 Also: Lipschitz chain.  
 For a metric space X, a singular Lipschitz d-chain with integer coefficients is a finite formal integer combination of Lipschitz maps Δᵈ→X. The boundary of a simplex is the alternating sum of its restrictions to ordered faces, giving the Lipschitz subcomplex of singular chains; a cycle has zero boundary.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricCurrents §G3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Singular Lipschitz chain (integer chains on Riemannian and piecewise Euclidean spaces)
@@ -719,7 +719,7 @@ Needed by 1 paper (not checked):
 Also: Slicing of a triangulated category; Harder–Narasimhan filtration by phases.  
 A slicing of a triangulated category D is a family of full additive subcategories P(φ), φ ∈ R, with three properties: P(φ+1) = P(φ)[1]; Hom(A,B) = 0 for A ∈ P(φ_1), B ∈ P(φ_2) with φ_1 > φ_2; and every nonzero object has a finite Harder–Narasimhan filtration by exact triangles with factors in P(φ_1),…,P(φ_n), φ_1 > ⋯ > φ_n.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BridgelandStability §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Slicing (phase measured in radians, so P(φ+π) = P(φ)[1])
@@ -754,7 +754,7 @@ Also: θ(π).
 When the big theta lift Θ_H(π) has finite length, its small theta lift is its cosocle θ_H(π). Irreducibility or vanishing of this quotient is a statement of theta duality in settings where it holds, not part of the bare cosocle definition.
 
 Built on: Big theta lift; Cosocle.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower); [MetaplecticAutomorphicForms §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (same).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Small theta lift (exceptional theta correspondence)
@@ -764,7 +764,7 @@ Needed by 1 paper (not checked):
 Also: Based smash product.  
 The smash product of pointed spaces (X,x₀),(Y,y₀) is the pointed quotient X∧Y=(X×Y)/(X×{y₀}∪{x₀}×Y), with the collapsed subspace as basepoint. It is the tensor product of pointed spaces with unit S⁰; for a homotopy-invariant construction use the derived quotient, which agrees with this model for well-pointed cofibrant spaces.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GeneralizedCohomology §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [AlgebraicTopology §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [DGFloerPartII §1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloerPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Smash product of pointed spaces (sphere smash powers in orthogonal spectra)
@@ -819,7 +819,7 @@ Also: Stab(D); Stab(C,cl); Bridgeland topology.
 Stab_Γ(D) is the set of stability conditions with support property, topologized by Bridgeland's generalized metric d(σ_1,σ_2) = sup_{E≠0} max(|φ^+_{σ_2}(E) − φ^+_{σ_1}(E)|, |φ^−_{σ_2}(E) − φ^−_{σ_1}(E)|, |log m_{σ_2}(E)/m_{σ_1}(E)|), where m is the mass (sum of |Z| of HN factors). The forgetful map (Z,P) ↦ Z is a local homeomorphism to Hom(Γ,C), making Stab a complex manifold.
 
 Built on: Bridgeland stability condition.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BridgelandStability §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same); [BridgelandStability §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same); [BridgelandStability §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same); [BridgelandStability §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BridgelandStability) (same).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Space of stability conditions (with the generalized metric and central-charge coordinates)
@@ -902,7 +902,7 @@ Also: Spectrification of a prespectrum; Ω-spectrum replacement.
 Spectrification is the left adjoint of the inclusion of spectra (Ω-spectra) into prespectra, universally replacing the structure maps by equivalences E_n≃ΩE_{n+1}. For sequential prespectra of spaces its n-th space is colim_kΩ^kE_{n+k}.
 
 Built on: Spectrum.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (same).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Spectrification (sequential prespectra of spaces, e.g. those built from iterated hermitian Q-constructions)
@@ -925,7 +925,7 @@ Also: Split G₂.
 The split algebraic group of type G₂ is the automorphism group of the split octonion algebra over the base field. It is a split connected simple group whose root system is G₂ and whose simply connected and adjoint forms coincide.
 
 Built on: Root datum; Almost simple algebraic group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Split group of type G₂ (F-points over a nonarchimedean characteristic-zero field)
@@ -936,7 +936,7 @@ Also: Splitting variety; α is split by V; Splitting field of a Brauer class.
 For a field F and α∈Br(F), a field extension L/F splits α if α_L=0 in Br(L), and an F-scheme V splits α if the pullback of α to Br(V) vanishes. For a smooth integral F-variety V this is equivalent, by injectivity of Br(V)→Br(F(V)), to the function field F(V) splitting α.
 
 Built on: Brauer group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SemisimpleAlgebras §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SemisimpleAlgebras) (narrower); [RealSurfacePeriodIndex §0.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Zinovy Reichstein, Federico Scavia, *Brauer classes not split by genus one curves*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01437-1): as Brauer class split by a variety (smooth integral F-varieties, e.g. torsors under abelian varieties)
@@ -970,7 +970,7 @@ Needed by 1 paper (not checked):
 Also: Stabilisation map; Stability map.  
 For a sequence of groups G_1 → G_2 → … with chosen homomorphisms, such as GL_{n−1}(A) → GL_n(A), g ↦ diag(g,1), the stabilization map is the induced homomorphism H_i(G_{n−1};k) → H_i(G_n;k). Homological stability asserts that it is an isomorphism, or surjective, for n large relative to i.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HomologicalStabilityOfGeneralLinearGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomologicalStabilityOfGeneralLinearGroups) (narrower); [HomologicalStabilityOfGeneralLinearGroups §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomologicalStabilityOfGeneralLinearGroups) (narrower); [SchemeKTheoryOperations §6.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (narrower); [HomologicalStabilityOfGeneralLinearGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomologicalStabilityOfGeneralLinearGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Søren Galatius, Alexander Kupers, Oscar Randal-Williams, *E∞-cells and general linear groups of infinite fields*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0005): as Stabilisation map (GL_{n−1}(F) → GL_n(F))
@@ -1005,7 +1005,7 @@ Also: Equivalence of spectra.
 A stable equivalence is a map of spectra inducing isomorphisms on π_i for every integer i. An equivalence in degrees at least r imposes this condition only for i≥r and is a weaker, explicitly bounded-range condition.
 
 Built on: Stable homotopy group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RefinedTraceMethods §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (same); [GeneralizedCohomology §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Dustin Clausen, Akhil Mathew, Matthew Morrow, *K-theory and topological cyclic homology of henselian pairs*, Journal of the American Mathematical Society (2021)](https://math.uchicago.edu/~amathew/): as Equivalence of spectra (general)
@@ -1064,7 +1064,7 @@ Also: Graph fold; Folding.
 A fold of a graph Γ identifies two distinct edges with a common initial vertex, together with their terminal vertices, giving a quotient graph Γ→Γ′; relative to a morphism f:Γ→Δ one folds only edges with the same image, so that f factors through the fold. Folds are surjective on fundamental groups, and are π_1-isomorphisms exactly when the two terminal vertices were distinct.
 
 Built on: Graph morphism.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FreeGroupsAndLimitGroups §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower); [FreeGroupsAndLimitGroups §4.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Graph fold (relative to a target morphism; 'essential' for π_1-injective folds)
@@ -1074,7 +1074,7 @@ Needed by 1 paper (not checked):
 For an automorphic representation π of GL_n over a global field, the standard L-function is the Euler product of the standard local factors, with unramified factor det(1−A_v q_v^{−s})⁻¹ for the normalized Satake parameter A_v. A partial finite L-function omits specified ramified places and all archimedean factors, while the completed function includes the latter; inner-form representations use their specified transfer.
 
 Built on: Hecke operator.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AutomorphicLFunctionsAndLocalFactors §AL.2.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.2.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.4.1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Paul D. Nelson, *Quantum variance on quaternion algebras, III*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.3): as Standard automorphic L-function (GL₂ transfer from a quaternion algebra; α+β=a_p/√q and αβ=1)
@@ -1085,7 +1085,7 @@ Also: Standard invariant bilinear form; Normalized invariant form; ν:h→h*; t_
 For a symmetrizable generalized Cartan matrix A with DA symmetric (D=diag(d_i), d_i>0), the standard form is the nondegenerate symmetric bilinear form on h with ⟨h_i,h⟩=d_i^{−1}α_i(h) (extended to a complement of h′); it extends uniquely to an ad-invariant symmetric bilinear form on g(A) that is nondegenerate, pairs g_α with g_{−α} and satisfies ⟨e_i,f_j⟩=d_i^{−1}δ_ij. It induces the isomorphism ν:h→h* and [x,y]=⟨x,y⟩ν^{−1}(α) for x∈g_α, y∈g_{−α}.
 
 Built on: Kac–Moody algebra; Cartan datum; Invariant bilinear form; Realization of a matrix.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KacMoody §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (same).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Standard invariant bilinear form of a symmetrisable Kac–Moody algebra (the paper's normalisation d_i coprime positive integers)
@@ -1096,7 +1096,7 @@ Also: Standard parabolic subalgebra of a real semisimple Lie algebra.
 Fix a Cartan decomposition, a maximal split Cartan subspace a and positive restricted roots Σ⁺ with base Π in a real semisimple Lie algebra. For I⊆Π, the standard parabolic subalgebra is q_I=Z_k(a)⊕a⊕⊕_{α∈Σ⁺∪(Σ∩span_R I)}g_α, equivalently any subalgebra containing Z_k(a)⊕a⊕⊕_{α∈Σ⁺}g_α.
 
 Built on: Cartan involution; Maximal split Cartan subspace; Positive root system; Restricted root system; Simple root.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [RealSemisimpleLieGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Aaron Brown, David Fisher, Sebastian Hurtado, *Zimmer's conjecture: Subexponential growth, measure rigidity, and strong property (T)*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.1): as Standard parabolic subalgebra of a real semisimple Lie algebra (real standard parabolics in the minimal resonant codimension)
@@ -1107,7 +1107,7 @@ Also: St(V); Integral Steinberg representation; St_k(V).
 For a nonzero finite-dimensional vector space V over a field, the Steinberg module is St(V) = H̃_{dim V−2}(T(V);Z), the top reduced homology of the Tits building, viewed as a Z[GL(V)]-module. By Solomon–Tits it is the only nonzero reduced homology, is free abelian and is spanned by apartment classes. For dim V = 1, T(V) is empty and St(V) = Z, and St_k(V) = k⊗_Z St(V).
 
 Built on: Tits building; Reduced homology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ArithmeticKTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticKTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Søren Galatius, Alexander Kupers, Oscar Randal-Williams, *E∞-cells and general linear groups of infinite fields*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0005): as Steinberg module (general field, with St_k(V))

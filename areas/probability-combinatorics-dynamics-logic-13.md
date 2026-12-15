@@ -88,7 +88,7 @@ Needed by 1 paper (not checked):
 
 A probability-preserving action is weakly mixing if its diagonal action on the product of the probability space with itself is ergodic for the product measure. For a map this means T×T is ergodic, and for a real flow it means ergodicity under the full family gᵗ×gᵗ, not a separately imposed condition on every individual time map.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalErgodicTheory §1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same); [ClassicalErgodicTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower); [MathematicalBilliards §12.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [FactorRigidity §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jon Chaika, Giovanni Forni, *Weakly mixing polygonal billiards*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.1): as Weak mixing (real billiard flow on the full position-direction phase space)
@@ -133,7 +133,7 @@ Also: Logarithmic Weil height; Weil height machine; Height attached to a line bu
 For a projective variety X over Q̄ and a line bundle L, a Weil height h_L: X(Q̄) → ℝ is a function determined up to a bounded function: for very ample L it is h ∘ ι, the absolute logarithmic height of the image under a projective embedding ι given by global sections of L, and it is extended to all L by additivity, h_{L⊗M} = h_L + h_M + O(1); for ample L one may take h(ι(x))/r for an embedding ι given by L^r.
 
 Built on: Very ample line bundle.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ArakelovGeometryAndAbelianHeights §1.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights) (same); [HeightsRationalPointsAndObstructions §0.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (wider).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Weil height (ample line bundles, via an embedding by L^r, up to O(1))
@@ -143,7 +143,7 @@ Needed by 1 paper (not checked):
 Also: closed Weyl chamber; positive Weyl chamber 𝔞⁺.  
 For a root system Φ given by functionals on a real vector space V (possibly non-reduced), an open Weyl chamber is a connected component of V∖⋃_{α∈Φ} ker α, and a closed Weyl chamber is its closure. The Weyl group acts simply transitively on the chambers, and a closed chamber is a fundamental domain: it meets every Weyl-group orbit in exactly one point.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSemisimpleLieGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [ReflectionInvariantTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReflectionInvariantTheory) (wider); [LieGroupsPartII §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (narrower); [ReflectionInvariantTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReflectionInvariantTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Weyl chamber (restricted root system on 𝔞; closed chamber as target of the Jordan projection)
@@ -177,7 +177,7 @@ Also: Brownian path measure.
 The d-dimensional Wiener measure on C([0,T];ℝᵈ) (or C([0,∞);ℝᵈ)) is the law of standard d-dimensional Brownian motion started at 0, a Borel probability for the uniform (locally uniform) topology. It is the d-fold product of one-dimensional Wiener measure.
 
 Built on: Brownian motion.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StochasticCalculus §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (same).  
 Needed by 1 paper (not checked):
 
 - [Mark Sellke, *Almost quartic lower bound for the Fröhlich polaron’s effective mass via Gaussian domination*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0064): as Wiener measure (d=3, on C([0,T];ℝ³))
@@ -187,7 +187,7 @@ Needed by 1 paper (not checked):
 Also: Wronski determinant.  
 For functions f₁,…,f_n that are n−1 times differentiable, the Wronskian is W(f₁,…,f_n)=det(f_j^((i−1)))_(i,j=1..n); for two functions W(f,g)=fg′−f′g. Under a change of variable or multiplication of all f_j by a common function it acquires a common factor, so suitable ratios of Wronskians are invariant.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsGeneralizedHypergeometric §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsGeneralizedHypergeometric) (same); [SpecialFunctionsCoulomb §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsCoulomb) (narrower); [SpecialFunctionsHypergeometric §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsHypergeometric) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Wronskian (two functions; coefficients of one-forms in local charts)
@@ -363,7 +363,7 @@ Needed by 1 paper (not checked):
 Also: R-semisimple element; ℝ-diagonalisable element; ℝ-split semisimple element; hyperbolic element.  
 An element g of a Lie group G is ℝ-semisimple if Ad(g) (for a matrix group, g itself) is diagonalisable over ℝ. It is hyperbolic if moreover all these eigenvalues are positive. In a connected semisimple group the hyperbolic elements are exactly the conjugates of elements of A=exp 𝔞.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealSemisimpleLieGroups §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as R-semisimple element (elements whose a-part is conjugate into A (positive eigenvalues); density of hyperbolic ℝ-semisimple elements of an action)

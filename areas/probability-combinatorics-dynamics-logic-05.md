@@ -31,7 +31,7 @@ Needed by 1 paper (not checked):
 Also: CR(z,D).  
 For a simply connected domain D⊊ℂ and z∈D, the conformal radius is CR(z,D)=|φ′(0)| for a conformal map φ from the unit disk onto D with φ(0)=z; equivalently 1/|f′(z)| for the Riemann map f:D→𝔻 with f(z)=0. It does not depend on the choice of map. By the Schwarz lemma and the Koebe 1/4 theorem, dist(z,∂D)≤CR(z,D)≤4dist(z,∂D).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalArithmeticCompletion §6.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (same); [ConformalMappingPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Conformal radius (general)
@@ -66,7 +66,7 @@ Also: Non-degenerate conic; Regular conic; Projective conic; Punctured conic.
 A non-degenerate conic in the projective plane over a field k is the zero set of a non-degenerate quadratic form ⟨Bx, x⟩ on k³ (B symmetric and invertible); over ℝ it is assumed non-empty, and in an affine chart it is an ellipse, a parabola or a hyperbola. A punctured conic is a conic with finitely many points removed.
 
 Built on: Plane algebraic curve.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LefschetzPencilsAndVanishingCycles §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (wider); [LefschetzPencilsAndVanishingCycles §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (wider).  
 Needed by 1 paper (not checked):
 
 - [Alexey Glutsyuk, *On rationally integrable planar dual and projective billiards*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01422-8): as Conic (real and complex projective plane)
@@ -160,7 +160,7 @@ Also: factorial moment density; joint intensity; m-point correlation function; �
 For a simple point process Ξ on a space E with reference measure ν, the m-point correlation function (joint intensity) is a function ρ_m on E^m with E[∑h(p₁,…,p_m)]=∫_{E^m}hρ_m dν^m for all nonnegative measurable h, the sum running over m-tuples of distinct points of Ξ. That is, ρ_m is the density of the m-th factorial moment measure with respect to ν^m, when it exists. Examples of ν are Lebesgue measure, counting measure, and their products.
 
 Built on: Point process.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpatialPointProcessFoundations §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (wider); [RandomMatrices §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Correlation function (finite time slices: counting measure in time × Lebesgue measure in space)
@@ -206,7 +206,7 @@ Also: Jellium energy; Logarithmic interaction energy; Coulomb energy of a point 
 For distinct points x₁,…,x_N in ℝ^d, a Coulomb kernel g and a background measure m of total mass N, the energy is F_N = ½∬_{x≠y} g(x − y) d(X − m)(x) d(X − m)(y) with X = Σ_i δ_{x_i}, that is Σ_{i<j} g(x_i − x_j) − Σ_i ∫ g(x_i − y) dm(y) + ½∬ g(x − y) dm(x) dm(y), the point self-interactions being removed; it is +∞ at a collision. It is the Hamiltonian of the one-component plasma.
 
 Built on: Coulomb kernel; Point configuration.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArithmeticDynamics §4.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ArithmeticDynamics §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Leblé, *The two-dimensional one-component plasma is hyperuniform*, Duke Mathematical Journal 175 (2026), no. 5](https://doi.org/10.1215/00127094-2025-0036): as Logarithmic interaction energy (d = 2, g = −log|·|, uniform unit-density background on the disk Σ_N)
@@ -216,7 +216,7 @@ Needed by 1 paper (not checked):
 Also: Countable state Markov shift; Topological Markov shift.  
 For a countable directed graph G, the two-sided Markov shift is the space Σ(G) of sequences (xᵢ)_(i∈ℤ) with an edge xᵢ→x_(i+1) for every i, together with the left shift σ(x)ᵢ=x_(i+1). Give the vertex alphabet the discrete topology and Σ(G) the induced product topology, metrized for unequal sequences by exp(−min{|i|:xᵢ≠yᵢ}) and by zero on the diagonal.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalErgodicTheory §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Countable state Markov shift (countable or finite graph with no vertex lacking an incoming or outgoing edge)
@@ -286,7 +286,7 @@ Also: local crystal basis; crystal base; (L,B).
 Let M be an integrable U_q(𝔤)-module and A₀⊆ℚ(q) the rational functions regular at q=0. A crystal basis of M is a pair (L,B): L is a free A₀-lattice spanning M over ℚ(q), the sum of its weight components and stable under Kashiwara's operators ẽ_i, f̃_i (defined on i-strings by f̃_i(F_i^{(n)}u)=F_i^{(n+1)}u for u∈ker E_i), and B is a ℚ-basis of L/qL of weight vectors with ẽ_iB, f̃_iB⊆B⊔{0} and f̃_ib=b′ iff ẽ_ib′=b. For V(Λ) one exists and is unique up to isomorphism (Kashiwara), and B is then a seminormal crystal.
 
 Built on: Integrable highest weight module; Seminormal crystal.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KacMoodyPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Crystal basis (V(Λ) in affine type A)
@@ -354,7 +354,7 @@ Also: cylindrical decomposition; cell decomposition; cylindrical algebraic decom
 A cell decomposition of Rⁿ is a finite partition into cells such that, for n≥1, the projections of its cells to Rⁿ⁻¹ form a cell decomposition of Rⁿ⁻¹, and over each base cell the cells are graphs f₁<…<f_m together with the bands between consecutive ones. It is compatible with X₁,…,X_k if each X_i is a union of cells; the cell decomposition theorem provides one for any finitely many definable sets.
 
 Built on: Definable cell.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §3.4c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (same).  
 Needed by 1 paper (not checked):
 
 - [Gal Binyamini, Dmitry Novikov, Benny Zak, *Wilkie’s conjecture for Pfaffian structures*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.5): as Cylindrical cell decomposition (with compatibility with finitely many definable sets)
@@ -401,7 +401,7 @@ Also: d^c operator; Complex differential operator; Twisted exterior derivative.
 On a complex manifold the exterior derivative splits as d = ∂ + ∂̄, and the real operator d^c is (i/2π)(∂̄ − ∂), so that dd^c = (i/π)∂∂̄ and dd^c log|z| = δ₀ in ℂ. Both act on currents by duality.
 
 Built on: Current.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexKahlerGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [ComplexComparisonPartII §C1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [GrossZagierAndArithmeticHeights §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeights) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Complex differential operator (dd^c = (i/π)∂∂̄, d^c = (i/2π)(∂̄ − ∂))
@@ -411,7 +411,7 @@ Needed by 1 paper (not checked):
 Also: Decidable problem; Undecidable problem; Computable predicate; Recursive unsolvability.  
 A decision problem is a predicate on a set of instances encoded by natural numbers or finite strings; it is decidable if its characteristic function is computable, i.e. some Turing machine (equivalently a total recursive function) halts on every instance and outputs whether the predicate holds, and undecidable otherwise. For structured instances, such as finite matroids or finite sets of CI statements, the notion presupposes a fixed effective encoding.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComputabilityTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Algorithmic undecidability of a decision problem (instances: finite matroids with integer rank tables, finite sets of CI statements, access structures, and an effectively given field)
@@ -445,7 +445,7 @@ Also: cell (o-minimal).
 In an o-minimal expansion of an ordered field R, cells are defined inductively. In R they are points and open intervals; R⁰ has one cell, its point. Over a cell C⊆Rⁿ, the cells of Rⁿ⁺¹ are graphs of continuous definable functions f: C→R, and bands {(x,t): x∈C, f(x)<t<g(x)} with f<g continuous definable, where f may be −∞ and g may be +∞.
 
 Built on: O-minimal structure.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §3.4c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (wider).  
 Needed by 1 paper (not checked):
 
 - [Gal Binyamini, Dmitry Novikov, Benny Zak, *Wilkie’s conjecture for Pfaffian structures*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.5): as Definable cell (o-minimal expansions of the real field)
@@ -468,7 +468,7 @@ Also: o-minimal curve; definable curve in an algebraic group; definable map.
 In a fixed o-minimal expansion of the real field, a definable curve in ℝⁿ is a map φ from an interval, e.g. [0,∞), to ℝⁿ with definable graph; into the real points of an affine variety (e.g. an algebraic group) it means that every regular function composed with φ is definable, equivalently the coordinates of one closed embedding are. Continuity is a separate requirement, automatic on a final segment by the monotonicity theorem.
 
 Built on: O-minimal structure.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ShimuraVarieties §3.4b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (wider); [LogicAndDefinabilityInNumberTheory §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (wider).  
 Needed by 1 paper (not checked):
 
 - [Michael Bersudsky, Nimish A. Shah, Hao Xing, *Equidistribution of polynomially bounded o-minimal curves in homogeneous spaces*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0033): as Definable curve in an algebraic group (curves [0,∞)→A(ℝ) in a real algebraic group)
@@ -512,7 +512,7 @@ Needed by 1 paper (not checked):
 Also: deg f; Topological degree of a circle map; Standard covering χ_d.  
 For a continuous f: S¹ → S¹ (S¹ = ℝ/ℤ) with lift F: ℝ → ℝ, deg f = F(x + 1) − F(x), an integer independent of x and of the lift. The standard covering of degree d is χ_d(x) = dx mod 1.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DifferentialGeometry §10.3–10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower); [DifferentialGeometry §10.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (wider).  
 Needed by 1 paper (not checked):
 
 - [Curtis T. McMullen, *The question mark function, welding, and complex dynamics*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01405-9): as Degree of a circle map (general)
@@ -605,7 +605,7 @@ Also: packing density; upper density of a packing; proportion of space covered.
 The (upper) density of a sphere packing 𝒫 in ℝⁿ is limsup_{R→∞}Vol(⋃𝒫∩B(0,R))/Vol(B(0,R)); the packing has a density if the limit exists, and the value does not depend on the centre of the balls B(0,R). For a lattice packing of radius r with lattice L the density exists and equals Vol(rBⁿ)/covol(L).
 
 Built on: Sphere packing; Lattice in a locally compact group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [LatticePackingsAndPerfectForms §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Boaz Klartag, *Lattice packing of spheres in high dimensions using a stochastically evolving ellipsoid*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01412-w): as Density of a sphere packing (mainly lattice packings, Vol(rBⁿ)/covol(L))
@@ -686,7 +686,7 @@ Needed by 1 paper (not checked):
 Also: Euler dilogarithm; Li₂.  
 The dilogarithm is Li₂(z)=Σ_(n≥1)zⁿ/n² for |z|≤1, equivalently Li₂(z)=−∫₀^z log(1−t)dt/t, continued analytically to a multivalued function on ℂ∖{0,1}; with the principal branch it is holomorphic on ℂ∖[1,∞).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PolylogarithmFunctions §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolylogarithmFunctions) (wider); [PolylogarithmFunctions §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolylogarithmFunctions) (wider).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Dilogarithm (general, with a chosen branch)
@@ -697,7 +697,7 @@ Also: Boltzmann dimer measure; weighted perfect-matching measure; dimer measure.
 For a finite graph G with positive edge weights ν and nonempty set of perfect matchings (dimer coverings), the dimer model is the probability giving a matching M probability Z⁻¹∏_(e∈M)ν(e), where the partition function is Z=Σ_M∏_(e∈M)ν(e). Unit weights give the uniform measure; infinite-volume versions are Gibbs measures for this specification.
 
 Built on: Partition function.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DimerModelsAndLozengeTilings §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same); [DimerModelsAndLozengeTilings §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Dimer model (finite bipartite plane graphs; complex Fock entries converted to positive weights)
@@ -752,7 +752,7 @@ Also: Voronoi cell; Voronoi polytope; Dirichlet–Voronoi polytope; DV(Λ); Wign
 For a full-rank lattice Λ⊆ℝ^d with a Euclidean inner product and x∈Λ, the Dirichlet–Voronoi cell DV_x(Λ)={y∈ℝ^d: |y−x|≤|y−z| for all z∈Λ}, usually with x=0, is the set of points at least as close to x as to any other lattice point. It is a centrally symmetric convex polytope, and its Λ-translates form a face-to-face tiling of ℝ^d, so it is a parallelohedron. It depends on the inner product, not only on Λ.
 
 Built on: Lattice in a locally compact group; Convex polytope; Parallelohedron; Face-to-face tiling; Centrally symmetric set.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LatticePackingsAndPerfectForms §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Dirichlet-Voronoi polytope (general; centred at a lattice point, normally 0)
@@ -844,7 +844,7 @@ Also: periodic distribution; D′(T^d); generalised function on the torus.
 A distribution on the torus T^d=ℝ^d/ℤ^d with values in a finite-dimensional real vector space E is a continuous linear map C^∞(T^d)→E, for the Fréchet topology of uniform convergence of all derivatives; equivalently a ℤ^d-periodic tempered distribution on ℝ^d, or an E-valued Fourier coefficient sequence of polynomial growth. Smooth functions embed via f↦(ψ↦∫fψ), and ⟨ξ,ψ⟩ denotes the pairing.
 
 Built on: Tempered distribution.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (wider).  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Distribution on the torus (d=3, values in the configuration space E)
@@ -912,7 +912,7 @@ Needed by 1 paper (not checked):
 For a dominant rational self-map f of a projective d-dimensional variety, the kth dynamical degree is λ_k(f)=lim_(n→∞)deg_(k,H)(fⁿ)^(1/n), with H an ample polarization and 0≤k≤d. In the standard projective setting where the degree-growth theorem applies the limit is independent of H, and a big and nef polarization may be used; polynomial self-maps are treated through their rational extensions to projective compactifications.
 
 Built on: Ample numerical divisor class; Big numerical divisor class; Multidegree of a rational map; Nef numerical class.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DynamicalDegreesOfRationalMaps §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (wider); [DynamicalDegreesOfRationalMaps §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Dynamical degree (normal projective varieties in characteristic zero and polynomial maps of affine space)
@@ -956,7 +956,7 @@ Needed by 1 paper (not checked):
 Also: Isoperimetric number; Cheeger constant of a graph.  
 For a finite graph G = (V, E), the edge expansion is h(G) = min{|E(S, V ∖ S)|/|S| : S ⊆ V, 0 < |S| ≤ |V|/2}, where E(S, V ∖ S) is the set of edges with exactly one end in S. Weighted and degree-normalized versions (conductance) replace |S| by the volume of S.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ExpanderGraphs §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExpanderGraphs) (same); [KernelsAndSpectralMethods §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KernelsAndSpectralMethods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Edge expansion (basis exchange graphs; vacuous for a one-vertex graph)
@@ -1046,7 +1046,7 @@ Also: confocal elliptic coordinates; (μ,φ) elliptic coordinates.
 For c>0, planar elliptic coordinates (μ,φ)∈(0,∞)×ℝ/2πℤ are given by (x,y)=(c cosh μ cos φ, c sinh μ sin φ), a diffeomorphism onto ℝ² minus the focal segment [−c,c]×{0}. The curves μ=const are the confocal ellipses with foci (±c,0), and the curves φ=const are branches of the confocal hyperbolas. The ellipse with semiaxes a>b>0 in standard position is μ=μ₀=arcosh(a/c), c=√(a²−b²); for a=1 this is arcosh(1/e).
 
 Built on: Ellipsoid; Linear eccentricity of an ellipse.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsMathieu §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsMathieu) (same).  
 Needed by 1 paper (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Elliptic coordinate (near the reference ellipse)
@@ -1068,7 +1068,7 @@ Needed by 1 paper (not checked):
 Also: positive empirical process; uncentered empirical process.  
 Given i.i.d. Y₁,…,Y_N with law ν on a measurable space T and a class F of measurable functions, the empirical process is (P_N f)_{f∈F} with P_N f=N⁻¹Σ_i f(Y_i), P_N being the empirical measure. The usual centred and scaled version is √N(P_N f−∫f dν). The positive empirical process is the uncentred one for a class of nonnegative functions.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalStatisticsAsymptotic §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsAsymptotic) (narrower); [MathematicalStatisticsAsymptotic §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsAsymptotic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jinyoung Park, Huy Tuan Pham, *On a conjecture of Talagrand on selector processes and a consequence on positive empirical processes*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.6): as Positive empirical process (uncentred, unscaled, nonnegative functions on a Polish space)
@@ -1079,7 +1079,7 @@ Also: Projective endomorphism; Holomorphic endomorphism of P^k; Algebraic degree
 An endomorphism of Pᵏ of algebraic degree d ≥ 1 over an algebraically closed field is a morphism f: Pᵏ → Pᵏ given in homogeneous coordinates by f = [F₀ : ⋯ : F_k] with F_i homogeneous of degree d having no common zero other than 0, the tuple being determined up to a common nonzero scalar; equivalently f*O(1) ≅ O(d). Its topological degree is d^k.
 
 Built on: Rational map.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DynamicalDegreesOfRationalMaps §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (wider); [ArithmeticDynamics §0.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Projective endomorphism (algebraic degree d, not the topological degree d^k)

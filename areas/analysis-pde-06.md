@@ -125,7 +125,7 @@ Needed by 1 paper (not checked):
 Also: Irreducible *-representation; Irreducible representation.  
 A *-representation π:B→B(K) of a C*-algebra B on a Hilbert space K is irreducible if it is nonzero and the only closed subspaces of K invariant under every π(b) are {0} and K; equivalently its commutant π(B)′ is C·1. Closedness of the subspaces is part of the definition (topological irreducibility).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarAlgebras §C2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Boris Bilich, Adam Dor-On, *Arveson’s hyperrigidity conjecture is false*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10041): as Irreducible representation (general)
@@ -169,7 +169,7 @@ Needed by 1 paper (not checked):
 For a differentiable or weakly differentiable map f between oriented Riemannian manifolds of equal dimension n, the signed Jacobian J_f is defined almost everywhere by (Df_x)*vol_N=J_f(x)vol_M. Thus it is det Df in positively oriented orthonormal frames; in coordinates the determinant is multiplied by the target-to-source volume-density ratio.
 
 Built on: Weak differential.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SobolevMapsBetweenManifolds §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (same); [SobolevMapsBetweenManifolds §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Susanna Heikkilä, Pekka Pankka, *De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.3): as Jacobian determinant (weak differential of a quasiregular map)
@@ -179,7 +179,7 @@ Needed by 1 paper (not checked):
 Also: Bracket weight ⟨x⟩.  
 For z in R^n (or a normed space), ⟨z⟩=(1+|z|²)^{1/2}. It is smooth, at least 1 and comparable to 1+|z|, and is the standard weight in symbol and Sobolev estimates; the norm |z| must be specified when it is not Euclidean.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SemilinearWaveEquations §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [FourierRestrictionSpacesAndKdV §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups §Semiclassical conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Japanese bracket (scalar time ⟨t⟩ and mixed frequency (k,η) with |k|+|η| as the norm)
@@ -364,7 +364,7 @@ Needed by 1 paper (not checked):
 A Kirchberg algebra is a separable, nuclear, simple, purely infinite C*-algebra. Unitality is not part of the definition, and neither is the universal coefficient property (the Kirchberg–Phillips classification concerns those satisfying it).
 
 Built on: Nuclear C*-algebra; Purely infinite simple C*-algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarClassification §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (same); [CStarClassification §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (same).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Kirchberg algebra (general, unitality not assumed)
@@ -469,7 +469,7 @@ Needed by 1 paper (not checked):
 Also: KdV equation; Distributional solution of KdV; Weak solution of KdV.  
 The Korteweg–de Vries equation for a real q(t,x), x∈R or a circle, is ∂_tq=−∂_x³q+3∂_x(q²), i.e. q_t+q_xxx−6qq_x=0 for classical solutions. A distributional solution on I×R is a locally bounded measurable q with ∫∫q(∂_tφ+∂_x³φ)dxdt=3∫∫q²∂_xφ dxdt for all φ∈C_c^∞(I×R).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourierRestrictionSpacesAndKdV §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [FourierRestrictionSpacesAndKdV §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [FormalConnectionsOpers §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreia Chapouto, Rowan Killip, Monica Vişan, *Bounded solutions of KdV: Uniqueness and the loss of almost periodicity*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0035): as Korteweg–de Vries equation (real line, normalization q_t+q_xxx−6qq_x=0, divergence form); Distributional solution of KdV (bounded measurable distributional solutions on open time intervals)
@@ -480,7 +480,7 @@ Also: K_0-group; Topological K-theory in degree zero.
 For a unital C*-algebra A, K₀(A) is the Grothendieck group of the abelian monoid of stable Murray–von Neumann classes of matrix projections, with block sum as addition. For nonunital A define K₀(A)=ker(K₀(A⁺)→K₀(C)) using the canonical unitization quotient; *-homomorphisms act entrywise on projections.
 
 Built on: K₀ group of a C*-algebra; Murray–von Neumann equivalence.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OperatorKTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [OperatorKTheory §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [OperatorKTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [OperatorKTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as K_0-group (general); K_1-group (general)
@@ -537,7 +537,7 @@ Needed by 1 paper (not checked):
 Also: Special Lagrangian operator; Lagrangian angle of a Hessian.  
 For a real symmetric n×n matrix A with eigenvalues λ_1,…,λ_n counted with multiplicity, the Lagrangian phase operator is F(A)=∑_iarctan λ_i with the principal branch, valued in (−nπ/2,nπ/2), without reduction modulo π. For a function u on R^n, F(D²u) is the Lagrangian angle of the gradient graph {(x,Du(x))}⊂C^n.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CalibratedGeometry §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (same); [CalibratedGeometry §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Connor Mooney, Ovidiu Savin, *Non C1 solutions to the special Lagrangian equation*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2024-0002): as Lagrangian phase operator (general n, used for n=3)
@@ -629,7 +629,7 @@ Needed by 1 paper (not checked):
 Also: Left Maurer–Cartan form pulled back; φ^{−1}dφ; Left-trivialized derivative; Darboux derivative.  
 For a smooth map φ:M→G into a Lie group, its left logarithmic derivative is the Lie-algebra-valued 1-form φ*θ, θ_g=d(L_{g^{−1}})_g the left Maurer–Cartan form; in a coordinate direction μ, (φ^{−1}∂_μφ)(x)=d(L_{φ(x)^{−1}})_{φ(x)}(∂_μφ(x)), the matrix product φ^{−1}∂_μφ for matrix groups.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [SmoothBundlesConnections §B3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (same).  
 Needed by 1 paper (not checked):
 
 - [Bjoern Bringmann, *Invariant Gibbs measures for \((1+1)\)-dimensional wave maps into Lie groups*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01414-8): as Left logarithmic derivative (maps from open subsets of R^{1+1}, A=φ^{−1}∂_tφ and B=φ^{−1}∂_xφ)
@@ -663,7 +663,7 @@ Also: Null cone.
 In Minkowski space with light speed one, the future and past null cones from (T,X) are |x−X|=±(t−T) with ±(t−T)>0. Their timelike interiors replace equality by <, and a narrower timelike subcone has |x−X|<γ|t−T| with 0<γ<1 and a chosen time orientation.
 
 Built on: Minkowski space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LorentzianGeometry §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [LorentzianGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [SemilinearWaveEquations §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Light cone (open forward/backward cones and narrower subcones in R^{1+4})
@@ -686,7 +686,7 @@ Also: Limit-point condition; Weyl limit-point case.
 A singular endpoint of a formally self-adjoint second-order equation or 2×2 first-order system is in the limit-point case if for some (equivalently every) nonreal z the equation has, up to scalar multiples, only one solution square-integrable near that endpoint in the weighted sense of the equation; otherwise it is limit-circle. No boundary condition is imposed at a limit-point endpoint; for a canonical system on [0,∞) the condition is ∫₀^∞tr H(x)dx=∞.
 
 Built on: Canonical system.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [UnboundedOperators §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Limit-point condition (general system: ∫tr(T(x,0)*A(x)T(x,0))dx=∞, canonical gauge ∫tr H=∞; half-line Schrödinger equations)
@@ -696,7 +696,7 @@ Needed by 1 paper (not checked):
 Also: Matrix cocycle; One-frequency cocycle; Quasiperiodic cocycle.  
 A linear cocycle over a map T:Ω→Ω is a pair (T,A) with A:Ω→M_m(C) (or GL(m,·)), acting as the skew product (x,v)↦(Tx,A(x)v) on Ω×C^m. Its iterates are A_n(x)=A(T^{n−1}x)⋯A(x), A_0=I, and A_{−n}(x)=A_n(T^{−n}x)^{−1} when T and A are invertible. One-frequency (quasiperiodic) cocycles have Ω=R/Z and Tx=x+α; regularity of A (measurable, continuous, analytic) is part of the data.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower); [SubadditiveAndMultiplicativeErgodicTheorems §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Lingrui Ge, Svetlana Jitomirskaya, Jiangong You, Qi Zhou, *Multiplicative Jensen’s formula and quantitative global theory of one-frequency Schrödinger operators*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10019): as Linear cocycle (continuous matrix cocycles over the rotation x↦x+α on R/Z)
@@ -753,7 +753,7 @@ Needed by 1 paper (not checked):
 Also: Hausdorff convergence on compact sets; Local Hausdorff convergence of sets; Convergence of domains.  
 Closed sets F_k⊂R^n converge locally in the Hausdorff sense to a closed set F if for every compact K (equivalently every ball B_R) sup_{x∈F_k∩K}dist(x,F)→0 and sup_{x∈F∩K}dist(x,F_k)→0; for compact sets in a fixed ball this is convergence in the Hausdorff distance. Open sets Ω_k→Ω converge locally in the Hausdorff sense when their complements, or their boundaries, so converge, possibly only away from an excluded set; the variant must be specified.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VariationalAnalysisAndMetricRegularity §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VariationalAnalysisAndMetricRegularity) (same).  
 Needed by 1 paper (not checked):
 
 - [Juan Dávila, Manuel del Pino, Monica Musso, Miles H. Wheeler, *Overhanging solitary water waves*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01404-w): as Convergence of domains (planar domains, boundaries converging on compact sets away from B_δ(0) and after rescaling by ε⁻¹; the paper leaves the sense unstated and its construction gives C² convergence of boundary curves)
@@ -912,7 +912,7 @@ Needed by 1 paper (not checked):
 Also: Lower k-dimensional density; Θ_*^k(μ,x).  
 For a positive Radon measure μ on R^n, k≥0 and x∈R^n, the lower k-dimensional density is Θ_*^k(μ,x)=liminf_{r↓0}μ(B_r(x))/(ω_kr^k), with ω_k the volume of the unit ball of R^k (ω₁=2); the upper density uses limsup, and the density is their common value when they agree. For μ=θH^k restricted to a countably k-rectifiable set S, with θ locally H^k-integrable, the density equals θ at H^k-almost every point of S.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider).  
 Needed by 1 paper (not checked):
 
 - [Fabrice Bethuel, *Asymptotics for 2-dimensional vectorial Allen-Cahn systems*, Acta Mathematica 234 (2025), no. 2](https://doi.org/10.4310/acta.2025.v234.n2.a1): as Lower density (k=1 in the plane, denominator 2r)
@@ -1038,7 +1038,7 @@ Needed by 1 paper (not checked):
 
 A nonzero projection p in a C*-algebra A is minimal when pAp=Cp. In a von Neumann algebra this is equivalent to saying that no projection q with 0<q<p exists.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [VonNeumannAlgebras §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Minimal projection (von Neumann algebras)
@@ -1049,7 +1049,7 @@ Also: Minimal surface; Minimal immersion.
 An immersed submanifold of a Riemannian manifold is minimal if its mean curvature vector vanishes identically, equivalently if it is a critical point of volume under all compactly supported smooth variations. Area-minimizing submanifolds are minimal, but not conversely.
 
 Built on: Mean curvature vector.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RiemannianGeometry §R5a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (same); [MinimalSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (same).  
 Needed by 1 paper (not checked):
 
 - [Connor Mooney, Ovidiu Savin, *Non C1 solutions to the special Lagrangian equation*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2024-0002): as Minimal submanifold (analytic three-dimensional pieces in Euclidean space)
@@ -1072,7 +1072,7 @@ Also: Zaremba eigenvalue; First mixed eigenvalue λ₁(Ω,Γ_D).
 For a bounded Lipschitz domain Ω and a relatively closed Γ_D⊂∂Ω with Γ_N=∂Ω∖Γ_D, λ is a mixed Dirichlet–Neumann eigenvalue if some nonzero φ∈V={v∈H¹(Ω): trace v=0 on Γ_D} satisfies ∫∇φ·∇v=λ∫φv for all v∈V, the weak form of −Δφ=λφ in Ω, φ=0 on Γ_D, ∂_νφ=0 on Γ_N. The eigenvalues form a nondecreasing sequence with multiplicity; the first is λ₁(Ω,Γ_D)=min of the Rayleigh quotient ∫|∇v|²/∫v² over V∖{0}, positive when Γ_D has positive surface measure.
 
 Built on: Sobolev space; Trace operator; Neumann boundary condition; Laplace spectrum.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same).  
 Needed by 1 paper (not checked):
 
 - [Hongbin Chen, Changfeng Gui, Ruofei Yao, *Uniqueness of critical points of the second Neumann eigenfunctions on triangles*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01398-x): as Mixed Dirichlet–Neumann eigenvalue (first eigenvalue on triangles with Γ_D a union of sides)
@@ -1106,7 +1106,7 @@ Also: Tomita–Takesaki modular flow; σ^φ; Modular flow.
 For a faithful normal state, or a normal semifinite faithful weight φ, on a von Neumann algebra M, let Δ be the modular operator, the absolute value squared of the closure of xξ_φ↦x*ξ_φ in the GNS representation. The modular automorphism group is σ^φ_t(x)=Δ^{it}xΔ^{-it}, t∈R, an ultraweakly continuous one-parameter automorphism group of M (Tomita's theorem), characterized as the unique such group for which φ satisfies the KMS condition (at inverse temperature −1 in the usual convention).
 
 Built on: Normal semifinite faithful weight; State on a C*-algebra; Ultraweak topology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §V10.ModularTheory](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Modular automorphism group (faithful normal states and n.s.f. weights; global σ^φ-invariance of subalgebras)

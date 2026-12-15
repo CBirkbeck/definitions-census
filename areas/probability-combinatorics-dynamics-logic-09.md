@@ -7,7 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: abelian differential; meromorphic 1-form; holomorphic differential.  
 A meromorphic differential on a Riemann surface is a meromorphic section of the holomorphic cotangent bundle: locally f(z)dz with f meromorphic, coefficients transforming by f₁(z₁)=f₂(z₂)·dz₂/dz₁ on overlaps. Its order at a point is the order of f there; holomorphic differentials (of the first kind) have no poles.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ModularForms §10B](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularForms) (narrower); [AlgebraicCurves §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Meromorphic differential (compact Riemann surfaces)
@@ -17,7 +17,7 @@ Needed by 1 paper (not checked):
 Also: Metropolis chain; Metropolis–Hastings acceptance.  
 Given a proposal kernel q(x,dy) symmetric with respect to the reference measure and a target density p, the Metropolis chain moves from x to a proposed y with probability min(1,p(y)/p(x)) and otherwise stays at x, so rejection gives an atom at x. It is reversible with respect to p. The Metropolis–Hastings variant handles nonsymmetric q with acceptance min(1,p(y)q(y,x)/(p(x)q(x,y))).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LangevinAndHamiltonianMonteCarlo §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LangevinAndHamiltonianMonteCarlo) (wider); [LangevinAndHamiltonianMonteCarlo §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LangevinAndHamiltonianMonteCarlo) (wider); [MathematicalStatisticsFoundations §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsFoundations) (narrower); [SimulatedAnnealing §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SimulatedAnnealing) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Metropolis filter (symmetric proposals on ℝⁿ)
@@ -28,7 +28,7 @@ Also: Langlands decomposition P=MAN; Iwasawa data K, A, M, N; M=Z_K(A); opposite
 For a connected real semisimple Lie group G with finite centre, Cartan decomposition 𝔤=𝔨⊕𝔭, maximal split abelian 𝔞⊆𝔭 and a positive Weyl chamber, let K be the maximal compact subgroup with Lie algebra 𝔨, A=exp 𝔞, M=Z_K(A), and N (resp. N⁻) the connected subgroup whose Lie algebra is the sum of the positive (resp. negative) restricted root spaces. P=MAN is a minimal parabolic subgroup, P⁻=MAN⁻ its opposite, G=KAN (Iwasawa), and G/P≅K/M is the Furstenberg boundary; in real rank one, with A={g_t}, N and N⁻ are the horospherical subgroups of g_1 and G/P is the boundary at infinity of the symmetric space.
 
 Built on: Semisimple Lie group; Cartan decomposition; Maximal split abelian subalgebra; Restricted root system; Weyl chamber; Horospherical subgroup; Rank one symmetric space of noncompact type.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroupsPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (wider); [RealSemisimpleLieGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (same); [AutomorphicFormsOnReductiveGroups §2.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower); [LieGroupsPartII §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupsPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Isometry group of hyperbolic space and its subgroups K, A, M, N^+, N^- (real rank one: G=Isom°(H^d_K), K stabiliser of a base point, A inducing the geodesic flow, P^±=N^±AM)
@@ -84,7 +84,7 @@ Needed by 1 paper (not checked):
 Also: multiple mixing; mixing of order k; k-fold mixing.  
 A probability-preserving action of a locally compact second countable group G on (X,μ) is mixing of order k≥2 if for all bounded measurable f₁,…,f_k, ∫∏_i f_i(g_i^{(n)}·x)dμ(x)→∏_i∫f_i dμ for every choice of sequences with (g_i^{(n)})⁻¹g_j^{(n)}→∞ (leaving every compact set) for all i≠j. It is mixing of all orders if this holds for every k. For ℤ- or ℝ-actions this asks that pairwise time differences tend to infinity in absolute value; order 2 is ordinary (strong) mixing.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ClassicalErgodicTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Jon Chaika, Barak Weiss, *On the ergodic theory of the real Rel foliation*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.6): as Mixing of all orders (real flow (real Rel time parameter); one of the g_i may be fixed to the identity)
@@ -272,7 +272,7 @@ Needed by 1 paper (not checked):
 Also: Multilinear polynomial; Square-free polynomial.  
 A polynomial in variables x₁, …, x_n is multiaffine if each variable has degree at most one in every monomial with nonzero coefficient. Equivalently it is a linear combination of the square-free monomials x^S = ∏_{i∈S} x_i, S ⊆ [n].
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ArithmeticLocallySymmetricSpacesPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpacesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Multiaffine polynomial (general)
@@ -283,7 +283,7 @@ Also: Degree of rational map.
 For a dominant rational map f:X⇢Y of projective d-folds with divisor polarizations H_X,H_Y, its kth multidegree is deg_k(f;H_X,H_Y)=∫_[Γ_f] π₁^*H_X^(d−k)·π₂^*H_Y^k, for 0≤k≤d. The intersection is taken on the graph closure, or on a proper birational model of it; for a self-map write deg_(k,H)(f) using the same polarization on both factors.
 
 Built on: Ample numerical divisor class; Big numerical divisor class; Intersection product; Nef numerical class; Pullback and pushforward of numerical class.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DynamicalDegreesOfRationalMaps §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (same).  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Degree of rational map (self-map of a normal projective variety, with a big and nef real polarization and a smooth graph resolution)
@@ -376,7 +376,7 @@ Needed by 1 paper (not checked):
 Also: Čech nerve; nerve of a family of sets.  
 The nerve of a family 𝒰=(U_i)_{i∈I} of subsets of a space is the abstract simplicial complex with vertex set {i: U_i≠∅} whose simplices are the finite nonempty J⊆I with ⋂_{j∈J}U_j≠∅. For Čech cochains one also uses the ordered version, whose n-simplices are the tuples (i₀,…,i_n), repetitions allowed, with nonempty common intersection.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TopologicalDataAnalysis §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalDataAnalysis) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Nerve of a cover (open covers, with the ordered (repetitions allowed) model for cochains)
@@ -482,7 +482,7 @@ Also: Nondegenerate zero; Simple singularity.
 A singularity σ of a C¹ vector field X is non-degenerate if DX(σ) is invertible, i.e. has no zero eigenvalue. Hyperbolic singularities are non-degenerate, but not conversely.
 
 Built on: Singularity of a vector field.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MorseNovikov §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseNovikov) (same).  
 Needed by 1 paper (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Non-degenerate singularity (general)
@@ -517,7 +517,7 @@ Also: Ω(f); non-wandering point; wandering point; non-wandering homeomorphism; 
 For a continuous map, homeomorphism or flow f of a topological space X, a point x is wandering if some neighbourhood U of x has fⁿ(U)∩U=∅ for all n≥1, and non-wandering otherwise. The non-wandering set Ω(f), the set of non-wandering points, is closed, and invariant for homeomorphisms. f is non-wandering if Ω(f)=X, e.g. when f preserves a finite measure of full support; Homeo_{0,nw}(A) denotes the non-wandering homeomorphisms of the annulus isotopic to the identity.
 
 Built on: Group of homeomorphisms isotopic to the identity.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [ConesOfRankKAndMonotoneFlows §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConesOfRankKAndMonotoneFlows) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alejandro Passeggi, Fábio Armando Tal, *Conditions implying annular chaos*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01438-0): as Non-wandering homeomorphism (homeomorphisms of the open annulus isotopic to the identity)
@@ -655,7 +655,7 @@ Needed by 1 paper (not checked):
 Also: Oscillator number operator; Bosonic number operator; Second quantization dΓ(A); Weighted number operator.  
 On the Gaussian (bosonic Fock) space L²(Ω, P) of countably many independent standard Gaussian coordinates x_n, the number operator is the nonnegative self-adjoint operator that is diagonal in the orthonormal basis of normalized Hermite products ∏_n He_{k_n}(x_n)/√(k_n!) with eigenvalue the total degree Σ_n k_n. More generally, for mode frequencies ω_n ≥ 0, the weighted number operator, the second quantization of A = diag(ω_n), has eigenvalue Σ_n ω_n k_n there and is the closure of Σ_n ω_n(−∂_{x_n} + x_n)∂_{x_n} on smooth cylinder functions.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QuantumFoundations §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (wider); [QuantumFoundations §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (narrower); [WienerChaosAndMalliavinCalculus §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Number operator (coordinates (x_n,y_n), n≥1, frequency n for both: P=Σ_n n(N_{x_n}+N_{y_n}))
@@ -666,7 +666,7 @@ Also: Néron–Severi space (codimension one).
 For a projective variety X, N_k(X) is the real vector space of k-dimensional algebraic cycles modulo numerical equivalence, and its dual numerical-class space is denoted Nᵏ(X). On a smooth d-fold the intersection pairing identifies Nᵏ(X) with numerical codimension-k cycles; on singular varieties use degree-k products of Chern-class operators modulo their annihilator on k-cycles for the dual description.
 
 Built on: Algebraic Chern class; Intersection product; Numerical equivalence.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [SchemeAndStackFoundations §5.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Numerical cycle space (finite-dimensional real Nᵏ on normal projective varieties and smooth models)
@@ -688,7 +688,7 @@ Also: ω; Standard involution on symmetric functions.
 The involution ω is the ring automorphism of Λ with ω(e_n) = h_n for all n. It satisfies ω² = id, ω(p_k) = (−1)^{k−1} p_k and ω(s_λ) = s_{λ′} with λ′ the conjugate partition, and it is an isometry for the Hall inner product.
 
 Built on: Ring of symmetric functions; Schur function; Hall inner product.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchurWeyl §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (same).  
 Needed by 1 paper (not checked):
 
 - [J. Blasiak, M. Haiman, J. Morse, A. Pun, G. Seelinger, *Dens, nests and the Loehr-Warrington conjecture*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1057): as Omega involution (general)
@@ -735,7 +735,7 @@ Also: Unipotent flow; Unipotent one-parameter subgroup.
 A one-parameter unipotent subgroup of a real linear Lie group G is a continuous homomorphism r ↦ u_r = exp(rN) from ℝ to G with N a nonzero nilpotent element of the Lie algebra, so that every u_r − I is nilpotent in a faithful linear representation. Its action x ↦ u_r x on a homogeneous space G/Γ is a unipotent flow; the standard example in SL₂ is u_r = [[1, r], [0, 1]].
 
 Built on: Homogeneous space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (wider).  
 Needed by 1 paper (not checked):
 
 - [Elon Lindenstrauss, Amir Mohammadi, Zhiren Wang, *Effective equidistribution for some one parameter unipotent flows*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.4): as One-parameter unipotent subgroup (u_r=[[1,r],[0,1]] in the distinguished SL₂ subgroup H acting on G/Γ)
@@ -757,7 +757,7 @@ Needed by 1 paper (not checked):
 Also: Open cone in a real vector space; Positively homogeneous open set.  
 An open cone in a finite-dimensional real vector space V is an open subset C with tC ⊆ C for every t > 0. It need not be convex, and it contains 0 only if C = V.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [RealSurfacePeriodIndex §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (same).  
 Needed by 1 paper (not checked):
 
 - [Ralf Spatzier, Kurt Vinhage, *Cartan actions of higher rank abelian groups and their classification*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1033): as Open cone (open cones of time directions in ℝ^{k+ℓ})
@@ -779,7 +779,7 @@ Needed by 1 paper (not checked):
 Also: smooth orbifold; V-manifold.  
 An n-dimensional smooth orbifold is a paracompact Hausdorff space with an atlas of orbifold charts Ũ→U, where Ũ⊆ℝⁿ is open and a finite group G acts smoothly on Ũ with Ũ/G≅U, and where charts over overlapping sets admit compatible smooth equivariant embeddings into common refinements. Quotients M/Γ of manifolds by properly discontinuous smooth actions with finite stabilisers are orbifolds; points with nontrivial local group are orbifold points. Conventions differ on whether local actions must be effective.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Orbifolds §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (wider); [Orbifolds §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Jon Chaika, Barak Weiss, *On the ergodic theory of the real Rel foliation*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.6): as Orbifold (strata of translation surfaces: quotients of marked strata by the mapping class group, stabilisers possibly nontrivial)
@@ -835,7 +835,7 @@ Also: Oriented map isomorphism; Aut⁺; Oriented isomorphism.
 Two maps on oriented surfaces are isomorphic as oriented maps if an orientation-preserving homeomorphism of the surfaces carries one embedded graph onto the other; combinatorially, a bijection of darts commuting with the edge involution and the vertex rotation. Aut⁺ of a map is its group of orientation-preserving automorphisms, and a chiral map is not isomorphic to its mirror image in this sense.
 
 Built on: Map on a surface.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BelyiMaps §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (wider).  
 Needed by 1 paper (not checked):
 
 - [Philip Engel, Peter Smillie, Jan Goedgebeur, *Exact enumeration of fullerenes*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0037): as Orientation-preserving isomorphism of maps (maps on S²; oriented fullerenes as classes, enantiomers distinct)
@@ -856,7 +856,7 @@ Needed by 1 paper (not checked):
 Also: finite-dimensional unitary representation; derivative representation; differential of a representation; infinitesimal representation.  
 A finite-dimensional orthogonal representation of a Lie group G is a continuous (automatically smooth) homomorphism ρ:G→O(V) into the orthogonal group of a real inner-product space V; its derivative at the identity dρ:𝔤→𝔬(V) is a Lie algebra representation by skew-symmetric maps, written x·v=dρ(x)v. A complex unitary representation is regarded as a real orthogonal one using the real part of the Hermitian product.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SmoothBanachRepresentations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations) (narrower); [CompactGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/CompactGroups) (narrower); [LieGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Orthogonal representation and its derivative representation (compact G acting on the Higgs space V (dim V≥0 allowed), with its derivative representation)
@@ -1063,7 +1063,7 @@ Also: Linear pencil of conics; Conical pencil; Base points of a pencil.
 A pencil of conics is a one-parameter linear family C_λ = {⟨(B − λA)x, x⟩ = 0} (homogeneously, s⟨Bx, x⟩ + t⟨Ax, x⟩ = 0 with [s : t] ∈ P¹) spanned by two quadratic forms; its basic (base) set is the set of points of ℂP² lying on the complexifications of all members, generically four points.
 
 Built on: Conic.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LefschetzPencilsAndVanishingCycles §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (wider).  
 Needed by 1 paper (not checked):
 
 - [Alexey Glutsyuk, *On rationally integrable planar dual and projective billiards*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01422-8): as Pencil of conics (real symmetric A, B with B non-degenerate)

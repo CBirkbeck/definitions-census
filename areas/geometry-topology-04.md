@@ -8,7 +8,7 @@ Also: Intersection pairing with a complex subvariety; Degree of a cohomology cla
 A compact irreducible complex analytic subvariety Z of complex dimension d in a complex manifold M has a fundamental class [Z]∈H_(2d)(M;Z), oriented by its complex structure on the regular part. For k∈H²(M;R) one has ⟨k^d,[Z]⟩=∫_(Z_reg)κ^d for any closed form κ representing k.
 
 Built on: Complex analytic space; De Rham integration map.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [ComplexComparisonPartII §C5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider).  
 Needed by 2 papers (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Intersection pairing with a complex subvariety (evaluation ⟨k^d,[Z]⟩ for subvarieties of an exceptional locus)
@@ -71,7 +71,7 @@ Needed by 2 papers (not checked):
 A smooth spacetime is globally hyperbolic if it is strongly causal and every causal diamond J⁺(p)∩J⁻(q) is compact. Strong causality requires arbitrarily small neighborhoods that no causal curve can leave and subsequently reenter.
 
 Built on: Causal curve; Causal future; Spacetime.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LorentzianGeometry §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same); [LorentzianGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 2 papers (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Global hyperbolicity (smooth vacuum interior)
@@ -83,7 +83,7 @@ Also: Union along boundary; M₀∪_h M₁; Gluing of manifolds along boundary; 
 For manifolds M₀,M₁ and a homeomorphism (diffeomorphism) h from a union of boundary components of M₁ to one of M₀, the glued manifold is M₀∪_h M₁=(M₀⊔M₁)/(x∼h(x)). It is a topological manifold; collars give a smooth structure unique up to diffeomorphism, and if h reverses the induced boundary orientations the result is oriented compatibly.
 
 Built on: Collar of the boundary.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GeometricTopology §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Gluing along a boundary (two 3-manifolds with torus boundary glued by an orientation-reversing h to a closed oriented 3-manifold)
@@ -108,7 +108,7 @@ Also: Ricci soliton; Gradient shrinking Ricci soliton; Ricci shrinker; Gradient 
 A gradient Ricci soliton is a Riemannian manifold (M,g), usually connected and complete, with a smooth potential f such that Ric_g+Hess_g f=λg for a constant λ; it is shrinking, steady or expanding as λ>0, λ=0 or λ<0. Shrinkers are usually scaled to λ=1/2 and f normalized by adding a constant so that R+|∇f|²=f. A gradient Kähler–Ricci soliton is one whose metric is Kähler and whose gradient ∇f is real holomorphic; orbifold versions impose the equation on uniformizing charts.
 
 Built on: Ricci tensor; Kähler manifold; Real holomorphic vector field; Riemannian orbifold.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RicciFlow §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Yu Li, Bing Wang, *On Kähler Ricci shrinker surfaces*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a1): as Gradient shrinking Ricci soliton (shrinking, λ=1/2, normalized R+|∇f|²=f); Kähler Ricci shrinker (Kähler shrinker on a complex surface with ∇f real holomorphic); Gradient steady Ricci soliton (steady, Ric+Hess h=0, on complete Kähler orbifolds with ∇h real holomorphic)
@@ -158,7 +158,7 @@ Needed by 2 papers (not checked):
 Also: N(G).  
 For a discrete group G, its group von Neumann algebra N(G) is the algebra of bounded operators on ℓ²(G) commuting with the left regular representation, that is, the G-equivariant bounded operators. Equivalently it is the weak closure of CG acting on ℓ²(G) by right multiplication.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §V8.RegularL2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 2 papers (not checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Group von Neumann algebra (general discrete groups)
@@ -169,7 +169,7 @@ Needed by 2 papers (not checked):
 Also: Harmonic form; Harmonic 1-form; Closed and co-closed form.  
 On a Riemannian manifold a smooth k-form ω is harmonic if Δω=(dd^*+d^*d)ω=0, d^* the codifferential. On a closed manifold this is equivalent to dω=0 and d^*ω=0, and each de Rham class has a unique harmonic representative (Hodge); on open manifolds 'harmonic' often means closed and co-closed.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ComplexKahlerGeometry §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Siqi He, Richard Wentworth, Boyu Zhang, *\(\mathbb{Z}/2\) harmonic 1-forms, ℝ-trees, and the Morgan-Shalen compactification*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01425-5): as Harmonic 1-form (1-forms on a closed 3-manifold, harmonic representatives of H¹(M;R))
@@ -207,7 +207,7 @@ Also: Energy of a punctured pseudoholomorphic curve; Finite-energy condition; E(
 For a J-holomorphic map u into the symplectization R×Y of a contact form λ, E(u)=sup_φ∫u*d(φ(s)λ) over smooth nondecreasing φ:R→[0,1]; for a stable Hamiltonian structure (λ,ω) one uses E(u)=∫u*ω+sup_φ∫u*(φ′(s)ds∧λ). Finite-energy curves (E(u)<∞) are those with Reeb-orbit asymptotics at their punctures; in cobordisms the supremum terms are taken on the ends.
 
 Built on: Stable Hamiltonian structure; Admissible almost complex structure on a symplectization.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [SymplecticFieldTheory §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticFieldTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Hofer energy (contact symplectizations and the HF product ℝ×[0,1]×Σ with finite vertical area)
@@ -232,7 +232,7 @@ Also: Pseudoholomorphic multisection; Lipshitz curve.
 For a symplectic fibration X→B over a Riemann surface (e.g. ℝ×[0,1]×Σ→ℝ×[0,1], or a cobordism fibred over a punctured surface) with Lagrangian boundary conditions over ∂B, a holomorphic multisection of degree k is a proper finite-energy pseudoholomorphic map u from a punctured Riemann surface with boundary such that the projection of u to B is a degree-k branched covering, with boundary on the Lagrangians and prescribed asymptotics. In Lipshitz's cylindrical reformulation, degree-g multisections of ℝ×[0,1]×Σ with boundary on ℝ×{1}×α and ℝ×{0}×β, each circle used once, correspond to Whitney disks in Sym^g(Σ).
 
 Built on: Branched covering of surfaces; Hofer energy; Asymptotic end of a punctured pseudoholomorphic curve; Admissible almost complex structure on a symplectization.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Holomorphic multisection (ℝ×[0,1]×Σ, degree h=2g, ends at Heegaard Floer generators)
@@ -244,7 +244,7 @@ Also: Global holomorphic section; H^0(X,L).
 A holomorphic section of a holomorphic vector bundle E→X is a holomorphic map s:X→E with s(x)∈E_x for every x. The holomorphic sections over X form a complex vector space H^0(X,E), finite-dimensional when X is compact.
 
 Built on: Holomorphic line bundle.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexKahlerGeometry §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same).  
 Needed by 2 papers (not checked):
 
 - [Tristan C. Collins, Yang Li, *Complete Calabi–Yau metrics in the complement of two divisors*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0020): as Holomorphic section (line bundles on compact complex manifolds)
@@ -268,7 +268,7 @@ Needed by 2 papers (checked):
 Also: Exotic sphere; Group of homotopy spheres Θ_n.  
 A homotopy n-sphere is a closed oriented smooth n-manifold homotopy equivalent to S^n. Oriented homotopy n-spheres up to orientation-preserving diffeomorphism (equivalently h-cobordism for n≥5) form an abelian group Θ_n under connected sum.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HomotopySpheres §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomotopySpheres) (same); [HomotopySpheres §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomotopySpheres) (same).  
 Needed by 2 papers (not checked):
 
 - [Matthias Kreck, Yang Su, *Mapping class group of manifolds which look like 3-dimensional complete intersections*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0036): as Homotopy sphere (Θ₇, identified with MCG(D⁶,∂) by gluing two 7-disks)
@@ -420,7 +420,7 @@ Needed by 2 papers (checked):
 Also: Infinitesimally Hilbertian metric measure space.  
 A metric measure space (X,d,m) is infinitesimally Hilbertian if its Cheeger energy Ch(f)=½∫|∇f|_w²dm (|∇f|_w the minimal weak upper gradient, equivalently the L²-relaxation of ½∫lip(f)²dm) is a quadratic form, Ch(f+g)+Ch(f−g)=2Ch(f)+2Ch(g); equivalently the Sobolev space W^{1,2}(X,d,m) is a Hilbert space.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OptimalTransport §14.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (same); [OptimalTransport §14.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (same).  
 Needed by 2 papers (not checked):
 
 - [Elia Bruè, Alessandro Pigati, Daniele Semola, *Topological regularity and stability of noncollapsed spaces with Ricci curvature bounded below*, Duke Mathematical Journal 175 (2026), no. 15](https://doi.org/10.1215/00127094-2025-0078): as Infinitesimal Hilbertianity (W^(1,2) Hilbert form)
@@ -482,7 +482,7 @@ Also: Perimeter-minimizing cluster.
 An isoperimetric cluster minimizes total perimeter among all labelled clusters with the same prescribed cell-volume vector in the same weighted ambient manifold. Equality of cells and volumes is understood modulo the ambient measure’s null sets.
 
 Built on: Cluster; Perimeter in a weighted Riemannian manifold.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GaussianIsoperimetryAndClusters §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Isoperimetric cluster (Gaussian q-clusters)
@@ -506,7 +506,7 @@ Also: Cluster junction cone.
 A junction cone is a dilation-invariant union of interfaces modeling a singular meeting of cells in a perimeter cluster. The standard Y cone consists of three rays at 120 degrees in R², and the T cone consists of the six sectors over the edges of a regular tetrahedron in S²; Euclidean products give higher-dimensional models.
 
 Built on: Cluster; Geometric cone.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GaussianIsoperimetryAndClusters §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower); [GaussianIsoperimetryAndClusters §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Junction cone (Y and T models and their Euclidean products)
@@ -530,7 +530,7 @@ Needed by 2 papers (not checked):
 Also: Property (T); Kazhdan property (T).  
 A locally compact group G has property (T) if every continuous unitary representation with almost invariant vectors (for each compact Q⊂G and ε>0 a unit vector moved by less than ε by all of Q) has a nonzero invariant vector. For σ-compact G this is equivalent (Delorme–Guichardet) to every continuous affine isometric action on a real Hilbert space having a fixed point.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FactorRigidity §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as Kazhdan's property (T) (discrete groups)
@@ -555,7 +555,7 @@ Also: Kh; Unreduced Khovanov homology; Khovanov cohomology.
 For an oriented link diagram D with n₊ positive and n₋ negative crossings and a commutative ring R, Kh^{h,q}(D;R) is the cohomology of the cube-of-resolutions complex: a complete resolution with k circles contributes A^{⊗k}, A=R[x]/(x²) with q-degrees deg 1=1, deg x=−1, the edge maps are the multiplication and comultiplication of the Frobenius algebra A, and the gradings are shifted by −n₋ (homological) and n₊−2n₋ (quantum). Its bigraded isomorphism type is a link invariant whose graded Euler characteristic is the unnormalized Jones polynomial.
 
 Built on: Link diagram.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [KhovanovHomology §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (same); [KhovanovHomology §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (same); [KhovanovHomology §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (same); [KhovanovHomology §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (narrower).  
 Needed by 2 papers (not checked):
 
 - [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Khovanov homology (knots, rational coefficients)
@@ -592,7 +592,7 @@ Also: Floer cochain complex; CF*(L,K); Wrapped Floer complex.
 For transversely intersecting exact graded Lagrangians L,K with brane data (disjoint at infinity in the non-compact case), CF*(L,K) is the graded Z-module generated by orientation lines of the points of L∩K (or of Hamiltonian chords), with differential counting rigid finite-energy Floer strips with the given ends; its cohomology is HF*(L,K). Continuation maps between such complexes count solutions of continuation equations.
 
 Built on: Floer datum; Lagrangian brane; Whitney disk in Lagrangian Floer theory.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [HeegaardFloer §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same); [FukayaTheory §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §1.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Floer cochain complex (exact conical branes in Liouville manifolds, integral coefficients)
@@ -604,7 +604,7 @@ Also: Lagrangian Floer homology; HF(L₀,L₁); Immersed-curve Floer homology; L
 For transverse (unobstructed, e.g. exact or monotone) Lagrangians L₀,L₁ with local systems E₀,E₁, CF(L₀,L₁)=⊕_{x∈L₀∩L₁}Hom(E₀|_x,E₁|_x) over a coefficient ring (a Novikov ring in general), with differential counting index-one pseudoholomorphic strips from x to y, weighted by parallel transport along their boundaries and by area; HF is its homology. For curves in a surface the strips are immersed bigons and the count is combinatorial.
 
 Built on: Whitney disk in Lagrangian Floer theory; Immersed polygon in a surface; Unobstructed immersed curve; Pseudoholomorphic curve count.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FukayaTheory §9.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (same); [FukayaTheory §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [HeegaardFloer §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Lagrangian intersection Floer homology (unobstructed decorated immersed curves in the marked torus, F₂ coefficients, no Novikov or area weights)
@@ -616,7 +616,7 @@ Also: Legendrian knot; Marked Legendrian link; Legendrian submanifold.
 A Legendrian link in a contact 3-manifold (M,ξ) is a smooth embedding of a finite disjoint union of circles that is everywhere tangent to ξ. Higher-dimensional analogues are n-dimensional submanifolds tangent to a contact structure on a (2n+1)-manifold. In (R³,ker(dz−y dx)) a Legendrian link is recovered from its front projection to the (x,z)-plane by y=dz/dx. Marked versions carry a finite set of base points.
 
 Built on: Contact structure.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ContactGeometry §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Legendrian link (links in (R³,ξ_st) with one marked point per component)
@@ -641,7 +641,7 @@ Also: Integral framing.
 A framing of a link component in an oriented three-manifold is a homotopy class of trivializations of its oriented normal two-plane bundle. Relative to a chosen reference longitude it is measured by an integer; for links in S³ the surgery matrix has these integers on the diagonal and pairwise linking numbers off-diagonal.
 
 Built on: Linking number.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GeometricTopology §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [FourManifolds §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Link framing (integer framings relative to zero-linking longitudes in S³)
@@ -690,7 +690,7 @@ Also: Smooth local convergence; C^∞_loc convergence; Graphical convergence; Sm
 Smooth embedded submanifolds M_i converge locally smoothly to a smooth embedded submanifold M in an open set U if for every compact K⊂U and all large i, M_i∩K is contained in the normal graph over M of sections u_i with u_i→0 in C^k for every k on compact subsets. For flows the same is required on compact space-time sets; symmetries such as rigid motions or rescalings are allowed only when stated.
 
 Built on: Normal graph.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MinimalSurfaces §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Tang-Kai Lee, Jingze Zhu, *Arnold–Thom conjecture for the arrival time of surfaces*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0039): as Smooth local convergence (hypersurfaces and mean curvature flows)
@@ -701,7 +701,7 @@ Needed by 2 papers (not checked):
 Also: A-infinity localization; DG quotient; Drinfeld quotient.  
 Given a set S of closed degree-zero morphisms in an A∞ or dg category C, the localization C→C[S⁻¹] is a functor making each element of S invertible in H⁰ that is initial among such functors up to quasi-equivalence. It can be realized as the dg quotient of C by the full subcategory of cones of elements of S.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DGAInfinity §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as A-infinity localization (continuation elements, and quotients of sheaf categories)
@@ -712,7 +712,7 @@ Needed by 2 papers (not checked):
 Also: Logarithmic differential.  
 For a smooth complex variety or manifold with a simple normal-crossings divisor D locally given by z₁⋯z_r=0, Ω¹(log D) is generated over regular or holomorphic functions by dz₁/z₁,…,dz_r/z_r,dz_(r+1),…,dz_n. Its exterior powers define logarithmic forms of higher degree; on a smooth curve Ω¹(log D)=Ω¹(D).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ComplexComparisonPartII §C5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider); [CrystallineCohomology §CR.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (wider); [LogPluricanonicalForms §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogPluricanonicalForms) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Logarithmic differential (curves and total families with disjoint marked divisors)
@@ -723,7 +723,7 @@ Needed by 2 papers (not checked):
 A C^k Lorentzian extension of (M,g) is a connected manifold of the same dimension with a nondegenerate C^k Lorentzian metric g̃ and a smooth isometric embedding i:M→M̃ whose image is a proper open subset. Here k=0 is allowed and imposes no connection or curvature equation on the added region.
 
 Built on: Isometric embedding; Lorentzian metric.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemiRiemannianFoundations §Extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider); [SemiRiemannianFoundations §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (wider); [LorentzianGeometry §Extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (same).  
 Needed by 2 papers (not checked):
 
 - [Mihalis Dafermos, Jonathan Luk, *The interior of dynamical vacuum black holes I: The C^0-stability of the Kerr Cauchy horizon*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.1): as Continuous Lorentzian extension (continuous extension across a future Cauchy horizon)
@@ -748,7 +748,7 @@ Also: Maslov index; μ(φ); Expected dimension of holomorphic disks.
 For a relative homotopy class φ∈π₂(x,y) of Whitney disks between intersection points of two totally real (or Lagrangian) submanifolds, μ(φ) is the Fredholm index of the linearised Cauchy–Riemann operator at any representative with these boundary conditions, the expected dimension of the moduli space of holomorphic representatives. In Heegaard Floer theory it is computed from the domain D(φ) by Lipshitz's formula μ(φ)=e(D)+n_x(D)+n_y(D) (a theorem).
 
 Built on: Whitney disk in Lagrangian Floer theory; Linearized Cauchy–Riemann operator; Real Cauchy–Riemann operator.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HeegaardFloer §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [HeegaardFloer §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Maslov index (Whitney disks in Sym^g(Σ) between Heegaard tori)
@@ -760,7 +760,7 @@ Also: Full group C*-algebra; C*_max(Γ); Maximal real group C*-algebra; C*(G); u
 For a discrete group Γ and K=R or C, C*_max(Γ;K) is the completion of the group algebra K[Γ] in the norm ‖x‖=sup_π‖π(x)‖ over all unitary (orthogonal, for K=R) representations π of Γ on K-Hilbert spaces; the supremum is bounded by the ℓ¹ norm and is a norm because the regular representation is faithful. Every unitary (orthogonal) representation of Γ extends uniquely to it; the reduced algebra uses only the regular representation.
 
 Built on: Real C*-algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [OperatorAlgebraDynamics §D1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower); [OperatorAlgebraDynamics §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Maximal real group C-star algebra (real, discrete Γ, unital inclusion of R)
@@ -809,7 +809,7 @@ Also: Stationary cone; Stationary integral cone; Minimal hypercone.
 A minimal (stationary) cone of dimension n in R^N is a stationary integral n-varifold invariant under all dilations x↦λx, λ>0. When its link in the unit sphere is a smooth closed minimal submanifold Σ, it is the cone over Σ with multiplicity one, smooth away from the vertex.
 
 Built on: Stationary varifold; Integral varifold; Geometric cone.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same); [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Stationary cone (integral hypersurface cones; in the regular stable case smooth off the origin with multiplicity one)
@@ -898,7 +898,7 @@ Needed by 2 papers (not checked):
 For a nonconstant J-holomorphic curve u, its normal Cauchy–Riemann operator is the operator induced by D_u on the quotient u*TM/T_u. Using a chosen generalized normal complement N_u it is π_N∘D_u restricted to Γ(N_u), with real kernel and cokernel and the same normalization as D_u.
 
 Built on: Generalized normal bundle of a pseudoholomorphic curve; Linearized Cauchy–Riemann operator; Real Cauchy–Riemann operator.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [TaubesGromov §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Normal Cauchy–Riemann operator (closed curves and all positive-degree covers)
@@ -1075,7 +1075,7 @@ Also: Pretriangulated envelope; Twisted complexes; Tw C.
 For an A∞ or dg category C, its pretriangulated hull Tw C is the full subcategory of Mod C generated by the representable modules under shifts and finite iterated mapping cones, equivalently one-sided twisted complexes over C; its homotopy category is triangulated.
 
 Built on: Module category of an A-infinity category.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DGAInfinity §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (same); [DGAInfinity §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (same).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Pretriangulated envelope (general)
@@ -1125,7 +1125,7 @@ Also: Small quantum product; Quantum cup product; Small quantum cohomology ring;
 The small quantum product on H^*(M) of a closed (semipositive) symplectic manifold, with coefficients extended by a Novikov or quantum variable, is the deformation of the cup product defined by ∫_M (a∗b)∪c=Σ_A ⟨a,b,c⟩_A q^A over classes A, with ⟨a,b,c⟩_A the three-point genus-zero Gromov–Witten invariants; for monotone M one may weight by q^{c₁(A)}. It is associative, graded-commutative and unital, giving the small quantum cohomology ring.
 
 Built on: Gromov–Witten invariant; First Chern class.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GromovWittenTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [D. Pomerleano, P. Seidel, *The quantum connection, Fourier-Laplace transform, and families of \(A_{\infty }\)-categories*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01435-3): as Small quantum product (monotone M with [ω]=c₁, coefficients C, x∗_q y=Σ_k q^k x∗_(k)y with c₁(A)=k; specialization at q=1)
@@ -1149,7 +1149,7 @@ Needed by 2 papers (not checked):
 Also: Real tree; Metric tree; 0-hyperbolic geodesic space; ℝ-tree.  
 An R-tree is a metric space in which any two points are joined by a unique arc (topological embedding of an interval), and this arc is a geodesic segment. Equivalently it is a connected metric space satisfying the four-point condition d(x,z)+d(y,t)≤max{d(x,y)+d(z,t), d(x,t)+d(y,z)}.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeGroupsAndLimitGroups §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (wider).  
 Needed by 2 papers (not checked):
 
 - [Siqi He, Richard Wentworth, Boyu Zhang, *\(\mathbb{Z}/2\) harmonic 1-forms, ℝ-trees, and the Morgan-Shalen compactification*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01425-5): as R-tree (general; completeness specified separately)
@@ -1161,7 +1161,7 @@ Also: Hyperbolic space over R, C, H or O; Complex hyperbolic space; Quaternionic
 The Riemannian symmetric spaces of noncompact type and real rank one are, up to scaling, RH^n=SO(n,1)/SO(n), CH^m=SU(m,1)/S(U(m)×U(1)), HH^m=Sp(m,1)/(Sp(m)×Sp(1)) and the octonionic plane OH²=F₄^(−20)/Spin(9) of real dimension 16. In the normalization with curvature in [−4,−1] (non-real cases), CH^m is the complete simply connected Kähler manifold of constant holomorphic sectional curvature −4, e.g. the unit ball in C^m with a scaled Bergman metric, and HH^m is quaternion-Kähler.
 
 Built on: Riemannian symmetric space; Real rank of a semisimple Lie group; Kähler metric; Holomorphic sectional curvature; Quaternion-Kähler structure.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealSemisimpleLieGroups §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Tristan Humbert, *Katok’s entropy conjecture near real and complex hyperbolic metrics*, Duke Mathematical Journal 175 (2026), no. 1](https://doi.org/10.1215/00127094-2025-0023): as Complex hyperbolic space (complex hyperbolic space CH^m, holomorphic sectional curvature −4); Quaternionic and octonionic hyperbolic spaces (quaternionic hyperbolic spaces and the Cayley plane)
@@ -1173,7 +1173,7 @@ Also: RCD*(K,N) space; Riemannian curvature-dimension condition; RCD condition.
 A metric measure space (X,d,m), with (X,d) complete and separable and m a Borel measure finite on bounded sets with full support (and m(B_r(x))≤Ce^{Cr²}), is an RCD(K,N) space (K∈R, N∈[1,∞)) if it satisfies CD(K,N) (equivalently CD*(K,N)) and is infinitesimally Hilbertian. Weighted Riemannian manifolds with Bakry–Émery N-Ricci tensor ≥K and Ricci limit spaces with their limit measures are examples.
 
 Built on: Curvature-dimension condition; Infinitesimal Hilbertianity.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [OptimalTransport §14.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (same); [OptimalTransport §14.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (same).  
 Needed by 2 papers (not checked):
 
 - [Elia Bruè, Alessandro Pigati, Daniele Semola, *Topological regularity and stability of noncollapsed spaces with Ricci curvature bounded below*, Duke Mathematical Journal 175 (2026), no. 15](https://doi.org/10.1215/00127094-2025-0078): as RCD(K, N) space (finite N, standard growth bound)
@@ -1184,7 +1184,7 @@ Needed by 2 papers (not checked):
 Also: Real-linear Cauchy–Riemann operator; Cauchy–Riemann type operator.  
 On a complex vector bundle E over a Riemann surface (Σ,j), a real Cauchy–Riemann operator is a first-order real-linear operator D:Γ(E)→Ω^(0,1)(E) satisfying D(fη)=fDη+df⊗η+(df∘j)⊗J_Eη for real smooth f. This fixes the unhalved Cauchy–Riemann symbol; the remaining freedom is a real-linear zeroth-order term.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PseudoholomorphicCurveAnalysis §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (narrower); [AnalyticStableMaps §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower); [HeegaardFloer §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Real-linear Cauchy–Riemann operator (normal and twisted deformation operators on closed or punctured surfaces)
@@ -1196,7 +1196,7 @@ Also: Countably rectifiable set; Countably (H^m,m) rectifiable set; (H^m,m) rect
 A set E⊂R^n is countably (H^m,m) rectifiable if H^m-almost all of E is contained in a countable union of Lipschitz images of subsets of R^m (equivalently, of m-dimensional C¹ submanifolds); it is (H^m,m) rectifiable if moreover H^m(E)<∞. Federer's (φ,m) variants replace H^m by another measure φ.
 
 Built on: Embedded submanifold of class C^k.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricMeasureTheory §Rectifiable sets](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Ulrich Menne, Christian Scharrer, *A priori bounds for geodesic diameter. Part III. A Sobolev–Poincaré inequality and applications to a variety of geometric variational problems*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0051): as Rectifiable set (Euclidean, Hausdorff measure H^m)
@@ -1220,7 +1220,7 @@ Also: Kh-bar; Kh-tilde; Reduced Khovanov cohomology.
 For a link diagram with a marked point, reduced Khovanov homology is the homology of the subcomplex of the Khovanov complex in which the circle through the marked point is labelled x (equivalently, up to a quantum shift, of the corresponding quotient complex). It has rank one for the unknot, its graded Euler characteristic is the Jones polynomial normalized to 1 on the unknot, and for knots it does not depend on the marked point.
 
 Built on: Khovanov homology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KhovanovHomology §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (wider).  
 Needed by 2 papers (not checked):
 
 - [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Reduced Khovanov homology (knots, rational coefficients)

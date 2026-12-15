@@ -33,8 +33,8 @@ In this repository: [`areas/`](areas/README.md) has the list by area, [`papers.m
 
 The [Tau Ceti roadmaps](https://github.com/TauCetiProject/TauCetiRoadmap) are plans for formalising areas of
 mathematics, and many of them define notions of this list. For 8,235 entries the list says whether a roadmap
-defines the notion and where, with a link to the roadmap and the section number. 8,235 of these comparisons rest
-on two or more readings; the other 0 rest on a single reading, and say so. 4,867 entries were read
+defines the notion and where, with a link to the roadmap and the section number. 5,016 of these comparisons rest
+on two or more readings; the other 3,219 rest on a single reading, and say so. 4,867 entries were read
 once more without the earlier verdict, and every finding of that reading that a roadmap defines the notion, in full or
 for some of the cases, was checked by a further reading; for these entries the table counts the latest outcome.
 
@@ -42,15 +42,15 @@ Roadmap comparison last updated: 15 December 2026.
 
 | Outcome | Entries |
 |---|---|
-| A roadmap defines it, in the generality or for the cases these papers need | 575 |
-| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 1,305 |
-| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 3,265 |
+| A roadmap defines it, in the generality or for the cases these papers need | 3,042 |
+| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 2,057 |
+| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 46 |
 | No roadmap defines it | 3,090 |
 | Not compared with the roadmaps | 0 |
 
 Beside each place the list says whether the roadmap's notion is the same as, narrower than or wider than the entry.
 An entry can be covered although every place listed is narrower: the places together cover the cases these papers use,
-and the entry says so (108 entries). A single reading is less reliable than two: among the entries read twice,
+and the entry says so (810 entries). A single reading is less reliable than two: among the entries read twice,
 the second reader changed the first reader's verdict on roadmap coverage in a noticeable share of cases.
 
 ## What is being done about the gaps
@@ -67,7 +67,7 @@ Each entry shows the status of the work on it, where there is one:
 | Planned for an existing roadmap | 2,821 |
 | Left out: the same notion is defined or planned elsewhere, it is specific to one paper, or the Lean libraries have it | 65 |
 | No status: found defined only at places not on `main` | 60 |
-| No status: covered for some of the cases or not settled, and not in the plan | 3,314 |
+| No status: covered for some of the cases or not settled, and not in the plan | 847 |
 
 - **Sections added to existing roadmaps.** Where an existing roadmap is the natural home of a definition, the
   definition becomes a section of that roadmap, with a few basic checks; open pull requests do this for

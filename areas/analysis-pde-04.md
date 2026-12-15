@@ -7,7 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Polyhomogeneous symbol.  
 A classical symbol of order m on a coordinate domain is a smooth a(x,ξ) with an asymptotic expansion ∑_{j≥0}a_{m−j}(x,ξ), whose terms are positively homogeneous of degree m−j for large |ξ|. After subtracting the first N terms, all derivatives satisfy |∂_x^α∂_ξ^β r_N|≤C_{K,α,β,N}⟨ξ⟩^{m−N−|β|} for x in compact K; the leading homogeneous term is the principal symbol.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PseudodifferentialOperators §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (wider).  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Classical symbol (order zero, positive one-dimensional frequency, smooth parameters t,s)
@@ -101,7 +101,7 @@ Also: Compact dual; Compact dual Hermitian symmetric space.
 For a Hermitian symmetric space of noncompact type D=G/K, such as a bounded symmetric domain, its compact dual is the Hermitian symmetric space of compact type X=G_u/K, with G_u the compact real form of the complexification of G; the Borel embedding realizes D as an open subset of X. For D_{p,q} it is Gr(q,C^{p+q}), with D embedded by Z↦graph(Z).
 
 Built on: Bounded symmetric domain; Grassmannian.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ShimuraData §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Compact dual (type I, X=Gr(q,C^{p+q}))
@@ -218,7 +218,7 @@ Also: Conditional expectation (von Neumann algebras); Projection of norm one; Fa
 For a C*-subalgebra B⊂A, a conditional expectation is a linear projection E:A→B onto B of norm one; by Tomiyama's theorem it is then positive, completely positive and B-bimodular, E(bxb′)=bE(x)b′, and in the unital case a unital positive B-bimodular projection onto B is one. For von Neumann algebras one adds, when stated, that E be normal (ultraweakly continuous) and faithful (E(x*x)=0 implies x=0).
 
 Built on: Ultraweak topology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeProbability §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeProbability) (narrower); [VonNeumannAlgebras §13.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Conditional expectation (von Neumann algebras) (von Neumann subalgebra N⊂M, with normal and faithful as qualifiers)
@@ -277,7 +277,7 @@ Also: Continuous core; Core c(M); Noncommutative flow of weights; Core of an inc
 For a von Neumann algebra M with a normal semifinite faithful weight φ, the continuous core is c(M)=M⋊_{σ^φ}R with its canonical normal semifinite faithful trace τ and the dual action θ of R^*_+ scaling it, τ∘θ_λ=λ^{-1}τ; by Connes' cocycle theorem it is independent of φ up to canonical isomorphism, and M is the fixed-point algebra of θ. For an inclusion N⊂M with a faithful normal conditional expectation E, the trace-preserving equivariant embedding c(N)⊂c(M) that is the identity on N and sends φ^{it} to (φ∘E)^{it} is the core of the inclusion.
 
 Built on: Von Neumann crossed product; Modular automorphism group; Normal semifinite faithful weight; Conditional expectation onto an operator subalgebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [NoncommutativeIntegration §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeIntegration) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Core of a von Neumann algebra (faithful normal states or n.s.f. weights, with trace and trace-scaling action); Core of an inclusion with expectation (inclusion version c_E(N)⊂c(M) for an inclusion with expectation)
@@ -357,7 +357,7 @@ Also: σ-finite von Neumann algebra.
 A von Neumann algebra is countably decomposable (σ-finite) if every family of mutually orthogonal nonzero projections in it is countable; equivalently it admits a faithful normal state.
 
 Built on: State on a C*-algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §V4.Core](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Countably decomposable von Neumann algebra (general)
@@ -379,7 +379,7 @@ Needed by 1 paper (not checked):
 Also: Branched value; Branch value; Critical value.  
 For a nonconstant holomorphic map f:X→Y between Riemann surfaces (e.g. Y=Ĉ), a point x∈X is a critical (branch) point if the local degree of f at x is at least 2, i.e. f′(x)=0 in local coordinates, and w∈Y is a critical (branched) value if w=f(x) for some critical point x.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [BelyiMaps §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (same).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, Lasse Rempe, *Non-compact Riemann surfaces are equilaterally triangulable*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01375-4): as Branched value (maps X→Ĉ)
@@ -412,7 +412,7 @@ Needed by 1 paper (not checked):
 Also: O_n; O₂; O_∞.  
 For 2≤n<∞ the Cuntz algebra O_n is the universal unital C*-algebra generated by isometries s₁,…,s_n with ∑_i s_is_i*=1; O_∞ is the universal unital C*-algebra generated by isometries s₁,s₂,… with s_i*s_j=δ_ij1 (hence ∑_{i≤n}s_is_i*≤1 for every n). These algebras are simple, purely infinite and nuclear, and do not depend on the chosen generators. For an infinite-dimensional separable Hilbert space H, O_H≅O_∞ is generated by a linear isometric map s:H→O_H with s(ξ)*s(η)=⟨ξ,η⟩1.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [OperatorAlgebraDynamics §D6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower); [OperatorKTheory §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Cuntz algebra (O₂ and O_∞)
@@ -446,7 +446,7 @@ Needed by 1 paper (not checked):
 Also: Cuntz comparison; a≾b; Cuntz equivalence.  
 For positive elements a,b of a C*-algebra B, a is Cuntz subequivalent to b, a≾b, if there is a sequence (v_n) in B with ‖v_n*bv_n−a‖→0; a and b are Cuntz equivalent if a≾b and b≾a. Positive matrices over A are compared in A⊗K or M_∞(A).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarClassification §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (same).  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as Cuntz subequivalence (B=A⊗K)
@@ -481,7 +481,7 @@ Also: Field strength; Curvature tensor.
 The curvature of a connection A is the adjoint-bundle-valued two-form F=dA+(1/2)[A∧A]. In coordinates F_αβ=∂_αA_β−∂_βA_α+[A_α,A_β], with weak derivatives when needed; the connection is flat when F=0.
 
 Built on: Connection form.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [YangMillsConnectionsAndCaloricGauge §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [YangMillsConnectionsAndCaloricGauge §Connections and gauge transformations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Curvature form (weak spatial or spacetime connection)
@@ -527,7 +527,7 @@ Needed by 1 paper (not checked):
 Also: Boundary defining function; Local defining function.  
 For a domain D in a manifold such as C^n and a boundary point p, a local C^k defining function is a real C^k function ρ on a neighbourhood U of p with D∩U={ρ<0}, ∂D∩U={ρ=0} and dρ≠0 on ∂D∩U; a global defining function has U a neighbourhood of the closure of D.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RiemannianManifoldsWithConvexBoundary §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower); [RiemannianGeometry §R5c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [RiemannianGeometry §R7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [RiemannianManifoldsWithConvexBoundary §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nikhil Savale, Ming Xiao, *Kähler–Einstein Bergman metrics on pseudoconvex domains of dimension two*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0071): as Boundary defining function (smooth, negative inside)
@@ -561,7 +561,7 @@ Needed by 1 paper (not checked):
 Also: Density matrix; Mixed state; Quantum state.  
 A density operator on a complex Hilbert space H is a positive semidefinite trace-class operator ρ with tr ρ=1. By the spectral theorem ρ=Σ_jp_j|ψ_j⟩⟨ψ_j| with p_j≥0, Σ_jp_j=1 and (ψ_j) orthonormal; ρ is a pure state when it is a rank-one projection.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [TraceInequalitiesAndQuantumEntropy §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TraceInequalitiesAndQuantumEntropy) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Fabio Nicola, Federico Riccardi, Paolo Tilli, *The Wehrl-type entropy conjecture for symmetric SU(N) coherent states: Cases of equality and stability*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0070): as Density operator (finite-dimensional H)
@@ -605,7 +605,7 @@ Needed by 1 paper (not checked):
 Also: Diff₊(S¹); Orientation-preserving diffeomorphism group of the circle; Universal cover of Diff₊(S¹).  
 Diff₊(S¹) is the group of orientation-preserving C^∞ diffeomorphisms of the circle with the C^∞ topology, a Fréchet Lie group whose Lie algebra is the smooth vector fields on S¹. One also uses its universal cover, central extensions by T arising from projective representations, and the subgroups Diff_I(S¹) of diffeomorphisms fixing the complement of an interval I pointwise.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricTopology §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Group of orientation-preserving diffeomorphisms of the circle (with universal cover, central extension G_A and local subgroups Diff_I(S¹))
@@ -651,7 +651,7 @@ Also: Scattering coefficient; Dirac scattering function.
 For a real locally integrable half-line potential f, let G(t,z) solve G′=[[0,e^{−2izt}f(t)],[e^{2izt}f(t),0]]G with G(0,z)=I, and set a(t,z)=G₂₂(t,z), b(t,z)=G₂₁(t,z). Equivalently, for the Dirac fundamental matrix M=[[A,B],[C,D]], put E=A−iC, Ẽ=B−iD and a=e^{itz}(E+iẼ)/2, b=e^{itz}(E−iẼ)/2; G=[[a#,b#],[b,a]] with h#(z)=conjugate(h(conjugate(z))).
 
 Built on: Dirac system; Fundamental matrix.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (wider).  
 Needed by 1 paper (not checked):
 
 - [Alexei Poltoratski, *Pointwise convergence of the non-linear Fourier transform*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.4): as Scattering coefficient (real potential and the a,b normalization used by the half-line transform)
@@ -662,7 +662,7 @@ Also: Direct integral of operators; Decomposable operator; Fibered operator; Flo
 Given a σ-finite measure space (Ω,μ) and a measurable field k↦H(k) of separable Hilbert spaces, the direct integral ∫^⊕_ΩH(k)dμ(k) is the Hilbert space of classes of measurable sections F with ∫‖F(k)‖²dμ<∞; for a constant fiber H it is L²(Ω;H). An essentially bounded measurable field of operators A(k) defines the decomposable operator (AF)(k)=A(k)F(k), and an operator decomposes as ∫^⊕A(k)dk if it is unitarily equivalent to one.
 
 Built on: Bochner space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [VonNeumannAlgebras §V4.0.Fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [OperatorAlgebraDynamics §D5.Fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Pushnitski, Alexander Sobolev, *Hankel operators with band spectra and elliptic functions*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0043): as Direct integral of operators (constant fiber ℓ²(Z), Ω=[−ω/2,ω/2), trace-norm continuous fibers)
@@ -685,7 +685,7 @@ Also: Dirichlet Green kernel; Green's function of the Dirichlet problem.
 For a domain Ω⊂R^n, the Dirichlet Green function is G_Ω(x,y)=Φ(x−y)−h_y(x), where Φ is the fundamental solution of Δ and h_y is harmonic in Ω with boundary values Φ(·−y), so that Δ_xG_Ω(·,y)=δ_y in Ω and G_Ω(·,y)=0 on ∂Ω; on unbounded domains a normalization at infinity is prescribed. It is the integral kernel of the inverse Dirichlet Laplacian; on the half-plane it is the logarithmic kernel minus its reflected image, and kernels for −Δ differ by a sign.
 
 Built on: Inverse Dirichlet Laplacian; Dirichlet boundary condition; Schwartz distribution.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PDE §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andrej Zlatoš, *Maximal double-exponential growth for the Euler equation on the half-plane*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01374-5): as Dirichlet Green function (planar domains including the half-plane, kernel for Δ)
@@ -695,7 +695,7 @@ Needed by 1 paper (not checked):
 Also: Lattice Laplacian; Graph Laplacian of Z^d.  
 On ℓ²(Z^d), (Δψ)(x)=∑_{|y−x|=1}(ψ(y)−ψ(x)); −Δ is bounded and nonnegative with spectrum [0,4d]. Some authors call the adjacency operator ψ↦∑_{|y−x|=1}ψ(y) the discrete Laplacian; the two differ by 2d·I.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [LaxEquivalenceAndFiniteDifferenceSchemes §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LaxEquivalenceAndFiniteDifferenceSchemes) (narrower); [FiniteDifferenceStabilityAndMethodOfLines §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines) (narrower); [FiniteDifferenceStabilityAndMethodOfLines §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteDifferenceStabilityAndMethodOfLines) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Discrete Laplacian (d=1, with the diagonal term −2ψ(x))
@@ -785,7 +785,7 @@ Also: Point spectrum; Eigenfunction; L² eigenvalue.
 For a linear operator T:D(T)⊂X→X on a complex Banach or Hilbert space, λ∈C is an eigenvalue if ker(T−λ)={u∈D(T): Tu=λu}≠{0}; its nonzero elements are eigenvectors (eigenfunctions), and the set of eigenvalues is the point spectrum σ_p(T)⊂σ(T). For differential operators an eigenfunction must lie in the operator domain, unlike a generalized eigenfunction.
 
 Built on: Spectrum of an operator.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [UnboundedOperators §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower); [BanachAlgebras §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dong Li, Kai Yang, *The linearized cubic NLS has no embedded eigenvalue*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01419-3): as Eigenvalue of an unbounded operator (closed non-self-adjoint matrix operator on L²(R³;C²), eigenfunctions in L² (hence H²))
@@ -795,7 +795,7 @@ Needed by 1 paper (not checked):
 Also: Hard-sphere scattering law; Specular binary collision.  
 For two smooth hard particles of masses m₁,m₂, contact normal ω, and velocities v,w, an elastic collision sends v to v−(2m₂/(m₁+m₂))((v−w)·ω)ω and w to w+(2m₁/(m₁+m₂))((v−w)·ω)ω. Positions remain fixed at impact; this is the frictionless normal reflection law conserving total momentum and kinetic energy.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [HardSphereDynamicsAndKineticLimits §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Elastic binary collision (equal-mass hard spheres)
@@ -816,7 +816,7 @@ Needed by 1 paper (not checked):
 
 An elliptic function for a lattice Λ=Zω₁+Zω₂⊂C, with ω₁,ω₂ linearly independent over R, is a meromorphic function f on C with f(z+ω)=f(z) for all ω∈Λ. Λ need not be the full period lattice of f, and constants count as degenerate elliptic functions.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EllipticFunctionsLiouvilleTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticFunctionsLiouvilleTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander Pushnitski, Alexander Sobolev, *Hankel operators with band spectra and elliptic functions*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0043): as Elliptic function (periods ω and 2i, not necessarily a primitive basis; constants separated)
@@ -899,7 +899,7 @@ Also: σ_ess(T); Essential spectrum of a non-self-adjoint operator.
 For a self-adjoint operator T the essential spectrum is σ(T)∖σ_dis(T), equivalently the set of λ for which T−λ is not Fredholm, or for which a singular Weyl sequence exists. For non-self-adjoint closed operators the standard definitions (via semi-Fredholmness, Fredholmness, Weyl sequences, Fredholmness with index zero, or the complement of the discrete spectrum) differ, and the variant must be specified.
 
 Built on: Spectrum of an operator; Discrete spectrum.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [UnboundedOperators §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (same); [OperatorKTheory §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dong Li, Kai Yang, *The linearized cubic NLS has no embedded eigenvalue*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01419-3): as Essential spectrum (σ(T)∖σ_dis(T) for a non-self-adjoint operator)
@@ -1014,7 +1014,7 @@ Needed by 1 paper (not checked):
 Also: Factorial moment measure of a point process; Correlation measure; n-point correlation function.  
 For a random point configuration Ξ=∑_iδ_{Z_i} on a measurable space, its nth factorial moment measure α^{(n)} is characterized by ∫h dα^{(n)}=E∑_{i₁,…,i_n distinct}h(Z_{i₁},…,Z_{i_n}) for nonnegative measurable h. If a reference product measure is fixed, its density when it exists is the n-point correlation function; an intensity scale μ gives the rescaled measure μ^{−n}α^{(n)}.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpatialPointProcessFoundations §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (same); [HardSphereDynamicsAndKineticLimits §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Correlation function (rescaled phase-space correlation densities F_n^ε); Trajectory correlation measure (rescaled factorial moment measures of full particle paths)
@@ -1095,7 +1095,7 @@ Also: First nonzero Laplace eigenvalue.
 For a nonnegative self-adjoint Laplace realization having a least strictly positive eigenvalue, its first positive Laplace eigenvalue is that least value. On a connected closed manifold the eigenvalues are listed with multiplicity as 0=λ₀<λ₁≤λ₂≤⋯, so this value is λ₁.
 
 Built on: Self-adjoint Laplace–Beltrami operator.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RiemannianGeometry §R5c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [SchrodingerOperatorsAndSpectralTypes §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower); [CanonicalModelsAndGonality §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Will Hide, Michael Magee, *Near optimal spectral gaps for hyperbolic surfaces*, Annals of Mathematics 198 (2023), no. 2](https://doi.org/10.4007/annals.2023.198.2.6): as First positive Laplace eigenvalue (connected closed hyperbolic surface)
@@ -1105,7 +1105,7 @@ Needed by 1 paper (not checked):
 Also: E_π; Flat unitary bundle; Local system of a unitary representation.  
 Let M be a manifold with universal cover M̃ and Λ=π₁(M) acting by deck transformations, and let π:Λ→U(N) be a unitary representation. Then E_π=Λ\(M̃×C^N), with γ(z,w)=(γz,π(γ)w), is a smooth Hermitian vector bundle with a flat metric connection. Its sections are the π-equivariant maps f:M̃→C^N, f(γz)=π(γ)f(z).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothBundlesConnections §B5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider); [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider); [FoliationCStarAlgebras §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Magee, Joe Thomas, *Strongly convergent unitary representations of right-angled Artin groups*, Duke Mathematical Journal 175 (2026), no. 7](https://doi.org/10.1215/00127094-2025-0048): as Flat Hermitian vector bundle associated to a unitary representation (M=Λ\H³ closed hyperbolic 3-manifold, finite-dimensional π)
@@ -1128,7 +1128,7 @@ Also: Connes–Takesaki flow of weights; Smooth flow of weights.
 The flow of weights of a von Neumann algebra M is the restriction of the trace-scaling dual action θ of R^*_+ on the continuous core c(M) to its centre Z(c(M)), viewed as a flow on the corresponding measure space; by the Connes–Takesaki relative commutant theorem Z(c(M))=M′∩c(M). It determines the type III_λ subtypes.
 
 Built on: Continuous core of a von Neumann algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Flow of weights (general)
@@ -1138,7 +1138,7 @@ Needed by 1 paper (not checked):
 Also: Bargmann–Fock space; Segal–Bargmann space; Bargmann space; F²(C^d).  
 With the weight e^{−π|z|²}, the Fock space F²(C^d) is the Hilbert space of entire functions F on C^d with ‖F‖²=∫_{C^d}|F(z)|²e^{−π|z|²}dz<∞ (Lebesgue measure on C^d=R^{2d}) and the corresponding inner product; the constant 1 has norm 1. It is a reproducing kernel Hilbert space with kernel K_w(z)=e^{πz·w̄}, and the Bargmann transform is a unitary map L²(R^d)→F² that turns the Gaussian-window short-time Fourier transform into multiplication by a weight.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ThetaKernelsForUnitaryDualPairs §3.45](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/ThetaKernelsForUnitaryDualPairs) (same); [WeilRepresentationsOnBanachSpacesOfData §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/WeilRepresentationsOnBanachSpacesOfData) (same).  
 Needed by 1 paper (not checked):
 
 - [Jaime Gómez, André Guerra, João P. G. Ramos, Paolo Tilli, *Stability of the Faber-Krahn inequality for the short-time Fourier transform*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01248-2): as Fock space (weight e^{−π|z|²}, d complex dimensions)

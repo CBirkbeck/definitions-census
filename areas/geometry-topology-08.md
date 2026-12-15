@@ -56,7 +56,7 @@ Also: Continuous non-archimedean metric; Continuous metric on L^an; Potential of
 A continuous metric ‖·‖ on the analytification L^an of a line bundle L assigns to each local section s on an open U⊂X_K^an a continuous function ‖s‖:U→[0,∞). It must be compatible with restriction, satisfy ‖fs‖=|f|‖s‖ for analytic functions f, and be positive where s does not vanish. Fixing a reference (e.g. model) metric, continuous metrics correspond to continuous functions φ via ‖·‖=‖·‖_ref e^(−φ).
 
 Built on: Berkovich analytification; Model of a variety over a discrete valuation ring.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [TropicalAndBerkovichArithmetic §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArakelovGeometryAndAbelianHeightsPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower); [ArithmeticDynamics §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yang Li, *Intermediate complex structure limit for Calabi-Yau metrics*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-024-01314-9): as Continuous metric on a line bundle over a Berkovich space (line bundles on X_K^an, potentials relative to a model metric)
@@ -186,7 +186,7 @@ Also: Cosine transform on Grassmannians.
 For a Euclidean space V and 1≤k<dim V, the cosine transform of a function (or measure) f on Gr_k(V) is (C_kf)(E)=∫_{Gr_k(V)}|cos(E,F)|f(F)dF, where |cos(E,F)| is the absolute determinant of the orthogonal projection from F to E and dF is the O(V)-invariant probability measure. Normalizing constants vary and do not affect the image.
 
 Built on: Grassmannian; Invariant probability measure on a homogeneous space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IntegralGeometryOfConvexBodies §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Cosine transform (continuous or smooth functions on Gr_k(V))
@@ -243,7 +243,7 @@ Also: Crossing switch.
 A crossing change on a link diagram exchanges the over- and under-strand at one crossing; equivalently, in 3-space, it is a ±1 twist along a crossing disc meeting the link in two points, passing one strand through another inside a ball that meets the link in two unknotted arcs.
 
 Built on: Knot diagram.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same); [GeometricTopology §4.10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same); [GeometricTopology §4.2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
 Needed by 1 paper (not checked):
 
 - [Mark Brittenham, Susan Hermiller, *Unknotting number is not additive under connected sum*, Annals of Mathematics 204 (2026), no. 2](https://doi.org/10.4007/annals.2026.204.2.7): as Crossing change (knots)
@@ -301,7 +301,7 @@ Also: Cusp; Rank-two cusp; Torus cusp.
 A cusp of a complete hyperbolic manifold H^n/Γ is an end with a neighbourhood isometric to int(H)/Γ_ξ, for a horoball H centred at a parabolic fixed point ξ with stabiliser Γ_ξ, embedded in the manifold; cusps correspond to Γ-conjugacy classes of maximal parabolic subgroups. In dimension three a rank-two cusp has neighbourhoods homeomorphic to T²×(0,∞).
 
 Built on: Horoball; Parabolic subgroup of a Kleinian group; Kleinian group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricTopology §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §7.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Cusp (rank-two cusps of hyperbolic 3-manifolds; rank-one cusps excluded)
@@ -312,7 +312,7 @@ Also: Euclidean similarity type of a cusp; Cusp modulus.
 The shape of a rank-two cusp of an orientable hyperbolic 3-manifold is the similarity class of its flat cross-section torus, independent of the horosphere chosen. With an oriented basis (v,w) of the translation lattice in C it is represented by τ=w/v in the upper half-plane modulo SL(2,Z); ignoring orientation also allows τ↦−τ̄.
 
 Built on: Flat torus; Cusp of a hyperbolic manifold.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §7.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
 Needed by 1 paper (not checked):
 
 - [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Cusp shape (unmarked shapes modulo SL(2,Z))
@@ -347,7 +347,7 @@ Also: Maximal cusp volume; Volume of a horocusp.
 The volume of a horocusp is its Riemannian volume; for a rank-two horocusp in dimension three it equals half the Euclidean area of its boundary torus. The cusp volume of a cusp usually means the volume of its maximal horocusp.
 
 Built on: Maximal horocusp; Flat torus.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §7.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
 Needed by 1 paper (not checked):
 
 - [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Cusp volume (per-cusp volume of the maximal horocusp)
@@ -358,7 +358,7 @@ Also: Complementary subsurface; Surface cut along a multicurve; S∖γ.
 For a surface S and a multicurve γ=(γ_1,…,γ_k), the cut surface S∖γ is the compact surface obtained by removing an open regular neighbourhood of the γ_i, each γ_i contributing two boundary components. On a hyperbolic surface X one cuts along the geodesic representatives and takes the metric completion, obtaining a possibly disconnected compact hyperbolic surface with totally geodesic boundary whose boundary lengths are the ℓ_{γ_i}(X); this defines a map from T(S)/Stab(γ) to the product of the moduli spaces of the components with these boundary lengths.
 
 Built on: Multicurve; Surface; Moduli space of hyperbolic surfaces; Hyperbolic length function.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MordellLawrenceVenkatesh §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (narrower); [ComplexCurveModuli §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Cutting a hyperbolic surface along a multi-geodesic (hyperbolic metric completion; the cut-and-glue map C_γ:T_g/Stab₀(γ)→M(S_g∖γ))
@@ -405,7 +405,7 @@ Also: Heegaard Floer curve; HF curve; Lipshitz curve.
 For a pointed genus-g Heegaard diagram (Σ,α,β,z) and an admissible almost complex structure on Σ×[0,1]×R, a curve from generator x to y is a finite-energy holomorphic map u from a compact Riemann surface with boundary punctures, with boundary on (α×{1}×R)∪(β×{0}×R), whose projection to [0,1]×R is a g-fold branched cover, each α_i- and β_j-cylinder containing exactly one boundary arc near each end, and asymptotic to x×[0,1] and y×[0,1] at the two ends. By the tautological correspondence such curves correspond to Whitney disks in Sym^g(Σ); the hat differential uses curves whose projection to Σ avoids z.
 
 Built on: Heegaard diagram; Finite-energy pseudoholomorphic curve; Whitney disk in Lagrangian Floer theory.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Heegaard Floer curve (degree-k multisections of R×[0,1]×Σ, hat theory avoiding z)
@@ -464,7 +464,7 @@ Also: Day convolution product; Day tensor product.
 For a small symmetric monoidal ∞-category (or ordinary symmetric monoidal category) C, the Day convolution of presheaves F,G:C^op→S is the left Kan extension of (a,b)↦F(a)×G(b) along ⊗:C^op×C^op→C^op, so that (F⊗G)(c)=colim_{c→a⊗b}F(a)×G(b). It makes PSh(C) a symmetric monoidal ∞-category with unit the presheaf represented by the monoidal unit, and the Yoneda embedding is symmetric monoidal.
 
 Built on: Presheaf of spaces; Symmetric monoidal ∞-category.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same); [DerivedDeRhamCohomology §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Manuel Krannich, Alexander Kupers, *The Disc-structure space*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.25): as Day convolution (presheaves of spaces on Disc_d, product induced by disjoint union)
@@ -532,7 +532,7 @@ Needed by 1 paper (not checked):
 For a simple closed curve α in an oriented surface with an orientation-preserving parametrized annular neighbourhood N≅S¹×[0,1], the Dehn twist T_α is (θ,t)↦(θ+2πt,t) on N and the identity elsewhere. Its mapping class depends only on the isotopy class of α; the left/right convention is fixed by the orientation.
 
 Built on: Simple closed curve; Mapping class group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MordellLawrenceVenkatesh §5.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (same); [GeometricTopology §1.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider).  
 Needed by 1 paper (not checked):
 
 - [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Dehn twist (right twists)
@@ -566,7 +566,7 @@ Needed by 1 paper (not checked):
 Also: Lower density; Upper density; Lebesgue density.  
 For a measurable set E in an n-dimensional Riemannian manifold (or R^n) and a point p, the lower and upper densities are Θ_*(E,p)=liminf_(r→0) vol(E∩B(p,r))/vol(B(p,r)) and Θ^*(E,p), the corresponding limsup; the density exists when they agree. Analogous densities of measures relative to s-dimensional Hausdorff normalization are used in geometric measure theory.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Varifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (wider); [RealFunctionsDerivativesAndVariation §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealFunctionsDerivativesAndVariation) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The structure of isoperimetric bubbles on $\mathbb{R}^n$ and $\mathbb{S}^n$*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a2): as Lower density (lower volume density on R^n and S^n, applied to connected components of cells)
@@ -576,7 +576,7 @@ Needed by 1 paper (not checked):
 Also: Density; Volume density; Smooth signed measure; Smooth measure.  
 On a d-dimensional real vector space V a density is a function μ on bases with μ(v·A)=|det A|μ(v); they form a one-dimensional space Dens(V), equivalently the translation-invariant signed Lebesgue measures. A smooth density on a manifold is a smooth section of the density line bundle; it defines a signed Radon measure, locally a smooth function times Lebesgue measure, and the smooth signed measures are exactly these.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DifferentialGeometry §5.5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (same); [ComplexKahlerGeometry §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Density (linear densities and smooth sections of the density bundle); Smooth signed measure (smooth densities viewed as signed measures, possibly compactly supported)
@@ -598,7 +598,7 @@ Needed by 1 paper (not checked):
 Also: Derived sheaf category; Sh(M).  
 For a topological space M and a ring k, Sh(M;k) is the (dg-enhanced or stable ∞-) unbounded derived category of sheaves of k-modules on M: complexes of sheaves with quasi-isomorphisms inverted, equivalently presheaves of complexes satisfying homotopy descent. No boundedness or constructibility is imposed.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [EnhancedDerivedSheaves §E1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Derived sheaf category (k=Z, manifolds, unbounded)
@@ -609,7 +609,7 @@ Also: Homotopy function complex; Map^h; Mapping space in an ∞-category.
 For objects X,Y of a category with weak equivalences (e.g. a model category), the derived mapping space Map^h(X,Y) is the mapping space between their images in the ∞-category (or Dwyer–Kan simplicial localization) obtained by inverting the weak equivalences; in a simplicial model category it is Map(QX,RY) for a cofibrant replacement QX and a fibrant replacement RY, well defined up to weak equivalence. Its π₀ is the set of morphisms X→Y in the homotopy category.
 
 Built on: ∞-category of spaces.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (same).  
 Needed by 1 paper (not checked):
 
 - [Manuel Krannich, Alexander Kupers, *The Disc-structure space*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.25): as Derived mapping space (presheaves/modules with objectwise and operads with aritywise weak equivalences)
@@ -620,7 +620,7 @@ Also: Determinant line bundle.
 For a Spinᶜ structure with principal bundle P, its determinant line is the associated complex line for the character Spinᶜ(n)→U(1), [a,z]↦z². The characteristic class c₁(s) is the first Chern class of this line.
 
 Built on: First Chern class; Spinᶜ structure.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SeibergWittenTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [FourManifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (same).  
 Needed by 1 paper (not checked):
 
 - [Ciprian Manolescu, Peter S. Ozsváth, Dylan P. Thurston, *Grid diagrams and Heegaard Floer invariants*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.1): as Determinant line bundle (three-manifolds and four-dimensional cobordisms)
@@ -642,7 +642,7 @@ Needed by 1 paper (not checked):
 Also: Diffeologically smooth map; Smooth dependence on parameters.  
 A map between spaces of smooth objects (such as contact forms, diffeomorphisms, functions) is diffeologically smooth if it sends every smooth finite-dimensional family {x_t}, t∈U⊂R^k open, to a smooth family. This is smoothness for the diffeologies whose plots are such smooth families.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StringOrientation §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StringOrientation) (same).  
 Needed by 1 paper (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Diffeological smoothness (maps from contact forms to triples (φ,T,h))
@@ -722,7 +722,7 @@ Needed by 1 paper (not checked):
 Also: Disk bundle; D²-bundle over S² with Euler number e; Oriented plane bundle over a surface.  
 For a real vector bundle E→B with a fibre metric, its disk bundle is the subspace of vectors of norm at most one; its isomorphism type does not depend on the metric. An oriented plane bundle over a closed oriented surface is determined by its Euler number e, and its disk bundle is a compact oriented 4-manifold in which the zero section has self-intersection e; over S² the boundary is a lens space L(|e|,1) up to orientation (S³ for e=±1, S¹×S² for e=0).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CharacteristicClasses §2.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower); [GeometricTopology §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Disk bundle over the 2-sphere (oriented D²-bundles over S² with Euler number e)
@@ -743,7 +743,7 @@ Also: Divisibility; Divisibility of an integral class; Content of an integral ve
 For a nonzero element x of a finitely generated free abelian group Λ (e.g. H²(M;ℤ) of a simply connected closed 4-manifold), its divisibility div(x) is the largest positive integer m with x=my for some y∈Λ; equivalently the gcd of its coordinates in any basis. Conventionally div(0)=0, and x is primitive exactly when div(x)=1.
 
 Built on: Primitive homology class.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [EnriquesSurfaces §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, *The homology of moduli spaces of 4-manifolds may be infinitely generated*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.26): as Divisibility (H²(M;ℤ) of simply connected closed 4-manifolds, div(0)=0)
@@ -778,7 +778,7 @@ Also: Doubled manifold; DM.
 The double DM of a manifold M with boundary is the quotient of M×{0,1} by (x,0)∼(x,1) for x∈∂M. It is a manifold without boundary containing two copies of M meeting along ∂M, exchanged by an involution, and for smooth M it carries a smooth structure built from a collar, unique up to diffeomorphism.
 
 Built on: Collar.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same); [TangentialBordism §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (narrower); [FuchsianOrbifoldsPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Double of a manifold (compact manifolds doubled along their entire boundary by the identity)
@@ -882,7 +882,7 @@ Also: Einstein metric.
 A Riemannian (or pseudo-Riemannian) manifold (M,g) is Einstein if Ric(g)=λg for a constant λ; for connected M of dimension at least three, Ric=λg with λ a function forces λ to be constant (a theorem). The constant is normalized by scaling, e.g. λ=1/2 for shrinker factors.
 
 Built on: Ricci tensor.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RicciFlow §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (narrower); [SemiRiemannianFoundations §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tobias Holck Colding, William P. Minicozzi II, *Singularities of Ricci flow and diffeomorphisms*, Publications mathématiques de l'IHÉS 142 (2025), no. 1](https://doi.org/10.1007/s10240-025-00157-1): as Einstein manifold (closed Riemannian, λ=1/2)
@@ -953,7 +953,7 @@ Also: Elliptic operator; Principal symbol.
 A linear differential operator P:Γ(E)→Γ(F) of order m between vector bundles is locally Σ_{|α|≤m}a_α(x)∂^α with smooth matrix coefficients; its principal symbol σ_P(x,ξ)=Σ_{|α|=m}a_α(x)(iξ)^α:E_x→F_x is defined for covectors ξ∈T*_xM, and P is elliptic if σ_P(x,ξ) is invertible for every ξ≠0. On a closed manifold an elliptic operator is Fredholm between Sobolev spaces W^{s+m,2}→W^{s,2}, and a formally self-adjoint elliptic operator has a self-adjoint L² closure with discrete spectrum.
 
 Built on: Sobolev space of sections.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PseudodifferentialOperators §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (wider); [PseudodifferentialOperators §P1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (same).  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Elliptic differential operator (first-order operators on bundles over compact Riemannian manifolds, L² realizations)
@@ -975,7 +975,7 @@ Needed by 1 paper (not checked):
 Also: Smooth embedded hypersurface; Embedded submanifold of codimension one; Closed hypersurface.  
 A smooth embedded hypersurface of an (n+1)-manifold N (e.g. R^{n+1}, an open subset of it, or the unit sphere) is a subset Σ that is an embedded n-dimensional submanifold: each point has a chart of N in which Σ is a coordinate hyperplane, equivalently Σ is locally a regular level set or a graph over a hyperplane. 'Closed' means compact without boundary and 'properly embedded' means closed as a subset; lower regularity C^k is specified separately.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RiemannianGeometry §R7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, J. M. Daniels-Holgate, Felix Schulze, *Mean curvature flow from conical singularities*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01296-8): as Smooth embedded hypersurface of Euclidean space (hypersurfaces of R^{n+1}, of open subsets and of S^n)
@@ -1139,7 +1139,7 @@ Also: Wall intersection form; Hermitian intersection form λ; Reduced intersecti
 For an oriented 4-manifold M with π=π₁M and based immersed 2-spheres a,b in general position, λ(a,b)=Σ_p ε_p g_p∈Z[π], summing over intersection points with sign and group element of the loop along a’s whisker to p and back along b’s. It is well defined on π₂M, sesquilinear for the π-action and Hermitian, λ(b,a)=conj(λ(a,b)) for the involution g↦g⁻¹, and equals Σ_g(ã·gb̃)g in the universal cover up to the g↔g⁻¹ convention. The reduced form λ̄ deletes the coefficient of 1.
 
 Built on: Signed group element of a double point; Intersection form; Transversality of smooth maps.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower); [FourManifolds §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Equivariant intersection form (based classes in π₂ of an oriented 4-manifold); Reduced intersection form (reduced: coefficient of the identity deleted)

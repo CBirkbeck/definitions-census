@@ -41,7 +41,7 @@ Needed by 1 paper (not checked):
 Also: Monokinetic distribution; ρ⊗δ_{v(x)}.  
 For a measure ρ on R^d and a measurable velocity field v:R^d→R^d, the monokinetic measure ρ⊗δ_{v(x)} on R^d×R^d is the push-forward of ρ under x↦(x,v(x)): ∫φ(x,w)d(ρ⊗δ_{v(x)})=∫φ(x,v(x))dρ(x). All particles at a point x move with the single velocity v(x).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [OptimalTransport §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower); [ArithmeticDynamics §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Richard M. Höfer, Richard Schubert, *Sedimentation of particles with very small inertia I: Convergence to the transport-Stokes equation*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0038): as Monokinetic measure (v=u*(t)+g/(6πγ_N), ρ a probability density on R³)
@@ -158,7 +158,7 @@ Needed by 1 paper (not checked):
 Also: Area functional; Area integrand; Area of a graph; A(Z)=√det(I+ZᵀZ).  
 For Z∈R^{n×m} the area integrand is A(Z)=√det(I_m+ZᵀZ), which by Cauchy–Binet is √(1+ the sum of the squares of all minors of Z); for m=2 it is √(1+|Z|²+Σ_{a<b}det(Z^{ab})²). For a Lipschitz u:Ω⊂R^m→R^n the area functional E(u)=∫_ΩA(Du)dx is the m-dimensional area of the graph of u, whose induced metric is g=I_m+DuᵀDu.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricMeasureTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (same); [MinimalSurfaces §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jonas Hirsch, Connor Mooney, Riccardo Tione, *On the Lawson-Osserman conjecture*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01442-4): as Area integrand (the integrand A(Z), its gradient DA and B(Z)=√det g g^{−1}, m=2); Area functional (E(u) for Lipschitz u:B1→R^n)
@@ -192,7 +192,7 @@ Also: Ground state; NLS ground state; Townes profile (2D cubic); Ground state ma
 For 1<p<(d+2)/(d−2) (p>1 if d≤2) the ground state Q is the unique positive, radial, decaying solution of ΔQ−Q+Q^p=0 on R^d (existence by Berestycki–Lions and Strauss, uniqueness by Kwong); it is smooth with exponential decay, and for d=2, p=3 it is the Townes profile. In the mass-critical case p=1+4/d its mass ‖Q‖²_{L²} is the sharp constant in Weinstein's Gagliardo–Nirenberg inequality and the threshold for global existence of the focusing NLS.
 
 Built on: Laplace operator.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SolitaryWavesAndBlowUp §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (same); [SolitaryWavesAndBlowUp §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (same).  
 Needed by 1 paper (not checked):
 
 - [Sebastian Herr, Beomjong Kwak, *Global well-posedness of the cubic nonlinear Schrödinger equation on \(\mathbb{T} ^{2}\)*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01418-4): as Ground state (d=2, cubic: ΔQ−Q+Q³=0, positive radial Schwartz, centred at the origin); Ground state threshold (the threshold ‖Q‖_{L²(R²)}: strict hypothesis ‖u₀‖_{L²(T²)}<‖Q‖₂ for focusing periodic cubic NLS)
@@ -215,7 +215,7 @@ Also: Semilinear wave equation; NLW; Defocusing nonlinear wave equation; Focusin
 For u:I×R^d→R or C and p>1, the power-type nonlinear wave equation is −∂_t²u+Δu=μ|u|^{p−1}u, i.e. □u=μ|u|^{p−1}u with □=−∂_t²+Δ, posed with Cauchy data (u,∂_tu)|_{t=0}. The equation is defocusing for μ=+1, when the conserved energy ∫½|∂_tu|²+½|∇u|²+|u|^{p+1}/(p+1) is positive definite, and focusing for μ=−1.
 
 Built on: Wave operator; Cauchy data; Minkowski space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SemilinearWaveEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (same); [SemilinearWaveEquations §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (same).  
 Needed by 1 paper (not checked):
 
 - [Feng Shao, Dongyi Wei, Zhifei Zhang, *On blow-up for the supercritical defocusing nonlinear wave equation*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.7): as Defocusing nonlinear wave equation (defocusing, complex u, odd integer p≥3 (polynomial nonlinearity))
@@ -308,7 +308,7 @@ Also: n.s.f. weight; Normal faithful semifinite weight; Weight on a von Neumann 
 A weight on a von Neumann algebra M is an additive, positively homogeneous map φ:M_+→[0,∞]. It is normal if φ(sup_i x_i)=sup_i φ(x_i) for bounded increasing nets in M_+, faithful if φ(x*x)=0 implies x=0, and semifinite if {x∈M: φ(x*x)<∞} is ultraweakly dense; faithful normal states are the n.s.f. weights with φ(1)=1.
 
 Built on: Ultraweak topology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Normal faithful semifinite weight (general)
@@ -343,7 +343,7 @@ Also: Completely positive approximation property; CPAP; Amenable C*-algebra.
 A C*-algebra A is nuclear if its identity map is a point-norm limit of composites ψ_i∘φ_i of completely positive contractions φ_i:A→M_{n_i}(C) and ψ_i:M_{n_i}(C)→A, the matrix sizes n_i being allowed to vary (completely positive approximation property). Equivalently, for every C*-algebra B the algebraic tensor product A⊙B carries a unique C*-norm, so A⊗_max B=A⊗_min B.
 
 Built on: Minimal C*-tensor product.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarAlgebras §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Nuclear C*-algebra (general, completely positive approximation formulation)
@@ -455,7 +455,7 @@ Needed by 1 paper (not checked):
 Also: Planar function; Planar profile; Ridge function; Plane-like function; One-dimensional solution.  
 A function u on R^n (or on a subset of it) is one-dimensional if there are a unit vector e∈S^{n−1} and a function φ:R→R with u(x)=φ(e·x) for every x, i.e. u is constant on every hyperplane orthogonal to e. Constants are included; in approximation theory such functions, with e any nonzero vector, are called ridge functions.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [UniversalApproximation §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/UniversalApproximation) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hardy Chan, Xavier Fernández-Real, Alessio Figalli, Joaquim Serra, *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1074): as One-dimensional function (functions on R³ and R⁴ with values in [−1,1] or [0,∞), profile φ valued in the same set; constants included)
@@ -465,7 +465,7 @@ Needed by 1 paper (not checked):
 Also: Tangent cone of a convex function; Directional derivative of a convex function; Tangential cone.  
 For a convex function u finite near an interior point x of its domain, the one-sided directional derivative is u′(x;y)=lim_{t↓0}(u(x+ty)−u(x))/t, which exists in R. The function y↦u′(x;y) is convex and positively homogeneous of degree one and equals the support function sup_{ξ∈∂u(x)}⟨ξ,y⟩ of the subdifferential; its graph is the tangent cone to the graph of u at x.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ConvexAnalysisAndDuality §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConvexAnalysisAndDuality) (wider).  
 Needed by 1 paper (not checked):
 
 - [Genggeng Huang, Lan Tang, Xu-Jia Wang, *Regularity of free boundary for the Monge–Ampère obstacle problem*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0058): as Tangent cone of a convex function (at x=0 with u(0)=0, together with u−φ=o(|x|))
@@ -487,7 +487,7 @@ Needed by 1 paper (not checked):
 Also: Concrete operator system.  
 An operator system is a norm-closed self-adjoint linear subspace S⊆B(H) containing the identity, with the matrix order and norms inherited from M_n(B(H)); abstractly (Choi–Effros) a matrix-ordered *-vector space with an Archimedean matrix order unit. The operator system of a unital operator algebra A is the closure of A+A*.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §13.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (wider); [CStarAlgebras §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Boris Bilich, Adam Dor-On, *Arveson’s hyperrigidity conjecture is false*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10041): as Operator system (concrete, separable, closed span of A∪A*)
@@ -521,7 +521,7 @@ Needed by 1 paper (not checked):
 The order of a nonconstant elliptic function f with respect to a lattice Λ is the number of its poles, counted with multiplicity, in a half-open fundamental parallelogram of Λ, so that identified boundary points count once. It does not depend on the parallelogram, equals the number of solutions of f=c counted with multiplicity for each c∈C, and is at least two.
 
 Built on: Elliptic function.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EllipticFunctionsLiouvilleTheory §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticFunctionsLiouvilleTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander Pushnitski, Alexander Sobolev, *Hankel operators with band spectra and elliptic functions*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0043): as Order of an elliptic function (order two relative to M=ωZ+2iZ)
@@ -544,7 +544,7 @@ Also: Second-kind polynomial; Associated polynomial; Numerator polynomial.
 For a measure μ on R with orthonormal polynomials p_n, the second-kind polynomials are q_n(z)=∫(p_n(z)−p_n(t))/(z−t)dμ(t), polynomials of degree n−1; they satisfy the same three-term recurrence as the p_n with different initial values. Normalizations and signs vary, e.g. q_{−1}=−1, q_0=0.
 
 Built on: Orthonormal polynomial.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsOrthogonalPolynomialsGeneral §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (same); [SpecialFunctionsOrthogonalPolynomialsGeneral §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (same).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Second-kind polynomial (real line, q_{−1}=−1, q_0=0)
@@ -554,7 +554,7 @@ Needed by 1 paper (not checked):
 Also: Orthogonal polynomial; OPRL; OPUC; Orthonormal polynomials of a measure.  
 For a finite positive measure μ on C with infinite support and finite moments, the nth orthonormal polynomial p_n is the unique polynomial of degree exactly n with positive leading coefficient such that ∫p_n conj(p_j)dμ=δ_{nj} for all j≤n; equivalently, Gram–Schmidt applied to 1,z,z²,… in L²(μ). Measures on R give OPRL and measures on the unit circle give OPUC, usually written φ_n.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SpecialFunctionsOrthogonalPolynomialsGeneral §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower); [SpecialFunctionsOrthogonalPolynomialsGeneral §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower); [RandomMatrices §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Orthogonal polynomial (measures on the real line and on the unit circle)
@@ -598,7 +598,7 @@ Needed by 1 paper (not checked):
 Also: Out(M).  
 For a von Neumann algebra M, Out(M)=Aut(M)/Inn(M), where Aut(M) is the group of *-automorphisms of M and Inn(M) is the normal subgroup of inner automorphisms Ad u:x↦uxu* with u a unitary of M.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [VonNeumannAlgebras §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ionuţ Chifan, Adrian Ioana, Denis Osin, Bin Sun, *Wreath-like products of groups and their von Neumann algebras II: Outer automorphisms*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0028): as Outer automorphism group of a von Neumann algebra (general; II₁ factors in the theorem)
@@ -751,7 +751,7 @@ Also: Travel time; Orbital period; Turnover time.
 For a planar Hamiltonian flow u=∇^⊥ψ and a regular closed orbit Γ⊂{ψ=c} without stagnation points, the period (travel time) is μ(Γ)=∮_Γdℓ/|∇ψ|. On a family of closed orbits labelled by the level c this defines the period function μ(c).
 
 Built on: Hamiltonian vector field; Stream function.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [IntegrableSystems §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems) (wider).  
 Needed by 1 paper (not checked):
 
 - [Theodore D. Drivas, Tarek M. Elgindi, In-Jee Jeong, *Twisting in Hamiltonian flows and perfect fluids*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01285-x): as Travel time (steady Euler stream function ψ*, regular annular foliation)
@@ -783,7 +783,7 @@ Needed by 1 paper (not checked):
 Also: Rotated gradient; Skew gradient; ∇^⊥; Symplectic gradient.  
 For a differentiable scalar ψ on an open subset of R², ∇^⊥ψ=(−∂₂ψ,∂₁ψ) is the gradient rotated by +π/2. It is divergence-free, and its scalar curl ∂₁(∇^⊥ψ)₂−∂₂(∇^⊥ψ)₁ equals Δψ.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [IncompressibleFluids §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tarek M. Elgindi, Yupei Huang, Ayman Said, Chunjing Xie, *A classification theorem for steady Euler flows*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0087): as Rotated gradient (∇^⊥ψ=(−∂₂ψ,∂₁ψ))
@@ -864,7 +864,7 @@ Also: Polar decomposition; |A|=(A*A)^{1/2}.
 Every closed densely defined operator A from a Hilbert space H to K factors uniquely as A=U|A|, where |A|=(A*A)^{1/2} is the positive self-adjoint square root of A*A with D(|A|)=D(A), and U is a partial isometry with initial space the closure of ran|A| (=(ker A)^⊥) and final space the closure of ran A. For bounded A this is the usual polar decomposition.
 
 Built on: Square root of a nonnegative self-adjoint operator; Self-adjoint operator.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §V10.ClosedOperators](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same); [PolarDecomposition §PD-B24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/PolarDecomposition) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Polar decomposition of a closed operator (general)
@@ -919,7 +919,7 @@ Needed by 1 paper (not checked):
 Also: Function of positive type.  
 A function φ:G→C on a group is positive definite if ∑_{i,j}conj(c_i)c_jφ(g_i^{-1}g_j)≥0 for all finite families g₁,…,g_n∈G and c₁,…,c_n∈C. On a locally compact group the continuous ones are exactly the diagonal matrix coefficients g↦⟨π(g)ξ,ξ⟩ of strongly continuous unitary representations. φ vanishes at infinity if {g:|φ(g)|≥ε} is compact for every ε>0.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SmoothRepresentationsOfLocalGroupsPartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII) (same); [FactorRigidity §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Positive-definite function (second-countable locally compact groups, with vanishing at infinity)
@@ -942,7 +942,7 @@ Also: M_*; Space of normal linear functionals.
 The predual M_* of a von Neumann algebra M is the Banach space of ultraweakly continuous (normal) linear functionals on M with the dual norm; M is isometrically its dual, and the predual is unique up to isometry (Sakai). M has separable predual when M_* is norm separable.
 
 Built on: Ultraweak topology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [VonNeumannAlgebras §V4.Core](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Predual of a von Neumann algebra (general, with separable predual)
@@ -977,7 +977,7 @@ Also: Pseudoconvexity; Levi pseudoconvexity; Weak pseudoconvexity.
 A domain D⊂C^n with C² boundary is (Levi) pseudoconvex if, for a defining function ρ negative inside, the Levi form ∑_{j,k}∂²ρ/∂z_j∂z̄_k(p)v_jv̄_k is nonnegative for all v∈T^{1,0}_p∂D and all p∈∂D; it is strongly pseudoconvex if this form is positive definite there. For general domains pseudoconvexity means the existence of a continuous plurisubharmonic exhaustion function.
 
 Built on: Defining function; Complex tangent space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SingularHermitianMetricsAndL2Methods §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower); [SingularHermitianMetricsAndL2Methods §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nikhil Savale, Ming Xiao, *Kähler–Einstein Bergman metrics on pseudoconvex domains of dimension two*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0071): as Pseudoconvexity (smoothly bounded domains in C²)
@@ -999,7 +999,7 @@ Also: Purely infinite C*-algebra (simple case).
 A projection p in a C*-algebra is infinite if it is Murray–von Neumann equivalent to a projection q≤p with q≠p. A simple C*-algebra A is purely infinite if every nonzero hereditary C*-subalgebra of A contains an infinite projection. Unitality is not required.
 
 Built on: Simple C*-algebra; Hereditary C*-subalgebra; Murray–von Neumann equivalence.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CStarClassification §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarClassification) (same).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Purely infinite simple C*-algebra (general (Cuntz definition via infinite projections in hereditary subalgebras))
@@ -1091,7 +1091,7 @@ Needed by 1 paper (not checked):
 Also: Right regular representation on L²(Γ\G); (R, L²(Γ\G)); L²(Γ\G)^K.  
 Let H<G be a closed subgroup and H\G carry a G-invariant measure. G acts unitarily on L²(H\G) by right translation, (R(g)f)(x)=f(xg); with only a quasi-invariant measure, multiply by the square root of the Radon–Nikodym factor. For a discrete Γ this is the right regular representation on L²(Γ\G), and its right-K-invariant vectors form L²(Γ\G/K).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsGroupModels §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsGroupModels) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christopher Lutsko, Tobias Weich, Lasse L. Wolf, *Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2026-0003): as Right regular representation on L^2(Γ\G) (discrete Γ<G semisimple, with K-invariant subspace)
@@ -1134,7 +1134,7 @@ Needed by 1 paper (not checked):
 
 A continuous function on R^d is quasiperiodic if it has the form f(x)=F(Ax mod 2πZ^m), where m is finite, A:R^d→R^m is linear, and F is continuous on the m-torus. A finite trigonometric sum and an absolutely convergent Fourier series with frequencies generated by finitely many basic vectors are examples.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchrodingerOperatorsAndSpectralTypes §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yulia Karpeshina, Leonid Parnovski, Roman Shterenberg, *Bethe–Sommerfeld Conjecture and absolutely continuous spectrum of multi-dimensional quasi-periodic Schrödinger operators*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.1): as Quasiperiodic function (real finite-frequency potential and plane-wave times absolutely convergent torus series)

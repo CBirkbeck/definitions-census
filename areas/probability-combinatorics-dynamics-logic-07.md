@@ -7,7 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Haar unitary random matrix; CUE matrix; Haar orthogonal random matrix.  
 A Haar-distributed random matrix from a compact matrix group G, such as the unitary group U_n or the orthogonal group O_n, is a G-valued random variable whose law is the Haar probability measure of G, the unique Borel probability measure invariant under left (equivalently right) multiplication. For U_n its law is the circular unitary ensemble.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FreeProbability §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeProbability) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Charles Bordenave, Benoît Collins, *Strong asymptotic freeness for independent uniform variables on compact groups associated to nontrivial representations*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01259-z): as Haar-distributed random unitary matrix (U_n and O_n; d independent copies for each n)
@@ -41,7 +41,7 @@ Also: Hall scalar product; Standard scalar product on Λ.
 The Hall inner product is the symmetric bilinear form on Λ with ⟨h_λ, m_μ⟩ = δ_{λμ}; equivalently the Schur functions form an orthonormal basis, or ⟨p_λ, p_μ⟩ = z_λ δ_{λμ} with z_λ = ∏_i i^{m_i} m_i! when λ has m_i parts equal to i.
 
 Built on: Ring of symmetric functions; Schur function.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SchurWeyl §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (wider); [SchurWeyl §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (narrower).  
 Needed by 1 paper (not checked):
 
 - [J. Blasiak, M. Haiman, J. Morse, A. Pun, G. Seelinger, *Dens, nests and the Loehr-Warrington conjecture*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1057): as Hall inner product (over ℚ(q, t), Schur functions orthonormal)
@@ -74,7 +74,7 @@ Also: Hard-core lattice gas; Hardcore distribution; Independent-set model.
 For a finite graph G and fugacity λ > 0, the hard-core model is the probability measure on independent sets I of G with μ(I) = λ^{|I|}/Z_G(λ), where Z_G(λ) = Σ_J λ^{|J|} over independent sets J is the independence polynomial. Vertex-dependent fugacities and infinite-volume Gibbs measures on infinite graphs are the standard extensions; via occupation variables it is a spin system on {0,1}^V or {−1,+1}^V.
 
 Built on: Partition function; Gibbs measure.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MarkovChainsAndRenewal §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainsAndRenewal) (same).  
 Needed by 1 paper (not checked):
 
 - [Yuansi Chen, Ronen Eldan, *Localization schemes: A framework for proving mixing bounds for Markov chains*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0063): as Hard-core model (finite graphs, uniform fugacity, also in the ±1 occupied-spin encoding)
@@ -85,7 +85,7 @@ Also: harmonic measure of a domain; ω(z,·,U); harmonic measure seen from z.
 For a domain U in the Riemann sphere with non-polar complement and z∈U, the harmonic measure ω(z,·,U) is the unique Borel probability measure on ∂U such that, for every continuous φ on ∂U, the Perron solution of the Dirichlet problem with boundary values φ takes the value ∫φ dω(z,·,U) at z; equivalently it is the exit distribution of Brownian motion started at z. Its null sets do not depend on z (Harnack's inequality).
 
 Built on: Logarithmic capacity.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StochasticCalculus §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Harmonic measure (domains in ℂ or Ĉ; boundary sets of harmonic measure zero)
@@ -130,7 +130,7 @@ Needed by 1 paper (not checked):
 Also: coordinatewise height; maximum coordinate height; H(x)=max H(x_i).  
 For x=(x₁,…,x_n) with algebraic coordinates, the coordinatewise (multiplicative) height is H(x)=max_i H(x_i), where H is the absolute multiplicative Weil height of an algebraic number; the empty tuple has height 1. It differs from the height of the projective point [1:x₁:…:x_n], which lies between H(x) and H(x)ⁿ.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LogicAndDefinabilityInNumberTheory §6.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Gal Binyamini, Dmitry Novikov, Benny Zak, *Wilkie’s conjecture for Pfaffian structures*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.5): as Coordinatewise height (real algebraic tuples, maximum of coordinate heights)
@@ -177,7 +177,7 @@ Also: section of the associated vector bundle; matter field; Yang–Mills–Higg
 Given a principal G-bundle P→M and an orthogonal representation ρ:G→O(V), a Higgs field is a section Φ of the associated vector bundle P×_ρV; on a trivial bundle it is a map Φ:M→V. A (Yang–Mills–)Higgs configuration is a pair (A,Φ) of a connection and a Higgs field.
 
 Built on: Connection on a principal bundle; Orthogonal representation of a Lie group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothBundlesConnections §B2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (wider); [TaubesGromov §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Higgs field (trivial bundle over T³: Φ:T³→V, smooth or distributional; configurations X=(A,Φ) with values in E=𝔤³⊕V)
@@ -188,7 +188,7 @@ Also: B(Λ); crystal of the highest weight module.
 For a dominant integral weight Λ, the highest weight crystal B(Λ) is the seminormal crystal of the crystal basis of V(Λ), with distinguished element u_Λ of weight Λ, the unique element killed by all e_i; every element has the form f_{i₁}⋯f_{i_m}u_Λ. A U_q(𝔤)-crystal is a crystal isomorphic to a disjoint union of such B(Λ).
 
 Built on: Crystal basis.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KacMoodyPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Highest weight crystal (affine type A; U_q(𝔤)-crystals as disjoint unions of B(Λ))
@@ -198,7 +198,7 @@ Needed by 1 paper (not checked):
 Also: Affine Hilbert polynomial; Hilbert–Samuel-type polynomial.  
 For a finitely generated graded module M over k[x₀,…,x_n], e.g. the homogeneous coordinate ring of a projective scheme, the Hilbert polynomial is the unique P ∈ ℚ[t] with P(m) = dim_k M_m for all m ≫ 0. For an affine variety Q ⊆ 𝔸^s the affine Hilbert polynomial is the unique P with P(m) = dim_k F_m k[Q] for m ≫ 0, F_m being the image of polynomials of degree ≤ m. It equals the Hilbert polynomial of the projective closure, has degree dim Q, and leading coefficient deg Q/(dim Q)!.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometry §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower); [GroebnerGeometry §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroebnerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Hilbert polynomial (affine cumulative convention over ℂ)
@@ -243,7 +243,7 @@ Needed by 1 paper (not checked):
 Also: Homeo(X); group of self-homeomorphisms.  
 The homeomorphism group Homeo(X) of a topological space X is the group of all self-homeomorphisms under composition. For compact Hausdorff X it is a topological group with the compact-open topology, generated by the sets {h: h(K)⊆U} with K compact and U open; for compact metric X this is the topology of uniform convergence and Homeo(X) is Polish.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SurfaceGroupCharacterVarieties §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (wider).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Homeomorphism group (Peano continua and compact surfaces, compact-open topology)
@@ -278,7 +278,7 @@ Also: algebraic measure; homogeneous measure; μ_{Lx}.
 On G/Γ, Γ a lattice in a Lie group G, a homogeneous probability measure is the unique L-invariant probability μ_(Lx) supported on a periodic orbit Lx of a closed subgroup L. By Ratner’s theorems the ergodic invariant measures of unipotent flows, and the limit distributions of unipotent orbits, are of this form.
 
 Built on: Periodic orbit in a homogeneous space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower); [AdelicAlgebraicGroups §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Bersudsky, Nimish A. Shah, Hao Xing, *Equidistribution of polynomially bounded o-minimal curves in homogeneous spaces*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0033): as Homogeneous probability measure (measures on closures of hull orbits)
@@ -289,7 +289,7 @@ Also: associated vector bundle; G×^B N; L(N); induced bundle.
 For an algebraic group G, a closed subgroup H (e.g. a Borel subgroup B) and a finite-dimensional algebraic H-module N, the homogeneous vector bundle G×^H N→G/H is the quotient of G×N by (g,n)∼(gh,h⁻¹n). It is a G-equivariant vector bundle whose sheaf of sections ℒ(N) is a G-linearised locally free sheaf, and it may be restricted to H-stable subvarieties such as Schubert varieties.
 
 Built on: Flag variety; Equivariant vector bundle.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicBundles §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundles) (wider); [AutomorphicBundles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundles) (narrower); [SchubertGeometry §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchubertGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Homogeneous vector bundle (G=GL_ℓ, H=B, restricted to Schubert varieties X_w)
@@ -312,7 +312,7 @@ Also: hexagonal lattice; hexagonal graph.
 The honeycomb lattice is the 3-regular bipartite plane graph whose faces are regular hexagons; it is the planar dual of the triangular lattice. Its perfect matchings correspond to lozenge tilings.
 
 Built on: Triangular lattice; Planar dual graph; Plane graph.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DimerModelsAndLozengeTilings §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Honeycomb lattice (with three families of oriented train tracks, up to linear change of coordinates)
@@ -334,7 +334,7 @@ Needed by 1 paper (not checked):
 Also: unstable horospherical subgroup; expanding horospherical subgroup; H⁺(a); stable horospherical subgroup H⁻(a).  
 For an element a of a topological group G, the unstable (expanding) horospherical subgroup is H⁺(a)={g∈G: a⁻ᵏgaᵏ→e as k→+∞}, and the stable one H⁻(a) is defined with k→−∞. For a=diag(eⁿI_m,e^{−m}I_n) in SL_{m+n}(ℝ), H⁺(a) is the group of block unipotent matrices [[I_m,A],[0,I_n]], A∈M_{m×n}(ℝ).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wooyeon Kim, *Effective equidistribution of expanding translates in the space of affine lattices*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0001): as Unstable horospherical subgroup (a=diag(eⁿI_m,e^{−m}I_n); embedded in ASL_d with zero translation)
@@ -392,7 +392,7 @@ Also: basic set; basic hyperbolic set; transitive locally maximal hyperbolic set
 A hyperbolic basic set is a nonempty compact invariant set that is hyperbolic, locally maximal and topologically transitive (for maps, it contains a dense orbit). It is trivial if it is a single periodic orbit and nontrivial otherwise; by Smale's spectral decomposition the nonwandering set of an Axiom A diffeomorphism is a finite union of basic sets.
 
 Built on: Hyperbolic set; Locally maximal invariant set.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 1 paper (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Hyperbolic basic set (diffeomorphisms and flows; nontrivial = not a single periodic orbit)
@@ -463,7 +463,7 @@ Also: Anosov automorphism; Hyperbolic matrix; Cat map (d = 2).
 A toral automorphism L ∈ GL(d, ℤ) of 𝕋^d is hyperbolic if L has no eigenvalue of modulus 1. Then ℝ^d = E^s ⊕ E^u with E^s (E^u) the sum of generalized eigenspaces for eigenvalues of modulus < 1 (> 1), and L is an Anosov diffeomorphism of 𝕋^d.
 
 Built on: Affine map of the torus.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same); [PeriodicPointsOfHyperbolicToralAutomorphisms §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodicPointsOfHyperbolicToralAutomorphisms) (wider).  
 Needed by 1 paper (not checked):
 
 - [Boris Kalinin, Victoria Sadovskaya, Zhenqi Jenny Wang, *Global smooth rigidity for toral automorphisms*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01424-6): as Hyperbolic toral automorphism (general)
@@ -484,7 +484,7 @@ Needed by 1 paper (not checked):
 
 For hypergraphs H and G, a homomorphism is a map φ: V(H) → V(G) such that φ(e) is an edge of G for every edge e of H. It need not be injective, and distinct edges may have the same image; for r-uniform hypergraphs φ is injective on each edge.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [Regularity §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Regularity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nicholas A. Cook, Amir Dembo, Huy Tuan Pham, *Regularity method and large deviation principles for the Erdős–Rényi hypergraph*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0029): as Hypergraph homomorphism (r-uniform hypergraphs)
@@ -494,7 +494,7 @@ Needed by 1 paper (not checked):
 Also: Arrangement of hyperplanes; Central hyperplane arrangement.  
 A hyperplane arrangement in a vector space V of dimension m over a field is a finite set of affine hyperplanes of V; it is central if all of them are linear hyperplanes. The flats form the intersection poset, and for a central arrangement this is a geometric lattice, that of the matroid of the normal vectors.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [TuttePolynomialAndArrangements §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Spencer Backman, Gaku Liu, *A regular unimodular triangulation of the matroid base polytope*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0015): as Hyperplane arrangement (central arrangements in ℝ^m)
@@ -560,7 +560,7 @@ Also: Besov space B^α_{∞,∞}; negative-regularity Hölder space C^α; Hölde
 For α∈ℝ the Hölder–Besov space C^α=B^α_{∞,∞} on ℝ^d or T^d consists of the distributions ξ with sup_j 2^{jα}‖Δ_jξ‖_∞<∞ for a Littlewood–Paley decomposition (Δ_j). For α<0 an equivalent norm is the supremum over λ∈(0,1], points x and test functions ψ with ‖ψ‖_{C^r}≤1 supported in a fixed small ball (r>−α fixed) of λ^{−α}|⟨ξ,ψ^λ_x⟩|, where ψ^λ_x(y)=λ^{−d}ψ((y−x)/λ); for non-integer α>0 it is the classical Hölder space. The closure of smooth functions in C^α is denoted C^{0,α}.
 
 Built on: Distribution on a torus.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PDE §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same); [YoungIntegrationAndRoughPaths §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YoungIntegrationAndRoughPaths) (narrower); [PseudodifferentialOperators §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (wider).  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Hölder–Besov space of negative regularity (α<0 on T³ with values in E, test-function (scaling) norm with r=−⌈α−1⌉ and support radius 1/4; and the closure C^{0,α})
@@ -571,7 +571,7 @@ Also: ideal tetrahedron.
 An ideal tetrahedron is the convex hull in hyperbolic 3-space of four distinct points of the sphere at infinity ℂP¹ not on a common circle; it has finite volume. With vertices 0,1,∞,z (Im z>0) in the upper half-space model it is determined up to isometry by the shape z, its dihedral angles are arg z, arg(1/(1−z)) and arg(1−1/z), and its volume is D(z); ordering the vertices gives a signed volume, zero for degenerate tetrahedra.
 
 Built on: Bloch–Wigner dilogarithm.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [Polylogarithms §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Polylogarithms) (same).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Ideal hyperbolic tetrahedron (ordered vertices (z,α,β,∞), signed volume)
@@ -616,7 +616,7 @@ Needed by 1 paper (not checked):
 Also: Extended discrete sine kernel.  
 For ξ in the upper half-plane and sites (x₁,y₁),(x₂,y₂)∈ℤ², the incomplete beta kernel is K_ξ=(2πi)⁻¹∫_(conj ξ)^ξ (1−z)^(y₁−y₂)z^(x₂−x₁−1)dz. Choose a simple arc in the homotopy class crossing the real axis in (0,1) if y₁≥y₂ and in (−∞,0) otherwise, avoiding 0 and 1; all exponents are integers.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DimerModelsAndLozengeTilings §9.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same); [DimerModelsAndLozengeTilings §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Extended discrete sine kernel (extended discrete sine kernel for lozenge bulk statistics)
@@ -627,7 +627,7 @@ Also: Extended discrete sine process.
 The incomplete beta process is the determinantal random subset of ℤ² with kernel K_ξ for a parameter ξ in the upper half-plane. In the lozenge interpretation the subset records horizontal shared edges of type-1 tiles, and a liquid slope (s,t) is parametrized by ξ=e^(πis)sin(πt)/sin(π(1−s−t)).
 
 Built on: Determinantal point process; Incomplete beta kernel; Tiling slope.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DimerModelsAndLozengeTilings §9.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (same).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Extended discrete sine process (lozenge Gibbs law μ_(s,t), represented through type-1 occupancy)
@@ -671,7 +671,7 @@ Needed by 1 paper (not checked):
 Also: Order-indiscernible sequence.  
 Given a linear order I and a parameter set A, a sequence (a_i)_{i∈I} of tuples of a fixed length in a structure is indiscernible over A if for all n and all i₁ < … < iₙ and j₁ < … < jₙ in I the tuples (a_{i₁},…,a_{iₙ}) and (a_{j₁},…,a_{jₙ}) have the same complete type over A.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HanfNumbers §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HanfNumbers) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Indiscernible sequence (general)
@@ -693,7 +693,7 @@ Needed by 1 paper (not checked):
 Also: v/w; residue valuation; v̄; decomposition of a composite valuation.  
 If w is a coarsening of a valuation v on a field K (O_v⊆O_w, equivalently w is v modulo a convex subgroup Δ of the value group), then v induces a valuation v̄=v/w on the residue field Kw, with valuation ring O_v/m_w and value group Δ, by v̄(res_w x)=v(x) for w-units x; v is the composite of w and v̄.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LocalFieldsRamificationPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalFieldsRamificationPartII) (same); [LocalFieldsRamificationPartII §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalFieldsRamificationPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Franziska Jahnke, Konstantinos Kartas, *Beyond the Fontaine-Wintenberger theorem*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1056): as Induced residue valuation (general)
@@ -715,7 +715,7 @@ Also: Derived action; Lie algebra differential operator; Infinitesimal generator
 For a Lie group G acting smoothly on a manifold X and Y in the Lie algebra of G, the derived action on smooth functions is (D_Y f)(x) = d/ds|_{s=0} f(exp(sY)·x). Each D_Y is a first-order differential operator, a vector field, and compositions of the D_Y give higher derivatives; depending on conventions Y ↦ D_Y is a Lie algebra homomorphism or anti-homomorphism.
 
 Built on: Homogeneous space.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HamiltonianReduction §R1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction) (narrower); [SmoothBanachRepresentations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations) (narrower); [SmoothBanachRepresentations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations) (narrower); [LieGroups §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Lei Yang, *Effective version of Ratner’s equidistribution theorem for ${\mathrm {SL}}(3,{\mathbb {R}})$*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.3): as Infinitesimal action (sl(3,ℝ) acting on SL(3,ℝ)/SL(3,ℤ) by left multiplication)
@@ -725,7 +725,7 @@ Needed by 1 paper (not checked):
 Also: Lie algebra differentiation action; derivative along a fundamental vector field.  
 For a Lie group G acting smoothly on a manifold Y and Z∈𝔤, (Zf)(y)=d/dt|_{t=0}f(exp(tZ)·y) for smooth f, the derivative along the fundamental vector field of Z. Monomials D=Z₁⋯Z_j act by composition, the empty monomial being the identity. Depending on left/right conventions, Z↦(f↦Zf) is a Lie algebra homomorphism or anti-homomorphism.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HamiltonianReduction §R1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction) (narrower); [SmoothBanachRepresentations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations) (narrower); [SmoothBanachRepresentations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations) (narrower); [LieGroups §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Wooyeon Kim, *Effective equidistribution of expanding translates in the space of affine lattices*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0001): as Infinitesimal action on functions (action of ASL_d(ℝ) on the space of affine lattices)
@@ -793,7 +793,7 @@ Also: irreducible highest weight module; V(Λ).
 For a dominant integral weight Λ, V(Λ) is the irreducible U_q(𝔤)-module generated by a highest weight vector u_Λ of weight Λ with E_iu_Λ=0 for all i. It is a weight module on which every E_i and F_i acts locally nilpotently (integrable), and it is the quotient of U_q(𝔤) by the left ideal generated by the E_i, the K_h−q^{⟨h,Λ⟩} and the F_i^{⟨α_i^∨,Λ⟩+1}.
 
 Built on: Quantized enveloping algebra.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [KacMoodyPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Integrable highest weight module (affine type A)
@@ -839,7 +839,7 @@ Also: random measure; intensity measure; mean measure; first moment measure; con
 A random measure on a measurable space X (typically Polish or locally compact) is a random element ξ of a space of (locally finite) measures on X, with the σ-algebra generated by the evaluations m↦m(A). Its intensity (mean) measure is Eξ(A)=E[ξ(A)], which may be infinite. Given a sub-σ-algebra 𝒢, the conditional intensity E[ξ|𝒢] is a random measure with E[ξ|𝒢](A)=E[ξ(A)|𝒢] almost surely for each A; such a version exists under mild conditions, e.g. X Polish and Eξ locally finite.
 
 Built on: Point process.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SpatialPointProcessFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (narrower); [SpatialPointProcessFoundations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Intensity of a random measure (random measures on planar domains; conditional intensity given an SLE curve)
@@ -932,7 +932,7 @@ Needed by 1 paper (not checked):
 Also: Digraph isomorphism; Quiver isomorphism.  
 An isomorphism between directed multigraphs (V, E, s, t) and (V′, E′, s′, t′) is a pair of bijections V → V′ and E → E′ commuting with the source and target maps.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GraphConnectivityAndFlows §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphConnectivityAndFlows) (wider).  
 Needed by 1 paper (not checked):
 
 - [Duncan Dauvergne, *The 27 geodesic networks in the directed landscape*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01355-8): as Isomorphism of directed graphs (finite directed multigraphs; used up to transposition (reversal of all edges))
@@ -989,7 +989,7 @@ Also: stochastic integral; Itô stochastic integral; ∫H dW.
 For a Brownian motion W adapted to a filtration and a predictable process H with E∫₀ᵀH_s²ds<∞, the Itô integral ∫₀ᵀH dW is the L²(P)-limit of the left-endpoint sums ∑_iH_{t_i}(W_{t_{i+1}}−W_{t_i}) along simple predictable approximations. It is linear and centred, satisfies the Itô isometry E(∫H dW)²=E∫H²ds, and t↦∫₀ᵗH dW has a continuous martingale version. Localisation extends it to H with ∫₀ᵀH²ds<∞ almost surely.
 
 Built on: Brownian motion.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StochasticCalculus §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (wider).  
 Needed by 1 paper (not checked):
 
 - [Laure Dumaz, Cyril Labbé, *Localization crossover for the continuous Anderson Hamiltonian in 1-d*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01225-1): as Itô integral (square-integrable predictable integrands on finite time intervals)
@@ -1000,7 +1000,7 @@ Also: SDE; stochastic differential equation; strong solution; diffusion.
 Given a filtered probability space carrying an m-dimensional Brownian motion W and measurable coefficients b:ℝ^d→ℝ^d, σ:ℝ^d→ℝ^{d×m} (possibly time-dependent), a strong solution of dX=b(X)dt+σ(X)dW with X₀=x is a continuous adapted process with ∫₀ᵗ(|b(X_s)|+|σ(X_s)|²)ds<∞ almost surely and X_t=x+∫₀ᵗb(X_s)ds+∫₀ᵗσ(X_s)dW_s for all t≥0, almost surely. The last term is an Itô integral. Weak solutions allow the probability space and W to be constructed together with X.
 
 Built on: Itô integral; Brownian motion.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [StochasticCalculus §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (wider); [StochasticCalculus §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower); [StochasticCalculus §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower); [MonteCarloMultilevelAndSDESchemes §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MonteCarloMultilevelAndSDESchemes) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laure Dumaz, Cyril Labbé, *Localization crossover for the continuous Anderson Hamiltonian in 1-d*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01225-1): as Itô stochastic differential equation (two-dimensional system driven by one real Brownian motion (m=1))
@@ -1022,7 +1022,7 @@ Needed by 1 paper (not checked):
 Also: θ₁; Odd Jacobi theta function; Θ_τ(u).  
 For τ in the upper half-plane, q = e^{iπτ} and z ∈ ℂ, the Jacobi theta functions are θ₁(z|τ) = 2Σ_{n≥0}(−1)ⁿ q^{(n+1/2)²} sin((2n+1)z), θ₂, θ₃(z|τ) = 1 + 2Σ_{n≥1} q^{n²} cos(2nz) and θ₄. θ₁ is odd in z with simple zeros at πℤ + πτℤ, and θ₁(z|τ) = 2q^{1/4} sin z ∏_{n≥1}(1 − q^{2n})(1 − 2q^{2n} cos 2z + q^{4n}).
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SpecialFunctionsTheta §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsTheta) (same); [SpecialFunctionsTheta §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsTheta) (same).  
 Needed by 1 paper (not checked):
 
 - [Promit Ghosal, Guillaume Remy, Xin Sun, Yi Sun, *Probabilistic conformal blocks for Liouville CFT on the torus*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0031): as Jacobi theta function (Θ_τ(u) = −θ₁(πu|τ), product form)
@@ -1128,7 +1128,7 @@ Also: Kepler elements; Semimajor axis; Eccentricity; Pericentre; Periapsis; Ecce
 For the Kepler problem H = |p|²/(2μ) − μM/|q| on (ℝ³∖{0}) × ℝ³ (gravitational constant 1), a state of negative energy h and nonzero angular momentum C = q × p moves on an ellipse with a focus at 0, with semimajor axis a = −μM/(2h) and eccentricity e = |A|/(μ²M) = √(1 − |C|²/(μ²Ma)), where A = p × C − μ²M q/|q| is the Runge–Lenz vector; the orbit is circular when e = 0. For 0 < e < 1 the pericentre is the point of the ellipse nearest the focus, at distance a(1 − e) in the direction of A, and with orthonormal u (towards the pericentre) and v (direction of motion) in the orbital plane the eccentric anomaly E is defined modulo 2π by q = a(cos E − e)u + a√(1−e²) sin E v, and the mean anomaly ℓ = E − e sin E increases at the constant rate √(M/a³).
 
 Built on: Reduced mass; Angular momentum; Newtonian N-body problem.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IntegrableSystems §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andrew Clarke, Jacques Fejoz, Marcel Guardia, *Why are inner planets not inclined?*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00151-z): as Semimajor axis (semimajor axis a = −μM/(2h), with Deprit action L = μ√(Ma)); Orbital eccentricity (eccentricity e = |A|/(μ²M) = √(1 − |C|²/L²), 0 < e < 1 on the Deprit chart); Pericenter (pericentre (perihelion) vector Π_j, direction of the Runge–Lenz vector, radius a(1−e)); Eccentric anomaly (eccentric anomaly of the osculating ellipse); Mean anomaly (mean anomaly ℓ = E − e sin E, frequency √(M/a³)); Circular orbit (circular orbits: e = 0, equivalently |C| = L)

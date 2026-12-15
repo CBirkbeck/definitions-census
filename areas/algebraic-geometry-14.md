@@ -8,7 +8,7 @@ Also: wall; slab; wall-crossing factor; wall-crossing automorphism.
 A wall in an n-dimensional integral affine manifold (with singularities) B is a codimension-one rational polyhedral subset w, contained in a chart or maximal cell, with a primitive normal ď_w and a wall-crossing factor: an element of the tropical vertex group over a neighbourhood of w (classically a function f_w=1+Σc_mz^m, m tangent to w, acting by z^{m′}↦z^{m′}f_w^{⟨m′,ď_w⟩}). In Gross–Siebert wall structures, walls contained in codimension-one cells of P are called slabs, and their factors also involve the slab functions.
 
 Built on: Tropical vertex group; Rational convex polyhedron; Integral affine manifold with singularities.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [ScatteringDiagrams §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (wider); [ScatteringDiagrams §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower); [ScatteringDiagrams §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower); [ScatteringDiagrams §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Wall (walls in maximal cells avoiding codimension-one cells that meet the singular locus; factor a section of exp(q·kh)); Slab (slabs: walls in codimension-one cells, disjoint from the singular locus, factor Θ_{v,ρ}∘Ξ_b)
@@ -18,7 +18,7 @@ Needed by 1 paper (not checked):
 For a filtered isocrystal D, define t_H(D)=Σ_i i dim Gr^i D_K and t_N(D) as the sum of its Frobenius slopes, normalized by valuation one on the base uniformizer. It is weakly admissible if t_H(D)=t_N(D) and t_H(D′)≤t_N(D′) for every Φ-stable subspace with induced filtration. A filtered isocrystal with G-structure is weakly admissible when this holds in every algebraic representation.
 
 Built on: Filtered isocrystal; Newton cocharacter.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [PadicLocalLanglandsForGL2Qp §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (narrower); [PadicHodgeTheory §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheory) (narrower); [HeckeStacksAndLocalShtukas §HS2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (same).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, Dong Gyu Lim, Yujie Xu, *The connected components of affine Deligne–Lusztig varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-2): as Weakly admissible filtered isocrystal (weak admissibility in every algebraic representation of G)
@@ -53,7 +53,7 @@ Also: Weakly compatible system.
 For number fields F and E, a weakly compatible system consists of continuous semisimple representations r_λ:G_F→GL_n(Ebar_λ), a finite set S of places of F, common polynomials P_v(T)∈E[T] for v∉S, and labeled Hodge–Tate weight multisets. For v∉S and λ not over its residue characteristic, r_λ is unramified at v and det(1−r_λ(Frob_v)T)=P_v(T); impose de Rham behavior above λ, crystalline behavior above λ outside S, and independence of the labeled weights. Here Frob is geometric, and omitting the p-adic Hodge requirements gives a weaker convention that must be distinguished.
 
 Built on: De Rham representation; Crystalline representation; Hodge–Tate weight; Geometric Frobenius conjugacy class.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AutomorphicGaloisRepresentationsPartII §Arbitrary-rank compatible data and operations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicGaloisRepresentationsPartII) (same); [AutomorphicGaloisRepresentations §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicGaloisRepresentations) (same); [PotentialModularityAndCompatibleSystems §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialModularityAndCompatibleSystems) (same).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Weakly compatible system (Q-rational system over Q, de Rham everywhere above l and crystalline away from a fixed finite set)
@@ -147,7 +147,7 @@ Also: Whitney regular stratification; Whitney stratified space.
 A Whitney stratification of a closed (real or complex analytic) subset X of a manifold M is a locally finite partition into locally closed connected smooth submanifolds (strata) satisfying the frontier condition (each stratum closure is a union of strata) and Whitney's conditions for every pair S⊂cl(T): (a) if x_i∈T→y∈S and T_{x_i}T→τ then T_yS⊂τ; (b) if moreover y_i∈S→y and the secant lines x_iy_i→ℓ then ℓ⊂τ. In the complex analytic setting the strata are complex analytic submanifolds.
 
 Built on: Complex analytic space; Complex analytic subset.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AlgebraicTopologyPartII §16.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (wider); [MixedHodgeModulesAndIrregularHodgeTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Whitney stratification (complex analytic Whitney stratifications, used for C-constructibility)
@@ -170,7 +170,7 @@ Also: W_nω_X; Wω_X; Witt dualizing sheaf.
 For a variety X of pure dimension d over a perfect field of characteristic p, W_nω_X=H^{−d}(W_nω^•_X) is the lowest cohomology sheaf of the Witt dualizing complex, a coherent W_nO_X-module (the canonical sheaf of the scheme W_nX), and Wω_X=lim_n W_nω_X along the restriction maps. For n=1 it is the canonical sheaf ω_X, and for smooth X these are the top de Rham–Witt sheaves W_nΩ^d_X and WΩ^d_X.
 
 Built on: Witt dualizing complex; Dualizing sheaf; Witt vector sheaf.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomologyPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Canonical Witt dualizing sheaf (W_nω_X and Wω_X, and their images Wω_{Y,Q} in the isogeny category)
@@ -181,7 +181,7 @@ Also: W_nω^•_X; Canonical W_n-dualizing complex; Ekedahl dualizing complex.
 For a separated scheme X of finite type over a perfect field k of characteristic p, with structure map g_n:W_nX→Spec W_n(k), the Witt dualizing complex is W_nω^•_X=g_n^!W_n(k), a dualizing complex on W_nX. It carries the Cartier operator C:F_*W_nω^•_X→W_nω^•_X (the Frobenius trace) and restriction maps R:W_{n+1}ω^•_X→W_nω^•_X, and Wω^•_X=Rlim_n W_nω^•_X; for smooth X of pure dimension d it is W_nΩ^d_X[d].
 
 Built on: Witt vector sheaf; Exceptional inverse image; Dualizing complex; Grothendieck trace.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomologyPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Canonical W_n-dualizing complex (varieties over a perfect field; W_nω^•_X=g^!O_{W_n(k)} with C and R=C∘D(V), and the limit Wω^•_X)
@@ -192,7 +192,7 @@ Also: WO-rational singularity.
 For a normal variety X over a perfect field of characteristic p that admits a resolution f:Y→X, X has Witt-rational singularities if R^i f_*W O_{Y,Q}=0 for every i>0, where W O_{Y,Q}=W O_Y⊗_Z Q. In the standard setting this is independent of the chosen resolution and says that the natural map W O_{X,Q}→Rf_*W O_{Y,Q} is a quasi-isomorphism. Beyond the resolution-admitting setting, a definition using quasi-resolutions is needed and is not replaced here by an assertion that resolutions always exist.
 
 Built on: Resolution of singularities; Witt vector sheaf.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [CrystallineCohomologyPartII §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Witt-rational singularity (normal varieties admitting a resolution, tested by vanishing of higher rational Witt direct images)
@@ -250,7 +250,7 @@ Needed by 1 paper (not checked):
 Also: Hasse–Weil zeta function over a finite field.  
 For a finite-type scheme X over F_q, define Z(X,t)=exp(Σ_{n≥1}#X(F_{q^n})t^n/n) as a formal power series. Equivalently it is the Euler product ∏_{x closed}(1−t^{deg x})^{−1}. Expressions as rational functions or as alternating Frobenius determinants require additional theorems and are not built into the definition.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DeligneWeightsAndPurity §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower); [WeilConjectures §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower); [FunctionFieldArithmetic §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (narrower); [EllipticCurves §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Schiffmann, *Indecomposable vector bundles and stable Higgs bundles over smooth projective curves*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p06): as Zeta function of a variety over a finite field (zeta function of a smooth projective curve and its Frobenius expression)
@@ -261,7 +261,7 @@ Also: Artin–Mazur étale homotopy group; π_i^ét(X); Étale homotopy group.
 For a pointed connected locally noetherian scheme X (pointed by a geometric point) and i≥1, the i-th étale homotopy pro-group is π_i(Ét(X)), the pro-group of homotopy groups of the terms of the étale homotopy type; variants apply π_i to a completion of Ét(X) (profinite, pro-p-finite). Profinite and pro-p-finite ones may be regarded as affine group schemes over a field via pro-constant group schemes.
 
 Built on: Étale homotopy type; Pro-p-finite completion; Constant group scheme; Profinite group scheme.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EtaleHomotopyTypes §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same); [EtaleHomotopyTypes §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (wider); [EtaleHomotopyTypes §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Artin–Mazur p-adic étale homotopy group (π_i of the pro-p-finite completion Ét(X)^∧_p for proper X over an algebraically closed field of characteristic p, viewed as an affine group scheme)
@@ -332,7 +332,7 @@ Also: ω-psh.
 For a smooth closed real (1,1)-form ω on a complex manifold, an ω-plurisubharmonic function is locally a plurisubharmonic function minus a smooth local potential of ω, and is not identically −∞ on any component. Equivalently it is the canonical upper-semicontinuous locally integrable representative satisfying ω+i∂∂̄u≥0 as a current; for C² functions this is positivity of the corresponding Hermitian form.
 
 Built on: Dolbeault operator; Positive (1,1)-current; Real (1,1)-form.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [SingularHermitianMetricsAndL2Methods §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (wider).  
 Needed by 1 paper (not checked):
 
 - [Bin Guo, Duong H. Phong, Freid Tong, *On L∞ estimates for complex Monge–Ampère equations*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.4): as ω-plurisubharmonic potential (classical and current-valued Kähler potentials)
@@ -343,7 +343,7 @@ Also: Étale Betti number.
 For a variety over an algebraically closed field and a prime ℓ invertible in that field, its i-th ℓ-adic Betti number is b_i(X,ℓ)=dim_{Q_ℓ}H^i_et(X,Q_ℓ), when finite. Writing b_i without ℓ assumes an independence result in the given setting, such as the smooth proper varieties used here.
 
 Built on: Étale cohomology.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [WeilConjectures §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower); [DeligneWeightsAndPurity §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as ℓ-adic Betti number (second Betti number of smooth proper surfaces)
@@ -353,7 +353,7 @@ Needed by 1 paper (not checked):
 For a Shimura variety with fixed level away from ℓ, the inverse system obtained by varying the ℓ-component of the level is the ℓ-adic level tower. The associated G(Q_ℓ)-torsor is its canonical ℓ-adic local system; where the prime-to-p tower extends étale over an integral model, its restriction to that model or its special fiber gives the corresponding torsor.
 
 Built on: Shimura variety; Étale fundamental group.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ShimuraVarietiesPartII §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Canonical l-adic torsor on an integral Shimura model (ℓ≠p on the specified integral Shimura model)

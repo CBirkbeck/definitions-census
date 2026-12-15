@@ -7,7 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Smooth complex algebraic surface.  
 An algebraic surface is a nonsingular algebraic variety of dimension two over C (often required projective or complete). Its analytification is a complex surface, compact exactly when the variety is complete.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [EnriquesSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfaces) (narrower); [EnriquesSurfacesAndIntegralNonexistence §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as Algebraic surface (compact smooth complex algebraic surface viewed as a complex surface)
@@ -18,7 +18,7 @@ Also: Algebraic dual; Algebraic dual sphere class.
 In an oriented 4-manifold N, a based class S∈π₂N is algebraically dual to a based sphere or surface G if their equivariant intersection number λ(S,G) equals 1∈Z[π₁N], not merely if their integer intersection number is one. A geometric dual is algebraically dual.
 
 Built on: Equivariant intersection form; Geometric dual sphere.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Algebraic dual sphere class (set [S²,N]_G of classes dual to G)
@@ -29,7 +29,7 @@ Also: Algebraic universal isomonodromic deformation.
 An isomonodromic deformation of a marked curve with a logarithmic flat connection is a pointed holomorphic family carrying an integrable connection whose fibre monodromy is locally constant under topological identifications. It is universal when every sufficiently small pointed deformation is induced by a unique classifying map, up to the specified isomorphisms, and algebraizable when it is locally analytically isomorphic to the analytification of an algebraic family with integrable logarithmic connection over a finite-type base.
 
 Built on: Analytification; Flat connection; Moduli stack of pointed curves.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (same); [MappingClassGroupsAndCanonicalRepresentations §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Algebraic universal isomonodromic deformation (regular singular semisimple connections on complex pointed curves)
@@ -158,7 +158,7 @@ Also: Hitchin alpha-invariant; Hitchin genus; α(M).
 For a closed spin n-manifold M, α(M)∈KO_n(R) is the Cl_n-linear index of its spin Dirac operator with trivial real coefficients, equivalently the image of its spin bordism class under the Atiyah–Bott–Shapiro orientation. It equals Â(M) in dimensions 0 mod 8, Â(M)/2 in dimensions 4 mod 8, is Z/2-valued in dimensions 1 and 2 mod 8 and zero otherwise, and vanishes if M admits a metric of positive scalar curvature.
 
 Built on: Clifford-linear Dirac index; Spin structure.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [TangentialBordism §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (same); [SpinGeometry §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpinGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Hitchin alpha-invariant (α(M;1)∈KO_n(R))
@@ -335,7 +335,7 @@ Also: Arf(K); Robertello invariant.
 For a knot K⊂S³ with Seifert surface F and Seifert form θ, Arf(K)∈F₂ is the Arf invariant of the quadratic form q(x)=θ(x,x) mod 2 on H₁(F;F₂), whose associated bilinear form is the mod-two intersection form of F. It is independent of F, a concordance invariant, and Arf(K)=0 iff Δ_K(−1)≡±1 mod 8 (Levine).
 
 Built on: Arf invariant of a quadratic form; Seifert matrix; Seifert surface.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
 Needed by 1 paper (not checked):
 
 - [Irving Dai, Sungkyung Kang, Abhishek Mallick, JungHwan Park, Matthew Stoffregen, *The \((2,1)\)-cable of the figure-eight knot is not smoothly slice*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01286-w): as Arf invariant of a knot (knots in S³; Arf(4_1)=1)
@@ -345,7 +345,7 @@ Needed by 1 paper (not checked):
 Also: Arf invariant; Arf invariant over F₂.  
 For a quadratic form q on a finite-dimensional F₂-vector space whose associated bilinear form b(x,y)=q(x+y)−q(x)−q(y) is nondegenerate, and a symplectic basis (a_i,b_i) for b, Arf(q)=Σq(a_i)q(b_i)∈F₂. It is independent of the basis, equals the value taken by q on the majority of vectors, and classifies such forms up to isometry in each dimension.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [GeometricTopology §4.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
 Needed by 1 paper (not checked):
 
 - [Irving Dai, Sungkyung Kang, Abhishek Mallick, JungHwan Park, Matthew Stoffregen, *The \((2,1)\)-cable of the figure-eight knot is not smoothly slice*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01286-w): as Arf invariant of a quadratic form over F_2 (nonsingular forms on H₁(F;F₂))
@@ -368,7 +368,7 @@ Also: Arithmetic lift.
 An arithmetic lift of a residual representation of a geometric étale fundamental group is a characteristic-zero arithmetic continuous representation with a stable integral lattice whose reduction becomes isomorphic to the residual representation after the specified residue-field extension. Reduction is literal representation reduction, with no semisimplification unless separately required.
 
 Built on: Arithmetic representation of a geometric fundamental group; Invariant lattice.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Arithmetic lift (residue characteristic p, coefficients in an algebraic closure of a p-adic field)
@@ -379,7 +379,7 @@ Also: Arithmetic representation.
 A continuous representation of the geometric étale fundamental group of a variety over K is arithmetic if its conjugacy class has finite orbit under the natural action of Gal(K̄/K). This definition uses the Galois outer action, which is well-defined on representation classes.
 
 Built on: Galois outer action on a geometric fundamental group; Outer action on representation classes.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Arithmetic representation (punctured generic curves)
@@ -414,7 +414,7 @@ Also: E₁-algebra; A∞-algebra in a monoidal ∞-category; Monoid object.
 In a monoidal ∞-category C, an associative (E₁-) algebra is an object A with a unit 1→A and a multiplication A⊗A→A that are associative and unital up to a coherent system of higher homotopies; formally an algebra over the associative ∞-operad. In an ordinary monoidal category this is a monoid object.
 
 Built on: Symmetric monoidal ∞-category; Operad.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [EnhancedDerivedSheaves §E5:abstract.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (same).  
 Needed by 1 paper (not checked):
 
 - [Manuel Krannich, Alexander Kupers, *The Disc-structure space*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.25): as Associative algebra object (unital algebra of boundary cylinders in presheaves on discs under Day convolution)
@@ -555,7 +555,7 @@ Needed by 1 paper (not checked):
 Also: Chart at infinity; Asymptotically flat coordinate chart; Asymptotically Euclidean end.  
 An end E of a Riemannian n-manifold (M,g), n≥3, is asymptotically flat of order σ>0 with k derivatives if there is a diffeomorphism (chart at infinity) Φ:E→R^n∖B̄_R onto the complement of a closed ball in which |∂^l(g_ij−δ_ij)(x)|≤C|x|^{−σ−|l|} for all multi-indices |l|≤k. The usual convention for mass is σ>(n−2)/2 and k=2; the chart is part of the data, and weighted Hölder or Sobolev decay is also used.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [PositiveMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Conghan Dong, Antoine Song, *Stability of Euclidean 3-space for the positive mass theorem*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01302-z): as Asymptotically flat end (n=3, σ>1/2, k=2, chart onto R³ minus the closed unit ball; containment up to enlarging the compact set)
@@ -566,7 +566,7 @@ Also: AF manifold; Asymptotically Euclidean manifold.
 A complete connected Riemannian n-manifold (M,g), n≥3, is asymptotically flat (of order σ, with k derivatives) if the complement of some compact set is a finite disjoint union of asymptotically flat ends. For the ADM mass one usually also requires σ>(n−2)/2 and integrable scalar curvature; orientability, regularity and the number of ends are specified separately.
 
 Built on: Asymptotically flat end; Scalar curvature.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [PositiveMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Conghan Dong, Antoine Song, *Stability of Euclidean 3-space for the positive mass theorem*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01302-z): as Asymptotically flat manifold (smooth orientable connected 3-manifolds, σ>1/2, k=2, scalar curvature in L¹, finitely many ends)
@@ -636,7 +636,7 @@ Also: Geometrically atoroidal 3-manifold; Homotopically atoroidal 3-manifold.
 A compact orientable irreducible 3-manifold M is (geometrically) atoroidal if every incompressible (π₁-injective) embedded torus in M is isotopic into a boundary component. It is homotopically atoroidal if every π₁-injective map of a torus is homotopic into ∂M, i.e. every Z² subgroup of π₁(M) is peripheral; the two notions can differ for some Seifert fibred manifolds.
 
 Built on: Essential surface.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GeometricTopology §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Atoroidal 3-manifold (compact orientable irreducible 3-manifolds with boundary, embedded π₁-injective tori isotopic into ∂M)
@@ -695,7 +695,7 @@ Also: A∞-bimodule; Yoneda module; Diagonal bimodule; Right A∞-module.
 A right A∞-module N over an A∞-category A assigns graded K-modules N(X) to objects and maps μ^{1|d}:N(X_d)⊗hom(X_{d−1},X_d)⊗…⊗hom(X_0,X_1)→N(X_0)[1−d] satisfying the module A∞-equations, equivalently an A∞-functor from A^{op} to chain complexes; left modules and A–B-bimodules are analogous. Examples are the Yoneda modules hom(−,L), hom(L,−) and the diagonal bimodule hom(−,−); modules form a dg category.
 
 Built on: A∞-category.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DGAInfinity §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as A∞-module (right/left modules and bimodules over the Fukaya category, Yoneda and diagonal bimodules)
@@ -717,7 +717,7 @@ Needed by 1 paper (not checked):
 Also: BCH group; Simply connected nilpotent Lie group; Exponential group of a nilpotent Lie algebra.  
 For a finite-dimensional real nilpotent Lie algebra g, the Baker–Campbell–Hausdorff series v·w=v+w+½[v,w]+(1/12)([v,[v,w]]+[w,[w,v]])+… is a finite polynomial and makes the set g a simply connected nilpotent Lie group, with identity 0, inverse −v and Lie algebra g. Its exponential map is the identity, and every Lie subalgebra is a closed connected subgroup.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [LieGroups §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (same); [ScatteringDiagrams §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Omar Mohsen, *Tangent groupoid and tangent cones in sub-Riemannian geometry*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0013): as Baker-Campbell-Hausdorff group of a nilpotent Lie algebra (sign convention v+w−½[v,w]+… (Lie algebra as right-invariant fields))
@@ -751,7 +751,7 @@ Needed by 1 paper (not checked):
 Also: Tree of a graph of groups.  
 For a graph of groups with fundamental group G (e.g. an amalgam or HNN extension), the Bass–Serre tree has vertices the cosets gG_v of vertex groups and edges the cosets gG_e of edge groups, with incidences given by the edge monomorphisms; G acts by left translation without inversions with quotient the underlying graph. For G=H*_ψ with tAt⁻¹=B, vertices are G/H, edges G/A, and gA joins gH to gt⁻¹H.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [FreeGroupsAndLimitGroups §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Marco Linton, *One-relator hierarchies*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0040): as Bass–Serre tree (HNN extensions)
@@ -774,7 +774,7 @@ Also: Density of states function; Bergman density function; Distortion function.
 For a compact complex space with a Hermitian holomorphic line bundle (L,h) and a volume measure dV, the Bergman kernel function of L^k is ρ_k(x)=Σ_j|s_j(x)|²_{h^k} for an L²(h^k,dV)-orthonormal basis (s_j) of H⁰(X,L^k); it equals sup{|s(x)|²_{h^k}: ‖s‖_{L²}=1}, hence is independent of the basis and invariant under constant rescaling of h.
 
 Built on: Holomorphic section; Hermitian metric on a complex vector bundle; Riemannian area measure of a rectifiable set.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SingularHermitianMetricsAndL2Methods §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower); [SlopesOfHermitianVectorBundles §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SlopesOfHermitianVectorBundles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Density of states (metric of curvature kω, volume induced by kω)
@@ -926,7 +926,7 @@ Needed by 1 paper (not checked):
 Also: A(Z); Torus algebra; Bordered strands algebra.  
 To a pointed matched circle Z Lipshitz–Ozsváth–Thurston associate a differential graded F₂-algebra A(Z), a subalgebra of a strands algebra, with idempotent subalgebra I. For the genus-one (torus) case the relevant summand is the torus algebra: the F₂ path algebra of the quiver with vertices ι₀,ι₁, arrows ρ₁,ρ₃ from 0 to 1 and ρ₂ from 1 to 0, modulo ρ₂ρ₁=ρ₃ρ₂=0, with zero differential and basis ι₀,ι₁,ρ₁,ρ₂,ρ₃,ρ₁₂,ρ₂₃,ρ₁₂₃.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Torus algebra (torus algebra, left-to-right multiplication convention)
@@ -936,7 +936,7 @@ Needed by 1 paper (not checked):
 A bordered Heegaard diagram is a compact oriented surface Σ of genus g with one boundary component, g pairwise disjoint β-circles in its interior, g−k α-circles and 2k properly embedded α-arcs, all α's pairwise disjoint, such that Σ∖α and Σ∖β are connected, with a basepoint on ∂Σ away from the arcs; the arc endpoints form a pointed matched circle parametrizing the boundary of the represented bordered three-manifold. Admissibility asks every nonzero provincial (or all) periodic domain to have positive and negative coefficients.
 
 Built on: Heegaard diagram; Bordered three-manifold; Domain of a Whitney polygon.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Bordered Heegaard diagram (torus boundary: k=1, two α-arcs and g−1 α-circles)
@@ -947,7 +947,7 @@ Also: CFD-hat; Type D bordered invariant; ĈFD(Y).
 For a bordered three-manifold Y with an admissible bordered Heegaard diagram, ĈFD(Y) is the type D structure over A(−Z) generated by bordered Heegaard Floer generators, whose δ¹ counts rigid bordered pseudoholomorphic curves weighted by the algebra elements of their ordered east-infinity Reeb-chord sequences. Its homotopy class is an invariant of the bordered manifold.
 
 Built on: Bordered three-manifold; Bordered Heegaard diagram; Type D structure; Heegaard Floer generator; Reeb chord; Pseudoholomorphic curve count.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HeegaardFloer §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Bordered Heegaard Floer invariant (torus boundary, hat version over F₂)
@@ -957,7 +957,7 @@ Needed by 1 paper (not checked):
 Also: Riemann surface with boundary; Compact Riemann surface with boundary; Domain curve.  
 A bordered Riemann surface is a compact, possibly disconnected, smooth oriented surface S with (possibly empty) boundary together with a complex structure j on TS; equivalently it has an atlas of charts into the closed upper half-plane with holomorphic transition maps, real on the boundary. Its components are its connected components, and its topological type is recorded by genus, number of boundary circles and Euler characteristic.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [PseudoholomorphicCurveAnalysis §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (wider); [PseudoholomorphicCurveAnalysis §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (wider).  
 Needed by 1 paper (not checked):
 
 - [Tobias Ekholm, Vivek Shende, *Skeins on branes*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.30): as Bordered Riemann surface (compact, possibly disconnected domains of open holomorphic curves)
@@ -992,7 +992,7 @@ Also: Boundary sum; ♮-sum.
 For compact connected manifolds M₁,M₂ of the same dimension n with nonempty boundary, the boundary connected sum M₁♮M₂ is obtained by identifying an (n−1)-disk in ∂M₁ with one in ∂M₂ (orientation-reversingly for oriented manifolds), equivalently by attaching a one-handle D¹×D^(n−1) joining the two boundaries, and smoothing corners. Its diffeomorphism type depends on the chosen boundary components and orientations, not on the disks.
 
 Built on: Handle attachment.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricTopology §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider); [GeometricTopology §1.7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §Basis, orientation and boundary sums](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Boundary connected sum (compact manifolds with unknotted, disjoint attaching handles in the embedded setting)
@@ -1129,7 +1129,7 @@ Also: Woronowicz transform; z-transform.
 For a regular self-adjoint operator D on a Hilbert C*-module (or Hilbert space), its bounded transform is F_D=D(1+D²)^{−1/2}, the image of t↦t(1+t²)^{−1/2} under the functional calculus; it is adjointable, self-adjoint and of norm at most one. When D has compact resolvent, as for elliptic operators on closed manifolds with finitely generated projective coefficients, F_D²−1 is compact and F_D is Fredholm in the Hilbert-module sense.
 
 Built on: Regular operator on a Hilbert C*-module; Functional calculus of a regular self-adjoint operator; Fredholm operator on a Hilbert C*-module.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [HilbertModules §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (wider); [OperatorKTheory §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (same); [NoncommutativeGeometry §N5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Bounded transform (closed-manifold Dirac operators, Clifford-linear)
@@ -1152,7 +1152,7 @@ Also: Critical order of a pseudoholomorphic map.
 At an isolated critical point z of a nonconstant pseudoholomorphic map, its branch order is the positive vanishing order of du as a section of Hom_C(TΣ,T_u), where T_u is the extended tangent line. Locally the leading nonconstant term has order ℓ+1 when the branch order is ℓ.
 
 Built on: Generalized normal bundle of a pseudoholomorphic curve.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [AnalyticStableMaps §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same); [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (same).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Critical order of a pseudoholomorphic map (closed curves and branched covers)

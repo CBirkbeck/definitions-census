@@ -119,7 +119,7 @@ Also: Divided-power envelope; PD envelope.
 For an ideal I in a ring A, its divided power envelope is an initial A-algebra D equipped with a divided power ideal J containing the image of I. In a relative version the divided powers must extend prescribed divided powers on the base, and completion, when desired, is performed after this universal construction.
 
 Built on: Divided power thickening.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [DerivedDeRhamCohomology §PD.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (same); [PadicPeriodRings §3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicPeriodRings) (narrower); [PadicComparisonForFunctorCohomology §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/PadicComparisonForFunctorCohomology) (narrower).  
 Needed by 34 papers (checked):
 
 - [Christophe Breuil, Eugen Hellmann, Benjamin Schraen, *A local model for the trianguline variety and applications*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Divided power envelope (relative envelope of ker(theta), compatible with divided powers on (p))
@@ -557,7 +557,7 @@ Also: Algebraic de Rham cohomology; Relative de Rham cohomology; Algebraic de Rh
 The de Rham complex of a morphism is Ω^• with Ω^i=∧^iΩ¹ and the exterior derivative extending the universal derivation and satisfying the graded Leibniz rule. Formal and analytic settings use continuous differentials, log settings use log differentials, and the overconvergent version applies j† to forms on a frame; all retain the form-degree filtration.
 
 Built on: Kähler differential; Overconvergent extension functor.  
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed.  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DerivedDeRhamCohomology §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [AdicSpacesPartIII §R3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [AdicSpacesPartIV §F1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [AdicSpacesPartIV §F1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [PadicDifferentialEquationsAndRigidCohomology §RD.4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower); [ComplexComparisonPartII §C5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
 Needed by 25 papers (checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2018)](https://www.numdam.org/volume/PMIHES_2018__128_/): as De Rham complex (ordinary, continuous formal and analytic differentials)
@@ -2763,7 +2763,7 @@ Also: Haar measure on a lattice quotient.
 For a lattice Γ in a locally compact group G, the quotient Haar measure is the G-invariant measure on G/Γ determined by Haar measure on G and counting measure on Γ through the quotient integration formula. Since its mass is finite and nonzero, it may be normalized to total mass one.
 
 Built on: Lattice in a locally compact group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [AnalyticNumberTheoryPartII §5.3k Quotient measures and the two quotient conventions.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartII) (narrower); [AdelicAlgebraicGroups §Layer 2: characters, quotient measures and Tamagawa measures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [CongruenceSpectralGap §0.1 Hyperbolic quotient measure](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CongruenceSpectralGap) (narrower).  
 Needed by 10 papers (checked):
 
 - [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Haar measure on a lattice quotient (probability Haar measure on G/Γ)
