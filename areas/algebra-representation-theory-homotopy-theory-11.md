@@ -109,7 +109,7 @@ For a multifusion category B, ΣB is the finite semisimple 2-category obtained b
 
 Built on: Fusion category; Module category over a monoidal category; Separable algebra object; Relative tensor product of module categories; Finite semisimple 2-category.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CategoricalOperatorAlgebras §CA3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (narrower).  
-Status of the work: planned for a new roadmap: monoidal and braided monoidal bicategories, duals and finite semisimple 2-categories.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Suspension of a fusion category (ΣB for a (braided) fusion or multifusion category B)
@@ -348,7 +348,7 @@ Also: Hopf algebra with completed coproduct; Topological bialgebra.
 A topological Hopf algebra is an algebra A with a topology or filtration (often from a grading) and a coproduct Δ: A → A ⊗̂ A into a completed tensor product, with counit and antipode satisfying the Hopf algebra axioms after completion; ordinary Hopf algebras are the case Δ(A) ⊆ A ⊗ A. Typical examples are quantum loop and quantum toroidal algebras with Drinfeld's coproduct, an infinite sum in the current generators.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [NonsymmetricTannakaReconstruction §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonsymmetricTannakaReconstruction); [AnabelianGeometryAndNonabelianChabauty §Completed path algebra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty); [AnabelianGeometryAndNonabelianChabauty §Word algebra and shuffle coordinates](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty).  
-Status of the work: planned for a new roadmap: topological Hopf algebras, Drinfeld–Yetter modules and the quantization of Lie bialgebras.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Andrei Neguț, *Category O for quantum loop algebras*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0062): as Hopf algebra (Hopf algebras whose coproduct lands in a completed tensor product (quantum loop and toroidal algebras))
@@ -636,7 +636,7 @@ In unary encoding a natural number a is written as a string of a copies of one s
 
 Built on: NP-hardness; #P-hardness.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: counting complexity: #P, parsimonious reductions, the polynomial hierarchy, and approximate counting and sampling.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as Unary encoding (unary encoding of triples of partitions)
@@ -819,7 +819,7 @@ Also: Abelian-by-finite group.
 A group is virtually abelian if it has an abelian subgroup of finite index, equivalently a normal abelian subgroup of finite index. More generally a group is virtually P if some finite-index subgroup has property P.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricTopology §8.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [FiniteGroupInvariants §10.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteGroupInvariants).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Martin R. Bridson, Alan W. Reid, Ryan Spitler, *Absolute profinite rigidity, direct products, and finite presentability*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0027): as Virtually abelian group (general)
@@ -896,7 +896,7 @@ In Bakalov–Kirillov's sense, a weakly ribbon category is a braided monoidal ca
 
 Built on: Grothendieck–Verdier category; Braided tensor category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Grothendieck–Verdier duality, weakly ribbon categories and modular functors.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as Weak ribbon structure (finite split semisimple categories, from modular functors)
@@ -1002,7 +1002,7 @@ For a finite arrangement of linear subspaces of P(V) and a building set B of it 
 
 Built on: Building set; Strict transform; Exceptional divisor; Projective space of a vector space.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MatroidZetaFunctions §Sources and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidZetaFunctions).  
-Status of the work: planned for a new roadmap: wonderful models of subspace arrangements: building sets and iterated blow-ups.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Wonderful compactification (sets B of linear subspaces of P(V) closed under intersection)
@@ -1026,7 +1026,7 @@ For a Hopf algebra B (or a topological Hopf algebra over k[[ℏ]]), a Yetter–D
 
 Built on: Topological Hopf algebra; Lie bialgebra; Topologically free module.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [NonsymmetricTannakaReconstruction §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonsymmetricTannakaReconstruction) (narrower).  
-Status of the work: planned for a new roadmap: topological Hopf algebras, Drinfeld–Yetter modules and the quantization of Lie bialgebras.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Admissible Drinfeld–Yetter module over a quantised universal enveloping algebra (admissible modules over the QUE algebra U_ℏ b_−, with right coaction and the paper's explicit compatibility)

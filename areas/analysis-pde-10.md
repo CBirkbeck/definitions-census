@@ -63,7 +63,7 @@ For a generalized indefinite string (L,ω,υ) and z∈C, a solution of −f″=z
 
 Built on: Generalized indefinite string; Local Sobolev space; Compactly supported Sobolev space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: canonical systems, Krein strings and their Weyl theory.  
+Status of the work: planned for a new roadmap: operator theory: canonical systems and Krein strings, and sectorial operators and analytic semigroups.  
 Needed by 1 paper (not checked):
 
 - [Jonathan Eckhardt, Aleksey Kostenko, *Trace formulas and inverse spectral theory for generalized indefinite strings*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01287-9): as Weak solution of the string equation (general z∈C)
@@ -122,7 +122,7 @@ For a density operator ρ with Husimi function u_ρ on the coherent-state parame
 
 Built on: Husimi function.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spin and SU(N) coherent states, Husimi functions and Wehrl-type entropies.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Fabio Nicola, Federico Riccardi, Paolo Tilli, *The Wehrl-type entropy conjecture for symmetric SU(N) coherent states: Cases of equality and stability*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0070): as Generalized Wehrl entropy (SU(N) coherent states, integral over SU(N) with Haar probability measure, general Φ)
@@ -156,7 +156,7 @@ For a canonical (or Schrödinger, Dirac) system with transfer matrix T(x,z) and 
 
 Built on: Canonical system; Möbius transformation; Riemann sphere.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
-Status of the work: planned for a new roadmap: canonical systems, Krein strings and their Weyl theory.  
+Status of the work: planned for a new roadmap: operator theory: canonical systems and Krein strings, and sectorial operators and analytic semigroups.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Weyl disk (general canonical system, Im z>0)
@@ -200,7 +200,7 @@ For a spatial connection a and an adjoint-valued electric one-form e, the source
 
 Built on: Covariant derivative; Curvature form.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometricWaveEquations §Layer 11: the Yang–Mills equation at finite energy](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricWaveEquations) (narrower).  
-Status of the work: planned for a new roadmap: the hyperbolic Yang–Mills equation: initial data, the Gauss constraint and solitons.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Gauss constraint (initial data on R⁴)
@@ -233,7 +233,7 @@ A Yang–Mills soliton on Minkowski spacetime is a solution obtained, up to gaug
 
 Built on: Gauge equivalence; Lorentz boost; Yang–Mills connection; Yang–Mills energy.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: the hyperbolic Yang–Mills equation: initial data, the Gauss constraint and solitons.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Soliton (boosted harmonic connections on R⁴)
@@ -269,7 +269,7 @@ For a conformal net A and E=I₁∪I₂ the union of two intervals with disjoint
 
 Built on: Conformal net; Jones index.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: conformal nets on the circle, their representations and complete rationality.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Mu-index of a conformal net (general)

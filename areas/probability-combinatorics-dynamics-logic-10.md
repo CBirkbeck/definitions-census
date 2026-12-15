@@ -86,7 +86,7 @@ Also: planar.
 A topological space is planar if it admits a topological embedding into the Euclidean plane ℝ². Using the 2-sphere instead changes the notion only for spaces homeomorphic to S² itself.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Planar space (general)
@@ -207,7 +207,7 @@ A Polish cochain complex is a ℤ-indexed sequence of Polish abelian groups Cⁿ
 
 Built on: Polishable subgroup.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Polish cochain complex (general)
@@ -218,7 +218,7 @@ Also: Polishable group; Polishable normal subgroup.
 A subgroup N of a Polish group G is Polishable if N admits a Polish group topology whose Borel sets are exactly the Borel subsets of G contained in N, equivalently a Polish group topology making the inclusion N→G continuous; such a topology is unique. It may be strictly finer than the subspace topology, so N need not be closed, but it is Borel in G.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Polishable subgroup (general)
@@ -240,7 +240,7 @@ For m≥1, Σᵖ_m is the class of languages L with x∈L iff ∃y₁∀y₂…Q
 
 Built on: Complexity class P; Complexity class NP.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: counting complexity: #P, parsimonious reductions, the polynomial hierarchy, and approximate counting and sampling.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Swee Hong Chan, Igor Pak, *Equality cases of the Alexandrov–Fenchel inequality are not in the polynomial hierarchy*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.20): as Polynomial hierarchy level (the levels Σᵖ_m); Polynomial hierarchy (the union PH and its collapse to a finite level)
@@ -354,7 +354,7 @@ The prime form of a compact Riemann surface is E(x,y)=θ[δ](∫_x^y ω)/(h_δ(x
 
 Built on: Theta function with half-integer characteristic; Holomorphic half-order differential; Abel–Jacobi map.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: theta functions and the prime form of a compact Riemann surface.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Prime form (expressed in the paper’s trivializations)
@@ -491,7 +491,7 @@ An area- and orientation-preserving diffeomorphism (or homeomorphism) of an annu
 
 Built on: Symplectomorphism.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: rotation sets, topological horseshoes, separatrices and pseudo-rotations of surface homeomorphisms.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Pierre Berger, *Analytic pseudo-rotations*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.3): as Pseudo-rotation (analytic, on the cylinder/annulus and the sphere)
@@ -571,7 +571,7 @@ A quantum circuit on m qubits is a finite sequence of gates from a fixed gate se
 
 Built on: Qubit; Quantum gate; Computational-basis measurement.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: randomized and quantum computation: probabilistic and oracle machines, quantum gates and circuits.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Cédric Pilatte, *Unconditional correctness of recent quantum algorithms for factoring and computing discrete logarithms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10023): as Quantum circuit (uniform families indexed by bit length n, with measurement); Gate complexity of a quantum circuit (its size: number of elementary gates as a function of n); Space complexity of a quantum circuit (its width: total number of qubits including ancillas as a function of n)
@@ -583,7 +583,7 @@ A quantum gate on an n-qubit register is a unitary operator acting as U⊗I, for
 
 Built on: Qubit.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [QuantumOptimization §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumOptimization).  
-Status of the work: planned for a new roadmap: randomized and quantum computation: probabilistic and oracle machines, quantum gates and circuits.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Cédric Pilatte, *Unconditional correctness of recent quantum algorithms for factoring and computing discrete logarithms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10023): as Quantum gate (fixed finite universal gate set on 1–3 qubits)
@@ -595,7 +595,7 @@ For γ∈(0,2] and Q=2/γ+γ/2, a γ-quantum surface is an equivalence class of 
 
 Built on: Liouville quantum gravity measure; Gaussian free field.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Quantum surface (general, including beaded surfaces)
@@ -607,7 +607,7 @@ Fix γ∈(0,2) and Q=2/γ+γ/2. For α<Q, the (thick) α-quantum wedge is the do
 
 Built on: Quantum surface; Gaussian free field; Brownian motion; Bessel process; Circle average of a distribution.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Quantum wedge (thick and thin wedges; weights 3γ²/2−2 and 2−γ²/2 used for the cut-point measure)
@@ -739,7 +739,7 @@ Let B be the Bruhat–Tits building of PGL_m(F), F a nonarchimedean local field 
 
 Built on: Bruhat–Tits building of PGL_n; Quotient of a simplicial complex by a group action; Gaussian binomial coefficient.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [IharaZetaFunction §5.3 Ramanujan graphs and the Riemann hypothesis](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IharaZetaFunction) (narrower).  
-Status of the work: planned for a new roadmap: high-dimensional expanders: weighted complexes, local spectral expansion, coboundary and cosystolic expansion.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Ramanujan complex (type Ã_{m−1}, colour adjacency operators, explicit joint spectrum; m = d + 2 in the instance)
@@ -795,7 +795,7 @@ For a parabolic limit point p of a discrete group Γ of isometries of a rank one
 
 Built on: Parabolic limit point; Critical exponent of a discrete group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: discrete subgroups of semisimple Lie groups: growth, limit cones and random subgroups.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Rank of a parabolic fixed point (2δ_{Γ_p}; k_max and k_min over the cusps of Γ)
@@ -862,7 +862,7 @@ RCA₀ is the subsystem of second-order arithmetic whose axioms are the basic ax
 
 Built on: Language of second-order arithmetic.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Recursive Comprehension RCA0 (base theory of the instance's results)
@@ -885,7 +885,7 @@ For a compact Riemann surface R with antiholomorphic involution τ, the real ova
 
 Built on: Antiholomorphic involution.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: real algebraic curves and real Riemann surfaces.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Real oval (M-curves, with a distinguished oval X₀)
@@ -931,7 +931,7 @@ The realization space of a matroid M over a field K is its thin Schubert cell mo
 
 Built on: Thin Schubert cell.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Rescaling class (strong and weak versions over tracts; also the analogous quotient of Lorentzian polynomials with support J)
@@ -954,7 +954,7 @@ An ordinal α is recursive if it is the order type of a well-ordering of a subse
 
 Built on: Decidable decision problem.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Recursive ordinal (ordinals given by recursive (in x) well-orderings, assumed provably well-founded where used)
@@ -1108,7 +1108,7 @@ For a matroid M of rank k on E and a stressed flat F of rank r, the relaxation o
 
 Built on: Stressed flat.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: matroid base polytopes, weak maps, valuative invariants and relaxations.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Relaxation of a stressed flat (single stressed flats and Γ-orbits of them)

@@ -338,7 +338,7 @@ Also: A_Q(R^n); Unordered Q-tuples; Almgren's space of Q-valued points; Unordere
 For Q≥1, A_Q(R^n) is the set of sums T=Σ_{i=1}^Q[[P_i]] of Q Dirac masses at points P_i∈R^n, i.e. (R^n)^Q modulo permutations, with the metric G(T,S)=min_σ(Σ_i|P_i−S_{σ(i)}|²)^{1/2} over permutations σ of {1,…,Q}. It is a complete metric space, bi-Lipschitz embeddable in a Euclidean space (Almgren).
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 3 papers (not checked):
 
 - [Jonas Hirsch, Luca Spolaor, *Dimension of the singular set for 2-valued stationary Lipschitz graphs*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0060): as Space of Q-points A_Q(R^n) (Q=2)
@@ -802,7 +802,7 @@ For a closed oriented Riemannian 3-manifold with Spinᶜ structure and a referen
 
 Built on: Seiberg–Witten configuration space; Dirac operator; Gauge group; Determinant line of a Spinᶜ structure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Monopole Floer Homology.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 2 papers (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Chern–Simons–Dirac functional (Kronheimer–Mrowka normalization, lifted to the blown-up configuration space with perturbations)
@@ -862,7 +862,7 @@ Fix a cycle space with a specified class λ∈H¹(Z;Z₂); a continuous map Φ:X
 
 Built on: Cubical complex; Integral cycle space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: min-max theory of minimal hypersurfaces: cycle spaces, sweepouts and widths.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 2 papers (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Cohomological sweepout (finite cubical parameter domains, k≥1)

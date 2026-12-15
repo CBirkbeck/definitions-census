@@ -101,7 +101,7 @@ A circle is inscribed in a convex polygon (an incircle) if it lies in the polygo
 
 Built on: Convex polygon.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [David Kalaj, Petar Melentijević, *Gaussian Curvature Conjecture For Minimal Graphs*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0034): as Incircle (convex quadrilaterals, via Pitot’s condition)
@@ -167,7 +167,7 @@ The ellipsoid embedding function c_X of a symplectic 4-manifold has an infinite 
 
 Built on: Ellipsoid embedding function; Full filling.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Infinite staircase (rigid del Pezzo surfaces); Outer corner of a staircase (outer corners); Inner corner of a staircase (inner corners); Accumulation point of a staircase (accumulation point)
@@ -248,7 +248,7 @@ An Artin group has the intersection property for parabolic subgroups if the inte
 
 Built on: Parabolic subgroup of an Artin group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Artin groups: parabolic subgroups, Garside structures and the K(π,1) property.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Jingyin Huang, *Labeled four cycles and the \(K(\pi ,1)\)-conjecture for Artin groups*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01294-w): as Intersection property of parabolic subgroups (hypothesis of the instance's corollary)
@@ -330,7 +330,7 @@ For a holomorphic germ f:(C^{n+1},0)→(C,0) with f(0)=0, df(0)=0 and df≠0 on 
 
 Built on: Complex analytic space.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AlgebraicTopologyPartII §4.2 Tame fibre bouquet theorem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII).  
-Status of the work: planned for a new roadmap: topology of complex singularities: isolated hypersurface singularities, Milnor fibrations and links.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Isolated hypersurface singularity (n=2: surface singularities in C³)
@@ -364,7 +364,7 @@ An iterated fibration structure on a compact manifold with corners M with bounda
 
 Built on: Manifold with corners; Boundary hypersurface of a manifold with corners.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: manifolds with fibred corners, quasi-fibred boundary structures and their stratified spaces.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Iterated fibration structure (general)
@@ -388,7 +388,7 @@ For a quiver with potential (Q,W), the Jacobian algebra P(Q,W) is the quotient o
 
 Built on: Quiver with potential; Cyclic derivative; Completed path algebra.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Jacobian algebra (general, over C)
@@ -412,7 +412,7 @@ An Artin group A_S, or its Coxeter matrix, satisfies the K(π,1)-conjecture if t
 
 Built on: Complexified reflection arrangement complement; Aspherical space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Artin groups: parabolic subgroups, Garside structures and the K(π,1) property.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Jingyin Huang, *Labeled four cycles and the \(K(\pi ,1)\)-conjecture for Artin groups*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01294-w): as K(π,1)-conjecture for an Artin group (general Coxeter matrices)
@@ -643,7 +643,7 @@ Let L be an embedded exact Lagrangian surface in a symplectic 4-manifold, and D 
 
 Built on: Exact Lagrangian filling; Hamiltonian isotopy; Weinstein neighbourhood; Generalized Dehn twist.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Legendrian links in ℝ³, the Chekanov–Eliashberg algebra and exact Lagrangian fillings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Lagrangian disk surgery (compressing disks of exact fillings in R⁴, with the induced γ-exchange of the other boundary curves)
@@ -758,7 +758,7 @@ For a chord-generic Legendrian link Λ⊂(R³,ξ_st) with base points, the Cheka
 
 Built on: Reeb chord; Maslov potential; Pseudoholomorphic curve count; Legendrian link; Legendrian isotopy.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Legendrian links in ℝ³, the Chekanov–Eliashberg algebra and exact Lagrangian fillings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Legendrian contact algebra (marked Legendrian links in R³ over Z with invertible marked-point variables)
@@ -974,7 +974,7 @@ For a complex analytic germ (V,0)⊂(C^N,0) of complex dimension n with at most 
 
 Built on: Complex analytic space; Contact structure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: topology of complex singularities: isolated hypersurface singularities, Milnor fibrations and links.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Link of a singularity (n=2: oriented 3-manifold links of isolated (normal) surface singularities with their canonical contact structures)
@@ -1131,7 +1131,7 @@ An Artin group A_S is locally reducible if every irreducible spherical standard 
 
 Built on: Parabolic subgroup of an Artin group; Coxeter diagram.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Artin groups: parabolic subgroups, Garside structures and the K(π,1) property.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Jingyin Huang, *Labeled four cycles and the \(K(\pi ,1)\)-conjecture for Artin groups*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01294-w): as Locally reducible Artin group (general)

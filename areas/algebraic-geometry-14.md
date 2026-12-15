@@ -42,7 +42,7 @@ A complete noetherian local domain R (of mixed characteristic, with absolute int
 
 Built on: Big Cohen–Macaulay algebra; Pure module homomorphism; Absolute integral closure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Weak BCM-regularity (complete local domains, all perfectoid BCM R⁺-algebras)
@@ -89,7 +89,7 @@ The wedge product of δ-forms is the graded-commutative bilinear product extendi
 
 Built on: δ-form; Polyhedral weight; Superform.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: superforms, supercurrents and δ-forms on tropical and Berkovich spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Wedge product of δ-forms (Euclidean, tropical and analytic δ-forms)
@@ -159,7 +159,7 @@ The (first) Whittaker coefficient of F∈D(Bun_G) is coeff(F)=C_dR(Bun_N^Ω, p^!
 
 Built on: Geometric Whittaker character; Exponential connection; Direct image of a D-module; Moduli stack of principal bundles; Spectral action; De Rham local system; Dimension of an algebraic stack.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: D-modules on loop groups and Bun_G: convolution and cuspidality.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Whittaker coefficient functor (primary coefficient with exp in degree −1 and final shift −dim Bun_N^Ω); Enhanced Whittaker coefficient functor (QCoh(LS_{G^∨})-linear lift coeff^enh (and the restricted variant))
@@ -204,7 +204,7 @@ For r≥2 and a=(a_1,…,a_n) with a_i∈{1,…,r−1}, Witten's class W^r_{g,n}
 
 Built on: Moduli space of r-spin curves; Euler class; Cohomological field theory; Moduli stack of stable curves; Gysin pushforward in cohomology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Bertrand Eynard, Elba Garcia-Failde, Alessandro Giacchetto, Paolo Gregori, Danilo Lewanski, *Resurgent large genus asymptotics of intersection numbers*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10037): as Witten r-spin class (primary fields labelled a_i∈{1,…,r−1})
@@ -216,7 +216,7 @@ For a complex manifold X, Ŵ_{T^*X} is the sheaf on T^*X of sections of Ê_{X×C
 
 Built on: Formal microdifferential operator; Projectivized cotangent bundle; Algebroid stack.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: microdifferential operators, quantized contact manifolds and microlocal modules.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as WKB-differential operator (formal Ŵ on T*X and its half-twisted version)
@@ -240,7 +240,7 @@ The Zariski topology on Bir(X) is the finest topology making every map ρ_θ:V�
 
 Built on: Algebraic family of birational transformations; Birational automorphism group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Cremona groups and automorphism groups of affine space: algebraic families, the Zariski topology and Borel subgroups.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Andriy Regeta, Christian Urech, Immanuel van Santen, *Group theoretical characterizations of rationality*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01348-7): as Zariski topology on the group of birational transformations (general)
@@ -285,7 +285,7 @@ On an open subset of R^r, a δ-form is a polyhedral current whose distributional
 
 Built on: Polyhedral current; Balancing condition; Supercurrent; Tropicalization map.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: superforms, supercurrents and δ-forms on tropical and Berkovich spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Euclidean δ-form (open subsets of R^r (Euclidean case))
@@ -297,7 +297,7 @@ For ε∈Q_{>0}, a prestable quasimap (C,p_1,…,p_n,f) with polarizing line bun
 
 Built on: Quasimap; Dualizing sheaf; Degree of a line bundle; Stable map.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: stable quasimaps to GIT quotients and their invariants.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Epsilon-stable quasimap (quasimaps to the rigidified sheaf stack with determinant polarization L_β)

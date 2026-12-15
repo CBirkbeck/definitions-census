@@ -160,7 +160,7 @@ For X⊂P^N and q general points x_1,…,x_q of X, the q-tangential projection i
 
 Built on: Linear projection; Embedded projective tangent space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: embedded projective varieties: minimal degree, Gauss maps and tangential projections.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Tangential projection (q=h−1 or r(h−1))
@@ -183,7 +183,7 @@ Under derived Satake, H^sph_x is identified with (sheared) IndCoh_{Nilp}((pt×_{
 
 Built on: Spherical Hecke category; Ind-coherent sheaf; Singular support of a coherent complex; Localization of an infinity-category; Langlands dual group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: D-modules on loop groups and Bun_G: convolution and cuspidality.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Tempered spherical ideal (the tempered monoidal ideal of H^sph_x and its projector); Anti-tempered object (anti-tempered subcategory of a spherical module category, e.g. D(Bun_G) and Shv_Nilp); Tempered category (tempered quotient C^temp=C/C^anti-temp, e.g. D(Bun_G)^temp)
@@ -294,7 +294,7 @@ Given a spectral curve (Σ,x,y,B) with simple ramification points α_i and local
 
 Built on: Spectral curve for topological recursion; Residue of a meromorphic differential; Meromorphic multidifferential.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Eynard–Orantin topological recursion (simple ramification points, stable (g,n), negative genus terms zero)
@@ -352,7 +352,7 @@ For a stacky fan (N,Σ,β), with Σ a simplicial fan in N_R and β:Z^n→N sendi
 
 Built on: Toric variety; Deligne–Mumford stack; Coarse moduli space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric stacks: stacky fans, Cox quotients, toric Deligne–Mumford stacks and virtual resolutions.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as Toric Deligne–Mumford stack of a stacky fan (data of a finite-index sublattice per cone, glued from quotient stacks of affine toric varieties by finite groups)
@@ -364,7 +364,7 @@ For a toric variety X_Σ (or a toric stack) and a positive integer ℓ, the tori
 
 Built on: Toric variety; Stacky fan; Toric stack.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AnalyticToricGeometryPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticToricGeometryPartII) (narrower).  
-Status of the work: planned for a new roadmap: toric stacks: stacky fans, Cox quotients, toric Deligne–Mumford stacks and virtual resolutions.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Andrew Hanlon, Jeff Hicks, Oleg Lazarev, *Resolutions of toric subvarieties by line bundles and applications*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.21): as Toric Frobenius morphism (toric stacks in characteristic zero)
@@ -388,7 +388,7 @@ For a stacky fan (Σ,β:L→N), let X_Σ be the normal toric variety of Σ with 
 
 Built on: Stacky fan; Toric variety; Quotient stack.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric stacks: stacky fans, Cox quotients, toric Deligne–Mumford stacks and virtual resolutions.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Andrew Hanlon, Jeff Hicks, Oleg Lazarev, *Resolutions of toric subvarieties by line bundles and applications*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.21): as Toric stack (general; smooth-chart hypothesis imposed separately)
@@ -513,7 +513,7 @@ For a CohFT Ω on (V,η) and T(z)∈z^2V[[z]], the translated CohFT is (TΩ)_{g,
 
 Built on: Cohomological field theory; Cotangent line class; Stabilization morphism; Cohomological Gysin map; Givental R-matrix action.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Translation action on a cohomological field theory (T∈u²V[[u]]; composites RTw applied to a topological field theory w)
@@ -525,7 +525,7 @@ The triangular (de Jonquières) subgroup of Aut(A^n) consists of the automorphis
 
 Built on: Ind-variety; Borel subgroup; Standard Borel subgroup of the Cremona group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Cremona groups and automorphism groups of affine space: algebraic families, the Zariski topology and Borel subgroups.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Andriy Regeta, Christian Urech, Immanuel van Santen, *Group theoretical characterizations of rationality*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01348-7): as Triangular subgroup of the automorphism group of affine space (general)
@@ -548,7 +548,7 @@ A family of tropical maps to a cone complex Σ over a cone ω consists of a fini
 
 Built on: Cone complex; Contact order.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: logarithmic Gromov–Witten theory: log curves, stable log maps and punctured maps.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Mark Gross, Bernd Siebert, *Intrinsic mirror symmetry*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1066): as Tropical map (families over a parameter cone with finite or infinite legs, target Σ(X))
@@ -698,7 +698,7 @@ For a smooth target X, a vector bundle E on X and a multiplicative characteristi
 
 Built on: Derived category; Euler class; Moduli stack of stable maps; Vector bundle; Virtual fundamental class.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Huai-Liang Chang, Shuai Guo, Jun Li, *Polynomial structure of Gromov–Witten potential of quintic 3-folds*, Annals of Mathematics 194 (2021), no. 3](https://doi.org/10.4007/annals.2021.194.3.1): as Twisted Gromov–Witten class (equivariant inverse-Euler quintic twists and Hodge-twisted point theory)
@@ -961,7 +961,7 @@ A nondegenerate irreducible projective variety X⊂P^N always satisfies deg X≥
 
 Built on: Projective degree; Nondegenerate projective variety.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: embedded projective varieties: minimal degree, Gauss maps and tangential projections.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Variety of minimal degree (general)
@@ -973,7 +973,7 @@ An embedded variety X⊂P^N has nondegenerate Gauss map if its Gauss map, sendin
 
 Built on: Gauss map; Embedded projective tangent space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: embedded projective varieties: minimal degree, Gauss maps and tangential projections.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Alex Massarenti, Massimiliano Mella, *Bronowski’s conjecture and the identifiability of projective varieties*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2023-0072): as Nondegenerate Gauss map (characteristic zero)
@@ -1076,7 +1076,7 @@ For a smooth toric variety X with Cox ring S and irrelevant ideal B, and a finit
 
 Built on: Cox ring; Irrelevant ideal; Sheafification of a Cox-graded module; Saturation of a module with respect to an ideal.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric stacks: stacky fans, Cox quotients, toric Deligne–Mumford stacks and virtual resolutions.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Andrew Hanlon, Jeff Hicks, Oleg Lazarev, *Resolutions of toric subvarieties by line bundles and applications*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.21): as Virtual resolution (Pic(X)-graded free Cox-ring complexes on toric varieties and stacks)
@@ -1111,7 +1111,7 @@ For an n-dimensional normal singularity x∈X and a real valuation v centered at
 
 Built on: Valuation ideal; Center of a valuation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: algebraic K-stability: test configurations and log Fano cones.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Volume of a valuation (valuations centered at a closed point of a normal variety)

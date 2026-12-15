@@ -67,7 +67,7 @@ For matroids M on E and M′ on E′, a bijection φ: E → E′ is a weak map M
 
 Built on: Matroid base polytope.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: matroid base polytopes, weak maps, valuative invariants and relaxations.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Weak map (rank-preserving bijective weak maps)
@@ -111,7 +111,7 @@ For a finite pure d-dimensional simplicial complex X and −1 ≤ k ≤ d, the n
 
 Built on: Pure simplicial complex; Simplicial cochain complex.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: high-dimensional expanders: weighted complexes, local spectral expansion, coboundary and cosystolic expansion.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Weighted Hamming norm (general: normalized facet-count weights, total weight 1 in each dimension including the empty face); Coset norm (the induced coset norm ‖f + W‖ for W = B^k or Z^k)
@@ -235,7 +235,7 @@ The Zarankiewicz number z(m, n; s, t) is the maximum number of edges in a bipart
 
 Built on: Part-preserving subgraph containment.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: extremal graph theory: Zarankiewicz numbers and Sidorenko's property.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Boris Bukh, *Extremal graphs without exponentially small bicliques*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0043): as Zarankiewicz number (general)
@@ -247,7 +247,7 @@ For a finite subset X of an abelian group and a multiset M of positive integers 
 
 Built on: Zero-sum set.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: sequencings, Latin transversals and zero-sum partitions of finite groups.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Alp Müyesser, Alexey Pokrovskiy, *A random Hall-Paige conjecture*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01328-x): as Zero-sum M-partition (X = G ∖ {0} for a finite abelian group G)
@@ -306,7 +306,7 @@ A β-model is an ω-model of second-order arithmetic, identified with a set M �
 
 Built on: Language of second-order arithmetic.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as β-model (β-models of Π¹_{m+1}-MI containing a given real)

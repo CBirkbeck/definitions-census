@@ -240,7 +240,7 @@ For a punctured (or log) map f:C°→X over W and a marked or punctured point x 
 
 Built on: Punctured map; Tropicalization of a log scheme.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: logarithmic Gromov–Witten theory: log curves, stable log maps and punctured maps.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Mark Gross, Bernd Siebert, *Intrinsic mirror symmetry*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1066): as Contact order (marks with nonnegative and punctures with possibly negative contact; global orders under global generation)
@@ -355,7 +355,7 @@ An object F of D(Bun_G), or of another sheaf category on Bun_G, is cuspidal if i
 
 Built on: Geometric constant term functor; D-module; Moduli stack of principal bundles.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: D-modules on loop groups and Bun_G: convolution and cuspidality.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Cuspidal D-module (D-modules on Bun_G)
@@ -424,7 +424,7 @@ For a smooth Legendrian Λ⊂P^*X with homogeneous lift γ:Λ̃→Λ and a coher
 
 Built on: Kashiwara–Malgrange filtration; Sheaf of twisted differential operators; Regular holonomic microdifferential module; Symplectization; Legendrian submanifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: microdifferential operators, quantized contact manifolds and microlocal modules.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Microlocalization of a microdifferential module (general, as in the instance)
@@ -939,7 +939,7 @@ For a G-equivariant vector bundle V of rank r on X, its elliptic Chern class is 
 
 Built on: Equivariant elliptic cohomology; Equivariant vector bundle.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: GKM graphs, generalized splines and equivariant elliptic cohomology of torus actions.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Elliptic Chern class (equivariant bundles on bow varieties)
@@ -973,7 +973,7 @@ For an equivariant vector bundle V of rank r, Θ(V)=c(V)^*O(D), where c(V) is th
 
 Built on: Elliptic Chern class; Equivariant K-theory; Jacobi theta function.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: GKM graphs, generalized splines and equivariant elliptic cohomology of torus actions.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Thom sheaf (general)
@@ -997,7 +997,7 @@ Two germs of analytic subsets (V,0),(W,0)⊂(C^n,0) have the same embedded topol
 
 Built on: Complex analytic subset.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: topology of complex singularities: isolated hypersurface singularities, Milnor fibrations and links.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Javier Fernández de Bobadilla, Tomasz Pełka, *Symplectic monodromy at radius zero and equimultiplicity of $\mu $-constant families*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.4): as Embedded topological type (hypersurface zero-set germs)
@@ -1086,7 +1086,7 @@ For a fixed elliptic curve E and a torus T (or a reductive or compact group G), 
 
 Built on: Elliptic curve; Algebraic torus; Group scheme action; Equivariant cohomology; Invertible sheaf.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: GKM graphs, generalized splines and equivariant elliptic cohomology of torus actions.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Equivariant elliptic cohomology (torus and GL(n), GKM-type description for varieties with finitely many fixed points)

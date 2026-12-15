@@ -254,7 +254,7 @@ For n≥1, the refined Swan conductor maps gr_n H^q(K) to (m_K^{−n}/m_K^{−n+
 
 Built on: Kato ramification filtration; Kähler differential; Logarithmic differential boundary map; Canonical lifting in Kato cohomology; Nearby-cycle cohomology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Kato's ramification theory: the Swan filtration on the Galois cohomology of henselian discretely valued fields.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Martin Bright, Rachel Newton, *Evaluating the wild Brauer group*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-2): as Refined Swan conductor (Kato higher-cohomology conductor with coordinates [alpha,beta]_{pi,n})

@@ -21,7 +21,7 @@ For a smooth projective variety X_K over K=C((t)) with trivial canonical bundle 
 
 Built on: Log discrepancy; Dual complex; Berkovich analytification; Divisorially log terminal pair.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: superforms, supercurrents and δ-forms on tropical and Berkovich spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Yang Li, *Intermediate complex structure limit for Calabi-Yau metrics*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-024-01314-9): as Essential skeleton (Calabi–Yau degenerations, normalised minimum weight 0; Sk(X) a single m-simplex)
@@ -33,7 +33,7 @@ For a self-adjoint elliptic operator A (on a closed manifold, or with self-adjoi
 
 Built on: Elliptic differential operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Atiyah–Patodi–Singer index theory: eta invariants, spectral boundary conditions and the odd signature operator.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Eta invariant (Dirac and odd signature operators and their APS realizations)
@@ -45,7 +45,7 @@ A Euclidean Coxeter complex is a pair (E,W_aff) of a finite-dimensional Euclidea
 
 Built on: Finite reflection group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ReductiveGroupsPartII §The affine Weyl group.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
-Status of the work: planned for a new roadmap: chamber complexes, Coxeter complexes and Tits buildings, spherical and Euclidean.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Stephan Stadler, *CAT(0) spaces of higher rank II*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01230-4): as Euclidean Coxeter model (translation group possibly all of E)
@@ -207,7 +207,7 @@ On finite varifolds over a compact Riemannian manifold, the bounded-Lipschitz di
 
 Built on: Flat norm; Set of finite perimeter; Varifold.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [MathematicalStatisticsHigherOrderAndResampling §1.2 The bounded Lipschitz distance](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsHigherOrderAndResampling) (narrower).  
-Status of the work: planned for a new roadmap: min-max theory of minimal hypersurfaces: cycle spaces, sweepouts and widths.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as F-metric (compact ambient manifold, integral mod-two cycles and sets)
@@ -286,7 +286,7 @@ The smooth valuations on an n-manifold carry a decreasing filtration V^∞(M)=W�
 
 Built on: Smooth valuation on a manifold; Homogeneous valuation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: smooth valuations on manifolds, normal cycles and Crofton formulas.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Valuation filtration (only the first piece W₁)
@@ -734,7 +734,7 @@ A domain E (an ellipsoid, or a disjoint union of balls for a full packing) fully
 
 Built on: Ellipsoid embedding function; Symplectomorphism; Symplectic ellipsoid.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Full filling (ellipsoids in symplectic 4-manifolds)
@@ -859,7 +859,7 @@ For an Artin group A_S of spherical type (W_S finite), the Garside element Δ_S 
 
 Built on: Coxeter diagram.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometricTopology §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
-Status of the work: planned for a new roadmap: Artin groups: parabolic subgroups, Garside structures and the K(π,1) property.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Jingyin Huang, *Labeled four cycles and the \(K(\pi ,1)\)-conjecture for Artin groups*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01294-w): as Garside element (spherical standard parabolic subgroups)
@@ -1062,7 +1062,7 @@ For a normal complex surface singularity (V,0) and a resolution π:Ṽ→V of a 
 
 Built on: Resolution of singularities; Complex analytic space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: topology of complex singularities: isolated hypersurface singularities, Milnor fibrations and links.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Geometric genus (isolated normal surface singularities; the case p_g=1)

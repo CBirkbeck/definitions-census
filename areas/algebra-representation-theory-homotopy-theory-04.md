@@ -686,7 +686,7 @@ A braided monoidal bicategory is a monoidal bicategory with a pseudonatural adjo
 
 Built on: Monoidal bicategory.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: monoidal and braided monoidal bicategories, duals and finite semisimple 2-categories.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Braided monoidal bicategory (k-linear braided monoidal bicategories (braided fusion 2-categories))
@@ -698,7 +698,7 @@ A braided monoidal pseudofunctor between braided monoidal bicategories is a pseu
 
 Built on: Braided monoidal bicategory; Biequivalence.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: monoidal and braided monoidal bicategories, duals and finite semisimple 2-categories.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Braided monoidal pseudofunctor (braided monoidal 2-functors and braided equivalences)

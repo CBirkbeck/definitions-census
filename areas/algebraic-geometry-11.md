@@ -132,7 +132,7 @@ For a complex manifold (or smooth variety) X, P^*X=(T^*X∖0_X)/C^× is the bund
 
 Built on: Cotangent bundle; Projective bundle; Holomorphic contact manifold; Symplectization.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SchemeAndStackFoundations §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
-Status of the work: planned for a new roadmap: microdifferential operators, quantized contact manifolds and microlocal modules.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Projectivized cotangent bundle (complex manifolds, with canonical contact structure and the J^1X model)
@@ -247,7 +247,7 @@ Let C→W be a log curve whose log structure is M_C=M_{C,0}⊕_{O^×}P, with P t
 
 Built on: Log curve; Log structure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: logarithmic Gromov–Witten theory: log curves, stable log maps and punctured maps.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Mark Gross, Bernd Siebert, *Intrinsic mirror symmetry*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1066): as Puncturing (general)
@@ -336,7 +336,7 @@ Let X be a normal F-finite scheme of characteristic p and Δ an effective Q-divi
 
 Built on: Log pair.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: tight closure, Frobenius powers and F-singularities.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Christopher Hacon, Jakub Witaszek, *On the relative minimal model program for fourfolds in positive and mixed characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Relative pure F-regularity (relative pure global F-regularity with floor rounding and every sufficiently large e)
@@ -358,7 +358,7 @@ Also: Rational function field extension.
 A field extension E/F is purely transcendental if E=F(S) for some subset S⊂E algebraically independent over F (S possibly infinite), i.e. E is F-isomorphic to the fraction field of the polynomial ring F[x_s : s∈S]. Every extension has a transcendence basis S, but E is purely transcendental only when E equals F(S) for one such S.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [QuadraticFormInvariantsPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuadraticFormInvariantsPartII).  
-Status of the work: planned for a new roadmap: classes of field extensions: primary, purely transcendental and locally finite.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Purely transcendental extension (arbitrary, possibly infinite, transcendence bases)
@@ -370,7 +370,7 @@ For an equivariant map f:X→Y, pullback is the induced morphism E_G(X)→E_G(Y)
 
 Built on: Equivariant elliptic cohomology; Elliptic Thom sheaf.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: GKM graphs, generalized splines and equivariant elliptic cohomology of torus actions.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Tommaso Maria Botta, Richárd Rimányi, *Bow varieties: Stable envelopes and their 3d mirror symmetry*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0002): as Pushforward in elliptic cohomology (general, including restriction to fixed points)
@@ -507,7 +507,7 @@ A derived Artin stack locally of finite presentation over k is quasi-smooth if i
 
 Built on: Derived stack; Cotangent complex; Derived zero locus; Perfect complex; Perfect obstruction theory.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: derived algebraic stacks, cotangent complexes and quasi-smoothness.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Tudor Padurariu, Yukinobu Toda, *Quasi-BPS categories for K3 surfaces*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10021): as Quasi-smooth derived stack (derived Artin 1-stacks over C, amplitude including the automorphism direction)
@@ -554,7 +554,7 @@ For an affine variety W with a reductive group G and a character θ, or more gen
 
 Built on: Quotient stack; Algebraic stack.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: stable quasimaps to GIT quotients and their invariants.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Quasimap (maps from marked nodal curves to the rigidified sheaf stack Coh_r(S,v), generically in M(v))
@@ -566,7 +566,7 @@ For a quasimap target X, the C*-action on the genus-zero graph space (quasimaps 
 
 Built on: Virtual localization contribution; Evaluation map; Quasimap; Euler class.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: stable quasimaps to GIT quotients and their invariants.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as I-function (vertex function of the moduli of sheaves M(v), and the perverse version)
@@ -578,7 +578,7 @@ For a proper ε-stable quasimap moduli stack Q^ε_{g,n}(X,β) with its perfect o
 
 Built on: ε-stable quasimap; Virtual fundamental class; Evaluation map; Cotangent line class; Perfect obstruction theory; Gromov–Witten invariant.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
-Status of the work: planned for a new roadmap: stable quasimaps to GIT quotients and their invariants.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Denis Nesterov, *Quasimaps to moduli spaces of sheaves*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.3): as Descendant quasimap invariant (quasimaps to moduli of sheaves on a surface, including perverse (Q^♯) versions)
@@ -623,7 +623,7 @@ For r≥2, a KP tau function is r-reduced (a tau function of the r-th Gelfand–
 
 Built on: KP tau function; Sato Grassmannian.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: the KP hierarchy in Sato's formalism: Hirota equations and tau functions.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as r-KdV tau function (formal big-cell convention with ℏ-scaled times; strictly reduced after removing the exponential gauge)
@@ -765,7 +765,7 @@ A real algebraic curve, in the real-locus convention, is a real polynomial zero 
 
 Built on: Semialgebraic dimension.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [RealSurfacePeriodIndex §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex).  
-Status of the work: planned for a new roadmap: real algebraic curves and real Riemann surfaces.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [David Masser, Umberto Zannier, *Abelian varieties isogenous to no Jacobian*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.7): as Real algebraic curve (real algebraic subsets of the j-plane R²≅C)
@@ -810,7 +810,7 @@ Also: Reeb field; Reeb cone.
 For an affine variety X=Spec R with an effective action of an algebraic torus T having a unique fixed point (R=⊕_{α∈M}R_α with R_0=k), the Reeb cone t^+_R⊂N_R=Hom(G_m,T)⊗R consists of the ξ with ⟨α,ξ⟩>0 for every weight α with R_α≠0; its elements are Reeb vectors, each defining the valuation wt_ξ(Σf_α)=min{⟨α,ξ⟩:f_α≠0}. In Sasakian geometry the Reeb field J(r∂_r) of a Kähler cone metric corresponds to such ξ.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: algebraic K-stability: test configurations and log Fano cones.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Reeb vector (torus actions on affine cones with R_0=k; ξ_v from the real grading of gr_vR)
@@ -833,7 +833,7 @@ A coherent module M over E_X (or Ê_X) on P^*X is holonomic if its support is a 
 
 Built on: Microdifferential operator; Formal microdifferential operator; Coherent sheaf; Legendrian submanifold; Microdifferential algebroid.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: microdifferential operators, quantized contact manifolds and microlocal modules.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Regular holonomic microdifferential module (formal Ê_X and analytic E_X, descending to Ê_Y, E_Y on contact manifolds)
@@ -1036,7 +1036,7 @@ For a smooth proper curve X, a reductive group H and a sheaf theory with its cat
 
 Built on: De Rham local system; Local system; Derived stack; Quasi-coherent sheaf; Tensor product of presentable categories.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: D-modules on loop groups and Bun_G: convolution and cuspidality.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Restricted local-system prestack (LS^restr_{G^∨} via the Tannakian description; precise derived conditions left open in the input)
@@ -1083,7 +1083,7 @@ For an irreducible holomorphic symplectic manifold X of dimension 2n, the Rieman
 
 Built on: Beauville–Bogomolov–Fujiki form; Fujiki constant; Euler characteristic of a coherent sheaf; Todd class; Chern class.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: compact hyperkähler manifolds: the Beauville–Bogomolov–Fujiki form, deformation types and Lagrangian fibrations.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Olivier Debarre, Daniel Huybrechts, Emanuele Macrì, Claire Voisin, *Computing Riemann–Roch polynomials and classifying hyper-Kähler fourfolds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1016): as Huybrechts–Riemann–Roch polynomial (general 2n-folds, used for fourfolds)

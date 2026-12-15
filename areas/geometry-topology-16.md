@@ -320,7 +320,7 @@ A group G satisfies the Tits alternative if every subgroup is virtually solvable
 
 Built on: Virtually solvable group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AbelianSchemesAndArithmeticModuliPartII §B2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Camille Horbez, *The Tits alternative for the automorphism group of a free product*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01329-w): as Tits alternative (all subgroups, C = virtually solvable groups); Relative Tits alternative (relative to a specified class C, all subgroups)
@@ -376,7 +376,7 @@ A G₂-structure φ is torsion-free if ∇^{g_φ}φ=0; by Fernández–Gray this
 
 Built on: G₂-structure; Holonomy group; Levi-Civita connection.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Torsion-free G₂-structure (general)
@@ -387,7 +387,7 @@ A hypersymplectic triple ω on a 4-manifold X is torsion-free if d(Q^(ij)ω_j)=0
 
 Built on: Hypersymplectic structure; Definite triple of 2-forms.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Hongyi Liu, *A compactness theorem for hyperkähler 4-manifolds with boundary*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0037): as Torsion-free hypersymplectic triple (general)
@@ -587,7 +587,7 @@ A quiver with potential (Q,W) is trivial if W is cyclically equivalent to a line
 
 Built on: Quiver with potential; Cyclic derivative; Right-equivalence of quivers with potential.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Trivial quiver with potential (general)
@@ -634,7 +634,7 @@ Given ACyl Calabi–Yau threefolds V_± with K3 cross-sections Σ_± and a hyper
 
 Built on: Asymptotically cylindrical Calabi–Yau manifold; Hyper-Kähler rotation; Torsion-free G₂-structure; G₂-holonomy metric.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Rectangular twisted connected sum (rectangular case: trivial cyclic groups, angle π/2)
@@ -668,7 +668,7 @@ Also: Two-valued section; Section of E/{±1}; Z/2-valued 1-form.
 For a real vector bundle E with a fibre metric, a two-valued section is a section of the fibrewise quotient E/{±1}; on the complement of its zero set it is locally ±s for a nowhere-zero single-valued section s, and the sign ambiguity defines a Z/2 local system there. The fibres carry the distance d(±v,±w)=min{|v−w|,|v+w|}.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Siqi He, Richard Wentworth, Boyu Zhang, *\(\mathbb{Z}/2\) harmonic 1-forms, ℝ-trees, and the Morgan-Shalen compactification*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01425-5): as Two-valued section of the cotangent bundle (E=T*M over a closed Riemannian 3-manifold)
@@ -761,7 +761,7 @@ A family of locally finite measures μ_x indexed by X has no concentration of ma
 
 Built on: Mass of a current.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: min-max theory of minimal hypersurfaces: cycle spaces, sweepouts and widths.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as No concentration of mass (flat-continuous mod-two sweepout families)
@@ -863,7 +863,7 @@ For an L²-acyclic finite based free ZG-chain complex C_*, its universal L²-tor
 
 Built on: Weak Whitehead group; L²-acyclic; Cellular chain complex of the universal covering; Whitehead group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: L²-invariants of groups and complexes: L²-acyclicity and L²-torsion.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Universal L2-torsion (L²-acyclic groups with finite BG, independence of model when Wh(G)=0)
@@ -1038,7 +1038,7 @@ A group is virtually polycyclic if it has a polycyclic subgroup of finite index,
 
 Built on: Polycyclic group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Camille Horbez, *The Tits alternative for the automorphism group of a free product*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01329-w): as Virtually polycyclic group (general)
@@ -1049,7 +1049,7 @@ Also: Virtually soluble group; Solvable-by-finite group.
 A group is virtually solvable if it has a solvable subgroup of finite index, equivalently (taking the normal core) a solvable normal subgroup of finite index.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AbelianSchemesAndArithmeticModuliPartII §B2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII); [GeometricTopology §8.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [ArithmeticFuchsianGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticFuchsianGroups).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Camille Horbez, *The Tits alternative for the automorphism group of a free product*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01329-w): as Virtually solvable group (general)
@@ -1117,7 +1117,7 @@ Waldhausen's space T_∞ of tubes is a stabilized space of compact codimension-z
 
 Built on: Classifying space of a topological monoid; Stable J-homomorphism; Stable h-cobordism space; Homotopy fibration sequence.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: smoothing theory, pseudo-isotopies and stable h-cobordism spaces.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Thomas Kragh, *Generating functions in \(\mathbb{R}^{2n}\) and the Hatcher–Waldhausen map*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01428-2): as Waldhausen tube space (as the source of the Hatcher–Waldhausen map)

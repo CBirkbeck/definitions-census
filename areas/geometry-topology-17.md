@@ -208,7 +208,7 @@ In a Euclidean building, a Weyl sector with tip x is the image under a chart of 
 
 Built on: Euclidean Coxeter complex; Apartment of a Euclidean building.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ReductiveGroupsPartII §Apartments and the building axioms.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII).  
-Status of the work: planned for a new roadmap: chamber complexes, Coxeter complexes and Tits buildings, spherical and Euclidean.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Stephan Stadler, *CAT(0) spaces of higher rank II*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01230-4): as Weyl sector (sectors in apartments of metric Euclidean buildings)

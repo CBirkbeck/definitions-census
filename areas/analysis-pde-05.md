@@ -296,7 +296,7 @@ For a Brascamp–Lieb datum (B,c,Q), the Gaussian Brascamp–Lieb constant is th
 
 Built on: Brascamp–Lieb functional.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Brascamp–Lieb data, functionals and Gaussian constants.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Shohei Nakamura, Hiroshi Tsuji, *A generalized Legendre duality relation and Gaussian saturation*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01382-5): as Gaussian inverse Brascamp–Lieb constant (inverse (infimum) version I_g(n,c,Q) over anisotropic centered Gaussians, coordinate datum with c_i>0)
@@ -331,7 +331,7 @@ A generalized indefinite string is a triple (L,ω,υ) with 0<L≤∞, ω a real 
 
 Built on: Local Sobolev space of negative order.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: canonical systems, Krein strings and their Weyl theory.  
+Status of the work: planned for a new roadmap: operator theory: canonical systems and Krein strings, and sectorial operators and analytic semigroups.  
 Needed by 1 paper (not checked):
 
 - [Jonathan Eckhardt, Aleksey Kostenko, *Trace formulas and inverse spectral theory for generalized indefinite strings*, Inventiones mathematicae 238 (2024), no. 2](https://doi.org/10.1007/s00222-024-01287-9): as Generalized indefinite string (general triple (L,ω,υ)); Krein string (Krein string: ω a positive Borel measure and υ=0; the instance writes (L,υ) for the single mass measure)
@@ -343,7 +343,7 @@ For an orthogonal projection P on ℓ²(Z^d) (or L²(R^d)), a generalized Wannie
 
 Built on: Quasi-local operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: switch functions, currents, the Hall conductance and Wannier bases of Fermi projections.  
+Status of the work: planned for a new roadmap: discrete ergodic and quasi-periodic Schrödinger operators.  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Generalized Wannier basis (finite-rank P, exponential localization, P=∑|ψ_i⟩⟨ψ_i|)
@@ -492,7 +492,7 @@ Let Γ<G be discrete. For an open cone C⊂a, let τ_C be the abscissa of conver
 
 Built on: Cartan projection.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: discrete subgroups of semisimple Lie groups: growth, limit cones and random subgroups.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Christopher Lutsko, Tobias Weich, Lasse L. Wolf, *Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2026-0003): as Growth indicator function (general discrete Γ<G)
@@ -585,7 +585,7 @@ For a Fermi projection P on ℓ²(Z²) (or L²(R²)) and switch functions Λ_1,�
 
 Built on: Fermi projection; Switch function; Trace of a trace-class operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: switch functions, currents, the Hall conductance and Wannier bases of Fermi projections.  
+Status of the work: planned for a new roadmap: discrete ergodic and quasi-periodic Schrödinger operators.  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Kubo–Středa conductance (σ_H=tr(P_F[[P_F,Λ₁],[P_F,Λ₂]]) as printed, possibly missing a factor i)
@@ -875,7 +875,7 @@ For a stationary ergodic uniformly elliptic random coefficient field a on R^d, t
 
 Built on: Stationary random field; Uniformly elliptic coefficient field; Corrector; Triadic cube.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Elliptic Homogenization.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Scott Armstrong, Tuomo Kuusi, *Renormalization group and elliptic homogenization in high contrast*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01370-9): as Homogenized matrix (ā=s̄+k̄ obtained as the limit of coarse-grained matrices on triadic cubes □_n, for possibly degenerate non-symmetric fields)
@@ -899,7 +899,7 @@ For a density operator ρ on a Hilbert space with a family of coherent states (e
 
 Built on: Density operator; SU(N) coherent state; Symmetric tensor power of a Hilbert space.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
-Status of the work: planned for a new roadmap: spin and SU(N) coherent states, Husimi functions and Wehrl-type entropies.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Fabio Nicola, Federico Riccardi, Paolo Tilli, *The Wehrl-type entropy conjecture for symmetric SU(N) coherent states: Cases of equality and stability*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0070): as Husimi function (SU(N) coherent states in H_M, as a function on SU(N) (or CP^{N−1}))
@@ -1026,7 +1026,7 @@ The incompressible ideal MHD equations for velocity u, magnetic field B and tota
 
 Built on: Incompressible Euler equation; Stream function; Divergence-free vector field.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: steady Euler flows, planar ideal MHD equilibria and the inviscid damping of shear flows.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Shasha Liao, Zhiwu Lin, Hao Zhu, *On the stability and instability of Kelvin–Stuart cat’s-eye flows*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01426-4): as Planar ideal MHD equations (2D potential/vorticity form on the periodic strip); Weak solution of the planar MHD equations (global distributional solutions (ω̃,φ̃) of the 2D potential form, assumed to stay in prescribed perturbation spaces)

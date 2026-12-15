@@ -65,7 +65,7 @@ Let W be a stationary solution (bubble, soliton) of an equation invariant under 
 
 Built on: Harmonic map; Scaling-critical regularity; k-equivariant map.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SolitaryWavesAndBlowUp §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp); [IntegrableDispersiveEquations §6.4 Separation into solitons](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegrableDispersiveEquations).  
-Status of the work: planned for a new roadmap: soliton resolution for equivariant wave maps and critical wave equations.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Jacek Jendrej, Andrew Lawrie, *Soliton resolution for energy-critical wave maps in the equivariant case*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1012): as Multi-bubble configuration (k-equivariant wave maps into S², signs ι_j=±1, scales λ_j>0, integer m, N≥0 (N=0 allowed in the global case))
@@ -227,7 +227,7 @@ For a symmetric jump kernel K, the nonlocal energy form is E^K(u,v)=∬_{R^d×R^
 
 Built on: Jump kernel; Nonlocal energy space; Nonlocal tail.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [OperatorsOnBochnerSpaces §6.3 Fractional Sobolev spaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorsOnBochnerSpaces) (narrower).  
-Status of the work: planned for a new roadmap: nonlocal operators with jump kernels: energy forms, tails and weak solutions.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Nonlocal energy form (time-dependent kernel, no factor ½)
@@ -251,7 +251,7 @@ For a symmetric jump kernel K, the associated operator is Lu(x)=p.v.∫_{R^d}(u(
 
 Built on: Jump kernel; Nonlocal energy form.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CoulombAndRieszGases §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoulombAndRieszGases) (narrower).  
-Status of the work: planned for a new roadmap: nonlocal operators with jump kernels: energy forms, tails and weak solutions.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Nonlocal operator associated with a jumping kernel (time-dependent kernel, equation understood weakly through the energy form)
@@ -262,7 +262,7 @@ Also: Tail; Tail(v;x₀,R).
 For measurable v:R^d→R, x₀∈R^d, R>0 and 0<α<2, the nonlocal tail is Tail(v;x₀,R)=R^α∫_{R^d∖B_R(x₀)}|v(y)||y−x₀|^{−d−α}dy (the p=2 case of Di Castro–Kuusi–Palatucci), finite for v in the weighted space L¹_α(R^d) of functions with ∫|v|(1+|y|)^{−d−α}dy<∞. Normalizations differ: some omit R^α or include (2−α), and the p-Laplacian version uses |v|^{p−1} and a power 1/(p−1).
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: nonlocal operators with jump kernels: energy forms, tails and weak solutions.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Nonlocal tail (factor (2−α), no factor R^α)
@@ -377,7 +377,7 @@ For a solution of Rayleigh–Bénard convection, the Nusselt number is the long-
 
 Built on: Rayleigh–Bénard convection; Long-time horizontal average.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: mixing and transport of scalars by incompressible flows: exponential mixing, anomalous dissipation, the Batchelor spectrum and Rayleigh–Bénard convection.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Sagun Chanillo, Andrea Malchiodi, *Sharp bounds on the Nusselt number in Rayleigh-Bénard convection and a bilinear estimate by Coifman-Meyer*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01326-z): as Nusselt number (height-H convention; the physics normalisation Nu_phys differs by a factor of H)
@@ -399,7 +399,7 @@ Needed by 1 paper (not checked):
 A nondegenerate Euclidean triangle is obtuse if one of its interior angles is strictly greater than π/2. Such an angle is necessarily unique, so right and acute triangles are excluded.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Obtuse triangle (general)
@@ -433,7 +433,7 @@ Also: Manifold with the convex approximation property; CAP manifold.
 A complex manifold Y is an Oka manifold if it has the convex approximation property: for every m, every compact convex K⊂C^m and every holomorphic map from a neighbourhood of K to Y, there are entire holomorphic maps C^m→Y approximating it uniformly on K. By Forstnerič's theorem this is equivalent to the parametric Oka property with approximation and interpolation.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Oka manifolds, holomorphic sprays, the density property and non-autonomous basins.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Oka manifold (convex approximation property formulation)
@@ -445,7 +445,7 @@ A holomorphic submersion π:Y→B of complex spaces has the Oka property, in the
 
 Built on: Holomorphic submersion; Oka manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Oka manifolds, holomorphic sprays, the density property and non-autonomous basins.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Oka property of a holomorphic submersion (lifting–approximation formulation, no Serre fibration imposed)
@@ -740,7 +740,7 @@ The minimizer of the Pekar functional: by Lieb's theorem the minimizer ψ of the
 
 Built on: Pekar functional.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Pekar and Fröhlich polaron models.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Morris Brooks, Robert Seiringer, *The Fröhlich polaron at strong coupling: Part II — Energy-momentum relation and effective mass*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00150-0): as Pekar minimizer (real radial minimizer of F_Pek centred at 0)
@@ -773,7 +773,7 @@ Also: Neutral periodic charge configuration; Periodic ionic configuration.
 For a lattice Λ with basis b₁,…,b_d and an integer N≥1, an N-periodic charge distribution is a function ε:Λ→R with ε(x+Nb_i)=ε(x) for all i. It is admissible (neutral and normalised) if, over the period cell K_N={Σm_ib_i : 0≤m_i<N}, Σ_{K_N}ε=0 and Σ_{K_N}ε²=N^d.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: periodic charge distributions on lattices and the energy of ionic crystals.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Periodic charge distribution (d=2)
@@ -853,7 +853,7 @@ For N distinct points z_j(t)∈C with real circulations Γ_j, the point-vortex s
 
 Built on: Biot–Savart law; Circulation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: axisymmetric flows, point vortices, vortex filaments and vortex rings.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Zineb Hassainia, Taoufik Hmidi, Nader Masmoudi, *Rigorous derivation of the leapfrogging motion for planar Euler equations*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01368-3): as Point-vortex system (N=4, Γ=(π,π,−π,−π), configuration symmetric under complex conjugation)
@@ -966,7 +966,7 @@ A pseudo-resolvent on a Banach space X is a family J(λ), λ∈Λ⊂C, of bounde
 
 Built on: Spectrum of an operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: sectorial operators, pseudo-resolvents and analytic semigroups.  
+Status of the work: planned for a new roadmap: operator theory: canonical systems and Krein strings, and sectorial operators and analytic semigroups.  
 Needed by 1 paper (not checked):
 
 - [Jun Geng, Zhongwei Shen, *Resolvent estimates in \(L^{\infty }\) for the Stokes operator in nonsmooth domains*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01383-4): as Pseudo-resolvent (Λ=Σ_θ, used to define the Stokes operator)

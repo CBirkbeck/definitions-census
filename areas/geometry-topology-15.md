@@ -9,7 +9,7 @@ A subgroup H of a group G is separable if it is closed in the profinite topology
 
 Built on: Quasiconvex subgroup.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricTopology §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as Separable subgroup (general; QCERF for hyperbolic groups)
@@ -85,7 +85,7 @@ In the standard strong convention, a compact Riemannian manifold with boundary i
 
 Built on: Strictly convex boundary.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: geodesic X-ray transforms, simple manifolds and tensor tomography.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Simple Riemannian manifold (strict convexity and unique minimizing geodesics as stated in the paper’s introduction)
@@ -322,7 +322,7 @@ On a smooth n-manifold M, a smooth valuation is a functional on compact submanif
 
 Built on: Submanifold with corners; Conormal cycle; Oriented projectivization; Orientation bundle; Integration of differential forms.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: smooth valuations on manifolds, normal cycles and Crofton formulas.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Smooth valuation (general, on compact submanifolds with corners)
@@ -334,7 +334,7 @@ TOP(n)/O(n) denotes the homotopy fibre of BO(n)→BTOP(n) induced by the inclusi
 
 Built on: Homeomorphism group TOP(n); Classifying space; Homotopy fibre.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FourManifolds §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds); [FourManifolds §What GeometricTopology must provide](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
-Status of the work: planned for a new roadmap: smoothing theory, pseudo-isotopies and stable h-cobordism spaces.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [David Gabai, David Gay, Daniel Hartman, Vyacheslav Krushkal, Mark Powell, *Pseudo-isotopies of simply connected 4-manifolds*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10026): as Smoothing space (n=4, based homotopy fibre)
@@ -357,7 +357,7 @@ A symmetric tensor field h on a closed Riemannian manifold is solenoidal if D*h=
 
 Built on: Symmetrized covariant derivative; Symmetric tensor field.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [IncompressibleFluids §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
-Status of the work: planned for a new roadmap: geodesic X-ray transforms, simple manifolds and tensor tomography.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Tristan Humbert, *Katok’s entropy conjecture near real and complex hyperbolic metrics*, Duke Mathematical Journal 175 (2026), no. 1](https://doi.org/10.1215/00127094-2025-0023): as Solenoidal tensors and the solenoidal projection (smooth symmetric m-tensors, projection Π_(Ker D*))
@@ -605,7 +605,7 @@ For a symplectic 4-manifold (X,ω) and N≥1, c_{X×C^N}(x)=inf{λ>0: E(1,x)×C^
 
 Built on: Ellipsoid embedding function; Symplectomorphism.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Stabilised ellipsoid embedding function (symplectic 4-manifolds X, N≥1)
@@ -639,7 +639,7 @@ The stable h-cobordism space of a compact smooth manifold M is H^∞(M)=colim_k 
 
 Built on: h-cobordism space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: smoothing theory, pseudo-isotopies and stable h-cobordism spaces.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Thomas Kragh, *Generating functions in \(\mathbb{R}^{2n}\) and the Hatcher–Waldhausen map*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01428-2): as Stable h-cobordism space of a point (M a point; paper's model colim_{k,l}H_k^l by functions C¹-close to quadratic forms with regular value 1)
@@ -663,7 +663,7 @@ The stable homeomorphism group TOP is the colimit of the Euclidean homeomorphism
 
 Built on: Homeomorphism group TOP(n); Classifying space.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FourManifolds §What GeometricTopology must provide](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds); [GeometricTopology §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [FourManifolds §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
-Status of the work: planned for a new roadmap: smoothing theory, pseudo-isotopies and stable h-cobordism spaces.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Alexander Kupers, Oscar Randal-Williams, *On diffeomorphisms of even-dimensional discs*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1040): as Stable Euclidean homeomorphism group (TOP and STOP built from all homeomorphisms of R^d, direct-limit model); Stabilization map (the maps TOP(d)→TOP(d+1), O(d)→O(d+1), their oriented versions and the induced s:BSTOP(2n)→BSTOP)
@@ -837,7 +837,7 @@ For a manifold with fibred corners (M,φ), the associated stratified space \hat 
 
 Built on: Iterated fibration structure; Thom–Mather stratified space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: manifolds with fibred corners, quasi-fibred boundary structures and their stratified spaces.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Stratified space associated to a manifold with fibered corners (general; the quotient is smoothly stratified)
@@ -998,7 +998,7 @@ The support of a smooth valuation φ on M is the complement of the largest open 
 
 Built on: Smooth valuation on a manifold; Pullback of a smooth valuation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: smooth valuations on manifolds, normal cycles and Crofton formulas.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Compactly supported valuation (general)

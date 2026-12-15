@@ -222,7 +222,7 @@ A complete Kähler manifold (W,g,J) is asymptotically conical, with asymptotic c
 
 Built on: Kähler cone metric; Complete Riemannian manifold; Kähler form.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [PositiveMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
-Status of the work: planned for a new roadmap: Calabi-Yau cones and asymptotically conical and cylindrical Calabi-Yau manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as Asymptotically conical Kähler metric (separate positive rates λ1, λ2 for g and J, all derivatives)
@@ -406,7 +406,7 @@ A punctured (or log) map over an fs log point with tropical type τ is basic if 
 
 Built on: Punctured map; Tropical map; Fine saturated log structure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: logarithmic Gromov–Witten theory: log curves, stable log maps and punctured maps.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Mark Gross, Bernd Siebert, *Intrinsic mirror symmetry*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1066): as Basic punctured map (basic stable punctured maps to Σ(X)-type targets)
@@ -430,7 +430,7 @@ A complete noetherian local ring (R,m) of dimension d is BCM-rational if it is C
 
 Built on: Big Cohen–Macaulay algebra; Local cohomology of a quasi-coherent sheaf; F-rational ring.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as BCM-rationality (complete local rings, all perfectoid BCM R⁺-algebras)
@@ -442,7 +442,7 @@ Let (R,m) be a complete normal local domain of dimension d and Δ an effective Q
 
 Built on: Big Cohen–Macaulay algebra; Big Cohen–Macaulay test ideal; Weakly BCM-regular ring; Q-Gorenstein scheme; Rational Cartier divisor; Canonical divisor; Local cohomology of a quasi-coherent sheaf.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as BCM-regularity (pairs (R,Δ) with K_R+Δ Q-Cartier; for Q-Gorenstein R equal to weak BCM-regularity)
@@ -499,7 +499,7 @@ For a noetherian local ring R, an ideal I and a big Cohen–Macaulay R-algebra B
 
 Built on: Big Cohen–Macaulay algebra.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as BCM closure (IB∩R for perfectoid BCM R⁺-algebras; comparisons IB=JB for some B, not a fixed B)
@@ -511,7 +511,7 @@ Let (R,m) be a complete normal local domain of dimension d with canonical module
 
 Built on: Absolute integral closure; Canonical divisor; Matlis dual; Local cohomology of a quasi-coherent sheaf.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DirectSummandsAndBigCohenMacaulay §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DirectSummandsAndBigCohenMacaulay).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as BCM test ideal (B=R⁺ for complete normal local Q-Gorenstein rings and pairs)
@@ -587,7 +587,7 @@ Needed by 1 paper (not checked):
 Let R=Sym(h^*) be the polynomial ring of a realization h of a Coxeter system, graded with h^* in degree 2. For a simple reflection s, B_s=R⊗_{R^s}R (usually shifted in grading by 1), and for a word (s_1,…,s_m) the Bott–Samelson bimodule is B_{s_1}⊗_R⋯⊗_R B_{s_m}, a graded R-bimodule.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Soergel bimodules and Rouquier braid complexes.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Bott–Samelson bimodule (reflection representation of a finite Weyl group, without the shift by 1)

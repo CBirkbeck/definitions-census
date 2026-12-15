@@ -99,7 +99,7 @@ The (unreduced) L² cohomology of a Riemannian manifold (X,g) is H^q_(2)(X,g)={�
 
 Built on: L² differential form; Weak exterior derivative.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ArithmeticLocallySymmetricSpaces §ALS.5b.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces); [TorsionCohomologyInfrastructure §3b.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TorsionCohomologyInfrastructure).  
-Status of the work: planned for a new roadmap: L²-invariants of groups and complexes: L²-acyclicity and L²-torsion.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as L^2 cohomology (unreduced, reduced and weighted versions)
@@ -121,7 +121,7 @@ An L² harmonic q-form on a Riemannian manifold (X,g) is ω∈L²Ω^q(X,g) with 
 
 Built on: L² differential form; Weak exterior derivative; Codifferential; L² cohomology.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SobolevDifferentialForms §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevDifferentialForms) (narrower); [SobolevDifferentialForms §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevDifferentialForms) (narrower).  
-Status of the work: planned for a new roadmap: L²-invariants of groups and complexes: L²-acyclicity and L²-torsion.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as L^2 harmonic form (general; complete manifolds for the Hodge isomorphism)
@@ -236,7 +236,7 @@ For a Legendrian link in (R³,ξ_st) with generic front, a Maslov potential is a
 
 Built on: Legendrian link; Reeb chord.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Legendrian links in ℝ³, the Chekanov–Eliashberg algebra and exact Lagrangian fillings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Maslov potential (fronts of positive-braid rainbow closures with their standard grading)
@@ -502,7 +502,7 @@ Take an exact Lagrangian filling L of a Legendrian link with a rank-one local sy
 
 Built on: Exact Lagrangian filling; Relative homology; Algebraic intersection number; Augmentation variety.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Legendrian links in ℝ³, the Chekanov–Eliashberg algebra and exact Lagrangian fillings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Microlocal merodromy (rank-one local systems on fillings with marked-point framings, relative cycles dual to compressing curves)
@@ -537,7 +537,7 @@ For f:(C^{n+1},0)→(C,0) with an isolated critical point and 0<δ≪ε sufficie
 
 Built on: Isolated hypersurface singularity.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AlgebraicTopologyPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII); [FourManifolds §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
-Status of the work: planned for a new roadmap: topology of complex singularities: isolated hypersurface singularities, Milnor fibrations and links.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Milnor fibration (n=2: 4-dimensional Milnor fibres of isolated surface singularities, with boundary trivialization)
@@ -583,7 +583,7 @@ For convex bodies K (the table) and T (with 0 in its interior) in R^n, a closed 
 
 Built on: Normal cone of a convex set; Closed characteristic.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [MathematicalBilliards §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
-Status of the work: planned for a new roadmap: outer, dual and Minkowski billiards.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Pazit Haim-Kislev, Yaron Ostrover, *A counterexample to Viterbo’s conjecture*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.5): as Minkowski billiard trajectory (no smoothness or strict convexity; 2-bounce trajectories m=2)
@@ -723,7 +723,7 @@ For a closed 7-manifold M, the moduli space of G₂-metrics is the space of metr
 
 Built on: G₂-holonomy metric; Homotopy of G₂-structures; Spin diffeomorphism; Smooth convergence on compact subsets.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Moduli space of G₂ metrics (exact holonomy modulo diffeomorphisms, per homotopy class, and spin-diffeomorphism variant)
@@ -747,7 +747,7 @@ For critical points 𝔞,𝔟 of the perturbed (blown-up) Chern–Simons–Dirac
 
 Built on: Chern–Simons–Dirac functional; Blown-up configuration space; Gauge group; Sobolev space of sections.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Monopole Floer Homology.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Gauge trajectory moduli space (blown-up, with reducible boundary trajectories and broken-trajectory compactification)
@@ -792,7 +792,7 @@ Given a closed oriented Spinᶜ 3-manifold, a metric and an admissible perturbat
 
 Built on: Blown-up configuration space; Chern–Simons–Dirac functional; Moduli space of Seiberg–Witten trajectories; Determinant line of a Fredholm operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Monopole Floer Homology.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Monopole Floer chain complex (integer coefficients; Morse–Bott model also allowed)
@@ -804,7 +804,7 @@ For a closed oriented 3-manifold Y with Spinᶜ structure s, Kronheimer–Mrowka
 
 Built on: Monopole Floer chain complex.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Monopole Floer Homology.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Reduced monopole Floer homology (reduced group with integer coefficients, for the canonical Spinᶜ structure s_c)
@@ -1001,7 +1001,7 @@ Let (Q,W) be a quiver with potential, k a vertex on no oriented 2-cycle, and W c
 
 Built on: Quiver with potential; Reduced part of a quiver with potential; Right-equivalence of quivers with potential.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Quiver-with-potential mutation (general)
@@ -1023,7 +1023,7 @@ For a rectifiable simple closed curve γ, its Möbius energy is the extended int
 
 Built on: Intrinsic length distance.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: knot energies: the Möbius energy of closed curves.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Möbius energy (rectifiable Jordan curves, finiteness without an extra chord-arc hypothesis)

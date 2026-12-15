@@ -52,7 +52,7 @@ For a smooth embedding e:M→N and a smooth valuation φ on N, the pullback e*φ
 
 Built on: Smooth valuation on a manifold; Smooth translation-invariant valuation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: smooth valuations on manifolds, normal cycles and Crofton formulas.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Restriction of a valuation (smooth embeddings, linear subspaces and open subsets; translation-invariant valuations restricted to curved submanifolds)
@@ -76,7 +76,7 @@ A map u:Ω→A_Q(R^n), Ω⊂R^m, is in W^(1,2) if there are ψ_j∈L²(Ω) such 
 
 Built on: Unordered Q-tuple.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Q-valued Sobolev map (real target, via ordered sheets)
@@ -144,7 +144,7 @@ The QFB tangent bundle of a manifold with fibred corners with compatible total b
 
 Built on: Quasi-fibred boundary vector field.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: manifolds with fibred corners, quasi-fibred boundary structures and their stratified spaces.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Quasi-fibered boundary tangent bundle (general)
@@ -156,7 +156,7 @@ For a manifold with fibred corners (M,φ) and a compatible total boundary defini
 
 Built on: Iterated fibration structure; Boundary defining function.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: manifolds with fibred corners, quasi-fibred boundary structures and their stratified spaces.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Quasi-fibered boundary vector field (general)
@@ -482,7 +482,7 @@ By the splitting theorem of Derksen–Weyman–Zelevinsky, every quiver with pot
 
 Built on: Trivial quiver with potential; Reduced quiver with potential; Right-equivalence of quivers with potential.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Reduced part (general)
@@ -494,7 +494,7 @@ A quiver with potential (Q,W) is reduced if the degree-two homogeneous part W^(2
 
 Built on: Quiver with potential.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Reduced quiver with potential (general)
@@ -551,7 +551,7 @@ Also: Regular n-gon; Vertex set of a regular polygon.
 For n≥2, a regular n-gon in the plane C is the vertex set {c+re^{iφ}ω^j : j=0,…,n−1} with centre c∈C, circumradius r>0, phase φ∈R and ω=e^{2πi/n}, i.e. an orbit of the rotation group of order n about c through a point other than c; for n=2 it is a pair of antipodal points. The polygon itself is the closed polygonal curve through these points in cyclic order, or its convex hull.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Joshua Evan Greene, Andrew Lobb, *Polynomial inscriptions*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0043): as Regular polygon (vertex sets in C, n=d+1≥2)
@@ -664,7 +664,7 @@ Also: Exhausting normal chain; Nested chain of finite-index normal subgroups wit
 A residual chain in a group G is a nested sequence G≥Γ₁≥Γ₂≥… of finite-index normal subgroups of G whose intersection is trivial. A countable group admits one if and only if it is residually finite.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Boris Okun, Kevin Schreve, *Torsion invariants of complexes of groups*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0024): as Residual chain (residually finite groups of type F)
@@ -674,7 +674,7 @@ Needed by 1 paper (not checked):
 A group G is residually nilpotent if ⋂_nγ_n(G)={1}, where γ₁=G and γ_{n+1}=[G,γ_n] is the lower central series; equivalently every nontrivial element has nontrivial image in some nilpotent quotient.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Marco Linton, *One-relator hierarchies*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0040): as Residually nilpotent group (general)
@@ -686,7 +686,7 @@ For J⊆S, a J-residue of a building (Δ,δ) of type (W,S) is an equivalence cla
 
 Built on: Building.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: chamber complexes, Coxeter complexes and Tits buildings, spherical and Euclidean.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Damian Osajda, Piotr Przytycki, *Coxeter groups are biautomatic*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01365-6): as Spherical residue (spherical residues, ordered by inclusion)
@@ -720,7 +720,7 @@ Also: Residually finite rationally solvable group.
 A group G is RFRS if there is a chain G=G₀>G₁>G₂>⋯ of finite-index normal subgroups of G with trivial intersection such that for each i the kernel of G_i→H₁(G_i;Q) is contained in G_{i+1}, i.e. G_i→G_i/G_{i+1} factors through the torsion-free abelianization of G_i.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as RFRS group (general)
@@ -866,7 +866,7 @@ Two quivers with potential (Q,W) and (Q′,W′) on the same vertex set are righ
 
 Built on: Quiver with potential; Trace space of an algebra; Completed path algebra.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Right-equivalence (general; vertex idempotents fixed (DWZ convention))
@@ -878,7 +878,7 @@ A quiver with potential (Q,W) is rigid if every cycle of positive length is cycl
 
 Built on: Jacobian algebra of a quiver with potential; Trace space of an algebra.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Rigid quiver with potential (general)
@@ -1074,7 +1074,7 @@ For a rational homology 3-sphere Y with spinᶜ structure s and metric g, SWF(Y,
 
 Built on: Conley index; Chern–Simons–Dirac functional; Spinᶜ structure; Homology sphere; Dirac operator; Cellular action.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Monopole Floer Homology.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Sungkyung Kang, JungHwan Park, Masaki Taniguchi, *Exotic Dehn twists and homotopy coherent group actions*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01378-1): as Seiberg–Witten Floer homotopy type ((S¹×Z_p)-equivariant version for a Z_p-action preserving [s] and g; correction term omitted in the entry)

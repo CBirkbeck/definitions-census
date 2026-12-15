@@ -174,7 +174,7 @@ For an irreducible representation E of a finite Weyl group with equal-parameter 
 
 Built on: Generic degree.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lusztig families, unipotent characters and generalized Springer theory.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Lusztig a-invariant (general)
@@ -209,7 +209,7 @@ Lusztig families partition Irr(W) recursively, starting with the singleton famil
 
 Built on: Weyl group; a-truncated induction.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lusztig families, unipotent characters and generalized Springer theory.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Lusztig family (equal-parameter finite Weyl group, F-stable families)
@@ -495,7 +495,7 @@ For a finite semisimple k-linear category C of labels, a C-extended modular func
 
 Built on: Fusion category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Grothendieck–Verdier duality, weakly ribbon categories and modular functors.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as Modular functor (Bakalov–Kirillov extended modular functors on a finite split semisimple category)
@@ -702,7 +702,7 @@ For a regular function (or formal power series) f on a smooth variety and a poin
 
 Built on: Grothendieck ring of varieties.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: motivic integration on arc spaces of singular varieties.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Motivic Milnor fiber (formal minimal A∞ potential W_E(α) = Σ_{n≥3}⟨m_{n−1}(α,…,α),α⟩ at the origin, plus a quadratic form Q_E for the orientation correction)
@@ -796,7 +796,7 @@ For C with finite colimits and a final object and D with finite limits and seque
 
 Built on: n-excisive functor; Functor ∞-category; Homotopy colimit.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [RefinedTraceMethods §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
-Status of the work: planned for a new roadmap: functor calculus: cubical diagrams, Goodwillie towers and Weiss's orthogonal calculus.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Goodwillie approximation (functors from finite spectra to Sp, Sp_(p) or Mod_HZ, with their Taylor towers)

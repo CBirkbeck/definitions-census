@@ -9,7 +9,7 @@ For a Lipschitz Q-valued function f on Ω⊂R^m, its graph current G_f is the in
 
 Built on: Q-valued function; Integral current; Current.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Jonas Hirsch, Luca Spolaor, *Dimension of the singular set for 2-valued stationary Lipschitz graphs*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0060): as Graph current of a Q-valued function (Q=2, Ω⊂R^m)
@@ -21,7 +21,7 @@ For a Q-valued map u=Σ_j[[u_j]]:Ω→A_Q(R^m), Ω⊂R^n, its graph is the set {
 
 Built on: Unordered Q-tuple; Integral varifold; Integer rectifiable current.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Paul Minter, Neshan Wickramasekera, *A structure theory for stable codimension 1 integral varifolds with applications to area minimising hypersurfaces mod 𝑝*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1032): as Graph varifold of a Q-valued function (scalar values (m=1), written as {(u_j(x),x)} with the value coordinate first; varifold only)
@@ -102,7 +102,7 @@ The Gromov width of a symplectic manifold or subset A is sup{πr²: the ball B(r
 
 Built on: Symplectic capacity; Symplectomorphism.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Gromov width (relative version on open subsets of C^n)
@@ -172,7 +172,7 @@ A Riemannian metric on a 7-manifold has holonomy G₂ if its holonomy group is c
 
 Built on: Holonomy group; Compact Lie group G₂; Torsion-free G₂-structure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as G₂-holonomy metric (exact holonomy G₂, and holonomy contained in G₂ with a parallel spinor)
@@ -184,7 +184,7 @@ A G₂-structure on a 7-manifold M is a 3-form φ that is pointwise positive, i.
 
 Built on: Compact Lie group G₂; Reduction of structure group; Spinor bundle.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as G₂-structure (oriented spin 7-manifolds)
@@ -619,7 +619,7 @@ c_HZ(U) is the supremum of max H over admissible Hamiltonians on U: smooth H≥0
 
 Built on: Symplectic capacity.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DGFloer §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer); [DGFloerPartII §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloerPartII).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Pazit Haim-Kislev, Yaron Ostrover, *A counterexample to Viterbo’s conjecture*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.5): as Hofer–Zehnder capacity (subsets of R^{2n})
@@ -735,7 +735,7 @@ A Q-valued map u on a domain star-shaped about x is α-homogeneous about x if u(
 
 Built on: Unordered Q-tuple.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Homogeneous multiple-valued map (special Q-valued maps, sign retained under dilation)
@@ -837,7 +837,7 @@ Two G₂-structures on a 7-manifold are homotopic if they are joined by a contin
 
 Built on: G₂-structure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Homotopy of G₂-structures (closed spin 7-manifolds, up to diffeomorphism)
@@ -996,7 +996,7 @@ The hyperbolic convex hull of a set of ideal boundary points is the intersection
 
 Built on: Asymptotic boundary.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [Polylogarithms §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Polylogarithms).  
-Status of the work: planned for a new roadmap: Patterson–Sullivan densities and Bowen–Margulis–Sullivan measures.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Hyperbolic convex hull (ideal Jordan curves in hyperbolic space)
@@ -1130,7 +1130,7 @@ A hypersymplectic structure on an oriented 4-manifold is a definite triple of cl
 
 Built on: Definite triple of 2-forms.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Hongyi Liu, *A compactness theorem for hyperkähler 4-manifolds with boundary*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0037): as Hypersymplectic triple (general)

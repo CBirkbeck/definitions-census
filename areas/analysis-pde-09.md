@@ -65,7 +65,7 @@ For an axisymmetric divergence-free field without swirl, the Stokes stream funct
 
 Built on: Axisymmetric flow without swirl; Stream function; Vorticity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: axisymmetric flows, point vortices, vortex filaments and vortex rings.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Thierry Gallay, Vladimír Šverák, *Vanishing viscosity limit for axisymmetric vortex rings*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01261-5): as Stokes stream function (half-plane Ω={r>0}, u_r=−r^{−1}∂_zψ, u_z=r^{−1}∂_rψ); Axisymmetric Biot-Savart law (integral formula with F(s)=∫_0^{π/2}(1−2sin²a)(sin²a+s/4)^{−1/2}da, also in self-similar variables r=1+εR)
@@ -120,7 +120,7 @@ A conformal net is strongly additive if for every interval I and every point rem
 
 Built on: Conformal net.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: conformal nets on the circle, their representations and complete rationality.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Strong additivity (general)
@@ -211,7 +211,7 @@ In the symmetric tensor power ⊗^M_sym C^N, carrying the irreducible representa
 
 Built on: Symmetric tensor power of a Hilbert space; Density operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spin and SU(N) coherent states, Husimi functions and Wehrl-type entropies.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Fabio Nicola, Federico Riccardi, Paolo Tilli, *The Wehrl-type entropy conjecture for symmetric SU(N) coherent states: Cases of equality and stability*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0070): as Symmetric coherent state (density operators |⊗^Mv⟩⟨⊗^Mv| on H_M, |v|=1)
@@ -259,7 +259,7 @@ An isosceles triangle is superequilateral if its apex angle exceeds π/3, equiva
 
 Built on: Isosceles triangle.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Hongbin Chen, Changfeng Gui, Ruofei Yao, *Uniqueness of critical points of the second Neumann eigenfunctions on triangles*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01398-x): as Superequilateral triangle (superequilateral case)
@@ -271,7 +271,7 @@ For an axisymmetric velocity field, the swirl is its azimuthal component u_θe_�
 
 Built on: Axisymmetric flow.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: axisymmetric flows, point vortices, vortex filaments and vortex rings.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Jiajie Chen, Giorgio Cialdea, Steve Shkoller, Vlad Vicol, *Vorticity blowup in 2D compressible Euler equations*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0061): as Swirl velocity (2D axisymmetric compressible flow)
@@ -282,7 +282,7 @@ Also: Spatial switch; Half-space indicator.
 A switch function in direction j on Z^d (or R^d) is a bounded function Λ of x_j alone that equals 0 for x_j sufficiently negative and 1 for x_j sufficiently positive, the standard choice being Λ_j=1_{x_j≥0}; it acts as a multiplication operator and is used to define currents and Hall conductance.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: switch functions, currents, the Hall conductance and Wannier bases of Fermi projections.  
+Status of the work: planned for a new roadmap: discrete ergodic and quasi-periodic Schrödinger operators.  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Switch function (spatial indicator 1_{x_j≥0}; the entry also defines a smooth temporal switching profile g (0 for s≤s₀, 1 for s≥0))
@@ -412,7 +412,7 @@ Given an elastic collision kernel B and a bias p(t,x,v), put Δp=p(v′)+p(w′)
 
 Built on: Collision increment; Collision measure; Elastic binary collision; Transport operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Boltzmann and Landau collision kernels, linearisation and the fluctuating and tilted Boltzmann equations.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Biased Boltzmann equation (hard spheres, φ(0)=f₀ exp(p(0)), continuous Gaussian-decaying mild solutions)
@@ -1012,7 +1012,7 @@ For an oriented closed rectifiable curve C⊂R³ and circulation Γ∈R, the vor
 
 Built on: Vorticity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: axisymmetric flows, point vortices, vortex filaments and vortex rings.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Thierry Gallay, Vladimír Šverák, *Vanishing viscosity limit for axisymmetric vortex rings*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01261-5): as Vortex filament (circle of radius r0, initial vorticity of the Navier–Stokes problem)

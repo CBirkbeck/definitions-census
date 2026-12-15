@@ -754,7 +754,7 @@ Given a log-correlated centered Gaussian field X on a domain of ℝ^d, with cova
 
 Built on: Gaussian free field; Wick exponential.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 3 papers (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Gaussian multiplicative chaos (d=2, pinned whole-plane GFF, σ=|z|₊^{−4}d²z (d²z on the disk), 0<γ<2)

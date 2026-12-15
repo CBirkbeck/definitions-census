@@ -484,7 +484,7 @@ Needed by 1 paper (not checked):
 An extension of fields F/K is primary if K is separably algebraically closed in F: every element of F that is algebraic and separable over K belongs to K. Purely inseparable algebraic constants are permitted, so primary must not be replaced by regular over an imperfect base.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HeightsRationalPointsAndObstructions §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions).  
-Status of the work: planned for a new roadmap: classes of field extensions: primary, purely transcendental and locally finite.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Uwe Jannsen, *Hasse principles for higher-dimensional fields*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p01): as Primary field extension (general)
@@ -901,7 +901,7 @@ A morphism f:X→Y of derived stacks, locally of finite presentation, is quasi-s
 
 Built on: Derived algebraic stack; Cotangent complex; Perfect complex; Morphism locally of finite presentation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: derived algebraic stacks, cotangent complexes and quasi-smoothness.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Quasi-smooth morphism (derived Deligne–Mumford special cycles, amplitude [−1,0])

@@ -9,7 +9,7 @@ Let E(u;Ω) be an energy of functions on an open Ω⊂R^n, e.g. an integral func
 
 Built on: Integral functional.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: integral functionals: nonstandard growth, local minimizers, relaxation and inner variations.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Hardy Chan, Xavier Fernández-Real, Alessio Figalli, Joaquim Serra, *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1074): as Inner variation (Ψ_t=x+tξ with composition u∘Ψ_t, first and second variations of the Alt–Caffarelli and step-potential Allen–Cahn energies)
@@ -56,7 +56,7 @@ For a star body K⊂R^n, its intersection body IK is the star body with radial f
 
 Built on: Star body; Radial function; Spherical Radon transform.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: star-shaped sets, radial functions and intersection bodies.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Shahar Shabelman, Amir Yehudayoff, *Fixed and periodic points of the intersection body operator*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01342-z): as Intersection body (operator I on star bodies, iterates I²K, extension to bounded Borel sets)
@@ -79,7 +79,7 @@ For the two-dimensional Euler equation linearized or perturbed about a shear flo
 
 Built on: Incompressible Euler equation; Shear flow; Stream function.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: steady Euler flows, planar ideal MHD equilibria and the inviscid damping of shear flows.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Inviscid damping (nonlinear, Gevrey-small perturbations of monotone shear flows in T×[0,1], rates ε⟨t⟩^{-1}, ε⟨t⟩^{-2}, mean convergence O(ε²⟨t⟩^{-2}))
@@ -91,7 +91,7 @@ For an admissible N-periodic charge distribution ε on a lattice Λ and a radial
 
 Built on: Periodic charge distribution.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: periodic charge distributions on lattices and the energy of ionic crystals.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger, *A variational principle for Gaussian lattice sums*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10040): as Ionic crystal energy (d=2, completely monotone p)
@@ -103,7 +103,7 @@ A bounded symmetric domain of positive dimension is irreducible if it is not bih
 
 Built on: Bounded symmetric domain.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: bounded domains in ℂⁿ: symmetric domains, Shilov boundaries, the Kobayashi distance and boundary type.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Irreducible bounded symmetric domain (general)
@@ -136,7 +136,7 @@ Also: Apex; Apex angle; Base; Symmetry axis of an isosceles triangle.
 A nondegenerate Euclidean triangle is isosceles if at least two of its sides have equal length. If it is not equilateral, the common vertex of the two equal sides is the apex, its angle the apex angle and the opposite side the base; the line through the apex perpendicular to the base is its axis of symmetry.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Hongbin Chen, Changfeng Gui, Ruofei Yao, *Uniqueness of critical points of the second Neumann eigenfunctions on triangles*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01398-x): as Isosceles triangle (general, with apex, base and symmetry axis)
@@ -249,7 +249,7 @@ Also: Jumping kernel; Lévy-type kernel; Symmetric jump kernel.
 A jump kernel on R^d is a measurable function K:R^d×R^d→[0,∞], possibly depending on time, giving the intensity of jumps from x to y; it is symmetric if K(x,y)=K(y,x). Typical ellipticity assumptions bound K above and below by multiples of (2−α)|x−y|^{−d−α}, α∈(0,2).
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: nonlocal operators with jump kernels: energy forms, tails and weak solutions.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Jumping kernel (time-dependent symmetric kernel)
@@ -273,7 +273,7 @@ For an integer k≥1, the k-equivariant free wave equation is ∂_t²v−∂_r²
 
 Built on: Wave operator; Wave map; Homogeneous Sobolev space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: soliton resolution for equivariant wave maps and critical wave equations.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Jacek Jendrej, Andrew Lawrie, *Soliton resolution for energy-critical wave maps in the equivariant case*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1012): as Linearized wave equation (k≥1, finite-energy solutions in the energy space H×L² with conserved norm; the radiation of global solutions)
@@ -331,7 +331,7 @@ For a thin viscous vortex ring of radius r₀ and circulation Γ in a fluid of k
 
 Built on: Reynolds number; Vortex filament.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: axisymmetric flows, point vortices, vortex filaments and vortex rings.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Thierry Gallay, Vladimír Šverák, *Vanishing viscosity limit for axisymmetric vortex rings*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01261-5): as Kelvin-Saffman formula (translation a_3(t)=∫_0^tV(s)ds, an improper but convergent integral at 0)
@@ -343,7 +343,7 @@ For ε∈[0,1), the Kelvin–Stuart family on the periodic strip T_{2π}×R is �
 
 Built on: Incompressible Euler equation; Stream function; Periodic channel.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: steady Euler flows, planar ideal MHD equilibria and the inviscid damping of shear flows.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Shasha Liao, Zhiwu Lin, Hao Zhu, *On the stability and instability of Kelvin–Stuart cat’s-eye flows*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01426-4): as Kelvin–Stuart cat's-eye flow (Euler steady state: vorticity ω_ε=g(ψ_ε), velocity u_ε=∇^⊥ψ_ε); Kelvin–Stuart magnetic island (static MHD equilibrium: magnetic potential φ_ε with current J_ε=g(φ_ε), zero velocity)
@@ -423,7 +423,7 @@ Also: Kobayashi metric; Kobayashi distance.
 On a complex manifold X, the Kobayashi pseudodistance d_X is the largest pseudodistance for which every holomorphic map from the unit disc with its Poincaré distance is distance-decreasing; equivalently d_X(x,y) is the infimum of ∑ρ(a_i,b_i) over chains of holomorphic discs f_i with f_1(a_1)=x, f_i(b_i)=f_{i+1}(a_{i+1}) and f_k(b_k)=y. X is Kobayashi hyperbolic when d_X is a distance.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [BallQuotientsAndComplexHyperbolicLattices §2.5 The Schwarz–Pick contraction between balls](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices).  
-Status of the work: planned for a new roadmap: bounded domains in ℂⁿ: symmetric domains, Shilov boundaries, the Kobayashi distance and boundary type.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Kobayashi pseudodistance (bounded symmetric domains, where it is a distance)
@@ -447,7 +447,7 @@ For a smooth real hypersurface X⊂C^n, such as a domain boundary, the Kohn (com
 
 Built on: Complex tangent space; Bracket-generating distribution.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: bounded domains in ℂⁿ: symmetric domains, Shilov boundaries, the Kobayashi distance and boundary type.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Nikhil Savale, Ming Xiao, *Kähler–Einstein Bergman metrics on pseudoconvex domains of dimension two*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0071): as Finite type (smooth boundaries of bounded domains in C², maximum over the boundary)
@@ -548,7 +548,7 @@ Also: Landau kernel; Landau diffusion matrix; Interaction potential (Landau).
 For an interaction weight α:(0,∞)→[0,∞), the Landau kernel on R³ is the matrix function a(z)=α(|z|)(|z|²I−z⊗z), z≠0, i.e. α(|z|)|z|² times the orthogonal projection onto z^⊥; its value at z=0 is irrelevant. The power law α(r)=r^γ, γ∈[−3,1], covers hard (γ>0), Maxwell-molecule (γ=0) and soft (γ<0) interactions, γ=−3 being the Coulomb case.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Boltzmann and Landau collision kernels, linearisation and the fluctuating and tilted Boltzmann equations.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Nestor Guillen, Luis Silvestre, *The Landau equation does not blow up*, Acta Mathematica 234 (2025), no. 2](https://doi.org/10.4310/acta.2025.v234.n2.a2): as Interaction potential (the radial weight α itself; differentiable, or power law r^γ with γ∈[−3,1]); Landau collision kernel (general radial weight on R³)
@@ -560,7 +560,7 @@ The Landau equation for a velocity density f(t,x,v)≥0 is ∂_tf+v·∇_xf=Q_L(
 
 Built on: Landau collision kernel; Transport operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Boltzmann and Landau collision kernels, linearisation and the fluctuating and tilted Boltzmann equations.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Nestor Guillen, Luis Silvestre, *The Landau equation does not blow up*, Acta Mathematica 234 (2025), no. 2](https://doi.org/10.4310/acta.2025.v234.n2.a2): as Space-homogeneous Landau equation (space-homogeneous, general radial weight including Coulomb)
@@ -607,7 +607,7 @@ For an integral functional ℱ and its relaxation ℱ̄ from a more regular clas
 
 Built on: Lebesgue–Serrin–Marcellini relaxation; Integral functional.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: integral functionals: nonstandard growth, local minimizers, relaxation and inner variations.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Cristiana De Filippis, Giuseppe Mingione, *The sharp growth rate in nonuniformly elliptic Schauder theory*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0075): as Lavrentiev gap (pointwise gap functional with W^{1,q} approximations, zero on infinite energy)
@@ -619,7 +619,7 @@ For an integral functional ℱ with (p,q)-growth and w∈W^{1,p}(U), the relaxat
 
 Built on: Integral functional; Sobolev space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: integral functionals: nonstandard growth, local minimizers, relaxation and inner variations.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Cristiana De Filippis, Giuseppe Mingione, *The sharp growth rate in nonuniformly elliptic Schauder theory*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0075): as Lebesgue–Serrin–Marcellini relaxation (global W^{1,q}(U) approximations)
@@ -675,7 +675,7 @@ For a discrete subgroup Γ<G, L_Γ={lim_i t_iμ(γ_i): t_i→0⁺, γ_i∈Γ}⊂
 
 Built on: Cartan projection; Positive Weyl chamber.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: discrete subgroups of semisimple Lie groups: growth, limit cones and random subgroups.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Christopher Lutsko, Tobias Weich, Lasse L. Wolf, *Polyhedral bounds on the joint spectrum and temperedness of locally symmetric spaces*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2026-0003): as Benoist limit cone (general; hypothesis L_Γ⊂a₊∪{0})
@@ -719,7 +719,7 @@ For a background density f_t, the linearized collision operator acts by h↦Q(f_
 
 Built on: Boltzmann collision operator; Collision increment; Collision measure; Transport operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Boltzmann and Landau collision kernels, linearisation and the fluctuating and tilted Boltzmann equations.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Linearized Boltzmann operator (nonstationary Boltzmann background)
@@ -787,7 +787,7 @@ Given a functional G(·,B) on balls B⊂Ω and a competitor class X₀(B) such a
 
 Built on: Integral functional; Local Sobolev space; Sobolev space.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [EllipticSystemsAndElasticity §1.2 Hadamard's necessary condition](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticSystemsAndElasticity).  
-Status of the work: planned for a new roadmap: integral functionals: nonstandard growth, local minimizers, relaxation and inner variations.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Cristiana De Filippis, Giuseppe Mingione, *The sharp growth rate in nonuniformly elliptic Schauder theory*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0075): as Local minimizer (original functional, u∈W^{1,p}_loc, competitors in u+W^{1,1}_0(B)); Relaxed minimizer (Lebesgue–Serrin–Marcellini relaxation, competitors in u+W^{1,p}_0(B))
@@ -834,7 +834,7 @@ A stationary planar velocity field v is locally radial if its support is a union
 
 Built on: Weak solution of the incompressible Euler equations.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: steady Euler flows, planar ideal MHD equilibria and the inviscid damping of shear flows.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Alberto Enciso, Antonio J. Fernández, David Ruiz, Pieralberto Sicbaldi, *A Schiffer-type problem for annuli with applications to stationary planar Euler flows*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0054): as Locally radial flow (compactly supported stationary weak Euler solutions on R²)
@@ -902,7 +902,7 @@ Also: Horizontal and time average; ⟨·⟩ average.
 For a function h(t,x′,x₃) on a horizontally periodic layer with period cell C, its long-time horizontal average is ⟨h⟩(x₃)=limsup_{t₀→∞}t₀^{-1}∫_0^{t₀}(|C|^{-1}∫_Ch(t,x′,x₃)dx′)dt. Variants also average in x₃, or use a limit when it exists.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: mixing and transport of scalars by incompressible flows: exponential mixing, anomalous dissipation, the Batchelor spectrum and Rayleigh–Bénard convection.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Sagun Chanillo, Andrea Malchiodi, *Sharp bounds on the Nusselt number in Rayleigh-Bénard convection and a bilinear estimate by Coifman-Meyer*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01326-z): as Long-time horizontal average (period cell [0,H]²)
@@ -934,7 +934,7 @@ Also: Arnold distance; L² hydrodynamic distance; Right-invariant L² metric on 
 For a compact Riemannian manifold M with volume form μ, the L² distance on the group D_μ(M) of volume-preserving diffeomorphisms is the infimum of ∫_0^1‖∂_sγ_s‖_{L²}ds over piecewise smooth paths γ_s in D_μ(M) from φ_0 to φ_1. It is the path distance of the right-invariant L² (Arnold) metric, whose geodesics are incompressible Euler flows, not the L² norm of φ_1−φ_0.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Arnold's geometric hydrodynamics: groups of volume-preserving diffeomorphisms and the L² metric.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Theodore D. Drivas, Tarek M. Elgindi, In-Jee Jeong, *Twisting in Hamiltonian flows and perfect fluids*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01285-x): as L² hydrodynamic distance (area-preserving diffeomorphisms of a surface)

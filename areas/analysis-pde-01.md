@@ -654,7 +654,7 @@ In a planar table with a nonsingular specular billiard map, a caustic is an inte
 
 Built on: Billiard map; Billiard rotation number; Rotation number; Rotational invariant curve.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MathematicalBilliards §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
-Status of the work: planned for a new roadmap: outer, dual and Minkowski billiards.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 3 papers (checked and corrected):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Caustic (nested convex C¹ caustics near a positively curved boundary)

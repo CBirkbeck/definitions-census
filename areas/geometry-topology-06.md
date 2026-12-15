@@ -65,7 +65,7 @@ For a Dir-minimizing Q-valued map u on Ω⊂R^m and x∈Ω, set D_x(r)=Dir(u,B_r
 
 Built on: Dir-minimizing Q-valued map; Q-valued Sobolev map.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Almgren frequency (special Q-valued Dir-minimizers with distance G_s; unsmoothed frequency)
@@ -89,7 +89,7 @@ For a closed Riemannian manifold and a homotopy class Π of discrete sweepouts�
 
 Built on: Integral cycle space; Cubical complex; Mass of a current.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: min-max theory of minimal hypersurfaces: cycle spaces, sweepouts and widths.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Yangyang Li, Zhihan Wang, *Minimal hypersurfaces for generic metrics in dimension 8*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01333-0): as Almgren–Pitts width (mod-two hypersurface cycles in closed eight-manifolds, absolute and relative classes)
@@ -123,7 +123,7 @@ A varifold V is almost minimizing (mod two) in an open set U if for every ε>0 t
 
 Built on: Varifold; Integral varifold; Integral cycle space; Mass of a current.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: min-max theory of minimal hypersurfaces: cycle spaces, sweepouts and widths.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Yangyang Li, Zhihan Wang, *Minimal hypersurfaces for generic metrics in dimension 8*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01333-0): as Almost minimizing varifold (mod-two cycles in closed eight-manifolds, annuli)
@@ -252,7 +252,7 @@ In a Euclidean building X modelled on (E,W_aff), an apartment is the image of a 
 
 Built on: Euclidean building; Euclidean Coxeter complex.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ReductiveGroupsPartII §Apartments and the building axioms.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §Affine roots and root-group filtrations.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
-Status of the work: planned for a new roadmap: chamber complexes, Coxeter complexes and Tits buildings, spherical and Euclidean.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Stephan Stadler, *CAT(0) spaces of higher rank II*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01230-4): as Apartment (including half-apartments bounded by walls)
@@ -425,7 +425,7 @@ Also: Ideal boundary.
 For a subset S of a space X with a specified ideal compactification X∪∂∞X, its asymptotic boundary is closure(S)∩∂∞X. For a current or varifold one applies the definition to its support; equality with a prescribed boundary excludes additional ideal accumulation points.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Patterson–Sullivan densities and Bowen–Margulis–Sullivan measures.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, *Weil-Petersson curves, β-numbers, and minimal surfaces*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.2): as Asymptotic boundary (hyperbolic half-space compactification, including its point at infinity)
@@ -473,7 +473,7 @@ Two geodesic rays γ₁,γ₂ in a metric space are asymptotic if t↦d(γ₁(t)
 
 Built on: Geodesic ray in a metric space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Patterson–Sullivan densities and Bowen–Margulis–Sullivan measures.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Ran Ji, Yunhui Wu, *On ends of finite-volume noncompact manifolds of nonpositive curvature*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01266-0): as Asymptotic geodesic rays (CAT(0) spaces and Hadamard manifolds)
@@ -509,7 +509,7 @@ A complete Calabi–Yau manifold (M,g,J,Ω) is asymptotically conical, with tang
 
 Built on: Calabi–Yau manifold; Calabi–Yau cone; Polynomial decay of a tensor on a conical end.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Calabi-Yau cones and asymptotically conical and cylindrical Calabi-Yau manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Asymptotically conical Calabi–Yau manifold (rates λ₁<0 for g and λ₂<0 for J and Ω, Φ not required holomorphic)
@@ -533,7 +533,7 @@ A complete Calabi–Yau threefold (V,ω,Ω) is asymptotically cylindrical if the
 
 Built on: Calabi–Yau manifold; K3 surface; Hyper-Kähler structure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Calabi-Yau cones and asymptotically conical and cylindrical Calabi-Yau manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Asymptotically cylindrical Calabi–Yau manifold (threefolds with a K3 cross-section)
@@ -625,7 +625,7 @@ For a first-order elliptic operator of product form γ(∂_t+A) near the boundar
 
 Built on: Elliptic differential operator; Eta invariant; Sobolev space of sections.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Atiyah–Patodi–Singer index theory: eta invariants, spectral boundary conditions and the odd signature operator.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Modified APS boundary condition (Lagrangian L⊂ker A on the two pieces of a split closed 7-manifold, opposite normal conventions)
@@ -797,7 +797,7 @@ Also: Bi-ordered group; Bi-invariantly ordered group.
 A group G is bi-orderable if it admits a total order invariant under both left and right multiplication, equivalently a conjugation-invariant positive cone P (a subsemigroup with G=P⊔P⁻¹⊔{1}). Left-orderable groups require only left invariance.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FreeGroupsAndLimitGroups §8.2 Structure of fully residually free groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups).  
-Status of the work: planned for a new roadmap: left-orderable and bi-orderable groups.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as Bi-orderable group (general)
@@ -821,7 +821,7 @@ A convex polygon is bicentric if it has both an incircle and a circumcircle (a c
 
 Built on: Convex polygon; Incircle of a polygon.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [David Kalaj, Petar Melentijević, *Gaussian Curvature Conjecture For Minimal Graphs*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0034): as Bicentric quadrilateral (quadrilaterals)
@@ -892,7 +892,7 @@ For a Riemannian manifold with Spinᶜ structure, the blown-up configuration spa
 
 Built on: Seiberg–Witten configuration space; Gauge group; Sobolev space of sections.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SeibergWittenTheory §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower).  
-Status of the work: planned for a new roadmap: Monopole Floer Homology.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Blown-up configuration space (closed Spinᶜ 3-manifolds, Sobolev completions of high order)

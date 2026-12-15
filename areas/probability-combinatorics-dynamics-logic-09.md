@@ -214,7 +214,7 @@ For a class Γ of formulas of second-order arithmetic, Γ-monotone induction (Γ
 
 Built on: Inductive fixed point of a monotone operator; Language of second-order arithmetic.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Monotone induction axiom (Γ = Π¹_{m+1}, and operators in ⅁Γ)
@@ -471,7 +471,7 @@ Also: basin of attraction of a sequence of maps; non-autonomous basin.
 For a sequence (f_n)_{n≥1} of holomorphic automorphisms of ℂ^k (or self-maps of a space) fixing a point p, its non-autonomous basin of attraction is {z: f_n∘f_{n−1}∘⋯∘f₁(z)→p as n→∞}, f₁ being applied first. For a constant sequence it is the basin of attraction of an attracting fixed point.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Oka manifolds, holomorphic sprays, the density property and non-autonomous basins.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sayani Bera, Kaushal Verma, *Uniform non-autonomous basins of attraction*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01295-9): as Non-autonomous basin of attraction (holomorphic automorphisms of ℂ^k fixing the origin)
@@ -769,7 +769,7 @@ An oracle machine is a (deterministic or probabilistic) Turing machine with a qu
 
 Built on: Probabilistic polynomial-time algorithm; Quantum circuit.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ComputabilityTheory §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory) (narrower).  
-Status of the work: planned for a new roadmap: randomized and quantum computation: probabilistic and oracle machines, quantum gates and circuits.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Cédric Pilatte, *Unconditional correctness of recent quantum algorithms for factoring and computing discrete logarithms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10023): as Algorithm with calls to a quantum circuit (probabilistic polynomial-time machine with a sampling oracle given by a fixed quantum circuit; query count)
@@ -868,7 +868,7 @@ For a perturbed Kepler problem, a Hamiltonian H = H_Kep + perturbation in canoni
 
 Built on: Keplerian orbital elements.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: osculating Kepler orbits, Deprit coordinates and secular Hamiltonians of the N-body problem.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Andrew Clarke, Jacques Fejoz, Marcel Guardia, *Why are inner planets not inclined?*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00151-z): as Osculating orbit (osculating Kepler ellipse of each Jacobi pair (q_j, p_j) along the four-body flow)
@@ -959,7 +959,7 @@ A parallelohedron is a convex polytope P⊆ℝ^d with nonempty interior that til
 
 Built on: Convex polytope; Translational tiling; Centrally symmetric set; Face-to-face tiling.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Parallelohedron (general; d-dimensional parallelohedra in ℝ^d)

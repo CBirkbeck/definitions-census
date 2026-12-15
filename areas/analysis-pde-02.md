@@ -284,7 +284,7 @@ The Fröhlich Hamiltonian (in strong-coupling units, coupling α>0) is the self-
 
 Built on: Bosonic Fock space; Creation and annihilation operators; Second quantization; Operator associated with a closed form; Total momentum operator; Direct integral of Hilbert spaces.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Pekar and Fröhlich polaron models.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 2 papers (not checked):
 
 - [Morris Brooks, *Proof of the Landau-Pekar formula for the effective mass of the polaron at strong coupling*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01440-6): as Froehlich Hamiltonian (full Hamiltonian H, form closure (Lieb–Yamazaki)); Fiber Hamiltonian (fiber Hamiltonian H_p at total momentum p)
@@ -504,7 +504,7 @@ The Landau–Pekar effective mass is m_LP=(2/3)‖∇φ^Pek‖²_{L²(R³)}, φ^
 
 Built on: Pekar functional; Effective mass.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Pekar and Fröhlich polaron models.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 2 papers (not checked):
 
 - [Morris Brooks, *Proof of the Landau-Pekar formula for the effective mass of the polaron at strong coupling*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01440-6): as Landau-Pekar constant (general)
@@ -625,7 +625,7 @@ For φ∈L²(R³) the Pekar functional is F^Pek(φ)=‖φ‖²+inf σ(−Δ−2v
 
 Built on: Schrödinger operator; Sobolev space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Pekar and Fröhlich polaron models.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 2 papers (not checked):
 
 - [Morris Brooks, *Proof of the Landau-Pekar formula for the effective mass of the polaron at strong coupling*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01440-6): as Pekar functional (F^Pek and E^Pek, e^Pek=min F^Pek); Pekar minimizer (the radial positive minimizer φ^Pek)
@@ -1126,7 +1126,7 @@ For 1<p≤q, an integrand F that is C² in z satisfies the (p,q)-ellipticity con
 
 Built on: (p,q)-growth condition.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: integral functionals: nonstandard growth, local minimizers, relaxation and inner variations.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Cristiana De Filippis, Giuseppe Mingione, *The sharp growth rate in nonuniformly elliptic Schauder theory*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0075): as (p,q)-ellipticity condition (same parameters p,q,μ,L as the growth condition)
@@ -1137,7 +1137,7 @@ Also: Nonstandard growth condition; p,q-growth.
 For 1<p≤q, an integrand F(x,z) has (p,q)-growth if c|z|^p−C≤F(x,z)≤C(1+|z|^q) for all x,z, often in the form (|z|²+μ²)^{p/2}≤F(x,z)≤L[(|z|²+μ²)^{q/2}+(|z|²+μ²)^{p/2}] with 0≤μ≤1 and L≥1. The case p=q is standard p-growth.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: integral functionals: nonstandard growth, local minimizers, relaxation and inner variations.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Cristiana De Filippis, Giuseppe Mingione, *The sharp growth rate in nonuniformly elliptic Schauder theory*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0075): as (p,q)-growth condition (non-degenerate form with μ∈[0,1], L≥1, lower constant 1)

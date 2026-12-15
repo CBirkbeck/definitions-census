@@ -64,7 +64,7 @@ For a cylinder (or measurable set) C in an arc space and a function f:C→(1/m)Z
 
 Built on: Motivic measure; Cylinder in an arc space; Grothendieck ring of varieties.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: motivic integration on arc spaces of singular varieties.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Matthew Satriano, Jeremy Usatine, *Crepant resolutions of log-terminal singularities via Artin stacks*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0021): as Motivic integral ((1/m)Z-valued functions with cylinder fibres, schemes and smooth Artin stacks)
@@ -76,7 +76,7 @@ For a finite-type k-scheme Y of pure dimension d, the motivic measure of a cylin
 
 Built on: Arc space; Cylinder in an arc space; Grothendieck ring of varieties.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: motivic integration on arc spaces of singular varieties.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Matthew Satriano, Jeremy Usatine, *Crepant resolutions of log-terminal singularities via Artin stacks*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0021): as Motivic measure on the arc scheme (cylinders and measurable subsets of L(Y), Y of pure dimension d)
@@ -181,7 +181,7 @@ On an integral tropical manifold (B,P), a multivalued piecewise linear function 
 
 Built on: Piecewise linear function; Integral tropical manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric degenerations: integral tropical manifolds and maximally degenerate Calabi–Yau spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Multi-valued piecewise affine function (sections of PL_P/Aff; convex and strictly convex ones)
@@ -304,7 +304,7 @@ A stability condition θ of type (g,n) is nondegenerate if on every quasi-stable
 
 Built on: Stability condition for compactified Jacobians; θ-stable line bundle.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quasi-stable curves, universal Jacobians, Abel–Jacobi sections and double ramification weightings.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Nondegenerate stability condition (small perturbations of θ_tr and θ_K for n≥1)
@@ -407,7 +407,7 @@ For a klt singularity x∈(X,Δ) of dimension n and a valuation v centered at x,
 
 Built on: Volume of a valuation; Log discrepancy; Kawamata log terminal pair.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: algebraic K-stability: test configurations and log Fano cones.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Normalized volume (klt log pairs; local volume as infimum, minimizers up to scaling)
@@ -475,7 +475,7 @@ For an integral tropical manifold (B,P), PM(τ) is the group of C^×-valued func
 
 Built on: Integral tropical manifold; Monoid ring of a fan; Monodromy of an integral affine structure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric degenerations: integral tropical manifolds and maximally degenerate Calabi–Yau spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Piecewise multiplicative map and open gluing data (open gluing data with the lifting condition and trivial obstruction class)
@@ -653,7 +653,7 @@ A finite cover Y→X of an integral variety is p-incompressible if its essential
 
 Built on: Essential p-dimension.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: essential dimension and incompressibility.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Benson Farb, Mark Kisin and Jesse Wolfson, *Essential dimension via prismatic cohomology*, Duke Mathematical Journal (2024)](https://people.math.harvard.edu/~kisin/preprints.html): as p-incompressibility (finite covers of varieties with maximal essential p-dimension)
@@ -719,7 +719,7 @@ For a parabolic subgroup P⊂G with Levi quotient L, the correspondence L/L ← 
 
 Built on: Levi subgroup; Quotient stack; Direct image with proper support.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lusztig families, unipotent characters and generalized Springer theory.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Penghui Li, David Nadler, Zhiwei Yun, *Functions on the commuting stack via Langlands duality*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.5): as Parabolic induction of character sheaves (between Levi quotients L_J of parahorics)
@@ -1094,7 +1094,7 @@ An integral tropical manifold (B,P) is positive if κ_{ωρ}≥0 for every edge 
 
 Built on: Monodromy of an integral affine structure; Integral tropical manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric degenerations: integral tropical manifolds and maximally degenerate Calabi–Yau spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Positive integral tropical manifold (κ_{ωρ}≥0 for all ω⊆ρ)

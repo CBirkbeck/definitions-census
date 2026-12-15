@@ -135,7 +135,7 @@ A plane (or spherical) continuum that is the common boundary of at least three p
 
 Built on: Continuum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Lakes of Wada continuum (compact connected subsets of the plane)
@@ -158,7 +158,7 @@ Also: L₂; Σ¹ₙ formula; Π¹ₙ formula; Arithmetical formula; Analytical h
 L₂ is the two-sorted first-order language with number variables, set variables, constants 0, 1, operations +, ·, the relation <, equality of numbers, and membership n ∈ X. A formula is arithmetical if it has no set quantifiers; Σ¹ₙ (Π¹ₙ) formulas consist of n alternating blocks of set quantifiers, the first existential (universal), in front of an arithmetical matrix.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Formula of second-order arithmetic (general)
@@ -244,7 +244,7 @@ For a parallelohedron P⊆ℝ^d centred at the origin, there is a unique face-to
 
 Built on: Parallelohedron; Face-to-face tiling; Lattice in a locally compact group; Centrally symmetric set.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Tiling and lattice associated with a parallelohedron (general)
@@ -335,7 +335,7 @@ For a non-simple chordal curve η in ℍ from 0 to ∞, the left boundary η_L (
 
 Built on: Schramm–Loewner evolution; Cut point of a curve.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Outer boundary of an SLE curve (chordal SLE_κ′, κ′∈(4,8))
@@ -381,7 +381,7 @@ Lightface (effective) pointclasses are the analogues of the boldface classes in 
 
 Built on: Borel hierarchy; Projective hierarchy; Recursive ordinal; Decidable decision problem.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ComputabilityTheory §3.2 The arithmetical hierarchy and index sets (L3.2)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComputabilityTheory) (narrower).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Lightface pointclass (effective Borel and effective Wadge classes, relativized to a real x; effective classes closed under recursive preimages)
@@ -405,7 +405,7 @@ Let (G,B) be a contracting self-similar group with basis X and nucleus N. Two le
 
 Built on: Contracting self-similar group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: self-similar groups, contracting actions and limit spaces.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Limit space of a contracting self-similar group (general)
@@ -556,7 +556,7 @@ For γ∈(0,2) and a GFF-type field h on a domain D⊆ℂ (a GFF plus a continuo
 
 Built on: Gaussian free field; Circle average of a distribution.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Liouville quantum gravity area measure (area and boundary measures for GFF-type fields)
@@ -669,7 +669,7 @@ Also: (U,V)-local orbit; O(x,U,V).
 For a continuous action of a topological group G on a space X, an open U⊆X containing x and an open neighbourhood V of the identity, the local orbit O(x,U,V) is the set of y reachable by a finite chain x=x₀,…,x_n=y of points of U with x_(i+1)=g_i·x_i for some g_i∈V.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Local orbit (actions of homeomorphism groups on spaces of chains)
@@ -681,7 +681,7 @@ A pure weighted simplicial complex with facets of size d and balanced weight w i
 
 Built on: Balanced weight function; Link of a face; Pure simplicial complex; Spectral gap of a Markov chain.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: high-dimensional expanders: weighted complexes, local spectral expansion, coboundary and cosystolic expansion.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Local spectral expander (one-sided, λ=0)
@@ -693,7 +693,7 @@ A (q, κ)-tester for a code C ⊆ Σ^n is a randomized procedure with oracle acc
 
 Built on: Distance to a code; Parity check.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [BooleanFunctionAnalysis §6.1 The linearity test](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BooleanFunctionAnalysis).  
-Status of the work: planned for a new roadmap: asymptotically good, explicit, decodable and locally testable families of codes.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Local tester (binary linear codes, distribution on q-sparse linear tests)
@@ -715,7 +715,7 @@ Needed by 1 paper (not checked):
 A graph is locally countable if every vertex has at most countably many neighbours (locally finite if finitely many); no uniform bound on degrees is required.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Locally countable graph (general)
@@ -749,7 +749,7 @@ A topological space is locally non-planar if none of its nonempty open subspaces
 
 Built on: Planar space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Locally non-planar space (nonempty open subsets of Peano continua)
@@ -760,7 +760,7 @@ Also: locally separating subset; local separator; locally separating point; loca
 A subset K of a topological space X is locally separating if some connected open U⊆X has U∖K disconnected, i.e. U∖K is the union of two disjoint nonempty relatively open sets; an empty U∖K does not count as disconnected. A point x is locally separating if {x} is.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Locally separating subset (subsets and points of Peano continua)
@@ -772,7 +772,7 @@ A code is (q, κ)-locally testable if it admits a (q, κ)-tester. A family of co
 
 Built on: Local tester.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: asymptotically good, explicit, decodable and locally testable families of codes.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Locally testable code (families with fixed q and κ)
@@ -782,7 +782,7 @@ Needed by 1 paper (not checked):
 An action of a group G by homeomorphisms of a space X is locally transitive if, for every x∈X and every neighbourhood V of x, the orbit of x under the rigid stabiliser G_V={g∈G: g fixes X∖V pointwise} contains a neighbourhood of x.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Locally transitive action (subgroups of Homeo(X) for Peano continua X)
@@ -805,7 +805,7 @@ Also: Log-concavity at a point; Log-concave on the positive orthant.
 A polynomial p with nonnegative coefficients is log-concave at a point a of the open positive orthant if p(a) > 0 and the Hessian of log p at a is negative semidefinite; the zero polynomial is declared log-concave. It is log-concave on a set K ⊆ ℝ^n_{>0} if it is log-concave at every point of K, the unqualified meaning being K = ℝ^n_{>0}.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Log-concavity at a point (pointwise condition at the all-ones point 1)
@@ -817,7 +817,7 @@ A log-correlated Gaussian field on a domain U ⊆ ℝ^d is a centered Gaussian g
 
 Built on: Generalized random field.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Promit Ghosal, Guillaume Remy, Xin Sun, Yi Sun, *Probabilistic conformal blocks for Liouville CFT on the torus*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0031): as Log-correlated Gaussian field (general c > 0 and d; the paper uses fields on [0,1] with c = 2)
@@ -929,7 +929,7 @@ A compact real Riemann surface (R,τ) of genus g is an M-curve if its real part 
 
 Built on: Genus of a surface; Antiholomorphic involution; Real oval.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: real algebraic curves and real Riemann surfaces.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as M-curve (with a distinguished oval X₀ and a chosen half R₊)
@@ -1007,7 +1007,7 @@ For a subshift X, let W_∞(X) be the set of allowed words w for which the famil
 
 Built on: Follower set; Language of a subshift; Sofic shift; Subshift.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symbolic dynamics: languages of subshifts, countable Markov shifts and Markov partitions.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Wen Huang, Oliver Jenkinson, Leiye Xu, Yiwei Zhang, *Typical periodic optimization for dynamical systems: symbolic dynamics*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01411-x): as Markov boundary (one-sided subshifts)
@@ -1019,7 +1019,7 @@ For a hyperbolic basic set Λ of a diffeomorphism f, a Markov partition is a fin
 
 Built on: Hyperbolic basic set; Stable manifold; Invariant cone field.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism); [ClassicalErgodicTheory §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory); [PeriodicPointsOfHyperbolicToralAutomorphisms §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PeriodicPointsOfHyperbolicToralAutomorphisms).  
-Status of the work: planned for a new roadmap: symbolic dynamics: languages of subshifts, countable Markov shifts and Markov partitions.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Markov partition (geometric variant for a zero-dimensional basic set: disjoint boxes ≅X_j×Y_j in stable/unstable coordinates with complete crossings of discs, so itineraries give a conjugacy)
@@ -1078,7 +1078,7 @@ For a continuum X, a maximal connected chain is a subset of C(X) linearly ordere
 
 Built on: Hyperspace of subcontinua; Continuum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Maximal connected chain (Peano continua; chains acted on by Homeo(X))

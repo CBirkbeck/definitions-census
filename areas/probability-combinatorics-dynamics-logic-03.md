@@ -297,7 +297,7 @@ Also: translation tiling; tiling equation; A ⊕ F = G; measurable translational
 Let G be an abelian group and F⊆G. A set A⊆G tiles G by F (A⊕F=G) if every x∈G has exactly one representation x=a+f with a∈A, f∈F, i.e. the translates a+F (a∈A) partition G; F tiles if some such A exists. In a locally compact abelian group with Haar measure, such as ℝᵈ, with a measurable tile Σ of positive finite measure, Λ tiles by Σ if almost every point lies in exactly one translate λ+Σ. Only translations are allowed.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [LatticePackingsAndPerfectForms §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 2 papers (checked):
 
 - [Rachel Greenfeld, Terence Tao, *A counterexample to the periodic tiling conjecture*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.5): as Translational tiling (nonempty finite tile in a discrete abelian group); Measurable translational tiling (bounded measurable tile in ℝᵈ, modulo null sets)
@@ -756,7 +756,7 @@ A parallelohedron P⊆ℝ^d is affinely Voronoi, or satisfies Voronoi's conjectu
 
 Built on: Parallelohedron; Dirichlet–Voronoi cell of a lattice; Lattice in a locally compact group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Voronoi conjecture property (general; d-dimensional parallelohedra)
@@ -919,7 +919,7 @@ A translational tile F (finite in a discrete abelian group, or measurable in ℝ
 
 Built on: Translational tiling; Periodic set.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Rachel Greenfeld, Terence Tao, *A counterexample to the periodic tiling conjecture*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.5): as Aperiodic tile (translational tiles in discrete abelian groups and in ℝᵈ)
@@ -931,7 +931,7 @@ An approximate sampler for a family of target distributions π_x is a randomized
 
 Built on: Randomized polynomial-time algorithm.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: counting complexity: #P, parsimonious reductions, the polynomial hierarchy, and approximate counting and sampling.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Approximate sampler (oracle access where specified; uniform sampling of bases)
@@ -1046,7 +1046,7 @@ A family of codes (C_i) with blocklengths n_i → ∞ is asymptotically good if 
 
 Built on: Rate of a code; Relative distance of a code.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ExpanderCodes §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExpanderCodes).  
-Status of the work: planned for a new roadmap: asymptotically good, explicit, decodable and locally testable families of codes.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Asymptotically good code (binary linear families)
@@ -1151,7 +1151,7 @@ On a pure simplicial complex with facets of size d, a positive weight function w
 
 Built on: Pure simplicial complex.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: high-dimensional expanders: weighted complexes, local spectral expansion, coboundary and cosystolic expansion.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Balanced weight (positive weights, pure complex of size d)

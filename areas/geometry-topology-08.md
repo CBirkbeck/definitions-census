@@ -220,7 +220,7 @@ A Crofton formula represents a valuation φ on a manifold as φ(A)=∫_𝒢χ(A�
 
 Built on: Euler characteristic; Density on a manifold; Grassmannian of affine subspaces; Transverse intersection of submanifolds; Smooth valuation on a manifold.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [IntegralGeometryOfConvexBodies §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies); [IntegralGeometryOfConvexBodies §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies); [MeanWidthAndCauchyFormulas §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MeanWidthAndCauchyFormulas).  
-Status of the work: planned for a new roadmap: smooth valuations on manifolds, normal cycles and Crofton formulas.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Crofton formula (Euclidean balls, affine flats and affine half-flats with smooth signed measures plus a multiple of χ)
@@ -370,7 +370,7 @@ For an arrow a of a quiver Q, the cyclic derivative ∂_a is the continuous line
 
 Built on: Completed path algebra; Trace space of an algebra.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ZigzagPreprojective §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZigzagPreprojective); [ZigzagPreprojective §From Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZigzagPreprojective).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Cyclic derivative (general)
@@ -394,7 +394,7 @@ The cylindrical capacity of A is inf{πr²: A embeds symplectically into the cyl
 
 Built on: Symplectic capacity; Symplectic cylinder; Symplectomorphism.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Cylindrical capacity (relative version on open subsets of C^n)
@@ -429,7 +429,7 @@ For a building Δ of type (W,S), the Davis realisation is the geometric realisat
 
 Built on: Building; Residue of a building.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: chamber complexes, Coxeter complexes and Tits buildings, spherical and Euclidean.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Damian Osajda, Piotr Przytycki, *Coxeter groups are biautomatic*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01365-6): as Davis realisation of a building (buildings and the Davis complex of W)
@@ -487,7 +487,7 @@ Also: Definite triple; Positive definite triple.
 On an oriented 4-dimensional real vector space V, a triple (ω₁,ω₂,ω₃) in Λ²V* is definite if it spans a maximal positive-definite subspace for the wedge pairing. Equivalently, for a positive volume form μ₀ the symmetric matrix q with ω_i∧ω_j=2q_ijμ₀ is positive definite. On an oriented 4-manifold a triple of 2-forms is definite if it is definite at every point.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Hongyi Liu, *A compactness theorem for hyperkähler 4-manifolds with boundary*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0037): as Definite triple (general)
@@ -654,7 +654,7 @@ A Q-valued map u:Ω→A_Q(R^m), Ω⊂R^n, with u(x)=Σ_j[[u_j(x)]], is different
 
 Built on: Unordered Q-tuple; Hölder space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Paul Minter, Neshan Wickramasekera, *A structure theory for stable codimension 1 integral varifolds with applications to area minimising hypersurfaces mod 𝑝*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1032): as Differentiable Q-valued function (scalar values, classical unordered sense allowing different linear parts at coinciding values; C^{1,α} version)
@@ -666,7 +666,7 @@ A map u∈W^(1,2)(Ω,A_Q(R^n)) is Dir-minimizing if Dir(u,Ω′)≤Dir(v,Ω′) 
 
 Built on: Q-valued Sobolev map; Unordered Q-tuple.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Dirichlet minimizer (special Q-valued maps of the mod-p theory, real target)
@@ -677,7 +677,7 @@ Also: Geodesic of an asymmetric metric; Directed Thurston geodesic.
 In a space with an asymmetric metric d (triangle inequality and d(x,y)=0 iff x=y, not necessarily symmetric), a directed geodesic is a path γ:I→X with d(γ(s),γ(t))=t−s for all s≤t in I. It is a ray when I=[a,∞) and a line when I=R; other parametrizations, such as the multiplicative stretch parameter, must be stated.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HopfRinow §Layer 4: corollaries and downstream theory](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/HopfRinow) (narrower).  
-Status of the work: planned for a new roadmap: asymmetric metrics, directed geodesics and Thurston's Lipschitz metric on Teichmüller space.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Directed geodesic (Thurston metric, arclength and multiplicative parametrizations)
@@ -918,7 +918,7 @@ The Ekeland–Hofer capacities c_k, k≥1, are symplectic capacities on subsets 
 
 Built on: Symplectic capacity; Symplectic ellipsoid.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Ekeland-Hofer capacity (values on ellipsoids only)
@@ -930,7 +930,7 @@ For a convex body Σ⊂R^{2n} with nonempty interior, c_EHZ(Σ) is the minimal p
 
 Built on: Closed characteristic; Symplectic action of a closed curve; Hofer–Zehnder capacity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Pazit Haim-Kislev, Yaron Ostrover, *A counterexample to Viterbo’s conjecture*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.5): as Ekeland–Hofer–Zehnder capacity (convex domains, smooth or not)
@@ -942,7 +942,7 @@ For a symplectic 4-manifold (X,ω) and x≥1, c_X(x)=inf{λ>0: E(1,x) embeds sym
 
 Built on: Symplectic ellipsoid; Symplectomorphism.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symplectic capacities and ellipsoid embeddings.  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Ellipsoid embedding function (symplectic 4-manifolds, especially rigid del Pezzo surfaces)

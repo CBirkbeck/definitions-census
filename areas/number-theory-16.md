@@ -123,7 +123,7 @@ For a primitive integral Apollonian packing A, a positive integer c is admissibl
 
 Built on: Integral Apollonian circle packing.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Descartes configurations and Apollonian circle packings.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Missing curvature (primitive packings; admissibility by residues modulo 24)
@@ -916,7 +916,7 @@ Also: Bend; Signed curvature; Generalized circle.
 A generalized circle is a circle or a line in the plane together with a choice of one complementary component as its interior. Its oriented curvature is 1/r if the interior is the bounded disc of radius r, −1/r if the interior is the unbounded component, and 0 for a line; two generalized circles are tangent with disjoint interiors when they meet in exactly one point of the extended plane and their interiors are disjoint.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Descartes configurations and Apollonian circle packings.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Oriented curvature of a circle (general)

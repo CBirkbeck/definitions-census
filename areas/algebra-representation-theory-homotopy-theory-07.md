@@ -31,7 +31,7 @@ Also: r-category; *-autonomous category; Weakly rigid category; GV-category.
 A Grothendieck–Verdier category is a monoidal category C with an object K (dualizing object) such that for every X the functor Z↦Hom(Z⊗X,K) is representable, by DX, and the resulting contravariant functor D is an anti-equivalence. An r-category (Boyarchenko–Drinfeld) is one with K the unit: Hom(Z⊗X,1)≅Hom(Z,X^*) with *:C→C^{mop} an equivalence; every rigid monoidal category is an r-category, and Barr's *-autonomous categories are the closed symmetric analogues.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Grothendieck–Verdier duality, weakly ribbon categories and modular functors.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Pavel Etingof, David Penneys, *Rigidity of non-negligible objects of moderate growth in braided categories*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10020): as r-category (r-category: dualizing object the unit)
@@ -64,7 +64,7 @@ For an ample groupoid G and an abelian group C, H_*(G,C) is the homology of the 
 
 Built on: Ample groupoid; Nerve of a topological groupoid; Compactly supported locally constant functions on a locally Hausdorff space; Pushforward of compactly supported functions along a local homeomorphism.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: ample groupoids: minimality, invariant measures and groupoid homology.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Groupoid homology (ample groupoids with locally compact Hausdorff unit space, G possibly non-Hausdorff)
@@ -370,7 +370,7 @@ A functor F (between ∞-categories as for n-excisive approximation) is n-homoge
 
 Built on: n-excisive approximation; Homotopy fiber.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: functor calculus: cubical diagrams, Goodwillie towers and Weiss's orthogonal calculus.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Homogeneous functor (reduced d-homogeneous functors and layers D_dF of functors from finite spectra)
@@ -488,7 +488,7 @@ A Hopf pairing between Hopf algebras A and B over k is a bilinear form ⟨·,·�
 
 Built on: Topological Hopf algebra.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [QuantumEnvelopingAlgebras §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [QuantumEnvelopingAlgebras §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [CountingBundlesAndHallAlgebrasOfCurves §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves) (narrower).  
-Status of the work: planned for a new roadmap: topological Hopf algebras, Drinfeld–Yetter modules and the quantization of Lie bialgebras.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Andrei Neguț, *Category O for quantum loop algebras*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0062): as Hopf pairing (skew pairing between the halves of (topological) quantum loop and toroidal algebras, compatible with antipodes)
@@ -500,7 +500,7 @@ For a locally indicable group G and a field K, an embedding φ:K[G]→D into a d
 
 Built on: Division closure; Locally indicable group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: division closures and Hughes-free division rings of group algebras.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Andrei Jaikin-Zapirain, Marco Linton, *On the coherence of one-relator groups and their group algebras*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.4): as Hughes-free division ring (all pairs N◁H≤G, without finite generation of H)
@@ -596,7 +596,7 @@ For w ∈ W with a reduced expression (s_1,…,s_l), BS(s_1,…,s_l) has a uniqu
 
 Built on: Soergel bimodule; Bott–Samelson bimodule; Graded dual bimodule.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Soergel bimodules and Rouquier braid complexes.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Matthew Hogancamp, *Categorical diagonalization of full twists*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0078): as Indecomposable Soergel bimodule (type A, S_n)
@@ -643,7 +643,7 @@ In the blockwise noncentral-defect version for a quasisimple group H, block b an
 
 Built on: Automorphism action on characters and blocks; Block isomorphism of character triples; Brauer correspondent; Height-zero character; Quasisimple group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: inductive conditions for the McKay and Alperin–McKay conjectures.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Lucas Ruhstorfer, *The Alperin–McKay and Brauer’s height zero conjecture for the prime 2*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.2): as Inductive Alperin–McKay condition (strong blockwise condition for noncentral defect)
@@ -655,7 +655,7 @@ A finite group X (usually the universal covering of a nonabelian simple group) s
 
 Built on: Character of p′-degree; Central isomorphism of character triples; Automorphism action on characters and blocks.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: inductive conditions for the McKay and Alperin–McKay conjectures.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Marc Cabanes, Britta Späth, *The McKay Conjecture on character degrees*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.5): as Inductive McKay condition (Späth's character-triple formulation via ≥_c, for arbitrary finite X)
@@ -746,7 +746,7 @@ Given a poset P with an edge labelling λ that is compatible with composition al
 
 Built on: Divisibility order in a monoid; Garside group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Artin groups: parabolic subgroups, Garside structures and the K(π,1) property.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Interval group (interval-labelled posets and positive partial multiplications G_U=⟨U | uv=w if u·v=w⟩)
@@ -794,7 +794,7 @@ An invariant random subgroup of a locally compact group G is a conjugation-invar
 
 Built on: Chabauty topology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: discrete subgroups of semisimple Lie groups: growth, limit cones and random subgroups.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Mikolaj Fraczyk, Tsachik Gelander, *Infinite volume and infinite injectivity radius*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.6): as Invariant random subgroup (semisimple real Lie groups)
@@ -862,7 +862,7 @@ For a connected reductive G with Frobenius F, dual (G*,F*) and semisimple s∈G*
 
 Built on: Rational Lusztig series; Unipotent character; Dual finite reductive group; Deligne–Lusztig induction; Centralizer component group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lusztig families, unipotent characters and generalized Springer theory.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Britta Späth, *Extensions of characters in type D and the inductive McKay condition, II*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01354-9): as Jordan decomposition of characters (G simple simply connected, bijections equivariant for Out(G^F))
@@ -1075,7 +1075,7 @@ For a lattice Γ in a locally compact group H, its lattice invariant random subg
 
 Built on: Homogeneous space; Invariant random subgroup; Lattice in a locally compact group; Semisimple factor.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: discrete subgroups of semisimple Lie groups: growth, limit cones and random subgroups.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Mikolaj Fraczyk, Tsachik Gelander, *Infinite volume and infinite injectivity radius*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.6): as Lattice invariant random subgroup (lattice in a normal semisimple factor H of G; trivial factor gives δ_{1})
@@ -1120,7 +1120,7 @@ A Noetherian ring R with p in its Jacobson radical is lim-perfectoid injective i
 
 Built on: Perfectoidization; Local cohomology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Lim-perfectoid injective ring (mixed and positive characteristic)
@@ -1132,7 +1132,7 @@ A Noetherian ring R with p in its Jacobson radical is lim-perfectoid pure if the
 
 Built on: Perfectoidization; Pure morphism in the derived category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Lim-perfectoid pure ring (mixed and positive characteristic)

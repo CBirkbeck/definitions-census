@@ -315,7 +315,7 @@ For a homomorphism α:G′→G of finite groups, α^*:Sp_G→Sp_{G′} is the sy
 
 Built on: Genuine equivariant spectrum; Module spectrum.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [RefinedTraceMethods §2.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods); [GeneralAlgebraicKTheoryPartII §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII).  
-Status of the work: planned for a new roadmap: equivariant stable homotopy theory: change of groups, families, global spectra and Real K-theory.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Restriction and inflation of equivariant spectra (finite groups, ∞-categorical)
@@ -429,7 +429,7 @@ For a self-similar group G ≤ Aut(T_n), the Röver–Nekrashevych group V_n(G) 
 
 Built on: Self-similar group; Automorphism group of a rooted regular tree.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: self-similar groups, contracting actions and limit spaces.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [James Belk, Collin Bleak, Francesco Matucci, Matthew C. B. Zaremsky, *Hyperbolic groups satisfy the Boone–Higman conjecture*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0055): as Röver–Nekrashevych group (general, with the contracting case singled out)
@@ -618,7 +618,7 @@ In a locally semisimple k-linear bicategory, an object X is simple if its identi
 
 Built on: Fusion category; Direct sum in a bicategory.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: monoidal and braided monoidal bicategories, duals and finite semisimple 2-categories.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Simple object in a bicategory (general)

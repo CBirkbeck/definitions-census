@@ -22,7 +22,7 @@ For an irreducible holomorphic symplectic manifold X of dimension 2n, the Beauvi
 
 Built on: Irreducible holomorphic symplectic manifold; Singular cohomology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: compact hyperkähler manifolds: the Beauville–Bogomolov–Fujiki form, deformation types and Lagrangian fibrations.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 2 papers (not checked):
 
 - [Olivier Debarre, Daniel Huybrechts, Emanuele Macrì, Claire Voisin, *Computing Riemann–Roch polynomials and classifying hyper-Kähler fourfolds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1016): as Beauville–Bogomolov–Fujiki form (primitive integral normalization on irreducible holomorphic symplectic manifolds, fourfolds)
@@ -1014,7 +1014,7 @@ A log Fano cone singularity (X,Δ;ξ) is a normal affine klt log pair x∈(X,Δ)
 
 Built on: Log pair; Kawamata log terminal pair; Reeb vector.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: algebraic K-stability: test configurations and log Fano cones.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 2 papers (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Log Fano cone singularity (general, with the normalization A(ξ)=n available)

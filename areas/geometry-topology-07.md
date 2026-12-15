@@ -100,7 +100,7 @@ A Calabi–Yau cone is a Ricci-flat Kähler cone of complex dimension n with a p
 
 Built on: Kähler cone; Calabi–Yau manifold; Holomorphic volume form.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Calabi-Yau cones and asymptotically conical and cylindrical Calabi-Yau manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Calabi–Yau cone (general, normalization ω₀^n=i^(n²)Ω₀∧Ω̄₀); Flat quotient cone (flat quotient C⁴/{±Id})
@@ -146,7 +146,7 @@ The Candelas–de la Ossa metric on the resolved conifold is the complete SU(2)�
 
 Built on: Resolved conifold; Calabi–Yau manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Calabi-Yau cones and asymptotically conical and cylindrical Calabi-Yau manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Candelas–de la Ossa metric (resolved conifold, explicit expression in r)
@@ -193,7 +193,7 @@ The Cantor tree surface is the surface homeomorphic to the two-sphere minus a Ca
 
 Built on: Riemann surface of infinite type.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: surfaces of infinite type: ends, standard examples and big mapping class groups.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Cantor-tree surface (with a specified complete hyperbolic conformal structure)
@@ -250,7 +250,7 @@ A metric space X is CAT(κ) if any two points at distance less than D_κ, the di
 
 Built on: Model space of constant curvature.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CATZeroSpaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CATZeroSpaces) (narrower); [OptimalTransport §12.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower); [CATZeroSpaces §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CATZeroSpaces) (narrower).  
-Status of the work: planned for a new roadmap: Patterson–Sullivan densities and Bowen–Margulis–Sullivan measures.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as CAT(κ) space (κ=−1, and κ=1 in the link condition)
@@ -342,7 +342,7 @@ For a spherical standard parabolic A_{S′}, z_{S′} is the smallest positive p
 
 Built on: Garside element; Parabolic subgroup of an Artin group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricTopology §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
-Status of the work: planned for a new roadmap: Artin groups: parabolic subgroups, Garside structures and the K(π,1) property.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Jingyin Huang, *Labeled four cycles and the \(K(\pi ,1)\)-conjecture for Artin groups*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01294-w): as Central Garside element c_P of a spherical parabolic subgroup (spherical parabolics, and proper parabolics of Artin groups whose proper standard parabolics are spherical)
@@ -647,7 +647,7 @@ Also: Formal adjoint of d; δ; d^*.
 On a Riemannian manifold the codifferential δ:Ω^q→Ω^{q−1} is the formal L²-adjoint of the exterior derivative, ∫⟨dα,β⟩=∫⟨α,δβ⟩ for compactly supported smooth forms; on an oriented n-manifold δ=(−1)^{n(q+1)+1}⋆d⋆ on q-forms. It is applied weakly to L² forms, and dδ+δd is the Hodge Laplacian.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SobolevDifferentialForms §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevDifferentialForms) (narrower); [SobolevDifferentialForms §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevDifferentialForms) (narrower).  
-Status of the work: planned for a new roadmap: L²-invariants of groups and complexes: L²-acyclicity and L²-torsion.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Codifferential (general Riemannian manifolds, applied weakly to L² forms)
@@ -1078,7 +1078,7 @@ For a compact set A in an n-manifold M of a suitable class (convex bodies, subma
 
 Built on: Tangent cone of a subset; Oriented projectivization; Submanifold with corners; Lipschitz submanifold; Integration of differential forms.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: smooth valuations on manifolds, normal cycles and Crofton formulas.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Conormal cycle (compact submanifolds with corners and convex bodies)

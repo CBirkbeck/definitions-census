@@ -100,7 +100,7 @@ Also: polaron self-interaction; Fröhlich pair potential.
 For a continuous path B: [0,T]→ℝ³, I_T(B)=∫₀ᵀ∫₀ᵀ e^{−|t−s|}/|B_t−B_s| ds dt∈[0,∞], the Coulomb potential 1/r integrated against the exponentially retarded kernel over both time orders. The singularity on the diagonal is handled by nonnegative extended integration or monotone cutoffs. Under Wiener measure it is a.s. finite with finite exponential moments.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Pekar and Fröhlich polaron models.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Mark Sellke, *Almost quartic lower bound for the Fröhlich polaron’s effective mass via Gaussian domination*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0064): as Retarded Coulomb interaction (both time orders, no factor 1/2)
@@ -165,7 +165,7 @@ For a d-dimensional framework (G,p), the rigidity matrix is the |E|×d|V| matrix
 
 Built on: Edge function of a framework.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: rigidity of bar-joint frameworks: rigidity matrices and generic rigidity matroids.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Dániel Garamvölgyi, Tibor Jordán, Csaba Király, Soma Villányi, *Highly connected orientations from edge-disjoint rigid subgraphs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.4): as Rigidity matrix (full Jacobian of the measurement map (factor 2))
@@ -244,7 +244,7 @@ Let f be a homeomorphism of the open annulus A=(ℝ/ℤ)×ℝ isotopic to the id
 
 Built on: Lift of a map to a covering space; Group of homeomorphisms isotopic to the identity; Rotation number.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: rotation sets, topological horseshoes, separatrices and pseudo-rotations of surface homeomorphisms.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Alejandro Passeggi, Fábio Armando Tal, *Conditions implying annular chaos*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01438-0): as Rotation set (annulus homeomorphisms isotopic to the identity, relative to compact invariant sets; points and periodic orbits)
@@ -256,7 +256,7 @@ For a homeomorphism g of the open annulus isotopic to the identity with lift G, 
 
 Built on: Topological horseshoe; Rotation set.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: rotation sets, topological horseshoes, separatrices and pseudo-rotations of surface homeomorphisms.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Alejandro Passeggi, Fábio Armando Tal, *Conditions implying annular chaos*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01438-0): as Rotational horseshoe (general)
@@ -314,7 +314,7 @@ For κ≥0, chordal SLE_κ in the upper half-plane ℍ from 0 to ∞ is the rand
 
 Built on: Chordal Loewner equation; Brownian motion; Compact H-hull.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Schramm-Loewner evolution (chordal SLE_κ′ with κ′∈(4,8), in ℍ and in simply connected domains)
@@ -427,7 +427,7 @@ For a nearly integrable Hamiltonian H = H_Kep(L) + F(ℓ, L, y), in which the Ke
 
 Built on: Symplectomorphism; Keplerian orbital elements; Newtonian N-body problem.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: osculating Kepler orbits, Deprit coordinates and secular Hamiltonians of the N-body problem.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Andrew Clarke, Jacques Fejoz, Marcel Guardia, *Why are inner planets not inclined?*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00151-z): as Secular Hamiltonian (hierarchical four-body problem: finite-order normal form F_Kep + F_sec,k with remainder O(a₂^{−k−1}, a₂^k/a₃^{k+1}), mean anomalies ℓ₁, ℓ₂, ℓ₃ removed)
@@ -485,7 +485,7 @@ For a contracting self-similar group (G,B) with basis X, the self-similarity com
 
 Built on: Contracting self-similar group; Gromov hyperbolic space; Limit space of a contracting self-similar group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: self-similar groups, contracting actions and limit spaces.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Self-similarity complex (horizontal edges from the nucleus)
@@ -564,7 +564,7 @@ Also: Sequencing; Gordon sequencing.
 A sequencing of a finite group G of order n is an ordering b₁, …, b_n of its elements such that the partial products b₁, b₁b₂, …, b₁b₂⋯b_n are pairwise distinct (which forces b₁ = e); G is sequenceable if it has a sequencing.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: sequencings, Latin transversals and zero-sum partitions of finite groups.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Alp Müyesser, Alexey Pokrovskiy, *A random Hall-Paige conjecture*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01328-x): as Sequenceable group (general)
@@ -610,7 +610,7 @@ Also: n-Shelah group; Boundedly Jónsson group.
 For a positive integer n, a group G is n-Shelah if X^n = G for every subset X ⊆ G with |X| = |G|, where X^n = {x₁⋯x_n : x_i ∈ X} is the n-fold product set (no inverses). G is a Shelah group if it is n-Shelah for some n; a Shelah group has no proper subgroup of full cardinality (it is a Jónsson group), and the notion is of interest for uncountable groups.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Jónsson and Shelah groups: uncountable groups without large proper subgroups.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [Márk Poór, Assaf Rinot, *A Shelah group in ZFC*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.5): as n-Shelah group (fixed n); Shelah group (some n ≥ 1)
@@ -622,7 +622,7 @@ An r-uniform hypergraph H is Sidorenko if t(H,W) ≥ t(K_r^{(r)},W)^{e(H)} for e
 
 Built on: Homomorphism density; Weighted hypergraph.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DenseGraphLimits §Layer 7 — applications and validation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/DenseGraphLimits).  
-Status of the work: planned for a new roadmap: extremal graph theory: Zarankiewicz numbers and Sidorenko's property.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Nicholas A. Cook, Amir Dembo, Huy Tuan Pham, *Regularity method and large deviation principles for the Erdős–Rényi hypergraph*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0029): as Sidorenko hypergraph (finite r-graphs tested against all [0,1]-weighted r-graphs on [n])

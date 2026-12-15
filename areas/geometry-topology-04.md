@@ -568,7 +568,7 @@ For an oriented link L presented as the closure of a braid β, the unreduced tri
 
 Built on: Rouquier complex; Hochschild cohomology; Closed braid.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Soergel bimodules and Rouquier braid complexes.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 2 papers (not checked):
 
 - [Eugene Gorsky, Matthew Hogancamp, Anton Mellit, *Tautological classes and symmetry in Khovanov–Rozansky homology*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0063): as Khovanov–Rozansky homology (unreduced, over C, with the paper's grading normalization)
@@ -797,7 +797,7 @@ A min-max minimal hypersurface is the smooth minimal support, with positive inte
 
 Built on: Cohomological sweepout; Integral varifold; Minimal hypersurface; Stationary varifold; Volume spectrum.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [Varifolds §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds); [Varifolds §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds).  
-Status of the work: planned for a new roadmap: min-max theory of minimal hypersurfaces: cycle spaces, sweepouts and widths.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 2 papers (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Min-max minimal hypersurface (volume-spectrum realization in a closed manifold)
@@ -1113,7 +1113,7 @@ A Q-valued function on Ω⊂R^m is a map f:Ω→A_Q(R^n); it is measurable, cont
 
 Built on: Space of Q-points.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Multiple Valued Functions.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 2 papers (not checked):
 
 - [Jonas Hirsch, Luca Spolaor, *Dimension of the singular set for 2-valued stationary Lipschitz graphs*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0060): as Lipschitz Q-valued function (Lipschitz, Q=2)
@@ -1233,7 +1233,7 @@ For a knot with a marked point, the reduced triply graded homology is obtained f
 
 Built on: Khovanov–Rozansky homology.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [EquivariantGlNLinkHomology §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantGlNLinkHomology) (narrower); [KhovanovHomology §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (narrower).  
-Status of the work: planned for a new roadmap: Soergel bimodules and Rouquier braid complexes.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 2 papers (not checked):
 
 - [Eugene Gorsky, Matthew Hogancamp, Anton Mellit, *Tautological classes and symmetry in Khovanov–Rozansky homology*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0063): as Reduced Khovanov–Rozansky homology (knots over C; the paper does not fix which reduction convention it uses)

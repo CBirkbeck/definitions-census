@@ -9,7 +9,7 @@ For a Lie bialgebra (b,[,],δ), a Drinfeld–Yetter module is a vector space V w
 
 Built on: Lie bialgebra.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: topological Hopf algebras, Drinfeld–Yetter modules and the quantization of Lie bialgebras.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Drinfeld–Yetter module over a Lie bialgebra (b=b_− of a symmetrizable Kac–Moody algebra, integrable and ℏ-deformed variants)
@@ -67,7 +67,7 @@ For a Lusztig family F of irreducible representations of a finite Weyl group W, 
 
 Built on: Lusztig family of Weyl-group representations; Weyl group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lusztig families, unipotent characters and generalized Springer theory.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Dual family (general)
@@ -90,7 +90,7 @@ An object A of a monoidal bicategory has a right dual A* if there are 1-morphism
 
 Built on: Monoidal bicategory.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [VStackSheavesAndLisseCategoriesPartII §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower).  
-Status of the work: planned for a new roadmap: monoidal and braided monoidal bicategories, duals and finite semisimple 2-categories.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Dualizable object in a monoidal bicategory (both dual orientations, with coherent (swallowtail) data)
@@ -355,7 +355,7 @@ A Noetherian ring R of prime characteristic p is F-injective if for every maxima
 
 Built on: Local cohomology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: tight closure, Frobenius powers and F-singularities.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as F-injective ring (general)
@@ -367,7 +367,7 @@ For a family F of subgroups of a finite group G, a G-spectrum M is F-nilpotent i
 
 Built on: Family of subgroups; Genuine equivariant spectrum; Thick tensor ideal.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: equivariant stable homotopy theory: change of groups, families, global spectra and Real K-theory.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as F-nilpotent equivariant spectrum (with the derived defect base)
@@ -378,7 +378,7 @@ Also: Frobenius-pure ring.
 A ring R of prime characteristic p is F-pure if its Frobenius endomorphism F:R→R is a pure map of R-modules, i.e. M→M⊗_R F_*R is injective for every R-module M. For F-finite rings this is equivalent to F-splitting.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: tight closure, Frobenius powers and F-singularities.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as F-pure ring (general)
@@ -411,7 +411,7 @@ Also: Universal space EF; ẼF; Family [⊂H].
 A family of subgroups of a group G is a non-empty set F of subgroups closed under conjugation and passage to subgroups. Its universal space EF is a G-CW complex whose H-fixed points are contractible for H∈F and empty otherwise, and ẼF is the cofiber of EF_+→S^0, with ẼF^H≃S^0 for H∉F and ẼF^H contractible for H∈F; both are unique up to G-equivalence.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [FreeGroupsAndLimitGroups §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower).  
-Status of the work: planned for a new roadmap: equivariant stable homotopy theory: change of groups, families, global spectra and Real K-theory.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Family of subgroups (finite G; [⊂H] the subgroups conjugate to proper subgroups of H)
@@ -593,7 +593,7 @@ A finite semisimple 2-category over a field k is a k-linear bicategory whose Hom
 
 Built on: Finite semisimple category; Direct sum in a bicategory; Separable algebra object; Simple object of a finite semisimple 2-category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: monoidal and braided monoidal bicategories, duals and finite semisimple 2-categories.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Finite semisimple 2-category (over an algebraically closed field of characteristic zero)
@@ -871,7 +871,7 @@ A fusion 2-category is a finite semisimple 2-category with a monoidal bicategory
 
 Built on: Finite semisimple 2-category; Monoidal bicategory; Dualizable object in a monoidal bicategory; Braided monoidal bicategory; Simple object of a finite semisimple 2-category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: monoidal and braided monoidal bicategories, duals and finite semisimple 2-categories.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Fusion 2-category (fusion and braided fusion 2-categories)
@@ -883,7 +883,7 @@ A Garside structure on a group G is a pair (S,Δ) with S⊂G a finite generating
 
 Built on: Divisibility order in a monoid.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometricTopology §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
-Status of the work: planned for a new roadmap: Artin groups: parabolic subgroups, Garside structures and the K(π,1) property.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Garside group (Garside structures (G,S,Δ) of finite type, quasi-Garside variant mentioned); Garside element (the Garside element Δ of a Garside structure)
@@ -905,7 +905,7 @@ For a rational nilpotent e and an associated cocharacter λ in the characteristi
 
 Built on: Associated cocharacter of a nilpotent element; Cocharacter filtration of the unipotent radical; Heisenberg group; Springer isomorphism.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lusztig families, unipotent characters and generalized Springer theory.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Generalized Gelfand–Graev character (rational unipotent e=φ(u), negative-weight convention)
@@ -938,7 +938,7 @@ An object X of a finite semisimple 2-category C is a generator if every nonzero 
 
 Built on: Finite semisimple 2-category; Connected component of a finite semisimple 2-category; Suspension of a multifusion category; Biequivalence.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: monoidal and braided monoidal bicategories, duals and finite semisimple 2-categories.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Theo Johnson-Freyd, David Reutter, *Minimal nondegenerate extensions*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1023): as Generator of a finite semisimple 2-category (general)
@@ -961,7 +961,7 @@ For an irreducible representation E of a finite Weyl group, let E_t be its defor
 
 Built on: Iwahori–Hecke algebra; Schur element; Weyl group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lusztig families, unipotent characters and generalized Springer theory.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Generic degree (general)
@@ -1027,7 +1027,7 @@ Global spectra for finite groups form a presentably symmetric monoidal stable �
 
 Built on: Genuine equivariant spectrum; Restriction and inflation of genuine equivariant spectra; Stable infinity-category; Orthogonal spectrum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: equivariant stable homotopy theory: change of groups, families, global spectra and Real K-theory.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Global spectrum (finite groups, partially lax limit model; global ring spectra and underlying G-spectra)
@@ -1039,7 +1039,7 @@ For a functor F from (finite) spectra to spectra, or to a stable ∞-category D,
 
 Built on: Cross-effect; Homogeneous functor; n-excisive approximation; Sphere spectrum; Spectrum with group action.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [RefinedTraceMethods §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
-Status of the work: planned for a new roadmap: functor calculus: cubical diagrams, Goodwillie towers and Weiss's orthogonal calculus.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Goodwillie derivative (functors from finite spectra to Sp, Sp_(p) or Mod_HZ; often only the underlying spectrum)

@@ -20,7 +20,7 @@ Also: Input functor of orthogonal calculus; Continuous functor on Weiss's catego
 Let J be the topologically enriched category of finite-dimensional real inner product spaces and linear isometric embeddings. An orthogonal functor (Weiss) is a continuous functor from J to (pointed) spaces; examples are V↦BO(V), V↦BTop(V) (isometric embeddings act by extending homeomorphisms by the identity on orthogonal complements) and V↦BG(V).
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: functor calculus: cubical diagrams, Goodwillie towers and Weiss's orthogonal calculus.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Manuel Krannich, Oscar Randal-Williams, *Diffeomorphisms of discs and the second Weiss derivative of BTop(–)*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01436-2): as Orthogonal functor (general); BTop(-) as an orthogonal functor (the examples V↦BTop(V), BO(V), BG(V))
@@ -121,7 +121,7 @@ A parsimonious reduction from a counting function f:Σ*→N to g:Γ*→N is a po
 
 Built on: Polynomial-time many-one reduction.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: counting complexity: #P, parsimonious reductions, the polynomial hierarchy, and approximate counting and sampling.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as Parsimonious reduction (general)
@@ -132,7 +132,7 @@ Also: Complex of partitions; |Π_n|; Partition poset complex.
 For n≥2, the partition complex |Π_n| is the geometric realization of the nerve of the poset of partitions of {1,…,n} ordered by refinement, with the discrete and indiscrete partitions removed, carrying the permutation action of S_n. For n=2 it is empty; it is often used through its (double or unreduced) suspension.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: functor calculus: cubical diagrams, Goodwillie towers and Weiss's orthogonal calculus.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Partition complex (n≥2 with S_n-action, used through the double suspension Σ|Π_n|^⋄)
@@ -255,7 +255,7 @@ A Cohen–Macaulay local domain (R,m,k) with char k>0 is +-rational if H^{dim R}
 
 Built on: Local cohomology; Absolute integral closure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as +-rational ring (local domains with positive residue characteristic)
@@ -530,7 +530,7 @@ For a finitely generated residually finite group G, its profinite genus is the s
 
 Built on: Profinite rigidity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Martin R. Bridson, Alan W. Reid, Ryan Spitler, *Absolute profinite rigidity, direct products, and finite presentability*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0027): as Profinite genus (general)
@@ -541,7 +541,7 @@ Also: Absolute profinite rigidity; Profinite rigidity relative to a class; Profi
 A finitely generated residually finite group G is profinitely rigid within a class C of finitely generated residually finite groups if every H ∈ C whose profinite completion Ĥ is isomorphic to Ĝ (as topological groups; for finitely generated groups abstract isomorphism suffices by Nikolov–Segal) is isomorphic to G. Absolute profinite rigidity takes C to be all finitely generated residually finite groups; common variants restrict C, e.g. to finitely presented groups.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Martin R. Bridson, Alan W. Reid, Ryan Spitler, *Absolute profinite rigidity, direct products, and finite presentability*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0027): as Profinite rigidity (absolute version and the finitely presented variant)
@@ -654,7 +654,7 @@ A d-dimensional Noetherian local ring (R,m) is pseudo-rational if it is normal, 
 
 Built on: Birational morphism; Analytically unramified local ring; Local cohomology; Derived direct image.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: singularities in mixed characteristic: big Cohen–Macaulay test ideals, plus- and BCM-rationality and perfectoid purity.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Linquan Ma, Peter M. McDonald, Rebecca R.G., Karl Schwede, *The Briançon-Skoda theorem for pseudo-rational and Du Bois singularities and uniformity in excellent rings*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10035): as Pseudo-rational ring (local rings, rings and schemes)
@@ -678,7 +678,7 @@ For a local homeomorphism f: Y → Z between spaces as in the previous entry (co
 
 Built on: Compactly supported locally constant functions on a locally Hausdorff space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: ample groupoids: minimality, invariant measures and groupoid homology.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Xin Li, *Ample Groupoids, Topological Full groups, Algebraic K-theory Spectra and Infinite Loop Spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.31): as Pushforward of compactly supported functions along a local homeomorphism (general)
@@ -1052,7 +1052,7 @@ For a finite group W acting on h by reflections, a W-invariant function c on ref
 
 Built on: Weyl group; Root datum.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MacdonaldParkingFunctions §Checks and boundaries](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MacdonaldParkingFunctions).  
-Status of the work: planned for a new roadmap: rational Cherednik algebras and symplectic reflection algebras.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Rational Cherednik algebra (Weyl group of a root datum; ℏ-homogenised family with [y,x] = ℏ(⟨y,x⟩ − Σ c(s)…s) and the roles of t and t^* swapped (x ∈ t, y ∈ t^*); ℏ=1 gives H_c, ℏ=0 gives C[t⊕t^*]#W)
@@ -1098,7 +1098,7 @@ For a one-sided edge shift Σ_Γ without isolated points or empty cones and a no
 
 Built on: Rational homeomorphism; Subshift of finite type.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: self-similar groups, contracting actions and limit spaces.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [James Belk, Collin Bleak, Francesco Matucci, Matthew C. B. Zaremsky, *Hyperbolic groups satisfy the Boone–Higman conjecture*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0055): as Rational group (edge shifts and clopen subsets)
@@ -1110,7 +1110,7 @@ For a one-sided edge shift Σ_Γ, a nondegenerate map f from a clopen union of c
 
 Built on: Subshift of finite type.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: self-similar groups, contracting actions and limit spaces.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [James Belk, Collin Bleak, Francesco Matucci, Matthew C. B. Zaremsky, *Hyperbolic groups satisfy the Boone–Higman conjecture*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0055): as Rational homeomorphism (maps between clopen subsets of edge shifts)

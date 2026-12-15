@@ -21,7 +21,7 @@ A quiver with potential is non-degenerate if, for every finite sequence of verti
 
 Built on: Mutation of a quiver with potential; Reduced quiver with potential.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: quivers with potential: Jacobian algebras, reduction and mutation.  
+Status of the work: planned for a new roadmap: representation theory: Lusztig families and unipotent characters, inductive McKay conditions, rational Cherednik algebras, quivers with potential, and D-modules for categorical geometric Langlands.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Non-degenerate quiver with potential (general)
@@ -276,7 +276,7 @@ On a closed oriented Riemannian (4k−1)-manifold, the odd signature operator ac
 
 Built on: Elliptic differential operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Atiyah–Patodi–Singer index theory: eta invariants, spectral boundary conditions and the odd signature operator.  
+Status of the work: planned for a new roadmap: global analysis on noncompact and singular manifolds: L² cohomology and L²-invariants, manifolds with fibred corners, and Atiyah–Patodi–Singer index theory.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Odd signature operator (k=2, closed 7-manifolds, self-adjoint L² realization)
@@ -517,7 +517,7 @@ For an Artin group A_S and S′⊂S, the standard parabolic subgroup A_{S′} is
 
 Built on: Coxeter diagram.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Artin groups: parabolic subgroups, Garside structures and the K(π,1) property.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 1 paper (not checked):
 
 - [Jingyin Huang, *Labeled four cycles and the \(K(\pi ,1)\)-conjecture for Artin groups*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01294-w): as Standard parabolic subgroup of an Artin group (standard parabolic subgroups A_{S'}, types and rank); Parabolic subgroup of an Artin group (conjugates of standard parabolics)
@@ -799,7 +799,7 @@ For an ACyl Calabi–Yau threefold V (or a building block (Z,S)) with K3 cross-s
 
 Built on: Asymptotically cylindrical Calabi–Yau manifold; K3 lattice; Intersection form.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: G₂-structures, holonomy G₂ and hypersymplectic four-manifolds.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Diarmuid Crowley, Sebastian Goette, Johannes Nordström, *An analytic invariant of \(G_{2}\) manifolds*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01310-z): as Polarising lattice (ACyl Calabi–Yau threefolds, restriction through a circle slice of the end)
@@ -810,7 +810,7 @@ Also: Polycyclic.
 A group is polycyclic if it has a subnormal series 1=G_0◁G_1◁⋯◁G_n=G with every quotient G_{i+1}/G_i cyclic, finite or infinite; equivalently it is solvable and all its subgroups are finitely generated. The number of infinite cyclic quotients (Hirsch length) is an invariant.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: virtual and residual properties of groups: polycyclic groups, the Tits alternative, separability and profinite rigidity.  
+Status of the work: planned for a new roadmap: group theory: virtual and residual properties, polycyclic groups and the Tits alternative, separability and profinite rigidity, orderable groups and Hughes-free division rings.  
 Needed by 1 paper (not checked):
 
 - [Camille Horbez, *The Tits alternative for the automorphism group of a free product*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01329-w): as Polycyclic group (general)
@@ -1114,7 +1114,7 @@ An element g∈GL_d(K) is proximal if it has a unique eigenvalue of maximal modu
 
 Built on: Jordan projection; Parabolic subgroup; Flag manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: discrete subgroups of semisimple Lie groups: growth, limit cones and random subgroups.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Tsouvalas, *ROBUST QUASI-ISOMETRIC EMBEDDINGS INAPPROXIMABLE BY ANOSOV REPRESENTATIONS*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0064): as Proximal element (GL_d(K), i-proximal matrices, subgroups and representations)
@@ -1150,7 +1150,7 @@ For a compact manifold M, a (topological, resp. smooth) pseudo-isotopy is a home
 
 Built on: Smooth isotopy.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FourManifolds §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds); [CerfTheory §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CerfTheory); [HomotopySpheres §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomotopySpheres).  
-Status of the work: planned for a new roadmap: smoothing theory, pseudo-isotopies and stable h-cobordism spaces.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [David Gabai, David Gay, Daniel Hartman, Vyacheslav Krushkal, Mark Powell, *Pseudo-isotopies of simply connected 4-manifolds*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10026): as Pseudo-isotopy (topological, compact M); Smooth pseudo-isotopy (smooth, fixed set M×{0}∪∂M×[0,1])

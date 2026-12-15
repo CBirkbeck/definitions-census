@@ -9,7 +9,7 @@ A flat F of a matroid M is stressed if both the restriction M|F and the contract
 
 Built on: Uniform matroid; Hyperplane of a matroid.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: matroid base polytopes, weak maps, valuative invariants and relaxations.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Stressed flat (general)
@@ -43,7 +43,7 @@ A space X is strongly locally homogeneous if for every x∈X and every neighbour
 
 Built on: Locally transitive action; Homeomorphism group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Strongly locally homogeneous space (Peano continua, full homeomorphism group)
@@ -78,7 +78,7 @@ An action of a group G on a building Δ by type-preserving simplicial automorphi
 
 Built on: Building; Type function of a chamber complex.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: chamber complexes, Coxeter complexes and Tits buildings, spherical and Euclidean.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Strongly transitive action (type-preserving actions on the given apartment system)
@@ -355,7 +355,7 @@ A chamber complex is thin if every panel is a face of exactly two chambers and t
 
 Built on: Chamber complex.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DistanceRegularGraphsCodesAndPolygons §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DistanceRegularGraphsCodesAndPolygons) (narrower).  
-Status of the work: planned for a new roadmap: chamber complexes, Coxeter complexes and Tits buildings, spherical and Euclidean.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Thickness (uniform thickness: every panel in exactly q + 1 chambers, q > 1; thin = exactly two)
@@ -367,7 +367,7 @@ For a matroid M of rank d on [n] and a field K, the thin Schubert cell is the se
 
 Built on: Grassmannian over a tract; M-convex set.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Thin Schubert cell (polymatroid supports over tracts, strong and weak versions; T_q with the quotient of the subspace topology of (ℝ_{>0})^J)
@@ -391,7 +391,7 @@ Full third-order arithmetic has variables for natural numbers, for sets of natur
 
 Built on: Kripke–Platek set theory; Language of second-order arithmetic.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Third-order arithmetic (identified with KP + Collection + 'P(ℕ) exists')
@@ -495,7 +495,7 @@ A finite pure d-dimensional simplicial complex X has c-topological overlap (c > 
 
 Built on: Pure simplicial complex.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: high-dimensional expanders: weighted complexes, local spectral expansion, coboundary and cosystolic expansion.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Topological overlap (fraction of top faces, arbitrary continuous maps, uniform c over a family)
@@ -519,7 +519,7 @@ A topological space X is homogeneous if Homeo(X) acts transitively on X: for all
 
 Built on: Homeomorphism group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Homogeneous space (Peano continua)
@@ -590,7 +590,7 @@ Also: Ideal tract; Idyll.
 A tract is an abelian group G, written multiplicatively, with an absorbing element 0 adjoined, F = G ∪ {0}, together with a null set N_F ⊆ ℕ[G] of formal sums such that 0 ∈ N_F, 1 ∉ N_F, there is a unique ε ∈ G with 1 + ε ∈ N_F (written −1), and G·N_F ⊆ N_F. Fields, partial fields and hyperfields give tracts, a formal sum being null when 0 is among its possible values; ideal tracts (idylls) additionally require N_F to be an ideal of the semiring ℕ[G].
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Tract (ideal version: N_F an ideal of ℕ[F^×])
@@ -602,7 +602,7 @@ A homomorphism of tracts F → F′ is a multiplicative map f with f(0) = 0 and 
 
 Built on: Tract.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Tract homomorphism (general)
@@ -649,7 +649,7 @@ For a class Γ of formulas of second-order arithmetic, Γ-TI is the scheme asser
 
 Built on: Language of second-order arithmetic.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Transfinite induction schema (Γ = Π¹ₙ, in particular Π¹₃)
@@ -707,7 +707,7 @@ A transversal of an n × n Latin array is a set of n cells, one in each row and 
 
 Built on: Latin array.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [LovaszLocalLemma §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LovaszLocalLemma).  
-Status of the work: planned for a new roadmap: sequencings, Latin transversals and zero-sum partitions of finite groups.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Alp Müyesser, Alexey Pokrovskiy, *A random Hall-Paige conjecture*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01328-x): as Transversal of a Latin array (general, and subsquares of Cayley tables)
@@ -754,7 +754,7 @@ A countable Borel equivalence relation E on a standard Borel space X is treeable
 
 Built on: Borel graph; Borel reducibility of equivalence relations.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FactorRigidity §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity).  
-Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Treeable equivalence relation (countable Borel equivalence relations); Essentially treeable equivalence relation (essentially treeable: Borel reducible to a treeable countable Borel equivalence relation)
@@ -766,7 +766,7 @@ For q > 0, the triangular hyperfield T_q is ℝ_{≥0} with ordinary multiplicat
 
 Built on: Tract; Tropical hyperfield.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Triangular hyperfield (q > 0, with the usual topology on ℝ_{≥0})
@@ -790,7 +790,7 @@ The tropical hyperfield is ℝ_{≥0} with ordinary multiplication and hyperaddi
 
 Built on: Tract.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Tropical hyperfield (multiplicative maximum convention, ordinary topology on ℝ_{≥0})
@@ -802,7 +802,7 @@ For a continuous action of a Polish group G on a Polish space X, a point x is tu
 
 Built on: Local orbit.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Turbulent point (points of the space of maximal chains)
@@ -849,7 +849,7 @@ The Tutte group of a matroid M (Dress–Wenzel) is a finitely generated abelian 
 
 Built on: Tract; M-convex set.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Tutte group (projective convention: unit group of the universal tract of an M-convex J)
@@ -872,7 +872,7 @@ A type function on a pure d-dimensional complex, such as a chamber complex or bu
 
 Built on: Chamber complex; Simplicial isomorphism.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ReductiveGroupsPartII §RG2.2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §RG2.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
-Status of the work: planned for a new roadmap: chamber complexes, Coxeter complexes and Tits buildings, spherical and Euclidean.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Type function (labelling by 0, …, d; type-preserving automorphisms)
@@ -952,7 +952,7 @@ A sequence (f_n)_{n≥1} of holomorphic automorphisms of ℂ^k fixing 0 is unifo
 
 Built on: Non-autonomous basin of attraction.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Oka manifolds, holomorphic sprays, the density property and non-autonomous basins.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sayani Bera, Kaushal Verma, *Uniform non-autonomous basins of attraction*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01295-9): as Uniformly attracting sequence of automorphisms (general)
@@ -1042,7 +1042,7 @@ Let p be a periodic point of period k of a surface diffeomorphism whose unstable
 
 Built on: Stable manifold.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: rotation sets, topological horseshoes, separatrices and pseudo-rotations of surface homeomorphisms.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Unstable branch (fixed or periodic points of a disk embedding, backward orbits staying in the disk; includes one-sided nonhyperbolic points; local branches continued by forward iterates)
@@ -1077,7 +1077,7 @@ For a finite set E, let Mat(E) be the free abelian group on matroids on E and I(
 
 Built on: Matroid base polytope; Matroid subdivision.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: matroid base polytopes, weak maps, valuative invariants and relaxations.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Valuative group (group level: Mat(E), I(E), Val(E))

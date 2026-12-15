@@ -9,7 +9,7 @@ For a discrete group Γ of isometries of a CAT(−1) space X and s≥0, a Γ-inv
 
 Built on: Busemann function; Critical exponent of a discrete group; Limit set of a discrete group of isometries; Gromov hyperbolic space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Patterson–Sullivan densities and Bowen–Margulis–Sullivan measures.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Conformal density (rank one symmetric spaces; Patterson–Sullivan density of dimension δ_Γ)
@@ -113,7 +113,7 @@ A self-similar group (G,B) is contracting if, for a basis X, there is a finite s
 
 Built on: Self-similar group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: self-similar groups, contracting actions and limit spaces.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Contracting self-similar group (general)
@@ -125,7 +125,7 @@ For a discrete group Γ of isometries of a rank one symmetric space (or a CAT(�
 
 Built on: Limit set of a discrete group of isometries; Rank one symmetric space of noncompact type.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [FuchsianOrbifoldsPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower).  
-Status of the work: planned for a new roadmap: Patterson–Sullivan densities and Bowen–Margulis–Sullivan measures.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Convex core (discrete subgroups of Isom(H^d_K))
@@ -183,7 +183,7 @@ For a finite simplicial complex X with a norm on its cochains (e.g. the weighted
 
 Built on: Simplicial cochain complex; Weighted Hamming norm of a cochain.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: high-dimensional expanders: weighted complexes, local spectral expansion, coboundary and cosystolic expansion.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Cosystole (𝔽₂ cochains with the weighted Hamming norm; +∞ for vanishing cohomology)
@@ -195,7 +195,7 @@ A finite pure d-dimensional simplicial complex X is an (ε, μ)-cosystolic expan
 
 Built on: Weighted Hamming norm of a cochain; Cosystole; Simplicial cochain complex; Coboundary expander.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [CoboundaryExpansion §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoboundaryExpansion); [CoboundaryExpansion §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoboundaryExpansion).  
-Status of the work: planned for a new roadmap: high-dimensional expanders: weighted complexes, local spectral expansion, coboundary and cosystolic expansion.  
+Status of the work: planned for a new roadmap: combinatorics: high-dimensional expanders, Zarankiewicz numbers and Sidorenko hypergraphs, and sequencings, Latin transversals and zero-sum partitions.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Cosystolic expander (both conditions in every degree 0 ≤ k < dim X, constants uniform across degrees and members)
@@ -239,7 +239,7 @@ Also: critical exponent; Poincaré exponent; exponent of convergence of the Poin
 For a discrete group Γ of isometries of a metric space X (e.g. a rank one symmetric space) and o∈X, the Poincaré series is P_Γ(s,o)=Σ_{γ∈Γ}e^{−s d(o,γo)}, and the critical exponent δ_Γ is the infimum of the s≥0 for which it converges, equivalently limsup_{R→∞}(1/R)log #{γ: d(o,γo)≤R}; it does not depend on o.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GraphsOfSpaces §References](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphsOfSpaces).  
-Status of the work: planned for a new roadmap: discrete subgroups of semisimple Lie groups: growth, limit cones and random subgroups.  
+Status of the work: planned for a new roadmap: nonpositive curvature and discrete groups: discrete subgroups of semisimple Lie groups, CAT(κ) spaces with their ideal boundaries and Patterson–Sullivan measures, and Tits buildings.  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Critical exponent (discrete subgroups of Isom(H^d_K) and their parabolic stabilisers)
@@ -320,7 +320,7 @@ Also: cut time; cut point; cut-point set.
 For a curve η:[0,∞)→ℂ, a point η(t) with t>0 is a cut point if η((0,t)) and η((t,∞)) are disjoint (some authors use η([0,t))); the cut-point set is the set of cut points. For chordal SLE_κ′ with κ′∈(4,8), the cut points are the intersection of the left and right outer boundaries, a nonempty proper subset of the range of Hausdorff dimension 3−3κ′/8.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Schramm Loewner Evolution and Liouville Quantum Gravity.  
+Status of the work: planned for a new roadmap: probabilistic Liouville conformal field theory and its conformal bootstrap.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Cut point of a curve (chordal SLE_κ′, κ′∈(4,8))
@@ -617,7 +617,7 @@ Deprit's coordinates for the (N+1)-body problem are canonical action–angle-typ
 
 Built on: Jacobi coordinates; Keplerian orbital elements; Angular momentum; Reduced mass; Symplectomorphism.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: osculating Kepler orbits, Deprit coordinates and secular Hamiltonians of the N-body problem.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Andrew Clarke, Jacques Fejoz, Marcel Guardia, *Why are inner planets not inclined?*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00151-z): as Deprit coordinate (four bodies: ν₁ = ν₂ = C₁×C₂, ν₃ = (C₁+C₂)×C₃, ν₄ = e₃×C; reduced variables (ℓ, L, γ, Γ, ψ₁, Ψ₁))
@@ -891,7 +891,7 @@ A dual billiard structure on a regular curve γ in the real (or complex) project
 
 Built on: Projective involution; Tangent line to a plane curve; Germ of a curve.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MathematicalBilliards §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
-Status of the work: planned for a new roadmap: outer, dual and Minkowski billiards.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Alexey Glutsyuk, *On rationally integrable planar dual and projective billiards*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01422-8): as Dual billiard structure (real C⁴ curves and germs in ℝP²; complex germs of families on holomorphic germs in ℂP²)
@@ -946,7 +946,7 @@ For an ellipse with semiaxes a≥b>0, the eccentricity is e=√(1−b²/a²)∈[
 
 Built on: Ellipsoid; Linear eccentricity of an ellipse.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Eccentricity (noncircular ellipses, 0<e<1, arbitrary scale)
@@ -967,7 +967,7 @@ Also: measurement map; rigidity map; squared edge-length map; f_G.
 For a graph G=(V,E) and d≥1, the edge function (measurement map) m_{d,G}:(ℝ^d)^V→ℝ^E sends a placement p to the squared edge lengths (‖p(u)−p(v)‖²)_{uv∈E}. It is a polynomial map and does not depend on the order of the endpoints of an edge. Some authors use ½ of the squared lengths.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: rigidity of bar-joint frameworks: rigidity matrices and generic rigidity matroids.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Dániel Garamvölgyi, Tibor Jordán, Csaba Király, Soma Villányi, *Highly connected orientations from edge-disjoint rigid subgraphs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.4): as Measurement map (squared lengths, unordered edges)
@@ -990,7 +990,7 @@ For a family of path measures P̂_T on C([0,T];ℝᵈ), such as the Fröhlich po
 
 Built on: Brownian motion.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Pekar and Fröhlich polaron models.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Mark Sellke, *Almost quartic lower bound for the Fröhlich polaron’s effective mass via Gaussian domination*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0064): as Effective diffusion coefficient (Fröhlich polaron path measures, d=3)
@@ -1002,7 +1002,7 @@ For the Fröhlich polaron at coupling α≥0, the effective mass m_eff(α) is de
 
 Built on: Effective diffusion coefficient.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Pekar and Fröhlich polaron models.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Mark Sellke, *Almost quartic lower bound for the Fröhlich polaron’s effective mass via Gaussian domination*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0064): as Effective mass (path-integral characterisation m_eff=1/σ²)
@@ -1090,7 +1090,7 @@ Also: Endorigid group; Endo-rigid group.
 An abelian group G is endorigid if every endomorphism of G is multiplication by an integer. Equivalently the canonical ring homomorphism ℤ→End(G) is surjective; it need not be injective for a bounded-torsion group.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: torsion-free abelian groups, their endomorphisms and rigidity.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Paolini, Saharon Shelah, *Torsion-free abelian groups are Borel complete*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.4): as Endorigid group (countable torsion-free abelian groups)

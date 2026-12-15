@@ -231,7 +231,7 @@ Also: Explicit construction; Explicit code family.
 A family of codes (C_i) is explicit if a deterministic algorithm, given i or the blocklength n_i, outputs a description of C_i, such as a generator or parity-check matrix, in time polynomial in n_i. 'Strongly explicit' versions require each entry of the description to be computable in time polylogarithmic in n_i.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: asymptotically good, explicit, decodable and locally testable families of codes.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Explicit code family (binary linear codes; machine model not fixed in the paper)
@@ -323,7 +323,7 @@ For an action of a group G on a set Y, the kernel is the normal subgroup K={g∈
 
 Built on: Self-similar group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HamiltonianReduction §R5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction).  
-Status of the work: planned for a new roadmap: self-similar groups, contracting actions and limit spaces.  
+Status of the work: planned for a new roadmap: infinite groups: self-similar groups and their limit spaces, Röver–Nekrashevych groups, Jónsson and Shelah groups, and endorigid torsion-free abelian groups.  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Faithful quotient of a self-similar group (self-similar groups acting on the tree X*)
@@ -457,7 +457,7 @@ For an edge-labelled graph G with a partial order on its vertices, a flow-up cla
 
 Built on: GKM ring; Bruhat order.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: GKM graphs, generalized splines and equivariant elliptic cohomology of torus actions.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Flow-up basis (graph ordered by restricted Bruhat order)
@@ -503,7 +503,7 @@ For a subshift X and an allowed word w∈W(X), the follower set is F_X(w)={u∈W
 
 Built on: Language of a subshift; Subshift.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: symbolic dynamics: languages of subshifts, countable Markov shifts and Markov partitions.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Wen Huang, Oliver Jenkinson, Leiye Xu, Yiwei Zhang, *Typical periodic optimization for dynamical systems: symbolic dynamics*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01411-x): as Follower set (word version, with predecessor sets)
@@ -550,7 +550,7 @@ A nonzero vector v (or the direction it spans) is free for a d-dimensional paral
 
 Built on: Parallelohedron.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Alexey Garber, *Voronoi conjecture for five-dimensional parallelohedra*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01325-0): as Free direction of a parallelohedron (general)
@@ -571,7 +571,7 @@ Also: free part; free locus; Free(X).
 For an action of a group Γ on a set X, the free part is {x∈X: γ·x=x implies γ=1}, the set of points with trivial stabiliser. It is invariant, and for a Borel action of a countable group on a standard Borel space it is Borel.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HilbertModularVarietiesAndShimuraCurves §H3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower).  
-Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Free part (shift actions of free products of ℤ/2)
@@ -607,7 +607,7 @@ For coupling α≥0 and T>0, the Fröhlich polaron path measure is the tilt of t
 
 Built on: Wiener measure; Retarded Coulomb interaction; Partition function.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Pekar and Fröhlich polaron models.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Mark Sellke, *Almost quartic lower bound for the Fröhlich polaron’s effective mass via Gaussian domination*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0064): as Polaron path measure (general)
@@ -643,7 +643,7 @@ An FPRAS for a nonnegative function Z is a randomized algorithm that, given an i
 
 Built on: Randomized polynomial-time algorithm.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: counting complexity: #P, parsimonious reductions, the polynomial hierarchy, and approximate counting and sampling.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Fully polynomial-time randomized approximation scheme (nonnegative total weights such as numbers of matroid bases)
@@ -654,7 +654,7 @@ Also: Grassmann Taylor expansion; Body–soul expansion; Superfunction of even e
 In a Grassmann (exterior) algebra over ℝ or ℂ, an even element a = a₀ + n splits into its body a₀, a scalar, and a nilpotent even soul n. For f smooth near a₀ one sets f(a) = Σ_{k≥0} f^{(k)}(a₀) nᵏ/k!, a finite sum, and similarly for several commuting even elements by the multivariable Taylor expansion; this defines exponentials, square roots and inverses, e.g. √(1 − 2ξη) = 1 − ξη and (1 − ξη)⁻¹ = 1 + ξη for odd generators ξ, η.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Grassmann algebras, functions of even elements and Berezin integration.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Roland Bauerschmidt, Nicholas Crawford, Tyler Helmuth, *Percolation transition for random forests in \(d\geqslant 3\)*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01263-3): as Function of even Grassmann elements (exp, square root and inverse of even elements such as 1 − 2ξ_xη_x)
@@ -814,7 +814,7 @@ For a finite graph G and d≥1, the d-dimensional rigidity matroid R_d(G) is the
 
 Built on: Rigidity matrix; Vector matroid.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: rigidity of bar-joint frameworks: rigidity matrices and generic rigidity matroids.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Dániel Garamvölgyi, Tibor Jordán, Csaba Király, Soma Villányi, *Highly connected orientations from edge-disjoint rigid subgraphs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.4): as Generic rigidity matroid (general, real generic frameworks)
@@ -860,7 +860,7 @@ A graph G on a finite vertex set V is (generically) rigid in ℝ^d if r_d(E(G))=
 
 Built on: Generic rigidity matroid.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: rigidity of bar-joint frameworks: rigidity matrices and generic rigidity matroids.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Dániel Garamvölgyi, Tibor Jordán, Csaba Király, Soma Villányi, *Highly connected orientations from edge-disjoint rigid subgraphs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.4): as Generic rigidity (general, including small vertex sets)
@@ -927,7 +927,7 @@ Also: Regular germ of curve; Germ of a smooth curve; Regular germ of holomorphic
 A regular C^k curve (k ≥ 1) in a manifold such as ℝP² is the image of a C^k embedding of an interval, or of a circle for a closed curve; the germ at a point O is its class under agreement on a neighbourhood of O. A regular germ of holomorphic curve in ℂP² is the germ of the image of an injective holomorphic immersion of a disc. A germ in a projective plane is non-linear if it is not contained in a projective line.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: outer, dual and Minkowski billiards.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Alexey Glutsyuk, *On rationally integrable planar dual and projective billiards*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01422-8): as Smooth curve and germ of curve in the projective plane (C⁴ real curves and germs in ℝP², closed curves included); Regular germ of holomorphic curve (regular holomorphic germs in ℂP²)
@@ -939,7 +939,7 @@ For alphabet size q the Gilbert–Varshamov function is ρ_GV(δ) = 1 − h_q(δ
 
 Built on: Shannon entropy; Rate of a code; Relative distance of a code.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [BoundsOnCodes §1.3 The Gilbert–Varshamov bound](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundsOnCodes); [BoundsOnCodes §1.4 The Gilbert–Varshamov bound for linear codes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundsOnCodes); [MathematicalStatisticsNonparametric §2.3 The Varshamov–Gilbert bound](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsNonparametric).  
-Status of the work: planned for a new roadmap: asymptotically good, explicit, decodable and locally testable families of codes.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky, Shahar Mozes, *Good Locally Testable Codes*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.3): as Gilbert–Varshamov region (binary, ρ>0, 0<δ<1/2)
@@ -962,7 +962,7 @@ Also: moment graph; GKM graph of a T-variety.
 Let a torus T act on a variety X with finitely many fixed points and finitely many one-dimensional orbits (a GKM space). Its GKM graph has the fixed points as vertices and an edge for each T-invariant P¹ (closure of a one-dimensional orbit) joining its two fixed points. Each edge is labelled by the character of T on the tangent line, a nonzero linear form in H_T^*(pt)=ℤ[t] defined up to sign. For the flag variety the edges are w—(ij)w with labels ±(t_i−t_j).
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: GKM graphs, generalized splines and equivariant elliptic cohomology of torus actions.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as GKM graph (torus-fixed points and invariant P¹'s of flag subvarieties, labels modulo sign)
@@ -974,7 +974,7 @@ For a finite graph G whose edges uv carry labels χ(uv) in a commutative ring R 
 
 Built on: GKM graph.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: GKM graphs, generalized splines and equivariant elliptic cohomology of torus actions.  
+Status of the work: planned for a new roadmap: algebraic topology: Goodwillie and orthogonal functor calculus, equivariant stable and global homotopy theory, GKM graphs and equivariant elliptic cohomology, and smoothing theory and pseudo-isotopy.  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Graph cohomology ring (labels in ℤ[t], linear forms up to sign)
@@ -1037,7 +1037,7 @@ For a tract F, Gr(d,n)(F) is the set of nonzero functions ρ on the d-subsets of
 
 Built on: Tract; M-convex set.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ModularCurves §0.7 Parameter spaces for subgroup schemes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurves) (narrower).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Grassmannian over a tract (polymatroid generality, supports in Δ_n^d; varying support and zero coordinates allowed)

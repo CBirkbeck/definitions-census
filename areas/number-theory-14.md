@@ -758,7 +758,7 @@ An Apollonian circle packing is integral if one (equivalently every) of its Desc
 
 Built on: Apollonian circle packing; Descartes quadruple; Apollonian group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Descartes configurations and Apollonian circle packings.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Primitive integral Apollonian circle packing (primitive packings and their root quadruples)

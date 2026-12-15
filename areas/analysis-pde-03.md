@@ -188,7 +188,7 @@ For a sectorial operator A, e^{tA}=(2πi)^{−1}∫_γe^{tλ}(λ−A)^{−1}dλ 
 
 Built on: Sectorial operator.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ExponentialIntegrators §3.3 The global error](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExponentialIntegrators); [GeneralEllipticBoundaryProblems §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralEllipticBoundaryProblems).  
-Status of the work: planned for a new roadmap: sectorial operators, pseudo-resolvents and analytic semigroups.  
+Status of the work: planned for a new roadmap: operator theory: canonical systems and Krein strings, and sectorial operators and analytic semigroups.  
 Needed by 1 paper (not checked):
 
 - [Jun Geng, Zhongwei Shen, *Resolvent estimates in \(L^{\infty }\) for the Stokes operator in nonsmooth domains*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01383-4): as Analytic semigroup (uniformly bounded analytic semigroup of angle π/2, not necessarily strongly continuous (Stokes semigroup on L^∞_σ))
@@ -223,7 +223,7 @@ A family θ^κ, κ>0, of solutions of the advection–diffusion equation with fi
 
 Built on: Advection–diffusion equation; Incompressible Navier–Stokes equation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: mixing and transport of scalars by incompressible flows: exponential mixing, anomalous dissipation, the Batchelor spectrum and Rayleigh–Bénard convection.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Carl Johan Peter Johansson, Massimo Sorella, *ANOMALOUS DISSIPATION VIA SPONTANEOUS STOCHASTICITY WITH A TWO-DIMENSIONAL AUTONOMOUS VELOCITY FIELD*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0067): as Anomalous dissipation (passive scalars on T² and Navier–Stokes on T³ along viscosities ν_q)
@@ -291,7 +291,7 @@ Also: Density of a discrete set; Asymptotic density; Uniform density.
 For a locally finite set Λ⊂R^d its asymptotic density is D(Λ)=lim_{R→∞}|Λ∩B_R(0)|/vol(B_R(0)) when the limit exists; upper and lower densities use limsup and liminf. Uniform density asks for the same limit uniformly in the centre of the balls, which is strictly stronger.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Lior Alon, Mario Kummer, Pavel Kurasov, Cynthia Vinzant, *Higher dimensional Fourier quasicrystals from Lee–Yang varieties*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01307-8): as Asymptotic density (balls centred at the origin)
@@ -351,7 +351,7 @@ For a locally finite point set Λ⊂R^d (more generally a translation-bounded me
 
 Built on: Vague convergence.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Lior Alon, Mario Kummer, Pavel Kurasov, Cynthia Vinzant, *Higher dimensional Fourier quasicrystals from Lee–Yang varieties*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01307-8): as Autocorrelation measure (point sets, both points cut off in the same centred ball, real radius R→∞)
@@ -372,7 +372,7 @@ Also: Rotationally symmetric flow; Axisymmetric vector field; Rotation-equivaria
 A scalar field is axisymmetric if invariant under the rotations about an axis (in R³) or about the origin (in R²), and a vector field u is axisymmetric if rotation-equivariant, u(Rx)=Ru(x). In polar or cylindrical coordinates u=u_r e_r+u_θ e_θ(+u_z e_z) with components independent of the angle, and smoothness through the axis imposes conditions on the components.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [IncompressibleFluids §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids); [IncompressibleFluids §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids); [IncompressibleFluids §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids).  
-Status of the work: planned for a new roadmap: axisymmetric flows, point vortices, vortex filaments and vortex rings.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Jiajie Chen, Giorgio Cialdea, Steve Shkoller, Vlad Vicol, *Vorticity blowup in 2D compressible Euler equations*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0061): as Axisymmetric flow (R²: radial sound speed and u=u_R(R,t)e_R+u_θ(R,t)e_θ; 'radial flow' means u_θ=0)
@@ -384,7 +384,7 @@ A vector field on R³ is axisymmetric without swirl if, in cylindrical coordinat
 
 Built on: Vorticity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: axisymmetric flows, point vortices, vortex filaments and vortex rings.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Thierry Gallay, Vladimír Šverák, *Vanishing viscosity limit for axisymmetric vortex rings*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01261-5): as Axisymmetric flow without swirl (time-dependent velocity fields of the Navier–Stokes problem)
@@ -430,7 +430,7 @@ For a passive scalar advected by an incompressible flow and forced at large scal
 
 Built on: Sharp Fourier projection; Advection–diffusion equation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: mixing and transport of scalars by incompressible flows: exponential mixing, anomalous dissipation, the Batchelor spectrum and Rayleigh–Bénard convection.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [William Cooperman, Keefer Rowan, *Exponential scalar mixing for the 2D Navier–Stokes equations with degenerate stochastic forcing*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01384-3): as Cumulative Batchelor spectrum (zero-diffusivity passive scalar on T² with additive white-in-time forcing and velocity from 2D stochastic Navier–Stokes; liminf/limsup in time of E‖Π_{≤N}φ_t‖²)
@@ -715,7 +715,7 @@ The Boltzmann–Langevin equation is the linear stochastic kinetic equation dζ_
 
 Built on: Collision increment; Collision measure; Evolution family; Gaussian white noise; Linearized Boltzmann operator.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HardSphereDynamicsAndKineticLimits §References](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits).  
-Status of the work: planned for a new roadmap: Boltzmann and Landau collision kernels, linearisation and the fluctuating and tilted Boltzmann equations.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Fluctuating Boltzmann equation (grand-canonical initial covariance C₀(h,k)=∫f₀hk, nonstationary hard-sphere background)
@@ -749,7 +749,7 @@ Also: Hermitian symmetric domain of noncompact type.
 A bounded symmetric domain is a bounded connected open set D in a finite-dimensional complex vector space such that every a∈D is an isolated fixed point of an involutive biholomorphic automorphism of D. Finite products of bounded symmetric domains are again bounded symmetric, and the zero-dimensional domain serves as a trivial factor.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DiscreteSeriesCoefficientsAndAutomorphicMetrics §6.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/DiscreteSeriesCoefficientsAndAutomorphicMetrics) (narrower).  
-Status of the work: planned for a new roadmap: bounded domains in ℂⁿ: symmetric domains, Shilov boundaries, the Kobayashi distance and boundary type.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Bounded symmetric domain (products allowed, with zero-dimensional trivial factors)
@@ -792,7 +792,7 @@ Also: Brascamp–Lieb data; BL datum; Generalized Brascamp–Lieb datum (B,c,Q).
 A Brascamp–Lieb datum on R^N is a finite family of surjective linear maps B_i:R^N→R^{n_i} with nonzero real exponents c_i (classically c_i>0); the generalized datum of Barthe–Wolff adds a real symmetric N×N matrix Q entering through a Gaussian kernel exp(⟨x,Qx⟩) (sign and π-normalization vary). The coordinate case takes an orthogonal decomposition R^N=⊕R^{n_i} with B_i the coordinate projections.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Brascamp–Lieb data, functionals and Gaussian constants.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Shohei Nakamura, Hiroshi Tsuji, *A generalized Legendre duality relation and Gaussian saturation*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01382-5): as Brascamp–Lieb datum (coordinate projections for R^N=⊕R^{n_i}, c_i>0, with kernel matrix Q: datum (n,c,Q))
@@ -804,7 +804,7 @@ For a datum (B,c,Q) and nonnegative integrable f_i on R^{n_i} with ∫f_i>0, BL(
 
 Built on: Brascamp–Lieb datum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Brascamp–Lieb data, functionals and Gaussian constants.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Shohei Nakamura, Hiroshi Tsuji, *A generalized Legendre duality relation and Gaussian saturation*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01382-5): as Brascamp–Lieb functional (coordinate datum (n,c,Q); also evaluated at centered Gaussian inputs g_{A_i})
@@ -908,7 +908,7 @@ A canonical system on [0,L) is Ju′(x)=−zH(x)u(x) with J=[[0,−1],[1,0]], a 
 
 Built on: Fundamental matrix.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
-Status of the work: planned for a new roadmap: canonical systems, Krein strings and their Weyl theory.  
+Status of the work: planned for a new roadmap: operator theory: canonical systems and Krein strings, and sectorial operators and analytic semigroups.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Canonical system (general form jT′=(−zA+B)T with A≥0, B*=B, tr(Aj)=tr(Bj)=0; de Branges gauge B=0)
@@ -920,7 +920,7 @@ For a canonical system with coefficient A (or H) and transfer matrix T(x,z), the
 
 Built on: Canonical system; Fundamental matrix.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
-Status of the work: planned for a new roadmap: canonical systems, Krein strings and their Weyl theory.  
+Status of the work: planned for a new roadmap: operator theory: canonical systems and Krein strings, and sectorial operators and analytic semigroups.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Canonical-system kernel (general coefficients A,T; canonical gauge H,M); Schrödinger kernel (half-line Schrödinger equation with eigensolutions φ,θ)

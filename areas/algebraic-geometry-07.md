@@ -66,7 +66,7 @@ On a Frobenius manifold an Euler vector field is a vector field E with ∇∇E=0
 
 Built on: Frobenius manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Euler vector field (affine field with coefficientwise conditions on metric and multiplication, conformal dimension δ)
@@ -215,7 +215,7 @@ A noetherian local ring of characteristic p>0 is F-rational if every ideal gener
 
 Built on: Tight closure; System of parameters; Rational singularity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: tight closure, Frobenius powers and F-singularities.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as F-rational singularity (F-finite local rings and varieties in characteristic p)
@@ -226,7 +226,7 @@ A noetherian ring of characteristic p>0 is weakly F-regular if every ideal is ti
 
 Built on: Tight closure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: tight closure, Frobenius powers and F-singularities.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as F-regular ring (all localizations weakly F-regular, without Frobenius-finiteness)
@@ -238,7 +238,7 @@ For a d-dimensional F-finite noetherian local ring (R,m,k) of characteristic p, 
 
 Built on: Frobenius nonsplitting ideal; Strongly F-regular ring.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: tight closure, Frobenius powers and F-singularities.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as F-signature (local rings with perfect residue field; existence of the limit needed)
@@ -455,7 +455,7 @@ A parametrized tropical curve h:Γ→R² is floor decomposed (for the vertical d
 
 Built on: Parametrized tropical curve.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: parametrized tropical plane curves, h-transverse polygons and floor decompositions.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Floor decomposed tropical curve (plane curves, floors and elevators for the horizontal projection)
@@ -553,7 +553,7 @@ On the projective cotangent bundle P^*X of a complex manifold X, Ê_X is the she
 
 Built on: Projectivized cotangent bundle; D-module.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: microdifferential operators, quantized contact manifolds and microlocal modules.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Formal microdifferential operator (formal version on P*X)
@@ -646,7 +646,7 @@ A Frobenius manifold is a complex (or formal) manifold M with a flat nondegenera
 
 Built on: Frobenius potential.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Dubrovin–Frobenius manifold (formal neighbourhood or complex domain in V with constant η; unit not required to be flat; semisimple points)
@@ -657,7 +657,7 @@ Also: I_e; Splitting ideal I_e.
 For an F-finite noetherian local ring (R,m) of characteristic p and e≥1, I_e={r∈R : φ(F^e_*r)∈m for every R-linear φ:F^e_*R→R}; it is an ideal containing m^{[p^e]}, proper iff R is F-split. When the residue field is perfect, length_R(R/I_e) is the maximal rank of a free R-module direct summand of F^e_*R.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: tight closure, Frobenius powers and F-singularities.  
+Status of the work: planned for a new roadmap: singularities in positive and mixed characteristic: tight closure and F-singularities, big Cohen–Macaulay test ideals, BCM- and plus-rationality, and perfectoid purity.  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Frobenius nonsplitting ideal (F-finite local domains; encodes the free-summand count of R^{1/p^e})
@@ -669,7 +669,7 @@ For a CohFT (V,η,Ω), the genus-zero primary potential is the formal series F(t
 
 Built on: Cohomological field theory; Integration over a proper Deligne–Mumford stack.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Frobenius potential (genus-zero potential of a CohFT, formal or convergent)
@@ -693,7 +693,7 @@ For an irreducible holomorphic symplectic manifold X of dimension 2n with Beauvi
 
 Built on: Beauville–Bogomolov–Fujiki form; Irreducible holomorphic symplectic manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: compact hyperkähler manifolds: the Beauville–Bogomolov–Fujiki form, deformation types and Lagrangian fibrations.  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Olivier Debarre, Daniel Huybrechts, Emanuele Macrì, Claire Voisin, *Computing Riemann–Roch polynomials and classifying hyper-Kähler fourfolds*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1016): as Fujiki constant (primitive integral normalization; 3 for K3^[2]-type)
@@ -726,7 +726,7 @@ Originally a character on holomorphic vector fields of a Fano manifold obstructi
 
 Built on: Test configuration; Volume of a valuation; Normalized volume of a valuation; Log discrepancy; Reeb vector; Log Fano cone singularity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: algebraic K-stability: test configurations and log Fano cones.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Chenyang Xu, Ziquan Zhuang, *Stable degenerations of singularities*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1055): as Futaki invariant (log Futaki invariant of special test configurations of log Fano cones via the derivative of volume; only its sign and vanishing are used)
@@ -1034,7 +1034,7 @@ For an m-Gorenstein finite-type k-scheme Y of dimension d, let J_{Y,m} be the id
 
 Built on: Q-Gorenstein scheme; Motivic measure; Motivic integral; Order of an ideal along an arc.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: motivic integration on arc spaces of singular varieties.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Matthew Satriano, Jeremy Usatine, *Crepant resolutions of log-terminal singularities via Artin stacks*, Duke Mathematical Journal 173 (2024), no. 18](https://doi.org/10.1215/00127094-2024-0021): as Gorenstein measure (general)
@@ -1092,7 +1092,7 @@ For a target X of complex dimension D with H=H^*(X), let μ act on H^r by (r−D
 
 Built on: Givental symplectic loop space; Chern class; Cup product in sheaf cohomology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Tom Coates, Alexander Givental, Hsian-Hua Tseng, *Virasoro Constraints for Toric Bundles*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.2): as Grading operator (μ from half the cohomological degree measured from the middle; ρ=c_1(TX)∪)

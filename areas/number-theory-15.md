@@ -141,7 +141,7 @@ For q≥1, Kato cohomology with n-torsion coefficients is H_n^q(R)=H^q_et(R,(Z/n
 
 Built on: Étale Tate twist; Hypercohomology.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [QuadraticFormInvariantsPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuadraticFormInvariantsPartII) (narrower).  
-Status of the work: planned for a new roadmap: Kato's ramification theory: the Swan filtration on the Galois cohomology of henselian discretely valued fields.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Martin Bright, Rachel Newton, *Evaluating the wild Brauer group*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-2): as Kato cohomology (general)
@@ -163,7 +163,7 @@ For a henselian discretely valued field K with uniformizer π, fil_n H^q(K), n�
 
 Built on: Kato cohomology; Nearby-cycle cohomology; Kummer symbol.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Kato's ramification theory: the Swan filtration on the Galois cohomology of henselian discretely valued fields.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Martin Bright, Rachel Newton, *Evaluating the wild Brauer group*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-2): as Kato filtration (henselian DVR, all cohomological degrees; pullback to Br(X) at the generic point of the special fiber)
@@ -174,7 +174,7 @@ For a henselian discretely valued field K with residue field F, the residue map 
 
 Built on: Kato ramification filtration; Canonical lifting in Kato cohomology; Kummer symbol.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HeightsRationalPointsAndObstructions §2.16b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
-Status of the work: planned for a new roadmap: Kato's ramification theory: the Swan filtration on the Galois cohomology of henselian discretely valued fields.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Martin Bright, Rachel Newton, *Evaluating the wild Brauer group*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-2): as Kato residue map (residue of fil_0 Brauer classes, with unramified extension to the smooth special fiber)
@@ -186,7 +186,7 @@ The Kato Swan conductor of a class χ in H^q(K) of a henselian discretely valued
 
 Built on: Kato ramification filtration.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ArithmeticGaloisRepresentations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower).  
-Status of the work: planned for a new roadmap: Kato's ramification theory: the Swan filtration on the Galois cohomology of henselian discretely valued fields.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Martin Bright, Rachel Newton, *Evaluating the wild Brauer group*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-2): as Swan conductor (possibly imperfect residue field and higher Kato cohomology)
@@ -821,7 +821,7 @@ For a smooth characteristic-p algebra, use the étale exact sequence 0→W_sΩ^r
 
 Built on: Logarithmic Hodge–Witt sheaf; de Rham–Witt complex; Cartier operator; Kato cohomology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Kato's ramification theory: the Swan filtration on the Galois cohomology of henselian discretely valued fields.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Martin Bright, Rachel Newton, *Evaluating the wild Brauer group*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-2): as Differential boundary map (length-s de Rham–Witt boundary; s=1 for the refined conductor)

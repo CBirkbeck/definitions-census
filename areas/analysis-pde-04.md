@@ -136,7 +136,7 @@ For a domain Ω⊂Ĉ, Ω̂ is the quotient of Ĉ obtained by collapsing each com
 
 Built on: Point component.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Behnam Esmayli, Kai Rajala, *Conformal uniformization of domains bounded by quasitripods*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0035): as Component-collapse quotient (general domain in Ĉ)
@@ -148,7 +148,7 @@ A holomorphic vector field V on a complex manifold or reduced complex space Y is
 
 Built on: Holomorphic vector field.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Oka manifolds, holomorphic sprays, the density property and non-autonomous basins.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Complete holomorphic vector field (complex manifolds and reduced complex spaces)
@@ -172,7 +172,7 @@ A conformal net is completely rational if it has the split property, is strongly
 
 Built on: Conformal net; Split property; Strong additivity; μ-index of a conformal net.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: conformal nets on the circle, their representations and complete rationality.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Completely rational conformal net (general)
@@ -195,7 +195,7 @@ For a real C¹ hypersurface X⊂C^n with local defining function ρ, the complex
 
 Built on: Defining function.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: bounded domains in ℂⁿ: symmetric domains, Shilov boundaries, the Kobayashi distance and boundary type.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Nikhil Savale, Ming Xiao, *Kähler–Einstein Bergman metrics on pseudoconvex domains of dimension two*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0071): as Complex tangent space ((1,0) version at boundary points); Levi distribution (real rank-two distribution on a three-dimensional boundary)
@@ -242,7 +242,7 @@ A conformal net assigns to every nonempty non-dense open interval I⊂S¹ a von 
 
 Built on: Diffeomorphism group of the circle; Möbius transformation; Projective unitary representation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: conformal nets on the circle, their representations and complete rationality.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Conformal net (diffeomorphism covariant local nets on S¹)
@@ -254,7 +254,7 @@ For a strongly local unitary VOA V with Hilbert-space completion H₀, A_V(I) is
 
 Built on: Strongly local vertex operator algebra; Conformal net; Energy bounds.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: conformal nets on the circle, their representations and complete rationality.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Conformal net of a strongly local vertex operator algebra (general)
@@ -335,7 +335,7 @@ For a stationary random (or periodic) uniformly elliptic coefficient field a on 
 
 Built on: Stationary random field; Weak solution of a divergence-form elliptic equation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Elliptic Homogenization.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Scott Armstrong, Tuomo Kuusi, *Renormalization group and elliptic homogenization in high contrast*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01370-9): as First-order corrector (Z^d-stationary gradient, possibly degenerate a, φ_e∈H¹_{s,loc})
@@ -470,7 +470,7 @@ For a Hamiltonian H and a switch function Λ, the current operator across the hy
 
 Built on: Switch function.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: switch functions, currents, the Hall conductance and Wannier bases of Fermi projections.  
+Status of the work: planned for a new roadmap: discrete ergodic and quasi-periodic Schrödinger operators.  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Current operator (current across x₁=0, J=i[H,Λ₁])
@@ -573,7 +573,7 @@ A complex manifold Y has the density property if the Lie algebra generated by th
 
 Built on: Complete holomorphic vector field; Holomorphic vector field; Holomorphic submersion.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Oka manifolds, holomorphic sprays, the density property and non-autonomous basins.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Density property (absolute, no volume condition); Fibered density property (fibered version for vertical fields of a holomorphic submersion, imposed locally over the base)
@@ -617,7 +617,7 @@ For a point set or measure with autocorrelation γ, the diffraction measure is t
 
 Built on: Autocorrelation measure; Schwartz distribution.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Lior Alon, Mario Kummer, Pavel Kurasov, Cynthia Vinzant, *Higher dimensional Fourier quasicrystals from Lee–Yang varieties*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01307-8): as Diffraction measure (point sets; support as complement of the largest open null set)
@@ -741,7 +741,7 @@ Also: Dominating holomorphic spray.
 A holomorphic spray on a complex manifold Y is a holomorphic vector bundle p:E→Y with a holomorphic map s:E→Y satisfying s(0_y)=y for all y. It is dominating if for every y the differential of s at 0_y, restricted to the fibre E_y, maps E_y onto T_yY.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Oka manifolds, holomorphic sprays, the density property and non-autonomous basins.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Dominating spray (general)
@@ -828,7 +828,7 @@ A complex manifold Y is (Gromov) elliptic if it admits a dominating holomorphic 
 
 Built on: Dominating spray.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Oka manifolds, holomorphic sprays, the density property and non-autonomous basins.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Elliptic manifold (general; nonellipticity means no bundle with a dominating spray exists)
@@ -980,7 +980,7 @@ A (possibly random) divergence-free velocity field u on a torus or compact manif
 
 Built on: Advection–diffusion equation; Bessel potential space; Divergence-free vector field.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ClassicalErgodicTheory §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
-Status of the work: planned for a new roadmap: mixing and transport of scalars by incompressible flows: exponential mixing, anomalous dissipation, the Batchelor spectrum and Rayleigh–Bénard convection.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [William Cooperman, Keefer Rowan, *Exponential scalar mixing for the 2D Navier–Stokes equations with degenerate stochastic forcing*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01384-3): as Exponential scalar mixing (H^{−1} decay of H¹ data on T², velocity from 2D stochastic Navier–Stokes; data-dependent (Thm 1.2) and universal (Cor 1.3) prefactor with prescribed finite moments)
@@ -1061,7 +1061,7 @@ An angular collision kernel b:[−1,1]→[0,∞) on S^{d−1}, d≥2, satisfies 
 
 Built on: Collision measure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Boltzmann and Landau collision kernels, linearisation and the fluctuating and tilted Boltzmann equations.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Cyril Imbert, Luis Silvestre, Cédric Villani, *On the monotonicity of the Fisher information for the Boltzmann equation*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01376-3): as Finite momentum-transfer condition on the angular kernel (weight 1−(e·σ)² in any d≥2; excludes the borderline 3D Coulomb case)

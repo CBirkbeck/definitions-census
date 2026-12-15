@@ -516,7 +516,7 @@ Also: C(X); space of subcontinua.
 For a compact metric space X, C(X) is the set of nonempty compact connected subsets of X with the topology induced from the hyperspace of nonempty compact subsets, i.e. the Vietoris topology, equal to the Hausdorff-metric topology for any compatible metric. For a continuum X, C(X) is itself a continuum.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: continuum theory: local separation, planarity, decomposition spaces, hyperspaces and homogeneity.  
+Status of the work: planned for a new roadmap: topology of continua and surfaces: continuum theory, surfaces of infinite type, and asymmetric metrics with Thurston's Lipschitz metric.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Basso, Alessandro Codenotti, Andrea Vaccaro, *Surfaces and other Peano continua with no generic chains*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0010): as Hyperspace of subcontinua (Peano continua)
@@ -527,7 +527,7 @@ Also: Deltoid (n = 3); Astroid (n = 4); Hypocycloid with n cusps.
 For n ≥ 3, the hypocycloid with n cusps is the plane curve traced by a point on a circle of radius r rolling without slipping inside a circle of radius nr; up to similarity it is the image of the unit circle under z ↦ z + z^{1−n}/(n − 1), whose critical points on the circle give the cusps.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Curtis T. McMullen, *The question mark function, welding, and complex dynamics*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01405-9): as Hypocycloid (closed region P_n bounded by it, P_n = ℂ̂ ∖ Φ_n(ℂ̂ ∖ cl 𝔻) with Φ_n(z) = z(1 + z^{−n}/(n−1)))
@@ -638,7 +638,7 @@ Also: Variable-indecomposable polynomial.
 A homogeneous polynomial p is indecomposable if it cannot be written as p = g + h with g and h nonzero homogeneous polynomials of the same degree in disjoint sets of variables. For homogeneous p of degree at least two with nonnegative coefficients this is equivalent to connectivity of the graph on the variables occurring in p in which i and j are adjacent when ∂_i∂_j p ≠ 0.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Lorentzian polynomials: log-concavity on the positive orthant, indecomposability and Grassmannians over tracts.  
+Status of the work: planned for a new roadmap: matroids and arrangements: tracts, Grassmannians over tracts and Lorentzian polynomials, matroid base polytopes and valuative invariants, and wonderful models of subspace arrangements.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Indecomposable polynomial (homogeneous nonnegative-coefficient polynomials and their derivatives, zero derivatives as degenerate cases)
@@ -649,7 +649,7 @@ Also: Matroid independence oracle.
 An independence oracle for a matroid M on a ground set E is a subroutine that, given S ⊆ E, answers whether S is independent in M. Algorithms using it are measured by their number of oracle calls together with other operations, each call counting as one step; rank and basis oracles are variants.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: randomized and quantum computation: probabilistic and oracle machines, quantum gates and circuits.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Independence oracle (general)
@@ -704,7 +704,7 @@ Also: Least fixed point by transfinite iteration; Φ^∞; Monotone inductive def
 For a monotone operator Φ on P(ℕ) (A ⊆ B implies Φ(A) ⊆ Φ(B)), the stages Φ^α = Φ(⋃_{η<α} Φ^η) increase and stabilize at a countable ordinal, and Φ^∞ = ⋃_α Φ^α is the least fixed point of Φ. Stage comparison (a enters no later than b) is a prewellordering of Φ^∞; in second-order arithmetic the existence of Φ^∞ is expressed by such a prewellordering.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: second-order arithmetic: the analytical hierarchy, recursive ordinals and subsystems.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 1 paper (not checked):
 
 - [J. P. Aguilera, *The metamathematics of separated determinacy*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01322-3): as Inductive fixpoint of a monotone operator (operators on P(ℕ); represented over RCA₀ by a prewellordering (W, ≤_Φ))
@@ -805,7 +805,7 @@ A caustic Γ of a billiard table is an integrable rational caustic if its rotati
 
 Built on: Caustic of a billiard; Billiard map; Rotational invariant curve; Rotation number.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MathematicalBilliards §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
-Status of the work: planned for a new roadmap: outer, dual and Minkowski billiards.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Integrable rational caustic (general)
@@ -922,7 +922,7 @@ A countable-state Markov shift is irreducible if its presenting graph is strongl
 
 Built on: Countable-state Markov shift.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ClassicalErgodicTheory §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
-Status of the work: planned for a new roadmap: symbolic dynamics: languages of subshifts, countable Markov shifts and Markov partitions.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Irreducible Markov shift (countable two-sided symbolic models)

@@ -523,7 +523,7 @@ A Borel graph G on a standard Borel space is hyperfinite if it is the increasing
 
 Built on: Borel graph; Locally countable graph.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [VonNeumannAlgebras §11.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
-Status of the work: planned for a new roadmap: Invariant Descriptive Set Theory.  
+Status of the work: planned for a new roadmap: descriptive set theory and second-order arithmetic: countable Borel equivalence relations and Borel graphs, Polish group actions and turbulence, the analytical hierarchy, recursive ordinals and subsystems of arithmetic.  
 Needed by 2 papers (not checked):
 
 - [Sebastian Brandt, Yi-Jun Chang, Jan Grebík, Christoph Grunau, Václav Rozhoň, Zoltán Vidnyánszky, *ON HOMOMORPHISM GRAPHS*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.8): as Hyperfinite graph (general)
@@ -1110,7 +1110,7 @@ Also: fully periodic set; full-rank periodic set; Periodic point set; Discrete p
 A subset A of an abelian group G is (fully) periodic if A+H=A for some finite-index subgroup H, equivalently A is a finite union of cosets of such an H. In ℝᵈ a set is periodic if it is a finite union of cosets of one full-rank lattice. Weakly periodic sets are invariant only under some nonzero, possibly infinite-index, subgroup.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 2 papers (not checked):
 
 - [Rachel Greenfeld, Terence Tao, *A counterexample to the periodic tiling conjecture*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.5): as Periodic set (discrete abelian groups and translation sets in ℝᵈ)
@@ -1180,7 +1180,7 @@ A probabilistic Turing machine is a Turing machine that may also read independen
 
 Built on: Complexity class P.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: randomized and quantum computation: probabilistic and oracle machines, quantum gates and circuits.  
+Status of the work: planned for a new roadmap: computational complexity: probabilistic, oracle and quantum computation, counting complexity and approximate counting, and locally testable codes.  
 Needed by 2 papers (not checked):
 
 - [Cédric Pilatte, *Unconditional correctness of recent quantum algorithms for factoring and computing discrete logarithms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10023): as Randomised polynomial-time algorithm (general); Success probability of a randomised algorithm (success probability over random bits and quantum measurement outcomes, Θ(1) meaning bounded below by a constant)

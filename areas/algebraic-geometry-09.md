@@ -207,7 +207,7 @@ Over a field k, linearly compact topological vector spaces, equivalently Pro(Vec
 
 Built on: Pro-object.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [NonsymmetricTannakaReconstruction §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonsymmetricTannakaReconstruction); [NonsymmetricTannakaReconstruction §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonsymmetricTannakaReconstruction); [AnabelianGeometryAndNonabelianChabauty §Completed path algebra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty).  
-Status of the work: planned for a new roadmap: topological Hopf algebras, Drinfeld–Yetter modules and the quantization of Lie bialgebras.  
+Status of the work: planned for a new roadmap: quantum algebra and tensor categories: quantization of Lie bialgebras, monoidal bicategories and fusion 2-categories, Grothendieck–Verdier categories and modular functors.  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Linearly compact topological Hopf algebra (over a field)
@@ -282,7 +282,7 @@ For a polarized integral tropical manifold (B,P,φ) with central fibre X_0†, t
 
 Built on: Slab function; Monodromy polytope; Log structure; Multivalued piecewise linear function.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ScatteringDiagrams §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower).  
-Status of the work: planned for a new roadmap: toric degenerations: integral tropical manifolds and maximally degenerate Calabi–Yau spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Local smoothing model (analytic local models and their k-th order thickenings used to glue smoothings)
@@ -349,7 +349,7 @@ Needed by 1 paper (not checked):
 A field is locally finite if every finitely generated subfield is finite. Equivalently it is algebraic over a finite prime field F_p, and hence is isomorphic to a subfield of an algebraic closure of F_p.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII).  
-Status of the work: planned for a new roadmap: classes of field extensions: primary, purely transcendental and locally finite.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Jakub Witaszek, *Keel's base point free theorem and quotients in mixed characteristic*, Annals of Mathematics 195 (2022), no. 2](https://annals.math.princeton.edu/2022/195-2/p04): as Locally finite field (general)
@@ -532,7 +532,7 @@ A logarithmic stable map over an fs log scheme S to a log scheme X is a pointed 
 
 Built on: Logarithmic structure; Fine saturated log structure; Stable map.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: planned for a new roadmap: logarithmic Gromov–Witten theory: log curves, stable log maps and punctured maps.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Aitor Iribar López, *Noether-Lefschetz cycles on the moduli space of abelian varieties*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10018): as Logarithmic stable map (genus-g one-pointed sources over quasi-stable genus-one targets, matching positive contact orders at nodes)
@@ -657,7 +657,7 @@ For an integral tropical manifold (B,P) and open gluing data s, X_0(B,P,s) is th
 
 Built on: Open gluing data; Monoid ring of a fan; Toric variety; Complex analytic space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric degenerations: integral tropical manifolds and maximally degenerate Calabi–Yau spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Gross-Siebert cone construction (analytic central fibre 0X(B,P,s))
@@ -704,7 +704,7 @@ On a Riemann surface (or smooth complex curve) Σ, a meromorphic n-differential 
 
 Built on: Holomorphic differential form; External tensor product.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: spectral curves and Eynard–Orantin topological recursion.  
+Status of the work: planned for a new roadmap: integrable hierarchies and cohomological field theories: the KP hierarchy and the Sato Grassmannian, Frobenius manifolds, Givental–Teleman actions and topological recursion.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Meromorphic multidifferential (rational multidifferentials on P¹ and the standard bidifferential with biresidue 1)
@@ -726,7 +726,7 @@ On a complex contact manifold Y, Kashiwara's microdifferential algebroid E_Y (re
 
 Built on: Algebroid stack; Microdifferential operator; Formal microdifferential operator; Sheaf of twisted differential operators; Holomorphic contact manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: microdifferential operators, quantized contact manifolds and microlocal modules.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Microdifferential algebroid (analytic E_Y and formal Ê_Y)
@@ -738,7 +738,7 @@ The subsheaf E_X⊂Ê_X of formal microdifferential operators Σ_{j≤m}p_j whos
 
 Built on: Formal microdifferential operator; Projectivized cotangent bundle.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SheafConvolutionOnAbelianVarieties §From TauCetiRoadmap.SpringerResolutionAndCharacteristicCycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties).  
-Status of the work: planned for a new roadmap: microdifferential operators, quantized contact manifolds and microlocal modules.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Microdifferential operator (analytic E_X on P*X)
@@ -750,7 +750,7 @@ For a 3-valent vertex v of a parametrized plane tropical curve h:Γ→N_R≅R²,
 
 Built on: Simple parametrized tropical curve.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: parametrized tropical plane curves, h-transverse polygons and floor decompositions.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Mikhalkin multiplicity (vertex and curve multiplicities of simple plane curves; unimodular curves)
@@ -761,7 +761,7 @@ Also: Milnor fibre.
 For a holomorphic function germ f at a point x of a complex manifold, the Milnor fibre is MF_x(f)=B_ε(x)∩f^{−1}(f(x)+δ) for 0<|δ|≪ε≪1. Its diffeomorphism type does not depend on these choices, and it has the homotopy type of a finite CW complex, so χ(MF_x(f)) is defined.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AlgebraicTopologyPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII); [MixedHodgeModulesAndIrregularHodgeTheory §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory); [FourManifolds §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
-Status of the work: planned for a new roadmap: topology of complex singularities: isolated hypersurface singularities, Milnor fibrations and links.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [S. Feyzbakhsh, R. P. Thomas, *Rank r DT theory from rank 0*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0050): as Milnor fiber (holomorphic germs; Euler characteristic)
@@ -933,7 +933,7 @@ For a lattice N, genus g, degree ∇ and n contracted marked legs, M^trop_{g,n,�
 
 Built on: Parametrized tropical curve; Degree of a parametrized tropical curve; Cone stack; Moduli space of tropical curves.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: parametrized tropical plane curves, h-transverse polygons and floor decompositions.  
+Status of the work: planned for a new roadmap: algebraic curves and their moduli: quasi-smooth derived stacks, compactified Jacobians and double ramification, stable quasimaps, Severi varieties and tropical plane curves, the prime form and real algebraic curves.  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Moduli space of parametrized tropical curves (degree ∇ dual to a lattice polygon, n contracted legs, strata M_Θ/Aut(Θ))
@@ -1029,7 +1029,7 @@ For an fs log scheme X over a log base S and discrete data β (genus, labelled m
 
 Built on: Basic punctured map; Algebraic stack; Deligne–Mumford stack; Log structure; Moduli stack of stable maps; Artin fan.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: logarithmic Gromov–Witten theory: log curves, stable log maps and punctured maps.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Mark Gross, Bernd Siebert, *Intrinsic mirror symmetry*, Journal of the American Mathematical Society 39 (2026), no. 2](https://doi.org/10.1090/jams/1066): as Moduli stack of basic punctured maps (basic stable punctured maps with discrete data β, also the Artin-fan variant)
@@ -1123,7 +1123,7 @@ For an integral tropical manifold (B,P) and a codimension-one cell ρ with a fix
 
 Built on: Monodromy of an integral affine structure; Rational convex polyhedron.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric degenerations: integral tropical manifolds and maximally degenerate Calabi–Yau spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Monodromy polytope (Δ(ρ), Δ_ρ(τ) and dual Ď_ω(τ), up to translation)
@@ -1135,7 +1135,7 @@ For a fan Σ in M_R and a ring R, R[Σ] is the free R-module on symbols z^p, p�
 
 Built on: Fan; Toric variety.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: toric degenerations: integral tropical manifolds and maximally degenerate Calabi–Yau spaces.  
+Status of the work: planned for a new roadmap: toric, logarithmic and tropical geometry: toric stacks, toric degenerations and integral tropical manifolds, logarithmic and punctured Gromov–Witten theory, δ-forms and skeleta of Berkovich spaces.  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Monoid ring of a fan (C[Σ] and Spec_an C[Σ] for fans in M_R, including localized fans)

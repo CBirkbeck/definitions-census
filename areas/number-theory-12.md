@@ -160,7 +160,7 @@ A Descartes quadruple is (a,b,c,d)∈R^4 with (a+b+c+d)^2=2(a^2+b^2+c^2+d^2) and
 
 Built on: Oriented curvature of a generalized circle.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: Descartes configurations and Apollonian circle packings.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Summer Haag, Clyde Kertzer, James Rickards, Katherine E. Stange, *The local-global conjecture for Apollonian circle packings is false*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.6): as Descartes quadruple (general, with integral and primitive variants)
@@ -191,7 +191,7 @@ Also: Partial differential field.
 A differential field is a field K equipped with a specified family of derivations, each an additive map D with D(ab)=aD(b)+bD(a). In the partial differential convention the derivations commute pairwise, and its field of constants is the common kernel of all the derivations; any designated coefficient field must embed in this kernel.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FormalConnectionsOpers §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers); [PadicDifferentialEquationsAndRigidCohomology §RD.1.48](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology); [DiophantineApproximationAndTranscendence §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence).  
-Status of the work: planned for a new roadmap: differential algebra: partial differential fields, differential homomorphisms and Taylor jets.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Differential field (characteristic zero with finitely many commuting derivations); Constant field (common constant subfield and fixed coefficient field)
@@ -214,7 +214,7 @@ For a characteristic-zero field K with d commuting derivations, the order-m Tayl
 
 Built on: Differential field; Jet space.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.1.48](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower).  
-Status of the work: planned for a new roadmap: differential algebra: partial differential fields, differential homomorphisms and Taylor jets.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Differential jet (truncated multivariate Taylor jet in characteristic zero)
@@ -238,7 +238,7 @@ For fields with equally indexed derivations, a differential-field homomorphism i
 
 Built on: Differential field; Meromorphic function.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DiophantineApproximationAndTranscendence §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence).  
-Status of the work: planned for a new roadmap: differential algebra: partial differential fields, differential homomorphisms and Taylor jets.  
+Status of the work: planned for a new roadmap: fields and their Galois cohomology: primary, purely transcendental and locally finite extensions, differential fields, essential dimension, and Kato's ramification of Galois cohomology classes.  
 Needed by 1 paper (not checked):
 
 - [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Seidenberg embedding (Seidenberg meromorphic realization on a polydisk respecting chosen constants)

@@ -20,7 +20,7 @@ For a set K⊂R^n star-shaped with respect to the origin, its radial function is
 
 Built on: Star-shaped set.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: star-shaped sets, radial functions and intersection bodies.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Shahar Shabelman, Amir Yehudayoff, *Fixed and periodic points of the intersection body operator*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01342-z): as Radial function (star-shaped sets, extended (−1)-homogeneously to R^n∖{0})
@@ -53,7 +53,7 @@ Let u be a finite-energy solution on its maximal forward interval [0,T₊) and B
 
 Built on: Maximal solution; Scattering to a free solution; Multi-bubble configuration; k-equivariant free wave equation.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [IntegrableDispersiveEquations §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegrableDispersiveEquations).  
-Status of the work: planned for a new roadmap: soliton resolution for equivariant wave maps and critical wave equations.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Jacek Jendrej, Andrew Lawrie, *Soliton resolution for energy-critical wave maps in the equivariant case*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1012): as Radiation term (k-equivariant wave maps: a solution of v_tt−v_rr−v_r/r+k²v/r²=0 at T₊=∞; a residual pair u0* in an energy sector at T₊<∞)
@@ -119,7 +119,7 @@ A strictly convex planar billiard is rationally integrable in the 1/q-caustic co
 
 Built on: Billiard caustic; Billiard rotation number; Periodic billiard trajectory; Strictly convex boundary.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: outer, dual and Minkowski billiards.  
+Status of the work: planned for a new roadmap: dynamical systems: symbolic dynamics and Markov partitions, ample groupoids, rotation theory of surface homeomorphisms, caustics and billiards, secular theory of the N-body problem, and escaping sets of entire functions.  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Rational integrability (near-circle planar table)
@@ -130,7 +130,7 @@ Also: Ra.
 The Rayleigh number of a fluid layer of depth d heated from below is Ra=gαΔT d³/(νκ), with gravitational acceleration g, thermal expansion coefficient α, temperature difference ΔT, kinematic viscosity ν and thermal diffusivity κ. In the unit-height nondimensionalisation of Rayleigh–Bénard convection it is the coefficient of the buoyancy term Ra·T e₃.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: mixing and transport of scalars by incompressible flows: exponential mixing, anomalous dissipation, the Batchelor spectrum and Rayleigh–Bénard convection.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Sagun Chanillo, Andrea Malchiodi, *Sharp bounds on the Nusselt number in Rayleigh-Bénard convection and a bilinear estimate by Coifman-Meyer*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01326-z): as Rayleigh number (unit-height convention; the height-H convention corresponds to Ra=H³)
@@ -142,7 +142,7 @@ For a shear profile u on [a,b] and a horizontal frequency k≠0, the Rayleigh op
 
 Built on: Shear flow; Inverse Dirichlet Laplacian.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: steady Euler flows, planar ideal MHD equilibria and the inviscid damping of shear flows.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Rayleigh operator (nonzero modes k∈Z on [0,1] for a uniformly monotone profile)
@@ -154,7 +154,7 @@ Rayleigh–Bénard convection is the Boussinesq system for temperature T, veloci
 
 Built on: Advection–diffusion equation; Stokes equations; Rayleigh number.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: mixing and transport of scalars by incompressible flows: exponential mixing, anomalous dissipation, the Batchelor spectrum and Rayleigh–Bénard convection.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Sagun Chanillo, Andrea Malchiodi, *Sharp bounds on the Nusselt number in Rayleigh-Bénard convection and a bilinear estimate by Coifman-Meyer*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-025-01326-z): as Rayleigh-Bénard convection at infinite Prandtl number (infinite Prandtl number, layer of height H with unit buoyancy coefficient (Otto–Seis convention, corresponding to Ra=H³), period cell [0,H]²)
@@ -189,7 +189,7 @@ Also: Oriented rectangle; Planar rectangle.
 A rectangle in R² is the set {c+se+te^⊥: |s|<a/2, |t|<b/2}, open, or with ≤ for the closed version, for a center c, an orthonormal frame (e,e^⊥) and side lengths a≥b>0. Its orientation is the direction e of the long side, ambiguous for squares, and a/b is its eccentricity.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: triangles, polygons and roulettes in the Euclidean plane.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Paul Hagelstein, Blanca Radillo-Murguia, Alexander Stokolos, *Probabilistic construction of Kakeya-type sets in R2 associated to separated sets of directions*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0025): as Rectangle (open rectangles of all aspect ratios and positions)
@@ -326,7 +326,7 @@ The representations of a conformal net A and their intertwiners form a C*-catego
 
 Built on: Representation of a conformal net; Braided C*-tensor category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: conformal nets on the circle, their representations and complete rationality.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as DHR braided tensor category of a conformal net (general); Dualizable representation of a conformal net (dualizable (finite-index) objects, forming the rigid subcategory Rep^f(A))
@@ -350,7 +350,7 @@ A representation of a conformal net A is a separable Hilbert space H with normal
 
 Built on: Conformal net.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: conformal nets on the circle, their representations and complete rationality.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Representation of a conformal net (separable Hilbert spaces, normal representations; covariance is automatic in the paper's setting)
@@ -562,7 +562,7 @@ A linear operator A:D(A)⊂X→X on a complex Banach space, with D(A) not necess
 
 Built on: Spectrum of an operator; Sector in the complex plane.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [RealVariableHarmonicAnalysis §11.1 Sectorial operators and the holomorphic calculus](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealVariableHarmonicAnalysis) (narrower).  
-Status of the work: planned for a new roadmap: sectorial operators, pseudo-resolvents and analytic semigroups.  
+Status of the work: planned for a new roadmap: operator theory: canonical systems and Krein strings, and sectorial operators and analytic semigroups.  
 Needed by 1 paper (not checked):
 
 - [Jun Geng, Zhongwei Shen, *Resolvent estimates in \(L^{\infty }\) for the Stokes operator in nonsmooth domains*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01383-4): as Sectorial operator (ω=0 with angle arbitrarily close to π (bounds on every Σ_θ))
@@ -699,7 +699,7 @@ Also: Distinguished boundary; Šilov boundary.
 For a bounded domain D⊂C^n, its Shilov boundary is the smallest closed subset S of the closure of D such that every function holomorphic on D and continuous on its closure attains its maximum modulus on S; its existence is Shilov's theorem for the uniform algebra A(D). For the polydisc it is the torus, for the ball the sphere, and for D_{p,q} it is {Z: Z*Z=I_q}.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: bounded domains in ℂⁿ: symmetric domains, Shilov boundaries, the Kobayashi distance and boundary type.  
+Status of the work: planned for a new roadmap: several complex variables: microdifferential operators, Oka manifolds, bounded domains and singularities.  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Shilov boundary (type I domains, explicit locus)
@@ -823,7 +823,7 @@ A finite-energy solution u on its maximal forward interval [0,T₊) satisfies so
 
 Built on: Maximal solution; Strong solution; Multi-bubble configuration; Radiation term; Asymptotic scale separation; Homogeneous Sobolev space.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [CriticalDispersiveScattering §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CriticalDispersiveScattering); [CriticalDispersiveScattering §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CriticalDispersiveScattering).  
-Status of the work: planned for a new roadmap: soliton resolution for equivariant wave maps and critical wave equations.  
+Status of the work: planned for a new roadmap: partial differential equations: nonlocal operators with jump kernels, elliptic homogenization, the hyperbolic Yang–Mills equation and soliton resolution for critical waves.  
 Needed by 1 paper (not checked):
 
 - [Jacek Jendrej, Andrew Lawrie, *Soliton resolution for energy-critical wave maps in the equivariant case*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1012): as Soliton resolution (k-equivariant wave maps R^{1+2}→S², k≥1, data in an energy sector; continuous time, T₊=∞ (λ_{N+1}=t, N≥0) and T₊<∞ (λ_{N+1}=T₊−t, N≥1))
@@ -996,7 +996,7 @@ A conformal net (or any net of von Neumann algebras with vacuum) has the split p
 
 Built on: Conformal net; Von Neumann tensor product; Von Neumann factor.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: conformal nets on the circle, their representations and complete rationality.  
+Status of the work: planned for a new roadmap: mathematical quantum theory: Pekar and Fröhlich polaron models, conformal nets, coherent states and Wehrl entropies, and Grassmann integration.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Split property (conformal nets on S¹)
@@ -1078,7 +1078,7 @@ Also: Star set; Star-shaped set with respect to the origin; Star-convex set.
 A set K⊂R^n is star-shaped with respect to x₀ if the segment [x₀,x] lies in K for every x∈K (Mathlib's StarConvex ℝ x₀ K). In geometric tomography (x₀=0) one often requires each ray from the origin to meet K in a closed segment [0,ρ_K(θ)θ], so that K={rθ: θ∈S^{n−1}, 0≤r≤ρ_K(θ)} is determined by its radial function.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
-Status of the work: planned for a new roadmap: star-shaped sets, radial functions and intersection bodies.  
+Status of the work: planned for a new roadmap: integral geometry and geometric tomography: star bodies and intersection bodies, Brascamp–Lieb data, smooth valuations and Crofton measures, and simple manifolds for geodesic X-ray transforms.  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Shahar Shabelman, Amir Yehudayoff, *Fixed and periodic points of the intersection body operator*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01342-z): as Star-shaped set (Borel sets, closed ray sections, Borel radial function, not necessarily compact)
@@ -1090,7 +1090,7 @@ A function u admissible for an energy E on an open Ω (E(u;D)<∞ for every D⊂
 
 Built on: Inner variation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: integral functionals: nonstandard growth, local minimizers, relaxation and inner variations.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 1 paper (not checked):
 
 - [Hardy Chan, Xavier Fernández-Real, Alessio Figalli, Joaquim Serra, *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1074): as Stationary point (Alt–Caffarelli and step-potential Allen–Cahn energies, in every ball of the domain; classical solutions are stationary)
@@ -1113,7 +1113,7 @@ A steady Euler flow on a domain Ω⊂R^n is a time-independent solution (u,p) of
 
 Built on: Incompressible Euler equations; Stream function; Perpendicular gradient.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
-Status of the work: planned for a new roadmap: steady Euler flows, planar ideal MHD equilibria and the inviscid damping of shear flows.  
+Status of the work: planned for a new roadmap: fluid mechanics and kinetic theory: axisymmetric flows and vortex dynamics, steady Euler flows and shear-flow stability, scalar mixing and convection, Arnold's geometric hydrodynamics, and Boltzmann and Landau equations.  
 Needed by 1 paper (not checked):
 
 - [Tarek M. Elgindi, Yupei Huang, Ayman Said, Chunjing Xie, *A classification theorem for steady Euler flows*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0087): as Steady Euler flow (classical planar solution in stream-function form on a bounded domain, ψ constant on ∂Ω)
@@ -1125,7 +1125,7 @@ A hyperuniform point set is stealthy if its diffraction measure vanishes on a pu
 
 Built on: Hyperuniform point set; Diffraction measure.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: translational tilings and periodic sets.  
+Status of the work: planned for a new roadmap: discrete and Euclidean geometry: triangles, polygons and roulettes, translational tilings and aperiodic order, Apollonian circle packings, rigidity of frameworks, and periodic charge distributions on lattices.  
 Needed by 1 paper (not checked):
 
 - [Lior Alon, Mario Kummer, Pavel Kurasov, Cynthia Vinzant, *Higher dimensional Fourier quasicrystals from Lee–Yang varieties*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01307-8): as Stealthy hyperuniform set (general)

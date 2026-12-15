@@ -204,7 +204,7 @@ For a braid word in the Artin generators, the Rouquier complex is the tensor pro
 
 Built on: Soergel bimodule.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [EquivariantGlNLinkHomology §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantGlNLinkHomology); [TwoKacMoodyAlgebras §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TwoKacMoodyAlgebras).  
-Status of the work: planned for a new roadmap: Soergel bimodules and Rouquier braid complexes.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 2 papers (not checked):
 
 - [Eugene Gorsky, Matthew Hogancamp, Anton Mellit, *Tautological classes and symmetry in Khovanov–Rozansky homology*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0063): as Rouquier complex (type A, B_i in homological degree 0, explicit shifts)
@@ -337,7 +337,7 @@ Also: Soergel bimodule of type A.
 For a Coxeter system with a realization, e.g. type A_(n-1) with R=C[x₁,…,xₙ] graded by deg x_i=2, put B_s=R⊗_(R^s)R for each simple reflection s (often with a grading shift (1)). Soergel bimodules form the smallest full subcategory of graded R-bimodules containing R and the B_s and closed under tensor products over R, grading shifts, finite direct sums and direct summands.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [EquivariantGlNLinkHomology §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantGlNLinkHomology); [EquivariantGlNLinkHomology §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantGlNLinkHomology).  
-Status of the work: planned for a new roadmap: Soergel bimodules and Rouquier braid complexes.  
+Status of the work: planned for a new roadmap: Artin groups and Hecke categories: parabolic subgroups, Garside structures and the K(π,1) property, Soergel bimodules, Rouquier complexes and triply graded link homology.  
 Needed by 2 papers (not checked):
 
 - [Eugene Gorsky, Matthew Hogancamp, Anton Mellit, *Tautological classes and symmetry in Khovanov–Rozansky homology*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0063): as Soergel bimodule (type A permutation realization, unshifted B_i)
@@ -859,7 +859,7 @@ For a closed Riemannian (n+1)-manifold, its kth width is ω_k=inf_Φ sup_(x∈X)
 
 Built on: Cohomological sweepout; Integral cycle space; Mass of a current; Uniform nonconcentration of mass.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: min-max theory of minimal hypersurfaces: cycle spaces, sweepouts and widths.  
+Status of the work: planned for a new roadmap: calculus of variations and geometric measure theory: Almgren's multiple-valued functions, min-max theory of minimal hypersurfaces, integral functionals with nonstandard growth, and knot energies.  
 Needed by 2 papers (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Volume spectrum (finite cubical parameter domains, flat-continuous maps)
@@ -1089,7 +1089,7 @@ For a Kähler cone C with compact link, the ring R of holomorphic functions on C
 
 Built on: Kähler cone; Reeb torus; Analytification.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for a new roadmap: algebraic K-stability: test configurations and log Fano cones.  
+Status of the work: planned for a new roadmap: birational and projective geometry: varieties of minimal degree and Gauss maps, numerical cycle classes and b-divisors, Cremona groups, motivic integration on arc spaces, and algebraic K-stability.  
 Needed by 1 paper (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Affine algebraic completion of a Kähler cone (general)
