@@ -249,8 +249,7 @@ Needed by 33 papers (checked):
 
 An abelian scheme over S is a proper smooth group scheme with geometrically connected fibers. Its fibers are abelian varieties and the group law is commutative; over an adic formal base the corresponding formal abelian scheme is a compatible proper smooth system over its nilpotent reductions.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AbelianSchemesAndArithmeticModuli §A0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower).  
-Status of the work: being added to AbelianSchemesAndArithmeticModuli (§A0.4) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AbelianSchemesAndArithmeticModuli §A0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same).  
 Needed by 32 papers (checked):
 
 - [Fabrizio Andreatta, Eyal Z. Goren, Benjamin Howard, Keerthi Madapusi Pera, *Faltings heights of abelian varieties with complex multiplication*, Annals of Mathematics 187 (2018), no. 2](https://annals.math.princeton.edu/2018/187-2/p03): as Abelian scheme (good-reduction models over O_K)
@@ -333,8 +332,7 @@ Needed by 31 papers (checked and corrected):
 The étale cohomology of an adic space X with coefficients F is the cohomology of RΓ(X_et,F), where the étale site consists of étale adic spaces over X with jointly surjective covering families. For pre-adic generic fibers one must specify the corresponding generic-fiber étale site rather than assume a sheafy adic presentation.
 
 Built on: Derived global sections.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ClassicalAdicEtaleCohomology §1.1 Module sheaves and derived direct images](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomology) (narrower); [PrismaticCohomologyPartIII §6.0a Pre-adic specialization and the perfectoid Spec/Spa comparison](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower); [ProetaleCohomologyOfPAdicCurvesAndTowers §1.1 Pro-étale coefficients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProetaleCohomologyOfPAdicCurvesAndTowers) (narrower); [EtaleCohomologyFoundations §F.4.2 Classical realization and finite-level cohomology limits](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower).  
-Status of the work: being added to ClassicalAdicEtaleCohomology (§1.11) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalAdicEtaleCohomology §1.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomology) (same).  
 Needed by 29 papers (checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Étale cohomology of an adic space (adic and pre-adic generic fibers)
@@ -1084,8 +1082,7 @@ Needed by 20 papers (checked):
 Also: Barsotti–Tate group.  
 A p-divisible group of locally constant height h over S is an fppf sheaf G of commutative groups on which p is an epimorphism, with G=colim_n G[p^n] and G[p^n] finite locally free of rank p^(nh). Equivalently it is the inductive system of these finite group schemes with the compatible multiplication-by-p exact sequences; morphisms are sheaf homomorphisms.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AbelianSchemesAndArithmeticModuli §A4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
-Status of the work: being added to AbelianSchemesAndArithmeticModuli (§A4.5) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AbelianSchemesAndArithmeticModuli §A4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same).  
 Needed by 20 papers (checked):
 
 - [Johannes Anschütz, Arthur-César Le Bras, *Prismatic Dieudonné Theory*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as p-divisible group (finite locally free fppf systems over general bases)
@@ -1202,8 +1199,7 @@ Needed by 19 papers (checked):
 Also: Tate twist.  
 The mth Tate twist tensors a pure realization with the rank-one Tate realization Q(m). It shifts weight by −2m and Hodge type by (−m,−m), with Betti period lattice (2πi)^mQ under the stated comparison convention.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HodgeStructures §Worked instances](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/HodgeStructures) (narrower); [ArithmeticGaloisRepresentations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [EtaleCohomologyFoundations §F.0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [DeligneWeightsAndPurity §0.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower); [MotivesAndAlgebraicCycles §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
-Status of the work: being added to ArithmeticGaloisRepresentations (§1.18) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticGaloisRepresentations §1.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same).  
 Needed by 19 papers (checked):
 
 - [Guido Kings, Johannes Sprang, *Eisenstein–Kronecker classes, integrality of critical values of Hecke L-functions and p-adic interpolation*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.1): as Tate twist (pure Hodge and motivic realizations)
@@ -1451,8 +1447,7 @@ Needed by 17 papers (checked and corrected):
 Also: Quadratic Hecke character; Quadratic Galois character.  
 Let E/F be a separable quadratic extension of global fields; its quadratic Galois character is the restriction quotient G_F→Gal(E/F) followed by the unique isomorphism to {±1}. Global reciprocity gives the corresponding quadratic character of the idele class group of F. For F=Q and D the field discriminant of E, its Dirichlet realization is the primitive Kronecker character (D/·) of conductor |D|.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EllipticCurveModularity §Quadratic base change factorization](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurveModularity) (narrower); [ImaginaryQuadraticClassNumber §2.1 The quadratic character](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ImaginaryQuadraticClassNumber) (narrower).  
-Status of the work: being added to ClassFieldTheory (§7.2, §11.3) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassFieldTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (same); [ClassFieldTheory §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassFieldTheory) (same).  
 Needed by 17 papers (checked and corrected):
 
 - [Christopher Skinner, *A converse to a theorem of Gross, Zagier, and Kolyvagin*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.1): as Quadratic character of an imaginary quadratic field (imaginary quadratic field over Q)
@@ -1612,8 +1607,7 @@ Needed by 16 papers (checked):
 A quasi-isogeny between abelian schemes or p-divisible groups is an invertible morphism in the category obtained by tensoring Hom groups with Q, or with Z[1/p] for p-quasi-isogenies. Equivalently it is represented by an isogeny divided by a permitted integer; an isogeny is a faithfully flat homomorphism with finite locally free kernel, and polarized variants preserve the given polarization up to the specified scalar.
 
 Built on: Abelian scheme; p-divisible group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AbelianSchemesAndArithmeticModuli §A6.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [PELModuli §M1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower); [AbelianSchemesAndArithmeticModuli §A6.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [AbelianSchemesAndArithmeticModuli §A3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower).  
-Status of the work: being added to FiniteFlatGroupsAndIntegralPadicHodgeTheory (§R07.1.42) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.42](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (same).  
 Needed by 16 papers (checked):
 
 - [George Boxer, Vincent Pilloni, *Higher Hida theory for Siegel modular forms*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-1): as Quasi-isogeny (p-quasi-isogenies and prime-to-p isogeny categories, with polarizations)
@@ -1639,8 +1633,7 @@ Also: Ramified Galois representation.
 A Galois or Weil representation is unramified at a nonarchimedean place when its restriction to inertia is trivial. It is ramified when that restriction is nontrivial; an unramified representation factors through the quotient on which a chosen Frobenius acts unambiguously up to conjugacy.
 
 Built on: Frobenius element.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticGaloisRepresentations §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same).  
-Status of the work: being added to ArithmeticGaloisRepresentations (§2.8, §2.9) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticGaloisRepresentations §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same); [ArithmeticGaloisRepresentations §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same).  
 Needed by 16 papers (checked):
 
 - [Christopher Skinner, *A converse to a theorem of Gross, Zagier, and Kolyvagin*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.1): as Ramified Galois representation (residual representation required to be ramified at a prime)
@@ -1864,8 +1857,7 @@ Also: Residual Galois representation.
 For a p-adic representation admitting a stable lattice, its residual representation is the semisimplification of that lattice modulo the coefficient maximal ideal. In the usual continuous finite-dimensional Galois setting its isomorphism class is independent of the stable lattice, and extending the residue field gives the algebraically closed coefficient version.
 
 Built on: Invariant lattice; Semisimplification of a representation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticGaloisRepresentations §1.9 Reduction and the residual representation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (wider).  
-Status of the work: being added to ArithmeticGaloisRepresentations (§1.19) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticGaloisRepresentations §1.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same).  
 Needed by 14 papers (checked):
 
 - [Christopher Skinner, *A converse to a theorem of Gross, Zagier, and Kolyvagin*, Annals of Mathematics 191 (2020), no. 2](https://doi.org/10.4007/annals.2020.191.2.1): as Residual Galois representation (weight-two modular Galois representation)
@@ -1912,8 +1904,7 @@ Needed by 14 papers (checked):
 Fix a complete nontrivially valued rank-one field K, its valuation ring K°, and a topologically nilpotent nonzero π in K°. The relative generic fiber of an adic formal K°-scheme is obtained by gluing the appropriate analytic loci with π nonzero; for a π-adic affine chart satisfying the usual sheafiness hypotheses this is Spa(A[1/π],A⁺), with its induced Tate topology and A⁺ the integral closure of the image of A. More general ideals of definition require analytic charts rather than this single-affinoid formula; without sheafiness the construction is only pre-adic.
 
 Built on: Adic formal scheme.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartIII §R2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
-Status of the work: being added to AdicSpacesPartIV (§R4.10, §F1.18) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AdicSpacesPartIV §R4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (same); [AdicSpacesPartIV §F1.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (same).  
 Needed by 13 papers (checked and corrected):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Adic generic fiber (p-adic formal schemes, allowing pre-adic fibers)
@@ -1935,8 +1926,7 @@ Needed by 13 papers (checked and corrected):
 For a Shimura datum, an algebraic representation of the compact-dual stabilizer parabolic gives a homogeneous bundle on the compact dual; pullback to the symmetric domain and arithmetic descent define an automorphic bundle on the quotient stack. It is a vector bundle on the coarse Shimura variety only when stabilizers, including the ineffective kernel, act trivially on its fibres, with the coefficient-field descent retained. For modular curves carrying the universal elliptic family, omega and D=H^1_dR satisfy 0→omega→D→det(D) tensor omega^(-1)→0 and admit their canonical boundary extensions.
 
 Built on: Algebraic de Rham cohomology; Kähler differential; Modular curve.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AutomorphicBundles §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundles) (same); [AutomorphicBundles §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundles) (narrower); [AutomorphicBundles §5.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundles) (narrower); [AlgebraicModularFormsAndSerreWeights §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModularFormsAndSerreWeights) (narrower); [ModularCurvesPartII §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (narrower); [GrossZagierAndArithmeticHeightsPartII §12.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower).  
-Status of the work: being added to GrossZagierAndArithmeticHeightsPartII (§12.1) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GrossZagierAndArithmeticHeightsPartII §12.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (same).  
 Needed by 13 papers (checked and corrected):
 
 - [Lue Pan, *On locally analytic vectors of the completed cohomology of modular curves II*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.3): as Automorphic line bundle and Hodge filtration (modular Hodge line, rank-two de Rham bundle and logarithmic extensions)
@@ -1958,8 +1948,7 @@ Needed by 13 papers (checked and corrected):
 Also: Hecke L-series; Imprimitive Hecke L-function.  
 For a Hecke character χ and a modulus f containing its conductor, L_f(χ,s)=Σ_{(a,f)=1}χ(a)N(a)⁻ˢ in its half-plane of convergence, equivalently the Euler product over primes not dividing f. Elsewhere it denotes the meromorphic continuation; including extra primes in f deletes their Euler factors.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (four readings). Places: [LFunctions §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LFunctions) (narrower); [LFunctions §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LFunctions) (narrower); [CharacterSumsOverFiniteFields §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacterSumsOverFiniteFields) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.3.12.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower).  
-Status of the work: defined in LFunctions §6.5.  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [FunctionFieldArithmetic §5.7a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (same).  
 Needed by 13 papers (checked):
 
 - [Guido Kings, Johannes Sprang, *Eisenstein–Kronecker classes, integrality of critical values of Hecke L-functions and p-adic interpolation*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.1): as Hecke L-function (algebraic characters and imprimitive conductor bounds)
@@ -2122,8 +2111,7 @@ Also: CM abelian scheme.
 In the specified full-order convention, an abelian scheme A/S of relative dimension g has CM by O_L when [L:Q]=2g, a faithful unital action O_L→End_S(A) is chosen, and Lie(A/S) is locally projective over O_L tensor_Z O_S. On a base where this algebra splits by embeddings, having a specified type Sigma lifted from a CM subfield means that the Sigma-summands of Lie are locally free of rank one and all other summands vanish. A single global lifted type requires this condition or appropriate characteristic-zero and connectedness hypotheses; geometric CM without a chosen full-order action is a different convention.
 
 Built on: Abelian scheme; CM type; Lie algebra of a group scheme.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexMultiplicationAndExplicitReciprocity §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexMultiplicationAndExplicitReciprocity) (same); [ShimuraVarieties §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower); [AdelicImagesAndModularCurves §Pinned conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicImagesAndModularCurves) (narrower); [EllipticCurves §Layer 1 (complex multiplication data and properties)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower).  
-Status of the work: being added to AbelianSchemesAndArithmeticModuli (§A6.42) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AbelianSchemesAndArithmeticModuli §A6.42](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same).  
 Needed by 12 papers (checked and corrected):
 
 - [Guido Kings, Johannes Sprang, *Eisenstein–Kronecker classes, integrality of critical values of Hecke L-functions and p-adic interpolation*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.1): as Complex multiplication (CM by O_L, with projective Lie module)
@@ -2189,8 +2177,7 @@ Needed by 12 papers (checked and corrected):
 Compactly supported sheaf cohomology is the right derived functor RΓ_c of sections with compact support. On a suitable locally compact space with constant coefficients this agrees with the direct limit over compact C of relative cohomology H*(X,X\C).
 
 Built on: Derived global sections.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexComparisonPartII §C6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII); [EtaleCohomologyFoundations §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [AlgebraicTopology §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [GlobalShtukasAndFunctionFieldLanglands §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower); [WeilConjectures §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower); [SheafTheoreticSmithTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower).  
-Status of the work: being added to GlobalShtukasAndFunctionFieldLanglands (§1.24) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GlobalShtukasAndFunctionFieldLanglands §1.24](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (same).  
 Needed by 12 papers (checked):
 
 - [Ana Caraiani, Peter Scholze, *On the generic part of the cohomology of non-compact unitary Shimura varieties*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.1): as Compactly supported cohomology (locally compact manifolds underlying Shimura varieties)
@@ -2212,8 +2199,7 @@ Also: Cusp form.
 An automorphic form f is cuspidal if for every proper rational parabolic P with unipotent radical N its constant term ∫_{N(F)\N(A_F)}f(ng)dn vanishes for all g. This condition is independent of scaling the Haar measure.
 
 Built on: Automorphic form.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ArithmeticLocallySymmetricSpaces §ALS.F.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [FunctionFieldArithmetic §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (narrower); [AutomorphicFormsOnReductiveGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (same); [AutomorphicBundles §11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicBundles) (narrower).  
-Status of the work: being added to FunctionFieldArithmetic (§6.11) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [FunctionFieldArithmetic §6.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (same).  
 Needed by 12 papers (checked):
 
 - [Raphaël Beuzart-Plessis, Yifeng Liu, Wei Zhang, Xinwen Zhu, *Isolation of cuspidal spectrum, with application to the Gan–Gross–Prasad conjecture*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.5): as Cuspidal automorphic form (reductive groups over number fields)
@@ -2234,8 +2220,7 @@ Needed by 12 papers (checked):
 For a group scheme G over S with identity e, Lie(G/S) is the identity tangent sheaf Hom_O_S(e*Omega^1_(G/S),O_S), with the bracket induced by left-invariant derivations; the bracket is zero for a commutative group. For a p-divisible group on a p-nilpotent base use its infinitesimal formal-group tangent sheaf. Over a complete noetherian local base of residue characteristic p, use the tangent module of its connected formal Lie group, rather than the tangent of the unrestricted union of its finite torsion schemes.
 
 Built on: p-divisible group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AbelianSchemesAndArithmeticModuli §A1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [JetSchemesAndArcSpaces §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JetSchemesAndArcSpaces) (narrower); [ReductiveGroups §Native tangent and smoothness interfaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
-Status of the work: being added to FiniteFlatGroupsAndIntegralPadicHodgeTheory (§R07.1.44) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.44](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (same).  
 Needed by 12 papers (checked and corrected):
 
 - [Ana Caraiani, Peter Scholze, *On the generic part of the cohomology of non-compact unitary Shimura varieties*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.1): as Lie algebra of a group scheme (abelian schemes and p-divisible groups with endomorphisms)
@@ -2302,8 +2287,7 @@ Needed by 12 papers (in doubt):
 Let K be a complete discretely valued field of characteristic zero with perfect residue field of characteristic p, with its usual Cohen field K_0, and let V be a finite-dimensional continuous E-linear representation of G_K for a finite extension E/Q_p. It is semistable when (B_st tensor_Q_p V)^(G_K) is free of rank dim_E(V) over K_0 tensor_Q_p E, and potentially semistable when this holds over some finite extension L/K. Frobenius and monodromy act on D_st,L(V), the filtration is on L tensor_(L_0) D_st,L(V), and a Galois extension L/K supplies semilinear descent data.
 
 Built on: Semistable period ring; Filtered Frobenius–monodromy module.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [PadicPeriodRings §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicPeriodRings) (narrower); [NoncommutativeAndEquivariantIwasawa §F.6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (same); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.4.28](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
-Status of the work: being added to ArithmeticGaloisRepresentations (§2.10) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticGaloisRepresentations §2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same).  
 Needed by 12 papers (checked and corrected):
 
 - [Daniel Le, Bao V. Le Hung, Brandon Levin, Stefano Morra, *Local models for Galois deformation rings and applications*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-3): as Potentially semistable representation (E-linear representations of G_K, full rank over L_0⊗E)
@@ -2451,8 +2435,7 @@ Needed by 11 papers (checked):
 Also: Complex multiplication type.  
 A CM type of a CM field K is a choice of one complex embedding from each complex-conjugate pair. For a number field L containing a CM field, the lifted convention calls a subset of Hom(L,C) a CM type if it is the inverse image of a CM type of a CM subfield.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ShimuraVarieties §5.1 CM types, reflex fields and reflex norms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties); [ComplexMultiplicationAndExplicitReciprocity §Embedding eigenspaces and lifted CM types](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexMultiplicationAndExplicitReciprocity); [PELModuli §M0.25 Generalized CM types and their reflex fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli).  
-Status of the work: being added to FunctionFieldArithmetic (§1.3) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [FunctionFieldArithmetic §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (same).  
 Needed by 11 papers (checked):
 
 - [Guido Kings, Johannes Sprang, *Eisenstein–Kronecker classes, integrality of critical values of Hecke L-functions and p-adic interpolation*, Annals of Mathematics 202 (2025), no. 1](https://doi.org/10.4007/annals.2025.202.1.1): as CM type (CM fields and lifted types on fields containing a CM subfield)
@@ -2620,8 +2603,7 @@ Needed by 11 papers (checked):
 The relative Picard functor of X→S is the fppf sheafification of T↦Pic(X_T)/Pic(T); its representing scheme, when it exists, is the Picard scheme Pic_(X/S). For a smooth proper geometrically connected curve its degree-d components Pic^d are torsors under Pic⁰, with geometric points the degree-d line-bundle classes; a rational class need not come from a line bundle on X.
 
 Built on: Algebraic equivalence of line bundles.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [JacobianChallenge §D.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (wider); [AbelianSchemesAndArithmeticModuli §A2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [SchemeAndStackFoundations §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [JacobianChallenge §D.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge); [JacobianChallengePartII §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallengePartII) (narrower).  
-Status of the work: being added to AdicSpacesPartIV (§R4.4b) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AdicSpacesPartIV §R4.4b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (same).  
 Needed by 11 papers (checked):
 
 - [Manjul Bhargava, Benedict H. Gross, Xiaoheng Wang, appendix by Tim Dokchitser and Vladimir Dokchitser, *A positive proportion of locally soluble hyperelliptic curves over Q have no point over any odd degree extension*, Journal of the American Mathematical Society (2017)](https://collaborate.princeton.edu/en/publications/a-positive-proportion-of-locally-soluble-hyperelliptic-curves-ove/): as Picard scheme (Picard scheme of a smooth proper curve); Degree-one Picard torsor (degree-one component as a Pic⁰-torsor)

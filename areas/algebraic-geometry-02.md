@@ -105,8 +105,7 @@ Also: X_et.
 Fix the classical admissible rigid topology, or pass to the associated analytic adic space. Objects of the small étale site are étale maps U→X and arrows are maps over X; covers are admissible étale covering families, equivalently in the adic convention families whose images cover every adic point, not just the classical rigid points. Étale cohomology is sheaf cohomology on this site.
 
 Built on: Étale morphism of rigid-analytic spaces.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicEtaleGeometry §A1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry) (wider); [DiamondEtaleCohomology §C0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondEtaleCohomology) (narrower); [AdicEtaleGeometry §A1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry) (narrower); [SchemeAndStackFoundations §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [EllipticCohomology §Layer 1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCohomology) (narrower).  
-Status of the work: being added to AdicSpacesPartIV (§R4.4a) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AdicSpacesPartIV §R4.4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (same).  
 Needed by 4 papers (checked and corrected):
 
 - [Bogdan Zavyalov, *Mod-p Poincaré Duality in p-adic analytic geometry*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.2): as Small étale site of a rigid space (small rigid/adic étale site)

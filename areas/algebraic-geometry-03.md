@@ -899,8 +899,7 @@ Needed by 2 papers (not checked):
 An elliptic curve over a function field K/k is isotrivial over k if after a finite extension L/K it becomes isomorphic to the base change of an elliptic curve over k. A family over an integral base is isotrivial when its generic fiber is; over algebraically closed constants in characteristic zero this is equivalent to constancy of its j-invariant.
 
 Built on: Abelian scheme.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [EllipticSurfacesAndUniruledness §The j-invariant.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticSurfacesAndUniruledness) (narrower); [ShimuraCompactifications §7.33](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications) (narrower); [ArakelovGeometryAndAbelianHeights §5.0b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights) (narrower).  
-Status of the work: being added to AbelianSchemesAndArithmeticModuli (§A1.6a) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AbelianSchemesAndArithmeticModuli §A1.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same).  
 Needed by 2 papers (not checked):
 
 - [Benjamin Bakker, Jacob Tsimerman, *p-torsion monodromy representations of elliptic curves over geometric function fields*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p02): as Isotrivial elliptic curve (elliptic curves over function fields with algebraically closed characteristic-zero constants)

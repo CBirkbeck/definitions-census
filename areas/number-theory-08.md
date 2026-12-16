@@ -1037,8 +1037,7 @@ Needed by 2 papers (not checked):
 A regularized theta lift pairs an automorphic input with a theta kernel and integrates over a truncated automorphic quotient, inserting a complex convergence parameter when the ordinary integral diverges. The value is the constant Laurent coefficient at the specified parameter after analytic continuation, with truncation, measure and parameter factors fixed as part of the definition.
 
 Built on: Siegel theta kernel.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GrossZagierAndArithmeticHeightsPartII §12.4 Automorphic Green functions by regularized theta lifts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII).  
-Status of the work: being added to GrossZagierAndArithmeticHeights (§6.19b) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GrossZagierAndArithmeticHeights §6.19b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeights) (same).  
 Needed by 2 papers (not checked):
 
 - [Fabrizio Andreatta, Eyal Z. Goren, Benjamin Howard, Keerthi Madapusi Pera, *Faltings heights of abelian varieties with complex multiplication*, Annals of Mathematics 187 (2018), no. 2](https://annals.math.princeton.edu/2018/187-2/p03): as Regularized theta lift (orthogonal theta lift, v^(−s) regulator and constant term at zero)

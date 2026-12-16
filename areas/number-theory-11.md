@@ -823,8 +823,7 @@ Needed by 1 paper (not checked):
 For a Dieudonné crystal D, a crystalline Tate tensor is a morphism from the unit crystal to a specified tensor construction in D and its dual. After inverting p it is invariant under Frobenius, and its evaluations belong to Fil^0 of the induced tensor Hodge filtration. A family of such tensors may be required to have a prescribed reductive stabilizer and to admit local tensor-preserving trivializations.
 
 Built on: Dieudonné crystal; Hodge filtration on a Dieudonné crystal; Reductive group scheme.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ShimuraVarietiesPartII §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII); [ShimuraVarietiesPartII §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII).  
-Status of the work: being added to FiniteFlatGroupsAndIntegralPadicHodgeTheory (§R07.2.30) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.30](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Chao Li, Wei Zhang, *On the arithmetic Siegel–Weil formula for GSpin Shimura varieties*, Inventiones Mathematicae (2022)](https://www.math.columbia.edu/~chaoli/): as Crystalline Tate tensor (Frobenius-invariant filtered tensors cutting out GSpin)

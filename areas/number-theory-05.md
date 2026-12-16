@@ -490,8 +490,7 @@ Needed by 3 papers (not checked):
 A continuous l-adic representation of the absolute Galois group of a number field is geometric in the Fontaine–Mazur sense if it is unramified at all but finitely many places and de Rham at every place above l. The local de Rham condition is equivalently potential semistability; for an algebraic-group target it is tested through every algebraic linear representation. For a global function field the convention used here only imposes finite ramification, without a characteristic-zero p-adic Hodge condition.
 
 Built on: Galois representation; Unramified Galois representation; de Rham representation; Potentially semistable representation.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GlobalGaloisDeformationsPartII §6.3 Geometric lifting with prescribed components](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalGaloisDeformationsPartII); [AutomorphicGaloisRepresentations §3.13 Geometric characters and algebraic Hecke characters](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicGaloisRepresentations).  
-Status of the work: being added to ArithmeticGaloisRepresentations (§5.13a) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticGaloisRepresentations §5.13a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same).  
 Needed by 3 papers (not checked):
 
 - [Najmuddin Fakhruddin, Chandrashekhar Khare, Stefan Patrikis, *Lifting and automorphy of reducible mod p Galois representations over global fields*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/228-1): as Geometric Galois representation (linear or group-valued representation over a number field; finite-ramification-only function-field variant)
@@ -556,8 +555,7 @@ Also: Idele class character; Grössencharacter.
 A Hecke character of a global field F is a continuous character of the idele class group A_F^times/F^times into the multiplicative group of the chosen coefficient field, with its specified topology. It is unramified at a nonarchimedean place when its local component is trivial on O_v^times; a unitary character has values of complex absolute value one, and that condition is optional.
 
 Built on: Adelic point group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GlobalNumberFields §Layer 9: Hecke and ray class characters](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/GlobalNumberFields) (narrower).  
-Status of the work: being added to FunctionFieldArithmetic (§4.11) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [FunctionFieldArithmetic §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (same).  
 Needed by 3 papers (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Higher Siegel–Weil formula for unitary groups: the non-singular terms*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/235-2): as Idele class character (function-field idele character chi with prescribed restriction eta^n to the smaller field)
@@ -659,8 +657,7 @@ Also: Isogeny factor.
 An abelian variety B over k is an isogeny factor of A over k if there exists an abelian variety C over k and a k-isogeny between A and B×C. Equivalently B is a direct summand in the category of abelian varieties over k with rationalized homomorphisms. The ground field is part of this relation; the zero-dimensional trivial factor is allowed.
 
 Built on: Abelian scheme; Quasi-isogeny.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ArithmeticStatisticsPartVIII §Most ppavs have a large elliptic or real weil factor](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII); [AbelianSchemesAndArithmeticModuli §A6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli).  
-Status of the work: being added to AbelianSchemesAndArithmeticModuli (§A6.41) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AbelianSchemesAndArithmeticModuli §A6.41](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same).  
 Needed by 3 papers (not checked):
 
 - [Michael Lipnowski and Jacob Tsimerman, *How large is A_g(F_q)?*, Duke Mathematical Journal (2018)](https://www.math.toronto.edu/jacobt/): as Isogeny factor (ground-field factor E^h of high dimension)
@@ -745,8 +742,7 @@ Needed by 3 papers (not checked):
 On a unitary Rapoport–Zink space with a fixed auxiliary polarized source and framing objects, a special quasi-homomorphism defines the locus where its transport by the framings lifts to an integral endomorphism-linear homomorphism of the deformed objects. The Kudla–Rapoport cycle attached to a finite tuple or lattice of special quasi-homomorphisms is the common lifting locus as a closed formal subfunctor, with its representing scheme structure when representable. It depends on the module they generate, and the assertion that a single nonzero special homomorphism gives a Cartier divisor requires the appropriate moduli hypotheses.
 
 Built on: Rapoport–Zink space; Quasi-isogeny; Adic formal scheme; Formal hermitian module.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GrossZagierAndArithmeticHeightsPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower); [GrossZagierAndArithmeticHeightsPartII §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower); [GrossZagierAndArithmeticHeightsPartII §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower); [GrossZagierAndArithmeticHeightsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower).  
-Status of the work: being added to GrossZagierAndArithmeticHeightsPartII (§0.2, §4.1) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GrossZagierAndArithmeticHeightsPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (same); [GrossZagierAndArithmeticHeightsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (same).  
 Needed by 3 papers (not checked):
 
 - [Chao Li, Wei Zhang, *Kudla–Rapoport cycles and derivatives of local densities*, Journal of the American Mathematical Society (2022)](https://www.math.columbia.edu/~chaoli/): as Kudla–Rapoport cycle (closed formal locus extending all special homomorphisms in an O_F-submodule L)

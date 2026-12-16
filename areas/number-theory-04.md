@@ -350,8 +350,7 @@ Also: Global shtuka.
 Let S be an F_q-scheme and let σ_S be its q-power absolute Frobenius. A global G-shtuka with ordered legs x_i:S→C consists of G-torsors E_0,…,E_r on C×_(F_q)S, isomorphisms E_(i−1)≅E_i off the graph of x_i, and an isomorphism E_r≅(id_C×σ_S)^*E_0. Bounds, levels, Hermitian structures and any terminal boundary twist are separate specified data.
 
 Built on: Principal G-bundle; Modification of a principal bundle; Hermitian form on a vector bundle.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GlobalShtukasAndFunctionFieldLanglands §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (same); [GlobalShtukasAndFunctionFieldLanglands §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.3.10.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower).  
-Status of the work: being added to GlobalShtukasAndFunctionFieldLanglands (§2.4a) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GlobalShtukasAndFunctionFieldLanglands §2.4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (same).  
 Needed by 4 papers (checked and corrected):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Higher Siegel–Weil formula for unitary groups: the non-singular terms*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/235-2): as Hermitian shtuka (unitary/Hermitian shtukas, with paired elementary modifications and omega-valued Hermitian forms)

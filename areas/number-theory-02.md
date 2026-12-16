@@ -959,8 +959,7 @@ Needed by 8 papers (checked):
 For a polarization λ:A→A∨, the Rosati involution on End(A)⊗Q is f↦λ⁻¹f∨λ. The inverse is taken in the isogeny category, so principalness is not required.
 
 Built on: Dual abelian scheme; Principal polarization.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AbelianSchemesAndArithmeticModuli §A3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower).  
-Status of the work: being added to AbelianSchemesAndArithmeticModuli (§A6.43) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AbelianSchemesAndArithmeticModuli §A6.43](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same).  
 Needed by 8 papers (checked):
 
 - [Ana Caraiani, Peter Scholze, *On the generic part of the cohomology of non-compact unitary Shimura varieties*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.1): as Rosati involution (PEL polarizations)
@@ -1511,8 +1510,7 @@ Also: Automorphic quotient.
 For an algebraic group G over a global field F, its automorphic adelic quotient is G(F)\G(A_F), with the quotient topology. When G(F) is discrete and the quotient admits an invariant measure, use the quotient of Haar measure by counting measure; quotients by a specified central subgroup or restrictions to the kernel of rational absolute-value characters must be stated separately.
 
 Built on: Adelic point group.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (four readings). Places: [AdelicAlgebraicGroups §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [AdelicAlgebraicGroups §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [AdelicAlgebraicGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups).  
-Status of the work: defined in AdelicAlgebraicGroups §2.2.  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [FunctionFieldArithmetic §6.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (same).  
 Needed by 6 papers (checked):
 
 - [Raphaël Beuzart-Plessis, Pierre-Henri Chaudouard, Michał Zydor, *The global Gan-Gross-Prasad conjecture for unitary groups: the endoscopic case*, Publications Mathématiques de l'IHÉS (2022)](https://pmihes.centre-mersenne.org/volume/PMIHES_2022__135_/): as Adelic quotient (automorphic and split-center-reduced quotients)

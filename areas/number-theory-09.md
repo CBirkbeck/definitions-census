@@ -586,8 +586,7 @@ Also: Weakly formal scheme.
 Over a complete discrete valuation ring R with uniformizer π, a weak formal scheme is locally Spwf(A), where A is a quotient of a weakly completed polynomial algebra R[x_1,...,x_n]^dagger: its series Σ a_νx^ν satisfy v_π(a_ν)≥c|ν|−C for some c>0 and C. The underlying space of Spwf(A) is Spec(A/π), and sections on D(f) are obtained by weak completion of A[1/f].
 
 Built on: Dagger algebra.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ProetaleCohomologyOfPAdicCurvesAndTowers §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProetaleCohomologyOfPAdicCurvesAndTowers); [CrystallineCohomology §CR.6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology); [PadicDifferentialEquationsAndRigidCohomology §RD.4.44](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology).  
-Status of the work: being added to AdicSpacesPartIV (§F1.17) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [AdicSpacesPartIV §F1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (same).  
 Needed by 2 papers (checked):
 
 - [Pierre Colmez, Gabriel Dospinescu, Wiesława Nizioł, *Cohomology of p-adic Stein spaces*, Inventiones Mathematicae (2020)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Weak formal scheme (locally finite-type equidimensional models with dagger generic fiber)

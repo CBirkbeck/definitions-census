@@ -736,8 +736,7 @@ Needed by 2 papers (not checked):
 Also: Maximal-ideal-primary component; Generalized weight space.  
 Let A be a commutative algebra over a field and M an A-module; for a maximal ideal m define M[m^infinity] to be the union over n>=1 of {v in M : m^n v=0}. For a character lambda:A to E, first use the E-coefficient algebra and module when necessary and take m=ker(lambda); this is its simultaneous generalized eigenspace. The condition uses one power annihilating the vector for the entire ideal, and does not assert a direct-sum decomposition or a canonical projection without further hypotheses.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GlobalShtukasAndFunctionFieldLanglands §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower).  
-Status of the work: being added to GlobalShtukasAndFunctionFieldLanglands (§3.2a) in [pull request #6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GlobalShtukasAndFunctionFieldLanglands §3.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (same).  
 Needed by 2 papers (not checked):
 
 - [Zhiwei Yun, Wei Zhang, *Shtukas and the Taylor expansion of L-functions (II)*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p02): as Generalized eigenspace (Maximal-ideal-primary parts for the whole unramified Hecke algebra on shtuka cohomology)
