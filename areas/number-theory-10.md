@@ -19,6 +19,7 @@ Also: J-almost module.
 For a ring R and an idempotent ideal m, an R-module M is almost zero if mM=0. The category of almost R-modules is the Serre quotient by almost-zero modules, or equivalently the localization at maps with almost-zero kernel and cokernel.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PerfectoidSpaces §P0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower); [PerfectoidSpaces §P0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
+Status of the work: planned for PerfectoidSpaces, after §P0.5.  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Almost module (idempotent ideals arising from perfectoidization)
@@ -320,6 +321,7 @@ A compatible system is automorphic if there are an automorphic representation π
 
 Built on: Compatible system of Galois representations; Automorphic Galois representation; Local Langlands correspondence; Potential automorphy.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [PotentialModularityAndCompatibleSystems §1.6 Regularity, purity, strictness and automorphy](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialModularityAndCompatibleSystems) (narrower).  
+Status of the work: planned for PotentialModularityAndCompatibleSystems, after §1.6.  
 Needed by 1 paper (not checked):
 
 - [George Boxer, Frank Calegari, Toby Gee, James Newton and Jack A. Thorne, *The Ramanujan and Sato–Tate Conjectures for Bianchi modular forms*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as Automorphic compatible system (general)
@@ -511,6 +513,7 @@ For local Bessel data R=H⋉U and a character psi_U extended trivially across H,
 
 Built on: Bessel subgroup; Bessel character; Admissible representation.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [GanGrossPrasadUnitaryGroups §2.1 Local model spaces and pairing conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower).  
+Status of the work: planned for TwistedAutomorphicDescents, after §0.1.  
 Needed by 1 paper (not checked):
 
 - [Dihua Jiang, Lei Zhang, *Arthur parameters and cuspidal automorphic modules of classical groups*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p02): as Local Bessel functional (general)
@@ -552,6 +555,7 @@ The Betti realization of a complex algebraic variety is its singular cohomology 
 
 Built on: Complex analytification; Variation of Hodge structure; Absolute Hodge cycle.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MotivesAndAlgebraicCycles §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Status of the work: planned for MotivesAndAlgebraicCycles, after §2.6.  
 Needed by 1 paper (not checked):
 
 - [Ananth N. Shankar, Arul Shankar, Yunqing Tang, Salim Tayou, *Exceptional jumps of Picard ranks of reductions of K3 surfaces over number fields*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70?pageNum=2): as Betti realization (integral first homology of complex abelian schemes and Clifford-equivariant tensor summands)
@@ -724,7 +728,7 @@ Needed by 1 paper (not checked):
 For a d-torsion-free complex K, the connecting morphism of 0→K/d→K/d²→K/d→0 gives a degree-one map β on H*(K/d), called the Bockstein differential. It satisfies β²=0 and the graded Leibniz rule for differential graded algebras; an invertible ideal requires the corresponding conormal line twists.
 
 Built on: Conormal twist.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (one reading). Places: [QWittVectors §gap:dga-bockstein](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QWittVectors) (same); [AInfCohomology §AI.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [SpectralSequencesAndConvergencePartII §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpectralSequencesAndConvergencePartII) (narrower); [PrismaticCohomology §1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower); [QWittVectors §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QWittVectors) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AInfCohomology §AI.1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [SpectralSequencesAndConvergencePartII §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpectralSequencesAndConvergencePartII) (narrower); [PrismaticCohomology §1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower); [QWittVectors §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QWittVectors) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Bockstein differential (reduction of torsion-free differential graded complexes)
@@ -756,6 +760,7 @@ Let a Lie group G act smoothly on a manifold X (e.g. X=G/Γ) and fix a basis of 
 
 Built on: Arithmetic homogeneous space.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AutomorphicSpectralTheory §4.21 Smooth kernels on compact quotients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §4.1.  
 Needed by 1 paper (not checked):
 
 - [Sam Chow, Lei Yang, *Effective equidistribution for multiplicative Diophantine approximation on lines*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01233-1): as Bounded C^m function (the space C_b^m on SL(3,R)/SL(3,Z), derivatives along a basis of sl(3,R)); C^m supremum norm (the norm Σ_{ord D≤m}sup|DF| on SL(3,R)/SL(3,Z))
@@ -1067,6 +1072,7 @@ Also: Centroid operator; Two-sided multiplier.
 The centroid of an algebra A consists of linear maps T:A→A satisfying T(ab)=T(a)b=aT(b) for all a,b. Neither a unit nor continuity is required; composition gives the algebra of these central multipliers.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [AutomorphicSpectralTheoryPartII §1.7 Schwartz multipliers of moderate symbols](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheoryPartII).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Raphaël Beuzart-Plessis, Yifeng Liu, Wei Zhang, Xinwen Zhu, *Isolation of cuspidal spectrum, with application to the Gan–Gross–Prasad conjecture*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.5): as Multiplier of an algebra (linear two-sided multipliers of a convolution algebra)

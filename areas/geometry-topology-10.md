@@ -253,6 +253,7 @@ For a Hamiltonian H:S¹×M→R on a symplectic manifold, the action of a capped 
 
 Built on: Capped periodic orbit; Symplectic area.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [DGFloer §7.C.0 Suppliers and literal convention transport](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
+Status of the work: planned for DGFloer, after §7.C.1.  
 Needed by 1 paper (not checked):
 
 - [Dustin Connery-Grigg, *Hamiltonian Floer theory on surfaces: linking, positively transverse foliations and spectral invariants*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01274-0): as Hamiltonian action functional (paper's sign convention, on capped contractible loops)
@@ -264,6 +265,7 @@ For a Floer-regular pair (H,J) on a closed (semipositive) symplectic manifold, C
 
 Built on: Floer-regular pair; Floer trajectory; Conley–Zehnder index; Hamiltonian action functional; Capped periodic orbit.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DGFloer §7.C.6 Geometric support, finite Laurent and completed matrices](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower); [DGFloer §7.C.6d Complete filtered cyclic grading after monotone completion](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
+Status of the work: planned for DGFloer, after §7.C.8.  
 Needed by 1 paper (not checked):
 
 - [Dustin Connery-Grigg, *Hamiltonian Floer theory on surfaces: linking, positively transverse foliations and spectral invariants*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01274-0): as Floer chain complex (Z/2 coefficients, Novikov completion)
@@ -286,7 +288,7 @@ On a Liouville manifold or sector, or near a subset cylindrical at infinity, wit
 
 Built on: Liouville manifold; Ideal contact boundary of a Liouville manifold.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DGFloer §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer); [FukayaTheory §2.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory); [DGFloer §From Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Homogeneous Hamiltonian (near a cylindrical locus, ZI=I outside a compact set)
@@ -343,6 +345,7 @@ For a compact Riemannian manifold Ω with smooth boundary, every component of wh
 
 Built on: Sobolev space of sections.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [RiemannianGeometry §Scalar Dirichlet problem.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [PDE §4.5 Mixed and Neumann problems (D20)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
+Status of the work: planned for RiemannianGeometry, after §R5c.  
 Needed by 1 paper (not checked):
 
 - [Mikhail Karpukhin, Daniel Stern, *From Steklov to Laplace: free boundary minimal surfaces with many boundary components*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0041): as Harmonic extension (extension of a function or R^(n+1)-valued map from a smooth domain of a closed surface across the complementary disks)
@@ -390,7 +393,7 @@ Also: ECH-hat; \widehat{ECH}.
 
 Built on: ECH U-map; Embedded contact homology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap EmbeddedContactHomologyDictionary (in preparation).  
+Status of the work: in the new roadmap EmbeddedContactHomologyDictionary ([pull request #6433](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6433), open).  
 Needed by 1 paper (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Hat embedded contact homology (F₂ coefficients, class A)
@@ -425,6 +428,7 @@ For a Heegaard diagram (Σ,α,β) of genus g, a generator is an unordered g-tupl
 
 Built on: Heegaard diagram; Bordered Heegaard diagram.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HeegaardFloer §7.1 Cylindrical curves and corrected indices (F5.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
+Status of the work: planned for HeegaardFloer, after §7.5.  
 Needed by 1 paper (not checked):
 
 - [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Heegaard generator (closed and torus-bordered diagrams (one of the two α-arcs))
@@ -515,6 +519,7 @@ Also: Hilb^n(X); Hilb^n(C²); Douady space; Hilbert–Chow morphism; Reduced Hil
 For a quasi-projective variety X, typically a smooth surface, Hilb^n(X) parametrizes zero-dimensional closed subschemes of X of length n; for X=C² its points are the ideals I⊂C[x,y] with dim C[x,y]/I=n, and the Hilbert–Chow morphism Hilb^n(X)→Sym^n(X) sends a subscheme to its support with multiplicities. For a smooth surface it is smooth of dimension 2n (Fogarty) and the Hilbert–Chow morphism is a crepant resolution; the centred version Hilb^n_0(C²) is the preimage of the centre-of-mass-zero locus, of dimension 2n−2.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower); [AlgebraicModuliForArithmeticGeometry §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (wider); [SchemeAndStackFoundations §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider); [JacobianChallenge §C.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JacobianChallenge) (narrower).  
+Status of the work: planned for AlgebraicModuliForArithmeticGeometry, after §2.1.  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Hilbert scheme of points (X=C² and the centred Hilb^n_0(C²))
@@ -658,6 +663,7 @@ A holomorphic vector bundle of rank r over a complex manifold or complex space X
 
 Built on: Complex analytic space; Tensor product of vector bundles.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ComplexManifolds §Milestone 7: holomorphic vector and line bundles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexManifolds) (narrower); [ComplexKahlerGeometry §4.1 Holomorphic bundles and their section sheaves](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
+Status of the work: planned for ComplexComparisonPartII, after §C0.3.  
 Needed by 1 paper (not checked):
 
 - [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Holomorphic line bundle (line bundles over a complex space, powers L^k)
@@ -934,6 +940,7 @@ A horocusp of a complete hyperbolic manifold H^n/Γ is the image int(H)/Γ_H of 
 
 Built on: Horoball; Horosphere; Cusp of a hyperbolic manifold; Parabolic subgroup of a Kleinian group; Flat torus.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeometricTopology §7.3.1 Cusp lattices, shapes and horoball patterns](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Status of the work: planned for GeometricTopology, after §7.3.1.  
 Needed by 1 paper (not checked):
 
 - [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Horocusp (rank-two horocusps in hyperbolic 3-manifolds)
@@ -1102,6 +1109,7 @@ For a hyperkähler manifold (g,I,J,K), every aI+bJ+cK with a²+b²+c²=1 is agai
 
 Built on: Hyperkähler manifold.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [K3Surfaces §5.2 Twistor families and continuation (K5.B)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces) (narrower).  
+Status of the work: planned for a new roadmap: Ricci-flat manifolds and special holonomy: Calabi–Yau cones and asymptotically conical and cylindrical Calabi–Yau manifolds, G₂-manifolds and twisted connected sums, and compact hyperkähler manifolds.  
 Needed by 1 paper (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Hyperkähler rotation (complex dimension two)

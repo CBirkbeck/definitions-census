@@ -21,6 +21,7 @@ Let M be a connected complex manifold and E a Hausdorff locally convex space. An
 
 Built on: Holomorphic function with values in a locally convex space; Meromorphic function.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AutomorphicSpectralTheory §0.15 Weak and strong meromorphic operator families](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
+Status of the work: planned for AutomorphicSpectralTheory, after §0.15.  
 Needed by 1 paper (not checked):
 
 - [Joseph Bernstein, Erez Lapid, *On the meromorphic continuation of Eisenstein series*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1020): as Meromorphic vector-valued function (E-valued, locally a holomorphic map divided by a holomorphic scalar; continuation of Eisenstein series and intertwining operators)
@@ -357,6 +358,7 @@ A morphism of schemes f:X→Y is locally of finite presentation if for all affin
 
 Built on: Compact object; Animated ring.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FunctorOfPoints §3.6 Locally finite type and locally finitely presented morphisms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctorOfPoints) (narrower); [AnalyticStacks §6.1 Solid finite presentation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower); [AdicSpacesPartII §Morphisms locally of finite presentation.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (narrower).  
+Status of the work: planned for QuasicoherentSheavesOnPrestacks, after §2.1.  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Modularity of higher theta series I: cohomology of the generic fiber*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.27): as Morphism locally of finite presentation (derived morphisms: compactness among animated algebras)
@@ -435,6 +437,7 @@ A p-divisible group is of multiplicative type if its Cartier dual is an étale p
 
 Built on: p-divisible group; Étale p-divisible group; Cartier dual.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory); [HodgeTateAndCanonicalSubgroups §0.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups); [AlgebraicModularFormsAndSerreWeightsPartII §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModularFormsAndSerreWeightsPartII).  
+Status of the work: planned for FiniteFlatGroupsAndIntegralPadicHodgeTheory, after §R07.1.7.  
 Needed by 1 paper (not checked):
 
 - [Stéphane Bijakowski, Vincent Pilloni, Benoît Stroh, *Classicité de formes modulaires surconvergentes*, Annals of Mathematics 183 (2016), no. 3](https://annals.math.princeton.edu/2016/183-3/p05): as Multiplicative p-divisible group (general)
@@ -607,6 +610,7 @@ Fix a global field of characteristic zero, a nontrivial character psi of its add
 
 Built on: Nilpotent orbit; sl₂-triple; Automorphic form.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TwistedAutomorphicDescents §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TwistedAutomorphicDescents) (narrower); [AutomorphicLFunctionsAndLocalFactorsPartII §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactorsPartII) (narrower).  
+Status of the work: planned for AutomorphicFormsOnReductiveGroups, after §4.1.  
 Needed by 1 paper (not checked):
 
 - [Dihua Jiang, Lei Zhang, *Arthur parameters and cuspidal automorphic modules of classical groups*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p02): as Bessel–Fourier coefficient (Bessel-shaped orbit, restricted to its connected stabilizer); Nilpotent Fourier coefficient (general)
@@ -660,6 +664,7 @@ Needed by 1 paper (not checked):
 An algebraic space is locally noetherian if it admits a surjective étale atlas by locally noetherian schemes. In the quasi-separated convention it is noetherian if it is also quasi-compact and quasi-separated; the weaker convention used in the extraction requires only quasi-compactness in addition to local noetherianity, with quasi-separatedness either implicit in algebraic space or imposed separately.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [EnhancedDerivedSheaves §E1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [ShimuraCompactifications §4.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications); [AlgebraicModuliForArithmeticGeometry §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry).  
+Status of the work: planned for SchemeAndStackFoundations, after §1.20.  
 Needed by 1 paper (not checked):
 
 - [Pierre Deligne, *La conjecture de Weil. II*, Publications mathématiques de l'IHÉS 52 (1980), 137–252](https://www.numdam.org/article/PMIHES_1980__52__137_0.pdf): as Noetherian algebraic space (noetherian algebraic spaces in the étale finiteness formalism)
@@ -705,6 +710,7 @@ For a finite separable extension E/F (more generally a finite étale F-algebra) 
 
 Built on: Weil restriction; Algebraic torus.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ReductiveGroupsPartII §RG2.0a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Status of the work: planned for ReductiveGroupsPartII, after §RG2.0a.2.  
 Needed by 1 paper (not checked):
 
 - [Christian Klevdal, Stefan Patrikis, *Compatibility of canonical \(\ell \)-adic local systems on adjoint Shimura varieties*, Inventiones mathematicae 242 (2025), no. 1](https://doi.org/10.1007/s00222-025-01357-6): as Norm morphism of a torus (Q-torus T and a number field E)
@@ -884,6 +890,7 @@ An ordinary Hecke algebra is the image of the specified Hecke operators in the e
 
 Built on: Ordinary projector; Hecke correspondence action; Completed homology.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [AutomorphicCongruences §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences) (narrower); [PotentialAutomorphyInfrastructurePartII §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialAutomorphyInfrastructurePartII) (narrower); [OrdinaryAutomorphicFormsAndModularityLiftingPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrdinaryAutomorphicFormsAndModularityLiftingPartII) (narrower).  
+Status of the work: planned for PadicFamilies, after §0.5.  
 Needed by 1 paper (not checked):
 
 - [Ellen Eischen, Michael Harris, Jianshu Li, Christopher Skinner, *p-adic L-functions for unitary groups*, Forum of Mathematics, Pi (2020)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/85BC64C1D182D4DE7F91091602ED00B0): as Ordinary Hecke algebra (unitary PEL cusp forms, inverse limit in p-level and localization at the residual character)
@@ -907,6 +914,7 @@ For a linear differential equation of positive order on a complex curve, a point
 
 Built on: Algebraic differential operator.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [AsymptoticExpansions §10.2 Ordinary points](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticExpansions).  
+Status of the work: planned for ConformalMappingPartII, after §0.5.  
 Needed by 1 paper (not checked):
 
 - [Frank Calegari, Vesselin Dimitrov, Yunqing Tang, *The unbounded denominators conjecture*, Journal of the American Mathematical Society (2025)](https://math.uchicago.edu/~fcale/research.html): as Ordinary point of a differential equation (Rational differential equation on P1; optional apparent singularities)
@@ -917,6 +925,7 @@ In a polarized p-adic moduli problem with Iwahori flags, the ordinary-multiplica
 
 Built on: Iwahori level structure; Étale p-divisible group; Multiplicative p-divisible group; Tube.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [PadicFamiliesPartII §1.1 Morita degrees](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamiliesPartII); [PadicFamiliesPartII §4.1 Mixed ordinary loci and partial Igusa towers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamiliesPartII).  
+Status of the work: defined in PadicFamiliesPartII §1.1.  
 Needed by 1 paper (not checked):
 
 - [Stéphane Bijakowski, Vincent Pilloni, Benoît Stroh, *Classicité de formes modulaires surconvergentes*, Annals of Mathematics 183 (2016), no. 3](https://annals.math.princeton.edu/2016/183-3/p05): as Ordinary-multiplicative locus (general)
@@ -981,6 +990,7 @@ For a homogeneous G-space V over k and a geometric point v, let H=Stab_(G_kbar)(
 
 Built on: Homogeneous space; Outer action.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [InverseGaloisAndArithmeticFundamentalGroups §Homogeneous spaces with finite stabilisers.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups); [InverseGaloisAndArithmeticFundamentalGroups §IG.1.4 Outer actions and arithmetic representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups).  
+Status of the work: planned for SchemeAndStackFoundations, after §1.24.  
 Needed by 1 paper (not checked):
 
 - [Yonatan Harpaz and Olivier Wittenberg, *Zéro-cycles sur les espaces homogènes et problème de Galois inverse*, Journal of the American Mathematical Society (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Geometric stabilizer with outer Galois action (finite geometric stabilizer of a homogeneous space)
@@ -1025,6 +1035,7 @@ For a smooth dagger space X and r≥0, rational overconvergent syntomic cohomolo
 
 Built on: Hyodo–Kato cohomology; Hyodo–Kato comparison morphism; Semistable period space; de Rham cohomology over B_dR^+; Derived infinity-category.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ProetaleCohomologyOfPAdicCurvesAndTowers §5.4 Bloch–Kato syntomic cohomology](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProetaleCohomologyOfPAdicCurvesAndTowers) (narrower).  
+Status of the work: planned for CstConjectureForDaggerVarieties, after §1.1.  
 Needed by 1 paper (not checked):
 
 - [Pierre Colmez, Wiesława Nizioł, *On the cohomology of p-adic analytic spaces, II: The C_st-conjecture*, Duke Mathematical Journal (2025)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Overconvergent syntomic complex (rational dagger syntomic complex and its truncated pro-étale period morphism)

@@ -101,6 +101,7 @@ For a correspondence c=(c₁,c₂):C→X×_S X and a cohomological correspondenc
 
 Built on: Verdier dual; Relative dualizing object; Universal local acyclicity; Derived tensor product; Exceptional inverse image.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EtaleDualityAndPerverseSheaves §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [GL2AutomorphicRepresentationsAndTransfer §R17.6.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2AutomorphicRepresentationsAndTransfer) (narrower).  
+Status of the work: planned for EtaleDualityAndPerverseSheaves, after §6.3.  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Lefschetz–Verdier trace (general)
@@ -261,6 +262,7 @@ Needed by 1 paper (not checked):
 A finite group scheme over a field is local if its finite-dimensional coordinate algebra is a local Artinian ring. Equivalently its underlying finite scheme has one point; for a group scheme its unique residue field is the ground field because of the identity section.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
+Status of the work: planned for GroupSchemesOverABase, after §4.6.  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Local finite group scheme (finite local group schemes in characteristic two)
@@ -362,6 +364,7 @@ Let C be a stable category with sequential colimits and an invertible tensor obj
 
 Built on: Stable infinity-category; Tensor-invertible object; Rationalization; Limit in an infinity category.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [MotivesAndAlgebraicCyclesPartII §11.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII) (narrower).  
+Status of the work: planned for MotivesAndAlgebraicCyclesPartII, after §11.6.  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Locally nilpotent monodromy operator (rational Tate-twisted monodromy N:M→M⊗Q(−1))
@@ -603,6 +606,7 @@ Needed by 1 paper (not checked):
 For a local ring (R,m) with injective hull E of its residue field, the Matlis dual of an R-module M is Hom_R(M,E). A graded version uses the graded injective hull and graded Hom, retaining the chosen grading and degree convention.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DerivedModuleAlgebra §1.M.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower); [DerivedModuleAlgebra §1.M.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (narrower); [ArtinAlgebras §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ArtinAlgebras) (narrower).  
+Status of the work: planned for DerivedModuleAlgebra, after §1.M.2.  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Matlis dual (ordinary and graded local duality)
@@ -672,6 +676,7 @@ For a hypersurface D=⋃D_k in a complex manifold X with complement U and a base
 
 Built on: Complex analytic subset.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ComplexTori §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexTori) (narrower).  
+Status of the work: planned for ComplexComparisonPartII, after §C-1.4.  
 Needed by 1 paper (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Meridian (hyperplane arrangement complements, counterclockwise orientation)
@@ -822,7 +827,7 @@ Fix a log pair and a divisor A with K_X+Δ+A nef over S. A minimal model program
 
 Built on: Minimal model program; Nef divisor; Cone of curves.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Linquan Ma, Zsolt Patakfalvi, Karl Schwede, Kevin Tucker, Joe Waldron, Jakub Witaszek, *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic*, Publications Mathématiques de l'IHÉS (2023)](https://pmihes.centre-mersenne.org/volume/PMIHES_2023__138_/): as Minimal model program with scaling (scaling by an ample effective R-Cartier divisor)
@@ -949,7 +954,7 @@ For fixed dimension, coefficients and volume, the moduli stack of stable pairs a
 
 Built on: Stable family; Stable variety; Deligne–Mumford stack; Coarse moduli space.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SchemeAndStackFoundations §4.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as KSBA moduli space of stable pairs (pairs (Y,D+εC) with fixed invariants and coefficients)
@@ -1105,6 +1110,7 @@ For an integral affine manifold with singularities, the monodromy along a loop �
 
 Built on: Integral affine manifold with singularities; Integral tropical manifold.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ScatteringDiagrams §1.5 Integral-affine bases and exponent data](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ScatteringDiagrams) (narrower).  
+Status of the work: planned for ScatteringDiagrams, after §1.5.  
 Needed by 1 paper (not checked):
 
 - [Kwokwai Chan, Naichung Conan Leung, Ziming Nikolas Ma, *Smoothing, scattering and a conjecture of Fukaya*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.32): as Monodromy of an integral affine structure (parallel transport along loops through vertices and maximal cells; κ_{ωρ}, m^ρ_{vv′}, n^{σσ′}_ω)

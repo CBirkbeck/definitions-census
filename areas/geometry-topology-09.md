@@ -57,6 +57,7 @@ For an oriented rank-d real vector bundle or topological R^d-bundle E→B, the E
 
 Built on: Thom class; Orientation of a Euclidean bundle.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeneralizedCohomology §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Status of the work: planned for CharacteristicClasses, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Alexander Kupers, Oscar Randal-Williams, *On diffeomorphisms of even-dimensional discs*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1040): as Euler class (topological Euclidean bundles; integral e on BSTOP(2n), e² on BTOP(2n), represented by a map to K(Z,2n))
@@ -367,6 +368,7 @@ For a set E of locally finite perimeter in a Riemannian manifold with smooth pos
 
 Built on: Set of finite perimeter; Perimeter in a weighted Riemannian manifold; Reduced boundary; Weighted tangential divergence; Cluster.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [Varifolds §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
+Status of the work: planned for GaussianIsoperimetryAndClusters, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The structure of isoperimetric bubbles on $\mathbb{R}^n$ and $\mathbb{S}^n$*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a2): as First variation (unweighted clusters in R^n and S^n; exterior-cell convention)
@@ -434,6 +436,7 @@ Given a Floer chain complex whose differential counts curves u from x to y, each
 
 Built on: Heegaard Floer chain complex; Embedded contact chain complex; Relative second homology of orbit sets.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CombinatorialHeegaardFloer §5.4 Integer coefficients and the twisted refinement (H.4)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer) (narrower).  
+Status of the work: planned for HeegaardFloer, after §6.8.  
 Needed by 1 paper (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Twisted Floer coefficient system (F₂[H₂(M;Z)]-twisted hat Heegaard Floer homology, ECH and hat ECH)
@@ -480,7 +483,7 @@ Let f:X→Y be a small contraction with K_X numerically trivial over Y. A flop o
 
 Built on: Crepant resolution; Resolved conifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Flop (the (-1,-1)-curve in the zero section of K over Bl_p P²)
@@ -514,6 +517,7 @@ On a Riemannian manifold, the symmetrized covariant derivative of a vector field
 
 Built on: Lie derivative; Divergence of a tensor; Weighted divergence.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [StokesReciprocity §Layer 1: Stress and contraction](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StokesReciprocity) (narrower).  
+Status of the work: planned for RicciFlow, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Tobias Holck Colding, William P. Minicozzi II, *Singularities of Ricci flow and diffeomorphisms*, Publications mathématiques de l'IHÉS 142 (2025), no. 1](https://doi.org/10.1007/s10240-025-00157-1): as Weighted divergence adjoint (weight e^{−f}, sign −½(∇_iY_j+∇_jY_i))
@@ -603,6 +607,7 @@ An adjointable operator T between Hilbert A-modules is A-Fredholm if it is inver
 
 Built on: Adjointable operator; Compact operator on a Hilbert C*-module.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [OperatorKTheory §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (narrower).  
+Status of the work: planned for OperatorKTheory, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Fredholm Hilbert module operator (parametrix form; graded Clifford-linear version for real K-theory)
@@ -728,7 +733,7 @@ For an exact Lefschetz fibration π:X→C with fibre F, the Fukaya–Seidel cate
 
 Built on: Lefschetz fibration; Lefschetz thimble; Partially wrapped Fukaya category; Stopped Liouville manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Fukaya–Seidel category (W(X̄,𝔣×{−∞}) stopped at the core of the fibre over the negative real direction)
@@ -810,6 +815,7 @@ For a group G and a connected, locally path-connected, semilocally simply connec
 
 Built on: Principal bundle.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SmoothBundlesConnections §B5.2 Holonomy and flat connections](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [AdmissiblePairsAndPadicHodgeStructures §4.2 Coefficient and group local systems](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdmissiblePairsAndPadicHodgeStructures) (narrower).  
+Status of the work: planned for AlgebraicTopology, after §2.6.  
 Needed by 1 paper (not checked):
 
 - [Alexander B. Goncharov, Zhe Sun, *Exponential volumes of moduli spaces of hyperbolic surfaces*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01434-4): as PGL2-local system (G=PGL₂ on decorated surfaces, with associated P¹- and G/U-local systems)
@@ -947,6 +953,7 @@ A smooth immersion f:X→Y is generic if its multiple points are transverse and 
 
 Built on: Transversality of smooth maps.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FourManifolds §3.2 Smooth-ambient immersion data and the disk engine](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
+Status of the work: planned for FourManifolds, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Generic immersion (immersed surfaces in 4-manifolds and the 3-to-6-dimensional Dax track, boundary values fixed)
@@ -1024,6 +1031,7 @@ For a Riemannian manifold with boundary, the geodesic scattering relation sends 
 
 Built on: Geodesic exit time; Unit tangent bundle.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (four readings). Places: [RiemannianManifoldsWithConvexBoundary §5.6 The scattering relation and boundary lens data](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
+Status of the work: planned for RiemannianManifoldsWithConvexBoundary, after §5.6.  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Scattering relation (strictly convex boundary, possibly trapped data)
@@ -1058,6 +1066,7 @@ For a submanifold Σ^k of an n-manifold, a geometric dual is an embedded (n−k)
 
 Built on: Transversality of smooth maps.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FourManifolds §3.2 Smooth-ambient immersion data and the disk engine](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
+Status of the work: planned for FourManifolds, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Dual sphere (sphere in ∂M dual to a circle or surface; framed dual in int(N))

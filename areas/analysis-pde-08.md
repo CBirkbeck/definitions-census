@@ -167,7 +167,7 @@ For the water-wave equations, the Rayleigh–Taylor sign condition requires the 
 
 Built on: Taylor coefficient; Curvilinear corner.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Diego Córdoba, Alberto Enciso, Nastasia Grubic, *Finite-time singularity formation for angle-crested water waves*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0063): as Rayleigh-Taylor sign condition (degenerate corner version inf σ(α)/|z(α)−z_*|>0, with matching upper bound)
@@ -429,6 +429,7 @@ Needed by 1 paper (not checked):
 A Riemannian covering is a smooth covering map p:(M,g)→(N,h) that is a local isometry. Equivalently, the metric upstairs is g=p*h; no connectedness or finite-degree assumption is built into the term.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [RiemannianGeometry §Complete pullback metrics and the universal covering manifold.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [RealSemisimpleLieGroups §5.6 Quotients by discrete subgroups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups).  
+Status of the work: planned for RiemannianGeometry, after §R4.  
 Needed by 1 paper (not checked):
 
 - [Will Hide, Michael Magee, *Near optimal spectral gaps for hyperbolic surfaces*, Annals of Mathematics 198 (2023), no. 2](https://doi.org/10.4007/annals.2023.198.2.6): as Riemannian covering (finite-sheeted coverings of hyperbolic surfaces)
@@ -820,7 +821,7 @@ A solitary water wave is a steady water wave on a horizontally unbounded domain 
 
 Built on: Steady water wave; Shear flow.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Juan Dávila, Manuel del Pino, Monica Musso, Miles H. Wheeler, *Overhanging solitary water waves*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01404-w): as Solitary water wave (constant vorticity ω, normalized c=d=1, Q=½, β=1−ω/2 (problem (1.8)))

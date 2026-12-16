@@ -43,6 +43,7 @@ An additive invariant of small stable ∞-categories (resp. Poincaré ∞-catego
 
 Built on: Stable infinity-category; Verdier quotient; Fiber sequence; Poincaré object.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeneralAlgebraicKTheoryPartII §8.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower); [RefinedTraceMethods §4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §6.8a.  
 Needed by 1 paper (not checked):
 
 - [Baptiste Calmès, Emanuele Dotto, Yonatan Harpaz, Fabian Hebestreit, Markus Land, Kristian Moi, Denis Nardin, Thomas Nikolaus, Wolfgang Steimle, *Hermitian K-theory for stable $\infty $-categories III: Grothendieck—Witt groups of rings*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.2): as Additive invariant (spectrum-valued invariants of stable and Poincaré ∞-categories, with universal approximations)
@@ -157,6 +158,7 @@ For an operad P in a closed symmetric monoidal category, a P-algebra is an objec
 
 Built on: Operad.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [StableHomotopyKTheory §5.13 Operads and E∞-algebras in symmetric spectra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower); [EnhancedDerivedSheaves §E5:abstract.2 Algebras, modules and the monoidal envelope](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
+Status of the work: planned for a new roadmap: algebraic operads, quadratic presentations and Koszul duality.  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Algebra over an operad (dg algebras over reduced dg operads, with morphisms, quasi-isomorphisms and restriction along operad maps); Differential graded algebra morphism (strict morphisms of dg associative, commutative and Lie algebras, unit-preserving in the unital variants)
@@ -371,6 +373,7 @@ For a Coxeter system (W,S) with Coxeter matrix (m_st), the Artin monoid B^+_W is
 
 Built on: Weyl group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricTopology §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
+Status of the work: planned for RootSystems, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Positive braid (Weyl group of a complex simple group: positive braid words, the monoid Br_W^+, minimal positive lifts β(w), Δ = β(w0))
@@ -427,6 +430,7 @@ An augmented algebra over a base k (a commutative ring, simplicial commutative r
 
 Built on: Simplicial commutative ring; E-n ring spectrum.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [MotivesAndAlgebraicCyclesPartII §11.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII); [SerreWeightAndLevelOptimisation §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SerreWeightAndLevelOptimisation); [KTheoryLowDegrees §Supplied algebraic constructions and categorical comparisons](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryLowDegrees).  
+Status of the work: planned for EnhancedDerivedSheaves, after §E5:cotangent-export.1.  
 Needed by 1 paper (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Augmented algebra (simplicial commutative and E∞-algebras, including the relative A//k version)
@@ -907,6 +911,7 @@ Needed by 1 paper (not checked):
 A central idempotent of a unital algebra A is an element e∈Z(A) satisfying e²=e. It is primitive central if it is nonzero and cannot be expressed as a sum of two nonzero orthogonal central idempotents.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [ModularCharactersAndBlocks §0.2 Block idempotents](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks); [PELModuli §M0.1 Positive involutions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Central idempotent (primitive central idempotents of group algebras)
@@ -1067,6 +1072,7 @@ For a seed s (exchange matrix ε on I ⊇ I^uf with skew-symmetrizer d), the clu
 
 Built on: Exchange matrix; Matrix mutation; Seed of a cluster algebra; Upper cluster algebra.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ClusterAlgebras §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
+Status of the work: planned for ClusterAlgebras, after §3.4.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Cluster variety (cluster A- and X-varieties of Fock–Goncharov seeds over C, with frozen indices); Cluster Poisson structure on an affine variety (cluster Poisson (X-) structure on the affine braid variety, obtained through a unimodular ensemble map)
@@ -1111,6 +1117,7 @@ For an augmented coalgebra (e.g. a Hopf algebra) A over a field k with Ā=ker(ε
 
 Built on: Ext group; Rational representation of an affine group scheme.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DGAInfinity §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
+Status of the work: planned for BordismFormalGroups, after §4.3.  
 Needed by 1 paper (not checked):
 
 - [Robert Burklund, Zhouli Xu, *The Adams differentials on the classes \(h_{j}^{3}\)*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01298-6): as Cobar complex (Hopf algebra over a field; dual Steenrod algebra over F_2)

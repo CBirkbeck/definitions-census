@@ -27,6 +27,7 @@ For ordinary automorphic families and a specified p-adic character space, a p-ad
 
 Built on: Rankin–Selberg L-function; Hida family; Cyclotomic character; Automorphic period.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [AutomorphicCongruences §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences) (narrower); [BeilinsonFlach §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BeilinsonFlach) (narrower); [AutomorphicCongruences §2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences) (narrower).  
+Status of the work: planned for PadicFamilies, after §5.14.  
 Needed by 1 paper (not checked):
 
 - [Daniel Disegni, *The universal p-adic Gross–Zagier formula*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-2): as p-adic Rankin–Selberg L-function (ordinary Hilbert GL_2 times CM-character family; interpolation at s=0 in the V-normalization, then quaternionic pullback)
@@ -37,6 +38,7 @@ For an integrable connection on a module over a smooth characteristic-p scheme, 
 
 Built on: Integrable connection; Restricted power of a derivation; Kähler differential.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [PCurvature §1.1 Definition and linearity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PCurvature) (wider).  
+Status of the work: planned for PCurvature, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Hélène Esnault, Michael Groechenig, *Rigid connections and F-isocrystals*, Acta Mathematica (2020)](https://archive.ymsc.tsinghua.edu.cn/pacm_journal?journal=Acta+Mathematica&volume=225&year=2020): as p-curvature (relative flat vector bundles and Frobenius-pushed Higgs form)
@@ -71,6 +73,7 @@ A de Rham p-adic representation V of a local Galois group satisfies the Panchish
 
 Built on: de Rham representation.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [NoncommutativeAndEquivariantIwasawa §7.16 Dabrowski–Panchishkin representations and their Selmer complexes (BV §6.2, Lemma 6.2)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower).  
+Status of the work: planned for NoncommutativeAndEquivariantIwasawa, after §7.16.  
 Needed by 1 paper (not checked):
 
 - [Daniel Disegni, Yifeng Liu, *A p-adic arithmetic inner product formula*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/236-1): as Panchishkin condition (crystalline representations whose selected submodule complements Fil^0 after scalar extension)
@@ -82,6 +85,7 @@ For an abelian scheme or p-divisible group with an action ι of O_F (F/F_0 quadr
 
 Built on: Kottwitz determinant condition; Unitary abelian scheme.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [PELModuliPartII §3.1 Relative exotic unitary modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower).  
+Status of the work: planned for PELModuliPartII, after §0.3.  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Pappas wedge condition and spin condition (signature (n−1,1): ∧²(ι(a)−a)=0, ∧^n(ι(a)−a^σ)=0, plus the spin condition)
@@ -104,6 +108,7 @@ For a vector bundle E on a curve and a finite collection of marked points, an un
 
 Built on: Vector subbundle; Periodic lattice chain.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CountingBundlesAndHallAlgebrasOfCurves §11.1 quasi-parabolic bundles and absolute counts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves) (narrower); [MappingClassGroupsAndCanonicalRepresentations §5.2 Parabolic Deligne extensions and semistability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §3.3.  
 Needed by 1 paper (not checked):
 
 - [Zhiwei Yun, Wei Zhang, *Shtukas and the Taylor expansion of L-functions (II)*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p02): as Iwahori level structure on a vector bundle (Rank-two complete flags E(-x) contained in E(-x/2) contained in E; relative line quotients at every level point)
@@ -125,6 +130,7 @@ For a parameter phi into an L-group, its parameter centralizer S_phi is the alge
 
 Built on: Local Langlands parameter; Langlands dual group; L-group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [GanGrossPrasadUnitaryGroups §3.1 Epsilon characters and central multiplicities](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower).  
+Status of the work: planned for LanglandsParametersAndPacketsDictionary.  
 Needed by 1 paper (not checked):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Parameter centralizer (centralizer of both Weil and SL_2 images)
@@ -147,6 +153,7 @@ For a finite abelian extension H/F of number fields with group G, a finite set S
 
 Built on: Depleted and smoothed Artin L-function; Artin reciprocity map; Frobenius element; Stickelberger element.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [LFunctions §2.1 The continued partial zeta function](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LFunctions) (narrower); [NoncommutativeAndEquivariantIwasawa §6.19 Partial zeta values and the smoothed values `Δ^u_P`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower).  
+Status of the work: planned for LFunctions, after §2.1.  
 Needed by 1 paper (not checked):
 
 - [Samit Dasgupta, Mahesh Kakde, *Brumer–Stark units and explicit class field theory*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0039): as Partial zeta function (ray classes modulo n (H=F(n)) and Galois elements; S-depleted and T-smoothed)
@@ -191,6 +198,7 @@ Given a lattice (or Q-vector space) V with a nondegenerate (−1)^w-symmetric bi
 
 Built on: Pure Hodge structure; Hodge homomorphism; Similitude group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HodgeStructures §L3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/HodgeStructures) (narrower); [ShimuraData §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (narrower); [K3Surfaces §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K3Surfaces) (narrower).  
+Status of the work: planned for ShimuraData, after §3.8.  
 Needed by 1 paper (not checked):
 
 - [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Period domain (polarized Hodge structures of weight w on Z^m; points as homomorphisms h of the Deligne torus)
@@ -356,6 +364,7 @@ Needed by 1 paper (not checked):
 Relative to an explicitly chosen computational model and input-size function, a computation is polynomial-time if its number of elementary steps is bounded by a fixed polynomial in that size. For exact algebraic enumeration one must specify the encodings, arithmetic-operation costs and how output size is charged; polynomial dependence on numeric parameters is distinct from polynomial dependence on their bit lengths.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [SatisfiabilityComplexity §4.1 Polynomial-time computable functions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatisfiabilityComplexity) (narrower).  
+Status of the work: planned for SatisfiabilityComplexity, after §4.1.  
 Needed by 1 paper (not checked):
 
 - [Gal Binyamini, *Point counting for foliations over number fields*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Polynomial-time computation (exact algebraic enumeration, with the computational cost model unresolved)
@@ -618,6 +627,7 @@ A pro-etale vector bundle on an analytic space X is a finite locally free module
 
 Built on: Completed analytic structure sheaf; Pro-étale site.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [DiamondsAndVStacks §D2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (narrower).  
+Status of the work: planned for DiamondsAndVStacks, after §D2.9.  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, *A p-adic Simpson correspondence for smooth proper rigid varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Pro-étale vector bundle (finite locally free O-hat_X-module)
@@ -704,6 +714,7 @@ Given an exact extension 1→N→E→Q→1 of profinite groups, a section s, and
 
 Built on: Fundamental-group section.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GaloisSectionsPadicPeriodMaps §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisSectionsPadicPeriodMaps) (narrower); [AnabelianGeometryAndNonabelianChabauty §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower).  
+Status of the work: planned for AnabelianGeometryAndNonabelianChabauty, after §7.1.  
 Needed by 1 paper (not checked):
 
 - [Giulio Bresciani, *On the birational section conjecture with strong birationality assumptions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/235-1): as Base change of a Galois section (extension of the ground field); Specialization of a fundamental-group section (pullback along a rational point of the base of a family)
@@ -799,7 +810,8 @@ Needed by 1 paper (not checked):
 
 The Pythagoras number p(F) of a field F is the least nonnegative integer m such that every element that is a sum of finitely many squares in F is a sum of at most m squares. If no such bound exists it is infinity; for a nonzero field any finite value is at least one, and zero summands make the at-most and exactly-m conventions equivalent.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [PositivstellensatzAndHilbertSeventeenth §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositivstellensatzAndHilbertSeventeenth) (wider).  
+Status of the work: defined in PositivstellensatzAndHilbertSeventeenth §5.1.  
 Needed by 1 paper (not checked):
 
 - [Uwe Jannsen, *Hasse principles for higher-dimensional fields*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p01): as Pythagoras number (general)
@@ -998,7 +1010,7 @@ Also: Skew-field rank; Ore rank.
 Let A be a domain satisfying the Ore hypotheses that give a division ring of fractions D. The rank of a left A-module M is dim_D(D⊗_A M), and for right modules one instead uses dim_D(M⊗_A D) on the right; these need not be commutative tensor products.
 
 Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [NoncommutativeAndEquivariantIwasawa §1.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [ArithmeticLocallySymmetricSpacesPartII §From TauCetiRoadmap.NoncommutativeAndEquivariantIwasawa](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpacesPartII) (narrower); [CompletedCohomologyPartII §F.5 Leading rank in a regular congruence filtration](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyPartII) (narrower).  
-Status of the work: defined in ArithmeticLocallySymmetricSpacesPartII.  
+Status of the work: defined in NoncommutativeAndEquivariantIwasawa §1.15.  
 Needed by 1 paper (not checked):
 
 - [Weibo Fu, *Sharp bounds for multiplicities of Bianchi modular forms*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p03): as Skew-field rank (finitely generated left modules over noetherian Iwasawa domains)
@@ -1031,6 +1043,7 @@ For Λ=Z^(2g) with its standard symplectic pairing, the rational boundary compon
 
 Built on: Hermitian symmetric domain.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ShimuraVarieties §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (wider).  
+Status of the work: planned for ShimuraVarieties, after §2.1.  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Rational boundary component (coisotropic η⊂Q^(2g) with quotient lattice X_η, all ranks)
@@ -1074,6 +1087,7 @@ Two k-dimensional algebraic cycles on a locally Noetherian scheme are rationally
 
 Built on: Algebraic cycle; Proper pushforward of algebraic cycles; Deligne–Mumford stack.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VirtualFundamentalClassPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower); [VirtualFundamentalClass §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass) (narrower).  
+Status of the work: planned for VirtualFundamentalClassPartII, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Zhiwei Yun, Wei Zhang, *Shtukas and the Taylor expansion of L-functions (II)*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p02): as Rational equivalence (Rational cycles on Deligne–Mumford stacks, with rational equivalences preserving proper support)

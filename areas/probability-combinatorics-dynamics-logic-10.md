@@ -131,6 +131,7 @@ Also: embedded planar graph; planar embedding.
 A plane graph is a graph embedded in the plane: vertices are distinct points and edges are simple arcs meeting only at common endpoints. Its faces are the components of the complement, and the embedding fixes the cyclic order of edges at each vertex and around each face; infinite locally finite plane graphs such as periodic lattices are embedded without accumulation points.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings).  
+Status of the work: planned for SurfaceTopology, after Layer 10.  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Plane graph (locally finite bipartite lattices and finite simply connected patches)
@@ -174,6 +175,7 @@ Also: Harmonic extension; Poisson integral of a boundary distribution.
 The Poisson extension of a distribution ϕ on the unit circle with Fourier coefficients (ϕ_n) is the harmonic function Pϕ(z) = Σ_{n≥0} ϕ_n zⁿ + Σ_{n≥1} ϕ_{−n} z̄ⁿ on the open unit disk, equivalently the convolution of ϕ with the Poisson kernel; its distributional boundary value is ϕ. It is extended to the exterior of the disk by the reflection z ↦ 1/z̄.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ToeplitzOperators §1.2 Analytic model, least majorants and uniqueness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower).  
+Status of the work: planned for PDE, after §3.4.  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Poisson extension (zero-average real circle GFF, extended to |z|>1 by reflection)
@@ -229,6 +231,7 @@ Also: Polymatroid rank function; Polymatroidal set function; Submodular rank fun
 A polymatroid on a finite set E is a function r: 2^E → ℝ_{≥0} that is normalized (r(∅) = 0), monotone (A ⊆ B ⇒ r(A) ≤ r(B)) and submodular (r(A ∪ B) + r(A ∩ B) ≤ r(A) + r(B)); it is integral if r is integer-valued, and matroid rank functions are the integral polymatroids with r({e}) ≤ 1. Its independence polytope is {x ≥ 0 : Σ_{e∈A} x_e ≤ r(A) for all A}.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [MatroidOptimization §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization); [MatroidOptimization §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization); [MatroidOptimization §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization).  
+Status of the work: planned for MatroidOptimization, after §4.1.  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Polymatroid (real-valued, r(∅) = 0 not imposed)
@@ -410,6 +413,7 @@ Also: Product-free subset of a group; Sum-free set (additive notation); Product-
 A subset A of a group G is product-free if there are no a, b, c ∈ A, not necessarily distinct, with ab = c; in additive notation such sets are sum-free. More generally a triple (A, B, C) of subsets is (cross) product-free if ab = c has no solution with a ∈ A, b ∈ B, c ∈ C, so A is product-free exactly when (A, A, A) is.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SidonSetsAndLinearEquations §Sum-free sets.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SidonSetsAndLinearEquations) (narrower).  
+Status of the work: planned for SidonSetsAndLinearEquations, after §3.1.  
 Needed by 1 paper (not checked):
 
 - [Peter Keevash, Noam Lifshitz, Dor Minzer, *On the largest product-free subsets of the alternating groups*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01273-1): as Product-free set (subsets of alternating groups); Product-free triple (cross version: triples (A, B, C) with no solution of ab = c)
@@ -480,6 +484,7 @@ A numerical cycle class on a projective variety is pseudo-effective if it belong
 
 Built on: Numerical cycle space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [SingularHermitianMetricsAndL2Methods §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower).  
+Status of the work: planned for AlgebraicModuliForArithmeticGeometryPartII, after §1.5.  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Pseudo-effective class (numerical cycles, divisors and Weil b-classes over projective models)
@@ -502,6 +507,7 @@ A proper morphism f:X→Y induces pushforward on numerical cycle classes by push
 
 Built on: Algebraic Chern class; Intersection product; Numerical cycle space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Status of the work: planned for MotivesAndAlgebraicCycles, after §0.5.  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Pullback and pushforward of numerical class (projective morphisms between smooth models and Chern-class pullbacks on normal varieties)
@@ -560,6 +566,7 @@ Also: quantum group; Drinfeld–Jimbo quantum group; U_q(𝔤); U′_q(𝔤).
 For a symmetrizable Cartan datum (finite or Kac–Moody, e.g. affine) with weight lattice P and dual lattice P^∨, U_q(𝔤) is the ℚ(q)-algebra generated by E_i, F_i (i∈I) and K_h (h∈P^∨). The relations are K₀=1, K_hK_{h′}=K_{h+h′}, K_hE_iK_{−h}=q^{⟨h,α_i⟩}E_i, K_hF_iK_{−h}=q^{−⟨h,α_i⟩}F_i, [E_i,F_j]=δ_ij(K_i−K_i^{−1})/(q_i−q_i^{−1}) with K_i=K_{d_iα_i^∨}, and the quantum Serre relations ∑_{r=0}^{1−a_ij}(−1)^rE_i^{(r)}E_jE_i^{(1−a_ij−r)}=0 for i≠j (likewise for F), with divided powers in q_i-integers. The derived algebra U′_q uses only h in the span of the coroots.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [QuantumEnvelopingAlgebras §1.3a The Serre presentation theorem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (same); [QuantumEnvelopingAlgebras §1.1 The presentation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (same).  
+Status of the work: planned for QuantumEnvelopingAlgebras, after §1.3a.  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Quantized enveloping algebra (affine type A datum and its derived subalgebra; finite sl_ℓ, gl_ℓ data)
@@ -730,6 +737,7 @@ Also: Discriminant radical norm.
 Let L/K be a finite separable extension of global fields and choose the ring of integers O_K, or a ring of functions regular away from specified infinite places in the function-field case. Its radical discriminant is N(rad(𝔡_(L/K))), where 𝔡_(L/K) is the relative discriminant ideal in this ring, so it equals the product of the absolute norms of the distinct finite primes ramified in L/K. In a function field with chosen constant field F_q this is q raised to the sum of the degrees of the finite ramified places, and ramification multiplicities are discarded.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ArithmeticStatisticsPartVIII §Counting unramified h extensions via semidirect extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower); [InverseGaloisAndArithmeticFundamentalGroups §The marked extension count over `𝔽_q(t)`.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
+Status of the work: planned for GlobalFields, after §1.6.  
 Needed by 1 paper (not checked):
 
 - [Yuan Liu, Melanie Matchett Wood, David Zureick-Brown, *A predicted distribution for Galois groups of maximal unramified extensions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/237-1): as Radical discriminant (Products of distinct ramified rational primes over Q, or q to the sum of finite ramified-place degrees over F_q(t))
@@ -809,6 +817,7 @@ Also: largest cluster size; second-largest cluster size; |K₁|, |K₂|; ranked 
 For a finite graph, e.g. the open subgraph of a percolation configuration, list its connected components (clusters) K₁,K₂,… in nonincreasing order of vertex number, ties broken arbitrarily. |K_i| is the i-th largest cluster size, set to 0 if there are fewer than i components. Only the sizes are canonical.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [BranchingProcessesAndRandomGraphs §Random graphs.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BranchingProcessesAndRandomGraphs) (narrower).  
+Status of the work: planned for BranchingProcessesAndRandomGraphs, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Philip Easo, Tom Hutchcroft, *Supercritical percolation on finite transitive graphs I: Uniqueness of the giant component*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0066): as Ranked cluster size (largest and second-largest open clusters in Bernoulli percolation)

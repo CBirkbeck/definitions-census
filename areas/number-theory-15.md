@@ -20,6 +20,7 @@ For g≥1 and R=Z or R, the Jacobi group of degree g is the semidirect product S
 
 Built on: Heisenberg group; Hermitian symmetric domain.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MetaplecticAutomorphicForms §6.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
+Status of the work: planned for MetaplecticAutomorphicForms, after §6.17.  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Jacobi group (degree g, scalar index; real and integral versions)
@@ -78,6 +79,7 @@ For an S-space X and the order-m infinitesimal r-disk D_m^r, the jet functor ass
 
 Built on: Infinitesimal disk.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [JetSchemesAndArcSpaces §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JetSchemesAndArcSpaces) (narrower); [LocalVariationalFieldTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalVariationalFieldTheory) (narrower); [FormalLaurentPuiseux §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalLaurentPuiseux) (narrower); [JetSchemesAndArcSpaces §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JetSchemesAndArcSpaces) (narrower).  
+Status of the work: planned for JetSchemesAndArcSpaces, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Jet space (g-variable finite-order algebraic and analytic jets); Jet prolongation (postcomposition functor and order-truncation maps); Jet composition (composition of based jets followed by total-order truncation)
@@ -152,6 +154,7 @@ For a scheme X with a dimension function and twisted field cohomology admitting 
 
 Built on: Twisted Galois cohomology; Galois cohomology residue; Galois cohomology corestriction.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for MotivesAndAlgebraicCycles, after §0.5b.  
 Needed by 1 paper (not checked):
 
 - [Uwe Jannsen, *Hasse principles for higher-dimensional fields*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p01): as Kato complex (dimension-indexed C^(r,s), with (r,s)=(2,1),(1,0),(0,0))
@@ -273,6 +276,7 @@ For a ramified quadratic local extension and a fixed supersingular hermitian fra
 
 Built on: Formal hermitian module; Krämer signature condition; Quasi-isogeny; Adic formal scheme.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [PELModuliPartII §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower).  
+Status of the work: planned for PELModuliPartII, after §5.3.  
 Needed by 1 paper (not checked):
 
 - [Qiao He, Chao Li, Yousheng Shi, Tonghai Yang, *A proof of the Kudla–Rapoport conjecture for Krämer models*, Invent. Math. 234 (2023), no. 2, 721–817](https://doi.org/10.1007/s00222-023-01209-1): as Krämer model (ramified unitary Rapoport–Zink space of signature (n-1,1))
@@ -350,6 +354,7 @@ For an affine group scheme G with specified identity component G^0 and a group G
 
 Built on: Identity component of a group scheme; Affine invariant-theory quotient.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [LanglandsParameterStacks §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower); [IntegralHeckeAndGaloisDeterminants §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralHeckeAndGaloisDeterminants) (narrower).  
+Status of the work: planned for LanglandsParameterStacks, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Vytautas Paškūnas and Julian Quast, *On local Galois deformation rings: generalised reductive groups*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Lafforgue pseudocharacter (general)
@@ -444,6 +449,7 @@ For a plurisubharmonic function φ near x∈C^n, ν(φ,x)=sup{γ≥0: φ(z)≤γ
 
 Built on: Plurisubharmonic function; Singular Hermitian metric.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SingularHermitianMetricsAndL2Methods §1.1 Lelong numbers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower).  
+Status of the work: planned for SingularHermitianMetricsAndL2Methods, after §1.1.  
 Needed by 1 paper (not checked):
 
 - [Ana María Botero, José Ignacio Burgos Gil, David Holmes, Robin de Jong, *Rings of Siegel–Jacobi forms of bounded relative index are not finitely generated*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0059): as Lelong number (psh functions and psh metrics; generic value along prime divisors of models)
@@ -478,6 +484,7 @@ For a Lie algebra g over a field and a left g-module M, Lie algebra homology is 
 
 Built on: Arens–Michael envelope; Solid vector space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PadicFamiliesPartII §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamiliesPartII) (narrower); [CohomologyOfGroupSchemesAndCurrentAlgebras §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CohomologyOfGroupSchemesAndCurrentAlgebras) (narrower).  
+Status of the work: planned for CohomologyOfGroupSchemesAndCurrentAlgebras, after §3.1.  
 Needed by 1 paper (not checked):
 
 - [George Boxer, Frank Calegari, Toby Gee and Vincent Pilloni, *Modularity theorems for abelian surfaces*, arXiv:2502.20645](https://arxiv.org/abs/2502.20645): as Lie algebra homology (Algebraic and solid completed homology for p-adic Lie algebras)
@@ -579,6 +586,7 @@ A local EL datum consists of a semisimple finite-dimensional algebra B over Q_p,
 
 Built on: Local Shimura datum; Periodic lattice chain; Parahoric group scheme.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [HeckeStacksAndLocalShtukas §HS3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukas) (narrower).  
+Status of the work: planned for HeckeStacksAndLocalShtukas, after §HS3.9.  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze and Jared Weinstein, *Berkeley lectures on p-adic geometry*, Annals of Mathematics Studies 207, Princeton University Press (2020)](https://people.mpim-bonn.mpg.de/scholze/Berkeley.pdf): as EL datum (semisimple Q_p-algebra, maximal order and periodic lattice chain; inverse μ convention)
@@ -687,6 +695,7 @@ For a local field of characteristic zero and a fixed nontrivial additive charact
 
 Built on: Local theta lift; Metaplectic group; Genuine representation.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HalfIntegralWeightModularForms §5.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HalfIntegralWeightModularForms); [ModularityAndLanglandsExtensions §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensions).  
+Status of the work: planned for MetaplecticAutomorphicForms, after §3.8.  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan and Atsushi Ichino, *The Shimura–Waldspurger correspondence for Mp_2n*, Annals of Mathematics 188 (2018), no. 3](https://annals.math.princeton.edu/2018/188-3/p05): as Local Shimura correspondence (Mp_(2n) and all odd SO forms of dimension 2n+1 with trivial discriminant)
@@ -810,6 +819,7 @@ The fiber product of log schemes is the ordinary scheme fiber product with the l
 
 Built on: Log structure.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CrystallineCohomology §Log fiber products.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower); [HodgeTateAndCanonicalSubgroups §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
+Status of the work: planned for CrystallineCohomology, after §CR.5:log-algebra.2.  
 Needed by 1 paper (not checked):
 
 - [Federico Binda, Hiroki Kato, Alberto Vezzani, *On the p-adic weight-monodromy conjecture for complete intersections in toric varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Log fiber product (integral log (formal) fiber products)
@@ -866,6 +876,7 @@ For a pure-dimensional characteristic-p scheme Y with the required residue maps,
 
 Built on: Logarithmic Hodge–Witt sheaf; Residue map in Milnor K-theory.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for CrystallineCohomology, after §CR.4.8.  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *Syntomic complexes and p-adic étale Tate twists*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Logarithmic Hodge–Witt residue-kernel sheaf (normal-crossing special fiber, generic-to-codimension-one residues)
@@ -950,6 +961,7 @@ For a commutative ring R and a fixed Markoff equation, the Markoff graph has its
 
 Built on: Markoff–Hurwitz variety; Vieta involution.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ArithmeticDynamicsPartII §0.2 Markoff graph](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamicsPartII) (narrower).  
+Status of the work: planned for ArithmeticDynamicsPartII, after §0.2.  
 Needed by 1 paper (not checked):
 
 - [Daniel E. Martin, *A new proof of Chen's theorem for Markoff graphs*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Markoff graph (nonzero solutions over F_p, coordinate-labelled moves and loops)
@@ -1066,6 +1078,7 @@ A family with a coarse moduli map has maximal variation if the dimension of its 
 
 Built on: Coarse moduli space of curves; Generically finite morphism; Smooth projective relative curve.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [StableReductionPartII §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
+Status of the work: planned for StableReductionPartII, after §6.1.  
 Needed by 1 paper (not checked):
 
 - [Xinyi Yuan, *Arithmetic bigness and a uniform Bogomolov-type result*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.2): as Maximal variation of a family of curves (families of smooth curves)

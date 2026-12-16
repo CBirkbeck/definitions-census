@@ -46,8 +46,7 @@ Also: End regular at infinity; Regular end; Schoen regular end; Schoen-regular e
 An end of a complete properly immersed minimal hypersurface in R^(n+1) is regular at infinity if, outside a compact set, it is the graph over the exterior of a ball in some affine hyperplane of a function w. For n≥3 one requires w(x)=b+a|x|^(2-n)+Σ_j c_j x_j|x|^(-n)+O(|x|^(-n)); for n=2 the radial term is a log|x| and the remainder O(|x|^(-2)).
 
 Built on: Minimal hypersurface.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to MinimalSurfaces (§2.7) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [MinimalSurfaces §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (same).  
 Needed by 2 papers (not checked):
 
 - [Otis Chodosh, Chao Li, *Stable minimal hypersurfaces in $\mathbf{R}^4$*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a1): as End regular at infinity (three-dimensional ends in R⁴, height expansion only)
@@ -60,6 +59,7 @@ The regular locus X_reg of a complex space X is the set of points having a neigh
 
 Built on: Complex analytic space.  
 Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [ComplexComparisonPartII §C0.6 Fibre-dimension loci](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII); [ComplexKahlerGeometry §3.4 Local algebra, the Nullstellensatz, coherence and singular loci](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 2 papers (not checked):
 
 - [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Regular locus (reduced spaces, complement the analytic singular set)
@@ -83,6 +83,7 @@ A support point of an integral varifold is regular of class C^(k,α) if a neighb
 
 Built on: Hölder space; Integral varifold.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [Varifolds §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (narrower).  
+Status of the work: planned for Varifolds, after §9.1.  
 Needed by 2 papers (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Regular point of a varifold (smooth stationary hypersurfaces or C^(1,α) hypersurfaces with L^p mean curvature)
@@ -143,7 +144,7 @@ The resolved conifold is the total space of O_(P¹)(-1)⊕O_(P¹)(-1). Contracti
 
 Built on: Crepant resolution.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ToricWeakFactorization §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ToricWeakFactorization); [AlgebraicModuliForArithmeticGeometryPartII §Worked examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 2 papers (not checked):
 
 - [Ronan J. Conlon, Hans-Joachim Hein, *Classification of asymptotically conical Calabi–Yau manifolds*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0030): as Resolved conifold (general)
@@ -167,6 +168,7 @@ The curvature of a connection is R(X,Y)Z=∇_X∇_YZ-∇_Y∇_XZ-∇_[X,Y]Z. For
 
 Built on: Levi-Civita connection.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [SemiRiemannianFoundations §2.1 Local bundle connections and curvature](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations).  
+Status of the work: planned for SemiRiemannianFoundations, after §2.1.  
 Needed by 2 papers (not checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Riemann curvature tensor (finite-regularity Lorentzian metric, weak components at a null boundary)
@@ -300,8 +302,7 @@ Also: Caccioppoli set.
 A measurable set E in a Riemannian manifold has finite perimeter if its characteristic function has distributional derivative of finite total variation, equivalently P(E;M)<∞. Sets are identified up to volume-null differences; the locally finite variant requires finiteness only on relatively compact regions.
 
 Built on: Perimeter in a weighted Riemannian manifold.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GeometricMeasureTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (narrower).  
-Status of the work: being added to GeometricMeasureTheory (§7.2) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GeometricMeasureTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Caccioppoli set (global finite perimeter in a closed manifold)
@@ -314,6 +315,7 @@ A smooth isotopy between embeddings f,g:X→Y is a smooth map H:X×[0,1]→Y wit
 
 Built on: Smooth homotopy; Neat embedding.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TeichmullerGeometry §0.2 The diffeomorphism group, paths and smooth isotopies](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [SurfacesInFourManifolds §5.1 Isotopy and ambient isotopy rel boundary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfacesInFourManifolds) (narrower).  
+Status of the work: planned for GeometricTopology, after §3.3.  
 Needed by 2 papers (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Relative smooth isotopy (neat embeddings of disks, relative to a fixed boundary parametrization)
@@ -373,6 +375,7 @@ Also: C^∞ topology on Riemannian metrics; Whitney C^∞ topology; Met(M).
 The set of smooth Riemannian metrics on a manifold M, an open convex cone in the space of smooth symmetric two-tensor fields, with the weak C^∞ topology (uniform convergence of all derivatives on compact subsets of charts) or the strong (Whitney) C^∞ topology. On compact M the two topologies coincide and the space is metrizable and a Baire space, so generic properties of metrics refer to residual subsets.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PositiveScalarCurvature §1.1 The symmetric-bilinear bundle and the topology of metrics](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveScalarCurvature) (narrower).  
+Status of the work: planned for PositiveScalarCurvature, after §1.1.  
 Needed by 2 papers (not checked):
 
 - [Zhenhua Liu, *AREA-MINIMIZING SUBMANIFOLDS ARE NOT GENERICALLY SMOOTH*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0037): as Weak C-infinity topology on the space of Riemannian metrics (closed manifolds; weak and Whitney C^∞ topologies coincide)
@@ -434,6 +437,7 @@ On sections of a spinor bundle of a spin Riemannian manifold, possibly tensored 
 
 Built on: Clifford-linear spinor bundle; Levi-Civita connection; Rough Laplacian; Hilbert module bundle.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SpinGeometry §6.0 Real Clifford-linear analytic index (G6.0)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpinGeometry) (narrower); [SpinGeometry §6.1 Dirac operators and closed domains (G6.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpinGeometry) (narrower).  
+Status of the work: planned for SpinGeometry, after §6.1.  
 Needed by 2 papers (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Spin Dirac operator (real Cl_n-linear spinor bundle, coefficients in a Hilbert-module bundle)
@@ -484,6 +488,7 @@ The stable Lagrangian Grassmannian is the direct limit of the Lagrangian Grassma
 
 Built on: Lagrangian Grassmannian; Classifying space of the stable orthogonal group; Delooping.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HomotopySpheres §4B.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomotopySpheres).  
+Status of the work: planned for HomotopySpheres, after §4B.1.  
 Needed by 2 papers (not checked):
 
 - [Mohammed Abouzaid, Sylvain Courte, Stéphane Guillermou, Thomas Kragh, *Twisted generating functions and the nearby Lagrangian conjecture*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0052): as Stable Lagrangian Grassmannian (direct limit of Λ₀(C^m))
@@ -507,8 +512,7 @@ Also: Weighted Steklov eigenvalue; Dirichlet-to-Neumann eigenvalue.
 For a compact connected Riemannian manifold M with smooth boundary and a positive smooth weight ρ on ∂M, the Steklov eigenvalues 0=σ₀(ρ)<σ₁(ρ)≤σ₂(ρ)≤… (with multiplicity) are the σ for which some nonzero f satisfies Δ_gf=0 in M and ∂_νf=σρf on ∂M; equivalently they are the eigenvalues of the weighted Dirichlet-to-Neumann map. Variationally σ_j(ρ) is the infimum, over (j+1)-dimensional spaces of smooth functions with linearly independent boundary restrictions, of the maximal Rayleigh quotient ∫_M|df|²dv_g/∫_{∂M}f²ρds_g.
 
 Built on: Normal derivative.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FunctionSpacesOnDomainsAndBoundaries §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionSpacesOnDomainsAndBoundaries).  
-Status of the work: being added to RiemannianGeometry (§R5e) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [RiemannianGeometry §R5e](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (same).  
 Needed by 2 papers (not checked):
 
 - [Mikhail Karpukhin, Daniel Stern, *Existence of harmonic maps and eigenvalue optimization in higher dimensions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01247-3): as Steklov eigenvalue (positive smooth densities ρ on ∂M, indexed from σ₀=0)
@@ -532,7 +536,7 @@ A stopped Liouville manifold (X,𝔣) is a Liouville manifold or sector X with a
 
 Built on: Liouville manifold; Liouville sector; Ideal contact boundary of a Liouville manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Stop (arbitrary closed stops, in particular singular Legendrian stops in S*M)
@@ -543,8 +547,7 @@ Needed by 2 papers (not checked):
 An oriented area-minimizing n-cone is strictly minimizing in the quantitative vertex-avoidance convention if some c>0 gives M(S)≥M(C∩B₁)+cε^n for sufficiently small ε>0 and every admissible same-boundary competitor S in B₁ avoiding B_ε. The coefficient class and boundary orientation are inherited from the cone’s minimizing-current formulation.
 
 Built on: Area-minimizing hypersurface; Geometric cone; Mass of a current.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to GeometricCurrents (§G6.5a) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GeometricCurrents §G6.5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 2 papers (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Strictly minimizing cone (isolated area-minimizing hypercones with nonzero leading Hardt–Simon mode)
@@ -617,8 +620,7 @@ Also: spt T; Supp T; Mod-p support.
 The support of a current T on M is the complement of the largest open set U such that T(ω)=0 for every form ω compactly supported in U. For a flat chain modulo p, the mod-p support spt_p is defined in the same way from vanishing of the mod-p class on open sets; it can be strictly smaller than the support of an integer representative.
 
 Built on: Current; Flat chain.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricCurrents §G1.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
-Status of the work: being added to GeometricCurrents (§G4g) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GeometricCurrents §G4g](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 2 papers (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Support of a current (ordinary support and mod-p support spt_p)
@@ -706,6 +708,7 @@ Also: Symplectic immersion; Immersed symplectic surface.
 A submanifold S, or an immersion ι:S→M, of a symplectic manifold (M,ω) is symplectic if ω restricted to (pulled back to) each tangent space of S is nondegenerate; in particular S is even-dimensional, and a symplectic surface is canonically oriented by ω|_S.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CotangentLagrangian §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
+Status of the work: planned for CotangentLagrangian, after §4.6.  
 Needed by 2 papers (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Symplectic submanifold (immersed symplectic surfaces in 4-manifolds)
@@ -717,8 +720,7 @@ Also: Tangent cone; Blow-up cone of a current; Flat tangent cone.
 For a current T in an open subset of ℝ^N and a point q, a tangent cone of T at q is any weak limit (under mass bounds, equivalently local flat limit) of the blow-ups (η_{q,r_i})_#T with η_{q,r}(x)=(x−q)/r and r_i↓0; no further rescaling is applied, the pushforward already including the Jacobian. For area-minimizing (or stationary) integral currents, monotonicity yields such limits and shows they are dilation-invariant integral currents; a tangent cone is flat when it is supported in a k-dimensional linear subspace.
 
 Built on: Current; Integral current; Weak convergence of currents; Geometric cone; Area-minimizing current.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricCurrents §G6.2.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents); [Varifolds §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds).  
-Status of the work: being added to GeometricCurrents (§G4i) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GeometricCurrents §G4i](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 2 papers (not checked):
 
 - [Camillo De Lellis, Stefano Nardulli, Simone Steinbrüchel, *An Allard-type boundary regularity theorem for \(2d\) minimizing currents at smooth curves with arbitrary multiplicity*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00144-y): as Tangent cone of a current (area-minimizing integral 2-currents at boundary points); Flat tangent cone (flat tangent cone: support contained in a 2-plane (classified as a multiplicity-Q half-plane under the paper’s hypotheses))
@@ -731,6 +733,7 @@ The Teichmüller distance between points [f:X→Y] and [g:X→Z] of T(X) is (1/2
 
 Built on: Teichmüller space; Maximal dilatation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [TeichmullerGeometry §7.5 Teichmüller's theorem and the Teichmüller metric](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
+Status of the work: planned for TeichmullerGeometry, after §7.5.  
 Needed by 2 papers (checked):
 
 - [Dragomir Šarić, *Quadratic differentials and foliations on infinite Riemann surfaces*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0046): as Teichmüller metric (possibly infinite-type surfaces)
@@ -741,6 +744,7 @@ Needed by 2 papers (checked):
 For an oriented real vector bundle E→B of rank r, the Thom class u∈H^r(E,E∖0;Z) is the unique class whose restriction to each fibre pair (E_b,E_b∖0) is the generator given by the orientation; cup product with u gives the Thom isomorphism. Rational and equivariant local versions are used for orbifold vector bundles.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GeneralizedCohomology §4.3 Orientation data and Thom isomorphism (G4.3)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [Orbifolds §5.5 Thom classes, tubular neighbourhoods and Gysin maps (O5-T)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Orbifolds) (narrower).  
+Status of the work: planned for CharacteristicClasses, after §2.2.  
 Needed by 2 papers (checked):
 
 - [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Thom class (oriented real bundles and orbibundles)
@@ -789,6 +793,7 @@ Also: Transverse maps.
 Smooth maps f:P→Y and g:Q→Y are transverse if im df_p+im dg_q=T_yY whenever f(p)=g(q)=y; then the fibre product P×_Y Q is a smooth manifold of the expected dimension. The same condition is used for Banach manifolds together with Fredholm hypotheses.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [DeRhamCohomologyAndDuality §5.3 Relative perturbations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeRhamCohomologyAndDuality) (narrower).  
+Status of the work: planned for DeRhamCohomologyAndDuality, after §5.3.  
 Needed by 2 papers (checked):
 
 - [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Transversality (finite-dimensional maps and Banach/Fredholm moduli maps)
@@ -848,6 +853,7 @@ Also: Area form; Area form on a surface.
 On an oriented smooth n-manifold, a volume form is a nowhere-vanishing smooth n-form positive on oriented bases; it induces the positive measure A↦∫_Aω. In dimension two it is called an area form and is the same thing as a symplectic form.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [DifferentialGeometry §12.4 Volume form, density, measure.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry); [DifferentialGeometry §2.2 Preserving maps and top forms.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry).  
+Status of the work: planned for DifferentialGeometry, after §2.2.  
 Needed by 2 papers (checked):
 
 - [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Area form (area forms on the disc (dx∧dy/2π, total area 1/2) and on the sphere (dθ∧dz/4π, total area 1))
@@ -907,6 +913,7 @@ Needed by 2 papers (checked):
 For a Riemannian density dμ=e^(-W)dvol, the weighted divergence is div_μX=e^W div_g(e^(-W)X)=div_gX-⟨∇W,X⟩. It is the divergence compatible with integration against μ; for standard Gaussian measure on Euclidean space it is div X-⟨x,X⟩.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GaussianIsoperimetryAndClusters §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
+Status of the work: planned for RicciFlow, after §1.2.  
 Needed by 2 papers (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Weighted divergence (Gaussian cluster variations)
@@ -988,6 +995,7 @@ Also: AC curve; Absolutely continuous path.
 A curve c:[a,b]→M in a smooth manifold is absolutely continuous if φ∘c is absolutely continuous on every subinterval mapped into the domain of a chart φ. Then c is differentiable almost everywhere, its derivative is locally integrable in charts, and φ∘c is the integral of its derivative.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [OptimalTransport §8.1 Absolutely continuous curves and compactness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport); [RiemannianGeometry §R3.1. H¹ paths and the speed topology](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry).  
+Status of the work: planned for RiemannianGeometry, after §R3.1.  
 Needed by 1 paper (not checked):
 
 - [Omar Mohsen, *Tangent groupoid and tangent cones in sub-Riemannian geometry*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0013): as Absolutely continuous curve in a manifold (curves [0,1]→M)
@@ -999,7 +1007,7 @@ On twisted PFH generators (α,Z) the action is ∫_Zω_φ, where ω_φ is the cl
 
 Built on: Periodic Floer homology.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap EmbeddedContactHomologyDictionary (in preparation).  
+Status of the work: in the new roadmap EmbeddedContactHomologyDictionary ([pull request #6433](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6433), open).  
 Needed by 1 paper (not checked):
 
 - [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as PFH action filtration (twisted PFH of sphere maps)

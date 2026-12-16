@@ -110,6 +110,7 @@ A gradient Ricci soliton is a Riemannian manifold (M,g), usually connected and c
 
 Built on: Ricci tensor; Kähler manifold; Real holomorphic vector field; Riemannian orbifold.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [RicciFlow §1.4 Examples and solitons (R1.4)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (narrower).  
+Status of the work: planned for RicciFlow, after §1.4.  
 Needed by 2 papers (not checked):
 
 - [Yu Li, Bing Wang, *On Kähler Ricci shrinker surfaces*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a1): as Gradient shrinking Ricci soliton (shrinking, λ=1/2, normalized R+|∇f|²=f); Kähler Ricci shrinker (Kähler shrinker on a complex surface with ∇f real holomorphic); Gradient steady Ricci soliton (steady, Ric+Hess h=0, on complete Kähler orbifolds with ∇h real holomorphic)
@@ -196,8 +197,7 @@ Also: L² height excess.
 For a k-varifold V and a comparison set S in a metric ambient space, the squared height excess in B_r(a) is r^(-k-2)∫_{B_r(a)}dist(x,S)²d||V||(x). The unnormalized integral is also used, so the scale and normalization must be stated.
 
 Built on: Weight measure of a varifold.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to Varifolds (§9.1b) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [Varifolds §9.1b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Varifolds) (same).  
 Needed by 2 papers (not checked):
 
 - [Nick Edelen, Luca Spolaor, *Regularity of minimal surfaces near quadratic cones*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.2): as Height excess (unit-ball excess relative to a Hardt–Simon leaf)
@@ -235,6 +235,7 @@ For a symplectic fibration X→B over a Riemann surface (e.g. ℝ×[0,1]×Σ→�
 
 Built on: Branched covering of surfaces; Hofer energy; Asymptotic end of a punctured pseudoholomorphic curve; Admissible almost complex structure on a symplectization.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HeegaardFloer §7.1 Cylindrical curves and corrected indices (F5.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
+Status of the work: planned for HeegaardFloer, after §7.1.  
 Needed by 2 papers (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology III: from hat to plus*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00147-9): as Holomorphic multisection (ℝ×[0,1]×Σ, degree h=2g, ends at Heegaard Floer generators)
@@ -433,8 +434,7 @@ Needed by 2 papers (not checked):
 An integral current modulo two is a flat chain with Z₂ coefficients that is rectifiable and whose boundary is rectifiable, with the required local or global finiteness of mass and boundary mass. Its reduced multiplicity is zero or one and orientation signs disappear; mass and its associated varifold use this reduced representative.
 
 Built on: Approximate tangent plane; Flat chain; Mass of a current.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to GeometricCurrents (§G4f) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GeometricCurrents §G4f](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 2 papers (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Integral current modulo two (finite mass and boundary mass in a compact manifold)
@@ -446,8 +446,7 @@ Also: Cycle space.
 For a manifold M and specified coefficients G, the integral cycle space consists of integral flat chains T with ∂T=0, equipped with the flat topology or an explicitly stronger topology. Its null-homologous subspace consists of those T that bound an integral flat chain in M; this component must be specified in cohomological min-max constructions.
 
 Built on: Flat norm; Integral current; Integral current modulo two.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to GeometricCurrents (§G4h) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GeometricCurrents §G4h](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same).  
 Needed by 2 papers (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Cycle space (null-homologous Z₂ hypersurface cycles in a closed connected manifold)
@@ -485,6 +484,7 @@ An isoperimetric cluster minimizes total perimeter among all labelled clusters w
 
 Built on: Cluster; Perimeter in a weighted Riemannian manifold.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GaussianIsoperimetryAndClusters §3.4 Isoperimetric profiles and minimizing clusters](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
+Status of the work: planned for GaussianIsoperimetryAndClusters, after §3.4.  
 Needed by 2 papers (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The Gaussian Double-Bubble and Multi-Bubble Conjectures*, Annals of Mathematics 195 (2022), no. 1](https://doi.org/10.4007/annals.2022.195.1.2): as Isoperimetric cluster (Gaussian q-clusters)
@@ -522,7 +522,7 @@ The Kashiwara–Schapira stack μsh on T*M is the sheafification of the presheaf
 
 Built on: Sheaf of categories; Microsupport; Localization of an A-infinity category; Derived category of sheaves; Stable polarization.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Microlocal sheaf category (conic Λ in T*M/S*M and polarized isotropic subsets of contact manifolds)
@@ -534,6 +534,7 @@ Also: Property (T); Kazhdan property (T).
 A locally compact group G has property (T) if every continuous unitary representation with almost invariant vectors (for each compact Q⊂G and ε>0 a unit vector moved by less than ε by all of Q) has a nonzero invariant vector. For σ-compact G this is equivalent (Delorme–Guichardet) to every continuous affine isometric action on a real Hilbert space having a fixed point.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FactorRigidity §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
+Status of the work: planned for SmoothRepresentationsOfLocalGroupsPartII, after §1.7.  
 Needed by 2 papers (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as Kazhdan's property (T) (discrete groups)
@@ -559,6 +560,7 @@ For an oriented link diagram D with n₊ positive and n₋ negative crossings an
 
 Built on: Link diagram.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [KhovanovHomology §3.3 The total complex and the enhanced-state model](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology) (same); [KhovanovHomology §5.8 The reduced complex](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KhovanovHomology).  
+Status of the work: planned for KhovanovHomology, after §5.8.  
 Needed by 2 papers (not checked):
 
 - [John A. Baldwin, Steven Sivek, *Floer homology and non-fibered knot detection*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.28): as Khovanov homology (knots, rational coefficients)
@@ -596,6 +598,7 @@ For transversely intersecting exact graded Lagrangians L,K with brane data (disj
 
 Built on: Floer datum; Lagrangian brane; Whitney disk in Lagrangian Floer theory.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HeegaardFloer §5.2 Action, energy, the strip complex and invariance (F3)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower); [FukayaTheory §1.2b Labelled integral classes, caps and coefficient transport (FK1.2b)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §4.1 Classical chains and Stokes (FK4.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Floer cochain complex (exact conical branes in Liouville manifolds, integral coefficients)
@@ -608,6 +611,7 @@ For transverse (unobstructed, e.g. exact or monotone) Lagrangians L₀,L₁ with
 
 Built on: Whitney disk in Lagrangian Floer theory; Immersed polygon in a surface; Unobstructed immersed curve; Pseudoholomorphic curve count.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FukayaTheory §8.1 Combinatorial Floer computations on surfaces (FK8.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower); [FukayaTheory §7.1 Filtered operations and strict weakly unobstructed objects (FK7.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
+Status of the work: planned for FukayaTheory, after §8.1.  
 Needed by 2 papers (not checked):
 
 - [Jonathan Hanselman, Jacob Rasmussen, Liam Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1029): as Lagrangian intersection Floer homology (unobstructed decorated immersed curves in the marked torus, F₂ coefficients, no Novikov or area weights)
@@ -671,7 +675,7 @@ At a smooth Legendrian point p of a stop 𝔣⊂∂∞X, the linking disk is the
 
 Built on: Stopped Liouville manifold; Legendrian submanifold; Cylindrical Lagrangian submanifold; Partially wrapped Fukaya category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Linking disk (smooth Legendrian points of singular stops)
@@ -683,7 +687,7 @@ A Liouville sector is an exact symplectic manifold-with-boundary (X,λ), cylindr
 
 Built on: Liouville manifold; Ideal contact boundary of a Liouville manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Liouville sector (including cotangent bundles of manifolds with boundary and the stopped half-plane; open sectors)
@@ -696,6 +700,7 @@ Smooth embedded submanifolds M_i converge locally smoothly to a smooth embedded 
 
 Built on: Normal graph.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MinimalSurfaces §5.2 Compactness with bounded area and curvature](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
+Status of the work: planned for MinimalSurfaces, after §5.2.  
 Needed by 2 papers (not checked):
 
 - [Tang-Kai Lee, Jingze Zhu, *Arnold–Thom conjecture for the arrival time of surfaces*, Duke Mathematical Journal 175 (2026), no. 4](https://doi.org/10.1215/00127094-2025-0039): as Smooth local convergence (hypersurfaces and mean curvature flows)
@@ -707,6 +712,7 @@ Also: A-infinity localization; DG quotient; Drinfeld quotient.
 Given a set S of closed degree-zero morphisms in an A∞ or dg category C, the localization C→C[S⁻¹] is a functor making each element of S invertible in H⁰ that is initial among such functors up to quasi-equivalence. It can be realized as the dg quotient of C by the full subcategory of cones of elements of S.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DGAInfinity §7.1 DG quotients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
+Status of the work: planned for DGAInfinity, after §7.3.  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as A-infinity localization (continuation elements, and quotients of sheaf categories)
@@ -767,6 +773,7 @@ For a discrete group Γ and K=R or C, C*_max(Γ;K) is the completion of the grou
 
 Built on: Real C*-algebra.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CStarAlgebras §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CStarAlgebras) (narrower).  
+Status of the work: planned for OperatorAlgebraDynamics, after §D1.  
 Needed by 2 papers (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Maximal real group C-star algebra (real, discrete Γ, unital inclusion of R)
@@ -1031,7 +1038,7 @@ For a stopped Liouville manifold or sector (X,𝔣), W(X,𝔣) is the A∞ categ
 
 Built on: Stopped Liouville manifold; Lagrangian brane; Positive Lagrangian isotopy; Lagrangian Floer cochain complex; Localization of an A-infinity category; Floer datum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Partially wrapped Fukaya category (Liouville manifolds and sectors with stops, especially cotangent bundles; Z-linear, graded via a stable polarization)
@@ -1106,7 +1113,7 @@ For stopped Liouville manifolds (X,𝔣) and (Y,𝔤), the product X×Y carries 
 
 Built on: Stopped Liouville manifold; Relative skeleton of a stopped Liouville manifold; Liouville sector.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 2 papers (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Stopped product ((X,Λ)×(C_{Re≥0},∞), with stop (𝔠_X×∞)∪(Λ×R_{>0}))
@@ -1132,6 +1139,7 @@ The small quantum product on H^*(M) of a closed (semipositive) symplectic manifo
 
 Built on: Gromov–Witten invariant; First Chern class.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GromovWittenTheory §7.2 The quantum product](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (same).  
+Status of the work: planned for AlgebraicGromovWittenTheory, after §8.1.  
 Needed by 2 papers (not checked):
 
 - [D. Pomerleano, P. Seidel, *The quantum connection, Fourier-Laplace transform, and families of \(A_{\infty }\)-categories*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01435-3): as Small quantum product (monotone M with [ω]=c₁, coefficients C, x∗_q y=Σ_k q^k x∗_(k)y with c₁(A)=k; specialization at q=1)
@@ -1168,6 +1176,7 @@ The Riemannian symmetric spaces of noncompact type and real rank one are, up to 
 
 Built on: Riemannian symmetric space; Real rank of a semisimple Lie group; Kähler metric; Holomorphic sectional curvature; Quaternion-Kähler structure.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [RealSemisimpleLieGroups §5.7 Complex hyperbolic space](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Status of the work: planned for RealSemisimpleLieGroups, after §5.7.  
 Needed by 2 papers (not checked):
 
 - [Tristan Humbert, *Katok’s entropy conjecture near real and complex hyperbolic metrics*, Duke Mathematical Journal 175 (2026), no. 1](https://doi.org/10.1215/00127094-2025-0023): as Complex hyperbolic space (complex hyperbolic space CH^m, holomorphic sectional curvature −4); Quaternionic and octonionic hyperbolic spaces (quaternionic hyperbolic spaces and the Cayley plane)
@@ -1191,6 +1200,7 @@ Also: Real-linear Cauchy–Riemann operator; Cauchy–Riemann type operator.
 On a complex vector bundle E over a Riemann surface (Σ,j), a real Cauchy–Riemann operator is a first-order real-linear operator D:Γ(E)→Ω^(0,1)(E) satisfying D(fη)=fDη+df⊗η+(df∘j)⊗J_Eη for real smooth f. This fixes the unhalved Cauchy–Riemann symbol; the remaining freedom is a real-linear zeroth-order term.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PseudoholomorphicCurveAnalysis §6.2 Real Cauchy–Riemann operators](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudoholomorphicCurveAnalysis) (narrower).  
+Status of the work: planned for PseudoholomorphicCurveAnalysis, after §6.2.  
 Needed by 2 papers (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Real-linear Cauchy–Riemann operator (normal and twisted deformation operators on closed or punctured surfaces)
@@ -1213,8 +1223,7 @@ Needed by 2 papers (not checked):
 For a set E of locally finite perimeter, the reduced boundary consists of points in the support of |Dχ_E| where Dχ_E(B_r)/|Dχ_E|(B_r) tends to a unit vector as r↓0, using local frames on a manifold. With ∫⟨X,dDχ_E⟩=-∫_E div X, the measure-theoretic outward normal is the negative of that limit.
 
 Built on: Set of finite perimeter.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricMeasureTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory); [GaussianIsoperimetryAndClusters §2.2 Weighted variation is the weighted variation measure](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters); [Isoperimetry §4.1 The slicing theorem for sets of finite perimeter](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Isoperimetry).  
-Status of the work: being added to GeometricMeasureTheory (§7.3) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [GeometricMeasureTheory §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Xin Zhou, *On the Multiplicity One Conjecture in min-max theory*, Annals of Mathematics 192 (2020), no. 3](https://doi.org/10.4007/annals.2020.192.3.3): as Reduced boundary (boundaries of finite-perimeter sets in a closed Riemannian manifold)

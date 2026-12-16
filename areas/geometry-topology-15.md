@@ -21,7 +21,7 @@ For a closed conic Λ⊂T*M (or Λ⊂S*M, replaced by the zero section union its
 
 Built on: Microsupport; Derived category of sheaves.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Sheaf category with prescribed microsupport (Λ⊂S*M closed, or a subset of T*M imposed literally)
@@ -64,6 +64,7 @@ For a generic immersion f:X^k→M^(2k) of a connected oriented manifold with a w
 
 Built on: Generic immersion.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FourManifolds §3.2 Smooth-ambient immersion data and the disk engine](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
+Status of the work: planned for FourManifolds, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Signed double-point loop (k=2 immersions and the k=3 Dax track; sheet order by θ)

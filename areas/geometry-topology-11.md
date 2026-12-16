@@ -113,7 +113,7 @@ An inclusion of Liouville sectors X↪X′ is a proper embedding of the same dim
 
 Built on: Liouville sector; Stopped Liouville manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Inclusion of stopped Liouville sectors (exact cylindrical inclusions with compatible sectorial projections; also identity inclusions with changed stops)
@@ -227,6 +227,7 @@ For a cluster Ω=(Ω₁,…,Ω_q) of sets of locally finite perimeter, the inter
 
 Built on: Cluster; Reduced boundary; Perimeter in a weighted Riemannian manifold.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GaussianIsoperimetryAndClusters §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianIsoperimetryAndClusters) (narrower).  
+Status of the work: planned for GaussianIsoperimetryAndClusters, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Emanuel Milman, Joe Neeman, *The structure of isoperimetric bubbles on $\mathbb{R}^n$ and $\mathbb{S}^n$*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a2): as Cluster interface (unweighted clusters in R^n and S^n; Σ¹ the union of all interfaces)
@@ -297,6 +298,7 @@ A curve on a complex surface X is a closed complex-analytic subvariety of pure d
 
 Built on: Complex analytic space.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ComplexComparisonPartII §C5.4f](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII); [ComplexComparisonPartII §C0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII); [CanonicalModelsAndGonality §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality).  
+Status of the work: planned for ComplexKahlerGeometry, after §6.4.  
 Needed by 1 paper (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Algebraic curve in a complex surface (reduced irreducible curves on complex surfaces, plane curves in CP²)
@@ -516,6 +518,7 @@ Kodaira's classification lists the singular fibres of a relatively minimal ellip
 
 Built on: Elliptic surface.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [NeronModelsAndSemistableAbelianVarietiesPartII §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower).  
+Status of the work: planned for NeronModelsAndSemistableAbelianVarietiesPartII, after §2.5.  
 Needed by 1 paper (not checked):
 
 - [Gao Chen, Jeff Viaclovsky, Ruobing Zhang, *Torelli-type theorems for gravitational instantons with quadratic volume growth*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0020): as Kodaira singular fibre type (fibres of elliptic K3 surfaces; finite-monodromy types label ALG ends)
@@ -587,7 +590,7 @@ For stopped Liouville manifolds or sectors, the Künneth functor W(X,𝔣)⊗W(Y
 
 Built on: Product of stopped Liouville manifolds; Partially wrapped Fukaya category; Linking disk.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Künneth functor (product with the linking disk of the stopped half-plane (C_{Re≥0},∞), restricted to the half-plane sector)
@@ -679,6 +682,7 @@ For a plumbing tree G with characteristic vectors Char(G) of its intersection la
 
 Built on: Plumbing of disk bundles; Plumbed three-manifold.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CombinatorialHeegaardFloer §4.3 Zemke's spherical characteristic model (L.2)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialHeegaardFloer) (narrower).  
+Status of the work: planned for CombinatorialHeegaardFloer, after §4.3.  
 Needed by 1 paper (not checked):
 
 - [Ian Zemke, *The equivalence of lattice and Heegaard Floer homology*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0044): as Lattice complex (the complex itself, over F[[U]] as a direct product); Maslov grading on the lattice complex (its homological (Maslov) grading for rational homology sphere Y(G))
@@ -724,7 +728,7 @@ An exact symplectic Lefschetz fibration is a map π:X→C (or to a disk) from an
 
 Built on: Liouville manifold; Weinstein handle; Legendrian submanifold.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FourManifolds §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds); [FourManifolds §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Lefschetz fibration (exact Lefschetz fibrations over C given by the handle presentation F×C_{Re≥0} plus critical Weinstein handles)
@@ -796,6 +800,7 @@ The lens data of a Riemannian manifold with boundary consist of its scattering r
 
 Built on: Geodesic exit time; Geodesic scattering relation; Tangential boundary coordinates on the unit tangent bundle.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [RiemannianManifoldsWithConvexBoundary §5.6 The scattering relation and boundary lens data](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
+Status of the work: planned for RiemannianManifoldsWithConvexBoundary, after §5.6.  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Lens relation (tangentially parametrized partial boundary data)
@@ -1010,6 +1015,7 @@ Also: Finite-type Liouville manifold; Completed Liouville domain.
 A Liouville manifold is an exact symplectic manifold (X,dλ) whose Liouville vector field Z (ι_Z dλ=λ) is complete and, outside a compact set, is modelled on the positive symplectization ([1,∞)×Y, d(rα)) of a closed contact manifold with Z=r∂_r. A Liouville domain is a compact exact symplectic manifold with Z outward transverse to the boundary; its completion is a Liouville manifold.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [DGFloer §6.2 Liouville domains](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (same).  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Liouville manifold (finite-type Liouville manifolds, including cotangent bundles; exhaustion by open sectors for T*M with M noncompact)

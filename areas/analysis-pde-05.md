@@ -183,6 +183,7 @@ The infinite rooted binary tree has as vertices the finite words over {0,1}, wit
 
 Built on: Dyadic interval.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticDynamics §5.9 The complete rooted d-ary tree T^d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Status of the work: planned for ArithmeticDynamics, after §5.9.  
 Needed by 1 paper (not checked):
 
 - [Paul Hagelstein, Blanca Radillo-Murguia, Alexander Stokolos, *Probabilistic construction of Kakeya-type sets in R2 associated to separated sets of directions*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0025): as Full binary tree (words 0j₁…j_k rooted at 0; truncations B^N; subtrees encode direction sets)
@@ -275,6 +276,7 @@ Two connections on a fixed principal bundle are gauge equivalent if a bundle aut
 
 Built on: Connection form; Gauge transformation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [YangMillsConnectionsAndCaloricGauge §3.1 Rough bundles, connections and curvature](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [SmoothBundlesConnections §B4.2 The gauge group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
+Status of the work: planned for YangMillsConnectionsAndCaloricGauge, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Gauge equivalence (finite-energy Yang–Mills connections and initial pairs with Sobolev gauges)
@@ -645,6 +647,7 @@ For 0<p≤∞, the Hardy space H^p(C₊) of the upper half-plane consists of hol
 
 Built on: Bessel potential space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §2.6 Hardy spaces of the half-plane](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [ToeplitzOperators §1.1 Boundary Hardy space and multipliers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower); [ToeplitzOperators §1.2 Analytic model, least majorants and uniqueness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower).  
+Status of the work: planned for DiracScatteringAndNonlinearFourierTransform, after §2.6.  
 Needed by 1 paper (not checked):
 
 - [Rowan Killip, Thierry Laurens, Monica Vişan, *Sharp well-posedness for the Benjamin–Ono equation*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01250-8): as Hardy space (p=2: L²_+(R), L²_+(T) and H^s_+); Holomorphic extension of a Hardy function (the holomorphic extension f(z)=(2π)^{−1/2}∫_0^∞e^{iξz}f̂(ξ)dξ of f∈L²_+(R) to the upper half-plane)
@@ -778,6 +781,7 @@ Also: Square-integrable Hilbert module; L²(G,A).
 For a locally compact group G with left Haar measure μ and a C*-algebra A, L²(G,A) is the right Hilbert A-module completing C_c(G,A) for the A-valued inner product ⟨f,g⟩=∫_G f(t)*g(t)dμ(t) with right action (fa)(t)=f(t)a; it is the exterior tensor product L²(G)⊗A. An action α of G on A induces the action ᾱ_g(f)(t)=α_g(f(g^{-1}t)).
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [OperatorAlgebraDynamics §D2.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
+Status of the work: planned for OperatorAlgebraDynamics, after §D2.  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Square-integrable Hilbert module (general, with the induced action)
@@ -811,6 +815,7 @@ A complex space X is holomorphically separable if for any two distinct points x,
 
 Built on: Reduced complex space; Sheaf of holomorphic functions.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [RealAnalyticGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
+Status of the work: planned for ComplexComparisonPartII, after §C1.5.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic separability (complex manifolds and reduced complex spaces)
@@ -857,6 +862,7 @@ For a complex space X and a compact K⊂X, the O(X)-convex hull is K̂_{O(X)}={x
 
 Built on: Reduced complex space; Sheaf of holomorphic functions.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SteinFunctionAlgebras §0.1 The holomorphic hull](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SteinFunctionAlgebras) (narrower).  
+Status of the work: planned for ComplexComparisonPartII, after §C1.5.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic hull (complex manifolds and reduced complex spaces)

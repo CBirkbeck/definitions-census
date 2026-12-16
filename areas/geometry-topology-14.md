@@ -31,6 +31,7 @@ For a real Cauchy–Riemann operator D on E→Σ and a nonconstant holomorphic m
 
 Built on: Real Cauchy–Riemann operator; Nodal Riemann surface; Bundle-valued (0,1)-form.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AnalyticStableMaps §0.8 Normal operators of branched covers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
+Status of the work: planned for AnalyticStableMaps, after §1.1.  
 Needed by 1 paper (not checked):
 
 - [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Pullback Cauchy–Riemann operator (normal operators of embedded curves pulled back by stable holomorphic maps, nodal sources allowed)
@@ -64,7 +65,7 @@ For an inclusion of Liouville sectors or stopped Liouville manifolds X↪X′ un
 
 Built on: Partially wrapped Fukaya category; Liouville sector; Localization of an A-infinity category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Pushforward functor of wrapped Fukaya categories (open cotangent inclusions with compatible stops)
@@ -111,6 +112,7 @@ The quantum homology of a closed (semipositive) symplectic manifold is QH_*(M)=H
 
 Built on: Morse–Smale pair; Gromov–Witten invariant.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [GromovWittenTheory §7.2 The quantum product](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [GromovWittenTheory §0.2 The Novikov coefficient ring and the completed state module](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
+Status of the work: planned for GromovWittenTheory, after §7.2.  
 Needed by 1 paper (not checked):
 
 - [Dustin Connery-Grigg, *Hamiltonian Floer theory on surfaces: linking, positively transverse foliations and spectral invariants*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01274-0): as Quantum homology (module structure and the fundamental class only)
@@ -624,7 +626,7 @@ For a stopped Liouville manifold (X,𝔣), the relative skeleton 𝔠_{X,𝔣} i
 
 Built on: Skeleton of a Liouville manifold; Stopped Liouville manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Relative core (general)
@@ -714,6 +716,7 @@ For a current T representable by integration, T=‖T‖∧ξ (in particular of l
 
 Built on: Current; Mass of a current; Integer rectifiable current.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricCurrents §G1.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents); [GeometricCurrents §G2.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
+Status of the work: defined in GeometricCurrents §G1.  
 Needed by 1 paper (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Restriction of a current (rectifiable currents, and mod-p classes locally where defined)
@@ -859,6 +862,7 @@ Also: s-energy; Riesz potential; I_s(μ); U_sμ; Logarithmic energy.
 For a positive Radon measure μ on R^N and s>0, the Riesz s-potential is U_sμ(x)=∫|x−y|^{−s}dμ(y) and the s-energy is I_s(μ)=∫U_sμ dμ=∬|x−y|^{−s}dμ(x)dμ(y)∈[0,∞]. For s=0 the logarithmic kernel log(1/|x−y|), possibly normalised by 1/2π, gives the logarithmic potential and energy.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FractalGeometry §3.3 Energy and dimension](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower); [CoulombAndRieszGases §1.1 The kernel family](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoulombAndRieszGases) (narrower); [AsymptoticsAndPotentialTheoryOfOrthogonalPolynomials §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticsAndPotentialTheoryOfOrthogonalPolynomials) (narrower).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Ian Fleschler, Xavier Tolsa, Michele Villa, *Carleson’s \(\varepsilon ^{2}\) conjecture in higher dimensions*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01337-w): as Riesz energy (Radon measures on R^(n+1), s>0, and s=0 with kernel (1/2π)log(1/|x−y|))
@@ -1056,6 +1060,7 @@ For a Riemannian manifold with Spinᶜ structure and spinor bundle S, a configur
 
 Built on: Spinᶜ structure; Connection on a vector bundle; Clifford multiplication.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SeibergWittenTheory §4.1 Sobolev completions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [SeibergWittenTheory §4.5 Properness and the quotient](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower).  
+Status of the work: planned for a new roadmap: symplectic and contact topology and Floer theory: symplectic capacities and ellipsoid embeddings, Legendrian links and exact Lagrangian fillings, monopole Floer homology.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Spinor configuration (Spinᶜ 3- and 4-manifolds)

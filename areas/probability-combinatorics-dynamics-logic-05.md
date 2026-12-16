@@ -101,7 +101,7 @@ For space-time points (x,s) and (y,t) with s < t, the point-to-point continuum d
 
 Built on: Mild solution of the stochastic heat equation; Brownian bridge; Gaussian multiplicative chaos.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
+Status of the work: in the new roadmap KPZUniversalityClassDictionary ([pull request #6444](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6444), open).  
 Needed by 1 paper (not checked):
 
 - [Jeremy Quastel, Alejandro Ramírez, Bálint Virág, *KPZ fluctuations in the planar stochastic heat equation*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0058): as Continuum directed random polymer (obtained as the normalised Gaussian multiplicative chaos of the randomized shift m_j = ∫ e_j(b(s),s) ds over a 1D Brownian bridge)
@@ -218,6 +218,7 @@ Also: Countable state Markov shift; Topological Markov shift.
 For a countable directed graph G, the two-sided Markov shift is the space Σ(G) of sequences (xᵢ)_(i∈ℤ) with an edge xᵢ→x_(i+1) for every i, together with the left shift σ(x)ᵢ=x_(i+1). Give the vertex alphabet the discrete topology and Σ(G) the induced product topology, metrized for unequal sequences by exp(−min{|i|:xᵢ≠yᵢ}) and by zero on the diagonal.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ClassicalErgodicTheory §Subshifts of finite type.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
+Status of the work: planned for ClassicalErgodicTheory, after §8.4.  
 Needed by 1 paper (not checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Countable state Markov shift (countable or finite graph with no vertex lacking an incoming or outgoing edge)
@@ -608,6 +609,7 @@ The (upper) density of a sphere packing 𝒫 in ℝⁿ is limsup_{R→∞}Vol(�
 
 Built on: Sphere packing; Lattice in a locally compact group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [LatticePackingsAndPerfectForms §1.4 Packing radius, center density, density](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §4.4.  
 Needed by 1 paper (not checked):
 
 - [Boaz Klartag, *Lattice packing of spheres in high dimensions using a stochastically evolving ellipsoid*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01412-w): as Density of a sphere packing (mainly lattice packings, Vol(rBⁿ)/covol(L))
@@ -710,7 +712,7 @@ Also: Directed metric of positive sign; Directed metric of negative sign; Asymme
 A directed metric (of positive sign) on a set X is a function e: X × X → ℝ ∪ {∞} with e(x,x) = 0 and e(x,z) ≤ e(x,y) + e(y,z) for all x, y, z; neither symmetry nor nonnegativity is required. It has negative sign if −e is one of positive sign, i.e. e takes values in ℝ ∪ {−∞} and satisfies the reverse triangle inequality; on space-time it is usually only defined for increasing times.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
+Status of the work: in the new roadmap KPZUniversalityClassDictionary ([pull request #6444](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6444), open).  
 Needed by 1 paper (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Directed metric (both signs; the directed landscape is of negative sign)

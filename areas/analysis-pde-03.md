@@ -31,6 +31,7 @@ A closed densely defined operator A on H is affiliated with a von Neumann algebr
 
 Built on: Polar decomposition of a closed operator.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [VonNeumannAlgebras §V10.Affiliation — self-adjoint affiliated operators and PVMs.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Status of the work: planned for VonNeumannAlgebras, after §V10.Affiliation.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Closed operator affiliated with a von Neumann algebra (general, with images under normal representations)
@@ -53,6 +54,7 @@ Also: Airy flow; Linear KdV flow; Airy group.
 The Airy propagator is the one-parameter group S(t)=exp(−t∂_x³), t∈R, acting on tempered distributions on R by the Fourier multiplier (S(t)f)^(ξ)=e^{itξ³}f̂(ξ) in the convention where ∂_x corresponds to iξ; it is unitary on L² and on every H^s. With f̂(ξ)=∫f(x)e^{−2πixξ}dx the multiplier is e^{it(2πξ)³}.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DispersiveHarmonicAnalysis §8.1 The groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (narrower).  
+Status of the work: planned for DispersiveHarmonicAnalysis, after §8.1.  
 Needed by 1 paper (not checked):
 
 - [Andreia Chapouto, Rowan Killip, Monica Vişan, *Bounded solutions of KdV: Uniqueness and the loss of almost periodicity*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0035): as Airy propagator (tempered distributions on R)
@@ -86,6 +88,7 @@ Also: Subtorus of (C*)^n; Compact subtorus.
 An algebraic subtorus of (C*)^n is a connected Zariski-closed subgroup; it is isomorphic to (C*)^c and is the image of a monomial map y↦y^M given by an integer n×c matrix M of rank c, its cosets being its translates. It is proper if c<n; the compact analogues are the connected closed subgroups of T^n=(S¹)^n.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ProbabilisticAndMetricNumberTheory §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower); [GroupSchemesOverABase §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (wider).  
+Status of the work: planned for GroupSchemesOverABase, after §2.7.  
 Needed by 1 paper (not checked):
 
 - [Lior Alon, Mario Kummer, Pavel Kurasov, Cynthia Vinzant, *Higher dimensional Fourier quasicrystals from Lee–Yang varieties*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01307-8): as Algebraic subtorus ((C*)^n, cosets parametrized as {exp(a+My)}; compact subtori of T^n)
@@ -534,7 +537,7 @@ For a steady free-surface flow under gravity g>0 with stream function ψ (relati
 
 Built on: Stream function.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Erik Wahlén, Jörg Weber, *Large-amplitude steady gravity water waves with general vorticity and critical layers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0054): as Bernoulli boundary condition (pure gravity, written |∇ψ|²/2+g(Y−h)=Q)
@@ -578,6 +581,7 @@ For a faithful normal state φ on a von Neumann algebra N, the bicentralizer B(N
 
 Built on: Asymptotic centralizer; Inclusion with expectation; Continuous core of a von Neumann algebra.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VonNeumannAlgebras §13.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Status of the work: planned for VonNeumannAlgebras, after §13.2.  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Bicentralizer (N=M, triviality for type III₁ factors); Relative bicentralizer (relative bicentralizer of an inclusion with expectation, also into the core c(M))
@@ -659,7 +663,7 @@ The Blasius profile is the self-similar solution of the stationary Prandtl equat
 
 Built on: Prandtl boundary layer equations.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Sameer Iyer, Nader Masmoudi, *Global inviscid limit of 2D, stationary Navier-Stokes and stability of Prandtl expansions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10027): as Blasius profile (x₀=1)
@@ -786,6 +790,7 @@ Also: C*-category; C*-tensor category; Unitary tensor category; Unitary braiding
 A C*-category is a C-linear category with an antilinear contravariant involution * on morphisms such that every Hom space is a Banach space with ‖f*f‖=‖f‖² and f*f positive in its endomorphism algebra. A C*-tensor category is a C*-category with a monoidal structure compatible with * whose associators and unitors are unitary, and it is braided if it carries a unitary braiding; subcategories, functors and isomorphisms are required to respect this structure.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [CategoricalOperatorAlgebras §CA6. Unitary anchored planar algebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras).  
+Status of the work: planned for CategoricalOperatorAlgebras, after §CA2a.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Braided C*-tensor category (general, with subcategories and isomorphisms)
@@ -959,6 +964,7 @@ For a Lie group G with Lie algebra g and a locally integrable path B:I→g on an
 
 Built on: Left logarithmic derivative.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
+Status of the work: planned for LieGroups, after §0.3.  
 Needed by 1 paper (not checked):
 
 - [Bjoern Bringmann, *Invariant Gibbs measures for \((1+1)\)-dimensional wave maps into Lie groups*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01414-8): as Development of a Lie-algebra-valued path (smooth B and its continuous extension to low-regularity (white-noise) data, base points 0 and t₀)
@@ -993,6 +999,7 @@ A Cartan subalgebra of a von Neumann algebra N is a maximal abelian subalgebra A
 
 Built on: Maximal abelian subalgebra; Inclusion with expectation.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [FactorRigidity §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
+Status of the work: planned for VonNeumannAlgebras, after §11.15.  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Cartan subalgebra (general)
@@ -1061,6 +1068,7 @@ For a normal semifinite faithful weight φ on M, the centralizer M_φ is the fix
 
 Built on: Modular automorphism group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [VonNeumannAlgebras §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Status of the work: planned for VonNeumannAlgebras, after §11.6.  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Centralizer of a state (states, with the intertwiner spaces M_{ψ,φ})
@@ -1120,6 +1128,7 @@ For a measure μ with orthonormal polynomials p_j, the nth Christoffel–Darboux
 
 Built on: Orthonormal polynomial; Orthogonal polynomial of the second kind.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SpecialFunctionsOrthogonalPolynomialsGeneral §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower); [OrthogonalPolynomialsOnTheUnitCircle §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrthogonalPolynomialsOnTheUnitCircle) (narrower).  
+Status of the work: planned for SpecialFunctionsOrthogonalPolynomialsGeneral, after §4.1.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Christoffel–Darboux kernel (scalar kernel for real-line and unit-circle measures); Matrix Christoffel–Darboux kernel (2×2 matrix variant built from first- and second-kind polynomials)

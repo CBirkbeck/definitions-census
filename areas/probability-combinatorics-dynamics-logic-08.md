@@ -66,7 +66,7 @@ For t > 0, the KPZ crossover distribution is the one-point distribution of the n
 
 Built on: Mild solution of the stochastic heat equation; Kardar–Parisi–Zhang equation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
+Status of the work: in the new roadmap KPZUniversalityClassDictionary ([pull request #6444](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6444), open).  
 Needed by 1 paper (not checked):
 
 - [Jeremy Quastel, Alejandro Ramírez, Bálint Virág, *KPZ fluctuations in the planar stochastic heat equation*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0058): as KPZ crossover distribution (F_KPZ(t,a) = P(z(0,t) ≤ a), unshifted and unscaled)
@@ -169,6 +169,7 @@ Also: three-sorted valued-field language; valued-field language; L_val; Denef–
 A first-order language for valued fields. In the common three-sorted form it has a field sort with the ring language {0,1,+,−,·}, a residue-field sort with the ring language, a value-group sort Γ∪{∞} with {0,+,<,∞}, and function symbols for the valuation and the residue map (totalised, e.g. res=0 off the valuation ring); one-sorted variants use a divisibility predicate or a predicate for the valuation ring, and constants for a uniformiser or a base field may be added.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [LogicAndDefinabilityInNumberTheory §1.1 The Denef–Pas language](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower); [AxKochenErshov §0.1 The language and the theory of valued fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AxKochenErshov) (narrower).  
+Status of the work: planned for LogicAndDefinabilityInNumberTheory, after §1.1.  
 Needed by 1 paper (not checked):
 
 - [Franziska Jahnke, Konstantinos Kartas, *Beyond the Fontaine-Wintenberger theorem*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1056): as Valued-field language (three-sorted, with constants for ϖ or a base valued field)
@@ -282,6 +283,7 @@ Also: δ_n; optimal lattice packing density; δ_L(Bⁿ); maximal lattice sphere 
 
 Built on: Density of a sphere packing; Sphere packing; Lattice in a locally compact group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [LatticePackingsAndPerfectForms §1.5 The covolume and the Hermite invariant](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms); [LatticePackingsAndPerfectForms §2.1 Definition, finiteness, monotonicity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms).  
+Status of the work: planned for LatticePackingsAndPerfectForms, after §2.3.  
 Needed by 1 paper (not checked):
 
 - [Boaz Klartag, *Lattice packing of spheres in high dimensions using a stochastically evolving ellipsoid*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01412-w): as Lattice packing constant δ_n (general)
@@ -421,7 +423,7 @@ Also: Σ×I-indexed line ensemble; ℕ-indexed line ensemble.
 For an interval Σ of integers (discrete topology) and an interval I⊆ℝ, a Σ×I-indexed line ensemble is a random variable L with values in C(Σ×I,ℝ), carrying the topology of uniform convergence on compact sets and its Borel σ-algebra. Its curves are L_i=L(i,·). It is non-intersecting if almost surely L_i(t)>L_{i+1}(t) for all i and t; this ordering is not part of the definition.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
+Status of the work: in the new roadmap KPZUniversalityClassDictionary ([pull request #6444](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6444), open).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Line ensemble (general; main results use Σ=ℕ_{≥1}, I=ℝ)
@@ -491,6 +493,7 @@ For disjoint oriented knots K₁, K₂ in a closed oriented 3-manifold M, both r
 
 Built on: Algebraic intersection number.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [GeometricTopology §4.3 Seifert surfaces, genus and the Seifert form](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Status of the work: planned for AlgebraicTopology, after §6.6.  
 Needed by 1 paper (not checked):
 
 - [Nguyen Viet Dang, Gabriel Rivière, *Poincaré series and linking of Legendrian knots*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2023-0008): as Rational linking number (in S*X with the α∧dα orientation; push-off convention for coinciding conormal knots)
@@ -947,6 +950,7 @@ Also: Mahler measure of a polynomial; Mahler measure of an algebraic number.
 For a nonzero polynomial P(x) = a ∏_i (x − α_i) ∈ ℂ[x], M(P) = |a| ∏_i max(1, |α_i|) = exp ∫₀¹ log|P(e^{2πit})| dt. For an algebraic number α, M(α) is the Mahler measure of its minimal polynomial over ℤ (primitive, with its leading coefficient), i.e. |a| times the product of max(1,|α′|) over the conjugates α′.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DiophantineApproximationAndTranscendence §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence); [ClassicalArithmeticCompletion §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion); [CyclotomicPolynomialsAndMahlerMeasure §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CyclotomicPolynomialsAndMahlerMeasure).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Ariel Rapaport, Péter P. Varjú, *Self-similar measures associated to a homogeneous system of three maps*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0019): as Mahler measure (algebraic numbers via the primitive integer minimal polynomial; M(λ) = +∞ for transcendental λ by convention)

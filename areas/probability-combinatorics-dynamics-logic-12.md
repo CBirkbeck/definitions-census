@@ -182,6 +182,7 @@ Also: H-moment; Surjective-homomorphism moment.
 For a probability law μ on groups and a fixed finite target group H, its H-surjection moment is the extended nonnegative expectation ∫ #Sur(G,H) dμ(G), assuming the counting function is measurable and taking an infinite count to be +∞. For topological groups count continuous surjective homomorphisms, and for groups with operators count only homomorphisms commuting with the given operator action. Maps are counted individually, without quotienting by automorphisms of H; for a uniform law on a finite indexed family this integral is the arithmetic mean of the counts.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticStatisticsPartIV §3.4 Surjection moments and extension groupoids](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartIV) (narrower); [ArithmeticStatisticsPartVIII §Liu wood zureick brown function field moments](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower).  
+Status of the work: planned for ArithmeticStatisticsPartIV, after §3.4.  
 Needed by 1 paper (not checked):
 
 - [Yuan Liu, Melanie Matchett Wood, David Zureick-Brown, *A predicted distribution for Galois groups of maximal unramified extensions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/237-1): as Surjection moment (Γ-equivariant continuous surjection counts to finite Γ-groups, for random-group laws and normalized arithmetic averages)
@@ -947,6 +948,7 @@ Also: uniformizing conformal metric; Poincaré metric; hyperbolic metric of a Ri
 On a Riemann surface S whose universal cover is the disc, the plane or the sphere, the uniformizing metric is the conformal Riemannian metric whose pullback to the universal cover is the standard metric of curvature −1, 0 or +1 there (Poincaré metric on the disc, Euclidean metric on ℂ, spherical metric), so that the covering map is a local isometry. In the Euclidean case it is determined only up to a constant factor.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometricTopology §7.1 Hyperbolic space and its isometries](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Status of the work: planned for ConformalMappingPartII, after §1.3.  
 Needed by 1 paper (not checked):
 
 - [Sergei Merenkov, *On a question of Kwakkel and Markovic on existence of wandering domains with bounded geometry*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0072): as Uniformizing metric (nonspherical surfaces: Euclidean or Poincaré model)

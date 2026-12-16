@@ -180,6 +180,7 @@ Also: Bracket weight ⟨x⟩.
 For z in R^n (or a normed space), ⟨z⟩=(1+|z|²)^{1/2}. It is smooth, at least 1 and comparable to 1+|z|, and is the standard weight in symbol and Sobolev estimates; the norm |z| must be specified when it is not Euclidean.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups §Semiclassical conventions.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups) (narrower).  
+Status of the work: planned for PDE, after §7.2.  
 Needed by 1 paper (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Japanese bracket (scalar time ⟨t⟩ and mixed frequency (k,η) with |k|+|η| as the norm)
@@ -354,7 +355,7 @@ Also: Free boundary; Moving interface; Kinematic condition.
 In a free-boundary fluid problem the fluid domain Ω(t) is part of the unknown, and the kinematic boundary condition requires its free boundary Γ(t) to move with the fluid in the normal direction: for a parametrization z(α,t) of Γ(t), (∂_tz−v(z,t))·n=0 with n a unit normal, i.e. the normal velocity of Γ(t) equals v·n. The tangential part of ∂_tz is a free choice of parametrization.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Diego Córdoba, Alberto Enciso, Nastasia Grubic, *Finite-time singularity formation for angle-crested water waves*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0063): as Free boundary (boundary of a bounded simply connected water region: simple closed Lipschitz curve, regular off one corner label)
@@ -470,6 +471,7 @@ Also: KdV equation; Distributional solution of KdV; Weak solution of KdV.
 The Korteweg–de Vries equation for a real q(t,x), x∈R or a circle, is ∂_tq=−∂_x³q+3∂_x(q²), i.e. q_t+q_xxx−6qq_x=0 for classical solutions. A distributional solution on I×R is a locally bounded measurable q with ∫∫q(∂_tφ+∂_x³φ)dxdt=3∫∫q²∂_xφ dxdt for all φ∈C_c^∞(I×R).
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FourierRestrictionSpacesAndKdV §Equations.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower).  
+Status of the work: planned for FourierRestrictionSpacesAndKdV, after §10.1.  
 Needed by 1 paper (not checked):
 
 - [Andreia Chapouto, Rowan Killip, Monica Vişan, *Bounded solutions of KdV: Uniqueness and the loss of almost periodicity*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0035): as Korteweg–de Vries equation (real line, normalization q_t+q_xxx−6qq_x=0, divergence form); Distributional solution of KdV (bounded measurable distributional solutions on open time intervals)
@@ -664,6 +666,7 @@ In Minkowski space with light speed one, the future and past null cones from (T,
 
 Built on: Minkowski space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [LorentzianGeometry §1.2 Time cones and reverse inequalities](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider).  
+Status of the work: planned for LorentzianGeometry, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Light cone (open forward/backward cones and narrower subcones in R^{1+4})
@@ -687,6 +690,7 @@ A singular endpoint of a formally self-adjoint second-order equation or 2×2 fir
 
 Built on: Canonical system.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [UnboundedOperators §4.8 Singular differential expressions and endpoint domains (UO-D07)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower).  
+Status of the work: planned for UnboundedOperators, after §4.8.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Limit-point condition (general system: ∫tr(T(x,0)*A(x)T(x,0))dx=∞, canonical gauge ∫tr H=∞; half-line Schrödinger equations)

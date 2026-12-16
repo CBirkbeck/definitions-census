@@ -20,6 +20,7 @@ Also: Symplectic embedding of subsets of R^{2n}.
 A symplectic embedding of a symplectic manifold (U,ω) into (V,ω′) is a smooth embedding φ:U→V with φ*ω′=ω. For arbitrary subsets U,V⊂(R^{2n},ω_std), U embeds symplectically into V if some symplectic embedding of an open neighbourhood of U (in some conventions, a symplectomorphism of R^{2n}) maps U into V; symplectic embeddings preserve volume.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
+Status of the work: planned for HamiltonianSystems, after Layer 2.  
 Needed by 1 paper (not checked):
 
 - [Pazit Haim-Kislev, Yaron Ostrover, *A counterexample to Viterbo’s conjecture*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.5): as Symplectic embedding (subsets of (R^{2n},ω_std); the extension convention for non-open subsets is unspecified in the paper)
@@ -217,6 +218,7 @@ For a (holomorphic, smooth complex or algebraic) line bundle L and an integer p�
 
 Built on: First Chern class.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [AInfCohomology §AI.1.2 Décalage along an invertible ideal and its derived functor](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Hans-Joachim Hein, Man-Chun Lee, Valentino Tosatti, *Collapsing immortal Kähler-Ricci flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10): as Tensor power of a holomorphic line bundle (holomorphic line bundles, especially pluricanonical powers K_X^p)
@@ -447,6 +449,7 @@ For an associative algebra A over a commutative ring, its trace space is A/[A,A]
 
 Built on: Completed path algebra.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HochschildHomologyAndHKR §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR) (narrower); [HochschildHomologyAndHKR §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR) (narrower).  
+Status of the work: planned for HochschildHomologyAndHKR, after §3.1.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Honghao Gao, *A Lagrangian filling for every cluster seed*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01268-y): as Trace space (general algebras and completed path algebras, closure of the commutator span); Cyclic equivalence (cyclic equivalence of potentials in a completed path algebra, i.e. equality in its completed trace space)
@@ -554,6 +557,7 @@ A codimension-one foliation is transversely orientable if its foliation atlas ca
 
 Built on: Foliation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeometricTopology §10.1 Codimension-one foliations, Reeb components and Reeb stability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Status of the work: planned for GeometricTopology, after §10.1.  
 Needed by 1 paper (not checked):
 
 - [Tao Li, *Taut foliations of 3-manifolds with Heegaard genus 2*, Duke Mathematical Journal 173 (2024), no. 8](https://doi.org/10.1215/00127094-2023-0038): as Coorientable foliation (topological and differentiable codimension-one foliations)
@@ -1135,6 +1139,7 @@ For a generic immersion f of a k-sphere or of a k-disk with fixed boundary into 
 
 Built on: Signed group element of a double point; Generic immersion; Regular homotopy.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FourManifolds §3.2 Smooth-ambient immersion data and the disk engine](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
+Status of the work: planned for FourManifolds, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Wall self-intersection invariant (k=2: neat disks extending k and spheres in 4-manifolds, reduced μ₂); Wall three-dimensional self-intersection invariant (k=3: 3-balls and spheres in 6-manifolds N×R², reduced μ₃ with image in F₂[T_N])

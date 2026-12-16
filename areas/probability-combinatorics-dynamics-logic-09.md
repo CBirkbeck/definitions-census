@@ -8,6 +8,7 @@ Also: abelian differential; meromorphic 1-form; holomorphic differential.
 A meromorphic differential on a Riemann surface is a meromorphic section of the holomorphic cotangent bundle: locally f(z)dz with f meromorphic, coefficients transforming by f₁(z₁)=f₂(z₂)·dz₂/dz₁ on overlaps. Its order at a point is the order of f there; holomorphic differentials (of the first kind) have no poles.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [ModularForms §10B Compact-Riemann-surface cohomology](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularForms); [PrincipalPartsOfVectorValuedModularForms §3.1 Dual weight and finite constant-term pairing](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrincipalPartsOfVectorValuedModularForms).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Meromorphic differential (compact Riemann surfaces)
@@ -377,6 +378,7 @@ Also: Čech nerve; nerve of a family of sets.
 The nerve of a family 𝒰=(U_i)_{i∈I} of subsets of a space is the abstract simplicial complex with vertex set {i: U_i≠∅} whose simplices are the finite nonempty J⊆I with ⋂_{j∈J}U_j≠∅. For Čech cochains one also uses the ordered version, whose n-simplices are the tuples (i₀,…,i_n), repetitions allowed, with nonempty common intersection.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [TopologicalDataAnalysis §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalDataAnalysis) (narrower).  
+Status of the work: planned for TopologicalDataAnalysis, after §6.2.  
 Needed by 1 paper (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Nerve of a cover (open covers, with the ordered (repetitions allowed) model for cochains)
@@ -552,7 +554,7 @@ Fix a<b, strictly decreasing n-tuples u and v, and continuous barriers f<g on [a
 
 Built on: Brownian bridge; Line ensemble.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
+Status of the work: in the new roadmap KPZUniversalityClassDictionary ([pull request #6444](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6444), open).  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Strong characterization for the Airy line ensemble*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01381-6): as Nonintersecting Brownian bridge ensemble (strict endpoint data, barriers possibly ±∞)
@@ -668,6 +670,7 @@ For a projective variety X, N_k(X) is the real vector space of k-dimensional alg
 
 Built on: Algebraic Chern class; Intersection product; Numerical equivalence.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.1 The relative numerical group Num(X/S)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §1.4 Relative 1-cycles N₁(X/S) and the cone of curves NE(X/S)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [MotivesAndAlgebraicCycles §3.1 Finite numerical groups and trace radicals](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Status of the work: planned for MotivesAndAlgebraicCycles, after §0.5.  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Numerical cycle space (finite-dimensional real Nᵏ on normal projective varieties and smooth models)
@@ -891,7 +894,7 @@ Needed by 1 paper (not checked):
 Also: Replica overlap; Normalized scalar product; Self-overlap.  
 For σ, τ ∈ ℝ^N the overlap is R(σ,τ) = N⁻¹ Σ_i σ_i τ_i, and R(m,m) = ‖m‖²/N is the self-overlap. On {±1}^N or on the sphere of radius √N it takes values in [−1,1].
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HopfieldModelThermodynamics §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HopfieldModelThermodynamics) (narrower).  
 Status of the work: planned for a new roadmap: statistical mechanics of disordered systems: quenched free energies, spin glasses and directed polymers.  
 Needed by 1 paper (not checked):
 

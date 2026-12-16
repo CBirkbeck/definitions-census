@@ -274,6 +274,7 @@ Also: ∂/∂z and ∂/∂z̄; Complex partial derivatives.
 For a real-differentiable function f on an open subset of C, z=x+iy, f_z=(f_x−if_y)/2 and f_z̄=(f_x+if_y)/2, so that df=f_zdz+f_z̄dz̄. Then f is holomorphic iff f_z̄=0, and conj(f_z̄)=(f̄)_z; weak versions apply to Sobolev functions.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [TeichmullerGeometry §7.4 Wirtinger derivatives, quasiconformal maps and the Beltrami equation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [David Kalaj, Petar Melentijević, *Gaussian Curvature Conjecture For Minimal Graphs*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0034): as Wirtinger derivatives (real-differentiable functions on planar domains)

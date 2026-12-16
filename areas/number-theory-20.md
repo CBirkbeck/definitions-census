@@ -82,6 +82,7 @@ The local Langlands correspondence for an F-torus S identifies H^1(W_F,S-dual) w
 
 Built on: Local Weil group; Langlands dual group; Local reciprocity map; Induced torus.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EndoscopicTransferAndUnitaryTraceComparison §1.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
+Status of the work: planned for EndoscopicTransferAndUnitaryTraceComparison, after §1.2a.  
 Needed by 1 paper (not checked):
 
 - [Tasho Kaletha, *Rigid inner forms of real and p-adic groups*, Annals of Mathematics 184 (2016), no. 2](https://annals.math.princeton.edu/2016/184-2/p06): as Toral Langlands pairing (general)
@@ -234,6 +235,7 @@ For a dualizable finite-rank object E in a linear tensor category with trace, de
 
 Built on: Integrable connection.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticGaloisRepresentations §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower).  
+Status of the work: planned for ArithmeticGaloisRepresentations, after §7.2.  
 Needed by 1 paper (not checked):
 
 - [Hélène Esnault, Michael Groechenig, *Rigid connections and F-isocrystals*, Acta Mathematica (2020)](https://archive.ymsc.tsinghua.edu.cn/pacm_journal?journal=Acta+Mathematica&volume=225&year=2020): as Trace-zero endomorphism coefficient object (flat bundles, lisse sheaves and Frobenius isocrystals)
@@ -366,6 +368,7 @@ If n is invertible in a field L, define H^i(L,Z/n(j)) as continuous Galois cohom
 
 Built on: Tate twist of a realization; Logarithmic de Rham–Witt sheaf.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [QuadraticFormInvariantsPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuadraticFormInvariantsPartII) (narrower); [LogicAndDefinabilityInNumberTheoryPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheoryPartII) (narrower).  
+Status of the work: planned for ProfiniteCohomology, after §9.7.  
 Needed by 1 paper (not checked):
 
 - [Uwe Jannsen, *Hasse principles for higher-dimensional fields*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p01): as Twisted Galois cohomology with finite coefficients (finite coefficients including characteristic-p logarithmic de Rham–Witt twists)
@@ -433,6 +436,7 @@ A kimberlite X is unibranch (topologically normal) if for every closed point x o
 
 Built on: Kimberlite; Tube.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DiamondsAndVStacksPartII §D11.12 Topologically normal rich smelted kimberlites.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacksPartII) (narrower).  
+Status of the work: planned for DiamondsAndVStacksPartII, after §D11.12.  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, João Lourenço, *Tubular neighborhoods of local models*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0028): as Unibranch kimberlite (general; applied to v-sheaf local models)
@@ -444,6 +448,7 @@ A dual t-motive M over L contained in C_infinity is uniformizable if the natural
 
 Built on: Dual Anderson motive; Betti realization of a dual t-motive.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [DrinfeldModulesAndTModulesPartII §Effective dual t-motives](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DrinfeldModulesAndTModulesPartII) (narrower).  
+Status of the work: planned for DrinfeldModulesAndTModulesPartII.  
 Needed by 1 paper (not checked):
 
 - [Fu-Tsun Wei, *Algebraic relations among special gamma values and the Chowla–Selberg phenomenon over function fields*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-3): as Uniformizable dual t-motive (general effective t-finite dual t-motive)
@@ -485,6 +490,7 @@ For a pointed geometrically connected variety over a field and a characteristic-
 
 Built on: Étale fundamental group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AnabelianGeometryAndNonabelianChabauty §2.14 Unipotent étale categories of normal varieties](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnabelianGeometryAndNonabelianChabauty) (narrower).  
+Status of the work: planned for AnabelianGeometryAndNonabelianChabauty, after §2.14.  
 Needed by 1 paper (not checked):
 
 - [Jennifer S. Balakrishnan, Netan Dogra, J. Steffen Müller, Jan Tuitman and Jan Vonk, *Explicit Chabauty–Kim for the split Cartan modular curve of level 13*, Annals of Mathematics 189 (2019)](https://arxiv.org/abs/1711.05846): as Unipotent étale fundamental group (general)
@@ -595,6 +601,7 @@ Two automorphic representations of a fixed reductive group are unramified-twist 
 
 Built on: Automorphic representation; Unramified automorphic character; Harish–Chandra map.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AutomorphicSpectralTheory §4.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory); [AutomorphicSpectralTheory §4.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory).  
+Status of the work: planned for AutomorphicSpectralTheory, after §1.11.  
 Needed by 1 paper (not checked):
 
 - [Hongjie Yu, *Comptage des systèmes locaux ℓ-adiques sur une courbe*, Annals of Mathematics 197 (2023), no. 2](https://annals.math.princeton.edu/2023/197-2/p01): as Inertial equivalence of automorphic representations (everywhere spherical cuspidal GL_n over a function field; twists a^(deg det))
@@ -606,6 +613,7 @@ A test function on a reductive local group is unstable if its stable orbital int
 
 Built on: Stable orbital integral.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ExcursionOperatorsAndSpectralActionPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExcursionOperatorsAndSpectralActionPartII) (narrower).  
+Status of the work: planned for EndoscopicTransferAndUnitaryTraceComparison, after §2.4.  
 Needed by 1 paper (not checked):
 
 - [David Hansen, *Excursion operators and the stable Bernstein center*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Unstable function (general)
@@ -710,6 +718,7 @@ For a two-dimensional residual representation over characteristic p, a vexing pr
 
 Built on: Residual representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GL2AutomorphicRepresentationsAndTransfer §R16.2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2AutomorphicRepresentationsAndTransfer) (narrower); [GL2ModularityLiftingPartII §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2ModularityLiftingPartII) (narrower).  
+Status of the work: planned for LocalGaloisDeformationRings, after §2.34.  
 Needed by 1 paper (not checked):
 
 - [Frank Calegari, David Geraghty, *Modularity lifting beyond the Taylor–Wiles method*, Inventiones Mathematicae (2018)](https://math.uchicago.edu/~fcale/research.html): as Vexing prime (Two-dimensional residual representations over Q and the analogous number-field exclusion)
@@ -914,6 +923,7 @@ Needed by 1 paper (not checked):
 For a coefficient vector (a₁,…,a_n) with positive weights w_i and a specified absolute value, its weighted coefficient height is max_i |a_i|^(1/w_i). For a monic polynomial x^n+a₁x^(n−1)+⋯+a_n the standard root-scaling weights are w_i=i; this is a local coefficient height, not the absolute projective Weil height.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticStatisticsPartI §0.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartI) (narrower).  
+Status of the work: planned for ArithmeticStatisticsPartI, after §0.12.  
 Needed by 1 paper (not checked):
 
 - [Manjul Bhargava, Arul Shankar, Xiaoheng Wang, *Squarefree values of polynomial discriminants I*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/228-3): as Weighted coefficient height (general)
@@ -1052,6 +1062,7 @@ A Witt tower of nondegenerate quadratic or epsilon-Hermitian spaces consists of 
 
 Built on: Witt decomposition; Hyperbolic plane.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ThetaKernelsForUnitaryDualPairs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/ThetaKernelsForUnitaryDualPairs) (narrower); [MetaplecticAutomorphicForms §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §2.9.  
 Needed by 1 paper (not checked):
 
 - [Jaime Lust and Shaun Stevens, *On depth zero L-packets for classical groups*, Proceedings of the London Mathematical Society 121 (2020), 1083–1120](https://arxiv.org/abs/1611.08421): as Witt tower (ascending classical-group tower with Levi GL_n times G_0)

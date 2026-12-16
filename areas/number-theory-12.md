@@ -19,6 +19,7 @@ A del Pezzo surface over a field k is a smooth projective geometrically integral
 
 Built on: Ample line bundle.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [RealSurfacePeriodIndex §7.12 Degree-four del Pezzo surfaces are intersections of two quadrics](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower).  
+Status of the work: planned for LogCalabiYauPairs, after §5.2.  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Del Pezzo surface (degree d, in particular degree 4)
@@ -295,6 +296,7 @@ Also: Interval discrepancy; Kolmogorov discrepancy.
 For two probability measures μ,ν on a measurable space and a specified family C of measurable test sets, their C-discrepancy is sup_(A∈C)|μ(A)−ν(A)|. On the real line the interval discrepancy uses all intervals, while the Kolmogorov distance uses initial intervals (−∞,t]; on [0,∞) these become [0,t]. The test family and endpoint convention are part of the definition, especially in the presence of atoms.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticStatisticsPartVIII §Kolmogorov distance](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower).  
+Status of the work: planned for ArithmeticStatisticsPartVIII.  
 Needed by 1 paper (not checked):
 
 - [Michael Lipnowski and Jacob Tsimerman, *How large is A_g(F_q)?*, Duke Mathematical Journal (2018)](https://www.math.toronto.edu/jacobt/): as Discrepancy of probability measures (probability measures on [0,∞); interval versus initial-interval convention unresolved)
@@ -306,6 +308,7 @@ In the parameter space of degree-d homogeneous forms in n+1 variables, the discr
 
 Built on: Complete intersection subscheme; Projective space.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [MordellLawrenceVenkateshPartII §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower).  
+Status of the work: planned for AlgebraicModuliForArithmeticGeometry, after §2.1.  
 Needed by 1 paper (not checked):
 
 - [Brian Lawrence, Akshay Venkatesh, *Diophantine problems and p-adic period mappings*, Inventiones mathematicae 221 (2020)](https://arxiv.org/abs/1807.02721): as Discriminant locus (forms defining nonsmooth projective hypersurfaces, including residue characteristics)
@@ -424,6 +427,7 @@ Also: effective Vinogradov bound; effectively computable implied constant.
 For functions f,g on a common domain and parameters ν, f≪_ν g (f=O_ν(g)) holds effectively if there is a constant C_ν>0, depending only on ν and effectively computable (an algorithm produces a valid bound for C_ν from ν), with |f|≤C_ν|g| on the stated range; f≍_ν g means f≪_ν g and g≪_ν f. Effectivity is a property of the constant, formalized for instance by a computable function from (discrete or rational) parameters to rational bounds.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AnalyticNumberTheoryPartI §0.34](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI); [SieveMethodsAndPrimePatterns §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SieveMethodsAndPrimePatterns); [EffectiveClassNumbers §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EffectiveClassNumbers).  
+Status of the work: planned for AsymptoticExpansions, after §1.1.  
 Needed by 1 paper (not checked):
 
 - [Robert J. Lemke Oliver, Jesse Thorner, Asif Zaman, *An approximate form of Artin’s holomorphy conjecture and non-vanishing of Artin \(L\)-functions*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01232-2): as Effective asymptotic bound (implied constants and exceptional-set bounds depending on parameters ν)
@@ -605,6 +609,7 @@ For a group scheme A acting on a space Y, the equivariant derived category is th
 
 Built on: Derived category; Algebraic stack; Adic coefficient complex.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GlobalShtukasAndFunctionFieldLanglands §1.4 ℓ-adic sheaves on stacks of finite type](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower); [SheafTheoreticSmithTheory §0.3 Equivariant and ind-constructible derived categories](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower).  
+Status of the work: planned for GlobalShtukasAndFunctionFieldLanglands, after §1.4.  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Appendix A jointly with Gus Lonergan, *Smith theory and cyclic base change functoriality*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34): as Equivariant derived category (algebraic or proalgebraic actions with constructible étale coefficients)
@@ -646,6 +651,7 @@ For a Galois representation T and a specified family of finite abelian extension
 
 Built on: Galois representation; Corestriction in group cohomology; Frobenius polynomial.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EulerSystemsAndKolyvaginSystems §2.2 The module of Euler systems](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EulerSystemsAndKolyvaginSystems) (narrower).  
+Status of the work: planned for EulerSystemsAndKolyvaginSystems, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Kentaro Nakamura, *Zeta morphisms for rank two universal deformations*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Euler system (linear-map-valued cyclotomic Euler system for universal rank-two deformations)
@@ -777,6 +783,7 @@ For a split connected reductive group with maximal torus T, its extended affine 
 
 Built on: Abstract root datum of a reductive group; Affine Weyl group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ReductiveGroupsPartII §RG2.4.1 the Iwahori–Weyl group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII); [FormalConnectionsOpers §3A.3 Normalizer and the full translation lattice (F3A.3)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers).  
+Status of the work: planned for QuantumGroupsAtRootsOfUnity, after §0.2.  
 Needed by 1 paper (not checked):
 
 - [Daniel Le, Bao V. Le Hung, Brandon Levin, Stefano Morra, *Local models for Galois deformation rings and applications*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-3): as Extended affine Weyl group (GL_n with full Z^n translations and p-dot action)
@@ -832,6 +839,7 @@ In a K-linear category of convergent or overconvergent F-isocrystals, an object 
 
 Built on: Convergent F-isocrystal; Overconvergent F-isocrystal.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PadicDifferentialEquationsAndRigidCohomologyPartII §MS.6.5 Overconvergent F-isocrystals with coefficients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomologyPartII) (narrower).  
+Status of the work: planned for PadicDifferentialEquationsAndRigidCohomologyPartII, after §MS.6.5.  
 Needed by 1 paper (not checked):
 
 - [Nobuo Tsuzuki, *Minimal slope conjecture of F-isocrystals*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-1): as F-isocrystal with coefficient field (finite coefficient extension; convergent and overconvergent categories); F-isocrystal with algebraically closed coefficients (algebraic closure as a filtered 2-colimit of finite coefficient extensions)
@@ -866,6 +874,7 @@ For a projective subscheme X⊂P^n, the Fano scheme F_r(X) is the closed subsche
 
 Built on: Pencil of quadrics.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ArithmeticStatisticsPartII §1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartII) (narrower).  
+Status of the work: planned for AlgebraicModuliForArithmeticGeometry, after §1.3.  
 Needed by 1 paper (not checked):
 
 - [Manjul Bhargava, Benedict H. Gross, Xiaoheng Wang, appendix by Tim Dokchitser and Vladimir Dokchitser, *A positive proportion of locally soluble hyperelliptic curves over Q have no point over any odd degree extension*, Journal of the American Mathematical Society (2017)](https://collaborate.princeton.edu/en/publications/a-positive-proportion-of-locally-soluble-hyperelliptic-curves-ove/): as Fano scheme ((g−1)-planes in a smooth intersection of two quadrics)
@@ -1093,6 +1102,7 @@ Also: Quasi-unital algebra.
 An associative algebra R, not required to have an identity, is firm if its multiplication map R⊗_R R→R is an isomorphism. A left R-module M is firm if the action map R⊗_R M→M is an isomorphism; this is the smooth-module convention used for such an algebra.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ExoticMonoidalStructuresAndAbstractAutomorphicity §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExoticMonoidalStructuresAndAbstractAutomorphicity) (narrower); [ExoticMonoidalStructuresAndAbstractAutomorphicity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExoticMonoidalStructuresAndAbstractAutomorphicity) (narrower).  
+Status of the work: planned for SmoothRepresentationsOfLocalGroups, after §SR.1.3.  
 Needed by 1 paper (not checked):
 
 - [Gal Dor, *Exotic Monoidal Structures and Abstractly Automorphic Representations for GL(2)*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Quasi-unital algebra (possibly nonunital quasi-unital algebra and its smooth/firm modules)

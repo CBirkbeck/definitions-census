@@ -20,6 +20,7 @@ For a connected real reductive Lie group G with maximal compact subgroup K and a
 
 Built on: Maximal compact subgroup; Cartan involution; Parabolic subgroup.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [LieGroups §9.4 Iwasawa decomposition](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups); [ReductiveGroupsPartII §The Iwasawa decomposition. (iwasawa-decomposition)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Status of the work: planned for LieGroups, after §9.4.  
 Needed by 2 papers (not checked):
 
 - [Edgar Assing, Valentin Blomer, *The density conjecture for principal congruence subgroups*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0040): as Iwasawa decomposition (GL_n(R): Iwasawa coordinates on SL_n(R)/SO_n(R), measure dx d^*y with d^*y=y^{−2η}Π dy_j/y_j)
@@ -173,6 +174,7 @@ Given an L-homomorphism r:{}^LG→{}^LH, local functorial transfer assigns a rep
 
 Built on: Langlands dual group; Local Langlands correspondence; Local Langlands parameter; Satake parameter.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ModularityAndLanglandsExtensions §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensions) (narrower); [EndoscopicTransferAndUnitaryTraceComparison §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [AutomorphicLFunctionsAndLocalFactorsPartII §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactorsPartII) (narrower).  
+Status of the work: planned for LanglandsParametersAndPacketsDictionary.  
 Needed by 2 papers (not checked):
 
 - [Yuanqing Cai, Solomon Friedberg, Eyal Kaplan, *Doubling constructions: Global functoriality for non-generic cuspidal representations*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.2): as Local functorial transfer (unramified finite and archimedean places, target GL_N)
@@ -196,6 +198,7 @@ A local Shimura datum is a triple (G,[b],{μ}) over a nonarchimedean local field
 
 Built on: Reductive group scheme; Minuscule cocharacter; Acceptable σ-conjugacy class; Crystalline Tate tensor.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AutomorphicGaloisRepresentationsPartII §AG2.6.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicGaloisRepresentationsPartII) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII) (narrower); [IgusaVarietiesAndTorsionConcentration §0.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentration) (narrower).  
+Status of the work: planned for BunGAndNewtonStrata, after §1.23.  
 Needed by 2 papers (not checked):
 
 - [Chao Li, Wei Zhang, *On the arithmetic Siegel–Weil formula for GSpin Shimura varieties*, Inventiones Mathematicae (2022)](https://www.math.columbia.edu/~chaoli/): as Local unramified Shimura–Hodge datum (unramified Hodge-type datum with Clifford representation, basic b and minuscule μ)
@@ -477,6 +480,7 @@ For a reductive Lie algebra in characteristic zero, the nilpotent cone is the ze
 
 Built on: Affine invariant quotient.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SpringerResolutionAndCharacteristicCycles §6.1 Chevalley restriction and the nilpotent fibre](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower); [NilpotentOrbits §1.1 The adjoint quotient and the nilpotent scheme](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower).  
+Status of the work: planned for SpringerResolutionAndCharacteristicCycles, after §6.1.  
 Needed by 2 papers (not checked):
 
 - [Paul D. Nelson, Akshay Venkatesh, *The orbit method and analysis of automorphic forms*, Acta Mathematica 226 (2021)](https://archive.ymsc.tsinghua.edu.cn/pacm_journal?journal=Acta+Mathematica&volume=226&year=2021): as Nilpotent cone (coadjoint null fiber for classical groups in characteristic zero)
@@ -488,6 +492,7 @@ A nilpotent orbit is an orbit of a reductive group acting adjointly on the nilpo
 
 Built on: Algebraic representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [NilpotentOrbits §2.4 The finite set of nilpotent orbits and the closure order](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower); [NilpotentOrbits §3.1 The subregular orbit of a simple Lie algebra](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower).  
+Status of the work: planned for SpringerResolutionAndCharacteristicCycles, after §6.1.  
 Needed by 2 papers (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *The Local Langlands Conjecture for G_2*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as Nilpotent orbit (general)
@@ -499,6 +504,7 @@ Also: Bala–Carter label.
 A nilpotent orbit label records an adjoint orbit of nilpotent elements in a specified reductive Lie algebra and characteristic, using the appropriate classification convention. In characteristic zero, classical labels use Jordan partitions with odd parts of even multiplicity for symplectic Lie algebras and even parts of even multiplicity for orthogonal Lie algebras, with two special-orthogonal orbits for very even partitions; Bala–Carter labels record a Levi subalgebra and a distinguished nilpotent orbit in it, with the standard refinements for exceptional types.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [LieHighestWeightPartII §2.2 Orthogonal and symplectic partitions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieHighestWeightPartII) (narrower).  
+Status of the work: planned for NilpotentOrbits, after §2.4.  
 Needed by 2 papers (not checked):
 
 - [Dan Ciubotaru, Michael Harris, *On the generalized Ramanujan and Arthur conjectures over function fields*, Annals of Mathematics 204 (2026), no. 2](https://annals.math.princeton.edu/2026/204-2/p03): as Nilpotent orbit label (classical partitions and exceptional Bala–Carter labels)
@@ -604,6 +610,7 @@ For a module or complex with a specified endomorphism U, its U-invertible part i
 
 Built on: Derived tensor product; Derived inverse limit; Solid module.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [IntegralHeckeAndGaloisDeterminants §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralHeckeAndGaloisDeterminants) (narrower); [PadicFamilies §0a.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamilies) (narrower); [PadicFamilies §0a.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamilies) (narrower).  
+Status of the work: planned for IntegralHeckeAndGaloisDeterminants, after §2.3.  
 Needed by 2 papers (not checked):
 
 - [George Boxer, Vincent Pilloni, *Higher Hida theory for Siegel modular forms*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-1): as Ordinary part (solid derived U-localization and integral p-adic ordinary cohomology)
@@ -727,6 +734,7 @@ A real (1,1)-form ω=iΣh_(jk)dz_j∧dz̄_k on a complex manifold is semipositiv
 
 Built on: Differential form of bidegree.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexComparisonPartII §C5.4 Integration over analytic cycles and the Chern normalisation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [ComplexHessianEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower).  
+Status of the work: planned for ComplexComparisonPartII, after §C5.4.  
 Needed by 2 papers (not checked):
 
 - [Junyi Xie, Xinyi Yuan, *Partial heights, entire curves, and the geometric Bombieri-Lang conjecture*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n2): as Strictly positive (1,1)-form (singular reduced analytic varieties, positivity via ambient representatives; pairs (D,ω) positive near π^(−1)(closure of D))
@@ -959,6 +967,7 @@ Let V be a finite-dimensional real vector space with a k-structure V_k (k⊂R a 
 
 Built on: Lattice in a locally compact group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic); [SlopesOfHermitianVectorBundles §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SlopesOfHermitianVectorBundles); [DiophantineApproximationAndTranscendence §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §0.2.  
 Needed by 2 papers (not checked):
 
 - [Oded Regev, Noah Stephens-Davidowitz, *A reverse Minkowski theorem*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.1): as Lattice subspace (subspaces of span_R L spanned by vectors of a lattice L, including {0})
@@ -982,6 +991,7 @@ Also: Nonholomorphic Eisenstein series.
 For a cofinite Fuchsian group Gamma, a cusp a and a scaling matrix sigma_a of cusp width one, the weight-zero Eisenstein series is E_a(z,s)=sum_(gamma in Gamma_a backslash Gamma) Im(sigma_a^(-1) gamma z)^s for Re(s)>1. Values elsewhere are given by meromorphic continuation; completed series multiply by the explicitly chosen gamma and L-factors. At the full modular group and cusp infinity, E(z,s)=(1/2) sum_(gcd(c,d)=1) y^s/|cz+d|^(2s).
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AnalyticNumberTheoryPartI §2.1b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI) (narrower); [AutomorphicSpectralTheory §1.25](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
+Status of the work: planned for AutomorphicSpectralTheory, after §1.23.  
 Needed by 2 papers (not checked):
 
 - [W. Duke, Ö. Imamoḡlu, Á. Tóth, *Geometric invariants for real quadratic fields*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p08): as Real-analytic Eisenstein series (level one; E^*(z,s)=pi^(-s) Gamma(s) zeta(2s) E(z,s))
@@ -1041,6 +1051,7 @@ Fix an action of an algebraic group H on a variety X over a field k. In the triv
 
 Built on: Zariski closure.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GrossZagierAndArithmeticHeightsPartII §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower); [EndoscopicTransferAndUnitaryTraceComparisonPartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparisonPartII) (narrower).  
+Status of the work: planned for GrossZagierAndArithmeticHeightsPartII, after §9.3.  
 Needed by 2 papers (not checked):
 
 - [Wei Zhang, *Weil representation and Arithmetic Fundamental Lemma*, Annals of Mathematics 193 (2021), no. 3](https://annals.math.princeton.edu/2021/193-3/p05): as Relative regular semisimple element (Adjacent unitary conjugation actions and Jacquet–Rallis symmetric and enhanced spaces over a p-adic field)
@@ -1111,6 +1122,7 @@ For a reductive group and an affine Grassmannian, the Satake category consists o
 
 Built on: de Rham affine Grassmannian; Loop group; Relative perverse sheaf; Convolution of sheaves; Fusion product; Universally locally acyclic complex.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GeometricSatakeAndFusion §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricSatakeAndFusion) (narrower); [GlobalShtukasAndFunctionFieldLanglands §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower).  
+Status of the work: planned for GlobalShtukasAndFunctionFieldLanglands, after §1.7.  
 Needed by 2 papers (not checked):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Satake category (B_dR local Hecke stack, bounded Schubert support, torsion-flat ULA coefficients)

@@ -165,6 +165,7 @@ A Hecke–Maass cusp form is a smooth square-integrable cuspidal automorphic fun
 
 Built on: Hecke operator; Locally symmetric orbifold.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MaassForms §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms) (narrower); [MaassForms §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms) (narrower); [MaassForms §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms) (narrower).  
+Status of the work: planned for MaassForms, after §7.4.  
 Needed by 1 paper (not checked):
 
 - [Paul D. Nelson, *Quantum variance on quaternion algebras, III*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.3): as Hecke–Maass form (unit L² norm, K₁-fixed, mean zero, Laplace eigenvalue >1/4)
@@ -198,7 +199,7 @@ For a regular Noetherian separated base S of finite Krull dimension with 2 inver
 
 Built on: Stable motivic homotopy category; Grothendieck–Witt spectrum of a Poincaré infinity-category; Motivic ring spectrum; Smooth scheme over a base.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Hermitian K-theory motivic spectrum (over a field of characteristic ≠ 2; unit map 1 → KQ)
@@ -222,6 +223,7 @@ For a finite extension E/F of fields of characteristic different from two with c
 
 Built on: Symmetric form; Witt group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §2.9.  
 Needed by 1 paper (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Hermitian transfer (involution-compatible transfer, including inseparable extensions and the coefficient functional λ_β)
@@ -315,6 +317,7 @@ For a map of commutative rings R → A, the HKR filtration on HH(A/R) is the fun
 
 Built on: Derived Hochschild homology; Cotangent complex; Derived de Rham cohomology; Negative cyclic homology; Filtered object in a stable infinity-category.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [RefinedTraceMethods §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [RefinedTraceMethods §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
+Status of the work: planned for RefinedTraceMethods, after §1.10.  
 Needed by 1 paper (not checked):
 
 - [Baptiste Morin, *Topological Hochschild homology and zeta values*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0067): as HKR filtration (R = Z, with Antieau's filtrations on HC⁻ and HP)
@@ -382,6 +385,7 @@ For a metric space with Lipschitz chains and mass, its d-dimensional homological
 
 Built on: Coarse equivalence of filling functions; Filling volume of a cycle; Mass of a Lipschitz chain; Singular Lipschitz chain.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeometricCurrents §G3a. Lipschitz chains in metric spaces, mass and filling volume](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
+Status of the work: planned for CoarseGeometryOfGroupsDictionary.  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Filling volume function (Lipschitz-chain filling for d≥2); Filling volume function of a group (group invariant using a contractible manifold or bounded-geometry model)
@@ -453,7 +457,7 @@ On SH(S), the homotopy t-structure has connective part SH(S)_{≥0} generated un
 
 Built on: t-structure; Stable motivic homotopy category; Motivic stable homotopy group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Homotopy t-structure on the stable motivic homotopy category (over a field F; connective covers E_{≥0})
@@ -633,6 +637,7 @@ For a Lie algebra g over k, a subalgebra h and an h-module V, the induced g-modu
 
 Built on: Critical level; Compact open subgroup of a loop group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AffineLieAlgebras §A2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower); [AffineLieAlgebras §A6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
+Status of the work: planned for AffineLieAlgebras, after §A2.4.  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Induced Lie algebra representation (trivial module of a compact open subalgebra induced to ĝ_crit, in smooth modules)
@@ -738,6 +743,7 @@ An irreducible (or admissible) smooth representation of a locally profinite grou
 
 Built on: Stable lattice in a smooth representation.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [IgusaVarietiesAndTorsionConcentration §7.9b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentration) (narrower); [SmoothRepresentationsOfLocalGroups §Maximal distinguished cuspidal types](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Status of the work: planned for SmoothRepresentationsOfLocalGroups.  
 Needed by 1 paper (not checked):
 
 - [Jean-François Dat, David Helm, Robert Kurinczuk, Gilbert Moss, *Finiteness for Hecke algebras of 𝑝-adic groups*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1034): as Integral representation (irreducible Q̄_ℓ-representations; integrality of supercuspidal pairs (M,σ))

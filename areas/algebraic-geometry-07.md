@@ -447,6 +447,7 @@ A morphism of locally noetherian formal schemes is flat if the induced maps of l
 
 Built on: Formal scheme.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartIII §R2.2 admissible formal schemes and admissible blow-ups, type (S) and `FS_C`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [AdicSpacesPartIII §R2.1 algebras topologically of finite presentation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
+Status of the work: planned for AdicSpacesPartIII, after §F0.4.  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Flat formal scheme (formal schemes over a DVR O_k (torsion-freeness))
@@ -546,6 +547,7 @@ Also: Commutative formal group law; g-dimensional formal group law; Non-commutat
 A formal group law of dimension g over a commutative ring R is a g-tuple F(X;Y)=(F_1,…,F_g) of power series in R[[X_1,…,X_g,Y_1,…,Y_g]] with F(X;0)=X=F(0;X) and F(F(X;Y);Z)=F(X;F(Y;Z)); it is commutative if F(X;Y)=F(Y;X), and inverses exist automatically. Nori's non-commutative variant takes F_i in completed power series where the X-variables do not commute among themselves (nor the Y's) but each X_i commutes with each Y_j, with the same unit and associativity identities.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.12 Commutative formal Lie groups, their dimension and `p`-divisibility](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [HeightsRationalPointsAndObstructions §1.15a Integral commutative formal groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
+Status of the work: planned for FiniteFlatGroupsAndIntegralPadicHodgeTheory, after §R07.1.12.  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Formal group law (commutative g-dimensional over a field; also Nori's non-commutative variant)
@@ -893,6 +895,7 @@ For an action of an algebraic group G on an irreducible variety X, a generic sta
 
 Built on: Group scheme action; Stabilizer group scheme.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [VirtualFundamentalClassPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §1.14.  
 Needed by 1 paper (not checked):
 
 - [Gergely Bérczi, Frances Kirwan, *Moment maps and cohomology of non-reductive quotients*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01218-0): as Generic stabilizer order (order of the finite generic stabilizer of H and of its torus T^H on a dense open set; the correction n₀ is their ratio)
@@ -1074,6 +1077,7 @@ For a point x of a k-analytic space with completed residue field H(x), its grade
 
 Built on: Berkovich analytic space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometry §7.10.2 Nonarchimedean local models and étale quotients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
+Status of the work: planned for TropicalAndBerkovichArithmetic, after §0.15.  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Graded residue field (general, with homogeneous polynomial relations)

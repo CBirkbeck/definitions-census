@@ -25,6 +25,7 @@ For a cofinite Fuchsian group with a compatible unitary weight-k multiplier, a M
 
 Built on: Weight-k hyperbolic Laplacian; Hecke correspondence action.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [MaassForms §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms) (narrower); [AutomorphicFormsOnReductiveGroups §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower); [MetaplecticAutomorphicForms §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
+Status of the work: planned for MaassForms, after §1.1.  
 Needed by 6 papers (checked):
 
 - [W. Duke, Ö. Imamoḡlu, Á. Tóth, *Geometric invariants for real quadratic fields*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p08): as Maass cusp form (even level-one weight-zero form, nonzero and Hecke-normalized); Half-integral weight Maass form (weight 1/2 on Gamma_0(4) with unitary theta multiplier)
@@ -330,6 +331,7 @@ For a finite-image complex representation rho of the absolute Galois group of a 
 
 Built on: Frobenius element.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArtinRepresentations §3.4 The Euler product on `Re s > 1`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArtinRepresentations) (narrower); [ArtinRepresentations §4.1 The meromorphic Artin L-function](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArtinRepresentations) (narrower).  
+Status of the work: planned for ArtinRepresentations, after §4.1.  
 Needed by 5 papers (not checked):
 
 - [Samit Dasgupta, Mahesh Kakde, *On the Brumer–Stark conjecture*, Annals of Mathematics 197 (2023), no. 1](https://annals.math.princeton.edu/2023/197-1/p05): as Artin L-function (one-dimensional characters of an abelian CM extension; value at zero)
@@ -603,6 +605,7 @@ A hyperbolic orbifold is a quotient of real hyperbolic space by a discrete group
 
 Built on: Identity component of the Lorentz group; Lattice in a locally compact group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FuchsianOrbifoldsPartII §0.2 Nielsen core](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower); [BianchiModularForms §0.3 Discreteness and the hyperbolic quotient](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BianchiModularForms) (narrower).  
+Status of the work: planned for Orbifolds, after §2.4.  
 Needed by 5 papers (not checked):
 
 - [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Hyperbolic orbifold and associated locally symmetric space (finite-volume quotients K\G/Γ)
@@ -988,6 +991,7 @@ For a p-adic semilinear representation, take the appropriate G_{K∞}-fixed loca
 
 Built on: Completed scalar extension; Locally analytic vector.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PadicHodgeTheory §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheory) (same); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.P7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [RationalAnalyticPrismatization §11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalAnalyticPrismatization) (wider); [RationalAnalyticPrismatization §11.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalAnalyticPrismatization) (wider).  
+Status of the work: planned for PadicHodgeTheory, after §4.4.  
 Needed by 5 papers (not checked):
 
 - [Lue Pan, *On locally analytic vectors of the completed cohomology of modular curves II*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.3): as Cyclotomic decompletion and Sen operator (cyclotomic decompletion of finite and LB semilinear representations)
@@ -1231,6 +1235,7 @@ Needed by 5 papers (checked and corrected):
 If an algebra Z acts on a vector space, a vector v is Z-finite when the subspace Z v is finite-dimensional over the coefficient field. In automorphic representation theory Z is the center of the universal enveloping algebra of the complexified archimedean Lie algebra, acting by right differentiation.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [AutomorphicFormsOnReductiveGroups §3.1 Smooth automorphic vectors and classical components](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower); [CompactGroupsPartII §2.1 G-finite vectors in Banach representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/CompactGroupsPartII) (narrower).  
+Status of the work: planned for AutomorphicFormsOnReductiveGroups, after §2.2.  
 Needed by 5 papers (not checked):
 
 - [Laurent Clozel and Jack A. Thorne, *Level-raising and symmetric power functoriality, III*, Duke Mathematical Journal (2017)](https://www.maths.cam.ac.uk/person/jat58?page=3): as Z-finite vector (infinitesimal-center finiteness of automorphic forms)
@@ -1428,6 +1433,7 @@ For a scheme X over a field k, evaluation of α∈Br′(X) at a point P∈X(K) o
 
 Built on: Cohomological Brauer group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HeightsRationalPointsAndObstructions §2.20 Brauer pairing on zero-cycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [RealSurfacePeriodIndex §1.4 Real evaluation and the nonzero evaluation locus](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower); [HeightsRationalPointsAndObstructions §2.13 The cohomological Brauer–Manin pairing](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
+Status of the work: planned for HeightsRationalPointsAndObstructions, after §2.20.  
 Needed by 4 papers (not checked):
 
 - [Martin Bright, Rachel Newton, *Evaluating the wild Brauer group*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-2): as Brauer evaluation map (general)
@@ -1442,6 +1448,7 @@ For a representation pi of a group G and a one-dimensional character chi:G→k×
 
 Built on: Local Langlands parameter.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [SmoothRepresentationsOfLocalGroups §SR.0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [ArithmeticGaloisRepresentations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [AnticyclotomicLocalUnits §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnticyclotomicLocalUnits) (narrower).  
+Status of the work: defined in ArithmeticGaloisRepresentations §1.2.  
 Needed by 4 papers (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *The Local Langlands Conjecture for G_2*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as Quadratic twist (quadratic characters through determinant, similitude multiplier or spinor norm; central parameter twist)
@@ -1455,6 +1462,7 @@ For a finite-type scheme X over a field, CH_k(X) is the group generated by integ
 
 Built on: Deligne–Mumford stack.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VirtualFundamentalClassPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII); [VirtualFundamentalClass §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass) (narrower); [CrystallineCohomologyPartII §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
+Status of the work: planned for VirtualFundamentalClassPartII, after §2.2.  
 Needed by 4 papers (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Higher Siegel–Weil formula for unitary groups: the non-singular terms*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/235-2): as Chow group of a stack (rational Chow groups of Deligne–Mumford stacks)
@@ -1468,6 +1476,7 @@ A cocharacter of an algebraic group G over a field k is a homomorphism of k-grou
 
 Built on: Reductive group scheme; Maximal torus.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GroupSchemesOverABase §2.7 Cocharacters, subtori, quotients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower); [BunGAndNewtonStrata §1.4 Rational slope protorus](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (narrower); [BunGAndNewtonStrata §1.5 Newton orbit space and rational dominance](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (narrower).  
+Status of the work: planned for ReductiveGroups, after §7.2.  
 Needed by 4 papers (not checked):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Cocharacter (geometric conjugacy class and its dominant representative)
@@ -1497,6 +1506,7 @@ On an analytic pro-etale site, pull back the structural and integral structural 
 
 Built on: Pro-étale site; Coherent sheaf.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AInfCohomology §AI.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [PadicHodgeTheory §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheory) (narrower); [HodgeTateAndCanonicalSubgroups §6.30](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
+Status of the work: planned for AInfCohomology, after §AI.3.1.  
 Needed by 4 papers (not checked):
 
 - [Ben Heuer, *A p-adic Simpson correspondence for smooth proper rigid varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Completed structure sheaf (p-adic completion on the rigid pro-etale site; scalar extension B-hat)

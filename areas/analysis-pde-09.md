@@ -9,6 +9,7 @@ A Stein space is a reduced (Hausdorff, second-countable) complex space X that is
 
 Built on: Reduced complex space; Holomorphically convex complex space; Holomorphic separability.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [RealAnalyticGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
+Status of the work: planned for ComplexComparisonPartII, after §C1.5.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Stein manifold (complex manifolds, with the local-coordinate clause); Stein space (reduced complex spaces, singularities allowed)
@@ -53,7 +54,7 @@ For a domain Ω⊂R^d and a space X of solenoidal vector fields (L^p_σ(Ω), L^�
 
 Built on: Stokes equations; Space of solenoidal vector fields; Pseudo-resolvent; Sector in the complex plane.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [IncompressibleFluids §1.4 Solenoidal Sobolev spaces (S4)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Jun Geng, Zhongwei Shen, *Resolvent estimates in \(L^{\infty }\) for the Stokes operator in nonsmooth domains*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01383-4): as Stokes operator (on C_{0,σ}(Ω) and L^∞_σ(Ω) for bounded Lipschitz and exterior domains, defined through an injective pseudo-resolvent on Σ_θ)
@@ -318,7 +319,7 @@ For the water-wave equations, with pressure P vanishing on the free surface, the
 
 Built on: Water-wave equations; Normal derivative; Dirichlet-to-Neumann operator.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Diego Córdoba, Alberto Enciso, Nastasia Grubic, *Finite-time singularity formation for angle-crested water waves*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0063): as Taylor coefficient (σ=G(z)ψ+g∂_sRe z+(∂_sV)·V^⊥ with ψ=−g Im z−|V|²/2; boundary equation V_t+ig=iz_sσ)
@@ -469,6 +470,7 @@ Also: Totally geodesic embedding; Affine map of Riemannian manifolds.
 A smooth map f:(M,g)→(N,h) is totally geodesic if it takes constant-speed geodesics to constant-speed geodesics, equivalently if its second fundamental form ∇df vanishes; for an isometric immersion this means a totally geodesic image. For geodesic metric spaces the analogous notion maps geodesic segments to geodesic segments.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [RealSemisimpleLieGroups §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Status of the work: planned for RiemannianGeometry, after §R5a.  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Totally geodesic map (Riemannian (and possibly Kobayashi-metric) geodesics)
@@ -571,6 +573,7 @@ Also: Topological triangulation; Locally finite triangulation; Generalised trian
 A triangulation of a surface X is a countable locally finite family of closed topological triangles (homeomorphic images of a closed 2-simplex) covering X such that any two are disjoint or meet in exactly one common vertex or one common full edge; equivalently, a homeomorphism onto X from the realization of a locally finite 2-dimensional simplicial complex. In generalised triangulations two triangles may share several edges or vertices.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TeichmullerGeometry §0.0b Invariance of the boundary and PL structures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
+Status of the work: planned for GeometricTopology, after §11.2.1.  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, Lasse Rempe, *Non-compact Riemann surfaces are equilaterally triangulable*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01375-4): as Triangulation of a surface (Riemann surfaces, including generalised triangulations from gluing)
@@ -628,6 +631,7 @@ A type III von Neumann algebra is of type III₁ if its flow of weights is trivi
 
 Built on: Type III von Neumann algebra; Flow of weights; Continuous core of a von Neumann algebra.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VonNeumannAlgebras §11.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Status of the work: planned for VonNeumannAlgebras, after §11.14.  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Type III_1 von Neumann algebra (general, factors and summands)
@@ -1041,7 +1045,7 @@ A vortex sheet is a weakly divergence-free velocity field that is smooth on both
 
 Built on: Divergence-free vector field; Incompressible Euler equation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Alberto Enciso, Javier Peñafiel-Tomás, Daniel Peralta-Salas, *An extension theorem for weak solutions of the 3d incompressible Euler equations and applications to singular flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10012): as Vortex sheet (flat periodic sheets between constant states)
@@ -1052,7 +1056,7 @@ For a steady planar flow with stream function ψ, a vorticity function is a func
 
 Built on: Stream function; Vorticity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Erik Wahlén, Jörg Weber, *Large-amplitude steady gravity water waves with general vorticity and critical layers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0054): as Vorticity function (γ∈C^{1,1}_loc with bounded derivative, no sign restriction)
@@ -1098,7 +1102,7 @@ The (gravity) water-wave problem seeks a time-dependent fluid domain Ω(t), velo
 
 Built on: Incompressible Euler equations; Kinematic boundary condition; Divergence-free vector field; Irrotational vector field.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Diego Córdoba, Alberto Enciso, Nastasia Grubic, *Finite-time singularity formation for angle-crested water waves*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0063): as Water-wave equation (2D, unit density, irrotational, no surface tension, bounded closed interface or periodic infinite depth, interface with a corner)

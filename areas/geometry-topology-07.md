@@ -369,6 +369,7 @@ For a group G acting freely and cocompactly by deck transformations on the unive
 
 Built on: Classifying space; Aspherical space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MorseNovikov §2.2 Periods and connected abelian covers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseNovikov) (narrower).  
+Status of the work: planned for MorseNovikov, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Claudio Llosa Isenrich, Pierre Py, *Subgroups of hyperbolic groups, finiteness properties and complex hyperbolic lattices*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01223-3): as Equivariant height function (universal covers of K(G,1)s, smooth closed-manifold version via closed 1-forms)
@@ -438,6 +439,7 @@ For a holomorphic vector bundle E with a Hermitian metric over a complex manifol
 
 Built on: Hermitian metric on a complex vector bundle; Connection on a principal bundle; Reduction of structure group; Principal bundle.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexKahlerGeometry §4.2 Chern connections and Koszul–Malgrange](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
+Status of the work: planned for ComplexKahlerGeometry, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Nathaniel Sagman, Peter Smillie, *Unstable minimal surfaces in symmetric spaces of non-compact type*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.4): as Chern connection (Hermitian holomorphic vector bundles and holomorphic K_C-bundles with a K-reduction)
@@ -505,6 +507,7 @@ The Clifford torus in S³⊂C² is C={(z,w):|z|²=|w|²=1/2}, an embedded flat m
 
 Built on: Lens space; Minimal surface.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MinimalSurfaces §6.5 Examples in `S³` and `ℝP³`: equatorial sphere, projective plane, Clifford torus](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
+Status of the work: planned for MinimalSurfaces, after §6.5.  
 Needed by 1 paper (not checked):
 
 - [Daniel Ketover, Yevgeny Liokumovich, *The Smale conjecture and min-max theory*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01334-z): as Clifford torus (S³ and round lens spaces)
@@ -640,7 +643,7 @@ For an n-dimensional k-handle D^k×D^{n−k}, the core is D^k×{0} and the cocor
 
 Built on: Handle attachment; Weinstein handle; Cylindrical Lagrangian submanifold.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CerfTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CerfTheory) (narrower); [RicciFlow §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RicciFlow) (narrower).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Cocore disk (index-n Weinstein handles in dimension 2n, extended through the completion)
@@ -842,8 +845,7 @@ Also: Complete Riemannian metric; Metrically complete Riemannian manifold.
 A connected Riemannian manifold is complete if its Riemannian distance is a complete metric; by Hopf–Rinow this is equivalent to geodesic completeness and to compactness of closed bounded sets. For nonsmooth or singular metrics completeness refers to the induced length metric, and the treatment of singular points must be specified.
 
 Built on: Uniformly Euclidean metric.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HopfRinow §Layer 1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/HopfRinow) (narrower); [HopfRinow §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/HopfRinow) (narrower).  
-Status of the work: being added to RiemannianGeometry (§R4.10) in [pull request #6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [RiemannianGeometry §R4.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (same).  
 Needed by 1 paper (not checked):
 
 - [Simone Cecchini, Georg Frenck, Rudolf Zeidler, *Positive scalar curvature with point singularities*, Duke Mathematical Journal 175 (2026), no. 14](https://doi.org/10.1215/00127094-2025-0077): as Complete Riemannian metric (uniformly Euclidean metric with isolated singular points retained and completed across)

@@ -42,6 +42,7 @@ A coefficient height of a Weierstrass equation is a specified size function on i
 
 Built on: Weighted coefficient height; Weil height for a line bundle; Density with respect to a height.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ArithmeticStatisticsPartI §0.4 Elliptic invariant families](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartI) (narrower).  
+Status of the work: planned for EllipticCurves, after Layer 8.  
 Needed by 1 paper (not checked):
 
 - [Ana Caraiani and James Newton, *On the modularity of elliptic curves over imaginary quadratic fields*, arXiv:2301.10509](https://arxiv.org/abs/2301.10509): as Height of a Weierstrass equation (Height ordering of Weierstrass equations; the paper does not specify which convention)
@@ -64,6 +65,7 @@ For a commutative ring R with involution σ, a matrix T∈M_m(R) is Hermitian if
 
 Built on: Quadratic étale algebra.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [EuclideanJordanAlgebras §0.2 The models](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EuclideanJordanAlgebras); [EndoscopicTransferAndUnitaryTraceComparisonPartII §2.1 The spherical module on all invertible Hermitian matrices](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparisonPartII); [HermitianFormsAndLattices §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices).  
+Status of the work: planned for HermitianFormsAndLattices, after §1.0.  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Hermitian matrix (m×m over F, O_F, C and F_0⊗F for imaginary quadratic or local quadratic F; positive definite complex ones)
@@ -247,6 +249,7 @@ For a smooth algebraic or analytic space, ordinary Hodge cohomology is H^q(X,Ome
 
 Built on: Filtered vector bundle with connection; de Rham complex; Hypercohomology.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [HodgeTateAndCanonicalSubgroups §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
+Status of the work: defined in HodgeTateAndCanonicalSubgroups §7.17.  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *p-adic Hodge theory for rigid-analytic varieties*, Forum of Mathematics, Pi 1 (2013), e1](https://people.mpim-bonn.mpg.de/scholze/pAdicHodgeTheory.pdf): as Hodge cohomology (graded filtered de Rham hypercohomology with flat coefficients)
@@ -270,6 +273,7 @@ The Hodge filtration of the contravariant Dieudonné crystal of a p-divisible gr
 
 Built on: Dieudonné crystal; Algebraic de Rham cohomology; Cocharacter.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [AbelianSchemesAndArithmeticModuli §A4.CR.7.2 Crystalline Dieudonné theory](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII §2.9 Adapted p-divisible deformation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheoryPartII) (narrower).  
+Status of the work: planned for AbelianSchemesAndArithmeticModuli, after §A4.CR.7.2.  
 Needed by 1 paper (not checked):
 
 - [Chao Li, Wei Zhang, *On the arithmetic Siegel–Weil formula for GSpin Shimura varieties*, Inventiones Mathematicae (2022)](https://www.math.columbia.edu/~chaoli/): as Hodge filtration (contravariant Fil^1=ω_X, quotient Lie(X^∨), and μ-type condition)
@@ -546,6 +550,7 @@ A morphism f between modules or bundles with connection is horizontal if (f tens
 
 Built on: Integrable connection; Algebraic representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CrystallineCohomology §CR.1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
+Status of the work: planned for MordellLawrenceVenkateshPartII, after §2.4.  
 Needed by 1 paper (not checked):
 
 - [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Horizontal morphism (general)
@@ -682,6 +687,7 @@ For a nontrivial subgroup G of the symmetric group on an n-element set, its perm
 
 Built on: Index of a permutation.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ArithmeticStatisticsPartV §Malle invariants of a permutation group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartV) (narrower).  
+Status of the work: planned for ArithmeticStatisticsPartV.  
 Needed by 1 paper (not checked):
 
 - [Manjul Bhargava, *Galois groups of random integer polynomials and van der Waerden's Conjecture*, Annals of Mathematics 201 (2025), no. 2](https://annals.math.princeton.edu/2025/201-2/p01): as Index of a permutation group (general)
@@ -691,6 +697,7 @@ Needed by 1 paper (not checked):
 The index of a nonempty finite-type variety over a field is the positive generator of the subgroup of Z generated by the degrees of its closed points. Equivalently it is the gcd of degrees of finite field extensions over which the variety has a point; it is the least positive degree of a zero-cycle with integer coefficients, not necessarily an effective one.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [SchemeAndStackFoundations §3.6 Picard torsors of a curve without a rational point and rational divisor classes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §3.6.  
 Needed by 1 paper (not checked):
 
 - [Manjul Bhargava, Benedict H. Gross, Xiaoheng Wang, appendix by Tim Dokchitser and Vladimir Dokchitser, *A positive proportion of locally soluble hyperelliptic curves over Q have no point over any odd degree extension*, Journal of the American Mathematical Society (2017)](https://collaborate.princeton.edu/en/publications/a-positive-proportion-of-locally-soluble-hyperelliptic-curves-ove/): as Index (gcd of closed-point degrees for curves over Q)
@@ -813,6 +820,7 @@ Also: Intertwining of characters.
 For representations rho_i of subgroups H_i⊂G, an element g intertwines them if Hom_(H_1∩gH_2g^(-1))(rho_1,rho_2 composed with Ad(g^(-1))) is nonzero. The representations intertwine if such a g exists; for one-dimensional characters this says their restrictions agree on the intersection.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SmoothRepresentationsOfLocalGroups §Compact-induction irreducibility criterion](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Status of the work: planned for SmoothRepresentationsOfLocalGroups.  
 Needed by 1 paper (not checked):
 
 - [Colin J. Bushnell and Guy Henniart, *Higher ramification and the local Langlands correspondence*, Annals of Mathematics 185 (2017), no. 3](https://annals.math.princeton.edu/2017/185-3/p05): as Intertwining of characters (characters of compact open subgroups of GL(V))
@@ -823,6 +831,7 @@ For a distinguished pair (G,H) and a normalized representation induced from P=MN
 
 Built on: Normalized parabolic induction; Normalized intertwining operator; Flicker–Rallis period.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GanGrossPrasadUnitaryGroups §6.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GanGrossPrasadUnitaryGroups) (narrower).  
+Status of the work: planned for GanGrossPrasadUnitaryGroups, after §6.1a.  
 Needed by 1 paper (not checked):
 
 - [Raphaël Beuzart-Plessis, Pierre-Henri Chaudouard, Michał Zydor, *The global Gan-Gross-Prasad conjecture for unitary groups: the endoscopic case*, Publications Mathématiques de l'IHÉS (2022)](https://pmihes.centre-mersenne.org/volume/PMIHES_2022__135_/): as Flicker–Rallis intertwining period (Flicker–Rallis induced-model period and Weyl translates)
@@ -843,6 +852,7 @@ Also: Conjugation-invariant distribution.
 A distribution on a locally compact group is a continuous linear functional on its chosen test-function space. It is conjugation invariant if D(f∘Ad(g))=D(f) for every group element g, equivalently if it factors through test functions modulo the span of conjugation differences; over a p-adic field the test functions are locally constant with compact support.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [VStackSheavesAndLisseCategoriesPartII §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower).  
+Status of the work: planned for AutomorphicSpectralTheory, after §0.11.  
 Needed by 1 paper (not checked):
 
 - [David Hansen, *Excursion operators and the stable Bernstein center*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Invariant distribution (general)
@@ -875,6 +885,7 @@ Also: Invariant coordinate ring; Ring of invariants.
 For an affine group scheme H acting on an affine scheme Spec A over R, the invariant ring A^H is the subalgebra of elements whose coaction is a↦a tensor 1. If R is a domain, A embeds in A_K and only a generic-fiber action is specified, the integral invariant algebra is A intersect (A_K)^(H_K) inside A_K. This integral-intersection construction does not assert that taking invariants commutes with reduction modulo a prime.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [LanglandsParameterStacks §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower); [NonabelianLevelStructures §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonabelianLevelStructures) (narrower).  
+Status of the work: planned for ReductiveGroups, after Layer 3A.  
 Needed by 1 paper (not checked):
 
 - [Rodolphe Richard, Andrei Yafaev, *Generalised André-Pink-Zannier conjecture for Shimura varieties of Abelian type*, Publications Mathématiques de l'IHÉS (2025)](https://pmihes.centre-mersenne.org/volume/PMIHES_2025__141_/): as Invariant coordinate ring (right-translation invariants on G and their saturated integral subring)
@@ -896,6 +907,7 @@ Needed by 1 paper (not checked):
 For an invertible ideal I⊂A, localization away from I is M[1/I]=colim_n(M⊗_A I^{−n}), with transition maps induced by I⊂A. Locally where I=(d), this is M[1/d], and these localizations glue independently of the generator.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PrismaticCohomologyPartIII §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower).  
+Status of the work: planned for DerivedModuleAlgebra, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Inversion of an invertible ideal (localization of modules and complexes)
@@ -907,6 +919,7 @@ An invertible sheaf on an algebraic stack is an O-module on its smooth-étale si
 
 Built on: Algebraic stack.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [EquivariantIntersectionTheory §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §1.22.  
 Needed by 1 paper (not checked):
 
 - [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Invertible sheaf on an algebraic stack (general)
@@ -927,6 +940,7 @@ An irreducible component of a topological space is a maximal irreducible subset,
 
 Built on: Algebraic stack.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VirtualFundamentalClassPartII §1.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower).  
+Status of the work: planned for StackPointsAndResidualGerbes, after §0.5.  
 Needed by 1 paper (not checked):
 
 - [Daniel Le, Bao V. Le Hung, Brandon Levin, Stefano Morra, *Local models for Galois deformation rings and applications*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-3): as Irreducible component (scheme and algebraic-stack components with reduced induced structure)
@@ -961,6 +975,7 @@ A rigid analytic space is irreducible if it is nonempty and cannot be expressed 
 
 Built on: Rigid analytic space; Zariski closure.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartV §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartV) (same); [AdicSpacesPartV §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartV) (same).  
+Status of the work: planned for AdicSpacesPartV, after §1.5.  
 Needed by 1 paper (not checked):
 
 - [Sean Howe, Christian Klevdal, *Admissible pairs and p-adic Hodge structures II: the bi-analytic Ax-Lindemann theorem*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-2): as Rigid analytic irreducibility (reduced rigid variety and geometric irreducibility)
@@ -1037,6 +1052,7 @@ Also: Completed group algebra; Rational Iwasawa algebra.
 For a profinite group G and a complete discrete valuation ring O, its completed group algebra is O[[G]]=lim_(n,U)(O/ϖ^n)[G/U], over open normal subgroups U and coefficient exponents n. The rational Iwasawa algebra over K=Frac(O) is K⊗_O O[[G]], inverting the coefficient uniformizer after the integral completion.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [LocallyAnalyticRepresentationsOfLocalGroups §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [LocallyAnalyticDistributionsPartII §Summary.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticDistributionsPartII) (narrower).  
+Status of the work: planned for PadicMeasuresIwasawaAlgebras, after §1.7.  
 Needed by 1 paper (not checked):
 
 - [Weibo Fu, *Sharp bounds for multiplicities of Bianchi modular forms*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p03): as Rational Iwasawa algebra (rational Iwasawa algebra K⊗_O O[[G]], with uniformly bounded denominators)
@@ -1058,6 +1074,7 @@ In a cyclotomic tower, embed the global cyclotomic-unit groups in the correspond
 
 Built on: Cyclotomic unit; Cyclotomic tower; Norm-compatible unit.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [IntegralIwasawaTheory §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralIwasawaTheory) (narrower).  
+Status of the work: planned for IntegralIwasawaTheory, after §7.3.  
 Needed by 1 paper (not checked):
 
 - [Joaquín Rodrigues Jacinto and Chris Williams, *An introduction to p-adic L-functions*, arXiv:2309.15692](https://arxiv.org/abs/2309.15692): as Completed cyclotomic-unit module (norm limit of local closures of plus principal cyclotomic units)
@@ -1068,6 +1085,7 @@ Also: Iwasawa mu-invariant.
 For a finitely generated torsion module M over Λ=O[[T]], where O is a complete discrete valuation ring with uniformizer ϖ, its μ-invariant is the multiplicity of the height-one prime (ϖ) in its characteristic divisor. Equivalently it is the length of M_(ϖ) over Λ_(ϖ), or the exponent of ϖ in a characteristic power series; finite-character components are treated separately.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [PadicMeasuresIwasawaAlgebras §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicMeasuresIwasawaAlgebras) (narrower).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Kentaro Nakamura, *Zeta morphisms for rank two universal deformations*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Iwasawa μ-invariant (torsion O[[T]]-modules, componentwise for finite characters)

@@ -371,6 +371,7 @@ An arithmetic lift of a residual representation of a geometric étale fundamenta
 
 Built on: Arithmetic representation of a geometric fundamental group; Invariant lattice.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [MappingClassGroupsAndCanonicalRepresentations §11.1 Arithmetic lifts and residual non-liftability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
+Status of the work: planned for InverseGaloisAndArithmeticFundamentalGroups, after §IG.1.4.  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Arithmetic lift (residue characteristic p, coefficients in an algebraic closure of a p-adic field)
@@ -487,7 +488,7 @@ For a surface S in [-1,1]×Y representing Z∈H_2(Y,α,β), its slices near each
 
 Built on: Closed braid; Relative homology class between orbit sets.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap EmbeddedContactHomologyDictionary (in preparation).  
+Status of the work: in the new roadmap EmbeddedContactHomologyDictionary ([pull request #6433](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6433), open).  
 Needed by 1 paper (not checked):
 
 - [Daniel Cristofaro-Gardiner, Vincent Humilière, Sobhan Seyfaddini, *Proof of the simplicity conjecture*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.3): as Asymptotic writhe (surfaces between orbit sets in mapping tori)
@@ -641,6 +642,7 @@ A compact orientable irreducible 3-manifold M is (geometrically) atoroidal if ev
 
 Built on: Essential surface.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [GeometricTopology §8.5 The JSJ theorem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [GeometricTopology §8.5.1 The relative JSJ theorem for compact torus-boundary manifolds](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
+Status of the work: planned for GeometricTopology, after §8.5.1.  
 Needed by 1 paper (not checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Atoroidal 3-manifold (compact orientable irreducible 3-manifolds with boundary, embedded π₁-injective tori isotopic into ∂M)
@@ -999,6 +1001,7 @@ For compact connected manifolds M₁,M₂ of the same dimension n with nonempty 
 
 Built on: Handle attachment.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings).  
+Status of the work: planned for GeometricTopology, after §1.4.  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Boundary connected sum (compact manifolds with unknotted, disjoint attaching handles in the embedded setting)

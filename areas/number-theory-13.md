@@ -231,6 +231,7 @@ Also: Frobenius endomorphism.
 For a scheme X of characteristic p, its absolute Frobenius is the identity on the underlying space and raises sections of its structure sheaf to their pth powers. The relative Frobenius X to X^(p) is its factorization over the Frobenius twist of the base; for X over F_q the iterated q-power Frobenius is an F_q-endomorphism.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [DeligneWeightsAndPurity §1.1. The abelian-variety Frobenius adapter](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.1 Relative Frobenius and Verschiebung](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin, Keerthi Madapusi Pera, Sug Woo Shin, *Honda-Tate theory for Shimura varieties*, Duke Mathematical Journal (2022)](https://people.math.harvard.edu/~kisin/preprints.html): as Frobenius endomorphism (q-power Frobenius of abelian varieties over finite fields and its realizations)
@@ -296,6 +297,7 @@ For q=p^e, take the free module over a characteristic-p coefficient field on fin
 
 Built on: Thakur multiple zeta value.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [DrinfeldModulesAndTModulesPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DrinfeldModulesAndTModulesPartII) (narrower).  
+Status of the work: planned for DrinfeldModulesAndTModulesPartII, after §1.3.  
 Needed by 1 paper (not checked):
 
 - [Chieh-Yu Chang, Yen-Tsung Chen, Yoshinori Mishiba, *On Thakur's basis conjecture for multiple zeta values in positive characteristic*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878?pageNum=2): as q-shuffle product (Bilinear product on the formal index space over k)
@@ -353,6 +355,7 @@ Also: Marked G-extension.
 Fix a transitive permutation group G acting on a finite set B and a ground field k with separable closure. A G-extension is a finite separable extension L/k whose Galois closure acts on Emb_k(L,L_normal) as the permutation group G; in the marked version an isomorphism of groups and an equivariant bijection with B are included. Counting marked objects and counting unmarked k-isomorphism classes are different conventions.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ArithmeticStatisticsPartV §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartV) (narrower); [ArithmeticStatisticsPartIV §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartIV) (narrower).  
+Status of the work: planned for ArithmeticStatisticsPartV, after §3.9.  
 Needed by 1 paper (not checked):
 
 - [Robert Lemke Oliver, Jiuya Wang, Melanie Matchett Wood, *The average size of 3-torsion in class groups of 2-extensions*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as G-extension (marked transitive permutation G-extensions of number fields, especially 2-groups)
@@ -386,6 +389,7 @@ For a finite separable extension L_prime/L, corestriction is the group-cohomolog
 
 Built on: Twisted Galois cohomology.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ProfiniteCohomology §10.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomology) (narrower); [ProfiniteCohomology §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomology) (narrower).  
+Status of the work: planned for ProfiniteCohomology, after §9.7.  
 Needed by 1 paper (not checked):
 
 - [Uwe Jannsen, *Hasse principles for higher-dimensional fields*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p01): as Galois cohomology corestriction (general)
@@ -397,6 +401,7 @@ For a discretely valued field L with residue field k and invertible coefficient 
 
 Built on: Twisted Galois cohomology; Logarithmic de Rham–Witt sheaf.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [K2SymbolsBrauerPartII §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/K2SymbolsBrauerPartII) (narrower); [MotivesAndAlgebraicCycles §0.5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Status of the work: planned for LogicAndDefinabilityInNumberTheoryPartII, after §1.1.  
 Needed by 1 paper (not checked):
 
 - [Uwe Jannsen, *Hasse principles for higher-dimensional fields*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p01): as Galois cohomology residue (general)
@@ -407,6 +412,7 @@ A field embedding L→L_prime and compatible separable closures induce a homomor
 
 Built on: Twisted Galois cohomology.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [QuadraticFormInvariantsPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuadraticFormInvariantsPartII) (narrower); [ProfiniteCohomology §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProfiniteCohomology) (narrower).  
+Status of the work: planned for ProfiniteCohomology, after §9.7.  
 Needed by 1 paper (not checked):
 
 - [Uwe Jannsen, *Hasse principles for higher-dimensional fields*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p01): as Galois cohomology restriction (general)
@@ -450,6 +456,7 @@ For a finite-quotient L-group G-dual semidirect Gal(E/F) over a coefficient ring
 
 Built on: L-group; C-group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [LanglandsParameterStacks §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower).  
+Status of the work: planned for GlobalGaloisDeformationsPartII, after §0.1.  
 Needed by 1 paper (not checked):
 
 - [Vytautas Paškūnas and Julian Quast, *On local Galois deformation rings: generalised reductive groups*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Admissible L-group representation (integral and residual parameters into finite-quotient L- and C-groups)
@@ -461,6 +468,7 @@ For a Hida family X, a Galois representation over X is a locally free coefficien
 
 Built on: Hida family; Automorphic Galois representation; Ordinary Galois representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PadicFamilies §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamilies) (narrower); [PadicFamilies §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamilies) (narrower); [OrdinaryAutomorphicFormsAndModularityLifting §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrdinaryAutomorphicFormsAndModularityLifting) (narrower).  
+Status of the work: planned for PadicFamilies, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Daniel Disegni, *The universal p-adic Gross–Zagier formula*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-2): as Universal Galois representation (rank two over a suitable Hida-family open; ordinary lines and selfdual pairing on the selfdual locus)
@@ -573,6 +581,7 @@ For a complex abelian scheme π:A→S of relative dimension g and an irreducible
 
 Built on: Betti map; Complex analytification.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [AbelianSchemesAndArithmeticModuliPartII §B0.2 Birational invariance of generic Betti rank](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII); [AbelianSchemesAndArithmeticModuliPartII §B1.3 Non-degenerate subvarieties](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII); [AbelianSchemesAndArithmeticModuliPartII §B1.4 Betti-form criterion for maximal rank](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII).  
+Status of the work: planned for AbelianSchemesAndArithmeticModuliPartII, after §B0.1.  
 Needed by 1 paper (not checked):
 
 - [Ziyang Gao, Philipp Habegger, *The relative Manin–Mumford conjecture*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01443-3): as Generic Betti rank (general)
@@ -617,6 +626,7 @@ Needed by 1 paper (not checked):
 For a fundamental discriminant Δ and an integral binary quadratic form Q=[a,b,c] of discriminant D such that Δ divides D and D/Δ is a quadratic discriminant, the genus character is χ_Δ(Q)=(Δ/n) for any integer n represented by Q and coprime to Δ, provided gcd(a,b,c,Δ)=1. It is zero when that gcd is not one, and in the admissible setting the Kronecker value is independent of the represented n; compatible local Hilbert-symbol expressions give the adelic version.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MultiquadraticPartII §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MultiquadraticPartII) (narrower).  
+Status of the work: planned for MultiquadraticPartII, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Jan Hendrik Bruinier, Stephan Ehlen, Tonghai Yang, *CM values of higher automorphic Green functions for orthogonal groups*, Inventiones Mathematicae (2021)](https://link.springer.com/journal/222/volumes-and-issues/225-3): as Genus character (possibly nonprimitive quadratic forms and adelic extension)
@@ -754,6 +764,7 @@ For a global Arthur parameter and a specified inner form of a classical group, i
 
 Built on: Global Arthur parameter; Localization of an Arthur parameter; Local L-packet; Restricted tensor product representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ModularityAndLanglandsExtensions §3.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensions) (narrower); [EndoscopicTransferAndUnitaryTraceComparison §11.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [ModularityAndLanglandsExtensions §3.27](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensions) (narrower).  
+Status of the work: planned for LanglandsParametersAndPacketsDictionary.  
 Needed by 1 paper (not checked):
 
 - [Dihua Jiang, Lei Zhang, *Arthur parameters and cuspidal automorphic modules of classical groups*, Annals of Mathematics 191 (2020), no. 3](https://annals.math.princeton.edu/2020/191-3/p02): as Global Arthur packet (generic classical parameters on a fixed pure inner form)
@@ -765,6 +776,7 @@ For a global field K, the global Artin map is the continuous homomorphism A_K^×
 
 Built on: Adele ring; Local reciprocity map; Frobenius element.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [MordellLawrenceVenkatesh §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh); [IdelicReciprocityCountsAndCyclotomicClassGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/IdelicReciprocityCountsAndCyclotomicClassGroups).  
+Status of the work: planned for ClassFieldTheory, after §11.1.  
 Needed by 1 paper (not checked):
 
 - [Yingkun Li, *Algebraicity of higher Green functions at a CM point*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Artin reciprocity map (finite-idelic reciprocity for imaginary quadratic CM fields)
@@ -866,6 +878,7 @@ For a complete DVR O with perfect residue field k, a finite type (smooth affine 
 
 Built on: Ramified Witt vector; Loop group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ReductiveGroupsPartII §Finite-level jet and Greenberg realizations.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Status of the work: planned for ReductiveGroupsPartII, after §RG2.3.7.  
 Needed by 1 paper (not checked):
 
 - [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Greenberg realization ((n+1)-truncated O-Witt points; perfection = L^{≤n}𝒢; indexing from n=0)
@@ -876,6 +889,7 @@ For a global Galois module M unramified outside S and chosen submodules M_v-plus
 
 Built on: Restricted-ramification Galois group; Ordinary Galois representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SelmerIwasawaCohomology §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SelmerIwasawaCohomology) (narrower); [AutomorphicCongruences §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences) (narrower); [NoncommutativeAndEquivariantIwasawa §F.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa) (narrower); [HeegnerPointEulerSystems §8.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegnerPointEulerSystems) (narrower).  
+Status of the work: planned for SelmerIwasawaCohomology, after §2.8.  
 Needed by 1 paper (not checked):
 
 - [Daniel Disegni, *The universal p-adic Gross–Zagier formula*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/230-2): as Greenberg Selmer group (strict zero condition away from p; chartwise ordinary family version)
@@ -909,6 +923,7 @@ For a Noetherian scheme, Noetherian Deligne–Mumford stack or locally Noetheria
 
 Built on: Deligne–Mumford stack; Adic formal scheme; Grothendieck group with support; Derived tensor product.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchemeKTheoryOperationsPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower); [SchemeKTheoryOperationsPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower); [SchemeAndStackFoundations §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Status of the work: planned for SchemeKTheoryOperationsPartII, after §2.5.  
 Needed by 1 paper (not checked):
 
 - [Ryan C. Chen, *Co-rank 1 arithmetic Siegel–Weil I: local non-Archimedean*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01444-2): as Grothendieck group of coherent sheaves with codimension filtration (Q-coefficients on DM stacks and formal schemes, codimension filtration and derived intersection product)
@@ -961,6 +976,7 @@ Let C be a coefficient-field-linear rigid symmetric tensor category and G an aff
 
 Built on: Algebraic representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MordellLawrenceVenkateshPartII §2.4 Tensor G-structures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower); [AdmissiblePairsAndPadicHodgeStructures §1.1 G-isocrystals and basic classes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdmissiblePairsAndPadicHodgeStructures) (narrower); [AdmissiblePairsAndPadicHodgeStructures §4.2 Coefficient and group local systems](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdmissiblePairsAndPadicHodgeStructures) (narrower); [TannakianCategories §1.3 Torsors as exact tensor functors over a base](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TannakianCategories) (narrower).  
+Status of the work: planned for MordellLawrenceVenkateshPartII, after §2.4.  
 Needed by 1 paper (not checked):
 
 - [Daxin Xu, Xinwen Zhu, *Bessel F-isocrystals for reductive groups*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/227-3): as Group-valued coefficient object (general)
@@ -994,6 +1010,7 @@ For a complex reductive Lie algebra g with Cartan subalgebra h, Borel b=h⊕n an
 
 Built on: Invariant differential operator.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [LieHighestWeight §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieHighestWeight) (narrower).  
+Status of the work: planned for RealSemisimpleLieGroups, after §5.3.  
 Needed by 1 paper (not checked):
 
 - [Radu Toma, *The sup-norm problem for newforms of large level on \(\operatorname{PGL}(n)\)*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01409-5): as Harish-Chandra isomorphism (sl_n(C) and SL_n(R)/SO(n): permutation-invariant polynomials on trace-zero diagonal parameters, ρ-shifted)

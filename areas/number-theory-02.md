@@ -1405,6 +1405,7 @@ For a finite-dimensional representation V over the fraction field E of a discret
 
 Built on: Galois representation; Residual representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticGaloisRepresentations §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (same); [FaltingsFinitenessAndIsogenyTheorems §R28.5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FaltingsFinitenessAndIsogenyTheorems) (narrower).  
+Status of the work: planned for ArithmeticGaloisRepresentations, after §1.6.  
 Needed by 7 papers (checked):
 
 - [Chandrashekhar Khare and Jean-Pierre Wintenberger, *Serre’s modularity conjecture (I)*, Inventiones mathematicae 178 (2009), 485–504](https://www.math.ucla.edu/~shekhar/papers/results.pdf): as Stable lattice (integral lattice in a continuous p-adic Galois representation)
@@ -1475,6 +1476,7 @@ For a maximal torus T of a connected reductive group G, the absolute Weyl group 
 
 Built on: Maximal torus; Abstract root datum of a reductive group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [ReductiveGroups §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same); [KacMoody §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (wider).  
+Status of the work: planned for InductionRestriction, after Layer 2.1.  
 Needed by 7 papers (checked and corrected):
 
 - [Eva Viehmann, *On Newton strata in the BdR+-Grassmannian*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0005): as Weyl group (absolute Weyl group N_H(T)/T acting on X_*(T); longest element w_0)
@@ -1592,6 +1594,7 @@ For a rational parabolic P=MN, a section f_lambda of normalized parabolic induct
 
 Built on: Normalized parabolic induction; Harish-Chandra map; Cuspidal automorphic representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [AutomorphicSpectralTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower); [AutomorphicSpectralTheory §1.10b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower); [GrossZagierAndArithmeticHeightsPartII §13.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower).  
+Status of the work: planned for AutomorphicSpectralTheory, after §1.10b.  
 Needed by 6 papers (checked):
 
 - [Raphaël Beuzart-Plessis and Pierre-Henri Chaudouard, *The global Gan-Gross-Prasad conjecture for unitary groups. II. From Eisenstein series to Bessel periods*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as Eisenstein series (cuspidal unitary-group sections at regular spectral parameters)

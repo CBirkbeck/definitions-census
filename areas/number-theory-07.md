@@ -67,6 +67,7 @@ For a reductive group over a finite or nonarchimedean local field and coefficien
 
 Built on: Jacquet module; Supercuspidal representation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SmoothRepresentationsOfLocalGroups §Cuspidal representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [FiniteReductiveGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (narrower); [SmoothRepresentationsOfLocalGroups §Maximal distinguished cuspidal types](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Status of the work: planned for SmoothRepresentationsOfLocalGroups, after §SR.3a.1.  
 Needed by 2 papers (not checked):
 
 - [Jaime Lust and Shaun Stevens, *On depth zero L-packets for classical groups*, Proceedings of the London Mathematical Society 121 (2020), 1083–1120](https://arxiv.org/abs/1611.08421): as Cuspidal representation (smooth local representations; Jacquet-vanishing convention); Finite reductive cuspidal representation (finite reductive quotients and their disconnected extensions)
@@ -291,6 +292,7 @@ For an Anderson A-module E over a perfect field F, its associated dual motive is
 
 Built on: Anderson module; Skew power series ring.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DrinfeldModulesAndTModulesPartII §Effective dual t-motives](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DrinfeldModulesAndTModulesPartII) (narrower).  
+Status of the work: planned for DrinfeldModulesAndTModulesPartII, after §0.0.  
 Needed by 2 papers (not checked):
 
 - [Bruno Anglès, Tuan Ngo Dac, Floric Tavares Ribeiro, *A class formula for admissible Anderson modules*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/229-2): as Dual A-motive (column-vector dual motive attached to E over a perfect field)
@@ -462,6 +464,7 @@ A morphism f:X→S is finite locally free if it is affine and f_*O_X is a finite
 
 Built on: Adic formal scheme.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartIII §Finite locally free morphisms of adic spaces.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
+Status of the work: planned for AdicSpacesPartIII, after §F0.4.  
 Needed by 2 papers (not checked):
 
 - [Chao Li, Wei Zhang, *Kudla–Rapoport cycles and derivatives of local densities*, Journal of the American Mathematical Society (2022)](https://www.math.columbia.edu/~chaoli/): as Finite locally free morphism (scheme and adic formal morphisms of constant degree q+1)
@@ -507,6 +510,7 @@ Also: Formal logarithm; Exponential of a formal group; Formal exponential map; L
 For a commutative d-dimensional formal group F over a characteristic-zero field, its normalized logarithm is the formal map log_F(X)=X+terms of degree at least two satisfying log_F(F(X,Y))=log_F(X)+log_F(Y). With a nonarchimedean norm it is evaluated only on its convergence domain; for a one-dimensional formal module it also intertwines scalar endomorphisms with their linear coefficients.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [HeightsRationalPointsAndObstructions §1.16 The formal logarithm radius](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §3.2 The coefficient algebra of formal O-modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower).  
+Status of the work: planned for BordismFormalGroups, after §1.3.  
 Needed by 2 papers (not checked):
 
 - [Ashay A. Burungale, Shinichi Kobayashi, Kazuto Ota, *Rubin's conjecture on local units in the anticyclotomic tower at inert primes*, Annals of Mathematics 194 (2021), no. 3](https://annals.math.princeton.edu/2021/194-3/p08): as Formal logarithm (One-dimensional Lubin–Tate logarithm, derivative one at the origin)
@@ -518,6 +522,7 @@ For a quadratic extension E/F of nonarchimedean local fields, a formal hermitian
 
 Built on: Strict formal module; Quasi-polarization of a p-divisible group; Supersingular p-divisible group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [PELModuliPartII §0.3 Strict polarized unitary modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower); [PELModuliPartII §3.1 Relative exotic unitary modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuliPartII) (narrower).  
+Status of the work: planned for PELModuliPartII, after §0.3.  
 Needed by 2 papers (not checked):
 
 - [Qiao He, Chao Li, Yousheng Shi, Tonghai Yang, *A proof of the Kudla–Rapoport conjecture for Krämer models*, Invent. Math. 234 (2023), no. 2, 721–817](https://doi.org/10.1007/s00222-023-01209-1): as Formal hermitian module (supersingular ramified unitary module of relative dimension n and height 2n)
@@ -578,6 +583,7 @@ A finite-dimensional Frobenius module over an unramified p-adic field with resid
 
 Built on: Frobenius module; Weil number.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DeligneWeightsAndPurity §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower); [DeligneWeightsAndPurity §0.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower); [DeligneWeightsAndPurity §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower).  
+Status of the work: planned for DeligneWeightsAndPurity, after §0.12.  
 Needed by 2 papers (not checked):
 
 - [Federico Binda, Hiroki Kato, Alberto Vezzani, *On the p-adic weight-monodromy conjecture for complete intersections in toric varieties*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-2): as Frobenius purity (finite unramified descent and the eigenvalues of Φ^a)
@@ -614,6 +620,7 @@ Given a ring A with Frobenius endomorphism or lift φ, the Frobenius twist of an
 
 Built on: Derived adic completion; Derived tensor product; δ-ring.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [SheafTheoreticSmithTheory §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory); [DerivedDeRhamCohomology §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
+Status of the work: planned for PrismaticCohomology, after §0.1–0.7.  
 Needed by 2 papers (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Prisms and prismatic cohomology*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.5): as Frobenius twist (derived modules over δ-rings)
@@ -638,6 +645,7 @@ For a hermitian lattice over a discrete valuation ring, its fundamental invarian
 
 Built on: Hermitian lattice.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §2.7 Hermitian lattices](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower); [GrossZagierAndArithmeticHeightsPartII §5.1 Exotic smooth special cycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §2.7.  
 Needed by 2 papers (not checked):
 
 - [Qiao He, Chao Li, Yousheng Shi, Tonghai Yang, *A proof of the Kudla–Rapoport conjecture for Krämer models*, Invent. Math. 234 (2023), no. 2, 721–817](https://doi.org/10.1007/s00222-023-01209-1): as Fundamental invariant (ramified odd-residue-characteristic normal blocks and the count of positive exponents)
@@ -680,6 +688,7 @@ Needed by 2 papers (not checked):
 In its extension presentation, a Galois gerbe over F with band D of multiplicative type is a topological extension 1 to D(Fbar) to E to Gal(Fbar/F) to 1 whose conjugation induces the specified Galois action on D. The band, topology and extension class are part of the data; proalgebraic bands are allowed by compatible inverse limits.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchemeAndStackFoundations §1.25](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §1.25.  
 Needed by 2 papers (not checked):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Galois gerbe (Kottwitz gerbe with rational-character protorus and Kaletha gerbe with canonical class -1)
@@ -716,6 +725,7 @@ For a smooth proper family, the Gauss–Manin connection is the canonical integr
 
 Built on: Algebraic de Rham cohomology; Automorphic vector bundle; Integrable connection; Kähler differential.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexComparisonPartII §C5.2 Families, Ehresmann and the Gauss–Manin connection](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same); [CrystallineCohomology §Relative Gauss–Manin connections.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
+Status of the work: planned for ComplexComparisonPartII, after §C5.2.  
 Needed by 2 papers (not checked):
 
 - [Lue Pan, *On locally analytic vectors of the completed cohomology of modular curves II*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.3): as Gauss–Manin connection and Kodaira–Spencer isomorphism (logarithmic modular de Rham bundle and Kodaira–Spencer map)
@@ -751,6 +761,7 @@ For a central extension 1→C→G_tilde→G→1 and a fixed faithful character c
 
 Built on: Metaplectic group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [MetaplecticAutomorphicForms §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
+Status of the work: planned for MetaplecticAutomorphicForms, after §2.4b.  
 Needed by 2 papers (not checked):
 
 - [Wee Teck Gan and Atsushi Ichino, *The Shimura–Waldspurger correspondence for Mp_2n*, Annals of Mathematics 188 (2018), no. 3](https://annals.math.princeton.edu/2018/188-3/p05): as Genuine representation (general)
@@ -967,6 +978,7 @@ For a Higgs bundle (E,theta) with coefficient-line twist T, its Higgs complex ha
 
 Built on: Higgs bundle; Hypercohomology; Derived direct image.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HodgeTateAndCanonicalSubgroups §7.17 Filtered period log connections and Higgs reduction](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower); [HodgeTateAndCanonicalSubgroups §7.21 Geometric logarithmic Higgs functor](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups) (narrower).  
+Status of the work: planned for HodgeTateAndCanonicalSubgroups, after §7.17.  
 Needed by 2 papers (not checked):
 
 - [Ruochuan Liu, Xinwen Zhu, *Rigidity and a Riemann–Hilbert correspondence for p-adic local systems*, Inventiones Mathematicae (2017)](https://link.springer.com/article/10.1007/s00222-016-0671-7): as Higgs cohomology (relative analytic Higgs complex with Tate twists (-j) in degree j)
@@ -978,6 +990,7 @@ For a totally real field F of degree d, a congruence subgroup Γ, weight κ=(k_�
 
 Built on: Congruence subgroup; Fourier expansion at a cusp; Cusp of a modular curve.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HilbertModularForms §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower); [HilbertModularForms §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower); [HilbertModularForms §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower).  
+Status of the work: planned for HilbertModularForms, after §2.7.  
 Needed by 2 papers (not checked):
 
 - [Yingkun Li, *Algebraicity of higher Green functions at a CM point*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Hilbert modular form (real-analytic, holomorphic, and cuspidal vector-valued forms for a totally real field)
@@ -990,6 +1003,7 @@ Given a variation of Hodge structure V on S, an irreducible subvariety Y⊂S (in
 
 Built on: Generic Mumford–Tate group; Hodge locus; Similitude group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ShimuraData §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (narrower); [MappingClassGroupsAndCanonicalRepresentations §5.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
+Status of the work: planned for ShimuraData, after §1.5.  
 Needed by 2 papers (not checked):
 
 - [David Urbanik, *Geometric G-functions and atypicality*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0079): as Hodge-generic subvariety (subvarieties of M_g and of bases of abelian families mapping to A_g; generic MT group GSp_2g)
@@ -1137,6 +1151,7 @@ For a pure-dimensional space X with smooth dense open j:U→X and a local system
 
 Built on: Perverse sheaf; Constructible étale sheaf.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EtaleDualityAndPerverseSheaves §2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [EtaleDualityAndPerverseSheaves §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
+Status of the work: planned for EtaleDualityAndPerverseSheaves, after §2.10.  
 Needed by 2 papers (not checked):
 
 - [Gebhard Böckle, Michael Harris, Chandrashekhar Khare, Jack A. Thorne, *Ĝ-local systems on smooth projective curves are potentially automorphic*, Acta Mathematica (2019)](https://www.maths.cam.ac.uk/person/jat58?page=2): as Intersection cohomology (general)

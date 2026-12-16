@@ -8,6 +8,7 @@ Also: Haar unitary random matrix; CUE matrix; Haar orthogonal random matrix.
 A Haar-distributed random matrix from a compact matrix group G, such as the unitary group U_n or the orthogonal group O_n, is a G-valued random variable whose law is the Haar probability measure of G, the unique Borel probability measure invariant under left (equivalently right) multiplication. For U_n its law is the circular unitary ensemble.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [FreeProbability §Random matrices.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeProbability) (narrower).  
+Status of the work: planned for RandomMatrices, after §5.4.  
 Needed by 1 paper (not checked):
 
 - [Charles Bordenave, Benoît Collins, *Strong asymptotic freeness for independent uniform variables on compact groups associated to nontrivial representations*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01259-z): as Haar-distributed random unitary matrix (U_n and O_n; d independent copies for each n)
@@ -86,6 +87,7 @@ For a domain U in the Riemann sphere with non-polar complement and z∈U, the ha
 
 Built on: Logarithmic capacity.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CapacityAndFinePotentialTheory §5.3 Harmonic measure](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CapacityAndFinePotentialTheory) (narrower).  
+Status of the work: planned for CapacityAndFinePotentialTheory, after §5.3.  
 Needed by 1 paper (not checked):
 
 - [David Martí-Pete, Lasse Rempe, James Waterman, *Eremenko’s conjecture, wandering Lakes of Wada, and maverick points*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1049): as Harmonic measure (domains in ℂ or Ĉ; boundary sets of harmonic measure zero)
@@ -178,6 +180,7 @@ Given a principal G-bundle P→M and an orthogonal representation ρ:G→O(V), a
 
 Built on: Connection on a principal bundle; Orthogonal representation of a Lie group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SmoothBundlesConnections §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [GeometricWaveEquations §9.1 The Yang–Mills–Higgs system](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricWaveEquations) (narrower).  
+Status of the work: planned for SmoothBundlesConnections, after §B4.2.  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Higgs field (trivial bundle over T³: Φ:T³→V, smooth or distributional; configurations X=(A,Φ) with values in E=𝔤³⊕V)
@@ -199,6 +202,7 @@ Also: Affine Hilbert polynomial; Hilbert–Samuel-type polynomial.
 For a finitely generated graded module M over k[x₀,…,x_n], e.g. the homogeneous coordinate ring of a projective scheme, the Hilbert polynomial is the unique P ∈ ℚ[t] with P(m) = dim_k M_m for all m ≫ 0. For an affine variety Q ⊆ 𝔸^s the affine Hilbert polynomial is the unique P with P(m) = dim_k F_m k[Q] for m ≫ 0, F_m being the image of polynomials of degree ≤ m. It equals the Hilbert polynomial of the projective closure, has degree dim Q, and leading coefficient deg Q/(dim Q)!.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GroebnerGeometry §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroebnerGeometry) (narrower); [GroebnerEliminationAndBezout §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroebnerEliminationAndBezout) (narrower).  
+Status of the work: planned for GroebnerGeometry, after §4.9.  
 Needed by 1 paper (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Hilbert polynomial (affine cumulative convention over ℂ)
@@ -279,6 +283,7 @@ On G/Γ, Γ a lattice in a Lie group G, a homogeneous probability measure is the
 
 Built on: Periodic orbit in a homogeneous space.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AdelicAlgebraicGroups §Pushforward of a homogeneous measure to a compact abelian quotient.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §4.1.  
 Needed by 1 paper (not checked):
 
 - [Michael Bersudsky, Nimish A. Shah, Hao Xing, *Equidistribution of polynomially bounded o-minimal curves in homogeneous spaces*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0033): as Homogeneous probability measure (measures on closures of hull orbits)
@@ -486,6 +491,7 @@ Needed by 1 paper (not checked):
 For hypergraphs H and G, a homomorphism is a map φ: V(H) → V(G) such that φ(e) is an edge of G for every edge e of H. It need not be injective, and distinct edges may have the same image; for r-uniform hypergraphs φ is injective on each edge.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [Regularity §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Regularity) (narrower).  
+Status of the work: planned for Regularity, after §0.3.  
 Needed by 1 paper (not checked):
 
 - [Nicholas A. Cook, Amir Dembo, Huy Tuan Pham, *Regularity method and large deviation principles for the Erdős–Rényi hypergraph*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0029): as Hypergraph homomorphism (r-uniform hypergraphs)
@@ -674,6 +680,7 @@ Also: Order-indiscernible sequence.
 Given a linear order I and a parameter set A, a sequence (a_i)_{i∈I} of tuples of a fixed length in a structure is indiscernible over A if for all n and all i₁ < … < iₙ and j₁ < … < jₙ in I the tuples (a_{i₁},…,a_{iₙ}) and (a_{j₁},…,a_{jₙ}) have the same complete type over A.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HanfNumbers §1.1 Indiscernibility](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HanfNumbers) (narrower).  
+Status of the work: planned for HanfNumbers, after §1.1.  
 Needed by 1 paper (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Indiscernible sequence (general)
@@ -844,6 +851,7 @@ A random measure on a measurable space X (typically Polish or locally compact) i
 
 Built on: Point process.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SpatialPointProcessFoundations §2.1 Intensity and Campbell's formula](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpatialPointProcessFoundations) (narrower).  
+Status of the work: planned for SpatialPointProcessFoundations, after §2.1.  
 Needed by 1 paper (not checked):
 
 - [Konstantinos Kavvadias, Jason Miller, Lukas Schoug, *Conformal removability of non-simple Schramm-Loewner evolutions*, Inventiones mathematicae 245 (2026), no. 2](https://doi.org/10.1007/s00222-026-01427-3): as Intensity of a random measure (random measures on planar domains; conditional intensity given an SLE curve)
@@ -1120,7 +1128,7 @@ Needed by 1 paper (not checked):
 Also: Matroid Kazhdan–Lusztig polynomial; Equivariant Kazhdan–Lusztig polynomial.  
 For a loopless matroid M, P_M(t) ∈ ℤ[t] is uniquely determined by P_M = 1 if rk M = 0, deg P_M < rk M/2 if rk M > 0, and t^{rk M} P_M(t⁻¹) = Σ_F χ_{M|F}(t) P_{M/F}(t) over flats F, χ the characteristic polynomial; P_M = 0 for matroids with loops. For a finite group Γ acting on M, the equivariant version (Gedeon–Proudfoot–Young) has coefficients in the representation ring of Γ and recovers P_M by taking dimensions.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [MatroidKazhdanLusztigPolynomials §1.2 The integer polynomial](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidKazhdanLusztigPolynomials) (narrower).  
 Status of the work: planned for MatroidKazhdanLusztigPolynomials, after §1.2.  
 Needed by 1 paper (not checked):
 
@@ -1133,6 +1141,7 @@ For the Kepler problem H = |p|²/(2μ) − μM/|q| on (ℝ³∖{0}) × ℝ³ (gr
 
 Built on: Reduced mass; Angular momentum; Newtonian N-body problem.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings).  
+Status of the work: planned for BertrandsTheoremAndTheKeplerProblem, after §3.4.  
 Needed by 1 paper (not checked):
 
 - [Andrew Clarke, Jacques Fejoz, Marcel Guardia, *Why are inner planets not inclined?*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00151-z): as Semimajor axis (semimajor axis a = −μM/(2h), with Deprit action L = μ√(Ma)); Orbital eccentricity (eccentricity e = |A|/(μ²M) = √(1 − |C|²/L²), 0 < e < 1 on the Deprit chart); Pericenter (pericentre (perihelion) vector Π_j, direction of the Runge–Lenz vector, radius a(1−e)); Eccentric anomaly (eccentric anomaly of the osculating ellipse); Mean anomaly (mean anomaly ℓ = E − e sin E, frequency √(M/a³)); Circular orbit (circular orbits: e = 0, equivalently |C| = L)

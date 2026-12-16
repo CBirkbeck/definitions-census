@@ -65,6 +65,7 @@ When geometric ell-adic cohomology is finite dimensional and vanishes in high de
 
 Built on: Étale cohomology of an adic space; Compactly supported cohomology.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [NeronModelsAndSemistableAbelianVarieties §5.3c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties) (narrower); [EtaleDualityAndPerverseSheaves §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.4.5.  
 Needed by 1 paper (not checked):
 
 - [Alexander Schmidt, Jakob Stix, *Anabelian geometry with étale homotopy types*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p05): as Étale Euler characteristic (ordinary geometric cohomology of curves, ell invertible in k)
@@ -109,6 +110,7 @@ An étale sheaf on a scheme is a sheaf on its small étale site, with a specifie
 
 Built on: Étale site; Deligne–Mumford stack.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EtaleCohomologyFoundations §F.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [EtaleCohomologyFoundations §F.4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [DeligneWeightsAndPurity §8.24.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower); [GlobalShtukasAndFunctionFieldLanglands §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.4.1.  
 Needed by 1 paper (not checked):
 
 - [Zhiwei Yun, Wei Zhang, *Shtukas and the Taylor expansion of L-functions (II)*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p02): as Étale sheaf (Étale sheaves on Deligne–Mumford stacks and compatible Z/ell^n coefficient systems, then rational and algebraic coefficient extension)

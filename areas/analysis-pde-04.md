@@ -611,6 +611,7 @@ Also: Diff₊(S¹); Orientation-preserving diffeomorphism group of the circle; U
 Diff₊(S¹) is the group of orientation-preserving C^∞ diffeomorphisms of the circle with the C^∞ topology, a Fréchet Lie group whose Lie algebra is the smooth vector fields on S¹. One also uses its universal cover, central extensions by T arising from projective representations, and the subgroups Diff_I(S¹) of diffeomorphisms fixing the complement of an interval I pointwise.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometricTopology §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Status of the work: planned for GeometricTopology, after §3.1.  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Group of orientation-preserving diffeomorphisms of the circle (with universal cover, central extension G_A and local subgroups Diff_I(S¹))
@@ -1036,7 +1037,7 @@ For a pressure-gradient parameter β, a solution f of the Falkner–Skan equatio
 
 Built on: Prandtl equations.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Sameer Iyer, Nader Masmoudi, *Reversal in the Stationary Prandtl Equations*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.31): as Falkner–Skan profile (reversed branch β*<β<0 with f″(0)<0, f′<0 below its zero and >0 above (Stewartson))

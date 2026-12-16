@@ -182,6 +182,7 @@ For a separated scheme X of finite type over a perfect field k of characteristic
 
 Built on: Witt vector sheaf; Exceptional inverse image; Dualizing complex; Grothendieck trace.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CrystallineCohomologyPartII §4.1 The Witt canonical system and Ekedahl duality](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
+Status of the work: defined in CrystallineCohomologyPartII §4.1.  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Canonical W_n-dualizing complex (varieties over a perfect field; W_nω^•_X=g^!O_{W_n(k)} with C and R=C∘D(V), and the limit Wω^•_X)
@@ -263,6 +264,7 @@ For a pointed connected locally noetherian scheme X (pointed by a geometric poin
 
 Built on: Étale homotopy type; Pro-p-finite completion; Constant group scheme; Profinite group scheme.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleHomotopyTypes §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (wider); [EtaleHomotopyTypes §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same).  
+Status of the work: planned for EtaleHomotopyTypes, after §6.2.  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Artin–Mazur p-adic étale homotopy group (π_i of the pro-p-finite completion Ét(X)^∧_p for proper X over an algebraically closed field of characteristic p, viewed as an affine group scheme)
@@ -345,6 +347,7 @@ For a variety over an algebraically closed field and a prime ℓ invertible in t
 
 Built on: Étale cohomology.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleDualityAndPerverseSheaves §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.4.5.  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as ℓ-adic Betti number (second Betti number of smooth proper surfaces)

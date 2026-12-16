@@ -248,6 +248,7 @@ For a coherent module M on a locally noetherian scheme, Serre’s condition S_n 
 
 Built on: Coherent sheaf.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [SchemeAndStackFoundations §0.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [SchemeAndStackFoundations §0.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [PurityForFlatCohomology §From TauCetiRoadmap.SchemeAndStackFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, *Macaulayfication of Noetherian schemes*, Duke Mathematical Journal (2021)](https://webusers.imj-prg.fr/~kestutis.cesnavicius/): as Serre condition (S₂ for coherent modules and structure sheaves)
@@ -259,6 +260,7 @@ For a k-linear triangulated category T with finite-dimensional Hom spaces, a Ser
 
 Built on: Proper dg category; Bounded derived category of coherent sheaves; Dualizing sheaf; Good moduli space.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DGAInfinity §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity).  
+Status of the work: planned for DGAInfinity, after §9.2.  
 Needed by 1 paper (not checked):
 
 - [Tudor Padurariu, Yukinobu Toda, *Quasi-BPS categories for K3 surfaces*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10021): as Serre functor (absolute and M-linear (good moduli space) versions; S_absolute=S_relative[dim M])
@@ -596,6 +598,7 @@ Over a base scheme S, a smooth n-pointed curve of genus g is a proper smooth mor
 
 Built on: Smooth morphism; Arithmetic genus.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchemeAndStackFoundations §4.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [MotivicStructuresInModuliOfCurves §Stacks.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §4.15.  
 Needed by 1 paper (not checked):
 
 - [Sam Payne, Thomas Willwacher, *Weight 2 compactly supported cohomology of moduli spaces of curves*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0003): as Smooth pointed curve of genus g (general)
@@ -792,6 +795,7 @@ Two vector bundles E, F on a scheme X are stably isomorphic if E⊕O_X^r≅F⊕O
 
 Built on: Vector bundle.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ClassicalArithmeticCompletion §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
+Status of the work: planned for AlgebraicVectorBundles, after §3.3.  
 Needed by 1 paper (not checked):
 
 - [Jean Fasel, *Suslin’s cancellation conjecture in the smooth case*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0076): as Stable isomorphism of vector bundles (equal-rank algebraic bundles, the same trivial rank added on both sides)
@@ -803,7 +807,7 @@ SH(S) is the localization of the category of motivic P¹-spectra over S at the s
 
 Built on: Motivic P¹-spectrum; Stable motivic weak equivalence; Tensor triangulated category; Compact object.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MotivesAndAlgebraicCyclesPartII §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Stable motivic homotopy category (over a field; compact part and the motive functor to DM)
@@ -815,7 +819,7 @@ A map f:E→F of motivic P¹-spectra is a stable motivic weak equivalence if, fo
 
 Built on: Motivic Ω-spectrum; Motivic P¹-spectrum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Stable equivalence (P¹-prespectra)
@@ -932,6 +936,7 @@ For w∈R^r the Gauss point η_w of (G_m^r)^an is the multiplicative seminorm wi
 
 Built on: Berkovich spectrum; Algebraic torus; Tropicalization map.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TropicalAndBerkovichArithmetic §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
+Status of the work: planned for TropicalAndBerkovichArithmetic, after §4.1.  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Standard skeleton (with the standard weight of R^r)
@@ -999,6 +1004,7 @@ For a simple resurgent series whose Borel transform has a logarithmic singularit
 
 Built on: Simple resurgent function; Formal WKB solution; Borel transform.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AsymptoticExpansions §10.4 Irregular singularity of rank one at infinity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticExpansions) (narrower); [IrregularSingularitiesOfLinearSystems §3.1 Stokes matrices](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IrregularSingularitiesOfLinearSystems) (narrower).  
+Status of the work: planned for BorelSummabilityAndResurgence, after §6.1.  
 Needed by 1 paper (not checked):
 
 - [Bertrand Eynard, Elba Garcia-Failde, Alessandro Giacchetto, Paolo Gregori, Danilo Lewanski, *Resurgent large genus asymptotics of intersection numbers*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10037): as Stokes constant (Airy, r-Airy (value 1 up to signs) and Bessel (value 2) formal solutions, normalization −S_A/(2π))
@@ -1010,6 +1016,7 @@ For a simple normal crossings divisor D=⋃_{i∈S}E_i on a smooth variety X and
 
 Built on: Simple normal crossing divisor; Divisorial log structure.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ToroidalEmbeddings §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ToroidalEmbeddings) (wider); [SchemeAndStackFoundations §4.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Status of the work: planned for CrystallineCohomology, after §CR.5:log-algebra.1.  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Boundary stratum (snc pairs, including the open complement; logarithmic strata of expansions)

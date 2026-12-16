@@ -9,6 +9,7 @@ An object T in a symmetric monoidal infinity-category is symmetric in the stabil
 
 Built on: Symmetric monoidal infinity-category.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [EnhancedDerivedSheaves §Formal inversion of an object](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [MotivesAndAlgebraicCycles §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles).  
+Status of the work: planned for EnhancedDerivedSheaves, after §E5:presentability.2.  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Symmetric tensor object (general)
@@ -31,6 +32,7 @@ For a Liouville domain W with completion Ŵ, symplectic homology SH_*(W) is the 
 
 Built on: Liouville domain; Conley–Zehnder index; Chern class.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DGFloer §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
+Status of the work: planned for DGFloer, after §7.5.  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as Symplectic homology (rational coefficients, Q-graded when c_1^Q(W)=0)
@@ -196,7 +198,7 @@ Also: tt-category; Symmetric monoidal triangulated category.
 A tensor triangulated category is a triangulated category K with a symmetric monoidal structure (⊗,1) that is exact in each variable, with natural isomorphisms X[1]⊗Y≅(X⊗Y)[1] compatible with the triangulation and the symmetry (with the usual signs). Balmer's spectrum is defined for essentially small ones, typically the compact parts of compactly generated ones.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MotivesAndAlgebraicCycles §4.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [EnhancedDerivedSheaves §E5:abstract.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves).  
-Status of the work: planned for the new roadmap TensorTriangularGeometryDictionary (in preparation).  
+Status of the work: in the new roadmap TensorTriangularGeometryDictionary ([pull request #6567](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6567), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Tensor triangulated category (compact parts of motivic categories (essentially small))
@@ -207,7 +209,7 @@ Also: Tensor zero-divisor on morphisms.
 In an additive monoidal category with zero object, a nonzero object X is a tensor zero-divisor if X⊗Y≅0 for some nonzero object Y; a nonzero morphism f is a tensor zero-divisor if f⊗g=0 for some nonzero morphism g. A tensor category has no tensor zero-divisors if neither kind occurs.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap TensorTriangularGeometryDictionary (in preparation).  
+Status of the work: in the new roadmap TensorTriangularGeometryDictionary ([pull request #6567](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6567), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Tensor zero-divisor (objects and morphisms of motivic tensor categories)
@@ -230,6 +232,7 @@ In a tensor triangulated category K, a thick tensor ideal is a full subcategory 
 
 Built on: Tensor triangulated category.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [EnhancedDerivedSheaves §Stable subcategories and tensor ideals](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
+Status of the work: planned for EnhancedDerivedSheaves, after §E5:abstract.4.  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Thick tensor ideal (general)
@@ -250,6 +253,7 @@ Needed by 1 paper (not checked):
 For a ring A with an element ϖ such that A/ϖ has characteristic p, its tilt relative to this presentation is A♭=lim_{x↦x^p}A/ϖ, a perfect characteristic-p ring. Under perfectoid hypotheses on the ϖ-adic completion this recovers the usual tilt and supplies a compatible element ϖ♭ and a reduction comparison A♭/(ϖ♭)≅A/(ϖ).
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleDualityAndPerverseSheavesPartII §8.1 Matched punctured opens of a henselian perfectoid pair and its tilt](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheavesPartII) (narrower).  
+Status of the work: planned for PerfectoidSpaces, after §P1.8.  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Generalized tilt (not necessarily complete ϖ-Henselian rings with perfectoid completion)
@@ -273,6 +277,7 @@ For a variety X and a bounded constructible complex K (with coefficients in a fi
 
 Built on: Derived global sections; Bounded constructible derived category.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SheafConvolutionOnAbelianVarieties §0.5 Negligible perverse sheaves](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.4.5.  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Topological Euler characteristic (smooth proper subvarieties of abelian varieties and constructible complexes, ℓ-adic or complex)
@@ -504,6 +509,7 @@ For an A-banded gerbe G→X with commutative band, its transgression to I_X is t
 
 Built on: Gerbe; Inertia stack; Torsor; Finite locally constant étale sheaf.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometry §4.5 Self-equivalences, affine images and twisted inertia](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
+Status of the work: planned for AlgebraicModuliForArithmeticGeometry, after §4.5.  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Transgression of a gerbe (root-of-unity gerbes transgressed to coefficient torsors on inertia sectors)
@@ -539,6 +545,7 @@ An abstract tropical curve is a finite connected graph G with ordered legs (unbo
 
 Built on: First Betti number of a graph; Morphism of stable graphs.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [TropicalAndBerkovichArithmetic §3.1 Metric graphs with loops and vertex genus](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (same).  
+Status of the work: planned for TropicalAndBerkovichArithmetic, after §3.1.  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Tropical curve (graphs with ordered legs, positive edge lengths and vertex genera; weightless and stable curves)
@@ -574,6 +581,7 @@ For a k-analytic space X and invertible analytic functions f=(f_1,…,f_r) on X,
 
 Built on: Berkovich analytic space; Algebraic torus.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (four readings). Places: [TropicalAndBerkovichArithmetic §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
+Status of the work: planned for TropicalAndBerkovichArithmetic, after §4.1.  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Toric coordinate (finite tuples of invertible analytic functions with valuation convention v=−log|·|)
@@ -679,6 +687,7 @@ For an algebraic group G acting on Y, a character χ:G→G_m and a G-equivariant
 
 Built on: Equivariant coherent sheaf.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EquivariantIntersectionTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower).  
+Status of the work: planned for EquivariantIntersectionTheory, after §1.1.  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Character twist (GL_d characters and grading twists)
@@ -840,6 +849,7 @@ A morphism f:X→Y is universally locally acyclic relative to an étale complex 
 
 Built on: Local acyclicity; Derived inverse image.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [EtaleCohomologyFoundations §F.2.3 Local and universal local acyclicity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.2.3.  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Universal local acyclicity (general)
@@ -882,6 +892,7 @@ A ring R is universally Japanese if every finitely generated R-algebra A that is
 
 Built on: Normalization.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SchemeAndStackFoundations §0.20 Japanese and Nagata rings](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations).  
+Status of the work: planned for SchemeAndStackFoundations, after §0.20.  
 Needed by 1 paper (not checked):
 
 - [Michael Temkin, *Tame distillation and desingularization by p-alterations*, Annals of Mathematics 186 (2017), no. 1](https://annals.math.princeton.edu/2017/186-1/p03): as Universally Japanese scheme (general)
@@ -914,6 +925,7 @@ For a regular integral scheme X with function field K, a Brauer class over K is 
 
 Built on: Brauer group; Cohomological Brauer group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HeightsRationalPointsAndObstructions §2.17 Unramified Brauer groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
+Status of the work: planned for HeightsRationalPointsAndObstructions, after §2.17a.  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, *The period-index problem for real surfaces*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Unramified Brauer class (image of Br(S) in Br(k(S)) for a smooth projective surface)
@@ -924,6 +936,7 @@ A regular local ring (R,m) is unramified if it is equicharacteristic or is of mi
 
 Built on: Mixed-characteristic local ring; Equicharacteristic ring.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PerfectoidQuotientsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidQuotientsPartII) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §0.30.  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, *Grothendieck–Serre in the quasi-split unramified case*, Forum of Mathematics, Pi (2022)](https://webusers.imj-prg.fr/~kestutis.cesnavicius/): as Unramified regular local ring (regular local rings with R/pR regular)

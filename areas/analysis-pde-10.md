@@ -52,6 +52,7 @@ For an open U⊂R^d, a measurable coefficient field a:U→R^{d×d} and f in the 
 
 Built on: Sobolev space; Local Sobolev space; Uniformly elliptic coefficient field; Negative-order Sobolev space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PDE §4.5 Mixed and Neumann problems (D20)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
+Status of the work: planned for PDE, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Scott Armstrong, Tuomo Kuusi, *Renormalization group and elliptic homogenization in high contrast*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01370-9): as Weak solution of a divergence-form elliptic equation (general f and Dirichlet data, including degenerate fields with weighted spaces H¹_{a,0}, H¹_{s,0}); Space of a-harmonic functions (f=0: the space A(U;a) of a-harmonic functions in the weighted space H¹_s(U), and A_*(U;a)=A(U;aᵀ))
@@ -134,6 +135,7 @@ For a measure space (X,μ), a measurable weight w:X→(0,∞) and 1≤p≤∞, t
 
 Built on: Japanese bracket.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PositiveMass §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower); [RealVariableHarmonicAnalysis §Weights.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealVariableHarmonicAnalysis) (narrower).  
+Status of the work: planned for RealVariableHarmonicAnalysis, after Conventions.  
 Needed by 1 paper (not checked):
 
 - [Cyril Imbert, Luis Silvestre, Cédric Villani, *On the monotonicity of the Fisher information for the Boltzmann equation*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01376-3): as Weighted Lebesgue space L^infinity_q (p=∞ (and general p) on R^d with weight ⟨v⟩^q, q≥0)
@@ -250,7 +252,7 @@ For the two-dimensional incompressible Euler equation in vorticity form on a dom
 
 Built on: Incompressible Euler equation; Stream function; No-penetration boundary condition.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [IncompressibleFluids §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §6.5 Two-dimensional global theory (E24)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
-Status of the work: planned for the new roadmap FluidInterfacesAndBoundaryLayersDictionary (in preparation).  
+Status of the work: in the new roadmap FluidInterfacesAndBoundaryLayersDictionary ([pull request #6530](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6530), open).  
 Needed by 1 paper (not checked):
 
 - [Andrej Zlatoš, *Maximal double-exponential growth for the Euler equation on the half-plane*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01374-5): as Yudovich solution (planar domains with Dirichlet stream function; W^{1,∞} data in the theorems)

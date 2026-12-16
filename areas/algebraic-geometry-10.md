@@ -9,7 +9,7 @@ For a (relative) Mori dream space X→S, the Mori chamber decomposition is the f
 
 Built on: Mori dream space; Pseudo-effective divisor; Nef divisor.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as Mori fan (relative over X^can; complete fan for birational f; bogus cones)
@@ -88,7 +88,7 @@ For a vector bundle V→X over a smooth S-scheme with zero section, its Thom spa
 
 Built on: Motivic space; Vector bundle.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Thom space (tautological bundles on Grassmannians)
@@ -111,7 +111,7 @@ A motivic P¹-spectrum (Z_n) is an Ω-spectrum if each Z_n is fibrant in the Nis
 
 Built on: Motivic P¹-spectrum; Motivic space.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Omega spectrum (T=(P¹,∞))
@@ -135,7 +135,7 @@ On a prime Fano threefold X of genus g (for the genera where it exists), a Mukai
 
 Built on: Prime Fano threefold; Vector bundle; Gieseker stability; Exceptional object; Dualizing sheaf.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Mukai bundle (rank two, det U=ω_X, (−K_X)-stable, H^•(U)=0, Ext^•(U,U)=k, on nodal Fano threefolds of even genus)
@@ -249,6 +249,7 @@ An algebraic stack is locally noetherian if it has a smooth atlas by locally noe
 
 Built on: Algebraic stack; Quasi-compact morphism; Quasi-separated algebraic stack.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchemeAndStackFoundations §1.20 Inertia, the setoid criterion, properties of morphisms and presentations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §1.20.  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Noetherian algebraic stack (stack-theoretic noetherianity)
@@ -364,6 +365,7 @@ For products of modes of free fields (bosonic Heisenberg modes or fermions), the
 
 Built on: Heisenberg vertex algebra; Vertex algebra.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AffineLieAlgebras §A5.4 The smooth/completed module equivalence, completed centers and fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
+Status of the work: planned for AffineLieAlgebras, after §A7.1.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Normal ordering (bosonic differential modes with J_0=0, and fermionic bilinears with sign and vacuum subtraction)
@@ -559,6 +561,7 @@ For a variety X over a field k, a rational self-map f:X⇢X and x∈X(k), the fo
 
 Built on: Algebraic variety.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ArithmeticDynamics §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Status of the work: planned for ArithmeticDynamics, after §0.1.  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, *The existence of Zariski dense orbits for endomorphisms of projective surfaces*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1004): as Orbit of a point under a self-map of a variety (k-points of varieties under rational self-maps and endomorphisms; Zariski density)
@@ -682,6 +685,7 @@ For a sheaf of abelian groups J on a site (e.g. a commutative group scheme or ri
 
 Built on: Multiplicative group sheaf.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ModularIwasawaMainConjectures §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularIwasawaMainConjectures); [HodgeTateAndCanonicalSubgroups §0.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.25](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.0.3.  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as p-primary torsion sheaf (J[p^∞] of the regular centralizer and μ_{p^∞}; P[p^∞]=ν*R¹f_ét,*J[p^∞])
@@ -803,6 +807,7 @@ Also: Completed root polynomial algebra.
 For a complete nonarchimedean field K of residue characteristic p, K⟨T₁^{1/p^∞},…,T_d^{1/p^∞}⟩ is the separated Gauss-norm completion of the union of the polynomial algebras with compatible p-power roots of the variables. Its integral version is the analogous completion over K°; when K is perfectoid this is a perfectoid K-algebra.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [PerfectoidSpaces §P1.30 perfected Tate algebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
+Status of the work: planned for PerfectoidSpaces, after §P1.30.  
 Needed by 1 paper (not checked):
 
 - [Yves André, *Le lemme d’Abhyankar perfectoïde*, Publications Mathématiques de l'IHÉS (2018)](https://pmihes.centre-mersenne.org/volume/PMIHES_2018__127_/): as Completed root polynomial algebra (one variable with all compatible p-power roots; also its integral uncompleted subalgebra)
@@ -837,7 +842,7 @@ On a complex contact manifold Y (via its symplectization), perverse microsheaves
 
 Built on: Microsheaf; Perverse sheaf; Holomorphic contact manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sam Gunningham, Pavel Safronov, *DEFORMATION QUANTIZATION AND PERVERSE SHEAVES*, Duke Mathematical Journal 175 (2026), no. 6](https://doi.org/10.1215/00127094-2025-0041): as Perverse microsheaf (objects of γ_*μsh_{Ỹ} locally represented by perverse sheaves; contravariant RH identification)
@@ -1137,7 +1142,7 @@ A prime Fano threefold is a Fano threefold X with Pic(X)=Z·(−K_X), i.e. of in
 
 Built on: Fano variety; Fano index; Intersection number.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Prime Fano threefold (smooth or nodal, genera 4, 6, 8, 10, 12)

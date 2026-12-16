@@ -32,6 +32,7 @@ For a Coxeter system (W,S), a linear reflection representation is a faithful rep
 
 Built on: Real hyperbolic space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [KacMoody §2.1 Simple reflections and the Weyl group as a Coxeter group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [KacMoody §2.2 Tits cone, dominant chamber and inversion sets](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
+Status of the work: planned for RootSystems, after §1.5.  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Linear reflection representation of a Coxeter group (faithful reflection representations with invariant cone, in spherical, Euclidean and hyperbolic types)
@@ -77,6 +78,7 @@ For a space A (viewed as an ∞-groupoid) and an ∞-category C, a C-valued loca
 
 Built on: Spectrum with group action; Homotopy colimit; Module spectrum.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeneralizedCohomology §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Status of the work: planned for GeneralizedCohomology, after §2.11.  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Local system (local systems of objects and of modules over varying coefficients)
@@ -99,6 +101,7 @@ For an E_n-ring spectrum R with n≥2 (or x central) and x∈π_kR, the localiza
 
 Built on: E-n ring spectrum; Telescope spectrum; Stable homotopy group.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeneralizedCohomology §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Status of the work: planned for GeneralizedCohomology, after §2.8.  
 Needed by 1 paper (not checked):
 
 - [Hood Chatham, Jeremy Hahn, Allen Yuan, *Wilson spaces, snaith constructions, and elliptic orientations*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01239-3): as Localization of a ring spectrum at a homotopy element (E_n-rings, n≥2, and E∞-rings)
@@ -120,6 +123,7 @@ In an irreducible reduced root system with a W-invariant inner product, either a
 
 Built on: Restricted root system; Simple root.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [RootSystems §6.2 Positive invariant forms and squared lengths](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems); [QuantumGroupsAtRootsOfUnity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumGroupsAtRootsOfUnity).  
+Status of the work: planned for RootSystems, after §6.2.  
 Needed by 1 paper (not checked):
 
 - [Olivier Guichard, Anna Wienhard, *Generalizing Lusztig’s total positivity*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01303-y): as Long root (restricted root systems, inner product from the Killing form; Θ the long simple roots)
@@ -154,6 +158,7 @@ For a Lie algebra g (or a graded or dg Lie algebra), the lower central series is
 
 Built on: Differential graded Lie algebra.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ZagierConjecturePolylogarithms §3.9 Hodge correlators](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZagierConjecturePolylogarithms) (narrower).  
+Status of the work: planned for RationalHomotopyModels, after §5.1.  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Lower central series (ordinary and dg Lie algebras, indexed from L¹g=g)
@@ -164,6 +169,7 @@ Also: Unitriangular matrix.
 A lower unitriangular matrix over a unital ring is a square matrix with all entries above the diagonal zero and every diagonal entry equal to one. In a block lower unitriangular matrix, the diagonal blocks are identity matrices and blocks above them vanish.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [ArithmeticInterpolationDeterminants §3.2 Unitriangular row changes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticInterpolationDeterminants).  
+Status of the work: planned for ModularCharactersAndBlocks, after §2.4.  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Unitriangular matrix (square distinguished submatrix of a potentially rectangular decomposition matrix)
@@ -299,6 +305,7 @@ Needed by 1 paper (not checked):
 For an irreducible representation π and a representation V in a setting where the quotient is π-isotypic, the maximal π-isotypic quotient is V divided by the intersection of kernels of all equivariant maps V→π. It is universal among π-isotypic quotients and, for admissible smooth representations with End_G(π)=C in the theta-correspondence setting, has the form π⊗M with M its multiplicity space.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [MetaplecticAutomorphicForms §3.4 Big theta module](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms); [ExceptionalThetaCorrespondencesForG2 §2.5 Exceptional big and small theta modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2); [LocallyAnalyticDistributionsPartII §3.10 Microlocalisation preserves W-isotypic quotients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticDistributionsPartII).  
+Status of the work: planned for SmoothRepresentationsOfLocalGroups, after §SR.0.4.  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Maximal isotypic quotient (quotients of an ambient representation with a commuting second group action)
@@ -341,6 +348,7 @@ Also: Measurable family of Hilbert spaces.
 A measurable field of Hilbert spaces over a measure space X is a family (H_x) of separable Hilbert spaces with a vector space M of sections such that x↦⟨s(x),t(x)⟩ is measurable for s,t∈M, any section whose inner products with all elements of M are measurable lies in M, and a countable subset of M is fibrewise dense. A field of bounded operators is measurable if it preserves measurable sections.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [OperatorAlgebraDynamics §D5.Fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
+Status of the work: planned for VonNeumannAlgebras, after §V4.0.Fields.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Harris, Yoshiki Oshima, *On the asymptotic support of Plancherel measures for homogeneous spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0061): as Measurable field of Hilbert spaces (general)
@@ -362,6 +370,7 @@ On a Riemann surface S, a meromorphic quadratic differential is a meromorphic se
 
 Built on: Canonical bundle.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ArithmeticDynamics §3.16 Rational quadratic differentials on the complex plane](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Status of the work: planned for TeichmullerGeometry, after §7.5.  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Meromorphic quadratic differential (simple zeros and simple poles)
@@ -421,6 +430,7 @@ For a Kac–Moody root datum D and a field k, Tits' (split, minimal) Kac–Moody
 
 Built on: Kac–Moody root datum.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [KacMoody §7.1 The minimal split Kac–Moody group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
+Status of the work: planned for KacMoody, after §7.1.  
 Needed by 1 paper (not checked):
 
 - [Huanchen Bao, Xuhua He, *Product structure and regularity theorem for totally nonnegative flag varieties*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01256-2): as Minimal Kac–Moody group (over R (with complex points also used), pinned; U^± and an adjoint-type auxiliary group)
@@ -580,6 +590,7 @@ Vect_n is the (pre)stack on schemes sending X to the groupoid (∞-groupoid) of 
 
 Built on: Finite locally free sheaf; Quotient stack; Presheaf of spaces; Core of an ∞-category.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometry §7.3 Picard stack carriers and algebraic representability inputs](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower); [ComplexComparisonPartII §C3.2c Algebraicity of the coherent-sheaf stack](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider).  
+Status of the work: planned for QuasicoherentSheavesOnPrestacks, after §7.4.  
 Needed by 1 paper (not checked):
 
 - [Toni Annala, Marc Hoyois, Ryomei Iwasa, *Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1045): as Stack of vector bundles (presheaves of anima on schemes, with Pic under tensor product and Vect_∞ under direct sum)
@@ -672,7 +683,7 @@ For a commutative ring R, MR ∈ SH(S) is the motivic spectrum representing moti
 
 Built on: Stable motivic homotopy category; Motivic ring spectrum.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MotivesAndAlgebraicCyclesPartII §10.2 Étale motives with and without transfers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic Eilenberg–MacLane spectrum (over a field, integral and Λ-coefficients)
@@ -696,7 +707,7 @@ The first motivic Hopf map η ∈ π_{1,1}(1) is the stable class of the Hopf ma
 
 Built on: Motivic stable homotopy group; Motivic sphere; Motivic sphere spectrum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic Hopf map (η and ν over a field; ν and ν^2 generate summands of the 1- and 2-lines as K^MW-modules)
@@ -720,7 +731,7 @@ A motivic ring spectrum over S is a monoid object in the symmetric monoidal cate
 
 Built on: Stable motivic homotopy category; Motivic sphere spectrum; E-infinity algebra.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MotivesAndAlgebraicCyclesPartII §10.2 Étale motives with and without transfers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic ring spectrum (homotopy ring spectra; only the unit map 1 → E is used)
@@ -732,7 +743,7 @@ In pointed motivic spaces over S, S^{1,0} is the constant simplicial circle Δ^1
 
 Built on: Unstable motivic homotopy category; Smash product of pointed spaces.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [KTheoryFiniteLocalFields §6.12a The dyadic field homotopy-limit theorem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KTheoryFiniteLocalFields); [MotivesAndAlgebraicCyclesPartII §10.2 Étale motives with and without transfers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic sphere (over a field; the paper also writes S^{s,t} = S^{s−t+(t)})
@@ -744,7 +755,7 @@ The motivic sphere spectrum over S is the P^1-suspension spectrum Σ^∞_{P^1}(S
 
 Built on: Stable motivic homotopy category; Suspension spectrum.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MotivesAndAlgebraicCyclesPartII §10.2 Étale motives with and without transfers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCyclesPartII).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Motivic sphere spectrum (over a field F, with its Z[1/c]-localisation)
@@ -756,7 +767,7 @@ For a motivic spectrum E over S and integers s, w, π_{s,w}(E) = [Σ^{s,w}1, E]_
 
 Built on: Stable motivic homotopy category; Motivic sphere spectrum; Motivic sphere.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Bigraded stable motivic homotopy group (over a field, groups of F-points (not sheaves); the 1- and 2-lines of 1 and kq and maps induced by maps of spectra)
@@ -907,7 +918,7 @@ A rigidly-compactly generated tensor-triangulated category T is Noetherian if th
 
 Built on: Rigidly-compactly generated tensor-triangulated category; Graded endomorphism ring of the unit; Compact object.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap TensorTriangularGeometryDictionary (in preparation).  
+Status of the work: in the new roadmap TensorTriangularGeometryDictionary ([pull request #6567](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6567), open).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Noetherian tt-category (R=End^*(1))

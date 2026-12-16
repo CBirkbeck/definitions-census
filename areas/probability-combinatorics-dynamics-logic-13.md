@@ -210,7 +210,7 @@ Also: Z-polynomial.
 For a matroid M, Z_M(t) = Σ_F t^{rk F} P_{M/F}(t), summing over flats F, where P is the Kazhdan–Lusztig polynomial of a matroid. It is palindromic of degree rk M for loopless M (Proudfoot–Xu–Young).
 
 Built on: Kazhdan–Lusztig polynomial of a matroid.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [MatroidIntersectionCohomology §3.1 The actual graded filtration and Z characterization](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidIntersectionCohomology) (narrower).  
 Status of the work: planned for MatroidIntersectionCohomology, after §3.1.  
 Needed by 1 paper (not checked):
 
@@ -364,6 +364,7 @@ Also: R-semisimple element; ℝ-diagonalisable element; ℝ-split semisimple ele
 An element g of a Lie group G is ℝ-semisimple if Ad(g) (for a matrix group, g itself) is diagonalisable over ℝ. It is hyperbolic if moreover all these eigenvalues are positive. In a connected semisimple group the hyperbolic elements are exactly the conjugates of elements of A=exp 𝔞.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [RealSemisimpleLieGroups §2.4 Hyperbolic elements, `ℝ`-split subgroups and split tori](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Status of the work: planned for RealSemisimpleLieGroups, after §2.4.  
 Needed by 1 paper (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as R-semisimple element (elements whose a-part is conjugate into A (positive eigenvalues); density of hyperbolic ℝ-semisimple elements of an action)

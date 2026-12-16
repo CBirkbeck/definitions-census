@@ -19,6 +19,7 @@ For a connected component D of a Shimura domain and its arithmetic stabilizer Ga
 
 Built on: Shimura datum; PEL Shimura variety; Arithmetic subgroup; Complex analytification.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [BallQuotientsAndComplexHyperbolicLattices §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower); [BallQuotientsAndComplexHyperbolicLattices §12.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower); [ShimuraVarieties §5.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
+Status of the work: planned for ShimuraVarieties, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Ngaiming Mok, Jonathan Pila, Jacob Tsimerman, *Ax-Schanuel for Shimura varieties*, Annals of Mathematics 189 (2019), no. 3](https://annals.math.princeton.edu/2019/189-3/p07): as Shimura uniformization (connected complex quotient and its graph, with jet prolongations)
@@ -65,6 +66,7 @@ For a quadratic space over a totally real field, a choice z of negative subspace
 
 Built on: Schwartz–Bruhat function; Finite quadratic module; Weil representation.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [GrossZagierAndArithmeticHeightsPartII §12.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower); [ThetaSeries §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ThetaSeries) (narrower).  
+Status of the work: planned for MetaplecticAutomorphicForms, after §5.1.  
 Needed by 1 paper (not checked):
 
 - [Yingkun Li, *Algebraicity of higher Green functions at a CM point*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Siegel theta function (indefinite quadratic spaces with negative two-planes, and definite lattice theta series)
@@ -240,6 +242,7 @@ For an admissible C_p-action on Y with fixed inclusion i:Y^(C_p)→Y, the Smith 
 
 Built on: Admissible finite-group action; Equivariant derived category; Derived inverse image; Tate category.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SheafTheoreticSmithTheory §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower).  
+Status of the work: planned for SheafTheoreticSmithTheory, after §2.6.  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Appendix A jointly with Gus Lonergan, *Smith theory and cyclic base change functoriality*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34): as Smith functor (C_p actions on algebraic spaces and affine Grassmannians)
@@ -250,6 +253,7 @@ A smooth compactification of a smooth variety X over a field is a dense open imm
 
 Built on: Smooth projective relative curve.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PadicDifferentialEquationsAndRigidCohomologyPartII §MS.0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomologyPartII) (narrower); [ResolutionOfSingularitiesCharacteristicZero §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ResolutionOfSingularitiesCharacteristicZero) (narrower).  
+Status of the work: planned for AlgebraicCurves, after §12B.  
 Needed by 1 paper (not checked):
 
 - [Alexander Schmidt, Jakob Stix, *Anabelian geometry with étale homotopy types*, Annals of Mathematics 184 (2016), no. 3](https://annals.math.princeton.edu/2016/184-3/p05): as Smooth compactification (smooth proper completion of a curve and its geometric punctures)
@@ -260,6 +264,7 @@ Also: Smooth compactification of a curve.
 A smooth completion of a smooth separated curve over a field is a smooth proper curve equipped with a dense open immersion of the given curve. When a smooth completion exists, its complement with reduced structure is the boundary; over a perfect field smooth geometrically integral curves have this usual completion.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [PadicDifferentialEquationsAndRigidCohomologyPartII §MS.0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomologyPartII) (narrower).  
+Status of the work: planned for AlgebraicCurves, after §12B.  
 Needed by 1 paper (not checked):
 
 - [Giulio Bresciani, *On the birational section conjecture with strong birationality assumptions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/235-1): as Smooth completion (smooth proper geometrically connected completion and its reduced boundary)
@@ -322,6 +327,7 @@ For d≥1, Rat_d is the open subscheme of P^{2d+1} (coefficients of a pair (F_0,
 
 Built on: Rational self-map of the projective line; Projective space.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ArithmeticDynamics §0.28](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ArithmeticDynamics §0.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Status of the work: planned for ArithmeticDynamics, after §0.28.  
 Needed by 1 paper (not checked):
 
 - [Niki Myrto Mavraki, Harry Schmidt, *On the dynamical Bogomolov conjecture for families of split rational maps*, Duke Mathematical Journal 174 (2025), no. 5](https://doi.org/10.1215/00127094-2024-0041): as Space of rational maps (general)
@@ -487,6 +493,7 @@ Also: Grothendieck splitting type; Grothendieck–Birkhoff decomposition.
 By Grothendieck's theorem every vector bundle of rank n on P^1 over a field is isomorphic to O(a_1)⊕⋯⊕O(a_n) with integers a_1≥⋯≥a_n uniquely determined. The nonincreasing sequence (a_1,…,a_n) is the splitting type of the bundle.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticStatisticsPartI §Supporting constructions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartI) (narrower); [PainleveEquations §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PainleveEquations) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §3.3.  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Splitting type of a vector bundle on the projective line (general)
@@ -631,6 +638,7 @@ Let b:Bl_Z X→X be the blowup along a closed subscheme Z and Y⊂X a closed sub
 
 Built on: Blowup; Adic formal scheme.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchemeAndStackFoundations §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider); [AdicSpacesPartIII §R2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
+Status of the work: planned for AdicSpacesPartIII, after §R2.2.  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Zhang, *Maximal parahoric arithmetic transfers, resolutions and modularity*, Duke Mathematical Journal 174 (2025), no. 1](https://doi.org/10.1215/00127094-2024-0023): as Strict transform (strict transforms of closed formal subschemes in the formal blowup of N×N)
@@ -864,6 +872,7 @@ Also: Symplectic étale local system.
 A symplectic local system is a locally constant sheaf of finite locally free modules over a specified coefficient ring, equipped with a perfect alternating pairing into the constant rank-one coefficient sheaf. Its transition maps preserve the pairing, so its monodromy takes values in the symplectic group; the topology or site and the continuity convention on coefficients are part of the data.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SymplecticReidemeisterTorsionModSquares §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticReidemeisterTorsionModSquares) (narrower).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.0.2.  
 Needed by 1 paper (not checked):
 
 - [Amina Abdurrahman, Akshay Venkatesh, *Symplectic L-functions and symplectic Reidemeister torsion (mod squares)*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/241-3): as Symplectic local system (finite-rank topological local system); Symplectic étale local system (étale local system over a finite coefficient field)
@@ -981,6 +990,7 @@ For a torus T over a nonarchimedean local field F, the Tate–Nakayama pairing i
 
 Built on: Algebraic gerbe cohomology; Kottwitz set; Refined parameter centralizer.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EndoscopicTransferAndUnitaryTraceComparison §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [EndoscopicTransferAndUnitaryTraceComparison §1.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
+Status of the work: planned for EndoscopicTransferAndUnitaryTraceComparison, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [David Hansen, Tasho Kaletha, Jared Weinstein, *On the Kottwitz conjecture for local shtuka spaces*, Forum of Mathematics, Pi (2022)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/10698C1D3340FD1019F9361A62AAEA70): as Tate–Nakayama pairing (ordinary torus H^1 duality, basic B(T) character map, and rigid-gerbe duality)

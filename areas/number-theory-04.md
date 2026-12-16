@@ -8,6 +8,7 @@ For an integral model G over an arithmetic ring R, a congruence subgroup of G(R)
 
 Built on: Principal congruence subgroup.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [AdelicAlgebraicGroups §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [HilbertModularForms §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.3.3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [ModularCurvesPartII §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularCurvesPartII) (narrower).  
+Status of the work: planned for AdelicAlgebraicGroups, after §1.5.  
 Needed by 4 papers (not checked):
 
 - [George Boxer, Frank Calegari, Toby Gee, James Newton and Jack A. Thorne, *The Ramanujan and Sato–Tate Conjectures for Bianchi modular forms*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as Congruence subgroup (GL₂ Γ₁(n), its adelic K₁(n), and full-level SL₂(O_F))
@@ -22,6 +23,7 @@ For a reductive group G over a global field and a rational parabolic P=MN, the c
 
 Built on: Adelic quotient.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ArithmeticLocallySymmetricSpaces §ALS.F.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [AutomorphicFormsOnReductiveGroups §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (same); [FunctionFieldArithmetic §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (narrower); [AutomorphicSpectralTheory §0.51](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
+Status of the work: planned for AutomorphicFormsOnReductiveGroups, after §4.3.  
 Needed by 4 papers (not checked):
 
 - [Raphaël Beuzart-Plessis and Pierre-Henri Chaudouard, *The global Gan-Gross-Prasad conjecture for unitary groups. II. From Eisenstein series to Bessel periods*, Forum of Mathematics, Pi (2025)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A7437561531A68DB41E0D4DF3EE3A83E): as Constant term (parabolic P=MN)
@@ -62,6 +64,7 @@ On a curve equipped with its divisor-degree homomorphism Pic(X)→Z, the degree 
 
 Built on: Fargues–Fontaine curve.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VectorBundlesAndIsocrystals §Rank, determinant degree and rational slope](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VectorBundlesAndIsocrystals) (narrower); [VectorBundlesAndIsocrystals §Picard group of the geometric curve](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VectorBundlesAndIsocrystals) (narrower).  
+Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 4 papers (not checked):
 
 - [Pierre Colmez, Wiesława Nizioł, *On the cohomology of p-adic analytic spaces, II: The C_st-conjecture*, Duke Mathematical Journal (2025)](https://webusers.imj-prg.fr/~wieslawa.niziol/): as Degree of a vector bundle (determinant degree on the algebraic Fargues–Fontaine curve)
@@ -103,6 +106,7 @@ The discrete automorphic spectrum is the Hilbert direct sum of all irreducible c
 
 Built on: Automorphic L² space; Smooth vector.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AutomorphicSpectralTheory §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
+Status of the work: planned for AutomorphicSpectralTheory, after §4.4.  
 Needed by 4 papers (not checked):
 
 - [Dan Ciubotaru, Michael Harris, *On the generalized Ramanujan and Arthur conjectures over function fields*, Annals of Mathematics 204 (2026), no. 2](https://annals.math.princeton.edu/2026/204-2/p03): as Discrete automorphic spectrum (smooth vectors in discrete L² for semisimple groups over function fields)
@@ -289,6 +293,7 @@ For an automorphic function f on G(A_F), a unipotent subgroup N over F and a uni
 
 Built on: Automorphic form; Automorphic additive character; Adelic point group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [TwistedAutomorphicDescents §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TwistedAutomorphicDescents) (same); [AutomorphicFormsOnReductiveGroups §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups) (narrower); [FunctionFieldArithmetic §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (narrower); [SiegelWeilAndRallisFormulasOnUnitaryGroups §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/SiegelWeilAndRallisFormulasOnUnitaryGroups) (narrower).  
+Status of the work: planned for AutomorphicFormsOnReductiveGroups, after §4.3.  
 Needed by 4 papers (not checked):
 
 - [Tony Feng, Zhiwei Yun, Wei Zhang, *Higher Siegel–Weil formula for unitary groups: the non-singular terms*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/235-2): as Siegel Fourier coefficient (Siegel coefficient for Hermitian parameter T, character psi_0(Res Tr(Tb)), quotient volume one)
@@ -302,6 +307,7 @@ Also: q-expansion; Fourier expansion; Fourier expansion of a modular form.
 For a function periodic under a translation lattice Λ, its Fourier expansion is the expansion in the characters of the dual lattice, using e(t)=exp(2πit). For holomorphic functions at a modular cusp this is a Laurent or power series in q=exp(2πiτ/w), where w is the cusp width; over a totally real field use e(Tr_(F/Q)(mτ)) with m in the trace-dual lattice or the coset specified by the multiplier. Coefficient integrality requires a fixed coefficient lattice or basis.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HilbertModularForms §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularForms) (narrower); [MaassForms §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MaassForms) (narrower); [QSeriesPartitionsAndMockModularForms §8.4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QSeriesPartitionsAndMockModularForms) (narrower).  
+Status of the work: planned for HilbertModularForms, after §2.1.  
 Needed by 4 papers (not checked):
 
 - [Yingkun Li, *Algebraicity of higher Green functions at a CM point*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Fourier expansion (scalar modular and discriminant-module-valued Hilbert expansions)
@@ -360,6 +366,7 @@ For a reductive group M over a global field, put a_M=Hom_Z(X_F^*(M),R) and defin
 
 Built on: Adele ring; Parabolic subgroup; Degree of an idele.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdelicAlgebraicGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [AdelicAlgebraicGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [AutomorphicSpectralTheory §1.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
+Status of the work: planned for FunctionFieldArithmetic, after §6.3.  
 Needed by 4 papers (not checked):
 
 - [Hongjie Yu, *Comptage des systèmes locaux ℓ-adiques sur une courbe*, Annals of Mathematics 197 (2023), no. 2](https://annals.math.princeton.edu/2023/197-2/p01): as Harish-Chandra degree map (GL_n parabolic block degrees with logarithms to base q)
@@ -568,6 +575,7 @@ Fix a local hermitian density normalization and a hyperbolic plane H. The densit
 
 Built on: Local representation density; Hyperbolic hermitian lattice.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GrossZagierAndArithmeticHeightsPartII §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeightsPartII) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §3.2.  
 Needed by 4 papers (not checked):
 
 - [Qiao He, Chao Li, Yousheng Shi, Tonghai Yang, *A proof of the Kudla–Rapoport conjecture for Krämer models*, Invent. Math. 234 (2023), no. 2, 721–817](https://doi.org/10.1007/s00222-023-01209-1): as Local density polynomial (Den(M,L,q^(-2k))=Den(M orthogonal H^k,L); derivative -2 at X=1)
@@ -1288,6 +1296,7 @@ Let A be the ring of functions on a smooth projective curve over F_q regular awa
 
 Built on: Skew power series ring.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DrinfeldModulesAndTModulesPartII §Anderson t-modules and logarithmic subspaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DrinfeldModulesAndTModulesPartII) (narrower).  
+Status of the work: planned for DrinfeldModulesAndTModulesPartII, after §0.0.  
 Needed by 3 papers (not checked):
 
 - [Bruno Anglès, Tuan Ngo Dac, Floric Tavares Ribeiro, *A class formula for admissible Anderson modules*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/229-2): as Anderson module (dimension d, generic characteristic, coefficients integral over A); Drinfeld module (dimension one: Drinfeld module); Anderson-module points (functor of points with the induced A-action)
@@ -1363,6 +1372,7 @@ For homologically trivial cycles of complementary codimensions p and d+1−p on 
 
 Built on: Arithmetic Chow group; Arithmetic intersection number; Green function for a divisor.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MotivesAndAlgebraicCycles §7.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles).  
+Status of the work: planned for MotivesAndAlgebraicCycles, after §7.17.  
 Needed by 3 papers (not checked):
 
 - [Jan Hendrik Bruinier, Stephan Ehlen, Tonghai Yang, *CM values of higher automorphic Green functions for orthogonal groups*, Inventiones Mathematicae (2021)](https://link.springer.com/journal/222/volumes-and-issues/225-3): as Arithmetic height pairing (Gillet–Soulé pairing of normalized higher Heegner cycles with extra (−1)^κ sign)

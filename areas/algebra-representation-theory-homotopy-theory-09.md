@@ -9,7 +9,7 @@ For a (homotopy) commutative motivic ring spectrum E over S, an orientation is a
 
 Built on: Motivic ring spectrum; Stable motivic homotopy category; Moduli stack of vector bundles; Projective space of a vector space; Complex orientation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Toni Annala, Marc Hoyois, Ryomei Iwasa, *Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1045): as Orientation of a motivic ring spectrum (non-A^1-invariant motivic ring spectra (P^∞ replaced by Pic); equivalently an E-linear retraction of P^1 ⊗ E → Pic ⊗ E)
@@ -88,6 +88,7 @@ Also: Jacobian; Volume Jacobian.
 For a differentiable map from a d-dimensional Euclidean or Riemannian domain to a Riemannian manifold, its d-Jacobian is J_df=√det((Df)*Df), using orthonormal bases on the source. It is nonnegative and vanishes when the derivative has rank less than d; for Lipschitz maps it is defined almost everywhere.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricMeasureTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory); [GeometricCurrents §G3a. Lipschitz chains in metric spaces, mass and filling volume](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
+Status of the work: planned for GeometricCurrents, after §G3a.  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Jacobian (Lipschitz simplex or disc into a Riemannian or piecewise Euclidean target)
@@ -110,6 +111,7 @@ For a Lipschitz map f from a d-dimensional Euclidean or Riemannian domain to a R
 
 Built on: Parametric Jacobian.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GeometricCurrents §G3a. Lipschitz chains in metric spaces, mass and filling volume](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (wider).  
+Status of the work: planned for GeometricCurrents, after §G3a.  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Parametrized volume (Lipschitz simplices and discs)
@@ -730,7 +732,7 @@ For a normal variety Y with canonical singularities, a Q-factorial terminalizati
 
 Built on: Symplectic singularity; Q-factorial variety; Projective morphism; Poisson variety; Resolution of singularities.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Terminalization (symplectic characterization: projective birational Poisson morphism from a Q-factorial symplectic variety with singular locus of codimension ≥ 4)
@@ -881,6 +883,7 @@ For a symmetrizable Kac–Moody type, A_q(n)=⊕_{β∈Q_−}Hom_{Q(q)}(U_q^+(g)
 
 Built on: Quantized enveloping algebra.  
 Tau Ceti roadmaps: no roadmap defines it (four readings).  
+Status of the work: planned for QuantumEnvelopingAlgebras, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Quantum unipotent coordinate ring (finite simply-laced g over Q(q), with integral form)
@@ -961,6 +964,7 @@ A morphism of differential graded algebras of a fixed type (associative, commuta
 
 Built on: Algebra over an operad; Commutative differential graded algebra; Differential graded Lie algebra.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [RationalHomotopyModels §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower); [DGAInfinity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (wider); [RationalHomotopyModels §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower).  
+Status of the work: planned for RationalHomotopyModels, after §5.1.  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Quasi-isomorphic differential graded algebras (zigzags of strict quasi-isomorphisms in a specified category (associative, commutative or Lie dg algebras))

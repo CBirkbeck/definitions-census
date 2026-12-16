@@ -8,6 +8,7 @@ For a cohomology theory over a field with finite-dimensional compact-support gro
 
 Built on: Derived global sections.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CountingBundlesAndHallAlgebrasOfCurves §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountingBundlesAndHallAlgebrasOfCurves) (narrower).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.4.5.  
 Needed by 1 paper (not checked):
 
 - [Olivier Schiffmann, *Indecomposable vector bundles and stable Higgs bundles over smooth projective curves*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p06): as Compact-support Poincaré polynomial (signed compact-support Poincare polynomial in Betti or l-adic cohomology)
@@ -209,6 +210,7 @@ For a complex algebraic variety X with structure map a:X→pt, Q^H_X=a^*Q^H∈D^
 
 Built on: Mixed Hodge module; Derived category of an abelian category.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [MixedHodgeModulesAndIrregularHodgeTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (narrower).  
+Status of the work: planned for MixedHodgeModulesAndIrregularHodgeTheory, after §5.1.  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Constant Hodge complex (varieties; on Artin stacks only through the constructed direct images)
@@ -417,6 +419,7 @@ For a smooth variety X over a field of characteristic zero and an algebraic grou
 
 Built on: Flat connection; Torsor; Derived stack; Langlands dual group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FormalConnectionsOpers §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [FormalConnectionsOpers §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
+Status of the work: planned for FormalConnectionsOpers, after §3.4.  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as De Rham local system (G^∨-bundles with integrable connection on a smooth projective curve, and the derived stack LS_{G^∨})
@@ -450,6 +453,7 @@ A variety X of dimension n over k admits a decomposition of the diagonal if [Δ_
 
 Built on: Chow group; Diagonal point; Chow functoriality; Chow exterior product.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MotivesAndAlgebraicCycles §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles); [CrystallineCohomologyPartII §5.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII); [CrystallineCohomologyPartII §6.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII).  
+Status of the work: planned for MotivesAndAlgebraicCycles, after §0.6.  
 Needed by 1 paper (not checked):
 
 - [Jan Lange, Stefan Schreieder, *On the rationality problem for low degree hypersurfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10016): as Decomposition of the diagonal (integral coefficients; function-field formulation and relative version for closed W; the case Tor(X)=1)
@@ -516,7 +520,7 @@ For an oriented cohomology theory A and a smooth projective variety X with struc
 
 Built on: Oriented cohomology theory; Intersection number; Chow ring.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SchemeAndStackFoundations §5.9 Surfaces: the relative intersection pairing and the comparison with arithmetic surfaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Degree pairing (oriented theories incl. CH/p, K(p,m) and P(m))
@@ -528,7 +532,7 @@ A del Pezzo threefold is a Fano threefold Y of index two, −K_Y=2H for an ample
 
 Built on: Fano variety; Fano index; Intersection number.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Del Pezzo threefold (smooth or nodal, Pic(Y)=Z·H, degrees d=1,…,5; degree one one-nodal)
@@ -564,6 +568,7 @@ For a scheme X_0 of finite type over F_q, D^b_m(X_0,Q̄_ℓ) is the full subcate
 
 Built on: Bounded constructible derived category; Frobenius weight; Constructible sheaf.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DeligneWeightsAndPurity §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (same); [EtaleDualityAndPerverseSheaves §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (same).  
+Status of the work: planned for DeligneWeightsAndPurity, after §8.1.  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Mixed constructible derived category (complexes constructible along H-orbits, with integral punctual weights)
@@ -863,6 +868,7 @@ For a finite locally free local system L of modules over a coefficient ring Λ, 
 
 Built on: Finite locally constant étale sheaf.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleDualityAndPerverseSheaves §2.10 Intersection complexes and simple perverse sheaves](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [ClassicalAdicEtaleCohomology §9.7 Proper pairings and integral traces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomology) (narrower).  
+Status of the work: planned for EtaleCohomologyFoundations, after §F.0.1.  
 Needed by 1 paper (not checked):
 
 - [Bogdan Zavyalov, *Mod-p Poincaré Duality in p-adic analytic geometry*, Annals of Mathematics 201 (2025), no. 3](https://doi.org/10.4007/annals.2025.201.3.2): as Dual local system and evaluation (finite-rank F_p local systems and their Tate twists)

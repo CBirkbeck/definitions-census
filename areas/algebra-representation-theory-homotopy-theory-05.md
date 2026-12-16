@@ -53,7 +53,7 @@ A compactly generated (tensor-)triangulated category T with a central action of 
 
 Built on: Stratification of a tensor-triangulated category; Noetherian tensor-triangulated category; Balmer comparison map; Homogeneous spectrum of a graded ring; Graded endomorphism ring of the unit.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap TensorTriangularGeometryDictionary (in preparation).  
+Status of the work: in the new roadmap TensorTriangularGeometryDictionary ([pull request #6567](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6567), open).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Natàlia Castellana, Drew Heard, Niko Naumann, Luca Pol, *Quillen stratification in equivariant homotopy theory*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01301-0): as Cohomologically stratified tt-category (R=End^*(1); in the 2-periodic case Spec^h replaced by Spec(E^0(BG)))
@@ -112,6 +112,7 @@ For a reductive group G over k, a compact open subgroup of G((t)) is a closed pr
 
 Built on: Loop group; Arc group; Pro-algebraic group.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
+Status of the work: planned for FormalConnectionsOpers, after §3.1.  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Compact open subgroup (pro-unipotent subgroups supplying the Lie algebras used for induction)
@@ -215,7 +216,7 @@ A three-dimensional hypersurface singularity p∈X over ℂ (analytic or complet
 
 Built on: Du Val singularity.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Compound Du Val singularity (complete local complex threefold hypersurfaces; type of the general section, including cD_4)
@@ -378,7 +379,7 @@ For a flopping or divisorial contraction f:X→Spec R from a smooth (or suitably
 
 Built on: Noncommutative deformation algebra; Simple contraction; Flopping contraction; Divisorial contraction.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Gavin Brown, Michael Wemyss, *Local Normal Forms of Noncommutative Functions*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.2): as Contraction algebra (simple contraction, exceptional curve C≅ℙ¹)
@@ -506,7 +507,7 @@ A rigidly-compactly generated tt-category T with weakly noetherian spectrum is c
 
 Built on: Tensor-triangular cosupport; Thick tensor ideal; Rigidly-compactly generated tensor-triangulated category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap TensorTriangularGeometryDictionary (in preparation).  
+Status of the work: in the new roadmap TensorTriangularGeometryDictionary ([pull request #6567](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6567), open).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Costratification (rigidly-compactly generated category of excisive functors)
@@ -554,6 +555,7 @@ A Coxeter system (W,S), its Coxeter presentation graph Γ, or the associated Art
 
 Built on: Linear reflection representation of a Coxeter group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [RootSystems §3.3 Finite Coxeter groups and positive definite forms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems).  
+Status of the work: planned for RootSystems, after §3.3.  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Spherical type (Coxeter graphs, Artin groups and subsets T⊆S)
@@ -710,6 +712,7 @@ The cyclotomic sphere is the sphere spectrum with trivial circle action and Frob
 
 Built on: Sphere spectrum; Cyclotomic spectrum; Homotopy fixed point; Tate construction; Genuine cyclotomic spectrum.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AInfCohomology §AI.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower).  
+Status of the work: defined in RefinedTraceMethods §2.9.  
 Needed by 1 paper (not checked):
 
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Cyclotomic sphere (the unit sphere in both Frobenius–Tate and genuine cyclotomic theories)

@@ -109,6 +109,7 @@ For a formal scheme X with ideal of definition J, its reduction modulo J is the 
 
 Built on: Adic formal scheme; Log structure.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartIII §F0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (same); [AdicSpacesPartIII §R2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [AdicSpacesPartIII §F0.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
+Status of the work: planned for CrystallineCohomology, after §CR.5:log-algebra.6.  
 Needed by 3 papers (not checked):
 
 - [Bhargav Bhatt, Matthew Morrow, Peter Scholze, *Integral p-adic Hodge theory*, Publications Mathématiques de l'IHÉS (2018)](https://www.numdam.org/volume/PMIHES_2018__128_/): as Formal special fibre (residue-field and modulo-p reductions)
@@ -135,6 +136,7 @@ A Higgs bundle (E,θ) on a polarized smooth projective variety is slope-stable i
 
 Built on: Higgs bundle; Slope of a vector bundle; Vector subbundle.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [AutomorphicSpectralTheory §6.22c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower); [TopologicalMirrorSymmetryForHitchinSystems §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
+Status of the work: planned for EndoscopicTransferAndUnitaryTraceComparison, after §3.6.  
 Needed by 3 papers (not checked):
 
 - [Hongjie Yu, *Comptage des systèmes locaux ℓ-adiques sur une courbe*, Annals of Mathematics 197 (2023), no. 2](https://annals.math.princeton.edu/2023/197-2/p01): as Stable Higgs bundle (geometrically slope-stable canonical Higgs bundles on a smooth projective curve)
@@ -170,6 +172,7 @@ A self-dual cuspidal automorphic representation of GL_n is of symplectic type wh
 
 Built on: Cuspidal automorphic representation; Contragredient representation; Automorphic L-function.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ModularityAndLanglandsExtensions §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensions) (same).  
+Status of the work: planned for ModularityAndLanglandsExtensions, after §3.4.  
 Needed by 3 papers (not checked):
 
 - [Gaëtan Chenevier, Olivier Taïbi, *Discrete series multiplicities for classical groups over Z and level 1 algebraic cusp forms*, Publications Mathématiques de l'IHÉS (2020)](https://pmihes.centre-mersenne.org/volume/PMIHES_2020__131_/): as Symplectic automorphic representation (self-dual cuspidal GL_m representations)
@@ -311,6 +314,7 @@ For a scheme, adic space or locally spatial diamond X and a coefficient ring Λ,
 
 Built on: Small v-sheaf; Diamond; Étale site; Derived infinity-category.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DiamondEtaleCohomology §C2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondEtaleCohomology) (narrower); [AdicCoefficientsAndComparisons §The adic étale category (`L0/derived-I-complete-etale-category`)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisons) (narrower); [AdicCoefficientsAndComparisons §Rational coefficients from integral lattices (`L0/rational-constructible-coefficients`)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisons) (narrower).  
+Status of the work: planned for AdicCoefficientsAndComparisons.  
 Needed by 3 papers (not checked):
 
 - [Johannes Anschütz, Ian Gleason, João Lourenço, Timo Richarz, *On the $p$-adic theory of local models*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.2): as Derived étale category (small v-sheaves with ℓ-adic coefficients Λ=Q_ℓ(√q), with i*, Rj_*, j_!, f^!)
@@ -463,6 +467,7 @@ Also: Rational representation of an algebraic group.
 An algebraic representation of an affine group scheme G over R on a finite projective R-module V is a morphism G to GL(V), equivalently an O(G)-comodule structure on V satisfying the counit and coassociativity identities. When a topological group also acts on G and R, an equivariant representation includes a compatible continuous semilinear action on V.
 
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [TannakianCategories §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TannakianCategories) (narrower).  
+Status of the work: planned for TannakianCategories, after §1.1.  
 Needed by 2 papers (not checked):
 
 - [Laurent Fargues and Peter Scholze, *Geometrization of the local Langlands correspondence*, arXiv:2102.13459](https://arxiv.org/abs/2102.13459): as Algebraic representation (integral dual-group representations with compatible continuous Weil action)
@@ -474,6 +479,7 @@ An algebraic symmetric space is a homogeneous space G/H, where G is reductive an
 
 Built on: Group scheme quotient; Unitary group; Weil restriction.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [EndoscopicTransferAndUnitaryTraceComparisonPartII §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparisonPartII) (narrower).  
+Status of the work: planned for EndoscopicTransferAndUnitaryTraceComparisonPartII, after §0.4.  
 Needed by 2 papers (not checked):
 
 - [Spencer Leslie, *The endoscopic fundamental lemma for unitary Friedberg–Jacquet periods*, Annals of Mathematics 201 (2025), no. 3](https://annals.math.princeton.edu/2025/201-3/p01): as Hermitian symmetric space (invertible Hermitian matrices; g*y=g y conjugate-transpose(g), with spherical functions)
@@ -520,6 +526,7 @@ For a generic-characteristic Anderson module E over a complete field at infinity
 
 Built on: Anderson module; Lie module of an Anderson module.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DrinfeldModulesAndTModulesPartII §Anderson t-modules and logarithmic subspaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DrinfeldModulesAndTModulesPartII) (narrower); [DrinfeldModulesAndTModulesPartII §Carlitz exponential and logarithm](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DrinfeldModulesAndTModulesPartII) (narrower).  
+Status of the work: planned for DrinfeldModulesAndTModulesPartII, after §0.0.  
 Needed by 2 papers (not checked):
 
 - [Bruno Anglès, Tuan Ngo Dac, Floric Tavares Ribeiro, *A class formula for admissible Anderson modules*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/229-2): as Anderson exponential (general)
@@ -566,6 +573,7 @@ Also: Residue class; Polynomial arithmetic progression.
 For a nonzero modulus g in A=Z or A=F_q[T] and a class a modulo g, the arithmetic progression is the set of elements congruent to a modulo g, counted in a finite range: positive integers up to x over Z, or monic polynomials of a fixed degree n over F_q[T]. Usually a is required to be a unit modulo g; over F_q[T], when n≥deg g, the degree-n monic progression has q^(n−deg g) elements.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CombinatorialDiscrepancy §4.1 The arithmetic progressions in an interval](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CombinatorialDiscrepancy) (same); [ArithmeticDynamics §6.14 Finite unions of arithmetic progressions in ℕ](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
+Status of the work: planned for PolynomialsOverFiniteFields, after §1.1.  
 Needed by 2 papers (not checked):
 
 - [Will Sawin, *Square-root cancellation for sums of factorization functions over squarefree progressions in $\mathbb{F}_q[t]$*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a3): as Arithmetic progression (monic degree-n polynomials in F_q[t] congruent to an invertible class a modulo g)
@@ -637,6 +645,7 @@ For a finite extension E/F of global fields, automorphic base change is a transf
 
 Built on: Automorphic representation; Local Langlands parameter; Satake parameter; Automorphic L-function; Quadratic character of a global field extension.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AutomorphicSpectralTheory §7.1 Solvable `GLₙ` base change and descent](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicSpectralTheory) (narrower).  
+Status of the work: planned for AutomorphicSpectralTheory, after §7.1.  
 Needed by 2 papers (not checked):
 
 - [Hongjie Yu, *Comptage des systèmes locaux ℓ-adiques sur une courbe*, Annals of Mathematics 197 (2023), no. 2](https://annals.math.princeton.edu/2023/197-2/p01): as Constant-field automorphic base change (GL_n under finite constant-field extensions; isobaric target allowed)
@@ -719,6 +728,7 @@ For a complex abelian scheme over a simply connected analytic open U, choose a l
 
 Built on: Abelian scheme; Period lattice of an abelian variety; Complex analytification.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [AbelianSchemesAndArithmeticModuliPartII §B0.1 Period-coordinate trivializations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII) (narrower).  
+Status of the work: planned for AbelianSchemesAndArithmeticModuliPartII, after §B0.1.  
 Needed by 2 papers (not checked):
 
 - [Vesselin Dimitrov, Ziyang Gao, Philipp Habegger, *Uniformity in Mordell–Lang for curves*, Annals of Mathematics 194 (2021), no. 1](https://annals.math.princeton.edu/2021/194-1/p04): as Betti map (local Betti coordinates and differential rank in families)
@@ -890,6 +900,7 @@ Also: Quadratic Casimir element; Casimir tensor; Cas.
 For a finite-dimensional Lie algebra g with a nondegenerate invariant symmetric bilinear form B, its quadratic Casimir element is Σ_i x_i x^i in U(g), where the two bases are B-dual; it is independent of the chosen bases and central. For sl₂ with [h,e]=2e, [h,f]=−2f and [e,f]=h, the trace-form normalization B(h,h)=2 and B(e,f)=1 gives Ω=(1/2)h²+ef+fe.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [LocallyAnalyticDistributionsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticDistributionsPartII) (narrower).  
+Status of the work: planned for LieHighestWeight, after Layer 7.  
 Needed by 2 papers (not checked):
 
 - [Weibo Fu, *Sharp bounds for multiplicities of Bianchi modular forms*, Annals of Mathematics 200 (2024), no. 1](https://annals.math.princeton.edu/2024/200-1/p03): as Casimir element (one element (1/2)h²+ef+fe for each sl₂ factor)
@@ -1052,6 +1063,7 @@ For a smooth analytic space U, compactly supported de Rham cohomology is RΓ_c(U
 
 Built on: Compactly supported cohomology; Kähler differential.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartIV §F1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower); [AdicSpacesPartIV §F1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower).  
+Status of the work: planned for AdicSpacesPartIV, after §F1.10.  
 Needed by 2 papers (not checked):
 
 - [Lue Pan, *On locally analytic vectors of the completed cohomology of modular curves II*, Annals of Mathematics 203 (2026), no. 1](https://doi.org/10.4007/annals.2026.203.1.3): as Analytic de Rham cohomology with compact support (smooth analytic curves and the Drinfeld tower)
@@ -1130,6 +1142,7 @@ For an irreducible generic admissible representation π of GL_n(K) over a nonarc
 
 Built on: Admissible representation; Generic representation; Local Langlands correspondence; Artin conductor.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [AutomorphicLFunctionsAndLocalFactors §AL.2.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [AutomorphicLFunctionsAndLocalFactors §AL.3.3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicLFunctionsAndLocalFactors) (narrower); [GL2AutomorphicRepresentationsAndTransfer §R16.0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2AutomorphicRepresentationsAndTransfer) (narrower).  
+Status of the work: planned for AutomorphicLFunctionsAndLocalFactors, after §AL.3.3.5.  
 Needed by 2 papers (not checked):
 
 - [James Newton, Jack A. Thorne, *Symmetric power functoriality for holomorphic modular forms*, Publications Mathématiques de l'IHÉS (2021)](https://pmihes.centre-mersenne.org/volume/PMIHES_2021__134_/): as Conductor of an automorphic representation (GL₂ over Q and K₁-newvector conductor exponents)

@@ -33,7 +33,7 @@ For an exact Lagrangian isotopy L⇝L′ positive at infinity (a positive wrappi
 
 Built on: Lagrangian Floer cochain complex; Positive Lagrangian isotopy.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HeegaardFloer §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer); [FukayaTheory §9.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Continuation morphism (positive wrappings, unit-composition convention)
@@ -57,6 +57,7 @@ A continuous metric ‖·‖ on the analytification L^an of a line bundle L assi
 
 Built on: Berkovich analytification; Model of a variety over a discrete valuation ring.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [TropicalAndBerkovichArithmetic §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArakelovGeometryAndAbelianHeightsPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower).  
+Status of the work: planned for TropicalAndBerkovichArithmetic, after §6.1.  
 Needed by 1 paper (not checked):
 
 - [Yang Li, *Intermediate complex structure limit for Calabi-Yau metrics*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-024-01314-9): as Continuous metric on a line bundle over a Berkovich space (line bundles on X_K^an, potentials relative to a model metric)
@@ -92,7 +93,7 @@ For a Liouville sector X with boundary collar F×C_{Re≥0}, the convex completi
 
 Built on: Liouville sector; Liouville manifold.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap WrappedFukayaCategoriesDictionary (in preparation).  
+Status of the work: in the new roadmap WrappedFukayaCategoriesDictionary ([pull request #6552](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6552), open).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Convex completion (sectors with corners via product collars and smoothing)
@@ -187,6 +188,7 @@ For a Euclidean space V and 1≤k<dim V, the cosine transform of a function (or 
 
 Built on: Grassmannian; Invariant probability measure on a homogeneous space.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [IntegralGeometryOfConvexBodies §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralGeometryOfConvexBodies) (narrower).  
+Status of the work: planned for IntegralGeometryOfConvexBodies, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Cosine transform (continuous or smooth functions on Gr_k(V))
@@ -302,6 +304,7 @@ A cusp of a complete hyperbolic manifold H^n/Γ is an end with a neighbourhood i
 
 Built on: Horoball; Parabolic subgroup of a Kleinian group; Kleinian group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeometricTopology §7.3 Finite-volume hyperbolic 3-manifolds](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §7.3.1 Cusp lattices, shapes and horoball patterns](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Status of the work: planned for GeometricTopology, after §7.3.1.  
 Needed by 1 paper (not checked):
 
 - [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Cusp (rank-two cusps of hyperbolic 3-manifolds; rank-one cusps excluded)
@@ -359,6 +362,7 @@ For a surface S and a multicurve γ=(γ_1,…,γ_k), the cut surface S∖γ is t
 
 Built on: Multicurve; Surface; Moduli space of hyperbolic surfaces; Hyperbolic length function.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexCurveModuli §6.2 Hyperbolic collars and thick-core compactness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli) (narrower); [GeometricTopology §1.7.2 Mapping class groups of compact surfaces and Dehn twists](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [MordellLawrenceVenkatesh §5.7 Annular neighbourhoods and cutting](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (narrower).  
+Status of the work: planned for ComplexCurveModuli, after §6.2.  
 Needed by 1 paper (not checked):
 
 - [Francisco Arana–Herrera, Aaron Calderon, *The shapes of complementary subsurfaces to simple closed hyperbolic multi-geodesics*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01364-7): as Cutting a hyperbolic surface along a multi-geodesic (hyperbolic metric completion; the cut-and-glue map C_γ:T_g/Stab₀(γ)→M(S_g∖γ))
@@ -577,6 +581,7 @@ Also: Density; Volume density; Smooth signed measure; Smooth measure.
 On a d-dimensional real vector space V a density is a function μ on bases with μ(v·A)=|det A|μ(v); they form a one-dimensional space Dens(V), equivalently the translation-invariant signed Lebesgue measures. A smooth density on a manifold is a smooth section of the density line bundle; it defines a signed Radon measure, locally a smooth function times Lebesgue measure, and the smooth signed measures are exactly these.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ComplexKahlerGeometry §5.1 Pointwise algebra, densities, bundle tests and distributions (K5a)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same); [DifferentialGeometry §5.5a Densities, for every finite-dimensional real model.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry).  
+Status of the work: planned for DifferentialGeometry, after §5.5a.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Density (linear densities and smooth sections of the density bundle); Smooth signed measure (smooth densities viewed as signed measures, possibly compactly supported)
@@ -744,6 +749,7 @@ For a nonzero element x of a finitely generated free abelian group Λ (e.g. H²(
 
 Built on: Primitive homology class.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [IntegralLattices §Layer 6: unimodular lattices in low rank](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IntegralLattices).  
+Status of the work: planned for IntegralLattices, after Layer 0.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, *The homology of moduli spaces of 4-manifolds may be infinitely generated*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.26): as Divisibility (H²(M;ℤ) of simply connected closed 4-manifolds, div(0)=0)
@@ -1141,6 +1147,7 @@ For an oriented 4-manifold M with π=π₁M and based immersed 2-spheres a,b in 
 
 Built on: Signed group element of a double point; Intersection form; Transversality of smooth maps.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FourManifolds §3.2 Smooth-ambient immersion data and the disk engine](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
+Status of the work: defined in FourManifolds §3.2.  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Equivariant intersection form (based classes in π₂ of an oriented 4-manifold); Reduced intersection form (reduced: coefficient of the identity deleted)

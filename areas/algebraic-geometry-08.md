@@ -53,6 +53,7 @@ For Spin_{2n} (n≥2), the half-spin representations S⁺ and S⁻ are the two i
 
 Built on: Spin representation; Spin group.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SpinRepresentations §Layer 4: the spin and half-spin representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations).  
+Status of the work: planned for SpinRepresentations, after §4.2.  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Half-spin representation (Spin_{4m} with self-dual half-spin modules; images Spin^±_{4m})
@@ -123,6 +124,7 @@ Over the Hitchin base, the Hitchin Picard stack assigns to a section a the group
 
 Built on: Regular centralizer; Torsor; Strictly commutative Picard stack; Hitchin fibration; Rigidification.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EndoscopicTransferAndUnitaryTraceComparison §3.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
+Status of the work: planned for EndoscopicTransferAndUnitaryTraceComparison, after §3.10.  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss and Paul Ziegler, *Geometric stabilisation via p-adic integration*, Journal of the American Mathematical Society (2020)](https://www.ams.org/journals/jams/2020-33-03/S0894-0347-2020-00948-1/viewer/): as Abstract Prym (relative Picard stack of J_a-torsors and its Z(X,G)-rigidification)
@@ -146,6 +148,7 @@ For a dg category A over k, the Hochschild chain complex is the cyclic bar compl
 
 Built on: Differential graded module; Tensor product of dg categories; Derived tensor product of modules.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HochschildHomologyAndHKR §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR) (narrower); [RefinedTraceMethods §The cyclic enhancement of supplied derived Hochschild chains.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
+Status of the work: planned for RefinedTraceMethods, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Hochschild chain complex (dg categories over C with Connes' operator)
@@ -627,6 +630,7 @@ For subvarieties V,W meeting properly in a regular (e.g. smooth) variety X and a
 
 Built on: Proper intersection.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleDualityAndPerverseSheaves §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
+Status of the work: planned for SchemeAndStackFoundations, after §5.6.  
 Needed by 1 paper (not checked):
 
 - [János Kollár, Claire Voisin, *Flat pushforwards of Chern classes and the smoothability of cycles below the middle dimension*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.7): as Intersection multiplicity (properly intersecting integral subvarieties of a smooth variety)
@@ -707,6 +711,7 @@ For an abelian category A, the objects M killed by some integer n≥1 (n·id_M=0
 
 Built on: Bounded power torsion.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CrystallineCohomologyPartII §0.2 Rational Witt sheaves: tensor and isogeny conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
+Status of the work: planned for CrystallineCohomologyPartII, after §0.2.  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Serre quotient by bounded torsion (sheaves of WO-modules and étale sheaves modulo objects killed by an integer; R^iπ_*Wω_{Y,Q}=0 and H^i(Y,WI_D)_Q=0)
@@ -718,6 +723,7 @@ An isogeny of formal O_F-modules is an O_F-linear homomorphism that is finite an
 
 Built on: Formal O-module; Formal scheme.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HilbertModularVarietiesAndShimuraCurves §R18.5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower).  
+Status of the work: planned for LubinTateFormalModulesAndQuasiCanonicalLifts, after §0.1.  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Isogeny of formal modules (general, with heights and quasi-isogenies)
@@ -728,6 +734,7 @@ Also: Witt vector isogeny.
 For a ring A with distinguished element p, a p-isogeny of A-modules is an A-linear map that becomes an isomorphism after inverting p. For finite projective modules over a p-torsion-free ring this is injective with cokernel killed by a power of p, and the sheaf version is imposed locally.
 
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.3.35](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory); [PadicDifferentialEquationsAndRigidCohomology §RD.1.43](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology).  
+Status of the work: planned for DerivedModuleAlgebra, after §1.2.  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Projectivity of the Witt vector affine Grassmannian*, Inventiones Mathematicae (2017)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Witt vector isogeny (finite projective W(R)-modules and W(O_X)-module inclusions)

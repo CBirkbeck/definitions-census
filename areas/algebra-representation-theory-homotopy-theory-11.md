@@ -98,6 +98,7 @@ Also: Finite-type surface; Compact surface with finitely many punctures.
 A surface of finite type is a connected 2-manifold, orientable or not and possibly with boundary, homeomorphic to a compact surface with finitely many points removed. By the classification of surfaces it is determined up to homeomorphism by orientability, genus, number of boundary components and number of punctures.
 
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MordellLawrenceVenkatesh §5.1 Surfaces with boundary and punctures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (narrower).  
+Status of the work: planned for MordellLawrenceVenkatesh, after §5.1.  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Surface of finite type (possibly non-orientable) (orientable and nonorientable, with boundary or punctures)
@@ -132,6 +133,7 @@ For a stable ∞-category C, a symmetric bilinear functor is a functor B:C^op×C
 
 Built on: Stable infinity-category; Exact functor of stable infinity-categories; Spectrum; Spectrum with group action; Homotopy fixed point.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §Poincaré structures and Poincaré objects.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §6.8a.  
 Needed by 1 paper (not checked):
 
 - [Fabian Hebestreit, Wolfgang Steimle, Yonatan Harpaz, *Stable moduli spaces of Hermitian forms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10032): as Symmetric bilinear functor (general, and the bilinear part B_Q of a reduced quadratic functor)
@@ -283,7 +285,7 @@ Let T be a rigidly-compactly generated tensor-triangulated category with weakly 
 
 Built on: Balmer–Favi support; Rigidly-compactly generated tensor-triangulated category; Balmer spectrum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap TensorTriangularGeometryDictionary (in preparation).  
+Status of the work: in the new roadmap TensorTriangularGeometryDictionary ([pull request #6567](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6567), open).  
 Needed by 1 paper (not checked):
 
 - [Gregory Arone, Tobias Barthel, Drew Heard, Beren Sanders, *The spectrum of excisive functors*, Inventiones mathematicae 241 (2025), no. 2](https://doi.org/10.1007/s00222-025-01338-9): as Tensor triangular cosupport (noetherian Balmer spectrum, all primes of Spc(T^c))
@@ -511,6 +513,7 @@ For a commutative ring R and an R-module M, the trivial square-zero extension R�
 
 Built on: Augmented algebra.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DerivedModuleAlgebra §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (same); [EnhancedDerivedSheaves §E5:cotangent-export.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [DeformationAndDerivedPatchingAlgebra §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (narrower).  
+Status of the work: planned for EnhancedDerivedSheaves, after §E5:cotangent-export.1.  
 Needed by 1 paper (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Trivial square-zero extension (k⊕V over a field k in the derived and spectral settings, as algebras under A through A→k)
@@ -791,7 +794,7 @@ kq → KQ is the very effective cover of the hermitian K-theory spectrum; over a
 
 Built on: Hermitian K-theory motivic spectrum; Very effective motivic spectrum; Motivic ring spectrum.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Very effective hermitian K-theory (over a field of characteristic ≠ 2, also with Λ-coefficients kq_Λ; the unit map is used)
@@ -803,7 +806,7 @@ SH(S)^veff is the smallest full subcategory of SH(S) containing the Σ^∞X_+ fo
 
 Built on: Slice filtration; Homotopy t-structure; Stable motivic homotopy category.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MotivicHomotopyAndCobordismDictionary (in preparation).  
+Status of the work: in the new roadmap MotivicHomotopyAndCobordismDictionary ([pull request #6633](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6633), open).  
 Needed by 1 paper (not checked):
 
 - [Oliver Röndigs, Markus Spitzweck, Paul Arne Østvær, *The second stable homotopy groups of motivic spheres*, Duke Mathematical Journal 173 (2024), no. 6](https://doi.org/10.1215/00127094-2023-0023): as Very effective motivic spectrum (over a perfect field)
@@ -937,6 +940,7 @@ For a Lie algebra g containing a commutative subalgebra h acting by derivations 
 
 Built on: Kac–Moody algebra.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [KacMoody §3.1 Verma modules and simple highest-weight modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody); [KacMoody §3.3 Category O, its integrable part and complete reducibility](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody).  
+Status of the work: planned for KacMoody, after §3.1.  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Weight module (modules over a Kac–Moody algebra or over h)
@@ -1133,6 +1137,7 @@ A pre-λ-ring is a commutative unital ring R with maps λ^i:R→R (i≥0) such t
 
 Built on: Grothendieck group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [SchemeKTheoryOperations §6.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations); [SchemeKTheoryOperations §6.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (same).  
+Status of the work: planned for SchemeKTheoryOperations, after §6.2.3.  
 Needed by 1 paper (not checked):
 
 - [Nate Harman, Andrew Snowden, Noah Snyder, *The Delannoy category*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0012): as λ-ring (pre-λ-rings and special λ-rings); λ-ring structure on the Grothendieck ring of a pre-Tannakian category (Grothendieck ring of a pre-Tannakian category with λ^i[V]=[Λ^iV])

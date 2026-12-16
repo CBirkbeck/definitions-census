@@ -9,7 +9,7 @@ A thick tensor ideal P of a tensor triangulated category is prime if it is prope
 
 Built on: Thick tensor ideal.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap TensorTriangularGeometryDictionary (in preparation).  
+Status of the work: in the new roadmap TensorTriangularGeometryDictionary ([pull request #6567](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6567), open).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Prime tensor ideal (general)
@@ -397,7 +397,7 @@ A deformation X→S of a Q-Gorenstein variety X_0 is Q-Gorenstein if some multip
 
 Built on: Q-Gorenstein scheme; Canonical divisor; Smoothing of a variety.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap MinimalModelProgramDictionary (in preparation).  
+Status of the work: in the new roadmap MinimalModelProgramDictionary ([pull request #6482](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6482), open).  
 Needed by 1 paper (not checked):
 
 - [Valery Alexeev, Hulya Arguz, Pierrick Bousseau, *The KSBA moduli space of stable log Calabi–Yau surfaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10014): as Q-Gorenstein smoothing (Wahl singularities (1/n²)(1,an−1) and their one-parameter Q-Gorenstein smoothings)
@@ -547,6 +547,7 @@ A quasi-finite (typically finite) morphism f:Y→X of normal noetherian schemes 
 
 Built on: Étale morphism; Codimension.  
 Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [PurityOfBranchLocus §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityOfBranchLocus); [AbhyankarLemma §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbhyankarLemma); [PurityOfBranchLocus §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityOfBranchLocus).  
+Status of the work: planned for PurityOfBranchLocus, after §2.2.  
 Needed by 1 paper (not checked):
 
 - [Hanlin Cai, Seungsu Lee, Linquan Ma, Karl Schwede, Kevin Tucker, *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-025-01399-w): as Quasi-étale morphism (finite generically étale maps of normal local domains, étale over codimension-one points of the target)
@@ -640,6 +641,7 @@ For a central arrangement A in an n-dimensional space, rank(A) is the codimensio
 
 Built on: Hyperplane arrangement; Intersection lattice of an arrangement; Central hyperplane arrangement.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [TuttePolynomialAndArrangements §3.1 Arrangements, regions and the characteristic polynomial](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements) (narrower).  
+Status of the work: planned for TuttePolynomialAndArrangements, after §3.2.  
 Needed by 1 paper (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Arrangement rank (central arrangements and nonempty edges)
@@ -743,6 +745,7 @@ In a presentable stable category, localization of M at a multiplicative set S⊂
 
 Built on: Presentable infinity-category; Stable infinity-category; Limit in an infinity category.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeneralizedCohomology §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower); [ClassicalAdicEtaleCohomologyPartII §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomologyPartII) (narrower).  
+Status of the work: planned for EnhancedDerivedSheaves, after §E5:presentability.2.  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Rationalization (complexes, spectra and motives; also inversion of p)
@@ -830,6 +833,7 @@ For a smooth variety X over a field of characteristic zero with order filtration
 
 Built on: Sheaf of differential operators.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MixedHodgeModulesAndIrregularHodgeTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (same).  
+Status of the work: defined in MixedHodgeModulesAndIrregularHodgeTheory §4.1.  
 Needed by 1 paper (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Rees sheaf of differential operators (D_ℏ on smooth complex varieties with total grading from extra G_m-weights)
@@ -853,6 +857,7 @@ A morphism of locally noetherian schemes f:X→Y is regular if it is flat and al
 
 Built on: Smooth morphism.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ResolutionOfSingularitiesCharacteristicZero §7.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ResolutionOfSingularitiesCharacteristicZero) (same).  
+Status of the work: planned for SchemeAndStackFoundations, after §1.20.  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Regular morphism (noetherian schemes and DM stacks, not necessarily finite type)
@@ -886,6 +891,7 @@ For a quasi-projective base B over a field and schemes X_1,X_2 smooth over the f
 
 Built on: Refined Gysin map; Chow functoriality; Chow exterior product.  
 Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [CrystallineCohomologyPartII §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
+Status of the work: planned for MotivesAndAlgebraicCycles, after §0.1.  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, *Perverse filtrations and Fourier transforms*, Acta Mathematica 234 (2025), no. 1](https://doi.org/10.4310/acta.2025.v234.n1.a1): as Relative correspondence (proper B-schemes with smooth total spaces, rational coefficients)
@@ -909,6 +915,7 @@ For a smooth morphism f:X→Y of rigid-analytic spaces (or dagger spaces), the r
 
 Built on: Smooth morphism of rigid-analytic spaces; Dagger space.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartIII §R3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (wider); [AdicSpacesPartIV §F1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIV) (narrower).  
+Status of the work: planned for AdicSpacesPartIV, after §F1.9.  
 Needed by 1 paper (not checked):
 
 - [Veronika Ertl, Alberto Vezzani, *Berthelot’s conjecture via homotopy theory*, Duke Mathematical Journal 174 (2025), no. 18](https://doi.org/10.1215/00127094-2025-0021): as Relative analytic de Rham complex (smooth maps of rigid spaces and its dagger (overconvergent) version, as input to relative rigid cohomology)
@@ -1119,6 +1126,7 @@ For a (locally) proper dg category A over k, a right n-Calabi–Yau structure is
 
 Built on: Proper dg category; Cyclic complex; Hochschild chain complex; Differential graded module.  
 Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DGAInfinity §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity); [DGAInfinity §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity).  
+Status of the work: planned for DGAInfinity, after §9.2.  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Right Calabi–Yau structure (n=2, locally proper)

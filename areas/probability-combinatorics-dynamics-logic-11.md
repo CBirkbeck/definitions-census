@@ -112,6 +112,7 @@ For a simply connected domain Ω ⊆ ℂ̂ whose complement contains at least tw
 
 Built on: Riemann sphere; Möbius transformation.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ConformalMappingPartII §1.2 Pointed analytic cover uniqueness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (narrower); [ConformalMapping §3.1 Conformal packaging of the Riemann map](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/ConformalMapping).  
+Status of the work: planned for ConformalMappingPartII, after §1.3.  
 Needed by 1 paper (not checked):
 
 - [Curtis T. McMullen, *The question mark function, welding, and complex dynamics*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01405-9): as Riemann map (from 𝔻 or from ℂ̂ ∖ cl 𝔻, normalized at 0 or ∞ with positive derivative)
@@ -186,7 +187,7 @@ Also: Heat kernel with Robin boundary conditions; Fundamental solution with Robi
 For L > 0 and real μ, ν, the Robin heat kernel p(s, y; t, x), s < t, on [0, L] is the fundamental solution of ∂_t p = ½ ∂_x² p in (t, x) with the boundary conditions ∂_x p = μ p at x = 0 and ∂_x p = ν p at x = L, and with p(s, y; t, ·) → δ_y weakly as t ↓ s.
 
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
+Status of the work: in the new roadmap KPZUniversalityClassDictionary ([pull request #6444](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6444), open).  
 Needed by 1 paper (not checked):
 
 - [Guillaume Barraquand, Ivan Corwin, Zongrui Yang, *Stationary measures for integrable polymers on a strip*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01277-x): as Robin heat kernel (interval [0, L], μ = u − 1/2, ν = 1/2 − v for the open KPZ equation)
@@ -545,6 +546,7 @@ A semistandard Young tableau of (skew) shape λ/μ is a filling of the boxes of 
 
 Built on: Skew partition.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchurWeyl §7.1 Skew tableaux, jeu de taquin and Knuth equivalence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (same); [TypeAHeckeAlgebras §4.11 The finite joint edge law in the tensor model](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TypeAHeckeAlgebras) (narrower).  
+Status of the work: planned for SchurWeyl, after §7.1.  
 Needed by 1 paper (not checked):
 
 - [J. Blasiak, M. Haiman, J. Morse, A. Pun, G. Seelinger, *Dens, nests and the Loehr-Warrington conjecture*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1057): as Semistandard tableau on a tuple of skew diagrams (tuples of skew diagrams, French convention; negative tableaux)
@@ -978,6 +980,7 @@ A sphere packing in ℝⁿ is a family of open Euclidean balls of a common radiu
 
 Built on: Lattice in a locally compact group.  
 Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [LatticePackingsAndPerfectForms §Summary.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower); [HardSphereDynamicsAndKineticLimits §3.1 Hard-core phase spaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
+Status of the work: planned for GeometryOfNumbersAndQuadraticArithmetic, after §4.4.  
 Needed by 1 paper (not checked):
 
 - [Boaz Klartag, *Lattice packing of spheres in high dimensions using a stochastically evolving ellipsoid*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01412-w): as Sphere packing (general); Lattice sphere packing (lattice packings)
@@ -1070,7 +1073,7 @@ For L > 0 and real u, v, let B₁, B₂ be independent standard Brownian motions
 
 Built on: Brownian motion; Kardar–Parisi–Zhang equation.  
 Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: planned for the new roadmap KPZUniversalityClassDictionary (in preparation).  
+Status of the work: in the new roadmap KPZUniversalityClassDictionary ([pull request #6444](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6444), open).  
 Needed by 1 paper (not checked):
 
 - [Guillaume Barraquand, Ivan Corwin, Zongrui Yang, *Stationary measures for integrable polymers on a strip*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01277-x): as Hariya–Yor process (all real u, v and L > 0; stationary height law as first-coordinate marginal)
