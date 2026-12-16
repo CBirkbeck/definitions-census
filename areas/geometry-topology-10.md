@@ -240,8 +240,7 @@ Also: Flat surface; Singular flat surface; Quadratic flat surface; Translation s
 A half-translation surface is a closed surface with a flat metric with finitely many cone points and an atlas away from them whose transition maps are z↦±z+c; equivalently a Riemann surface with a nonzero quadratic differential q, the charts being local primitives of √q and the metric |q|. A zero of order k is a cone point of angle (k+2)π, the area is ∫|q|, and if q=ω² the transitions can be taken to be translations.
 
 Built on: Holomorphic quadratic differential; Abelian differential.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [MathematicalBilliards §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
-Status of the work: being added to MathematicalBilliards (§10.6, §10.12) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [MathematicalBilliards §10.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same); [MathematicalBilliards §10.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same).  
 Needed by 1 paper (not checked):
 
 - [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Half-translation surface (holomorphic quadratic differentials on closed surfaces)

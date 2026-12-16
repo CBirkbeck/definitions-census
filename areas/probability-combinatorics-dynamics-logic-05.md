@@ -88,8 +88,7 @@ Needed by 1 paper (not checked):
 Also: Invariant splitting; Df-invariant splitting.  
 For a C¹ flow (f_t) or diffeomorphism and a compact invariant set Λ, a continuous invariant splitting is a decomposition T_ΛM = E ⊕ F into continuous subbundles of constant dimensions with Df_t(E_x) = E_{f_t x} and Df_t(F_x) = F_{f_t x} for all x ∈ Λ and all t.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.5 Continuity of the splitting](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism); [HyperbolicDynamicsAndThermodynamicFormalism §7.2 Hyperbolic sets of flows and Anosov flows](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§7.8) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 1 paper (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Continuous invariant splitting (flows on a compact invariant set)
@@ -926,8 +925,7 @@ Needed by 1 paper (not checked):
 Also: Potential; Thermodynamic potential.  
 A potential for thermodynamic formalism is a measurable function φ on the phase space whose orbit sums, or time integrals for a flow, weight trajectories. In the extended-valued convention used here φ takes values in ℝ∪{−∞} and is bounded above, so ∫φ dμ is defined in [−∞,∞) for probability measures; continuous real and Hölder potentials are important subclasses.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ClassicalErgodicTheory §Potentials.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
-Status of the work: being added to ClassicalErgodicTheory (§8.7) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §8.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Potential (Borel bounded-above surface potentials, possibly −∞)

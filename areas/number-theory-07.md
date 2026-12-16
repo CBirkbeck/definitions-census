@@ -724,7 +724,7 @@ Needed by 2 papers (not checked):
 For a smooth proper family, the Gauss–Manin connection is the canonical integrable connection on its relative de Rham cohomology, induced by the absolute de Rham differential. Projecting it across the Hodge filtration gives the Kodaira–Spencer maps; for the logarithmic modular rank-two bundle, Ω¹_X(log Cusps)≅ω²⊗det(D)⁻¹.
 
 Built on: Algebraic de Rham cohomology; Automorphic vector bundle; Integrable connection; Kähler differential.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexComparisonPartII §C5.2 Families, Ehresmann and the Gauss–Manin connection](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same); [CrystallineCohomology §Relative Gauss–Manin connections.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexComparisonPartII §C5.2 Families, Ehresmann and the Gauss–Manin connection](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same); [GaussManinAndKatzPCurvature §3.2 The Katz–Oda spectral sequence and the algebraic Gauss–Manin connection](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussManinAndKatzPCurvature) (wider); [CrystallineCohomology §Relative Gauss–Manin connections.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
 Status of the work: planned for ComplexComparisonPartII, after §C5.2.  
 Needed by 2 papers (not checked):
 

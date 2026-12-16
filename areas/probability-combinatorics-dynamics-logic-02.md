@@ -45,8 +45,7 @@ Also: coarse Lyapunov space E^λ; coarse Lyapunov foliation W^λ; Coarse Lyapuno
 For an ℝᵏ- or ℤᵏ-action with an ergodic invariant measure and a coarse Lyapunov exponent λ, the coarse Lyapunov distribution E^λ(x) is the sum of the Oseledets spaces E_χ(x) over the functionals χ in λ. Equivalently it is the intersection of the stable distributions of the elements a with λ(a)<0. For Anosov or totally partially hyperbolic actions these spaces are Hölder continuous and integrate to Hölder foliations with smooth leaves.
 
 Built on: Coarse Lyapunov exponent; Oseledets splitting; Foliation.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§5.6) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Coarse Lyapunov distribution (totally partially hyperbolic ℝᵏ-action, TX=Eᶜ⊕⨁_λE^λ, with foliations W^λ)
@@ -58,8 +57,7 @@ Also: coarse Lyapunov functional; coarse weight; the set Δ of coarse Lyapunov c
 For a C¹ action of ℝᵏ or ℤᵏ preserving an ergodic probability measure, a coarse Lyapunov exponent is a class of nonzero Lyapunov functionals χ: ℝᵏ→ℝ under positive proportionality (χ~cχ′ with c>0). Each class λ has a common kernel hyperplane ker λ and a positive half-space. Δ denotes the finite set of classes.
 
 Built on: Lyapunov exponent.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§5.5) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Coarse Lyapunov functional (ℝᵏ-action preserving volume)
@@ -255,8 +253,7 @@ Needed by 2 papers (not checked):
 Also: Topological factor; Semiconjugacy; Factor map; Toral factor.  
 A system (Y, S), a map, flow or group action, is a factor of (X, T) if there is a continuous surjection π: X → Y with π ∘ T_g = S_g ∘ π for every element g of the acting group. For measure-preserving systems π is measurable, pushes the measure forward, and the identity holds almost everywhere.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ClassicalErgodicTheory §0.1 Factors and isomorphism mod 0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
-Status of the work: being added to ClassicalErgodicTheory (§0.11) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §0.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damjanović, Bassam Fayad, Maria Saprykina, *KAM-rigidity for parabolic affine Abelian actions*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01415-7): as Factor of an action (affine ℤ²-actions on tori with surjective affine factor maps onto quotient tori)
@@ -280,8 +277,7 @@ Also: Filtrating neighbourhood; Filtrating region.
 For a homeomorphism f, a filtrating set is an open set U = V ∩ W where V and W are open with f(cl V) ⊆ V and f⁻¹(cl W) ⊆ W. Thus V is a trapping region for f and W one for f⁻¹, and the full orbits contained in U are those of the intersection of an attracting and a repelling set.
 
 Built on: Trapping region.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to PoincareBendixson (§2.7) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [PoincareBendixson §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (same).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Filtrating set (disk embedding; full orbits in U used for a relative generalized Morse–Smale condition)
@@ -292,8 +288,7 @@ Needed by 2 papers (not checked):
 Also: Integral of motion; Invariant function.  
 A first integral of a discrete-time system T is a function F constant along its orbits, equivalently F∘T=F; for a flow require F∘gᵗ=F for every t. In differentiable dynamics its regularity is specified, and a C¹ first integral is regular on a region if dF is nowhere zero there.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DGFloer §Conservation along integral curves.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
-Status of the work: being added to MathematicalBilliards (§5.7) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [MathematicalBilliards §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same).  
 Needed by 2 papers (not checked):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as First integral (C¹ real integral of a billiard map, regular on the specified invariant annulus)
@@ -430,8 +425,7 @@ Also: heterodimensional dynamics; cycle of different indices; coindex of a heter
 A heterodimensional cycle of a diffeomorphism or flow consists of two transitive hyperbolic sets Λ₁, Λ₂ (typically hyperbolic periodic orbits) of different indices with heteroclinic orbits in both directions: W^u(Λ₁)∩W^s(Λ₂)≠∅ and W^u(Λ₂)∩W^s(Λ₁)≠∅. Its coindex is |ind Λ₁−ind Λ₂|≥1. No transversality or other nondegeneracy is part of the definition (by dimension count one of the intersections cannot be transverse).
 
 Built on: Index of a hyperbolic set; Heteroclinic orbit; Stable manifold; Hyperbolic set.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§8.12) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 2 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Heterodimensional cycle (two hyperbolic periodic orbits with one heteroclinic orbit in each direction; coindex one, no nondegeneracy assumed); Heterodimensional dynamics (between two transitive uniformly hyperbolic sets (stable and unstable sets intersecting both ways)); Coindex (the coindex |ind₁−ind₂| of the cycle or dynamics)
@@ -468,8 +462,7 @@ Also: period map; developing map; hol; dev; holonomy vector.
 For a translation surface M with singular set Σ, hol_M=(hol^(x),hol^(y))∈H¹(M,Σ;ℝ²)≅H¹(M,Σ;ℂ) is the relative cohomology class obtained by integrating (dx,dy), equivalently ω=dx+i dy, along closed curves and paths joining points of Σ. For a marked surface (M,φ), dev(M,φ)=φ*hol_M∈H¹(S,Σ;ℝ²) depends only on the marking class.
 
 Built on: Translation surface; Marked translation surface.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to MathematicalBilliards (§10.8) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [MathematicalBilliards §10.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Holonomy of a translation surface (general)
@@ -494,8 +487,7 @@ Also: Homoclinic equivalence.
 Two hyperbolic saddle periodic orbits O₁,O₂ of a diffeomorphism are homoclinically related if Wᵘ(O₁) meets Wˢ(O₂) transversely and Wᵘ(O₂) meets Wˢ(O₁) transversely. Here each manifold of an orbit is the union of the corresponding manifolds of its points; both directions of intersection are required.
 
 Built on: Hyperbolic periodic orbit; Stable manifold; Transverse intersection.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§8.11) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 2 papers (not checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Homoclinic relation (surface saddle periodic orbits)
@@ -507,8 +499,7 @@ Also: continuation of a hyperbolic set; continuation of a hyperbolic periodic or
 If Λ is a locally maximal hyperbolic set of a C¹ diffeomorphism f with isolating neighbourhood U, every g sufficiently C¹-close to f has the locally maximal hyperbolic set Λ_g=⋂_{n∈ℤ}gⁿ(U), its continuation, and a homeomorphism h_g:Λ→Λ_g close to the inclusion with h_g∘f=g∘h_g on Λ; for flows the conjugacy is replaced by an orbit equivalence (conjugacy up to time change). The continuation of a hyperbolic periodic orbit is the unique nearby periodic orbit of the same period.
 
 Built on: Hyperbolic set; Locally maximal invariant set.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§8.10) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 2 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Hyperbolic continuation (locally maximal hyperbolic sets and hyperbolic periodic orbits of diffeomorphisms and flows)
@@ -571,8 +562,7 @@ Also: Infinite renormalizability; Infinitely renormalizable diffeomorphism.
 A map f is infinitely renormalizable if it admits a nested sequence of renormalization domains D₁ ⊋ D₂ ⊋ ⋯ whose periods tend to infinity. In one-dimensional dynamics the domains are restrictive intervals around the critical point; for dissipative disk maps they are periodic disks, usually required to be trapped by their return maps.
 
 Built on: Renormalization domain; Trapping region.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to ArithmeticDynamics (§2.28b) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticDynamics §2.28b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Infinite renormalizability (nested attracting (trapped) periodic topological disks of a dissipative disk embedding with unbounded periods)
@@ -595,8 +585,7 @@ Also: cone field; stable cone field; unstable cone field; cone criterion.
 A cone field on a set U⊆M assigns to each x a closed cone C(x)⊆T_xM, typically C(x)={v₁+v₂∈E(x)⊕F(x): ‖v₁‖≤γ‖v₂‖} for a continuous splitting and γ>0. An unstable cone field is forward invariant if Df_x(C(x))⊆int C(f(x))∪{0} whenever x,f(x)∈U, and uniformly expanding if ‖Dfᵐv‖≥μ‖v‖ for some μ>1 and v∈C(x); stable cone fields are the corresponding notions for f⁻¹. Invariant expanding/contracting cone fields on a neighbourhood characterise hyperbolicity (and domination) of invariant sets in it.
 
 Built on: Tangent distribution; Hyperbolic set.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism); [HyperbolicDynamicsAndThermodynamicFormalism §8.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism); [HyperbolicDynamicsAndThermodynamicFormalism §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§7.11) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 2 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Invariant cone field (continuous cones on a neighbourhood of a hyperbolic set, strictly invariant with uniform expansion/contraction; narrower strong cones C^ss, C^uu)
@@ -1022,8 +1011,7 @@ Needed by 2 papers (not checked):
 Also: time-average measure; empirical measure of a trajectory.  
 For a measurable curve c:[0,∞)→X and T>0, the occupation measure μ_T is the pushforward of the normalized Lebesgue measure T⁻¹Leb|_[0,T] under c, so ∫f dμ_T=T⁻¹∫₀ᵀ f(c(t))dt; for a discrete orbit one uses N⁻¹Σ_(n<N)δ_(Tⁿx).
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [Equidistribution §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Equidistribution); [ClassicalErgodicTheory §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory); [DimensionOfBrownianPaths §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimensionOfBrownianPaths).  
-Status of the work: being added to ClassicalErgodicTheory (§3.4a) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §3.4a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Michael Bersudsky, Nimish A. Shah, Hao Xing, *Equidistribution of polynomially bounded o-minimal curves in homogeneous spaces*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0033): as Occupation measure (curves t↦φ(t)x in G/Γ)
@@ -1082,8 +1070,7 @@ Also: pointwise partially hyperbolic diffeomorphism; E^c-partially hyperbolic di
 A C¹ diffeomorphism f of a compact manifold X is (pointwise) partially hyperbolic if it has a continuous Df-invariant splitting TX=Eˢ⊕Eᶜ⊕Eᵘ, a Riemannian metric, and continuous functions ν,ν̂<1 and γ,γ̂ with ν<γ<γ̂⁻¹<ν̂⁻¹ such that for unit vectors at x: ‖Df vˢ‖<ν(x)<γ(x)<‖Df vᶜ‖<γ̂(x)⁻¹<ν̂(x)⁻¹<‖Df vᵘ‖. The absolute variant uses constants instead of functions.
 
 Built on: Tangent distribution; Diffeomorphism.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§7.12) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 2 papers (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Partially hyperbolic diffeomorphism (pointwise version, Eᶜ prescribed in advance, Eˢ and Eᵘ both nonzero)

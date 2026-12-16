@@ -1164,8 +1164,7 @@ Needed by 2 papers (not checked):
 Also: μ*ν; convolution of measures on a G-space; law of the random walk μ^{*n}*δ_x; Convolution of measures along an action; convolution of a measure on a group with a measure on a G-space; averaged push-forward; convolution power μ^{*n}; n-fold convolution.  
 For a measurable action G×X→X of a measurable group G, a finite measure μ on G and a finite measure ν on X, the convolution μ*ν is the pushforward of μ⊗ν under (g,x)↦gx, so ∫f d(μ*ν)=∫∫f(gx)dμ(g)dν(x). For X=G with left multiplication this is the convolution of measures on G and gives the powers μ^{*n}; μ^{*n}*δ_x is the law at time n of the μ-random walk on X started at x.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [RandomWalksOnFiniteGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower); [KestenAmenabilityAndSpectralRadius §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KestenAmenabilityAndSpectralRadius) (narrower).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§6.2a) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §6.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 2 papers (not checked):
 
 - [Timothée Bénard, Weikun He, Han Zhang, *Khintchine dichotomy for self-similar measures*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1070): as Convolution of a measure on a group with a measure on a space it acts on (SL_2(R) acting on G/Λ, and Aff(R) acting on R)

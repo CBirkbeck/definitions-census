@@ -944,8 +944,7 @@ Also: Subcritical cocycle; Subcritical energy; Subcritical regime; Critical ener
 An analytic one-frequency SL(2,C) cocycle (α,A), α irrational, is subcritical in Avila's sense if the Lyapunov exponent of the phase-complexified cocycle vanishes near zero, L(α,A(·+iε))=0 for all |ε| small. An energy E in the spectrum of a quasiperiodic Schrödinger operator is subcritical if its Schrödinger cocycle is; for such real cocycles this is equivalent to L=0 and acceleration ω=0.
 
 Built on: Lyapunov exponent; Acceleration of an analytic cocycle; Schrödinger cocycle; Spectrum of an operator.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§4.6a) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 2 papers (not checked):
 
 - [Lingrui Ge, Svetlana Jitomirskaya, Jiangong You, Qi Zhou, *Multiplicative Jensen’s formula and quantitative global theory of one-frequency Schrödinger operators*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10019): as Subcritical energy (energy E in the spectrum with L(E)=0 and ω(E)=0)

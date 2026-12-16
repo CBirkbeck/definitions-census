@@ -953,8 +953,7 @@ Also: Full group; [[G]]; F(G); [[G | X]]; Full group of homeomorphisms.
 For an ample groupoid G with compact unit space, the topological full group F(G) = [[G]] is the group of compact open bisections σ with r(σ) = s(σ) = G^(0) under multiplication of bisections; for locally compact unit space it is the directed union of the F(G|_U) over compact open U ⊆ G^(0), extending by the identity bisection. For a group Γ of homeomorphisms of a space X, the full group [[Γ | X]] is the group of homeomorphisms of X that locally agree with elements of Γ (for compact X, piecewise given by elements of Γ on a finite open cover, clopen for Cantor spaces); it is the topological full group of the groupoid of germs, and the two notions agree as homeomorphism groups for effective groupoids.
 
 Built on: Ample groupoid; Open bisection; Restriction of a groupoid to a subset of the unit space.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to OperatorAlgebraDynamics (§D6.FullGroups) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [OperatorAlgebraDynamics §D6.FullGroups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (same).  
 Needed by 2 papers (checked):
 
 - [James Belk, Collin Bleak, Francesco Matucci, Matthew C. B. Zaremsky, *Hyperbolic groups satisfy the Boone–Higman conjecture*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0055): as Full group (full group of a group of homeomorphisms (germ groupoid), mainly on Cantor spaces; Γ is full if [[Γ | X]] = Γ)

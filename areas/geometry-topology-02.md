@@ -989,8 +989,7 @@ Also: Cylinder in a flat surface; Euclidean cylinder; Cylinder in a half-transla
 A flat cylinder is the Euclidean surface (R/cZ)×(0,h) of circumference c and height h. In a translation or half-translation surface a cylinder is an isometrically embedded flat cylinder foliated by parallel closed geodesics; a maximal cylinder has boundary made of saddle connections, and its modulus is h/c.
 
 Built on: Half-translation surface; Saddle connection.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ComplexCurveModuli §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli).  
-Status of the work: being added to MathematicalBilliards (§10.10) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [MathematicalBilliards §10.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same).  
 Needed by 3 papers (not checked):
 
 - [Aaron Calderon, James Farre, *ON MIRZAKHANI’S TWIST TORUS CONJECTURE*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0069): as Flat cylinder (horizontal core curves)

@@ -1148,8 +1148,8 @@ Also: de Rham cohomology of a variety; H^*_dR(X/k).
 For a smooth scheme X over a field k, algebraic de Rham cohomology is H^n_dR(X/k)=H^n(X,Ω^•_{X/k}), the hypercohomology of the algebraic de Rham complex, with Hodge filtration F^p the image of H^n(X,Ω^{≥p}_{X/k}). For X smooth over C, Grothendieck's comparison identifies it with H^n(X^an,C); for X smooth proper the Hodge-to-de Rham spectral sequence degenerates and F is the Hodge filtration of the pure Hodge structure.
 
 Built on: de Rham complex; Derived global sections; Complex analytification; Singular cohomology.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ComplexComparisonPartII §C5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
-Status of the work: defined in ComplexComparisonPartII §C5.1.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GaussManinAndKatzPCurvature §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussManinAndKatzPCurvature) (wider); [ComplexComparisonPartII §C5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
+Status of the work: defined in GaussManinAndKatzPCurvature §3.1.  
 Needed by 1 paper (checked):
 
 - [Alexander Kuznetsov, Evgeny Shinder, *Derived categories of Fano threefolds and degenerations*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01304-x): as Algebraic de Rham cohomology (smooth proper complex varieties, filtration from Ω^{≥p}, with the comparison to singular cohomology)

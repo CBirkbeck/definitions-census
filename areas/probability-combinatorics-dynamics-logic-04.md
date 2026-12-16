@@ -230,8 +230,7 @@ Needed by 1 paper (not checked):
 Also: G-biset; (G,H)-biset; permutational bimodule; basis of a biset; covering biset.  
 For groups G and H, a (G,H)-biset is a set B with a left G-action and a right H-action that commute: (g·x)·h=g·(x·h). A G-biset is a (G,G)-biset. If the right action is free, a basis is a subset X⊆B meeting every right orbit exactly once, so that every element is uniquely x·h with x∈X.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ReductiveGroups §Layer 7d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups).  
-Status of the work: being added to ArithmeticDynamics (§5.36a) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticDynamics §5.36a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Biset (G-bisets with free right action; bases)

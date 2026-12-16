@@ -230,7 +230,7 @@ Needed by 1 paper (not checked):
 Also: Frobenius endomorphism.  
 For a scheme X of characteristic p, its absolute Frobenius is the identity on the underlying space and raises sections of its structure sheaf to their pth powers. The relative Frobenius X to X^(p) is its factorization over the Frobenius twist of the base; for X over F_q the iterated q-power Frobenius is an F_q-endomorphism.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [DeligneWeightsAndPurity §1.1. The abelian-variety Frobenius adapter](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.1 Relative Frobenius and Verschiebung](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [DeligneWeightsAndPurity §1.1. The abelian-variety Frobenius adapter](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity); [GaussManinAndKatzPCurvature §2.1 Frobenius twist, relative Frobenius](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussManinAndKatzPCurvature); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.1 Relative Frobenius and Verschiebung](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory).  
 Status of the work: left out: the same notion is already defined or planned elsewhere.  
 Needed by 1 paper (not checked):
 

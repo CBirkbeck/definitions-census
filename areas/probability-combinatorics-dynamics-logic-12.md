@@ -147,8 +147,7 @@ Needed by 1 paper (not checked):
 Also: shift space; one-sided subshift; two-sided subshift; symbolic dynamical system; full shift.  
 For a finite nonempty alphabet A, the one-sided full shift is A^ℕ with the product topology and the left shift σ(x)_i=x_{i+1}. A subshift (shift space) is a closed X⊆A^ℕ with σ(X)=X, regarded as the dynamical system (X,σ|_X); two-sided subshifts are closed σ-invariant subsets of A^ℤ. Equivalently, a subshift is the set X_F of sequences containing no word from a set F of forbidden words.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DimerModelsAndLozengeTilings §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [ClassicalErgodicTheory §Subshifts of finite type.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
-Status of the work: being added to ClassicalErgodicTheory (§5.7) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 1 paper (not checked):
 
 - [Wen Huang, Oliver Jenkinson, Leiye Xu, Yiwei Zhang, *Typical periodic optimization for dynamical systems: symbolic dynamics*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01411-x): as Shift space (one-sided, finite alphabet, σ(X)=X, empty set allowed)
@@ -274,8 +273,7 @@ Also: B₁⊗B₂; tensor power B^{⊗n}.
 For a (G,H)-biset B₁ and an (H,K)-biset B₂, B₁⊗B₂ is the quotient of B₁×B₂ by (x·h,y)∼(x,h·y) for h∈H, with actions g·(x⊗y)·k=(g·x)⊗(y·k). It is associative up to natural isomorphism, with G, acting on itself on both sides, as unit; tensor powers of a G-biset start from B^{⊗0}=G. If the right actions are free with bases X₁ and X₂, then {x₁⊗x₂} is a basis of B₁⊗B₂, so X^n is a basis of B^{⊗n}.
 
 Built on: Biset.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ReductiveGroups §Layer 7d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups).  
-Status of the work: being added to ArithmeticDynamics (§5.36b) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticDynamics §5.36b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Tensor product of bisets (G-bisets and their tensor powers)
@@ -687,8 +685,7 @@ Also: isomorphism of translation surfaces; translation isomorphism.
 A translation equivalence between translation surfaces (M,Σ) and (M′,Σ′) is a homeomorphism h with h(Σ)=Σ′ (label-preserving if the singular points are labelled) that is a translation z↦z+c in translation charts away from Σ; equivalently h*ω′=ω. Translation automorphisms are self-equivalences.
 
 Built on: Translation surface.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MathematicalBilliards §10.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards); [MathematicalBilliards §10.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
-Status of the work: being added to MathematicalBilliards (§10.7) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [MathematicalBilliards §10.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same).  
 Needed by 1 paper (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Translation equivalence (label-preserving)
@@ -971,8 +968,7 @@ Also: Uniform contraction; Uniformly contracting bundle.
 A continuous invariant subbundle E over a compact invariant set Λ is uniformly contracting if there are C > 0 and λ ∈ (0,1) with ‖Df_t|E_x‖ ≤ Cλ^t for all x ∈ Λ and t ≥ 0.
 
 Built on: Continuous invariant splitting.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§7.9) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 1 paper (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Uniform contraction (strong stable bundle E^{ss} of a flow)

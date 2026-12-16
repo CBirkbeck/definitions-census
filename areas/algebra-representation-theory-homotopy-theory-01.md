@@ -1256,7 +1256,7 @@ Also: Kähler differential form; Regular differential form; Ω^p_{X/k}.
 For a scheme X over a base k, the sheaf of Kähler differentials Ω^1_{X/k} is the quasi-coherent sheaf given on affine opens by the Kähler differentials of the coordinate rings. An algebraic p-form is a section of Ω^p_{X/k} = Λ^p Ω^1_{X/k}. The exterior derivative d: Ω^p → Ω^{p+1} is the unique k-linear antiderivation with d∘d = 0 extending d: O_X → Ω^1, and a form is closed if dω = 0. On a smooth variety Ω^p is locally free, and a 2-form is nondegenerate if it induces T_X ≅ Ω^1_X.
 
 Built on: Quasi-coherent module.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexComparisonPartII §C5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [DerivedDeRhamCohomology §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GaussManinAndKatzPCurvature §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussManinAndKatzPCurvature) (same); [ComplexComparisonPartII §C5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [DerivedDeRhamCohomology §2.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower).  
 Status of the work: planned for GaussManinAndKatzPCurvature, after §0.1.  
 Needed by 3 papers (not checked):
 

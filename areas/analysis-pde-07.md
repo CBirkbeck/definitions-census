@@ -1048,8 +1048,7 @@ Also: Analytic quasi-periodic cocycle; One-frequency cocycle (α,A); Linear cocy
 For α∈T and a continuous (often analytic) A:T→M(k,C), the cocycle (α,A) is the skew product (x,w)↦(x+α,A(x)w) on T×C^k. Its iterates are A_n(x)=A(x+(n−1)α)⋯A(x) for n≥1. If A extends holomorphically to a strip, A_ε(x)=A(x+iε) is the complexified cocycle.
 
 Built on: Space of strip-analytic periodic functions.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.1 Cocycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§4.1, §4.5) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same); [SubadditiveAndMultiplicativeErgodicTheorems §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 1 paper (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Analytic quasi-periodic cocycle (analytic, M(k,C)-valued, with complexification)

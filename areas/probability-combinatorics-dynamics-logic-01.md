@@ -109,8 +109,7 @@ Also: Unstable manifold.
 At a hyperbolic regular point x of a diffeomorphism f, its global stable manifold is the set of y with limsup_(n→∞)n⁻¹log d(fⁿy,fⁿx)<0, equipped with its immersed manifold structure when the stable-manifold theorem applies. The unstable manifold is obtained by replacing f by f⁻¹, and the manifold of a periodic orbit is the union over its orbit points.
 
 Built on: Diffeomorphism.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.2 Local stable and unstable manifolds of hyperbolic sets of diffeomorphisms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §8.3 Strong and weak local manifolds of hyperbolic sets of flows](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §10.1 Basic sets and attractors](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§6.9, §8.8) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same); [HyperbolicDynamicsAndThermodynamicFormalism §8.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 9 papers (checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Stable manifold (Pesin manifolds of regular surface points and manifolds of hyperbolic periodic saddle orbits)
@@ -244,8 +243,7 @@ Needed by 6 papers (checked and corrected):
 Also: Lyapunov exponent of a linear cocycle; L_j(α,A); j-th Lyapunov exponent; Top Lyapunov exponent; L^j (sum of the first j exponents).  
 For a linear cocycle A over a dynamical system, the forward Lyapunov exponent of a nonzero vector v at x, when it exists, is lim_(n→∞)n⁻¹log||Aⁿ(x)v||; continuous-time cocycles use t⁻¹log||Aᵗ(x)v||. For the derivative cocycle of a diffeomorphism these quantify tangent expansion rates, and the distinct rates at regular points are its Lyapunov exponents.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§4.4) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 6 papers (checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Lyapunov exponent (derivative cocycle of a compact C¹ surface diffeomorphism, almost-sure exponents of ergodic measures)
@@ -590,8 +588,7 @@ Also: Strong stable leaf; Strong stable foliation; Strong unstable manifold; sta
 Given a dominated splitting T_ΛM = E^{ss} ⊕ F with E^{ss} uniformly contracting over a compact invariant set Λ of a C¹ diffeomorphism or flow, the strong stable manifold of x ∈ Λ is the unique invariant family of injectively immersed C¹ submanifolds W^{ss}(x) tangent to E^{ss}_x. It consists of the points whose forward orbit approaches that of x at an exponential rate stronger than any rate along F. These leaves form the strong stable foliation (lamination).
 
 Built on: Dominated splitting; Uniformly contracting subbundle.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [HyperbolicDynamicsAndThermodynamicFormalism §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§8.9, §8.14) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same); [HyperbolicDynamicsAndThermodynamicFormalism §8.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 4 papers (not checked):
 
 - [Maria Jose Pacifico, Fan Yang, Jiagang Yang, *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0067): as Strong stable manifold (leaves through points of a sectional-hyperbolic set of a flow)
@@ -616,8 +613,7 @@ Also: attracting cycle; attracting periodic point; superattracting cycle; supera
 A periodic orbit of least period n of a holomorphic map f of a Riemann surface (e.g. a rational map, using charts at ∞) is attracting if its multiplier λ=(fⁿ)′(x), computed at any orbit point in a local coordinate, satisfies |λ|<1. It is superattracting if λ=0, equivalently some orbit point is a critical point; a superattracting fixed point is the case n=1. For C¹ maps in higher dimension, an attracting periodic orbit is one whose multipliers all have modulus less than one.
 
 Built on: Multiplier of a periodic orbit; Ramification point.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ArithmeticDynamics §6.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics).  
-Status of the work: being added to ArithmeticDynamics (§2.23a) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticDynamics §2.23a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
 Needed by 3 papers (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Attracting cycle (attracting cycles of rational maps)
@@ -653,8 +649,7 @@ Also: Cʳ conjugacy; Smooth conjugacy; Differentiable conjugacy; Conjugacy up to
 Two actions α, β of a group A on spaces X, Y are conjugate in a regularity class (topological, Cʳ, C^∞) if there is a bijection h: X → Y of that class with inverse of that class (a homeomorphism, a Cʳ diffeomorphism) such that h(α(a)x) = β(a)h(x) for all a ∈ A and x ∈ X. They are conjugate up to an automorphism of A (for ℝ^k, a linear time change) if instead h(α(a)x) = β(ψ(a))h(x) for a fixed automorphism ψ of A.
 
 Built on: Diffeomorphism; Cʳ action of a Lie group on a manifold.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
-Status of the work: being added to ClassicalErgodicTheory (§0.10) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §0.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 3 papers (not checked):
 
 - [Ralf Spatzier, Kurt Vinhage, *Cartan actions of higher rank abelian groups and their classification*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1033): as Differentiable conjugacy (C^r diffeomorphism h, optionally with a linear time change of ℝ^k × ℤ^ℓ)
@@ -692,8 +687,7 @@ Also: dominated decomposition; E≺F splitting.
 For a diffeomorphism f and a compact invariant set Λ, a continuous Df-invariant splitting T_ΛM=E⊕F (or of an invariant subbundle) with fibres of constant dimension is dominated if there are N≥1 and 0<η<1 with ‖Dfᴺ|E_x‖·‖(Dfᴺ|F_x)⁻¹‖≤η for all x∈Λ; then E is dominated by F (equivalently ‖Dfⁿ|E_x‖‖(Dfⁿ|F_x)⁻¹‖≤Cλⁿ for some C, λ<1). Neither bundle need contract or expand; splittings into several bundles are dominated when each partial-sum splitting is.
 
 Built on: Tangent distribution.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §8.1 The Hadamard–Perron theorem for sequences](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism).  
-Status of the work: being added to HyperbolicDynamicsAndThermodynamicFormalism (§7.10) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [HyperbolicDynamicsAndThermodynamicFormalism §7.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (same).  
 Needed by 3 papers (not checked):
 
 - [Dongchen Li, Dmitry Turaev, *Persistence of heterodimensional cycles*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01255-3): as Dominated splitting (inside E^s (E^ss dominated relative to E^cs) or, reversing time, inside E^u; strict inequality <η)
@@ -720,8 +714,7 @@ Also: Equilibrium state.
 For a dynamical system and a potential φ, an equilibrium measure is an invariant probability μ attaining the variational pressure: h_μ(T)+∫φ dμ=P(φ). For a real flow use h_μ(g¹) and require invariance under the entire flow, and for extended-valued potentials interpret the integral in the extended-real sense whenever the entropy-plus-integral expression is defined.
 
 Built on: Dynamical potential; Kolmogorov–Sinai entropy; Variational pressure.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ClassicalErgodicTheory §8.1 Definitions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
-Status of the work: being added to ClassicalErgodicTheory (§8.9) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §8.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 3 papers (checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Equilibrium measure (surface diffeomorphism; Hölder or extended-valued geometric potential)
@@ -922,8 +915,7 @@ Also: Lyapunov splitting.
 For an invertible linear cocycle over an invertible base map f, an Oseledets splitting at regular points is an invariant measurable direct sum E_x=⊕_λE_λ(x) such that every nonzero v∈E_λ(x) has lim_(n→±∞)n⁻¹log||Aⁿ(x)v||=λ. Two-sided regularity includes tempered projections P_λ onto the summands, meaning log⁺||P_λ(fⁿx)||/|n|→0 as |n|→∞; logarithmic integrability hypotheses give such splittings almost everywhere for invariant probability measures.
 
 Built on: Lyapunov exponent.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [SubadditiveAndMultiplicativeErgodicTheorems §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§5.4) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 3 papers (not checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Oseledets splitting (one-dimensional negative and positive derivative spaces on saddle surface points)
@@ -1150,8 +1142,7 @@ Also: Banach density; d*; positive multiplicative density; multiplicatively larg
 For a subset A of a countable amenable cancellative semigroup S, the upper Banach density is d*(A)=sup_Φ d̄_Φ(A) over all Følner sequences Φ; in particular d*(A)>0 iff d̄_Φ(A)>0 for some Følner sequence. In (ℕ,+) it equals lim_{N→∞} sup_m |A∩{m+1,…,m+N}|/N.
 
 Built on: Følner sequence; Upper density along a Følner sequence.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to ClassicalErgodicTheory (§2.5b) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §2.5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 3 papers (not checked):
 
 - [Nikos Frantzikinakis, Oleksiy Klurman, Joel Moreira, *Partition regularity of Pythagorean pairs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.27): as Upper Banach density (positivity in (ℕ,×): d̄_Φ(Λ)>0 for some multiplicative Følner sequence)
@@ -1178,8 +1169,7 @@ Also: Topological pressure.
 For a system T and potential φ, variational pressure is P_T(φ)=sup_μ(h_μ(T)+∫φ dμ) over invariant Borel probability measures, with sup ∅=−∞ and only well-defined extended-real sums permitted. For a flow g use h_μ(g¹) and measures invariant under every gᵗ; for a bounded-above Borel potential on a finite-topological-entropy system the sum is unambiguous even if ∫φ dμ=−∞, and the supremum can equivalently be taken over ergodic measures in the usual ergodic-decomposition setting.
 
 Built on: Dynamical potential; Kolmogorov–Sinai entropy.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ClassicalErgodicTheory §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower); [ClassicalErgodicTheory §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
-Status of the work: being added to ClassicalErgodicTheory (§8.8) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §8.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 3 papers (checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Topological pressure (bounded-above surface potentials, including discontinuous geometric potentials; supremum over ergodic measures)
@@ -1406,8 +1396,7 @@ Also: Chain component; Chain class.
 On the chain-recurrent set of a map f, write x ~ y if for every ε > 0 there are ε-chains from x to y and from y to x. The chain-recurrence classes are the equivalence classes of this relation.
 
 Built on: Chain-recurrent point; Pseudo-orbit.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to PoincareBendixson (§2.5) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [PoincareBendixson §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (same).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Chain-recurrence class (disk embedding, possibly restricted to its maximal invariant set)
@@ -1419,8 +1408,7 @@ Also: Chain recurrence; Chain-recurrent set.
 A point x is chain recurrent for a map f of a metric space if for every ε > 0 there is an ε-chain of positive length from x to x. The chain-recurrent set of f is the set of its chain-recurrent points.
 
 Built on: Pseudo-orbit.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [PoincareBendixson §2.2 Limit sets are internally chain transitive](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson).  
-Status of the work: being added to PoincareBendixson (§2.4) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [PoincareBendixson §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (same).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Chain-recurrent point (disk embedding)

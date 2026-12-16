@@ -64,7 +64,7 @@ Needed by 1 paper (not checked):
 Also: I-adic topology; m-adic topology; Ideal-adic topology.  
 For a ring A, not necessarily commutative, and a two-sided ideal I, the I-adic topology on A (or on an A-module M) is the linear topology in which the powers I^r (resp. I^rM), r≥0, form a fundamental system of neighbourhoods of zero. A is I-adically separated if ⋂_r I^r=0 and complete if A→lim_r A/I^r is an isomorphism; for the completed free algebra with its augmentation ideal, convergence means that the coefficient of each word eventually stabilizes.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [NoncommutativeAndEquivariantIwasawa §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa); [CompletedCohomologyPartII §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyPartII).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [NoncommutativeAndEquivariantIwasawa §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeAndEquivariantIwasawa); [LocalAnabelianGeometryPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalAnabelianGeometryPartII); [CompletedCohomologyPartII §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyPartII).  
 Status of the work: planned for NoncommutativeAndEquivariantIwasawa, after §0.5.  
 Needed by 1 paper (not checked):
 

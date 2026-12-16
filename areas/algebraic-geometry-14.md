@@ -64,7 +64,7 @@ Also: Weak ordinarity; Frobenius bijective on H^i(O).
 A proper variety X over a perfect field k of characteristic p>0 is weakly ordinary if the absolute Frobenius F induces a bijective (p-semilinear) map F^*:H^i(X,O_X)→H^i(X,O_X). Conventions differ on the degrees i: Mustaţă–Srinivas require it for i=dim X only, the instance for all i≥0.
 
 Built on: Algebraic variety.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GaussManinAndKatzPCurvature §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussManinAndKatzPCurvature).  
 Status of the work: planned for GaussManinAndKatzPCurvature, after §4.4.  
 Needed by 1 paper (not checked):
 

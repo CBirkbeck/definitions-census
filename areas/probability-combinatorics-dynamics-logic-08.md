@@ -902,8 +902,7 @@ Needed by 1 paper (not checked):
 Also: Lyapunov stability; Lyapunov instability; forward Lyapunov unstable point.  
 A point x is (forward) Lyapunov stable for a continuous map F of a metric space if (Fⁿ)_{n≥0} is equicontinuous at x: for every ε>0 there is δ>0 with d(Fⁿy,Fⁿx)<ε for all n≥0 whenever d(y,x)<δ. Otherwise x is Lyapunov unstable. For invertible F, backward stability uses F⁻¹.
 
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [LyapunovStabilityOfODEs §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LyapunovStabilityOfODEs) (narrower).  
-Status of the work: being added to PoincareBendixson (§2.8) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [PoincareBendixson §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (same).  
 Needed by 1 paper (not checked):
 
 - [Pierre Berger, *Analytic pseudo-rotations*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.3): as Lyapunov instability (forward and backward instability for an automorphism of (ℂ/ℤ)×ℂ)

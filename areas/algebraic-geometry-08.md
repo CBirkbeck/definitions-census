@@ -194,7 +194,7 @@ Also: E_1-degeneration of the Hodge-to-de Rham spectral sequence; log Hodge-to-d
 For a morphism f:X→S with relative (possibly logarithmic) de Rham complex Ω^•_{X/S}, the Hodge-to-de Rham spectral sequence E_1^{p,q}=R^qf_*Ω^p_{X/S}⇒R^{p+q}f_*Ω^•_{X/S} is the spectral sequence of the stupid filtration σ^{≥p}; Hodge-to-de Rham degeneration means that it degenerates at E_1. Over a field with finite-dimensional terms this is equivalent to Σ_{p+q=n}dim H^q(X,Ω^p)=dim H^n_dR(X) for all n.
 
 Built on: Logarithmic de Rham complex; Sheaf of Kähler differentials; Derived global sections.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GaussManinAndKatzPCurvature §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussManinAndKatzPCurvature) (narrower).  
 Status of the work: planned for GaussManinAndKatzPCurvature, after §3.1.  
 Needed by 1 paper (not checked):
 

@@ -891,8 +891,7 @@ Also: triangulation by saddle connections.
 A decomposition of a compact translation surface (M,Σ) into finitely many Euclidean triangles whose vertices are points of Σ and whose edges are saddle connections, glued edge to edge by translations. Every compact translation surface with Σ≠∅ has one (Masur–Smillie), which makes period coordinates well defined.
 
 Built on: Saddle connection.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to MathematicalBilliards (§10.11) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [MathematicalBilliards §10.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same).  
 Needed by 1 paper (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Geodesic triangulation of a translation surface (general)

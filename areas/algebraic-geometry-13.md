@@ -141,7 +141,8 @@ Also: T_X; Sheaf of derivations; Vector fields; Reflexive differentials Ω^[p].
 For a scheme X over S, the tangent sheaf is T_{X/S}=Hom_{O_X}(Ω^1_{X/S},O_X), the sheaf of O_S-linear derivations of O_X, with the Lie bracket of derivations; its sections are vector fields. It is reflexive on normal varieties and locally free (the tangent bundle) when X→S is smooth. On a normal variety the sheaves of reflexive differentials are Ω^[p]_X=(∧^pΩ^1_X)^{**}.
 
 Built on: Sheaf of Kähler differentials; Reflexive sheaf; Cotangent bundle.  
-Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [GaussManinAndKatzPCurvature §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussManinAndKatzPCurvature) (narrower).  
+Status of the work: defined in GaussManinAndKatzPCurvature §0.3.  
 Needed by 1 paper (not checked):
 
 - [Paolo Cascini, Calum Spicer, *On the MMP for rank one foliations on threefolds*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10013): as Tangent sheaf (normal complex varieties, with reflexive differentials Ω^[p])

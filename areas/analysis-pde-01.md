@@ -920,8 +920,7 @@ Also: Orbital stability; Stability of an equilibrium; Stability of an invariant 
 For a (semi)flow S_t on a metric space (X,d), e.g. the solution map of a well-posed evolution equation, an invariant set A (an equilibrium, a symmetry-group orbit, or a manifold of special solutions) is Lyapunov stable if for every ε>0 there is δ>0 with dist(S_tx,A)<ε for all t≥0 (or all t∈R) whenever dist(x,A)<δ. For the orbit of a solitary wave or a family of multisolitons this is called orbital stability.
 
 Built on: Well-posed Cauchy problem.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SolitaryWavesAndBlowUp §6.2 The abstract stability theorem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [SolitaryWavesAndBlowUp §9.3 Orbital stability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [LyapunovStabilityOfODEs §1.2 Lyapunov stability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LyapunovStabilityOfODEs) (narrower).  
-Status of the work: being added to SolitaryWavesAndBlowUp (§6.4) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SolitaryWavesAndBlowUp §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (same).  
 Needed by 3 papers (not checked):
 
 - [Herbert Koch, Daniel Tataru, *Multisolitons for the cubic NLS in 1-d and their stability*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00148-8): as Orbital stability (orbital stability of the multisoliton manifold M_N in H^s for all real times, in a Lipschitz form with a comparison pure state, uniform for spectra in compact subsets of C₊)
@@ -1069,8 +1068,7 @@ Also: Transfer-matrix cocycle; A_E; A_{E,ε}.
 For a quasi-periodic Schrödinger operator with potential v and energy E, the Schrödinger cocycle is (α,A_E) with A_E(θ)=[[E−v(θ),−1],[1,0]]∈SL(2,R). A sequence u solves Hu=Eu iff (u_{n+1},u_n)ᵀ=A_E(θ+nα)(u_n,u_{n−1})ᵀ. Complexification gives A_{E,ε}(θ)=A_E(θ+iε).
 
 Built on: Quasi-periodic linear cocycle; Quasi-periodic Schrödinger operator.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SubadditiveAndMultiplicativeErgodicTheorems §Downstream consumers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§4.6) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 3 papers (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Schrödinger cocycle (trigonometric-polynomial potential, complexified phase)
@@ -1202,8 +1200,7 @@ Also: Avila's acceleration; κ(α,A); ω(α,A); Acceleration of an analytic cocy
 For an analytic SL(2,C)- or M(2,C)-valued cocycle (α,A), ε↦L(α,A_ε) is convex on the strip of analyticity (theorem). The acceleration is its normalized right derivative κ(α,A_ε)=lim_{δ→0⁺}(L(α,A_{ε+δ})−L(α,A_ε))/(2πδ).
 
 Built on: Lyapunov exponent of a linear cocycle; Space of strip-analytic periodic functions.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§4.5a) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 2 papers (not checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Acceleration of a cocycle (SL(2,R) Schrödinger cocycles with complexified phase)
@@ -1253,8 +1250,7 @@ Also: Amenable C*-dynamical system; Quasicentral approximation property.
 A continuous action α of a locally compact group G on a C*-algebra A is amenable if there is a net ζ_i∈C_c(G,A)⊂L²(G,A) with ‖ζ_i‖₂≤1, ⟨ζ_i,ζ_i⟩a→a and ‖aζ_i−ζ_ia‖₂→0 for every a∈A, and max_{g∈K}‖(ζ_i−ᾱ_gζ_i)a‖₂→0 for every compact K⊂G and a∈A. Anantharaman-Delaroche's original definition, via the centre of the enveloping von Neumann algebra, is equivalent by theorems of Buss–Echterhoff–Willett and Ozawa–Suzuki.
 
 Built on: Hilbert module L²(G,A).  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [OperatorAlgebraDynamics §D6.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
-Status of the work: being added to OperatorAlgebraDynamics (§D6.AmenableActions) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [OperatorAlgebraDynamics §D6.AmenableActions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (same).  
 Needed by 2 papers (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Amenable action (general, approximation formulation)

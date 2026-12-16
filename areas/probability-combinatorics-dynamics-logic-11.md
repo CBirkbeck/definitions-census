@@ -464,8 +464,7 @@ Also: self-similar action; self-similar group (G,B); wreath recursion; section g
 A self-similar group is a pair (G,B) of a group G and a G-biset B whose right action is free with finitely many orbits. For a basis X, each g∈G and v∈X^n⊆B^{⊗n} satisfy g·v=u·g|_v for unique u∈X^n and g|_v∈G. Setting g(v)=u defines an action of G on the rooted tree X* with g(vw)=g(v)g|_v(w), and g|_v is the section of g at v. Classically, a self-similar group is a group G acting faithfully on X* such that every section of every g∈G is again given by an element of G. Changing the basis conjugates the associated action.
 
 Built on: Biset; Tensor product of bisets.  
-Tau Ceti roadmaps: no roadmap defines it (two readings).  
-Status of the work: being added to ArithmeticDynamics (§5.36c) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticDynamics §5.36c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
 Needed by 1 paper (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Self-similar group (biset formulation, possibly non-faithful associated action)

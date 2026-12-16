@@ -240,7 +240,7 @@ Also: Kodaira–Spencer isomorphism; KS.
 For a filtered vector bundle with integrable connection (E,∇,Fil^•) on a smooth (or log smooth) space S satisfying Griffiths transversality, the Kodaira–Spencer map is the O_S-linear map gr^pE→gr^{p−1}E⊗Ω¹_S(log) induced by ∇; for a smooth proper family it recovers the classical map T_S→R¹f_*T_{X/S}, and for an abelian scheme it is ω_A⊗ω_{A^∨}→Ω¹_S. On Shimura varieties of Hodge or abelian type it yields the Kodaira–Spencer isomorphism between the automorphic bundle attached to g/p_μ (or n^∨ via the Killing form) and Ω¹(log), with p-adic forms obtained by pullback along the Hodge–Tate period map.
 
 Built on: Filtered vector bundle with connection; Gauss–Manin connection; Logarithmic differential module; Automorphic vector bundle; Hodge–Tate period map; Tangent bundle.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [PELModuli §M2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GaussManinAndKatzPCurvature §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussManinAndKatzPCurvature) (narrower); [PELModuli §M2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower).  
 Status of the work: planned for GaussManinAndKatzPCurvature, after §3.4.  
 Needed by 1 paper (not checked):
 

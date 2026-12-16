@@ -32,8 +32,7 @@ Needed by 2 papers (not checked):
 On a translation surface (or any flat surface with cone points) a saddle connection is a straight-line segment joining two singular points, possibly equal, with no singular point in its interior. Its holonomy vector is ∫_σ(dx,dy)∈ℝ², its length the Euclidean norm of that vector, and it is horizontal when the vertical component vanishes.
 
 Built on: Translation surface; Holonomy of a translation surface.  
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MathematicalBilliards §10.4 Directional flows](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
-Status of the work: being added to MathematicalBilliards (§10.9) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [MathematicalBilliards §10.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (same).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Saddle connection (translation surfaces, with holonomy vectors)
@@ -132,8 +131,7 @@ Needed by 2 papers (not checked):
 Also: Lebesgue space; Lebesgue–Rokhlin space; regular probability space; standard Borel probability space; standard non-atomic probability space.  
 A probability space (X,ℬ,μ) is standard (a Lebesgue–Rokhlin space) if it is isomorphic modulo null sets to an interval with Lebesgue measure together with at most countably many atoms; it is non-atomic exactly when it is isomorphic mod 0 to ([0,1], Lebesgue). Up to completion this is the same as ℬ being the Borel σ-algebra of a Polish (e.g. compact metrizable) topology with μ a Borel probability.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FactorRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity); [ClassicalErgodicTheory §0.8 Joinings and relatively independent products](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory).  
-Status of the work: being added to ClassicalErgodicTheory (§0.9) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §0.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 2 papers (not checked):
 
 - [Nikos Frantzikinakis, Borys Kuca, *Joint ergodicity for commuting transformations and applications to polynomial sequences*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01313-w): as Lebesgue probability space (Borel σ-algebra of a compact metrizable topology with a Borel probability; identities modulo null sets)
@@ -144,8 +142,7 @@ Needed by 2 papers (not checked):
 Also: μ-stationary measure; μ-stationary probability.  
 Let a (semi)group G act measurably on a measurable space X and μ be a probability on G. A probability ν on X is μ-stationary if μ*ν=ν, i.e. ν(A)=∫ν(g⁻¹A)dμ(g) for measurable A, equivalently ∫f dν=∫∫f(gx)dμ(g)dν(x) for bounded measurable f. Invariance under each g is not required; ν is a stationary law of the Markov chain x↦X_n·x.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SubadditiveAndMultiplicativeErgodicTheorems §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems).  
-Status of the work: being added to SubadditiveAndMultiplicativeErgodicTheorems (§6.2b) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [SubadditiveAndMultiplicativeErgodicTheorems §6.2b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (same).  
 Needed by 2 papers (not checked):
 
 - [Richard Aoun, Cagri Sert, *Stationary probability measures on projective spaces 2: The critical case*, Duke Mathematical Journal 174 (2025), no. 7](https://doi.org/10.1215/00127094-2024-0056): as Stationary measure (actions of GL(V) on projective spaces P(V), invariant Borel parts and projective quotients)
@@ -315,8 +312,7 @@ Needed by 2 papers (checked):
 Also: Trapped region; Attracting region; Attracting block; Trapped disk.  
 For a continuous map f, an open set U is a trapping region if f(cl U) ⊆ U, and U is trapped by fᵏ if fᵏ(cl U) ⊆ U; for a compact set D the corresponding condition is f(D) ⊆ int D. When cl U is compact, ⋂_{n≥0} fⁿ(cl U) is a compact invariant attracting set.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [PoincareBendixson §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson).  
-Status of the work: being added to PoincareBendixson (§2.6) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [PoincareBendixson §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (same).  
 Needed by 2 papers (checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Trapping region (open regions and closed disks trapped by an iterate fᵏ (k ≥ 1) of a disk embedding)
@@ -387,8 +383,7 @@ Also: upper density with respect to Φ; d̄_Φ; Følner density.
 For a Følner sequence Φ=(Φ_K) in a countable cancellative semigroup S and A⊆S, d̄_Φ(A)=limsup_K |A∩Φ_K|/|Φ_K|∈[0,1]; d_Φ(A) denotes the limit when it exists. For Φ_K={1,…,K} in (ℕ,+) this is the usual upper asymptotic density.
 
 Built on: Følner sequence.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ArithmeticStatisticsPartI §Relative density.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartI) (narrower).  
-Status of the work: being added to ClassicalErgodicTheory (§2.5a) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ClassicalErgodicTheory §2.5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (same).  
 Needed by 2 papers (checked):
 
 - [Nikos Frantzikinakis, Oleksiy Klurman, Joel Moreira, *Partition regularity of Pythagorean pairs*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.27): as Upper density along a Følner sequence (multiplicative Følner sequences in (ℕ,×))
@@ -448,8 +443,7 @@ Needed by 2 papers (checked):
 Also: wandering open set; wandering domain of a homeomorphism.  
 For a homeomorphism f of a space X, a domain (connected open set) U is wandering if fⁿ(U)∩U=∅ for every n≠0, equivalently its iterates fⁿ(U), n∈ℤ, are pairwise disjoint. In holomorphic dynamics a wandering domain instead means a Fatou component whose forward images are pairwise distinct Fatou components.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AdicSpaces §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/AdicSpaces).  
-Status of the work: being added to ArithmeticDynamics (§2.28a) in [pull request #6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303) (open).  
+Tau Ceti roadmaps: a roadmap defines it: the section was written for this entry and has been merged. Places: [ArithmeticDynamics §2.28a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (same).  
 Needed by 2 papers (checked):
 
 - [Sergei Merenkov, *On a question of Kwakkel and Markovic on existence of wandering domains with bounded geometry*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0072): as Wandering domain (surface homeomorphisms; topological, not holomorphic, sense)
