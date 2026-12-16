@@ -273,7 +273,7 @@ Needed by 1 paper (not checked):
 Also: ∂/∂z and ∂/∂z̄; Complex partial derivatives.  
 For a real-differentiable function f on an open subset of C, z=x+iy, f_z=(f_x−if_y)/2 and f_z̄=(f_x+if_y)/2, so that df=f_zdz+f_z̄dz̄. Then f is holomorphic iff f_z̄=0, and conj(f_z̄)=(f̄)_z; weak versions apply to Sobolev functions.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [QSeriesPartitionsAndMockModularForms §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QSeriesPartitionsAndMockModularForms) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [TeichmullerGeometry §7.4 Wirtinger derivatives, quasiconformal maps and the Beltrami equation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [David Kalaj, Petar Melentijević, *Gaussian Curvature Conjecture For Minimal Graphs*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0034): as Wirtinger derivatives (real-differentiable functions on planar domains)
@@ -318,7 +318,8 @@ Needed by 1 paper (not checked):
 Also: Étale cohomology local system.  
 For a smooth proper morphism π:Y→S and a prime ℓ invertible on S, the higher direct image R^iπ_*Q̄_ℓ is the lisse ℓ-adic sheaf whose geometric stalk is H^i_ét(Y_s̄,Q̄_ℓ). Its coefficients are obtained by compatible finite ℓ-power systems, inverse limit and inversion of ℓ followed by coefficient extension, with transport given by étale monodromy.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GaloisSectionsPadicPeriodMaps §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisSectionsPadicPeriodMaps) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [SchemeAndStackFoundations §2.1 Pullback and higher direct images on sites](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider); [GaloisSectionsPadicPeriodMaps §1.3 The relative symplectic pair `R^{≤1}π_*ℚₚ`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisSectionsPadicPeriodMaps) (narrower).  
+Status of the work: defined in SchemeAndStackFoundations §2.1.  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Étale cohomology local system (characteristic-zero curve-related families, ℓ denoted p)

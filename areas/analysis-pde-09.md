@@ -8,7 +8,7 @@ Also: Stein manifold.
 A Stein space is a reduced (Hausdorff, second-countable) complex space X that is holomorphically convex and holomorphically separable. A Stein manifold is a Stein space that is a complex manifold; classical definitions add that global holomorphic functions give local coordinates at each point, and Stein manifolds are exactly the complex manifolds admitting a proper holomorphic embedding into some C^N.
 
 Built on: Reduced complex space; Holomorphically convex complex space; Holomorphic separability.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower); [RealAnalyticGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [RealAnalyticGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Stein manifold (complex manifolds, with the local-coordinate clause); Stein space (reduced complex spaces, singularities allowed)
@@ -76,7 +76,8 @@ Also: Stratonovich stochastic integral; Stratonovich SDE; Fisk–Stratonovich in
 For continuous semimartingales X and W, the Stratonovich integral is ∫_0^tX_s∘dW_s=∫_0^tX_sdW_s+½⟨X,W⟩_t, the Itô integral plus half the quadratic covariation, equivalently the limit in probability of the trapezoidal sums Σ½(X_{t_i}+X_{t_{i+1}})(W_{t_{i+1}}−W_{t_i}). A Stratonovich SDE dX=X∘dW (matrix products, W Lie-algebra-valued) means X_t=X_0+∫_0^tX_s∘dW_s; Stratonovich calculus obeys the classical chain rule, so solutions started in a matrix Lie group stay in it.
 
 Built on: Itô integral.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StochasticCalculus §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [StochasticCalculus §5.3 Stratonovich](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StochasticCalculus) (same).  
+Status of the work: defined in StochasticCalculus §5.3.  
 Needed by 1 paper (not checked):
 
 - [Bjoern Bringmann, *Invariant Gibbs measures for \((1+1)\)-dimensional wave maps into Lie groups*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01414-8): as Stratonovich stochastic differential equation (matrix-valued X driven by a g-valued Brownian motion, dX=X∘dW)
@@ -467,7 +468,7 @@ Needed by 1 paper (not checked):
 Also: Totally geodesic embedding; Affine map of Riemannian manifolds.  
 A smooth map f:(M,g)→(N,h) is totally geodesic if it takes constant-speed geodesics to constant-speed geodesics, equivalently if its second fundamental form ∇df vanishes; for an isometric immersion this means a totally geodesic image. For geodesic metric spaces the analogous notion maps geodesic segments to geodesic segments.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealSemisimpleLieGroups §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower); [RiemannianGeometry §R5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [RealSemisimpleLieGroups §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Totally geodesic map (Riemannian (and possibly Kobayashi-metric) geodesics)
@@ -489,7 +490,8 @@ Also: Trace 2-norm; Tracial 2-seminorm.
 For a positive tracial functional τ on a C*-algebra, the tracial 2-seminorm is ‖a‖_{2,τ}=τ(a*a)^{1/2}. It is a norm when τ is faithful; for matrices equipped with the normalized trace tr_n=Tr/n it equals (n^{-1}∑_{i,j}|a_ij|²)^{1/2}.
 
 Built on: Faithful tracial state; Tracial state.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AmenableTracesOnCStarAlgebras §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (narrower); [AmenableTracesOnCStarAlgebras §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (narrower); [FactorRigidity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [AmenableTracesOnCStarAlgebras §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AmenableTracesOnCStarAlgebras) (narrower).  
+Status of the work: defined in AmenableTracesOnCStarAlgebras §1.5.  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Tracial 2-norm (normalized matrix traces in finite-dimensional approximations)
@@ -534,7 +536,8 @@ Needed by 1 paper (not checked):
 Also: Material derivative; Free-streaming operator.  
 For a time-dependent vector field b on a phase space, its transport or material derivative is D_t=∂_t+b·∇. In kinetic free streaming b(x,v)=(v,0), so D_t=∂_t+v·∇_x and the homogeneous solution is f(t,x,v)=f(0,x−tv,v), with positions interpreted periodically on a torus.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HardSphereDynamicsAndKineticLimits §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [HardSphereDynamicsAndKineticLimits §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [CompressibleEulerEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [HardSphereDynamicsAndKineticLimits §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [CompressibleEulerEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
+Status of the work: defined in HardSphereDynamicsAndKineticLimits §8.2.  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Transport operator (free streaming on T^d×R^d)
@@ -567,7 +570,7 @@ Needed by 1 paper (not checked):
 Also: Topological triangulation; Locally finite triangulation; Generalised triangulation.  
 A triangulation of a surface X is a countable locally finite family of closed topological triangles (homeomorphic images of a closed 2-simplex) covering X such that any two are disjoint or meet in exactly one common vertex or one common full edge; equivalently, a homeomorphism onto X from the realization of a locally finite 2-dimensional simplicial complex. In generalised triangulations two triangles may share several edges or vertices.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §0.0b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [QuasiregularMaps §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuasiregularMaps) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TeichmullerGeometry §0.0b Invariance of the boundary and PL structures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Christopher J. Bishop, Lasse Rempe, *Non-compact Riemann surfaces are equilaterally triangulable*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01375-4): as Triangulation of a surface (Riemann surfaces, including generalised triangulations from gluing)
@@ -590,7 +593,8 @@ Also: Z̃; Twisted integer coefficients; Orientation local system.
 For a double cover p:X̃→X, the associated twisted integer local system Z̃ on X has fibre Z, and a loop acts by −1 if its lift is not closed and by +1 otherwise. Homology with coefficients in Z̃ is computed by the chains on X̃ that are anti-invariant under the deck involution. The orientation local system of a manifold is the case of its orientation double cover.
 
 Built on: Grassmannian.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicTopologyPartII §14.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (narrower); [AlgebraicTopology §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AlgebraicTopology §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.0.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [AlgebraicTopologyPartII §14.1 Sign local system of a double cover](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (wider).  
+Status of the work: defined in AlgebraicTopologyPartII §14.1.  
 Needed by 1 paper (not checked):
 
 - [Gregory Berkolaiko, Igor Zelenko, *Morse inequalities for ordered eigenvalues of generic self-adjoint families*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01284-y): as Twisted integer coefficients on the real Grassmannian (real Grassmannian Gr_R(k,n) with the double cover by the oriented Grassmannian)
@@ -623,7 +627,7 @@ Also: Type III_1 factor; Type III₁ factor.
 A type III von Neumann algebra is of type III₁ if its flow of weights is trivial, i.e. the centre of its continuous core equals its own centre; for a factor this means c(M) is a factor, equivalently Connes' invariant S(M) is [0,∞). A general type III algebra decomposes into summands of types III_λ, 0≤λ≤1, which gives meaning to having no type III₁ summand.
 
 Built on: Type III von Neumann algebra; Flow of weights; Continuous core of a von Neumann algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VonNeumannAlgebras §11.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Type III_1 von Neumann algebra (general, factors and summands)
@@ -828,7 +832,8 @@ Needed by 1 paper (not checked):
 Also: Dilation operator; L²-normalized dilation; Dilation group.  
 For T∈R the L²-normalized dilation on L²(0,∞) is (V_Tf)(t)=e^{−T/2}f(e^{−T}t), and on L²(R^d) (V_Tf)(x)=e^{−dT/2}f(e^{−T}x). Each V_T is unitary and T↦V_T is a strongly continuous one-parameter unitary group with generator −(x·∇+d/2).
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [UnboundedOperators §Invariant position domains and the dilation generator](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [QuantumFoundations §8.1 Coordinate changes and flow pullbacks](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (wider).  
+Status of the work: defined in QuantumFoundations §8.1.  
 Needed by 1 paper (not checked):
 
 - [Alexander Pushnitski, Alexander Sobolev, *Hankel operators with band spectra and elliptic functions*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0043): as Dilation operator (L²(0,∞), T>0)

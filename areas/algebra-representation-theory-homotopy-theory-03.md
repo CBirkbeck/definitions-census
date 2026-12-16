@@ -7,7 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 For a strongly continuous unitary representation π of a locally compact group with fixed left Haar measure, its integrated representation sends f∈L¹(G) to π(f)v=∫_G f(g)π(g)v dg. This is a bounded operator defined by vector integration, equivalently by integrating all matrix coefficients.
 
 Built on: Convolution; Strongly continuous unitary representation.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [SmoothBanachRepresentations §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations); [AutomorphicFormsOnReductiveGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups); [HolomorphicDiscreteSeriesOfUnitaryGroups §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/HolomorphicDiscreteSeriesOfUnitaryGroups) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [SmoothBanachRepresentations §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations); [AutomorphicFormsOnReductiveGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicFormsOnReductiveGroups); [HolomorphicDiscreteSeriesOfUnitaryGroups §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/HolomorphicDiscreteSeriesOfUnitaryGroups) (narrower).  
 Status of the work: defined in SmoothBanachRepresentations §1.3.  
 Needed by 2 papers (checked):
 
@@ -19,7 +19,7 @@ Needed by 2 papers (checked):
 Also: Intertwining; Intertwining set.  
 For subgroups H₁,H₂ of a group G and representations λ₁,λ₂ over a common field, g∈G intertwines them if Hom_{gH₁g⁻¹∩H₂}(λ₁^g,λ₂)≠0, where λ₁^g(ghg⁻¹)=λ₁(h). The set of such g is their intertwining set; conjugacy of the pairs additionally requires gH₁g⁻¹=H₂ and an isomorphism λ₁^g≅λ₂.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.3a.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [InductionRestriction §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/InductionRestriction) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SmoothRepresentationsOfLocalGroups §Compact-induction irreducibility criterion](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Robert Kurinczuk, Daniel Skodlerack and Shaun Stevens, *Endo-parameters for p-adic classical groups*, Inventiones mathematicae 223 (2021), 597–723](https://arxiv.org/abs/1611.02667): as Intertwining (smooth representations and characters of compact open subgroups)
@@ -30,7 +30,8 @@ Needed by 2 papers (not checked):
 Also: Inverse image; Pullback of a sheaf.  
 For a morphism of topoi f, the inverse-image functor f⁻¹ is the left exact left adjoint of direct image, and is exact on abelian sheaves with a fixed coefficient ring. For a morphism of ringed topoi the module pullback is O_X⊗_{f⁻¹O_Y}f⁻¹(−), which need not be exact; étale constant-coefficient pullback uses the former exact functor.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SchemeAndStackFoundations §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [AdicEtaleGeometry §A1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicEtaleGeometry) (narrower); [EtaleCohomologyFoundations §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [EtaleCohomologyFoundations §F.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [EnhancedDerivedSheaves §Enhanced pullback and pushforward of ringed topoi](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider).  
+Status of the work: defined in EnhancedDerivedSheaves.  
 Needed by 2 papers (not checked):
 
 - [Meinolf Geck, *Green functions and Glauberman degree-divisibility*, Annals of Mathematics 192 (2020), no. 1](https://doi.org/10.4007/annals.2020.192.1.4): as Inverse image (étale torsion and adic coefficient pullback)
@@ -42,7 +43,7 @@ Also: Module with involution; Coefficient duality.
 For an E₁-algebra R over a commutative ring spectrum k, an invertible module with involution is an R⊗_kR-module M with a C₂-action refining the flip of the two R-factors, such that M is compact as an R-module in each variable and R→hom_R(M,M) is an equivalence. Then hom_R(−,M) is a duality on compact R-modules; for an ordinary ring with anti-involution and an invertible bimodule this is discrete data, and −M denotes the sign-twisted involution.
 
 Built on: Module spectrum; Compact object; Spectrum with group action; Duality on a stable infinity-category.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HermitianKTheoryOfPoincareCategories §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §6.8a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HermitianKTheoryOfPoincareCategories §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HermitianKTheoryOfPoincareCategories) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Baptiste Calmès, Yonatan Harpaz, Markus Land, Denis Nardin, Wolfgang Steimle, Emanuele Dotto, Fabian Hebestreit, Kristian Moi, Thomas Nikolaus, *Hermitian K-theory for stable $\infty$-categories II: Cobordism categories and additivity*, Acta Mathematica 235 (2025), no. 2](https://doi.org/10.4310/acta.2025.n235.n2.a1): as Invertible module with involution (E₁-k-algebras R, including ordinary rings, with a duality-stable control subgroup c⊆K₀(R))
@@ -77,7 +78,7 @@ Also: Cartan datum; Affine Cartan datum; Realization of a generalized Cartan mat
 For a generalized Cartan matrix A indexed by a finite set I, a Kac–Moody root datum is a free Z-module X of finite rank (weight lattice) with dual Y=Hom(X,Z), simple roots α_i∈X and simple coroots α_i^∨∈Y (i∈I) with ⟨α_i^∨,α_j⟩=a_ij. Variants (Kac's realization, Lusztig's and Kashiwara's Cartan data) further require the α_i and α_i^∨ to be linearly independent, fix a symmetric invariant form normalized by the symmetrizer, and choose fundamental weights Λ_i with ⟨α_j^∨,Λ_i⟩=δ_ij; for affine A one derives the null root δ, the canonical central element c, ρ, and the classical weight lattice P_cl=P/(P∩Qδ).
 
 Built on: Generalized Cartan matrix.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [QuantumEnvelopingAlgebras §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [KacMoody §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [KacMoody §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TwoKacMoodyAlgebras §Root datum.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TwoKacMoodyAlgebras) (narrower); [QuantumEnvelopingAlgebras §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [KacMoody §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Affine Cartan datum (affine A; with linear independence, fundamental weights Λ_i, δ, c, P_cl, ρ, ρ^∨, the invariant form, W and the classical part I_0)
@@ -197,7 +198,7 @@ Also: Radical complex.
 A complex over an additive Krull–Schmidt category is minimal if all its differentials lie in the Jacobson radical of the category, equivalently no component of a differential between indecomposable summands is an isomorphism; then it has no nonzero contractible summand. Every bounded (and, under finiteness hypotheses, bounded-above) complex is homotopy equivalent to a minimal complex, unique up to non-canonical isomorphism.
 
 Built on: Krull–Schmidt category.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DeformationAndDerivedPatchingAlgebra §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (narrower); [StablePeriodicCurved §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StablePeriodicCurved) (narrower); [NoncommutativeFlatness §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncommutativeFlatness) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DeformationAndDerivedPatchingAlgebra §7.3 Minimal finite free representatives and residual detection](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ben Elias, Matthew Hogancamp, *Categorical diagonalization of full twists*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0078): as Minimal complex (complexes of Soergel bimodules)
@@ -208,7 +209,7 @@ Needed by 2 papers (not checked):
 Also: MHS; Mixed Hodge structure with Q-de Rham structure; Betti–de Rham realization.  
 A (rational) mixed Hodge structure is a finite-dimensional Q-vector space M with an increasing weight filtration W on M and a decreasing Hodge filtration F on M⊗C such that F induces a pure Hodge structure of weight n on each graded piece Gr^W_n. A variant used for realizations of motives adds a Q-vector space M_dR with weight and Hodge filtrations and a comparison isomorphism M_dR⊗C≅M⊗C respecting them.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MixedHodgeModulesAndIrregularHodgeTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MixedHodgeModulesAndIrregularHodgeTheory) (wider); [ZagierConjecturePolylogarithms §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZagierConjecturePolylogarithms) (narrower); [MotivicEtaleKTheory §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicEtaleKTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HodgeStructures §L2 — Mixed Hodge structures; strictness (Deligne).](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/HodgeStructures) (same).  
 Needed by 2 papers (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Mixed Hodge structure with Q-de Rham structure (with a Q-de Rham structure and comparison isomorphism, as a choice of H_Q)
@@ -220,7 +221,7 @@ Also: Module category; Comodule category.
 For a monoidal (infinity-)category A, a left A-module category is a category C with an action A⊗C→C (in Pr^L or DGCat_cont: colimit-preserving in each variable) and coherent associativity and unit data, i.e. a left module over the algebra object A in the symmetric monoidal infinity-category of categories. Dually, for a comonoidal A, a comodule category has a coaction C→C⊗A compatible with comultiplication and counit.
 
 Built on: Monoidal infinity-category; Lurie tensor product; Module spectrum.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EnhancedDerivedSheaves §E5:abstract.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [GeneralizedCohomology §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (wider); [OcneanuRigidity §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OcneanuRigidity) (narrower); [OcneanuRigidity §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OcneanuRigidity) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FiniteTensorAndExactModuleCategories §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteTensorAndExactModuleCategories) (narrower); [GeneralizedCohomology §2.11 Enriched, quasicategorical and monoidal foundations (G2.11)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Module category (monoidal DG categories with infinity-categorical coherences; comodule categories included)
@@ -318,7 +319,8 @@ Also: Ω(Q); Omega subgroup; Ω_n^ε(q).
 For a nondegenerate quadratic form Q on a finite-dimensional vector space over a field K, Ω(Q) is the kernel of the spinor norm SO(Q)→K^×/K^{×2} when char K≠2, and the kernel of the Dickson invariant O(Q)→Z/2 when char K=2 and dim V is even. Over a finite field and in dimension at least two it has index two in SO(Q), resp. in O(Q), and coincides with the commutator subgroup of O(Q) apart from finitely many small cases.
 
 Built on: Dickson invariant; Witt index.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ReductiveGroups §9B.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [ReductiveGroups §9B.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [OrthogonalSpinGroups §1G. Joint determinant–spinor map and finite odd-field kernel.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/OrthogonalSpinGroups) (narrower); [ReductiveGroups §9B.6 Orthogonal groups of a quadratic module and the Dickson invariant](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
+Status of the work: defined in ReductiveGroups §9B.6.  
 Needed by 2 papers (not checked):
 
 - [Michael Larsen, Pham Huu Tiep, *Uniform character bounds for finite classical groups*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.1): as Omega group (finite fields, spinor-norm kernel for odd q and Dickson-invariant kernel for even q)
@@ -400,7 +402,7 @@ Needed by 2 papers (not checked):
 Also: System of positive roots; Simple restricted roots and positive roots.  
 For a finite crystallographic real root system, possibly nonreduced, a positive system is the set of roots on which a fixed functional, nonzero on every root, is positive. Its simple roots are the positive roots not expressible as a sum of two positive roots; every root is an integral combination of these with coefficients all nonnegative or all nonpositive.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [RealSemisimpleLieGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [RealSemisimpleLieGroups §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups).  
 Status of the work: defined in RealSemisimpleLieGroups (Conventions).  
 Needed by 2 papers (checked and corrected):
 
@@ -438,7 +440,7 @@ Needed by 2 papers (not checked):
 Also: P(V); Projectivization; P^n_k.  
 For a finite-dimensional vector space V over a field k, P(V) is the projective space of lines in V, regarded as the k-scheme Proj of the symmetric algebra of V^*; each subspace W⊆V gives a linear subspace P(W)⊆P(V), and its K-points for a field K⊇k are the lines in V⊗K.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (wider); [SchemeAndStackFoundations §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider); [FunctorOfPoints §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctorOfPoints) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (wider); [SchemeAndStackFoundations §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (wider).  
 Needed by 2 papers (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Projective space of a vector space (Q-vector spaces, notably the space of symmetric matrices Q(V), with real points)
@@ -474,7 +476,7 @@ Also: Quantum Frobenius; Lusztig's Frobenius homomorphism.
 For a root of unity ε of order ℓ, Lusztig's quantum Frobenius is the Hopf algebra homomorphism from the specialised divided-power form U_ε to the (divided-power) enveloping algebra of a classical Lie algebra g' of the same or Langlands-dual type (depending on ℓ and the d_i). It sends E_i^{(m)} to e_i^{(m/ℓ_i)} if ℓ_i divides m and to 0 otherwise, and likewise for F. Its kernel is generated by the augmentation ideal of the small quantum group, so the adjoint action of U_ε on the centre of u_ε factors through it and integrates to the algebraic group of g'.
 
 Built on: Lusztig divided-power form; Small quantum group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [QuantumEnvelopingAlgebras §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [QuantumEnvelopingAlgebras §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [QuantumEnvelopingAlgebras §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [QuantumEnvelopingAlgebras §5.3 The modified algebra and its Frobenius map](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [QuantumEnvelopingAlgebras §5.2 The odd-order unital Frobenius map](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Pablo Boixeda Alvarez, Ivan Losev, *Affine Springer fibers, Procesi bundles, and Cherednik algebras*, Duke Mathematical Journal 173 (2024), no. 5](https://doi.org/10.1215/00127094-2023-0027): as Quantum Frobenius morphism (from the Lusztig form at ε to U(g^∨); used to integrate the adjoint action on the small-quantum-group centre to G^∨)
@@ -485,7 +487,7 @@ Needed by 2 papers (not checked):
 Also: qcqs algebraic space.  
 An algebraic space is quasi-compact if it admits a finite jointly surjective étale atlas by affine schemes, and quasi-separated if its diagonal is quasi-compact. A spectral algebraic space is called qcqs when its underlying ordinary algebraic space has these properties.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeAndStackFoundations §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchemeAndStackFoundations §1.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same).  
 Needed by 2 papers (not checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Quasi-compact quasi-separated algebraic space (ordinary and spectral algebraic spaces)
@@ -509,7 +511,8 @@ Also: Random walk on a finite group; Conjugacy-class random walk; Left-invariant
 For a probability measure P on a group G (finite, or locally compact with P a Borel measure), the random walk driven by P is the Markov chain X_m=x g_1⋯g_m with independent increments g_i of law P; started at the identity, the law of X_m is the convolution power P^{*m}, with P^{*0}=δ_1. When P=U_S is uniform on a finite subset S, e.g. a conjugacy class, it is the simple random walk on the Cayley digraph Cay(G,S).
 
 Built on: Cayley graph.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RandomWalksOnFiniteGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower); [RandomWalksOnFiniteGroups §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [RandomWalksOnFiniteGroups §1.1 Convolution powers and the walk](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower).  
+Status of the work: defined in RandomWalksOnFiniteGroups §1.1.  
 Needed by 2 papers (not checked):
 
 - [Michael Larsen, Pham Huu Tiep, *Uniform character bounds for finite classical groups*, Annals of Mathematics 200 (2024), no. 1](https://doi.org/10.4007/annals.2024.200.1.1): as Random walk on a group (finite group, increments uniform on a subset S (e.g. a conjugacy class))
@@ -545,7 +548,7 @@ Also: Representation category; Rep(H); Rational representation; Comodule over th
 A rational representation of an affine group scheme H over a field k is a k-vector space V with a coaction V→V⊗k[H] satisfying the comodule axioms, equivalently a functorial linear action of H(A) on V⊗A for all k-algebras A; it is the union of its finite-dimensional subrepresentations. Rep(H) denotes the abelian tensor category of these, or in derived settings the presentable stable symmetric monoidal category QCoh(BH) with that heart; it is not the category of abstract representations of H(k).
 
 Built on: Classifying stack; Quasi-coherent module.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroups §Layer 1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same); [ReductiveGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (same); [SchemeAndStackFoundations §1.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [LanglandsParameterStacks §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LanglandsParameterStacks) (narrower); [BordismFormalGroups §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BordismFormalGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PrismaticCohomologyPartII §4.0 Quasi-coherent complexes, descent and formal completion](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Representation category (derived presentable tensor category Rep(H)=QCoh(BH))
@@ -790,8 +793,8 @@ Needed by 2 papers (not checked):
 Also: ell-modular system; ℓ-modular system.  
 A p-modular system is a triple (K,O,k) with O a complete discrete valuation ring, fraction field K of characteristic zero and residue field k of characteristic p. It is splitting for the finite groups under consideration if both K and k are splitting fields for all those groups, meaning their simple modules are absolutely irreducible.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ModularCharactersAndBlocks §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (narrower); [ModularCharactersAndBlocks §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks) (narrower).  
-Status of the work: planned for ModularCharactersAndBlocks, after §1.1.  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (four readings). Places: [ModularCharactersAndBlocks §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ModularCharactersAndBlocks).  
+Status of the work: defined in ModularCharactersAndBlocks (Conventions).  
 Needed by 2 papers (checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Splitting modular system (sufficiently large ℓ-adic system for nondefining-characteristic theory)
@@ -815,7 +818,7 @@ Also: Springer map; Ñ.
 For a connected reductive group G with Borel subgroup B and n the Lie algebra of its unipotent radical, the Springer resolution is the proper G-equivariant map π:Ñ=G×^B n→N, [g,x]↦Ad(g)x, onto the nilpotent cone; Ñ is identified with T^*(G/B) when a nondegenerate invariant form identifies (g/b)^* with n. It is a resolution of singularities whose fibres are the Springer fibres, and it is equivariant for the dilation action of G_m.
 
 Built on: Nilpotent cone; Flag variety; Cotangent bundle; Associated bundle; Springer fiber.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [NilpotentOrbits §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower); [SpringerResolutionAndCharacteristicCycles §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower); [SpringerResolutionAndCharacteristicCycles §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [SpringerResolutionAndCharacteristicCycles §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower); [NilpotentOrbits §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NilpotentOrbits) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Springer resolution (G×G_m-equivariant, weight −2 dilation on N)
@@ -926,7 +929,7 @@ Also: Tits extension; Triple exponential operators; s̃_i=exp(e_i)exp(−f_i)exp
 On an integrable module V over a Kac–Moody algebra, the operators s̃_i=exp(e_i)exp(−f_i)exp(e_i) are well defined (e_i,f_i act locally nilpotently), map V[λ] to V[s_iλ], and satisfy the braid relations of the Weyl group, so S_i↦s̃_i defines an action of the generalized braid group B_W. The group they generate (in the adjoint representation) is Tits' extension W̃ of W by an elementary abelian 2-group.
 
 Built on: Integrable module over a Kac–Moody algebra; Weyl group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [KacMoody §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [ReductiveGroups §Layer 7C](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [KacMoody §3.2 Integrable modules and the Weyl intertwiners](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 2 papers (checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Triple exponential operators (integrable modules over symmetrizable Kac–Moody algebras)
@@ -976,7 +979,7 @@ Also: DM(k); Voevodsky's category of motives; DM_gm(k); Geometric motives; DM(k;
 Over a perfect field k with coefficient ring R, DM^eff(k,R) is the A¹-localization of the derived category of Nisnevich sheaves of R-modules with transfers on Sm/k. DM(k,R) is obtained from it by ⊗-inverting the Tate object R(1) (Tate spectra); it is a compactly generated tensor triangulated category whose compact part DM_gm(k,R) is the thick subcategory generated by the twists M(X)(n), X smooth, n∈Z. In characteristic zero DM(k) is equivalent to HZ-modules in SH(k), and the free HZ-module functor is the motivic functor SH(k)→DM(k).
 
 Built on: Stable motivic homotopy category; Tensor triangulated category; Nisnevich site.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MotivesAndAlgebraicCycles §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [MotivesAndAlgebraicCycles §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [MotivesAndAlgebraicCycles §4.6 Effective localization, derived tensor and the ambient category](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [MotivesAndAlgebraicCycles §4.11 The geometric subcategory and stabilization](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Peng Du, Alexander Vishik, *On the Balmer spectrum of the Morel–Voevodsky category*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0051): as Voevodsky triangulated category of motives (DM(k), DM^c(k) and DM(k;F_p), with the motivic functor from SH(k))
@@ -1048,7 +1051,7 @@ Also: Ordinary unipotent character.
 An ordinary irreducible character χ of a connected finite reductive group is unipotent if ⟨χ,R_T^G(1)⟩≠0 for some F-stable maximal torus T. Equivalently χ lies in the rational Lusztig series E(G,1).
 
 Built on: Deligne–Lusztig induction; Rational Lusztig series.  
-Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [FiniteReductiveGroups §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (wider).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [FiniteReductiveGroups §4.8 Geometric conjugacy, Lusztig series and exhaustion](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups).  
 Needed by 2 papers (checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Unipotent character (general)
@@ -1084,7 +1087,8 @@ Needed by 2 papers (checked):
 For a topological group GL_n(F), a universal rank-n F-vector bundle is the associated bundle to a universal principal GL_n(F)-bundle over BGL_n(F), classifying numerable vector bundles by pullback. In the complex case one may use the tautological bundle over the infinite Grassmannian BU(n)=colim_N Gr_n(C^N).
 
 Built on: Associated bundle.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [TopologicalKTheory §T1.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [TopologicalKTheory §T1. Continuous finite-rank bundles as a category](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (narrower).  
+Status of the work: defined in TopologicalKTheory §T1.  
 Needed by 2 papers (checked):
 
 - [Dustin Clausen, Akhil Mathew, *Hyperdescent and étale K-theory*, Inventiones Mathematicae (2021)](https://math.uchicago.edu/~amathew/): as Universal vector bundle (universal complex bundles and their stabilization)
@@ -1106,7 +1110,7 @@ Also: A(X); A(*); Algebraic K-theory of spaces; K(S); Algebraic K-theory of the 
 A(X) is the K-theory spectrum (S•-construction) of the Waldhausen category R_f(X) of finite retractive spaces over X, with weak homotopy equivalences as weak equivalences. Using finitely dominated retractive spaces gives a variant that agrees in positive degrees but whose K_0 is K_0(ℤ[π_1X]) rather than ℤ (for connected X). For connected X, A(X) ≃ K(S[ΩX]) with S[ΩX]=Σ^∞_+ΩX (finitely generated free, respectively compact, modules). So A(*) ≃ K(S), and the linearization K(S)→K(ℤ) is induced by the unit S→Hℤ.
 
 Built on: Connective algebraic K-theory; Waldhausen category; Sphere spectrum; Monoid ring spectrum.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeneralAlgebraicKTheoryPartII §1.4 Waldhausen A-theory](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GeneralAlgebraicKTheoryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Manuel Krannich, Oscar Randal-Williams, *Diffeomorphisms of discs and the second Weiss derivative of BTop(–)*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01436-2): as Waldhausen A-theory of a point (A(*)=K(S) and the linearization K(S)→K(Z))
@@ -1129,7 +1133,8 @@ Needed by 2 papers (checked):
 Also: Čech simplicial scheme; Čech conerve; Amitsur complex; C(Q).  
 For a morphism U→X in an (∞-)category with finite fibre products, the Čech nerve is the simplicial object [n]↦U×_X⋯×_X U ((n+1) factors), with faces the projections and degeneracies the diagonals; e.g. for a k-scheme Q it is the simplicial scheme [n]↦Q^{×_k(n+1)}. Dually, for a map A→B of commutative algebras (e.g. commutative ring spectra) the Amitsur complex (Čech conerve) is the cosimplicial A-algebra [q]↦B^{⊗_A(q+1)}, with cofaces inserting units and codegeneracies multiplying adjacent factors; its partial totalizations Tot_s are limits over the cosimplicial degrees ≤s.
 
-Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it. Places: [EnhancedDerivedSheaves §Layer E5:descent](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (wider); [PerfectoidSpaces §P0.25](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (four readings). Places: [EnhancedDerivedSheaves §Layer E5:descent, Descendable algebras and their index](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
+Status of the work: defined in EnhancedDerivedSheaves.  
 Needed by 2 papers (checked):
 
 - [Peng Du, Alexander Vishik, *On the Balmer spectrum of the Morel–Voevodsky category*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0051): as Cech simplicial scheme (simplicial scheme C(Q) of Q→Spec k and its suspension spectrum in SH(k))

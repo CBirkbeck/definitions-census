@@ -51,7 +51,8 @@ Needed by 1 paper (not checked):
 
 For a cooriented embedded hypersurface, the signed distance equals the Riemannian distance to it on one side and its negative on the other. On an injective normal tubular neighborhood it is the smooth normal coordinate with |∇d|=1; away from such a neighborhood smoothness need not hold.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [RiemannianManifoldsWithConvexBoundary §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [RiemannianManifoldsWithConvexBoundary §4.3 The normal exponential and signed distance of a hypersurface](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary) (narrower).  
+Status of the work: defined in RiemannianManifoldsWithConvexBoundary §4.3.  
 Needed by 1 paper (not checked):
 
 - [Plamen Stefanov, Gunther Uhlmann, and András Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.1): as Signed distance function (local boundary and convex-foliation coordinates)
@@ -62,7 +63,7 @@ Also: Double-point loop; Double-point label; Group element of a double point.
 For a generic immersion f:X^k→M^(2k) of a connected oriented manifold with a whisker, and a double point p=f(a)=f(b) with ordered sheets, its group element g_p∈π₁M is the image of a domain path from the basepoint to a followed by the reverse of one to b. Its sign ε_p=±1 compares the orientation of df(T_a)⊕df(T_b) with that of M. Swapping the sheets replaces (ε_p,g_p) by ((−1)^k ε_p,g_p⁻¹).
 
 Built on: Generic immersion.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [FourManifolds §3.2 Smooth-ambient immersion data and the disk engine](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds).  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Signed double-point loop (k=2 immersions and the k=3 Dax track; sheet order by θ)
@@ -222,7 +223,7 @@ Also: C¹ point; Regular boundary point; Smooth point.
 A boundary point ξ of a convex set with nonempty interior in R^n, or of a properly convex domain in RP^d, is smooth (regular, C¹) if exactly one supporting hyperplane passes through ξ, which is then written T_ξ∂Ω. This is a pointwise condition; the boundary is a C¹ hypersurface exactly when all its points are smooth.
 
 Built on: Supporting hyperplane.  
-Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (four readings).  
 Needed by 1 paper (not checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Smooth boundary point (C¹ points of ∂Ω for properly convex Ω⊂RP^d)
@@ -457,7 +458,8 @@ Needed by 1 paper (not checked):
 For a barotropic fluid, specific enthalpy is a primitive h of p′(ρ)/ρ, defined up to an additive constant on the positive-density range. When p=Kρ^γ with γ>1, the normalization h(0)=0 gives h=Kγρ^(γ-1)/(γ-1)=c²/(γ-1).
 
 Built on: Polytropic equation of state; Sound speed.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [CompressibleEulerEquationsPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [CompressibleEulerEquationsPartII §1.3 Acoustical coordinates](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Status of the work: defined in CompressibleEulerEquationsPartII §1.3.  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Specific enthalpy (positive-density polytropic Euler)
@@ -546,7 +548,7 @@ Also: Split generators; Split-generated category.
 A set G of objects of an A∞-category (or triangulated category) split-generates an object X if X is quasi-isomorphic to an object of the split closure Tw^π of the full subcategory on G, i.e. X is a direct summand of an iterated cone on shifts of objects of G; G split-generates the category if it split-generates every object. For a Fukaya category not containing all branes one asks this in the category with the additional brane adjoined.
 
 Built on: Twisted complex; Fukaya category.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DGAInfinity §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [GeneralAlgebraicKTheoryPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralAlgebraicKTheoryPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings).  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Split generation (finite collection of Lagrangian branes split-generating the monotone Fukaya category)
@@ -674,7 +676,8 @@ Also: Stably isotopic; Stable triviality of a pseudo-isotopy; Stabilization by S
 Diffeomorphisms or smooth pseudo-isotopies of a smooth 4-manifold M, first isotoped to be the identity on (the cylinder over) an interior ball, are stably isotopic if for some k≥0 their extensions by the identity over M#k(S²×S²) (resp. (M#k(S²×S²))×I) are smoothly isotopic, relative to the boundary (for pseudo-isotopies: rel bottom and lateral boundary). The preliminary straightening near the ball is needed for the extension to be defined.
 
 Built on: Pseudo-isotopy; Connected sum; Smooth isotopy.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FourManifolds §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [FourManifolds §3.5 Smoothing, TOP charts and transversality](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
+Status of the work: defined in FourManifolds §3.5.  
 Needed by 1 paper (not checked):
 
 - [David Gabai, David Gay, Daniel Hartman, Vyacheslav Krushkal, Mark Powell, *Pseudo-isotopies of simply connected 4-manifolds*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10026): as Stable isotopy (pseudo-isotopies stably isotopic to the identity)

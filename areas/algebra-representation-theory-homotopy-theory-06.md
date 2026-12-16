@@ -206,7 +206,7 @@ Also: Toral building embedding; Admissible embedding of buildings; Landvogt embe
 For a k-subgroup H′⊆H of reductive groups that is the centralizer of a torus (e.g. a tame twisted Levi subgroup), an admissible (toral) embedding B(H′,k)→B(H,k) is an injective H′(k)-equivariant map which, for each maximal k-split torus S′ of H′ and a maximal split torus S⊇S′ of H inside C_H(S′), maps the apartment of S′ affinely into that of S compatibly with translation by X_*(S′)⊗R. Such embeddings exist and are unique up to translation by the split central part of H′.
 
 Built on: Bruhat–Tits building; Apartment of a Bruhat–Tits building; Twisted Levi subgroup; Maximal split torus.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroupsPartII §RG2.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §RG2.2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ReductiveGroupsPartII §Products and Levi subgroups.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §Twisted Levi subgroups and their buildings.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §Equivariant toral embeddings into the GL building.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Loren Spice, *Explicit asymptotic expansions in \(p\)-adic harmonic analysis II*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01410-y): as Toral building embedding (embeddings for centralizers of tori and tame twisted Levis, chosen compatibly with Moy–Prasad filtrations)
@@ -446,7 +446,7 @@ Also: Critical central action; Center at the critical level; Feigin–Frenkel ce
 For a simple (or reductive) Lie algebra g over a field of characteristic zero, the Feigin–Frenkel center is the center Z_crit of the completed enveloping algebra of the affine Kac–Moody algebra ĝ at the critical level; it acts on every smooth critical-level module. The Feigin–Frenkel theorem identifies it with the topological algebra of functions on the space Op_Ĝ(D^×) of opers for the Langlands dual group, and the endomorphisms of the vacuum module with functions on regular opers.
 
 Built on: Critical level; Oper; Dual finite reductive group; Induced module over a Lie algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineLieAlgebras §A5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower); [GeometricRepresentationCategories §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricRepresentationCategories) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AffineLieAlgebras §A5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower); [GeometricRepresentationCategories §The completed algebra.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricRepresentationCategories) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Critical central action (central action on smooth critical modules, with its categorical IndCoh*(Op) coaction)
@@ -469,7 +469,8 @@ Also: Topology of weak containment.
 On equivalence classes of unitary representations of a locally compact group G, the Fell topology has as basic neighbourhoods of π the sets of σ such that each of finitely many given positive-definite functions g↦⟨π(g)v_i,v_i⟩ associated with π is approximated within ε, uniformly on a given compact set, by finite sums of positive-definite functions associated with σ. Restricted to irreducible classes it is the topology of the unitary dual, and σ is weakly contained in a set S exactly when it lies in the closure of S.
 
 Built on: Strongly continuous unitary representation.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [SmoothRepresentationsOfLocalGroupsPartII §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [SmoothRepresentationsOfLocalGroupsPartII §1.7 The Fell topology on the unitary dual (*fell-topology*)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroupsPartII) (narrower).  
+Status of the work: defined in SmoothRepresentationsOfLocalGroupsPartII §1.7.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Harris, Yoshiki Oshima, *On the asymptotic support of Plancherel measures for homogeneous spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0061): as Fell topology (restricted to irreducible classes)
@@ -536,7 +537,7 @@ Also: Filtered derived category DF(R); Complete filtration; Exhaustive filtratio
 For a stable ∞-category C (such as D(R) or Sp), a decreasing filtered object is a functor X^*: Z^op → C, with graded pieces gr^n = cofib(X^{n+1} → X^n). It is complete if lim X^* ≃ 0; it is exhaustive for an object X with a map colim X^* → X if that map is an equivalence; it is N-indexed if gr^n = 0 for n < 0. For C symmetric monoidal, DF(C) = Fun(Z^op, C) carries Day convolution and multiplicative filtrations are its E∞-algebras; bifiltrations are filtered objects of DF(C), and complete objects carry the completed tensor product.
 
 Built on: Stable infinity-category; Homotopy limit; Homotopy colimit; Monoidal infinity-category; E-infinity algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DerivedDeRhamCohomology §1.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [DerivedDeRhamCohomology §1.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [DerivedDeRhamCohomology §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [AnalyticStacks §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower); [StableHomotopyKTheory §7.29](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower); [StableHomotopyKTheory §7.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DerivedDeRhamCohomology §1.14 Filtered derived categories](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [DerivedDeRhamCohomology §1.15 Completion of a filtered object](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [DerivedDeRhamCohomology §1.17 Completed filtered tensor products](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Baptiste Morin, *Topological Hochschild homology and zeta values*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0067): as Filtered derived category (D(R) and other presentable stable symmetric monoidal ∞-categories (e.g. T-equivariant objects), complete/exhaustive/multiplicative); Bifiltration (bifiltrations Z^op×Z^op → D(R), bicomplete, biexhaustive, multiplicative)
@@ -615,7 +616,8 @@ Also: Flat.
 A flat in a Riemannian manifold is a totally geodesic isometrically embedded Euclidean space Rʳ. In a symmetric space of noncompact type a maximal flat is one of maximal dimension, equivalently one not contained in a larger flat.
 
 Built on: Riemannian symmetric space.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [RealSemisimpleLieGroups §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [RealSemisimpleLieGroups §5.5 Totally geodesic submanifolds, flats and rank](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Status of the work: defined in RealSemisimpleLieGroups §5.5.  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Flat (flats in noncompact symmetric spaces)
@@ -824,7 +826,8 @@ Needed by 1 paper (not checked):
 A cover or local system with a specified structural monodromy group G has full monodromy if the image of its monodromy homomorphism is all of G. For a principal finite G-cover this is equivalent to connectedness of the total space, and for a punctured disk it means that the local monodromy tuple generates G.
 
 Built on: Hurwitz space.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower); [InverseGaloisAndArithmeticFundamentalGroupsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.5.2 Topological Hurwitz spaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower); [InverseGaloisAndArithmeticFundamentalGroupsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower).  
+Status of the work: defined in InverseGaloisAndArithmeticFundamentalGroups §IG.5.2.  
 Needed by 1 paper (not checked):
 
 - [Jordan S. Ellenberg, Akshay Venkatesh, Craig Westerland, *Homological stability for Hurwitz spaces and the Cohen-Lenstra conjecture over function fields*, Annals of Mathematics 183 (2016), no. 3](https://annals.math.princeton.edu/2016/183-3/p01): as Full monodromy (connected-cover locus in marked Hurwitz spaces)
@@ -835,7 +838,7 @@ Also: Full rank exchange matrix; Really full rank seed; Principal coefficients c
 A seed of geometric type is of full rank if its (n+m)×n extended exchange matrix B̃ has rank n, and really full rank if the rows of B̃ span Z^n over Z. Both properties are invariant under mutation.
 
 Built on: Seed of a cluster algebra; Skew-symmetrizable matrix; Seed mutation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClusterAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ClusterAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, Melissa Sherman-Bennett, *Braid variety cluster structures, II: general type*, Inventiones mathematicae 243 (2026), no. 3](https://doi.org/10.1007/s00222-025-01390-5): as Full rank seed (integral seeds; both full rank and really full rank)
@@ -1140,7 +1143,7 @@ Needed by 1 paper (not checked):
 Also: Combinatorial map of graphs; Morphism of Serre graphs; Morphism of pre-graphs.  
 A (Serre) graph consists of a vertex set V, an edge set E with a fixed-point-free involution e↦ē and an origin map o:E→V (terminus t(e)=o(ē)); a morphism of graphs is a pair of maps V→V′, E→E′ commuting with o and the involution, so edges go to edges. For pre-graphs, where some incidences are undefined, a morphism preserves only the defined incidences.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FreeGroupsAndLimitGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FreeGroupsAndLimitGroups §2.1 Serre graphs: graphs with edge reversal, loops and multiple edges](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (same).  
 Needed by 1 paper (not checked):
 
 - [Larsen Louder, Henry Wilton, *Uniform negative immersions and the coherence of one-relator groups*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01246-4): as Graph morphism (oriented graphs and pre-graphs; subdivision of the source allowed beforehand)

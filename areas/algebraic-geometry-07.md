@@ -179,7 +179,8 @@ Also: Exterior differential; de Rham differential.
 On differential forms (smooth, holomorphic, algebraic Kähler or rational/meromorphic) the exterior derivative d:Ω^p→Ω^{p+1} is the unique additive extension of the universal derivation d:O→Ω^1 with d^2=0 and the graded Leibniz rule d(α∧β)=dα∧β+(−1)^pα∧dβ; in coordinates d(Σ_Ia_Idx_I)=Σ_{i,I}(∂a_I/∂x_i)dx_i∧dx_I. A form ω is closed if dω=0 and exact if ω=dλ.
 
 Built on: Sheaf of Kähler differentials; Holomorphic differential form.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DerivedDeRhamCohomology §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [DifferentialGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [DerivedDeRhamCohomology §2.7 The ordinary de Rham differential](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [ComplexComparisonPartII §C5.1 The ordinary comparison](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
+Status of the work: defined in DerivedDeRhamCohomology §2.7.  
 Needed by 1 paper (not checked):
 
 - [Daniel Bath, *Hyperplane Arrangements Satisfy (Un)Twisted Logarithmic Comparison Theorems, Applications to $\mathscr {D}_{X}$-modules*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.17): as Exterior derivative (rational and holomorphic forms in coordinates on C^n)
@@ -421,7 +422,8 @@ Also: Fppf cohomology.
 For a scheme X and an abelian fppf sheaf F, flat cohomology is H^i_fppf(X,F)=H^iRΓ(X_fppf,F). For animated affine schemes and a commutative group functor, use the D(Z)-valued fppf sheafification of its derived functor of points, whose evaluation may have negative cohomological degrees.
 
 Built on: Animated ring; Derived flat topology; Derived global sections.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [PurityForFlatCohomology §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology) (narrower); [PrismaticCohomologyPartIII §6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower); [PurityForFlatCohomology §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [SchemeAndStackFoundations §2.9a Cohomology on the big fppf site and fppf cohomology with supports](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [PurityForFlatCohomology §0.2 Flat cohomology with supports](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology); [PrismaticCohomologyPartIII §6.35 Flat cohomology of animated rings](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower).  
+Status of the work: defined in SchemeAndStackFoundations §2.9a.  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Flat cohomology (finite locally free commutative coefficients over ordinary and animated rings)
@@ -432,7 +434,8 @@ Also: Fppf cohomology with supports.
 For a closed subset Z⊂X and U=X\Z, define RΓ_Z(X,F)=fib(RΓ_fppf(X,F)→RΓ_fppf(U,F)) and H^i_Z=H^iRΓ_Z. For an animated affine X=Spec A, Z lies in Spec π₀A and U is its derived open complement.
 
 Built on: Animated ring; Derived category; Flat cohomology.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [PurityForFlatCohomology §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology) (narrower); [PurityForFlatCohomology §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [SchemeAndStackFoundations §Cohomology with supports.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (same); [PurityForFlatCohomology §0.2 Flat cohomology with supports](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology) (same); [PurityForFlatCohomology §3.2 Flat cohomology of animated rings with supports](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology) (wider).  
+Status of the work: defined in SchemeAndStackFoundations.  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Flat cohomology with support (ordinary and animated support cohomology)
@@ -443,7 +446,7 @@ Also: flat formal scheme; flat formal O_k-scheme.
 A morphism of locally noetherian formal schemes is flat if the induced maps of local rings are flat; for adic morphisms Spf B→Spf A of noetherian adic rings this is flatness of B over A. A formal scheme over a discrete valuation ring O_k is flat if and only if its coordinate rings are π-torsion-free.
 
 Built on: Formal scheme.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartIII §R2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AdicSpacesPartIII §R2.2 admissible formal schemes and admissible blow-ups, type (S) and `FS_C`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [AdicSpacesPartIII §R2.1 algebras topologically of finite presentation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Flat formal scheme (formal schemes over a DVR O_k (torsion-freeness))
@@ -465,7 +468,8 @@ Needed by 1 paper (not checked):
 Also: integer flow; 1-chain; Flow(Γ); A-valued flow.  
 For a finite graph Γ (loops and multiple edges allowed), let E⃗(Γ) be its set of oriented edges, each edge e having two orientations e,ē. A flow with values in an abelian group A is a function f:E⃗(Γ)→A with f(ē)=−f(e); flows form a group isomorphic to A^{E(Γ)} after choosing orientations, i.e. the 1-chains C_1(Γ;A).
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FreeGroupsAndLimitGroups §2.2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower); [FreeGroupsAndLimitGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower); [TuttePolynomialAndArrangements §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TuttePolynomialAndArrangements) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [FreeGroupsAndLimitGroups §2.2a Finite cycle spaces and independent cycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower); [ColemanIntegrationPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ColemanIntegrationPartII).  
+Status of the work: defined in ColemanIntegrationPartII §1.1.  
 Needed by 1 paper (not checked):
 
 - [D. Holmes, S. Molcho, R. Pandharipande, A. Pixton, J. Schmitt, *Logarithmic double ramification cycles*, Inventiones mathematicae 240 (2025), no. 1](https://doi.org/10.1007/s00222-025-01318-z): as Flow on a graph (Z-valued flows, with Z/rZ and general abelian-group variants)
@@ -541,7 +545,7 @@ Needed by 1 paper (not checked):
 Also: Commutative formal group law; g-dimensional formal group law; Non-commutative formal group law (Nori).  
 A formal group law of dimension g over a commutative ring R is a g-tuple F(X;Y)=(F_1,…,F_g) of power series in R[[X_1,…,X_g,Y_1,…,Y_g]] with F(X;0)=X=F(0;X) and F(F(X;Y);Z)=F(X;F(Y;Z)); it is commutative if F(X;Y)=F(Y;X), and inverses exist automatically. Nori's non-commutative variant takes F_i in completed power series where the X-variables do not commute among themselves (nor the Y's) but each X_i commutes with each Y_j, with the same unit and associativity identities.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.12 Commutative formal Lie groups, their dimension and `p`-divisibility](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [HeightsRationalPointsAndObstructions §1.15a Integral commutative formal groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Formal group law (commutative g-dimensional over a field; also Nori's non-commutative variant)
@@ -852,7 +856,8 @@ Needed by 1 paper (not checked):
 For a family of isocrystals with G-structure on an irreducible base having Newton stratification, its generic Newton class is the class at the geometric generic point, equivalently the class on the dense open Newton stratum when it exists. For an Iwahori double coset IwI it is the unique maximal class among the classes meeting IwI, ordered by equal Kottwitz invariant and dominance of Newton points. Existence of this maximum or dense open stratum is a hypothesis or theorem in the relevant setting, not a definition for arbitrary subsets.
 
 Built on: Newton stratum; Isocrystal with G-structure; Kottwitz invariant; Dominance order on coweights.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [HeckeStacksAndLocalShtukasPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [HeckeStacksAndLocalShtukasPartII §4.2 Generic Newton class of an Iwahori cell](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (narrower).  
+Status of the work: defined in HeckeStacksAndLocalShtukasPartII §4.2.  
 Needed by 1 paper (not checked):
 
 - [Xuhua He, *Cordial elements and dimensions of affine Deligne–Lusztig varieties*, Forum of Mathematics, Pi (2021)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A0F34FDF4105CBC68BD961812700E85E): as Generic Newton class (generic sigma-conjugacy class of an Iwahori double coset)
@@ -887,7 +892,7 @@ Also: principal isotropy group; stabilizer in general position; generic stabiliz
 For an action of an algebraic group G on an irreducible variety X, a generic stabilizer exists if there is a dense open G-stable subset U⊂X all of whose points have conjugate stabilizers; their conjugacy class is the generic stabilizer, and when it is finite its order is the generic stabilizer order. In characteristic zero generic stabilizers exist for reductive groups acting on smooth affine varieties (Richardson); the compact-group analogue is the principal orbit type.
 
 Built on: Group scheme action; Stabilizer group scheme.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [VirtualFundamentalClassPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [VirtualFundamentalClassPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gergely Bérczi, Frances Kirwan, *Moment maps and cohomology of non-reductive quotients*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01218-0): as Generic stabilizer order (order of the finite generic stabilizer of H and of its torus T^H on a dense open set; the correction n₀ is their ratio)
@@ -1068,7 +1073,7 @@ Also: graded reduction (Temkin); H̃(x); graded transcendence degree d(x).
 For a point x of a k-analytic space with completed residue field H(x), its graded reduction is the R-graded ring ⊕_{r}{f:v(f(x))≥r}/{f:v(f(x))>r} (computed on O_{X,x} or on H(x), with the same result); every nonzero homogeneous element is invertible, so it is a graded field over the graded reduction k̃ of k. The graded transcendence degree d(x) is the maximal size of a homogeneous family algebraically independent over k̃; it equals the transcendence degree of the residue field of H(x) over that of k plus the Q-rank of |H(x)^×|/|k^×|.
 
 Built on: Berkovich analytic space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometry §7.10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometry §7.10.2 Nonarchimedean local models and étale quotients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Graded residue field (general, with homogeneous polynomial relations)

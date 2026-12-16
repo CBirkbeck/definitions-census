@@ -130,7 +130,7 @@ Needed by 1 paper (not checked):
 Also: embedded planar graph; planar embedding.  
 A plane graph is a graph embedded in the plane: vertices are distinct points and edges are simple arcs meeting only at common endpoints. Its faces are the components of the complement, and the embedding fixes the cyclic order of edges at each vertex and around each face; infinite locally finite plane graphs such as periodic lattices are embedded without accumulation points.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TemperleyLiebOperatorAlgebras §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TemperleyLiebOperatorAlgebras) (narrower); [Foams §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Foams) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Plane graph (locally finite bipartite lattices and finite simply connected patches)
@@ -173,7 +173,7 @@ Needed by 1 paper (not checked):
 Also: Harmonic extension; Poisson integral of a boundary distribution.  
 The Poisson extension of a distribution ϕ on the unit circle with Fourier coefficients (ϕ_n) is the harmonic function Pϕ(z) = Σ_{n≥0} ϕ_n zⁿ + Σ_{n≥1} ϕ_{−n} z̄ⁿ on the open unit disk, equivalently the convolution of ϕ with the Poisson kernel; its distributional boundary value is ϕ. It is extended to the exterior of the disk by the reflection z ↦ 1/z̄.
 
-Tau Ceti roadmaps: a reader reports a roadmap definition whose place could not be confirmed (two readings).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ToeplitzOperators §1.2 Analytic model, least majorants and uniqueness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Colin Guillarmou, Antti Kupiainen, Rémi Rhodes, Vincent Vargas, *Conformal bootstrap in Liouville theory*, Acta Mathematica 233 (2024), no. 1](https://doi.org/10.4310/acta.2024.v233.n1.a2): as Poisson extension (zero-average real circle GFF, extended to |z|>1 by reflection)
@@ -228,7 +228,7 @@ Needed by 1 paper (not checked):
 Also: Polymatroid rank function; Polymatroidal set function; Submodular rank function.  
 A polymatroid on a finite set E is a function r: 2^E → ℝ_{≥0} that is normalized (r(∅) = 0), monotone (A ⊆ B ⇒ r(A) ≤ r(B)) and submodular (r(A ∪ B) + r(A ∩ B) ≤ r(A) + r(B)); it is integral if r is integer-valued, and matroid rank functions are the integral polymatroids with r({e}) ≤ 1. Its independence polytope is {x ≥ 0 : Σ_{e∈A} x_e ≤ r(A) for all A}.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MatroidOptimization §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization) (narrower); [MatroidOptimization §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization) (narrower); [MatroidOptimization §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [MatroidOptimization §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization); [MatroidOptimization §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization); [MatroidOptimization §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization).  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Polymatroid (real-valued, r(∅) = 0 not imposed)
@@ -409,7 +409,7 @@ Needed by 1 paper (not checked):
 Also: Product-free subset of a group; Sum-free set (additive notation); Product-free triple; Cross product-free sets.  
 A subset A of a group G is product-free if there are no a, b, c ∈ A, not necessarily distinct, with ab = c; in additive notation such sets are sum-free. More generally a triple (A, B, C) of subsets is (cross) product-free if ab = c has no solution with a ∈ A, b ∈ B, c ∈ C, so A is product-free exactly when (A, A, A) is.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SidonSetsAndLinearEquations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SidonSetsAndLinearEquations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SidonSetsAndLinearEquations §Sum-free sets.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SidonSetsAndLinearEquations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Peter Keevash, Noam Lifshitz, Dor Minzer, *On the largest product-free subsets of the alternating groups*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01273-1): as Product-free set (subsets of alternating groups); Product-free triple (cross version: triples (A, B, C) with no solution of ab = c)
@@ -479,7 +479,7 @@ Also: Pseudo-effective class.
 A numerical cycle class on a projective variety is pseudo-effective if it belongs to the closure of the convex cone generated by classes of effective cycles in the relevant real numerical cycle space. The associated order is α≤β exactly when β−α is pseudo-effective; for a Weil b-class in the modelwise convention, require every incarnation on a smooth projective model to be pseudo-effective.
 
 Built on: Numerical cycle space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [SingularHermitianMetricsAndL2Methods §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Pseudo-effective class (numerical cycles, divisors and Weil b-classes over projective models)
@@ -501,7 +501,7 @@ Needed by 1 paper (not checked):
 A proper morphism f:X→Y induces pushforward on numerical cycle classes by pushing an integral cycle to its degree times its image when dimensions agree and to zero otherwise; pullback on dual numerical classes is characterized by ⟨f^*α,z⟩=⟨α,f_*z⟩. On smooth projective varieties this is the usual intersection adjunction, while on singular varieties dual pullback is realized by pulling back vector bundles and their Chern classes; a flat morphism also has cycle pullback by inverse-image cycles with their multiplicities.
 
 Built on: Algebraic Chern class; Intersection product; Numerical cycle space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [DynamicalDegreesOfRationalMaps §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower); [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Pullback and pushforward of numerical class (projective morphisms between smooth models and Chern-class pullbacks on normal varieties)
@@ -559,7 +559,7 @@ Needed by 1 paper (not checked):
 Also: quantum group; Drinfeld–Jimbo quantum group; U_q(𝔤); U′_q(𝔤).  
 For a symmetrizable Cartan datum (finite or Kac–Moody, e.g. affine) with weight lattice P and dual lattice P^∨, U_q(𝔤) is the ℚ(q)-algebra generated by E_i, F_i (i∈I) and K_h (h∈P^∨). The relations are K₀=1, K_hK_{h′}=K_{h+h′}, K_hE_iK_{−h}=q^{⟨h,α_i⟩}E_i, K_hF_iK_{−h}=q^{−⟨h,α_i⟩}F_i, [E_i,F_j]=δ_ij(K_i−K_i^{−1})/(q_i−q_i^{−1}) with K_i=K_{d_iα_i^∨}, and the quantum Serre relations ∑_{r=0}^{1−a_ij}(−1)^rE_i^{(r)}E_jE_i^{(1−a_ij−r)}=0 for i≠j (likewise for F), with divided powers in q_i-integers. The derived algebra U′_q uses only h in the span of the coroots.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [QuantumEnvelopingAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower); [QuantumEnvelopingAlgebras §1.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [QuantumEnvelopingAlgebras §1.3a The Serre presentation theorem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (same); [QuantumEnvelopingAlgebras §1.1 The presentation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumEnvelopingAlgebras) (same).  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Quantized enveloping algebra (affine type A datum and its derived subalgebra; finite sl_ℓ, gl_ℓ data)
@@ -618,7 +618,8 @@ Also: φ⁴ a priori measure; quartic a priori distribution.
 A quartic single-site measure is the probability law on ℝ with density Z⁻¹exp(−λt⁴+bt²+ht) relative to Lebesgue measure, where λ>0 and b,h are real. Its unnormalized weight may instead be used as an a priori measure in a Gibbs specification, since the finite positive scalar Z is absorbed by the full partition function.
 
 Built on: Partition function.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ConstructiveFieldTheoryPhi4 §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ConstructiveFieldTheoryPhi4 §0.2 The φ⁴, Gaussian and Ising single-site measures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Status of the work: defined in ConstructiveFieldTheoryPhi4 §0.2.  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Quartic single-site measure (even law h=0, λ>0 and b∈ℝ)
@@ -683,7 +684,8 @@ Needed by 1 paper (not checked):
 Also: quantum bit; n-qubit register; state space of n qubits; computational basis.  
 The state space of an n-qubit register is the Hilbert space (ℂ²)^{⊗n}≅ℂ^{{0,1}ⁿ}, with orthonormal computational basis |x⟩, x∈{0,1}ⁿ. A pure state is a unit vector, taken up to a global phase where relevant, and a single qubit is the case n=1.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [QuantumOptimization §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumOptimization) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [QuantumErrorCorrection §States and operators.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumErrorCorrection) (same); [QuantumOptimization §Qubits.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumOptimization) (same).  
+Status of the work: defined in QuantumErrorCorrection.  
 Needed by 1 paper (not checked):
 
 - [Cédric Pilatte, *Unconditional correctness of recent quantum algorithms for factoring and computing discrete logarithms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10023): as Qubit (n-qubit pure states)
@@ -727,7 +729,7 @@ Needed by 1 paper (not checked):
 Also: Discriminant radical norm.  
 Let L/K be a finite separable extension of global fields and choose the ring of integers O_K, or a ring of functions regular away from specified infinite places in the function-field case. Its radical discriminant is N(rad(𝔡_(L/K))), where 𝔡_(L/K) is the relative discriminant ideal in this ring, so it equals the product of the absolute norms of the distinct finite primes ramified in L/K. In a function field with chosen constant field F_q this is q raised to the sum of the degrees of the finite ramified places, and ramification multiplicities are discarded.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower); [ArithmeticStatisticsPartVIII §5.22](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ArithmeticStatisticsPartVIII §Counting unramified h extensions via semidirect extensions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower); [InverseGaloisAndArithmeticFundamentalGroups §The marked extension count over `𝔽_q(t)`.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuan Liu, Melanie Matchett Wood, David Zureick-Brown, *A predicted distribution for Galois groups of maximal unramified extensions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/237-1): as Radical discriminant (Products of distinct ramified rational primes over Q, or q to the sum of finite ramified-place degrees over F_q(t))
@@ -760,7 +762,8 @@ Needed by 1 paper (not checked):
 Also: Random walk with i.i.d. increments; Partial-sum process.  
 A random walk on ℝ^d, or on an abelian group, with step law ν started at 0 is the sequence S₀ = 0, S_j = X₁ + ⋯ + X_j, where X₁, X₂, … are independent with common law ν; finite-horizon versions stop at j = N, and a walk started at x adds x. On a nonabelian group the increments are multiplied on the right.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RuinTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RuinTheory) (narrower); [LocalLimitTheorems §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalLimitTheorems) (narrower); [SubadditiveAndMultiplicativeErgodicTheorems §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower); [RandomWalksOnFiniteGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower); [RandomWalkFluctuationTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalkFluctuationTheory) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [RandomWalksConditionedToStayPositive §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksConditionedToStayPositive) (narrower); [LocalLimitTheorems §Summands.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocalLimitTheorems) (narrower); [RandomWalksOnFiniteGroups §1.1 Convolution powers and the walk](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomWalksOnFiniteGroups) (narrower).  
+Status of the work: defined in RandomWalksConditionedToStayPositive (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Guillaume Barraquand, Ivan Corwin, Zongrui Yang, *Stationary measures for integrable polymers on a strip*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01277-x): as Random walk (finite horizon on ℝ with geometric or log-inverse-gamma increments; two independent walks)
@@ -805,7 +808,7 @@ Needed by 1 paper (not checked):
 Also: largest cluster size; second-largest cluster size; |K₁|, |K₂|; ranked component sizes.  
 For a finite graph, e.g. the open subgraph of a percolation configuration, list its connected components (clusters) K₁,K₂,… in nonincreasing order of vertex number, ties broken arbitrarily. |K_i| is the i-th largest cluster size, set to 0 if there are fewer than i components. Only the sizes are canonical.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BranchingProcessesAndRandomGraphs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BranchingProcessesAndRandomGraphs) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [BranchingProcessesAndRandomGraphs §Random graphs.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BranchingProcessesAndRandomGraphs) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Philip Easo, Tom Hutchcroft, *Supercritical percolation on finite transitive graphs I: Uniqueness of the giant component*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0066): as Ranked cluster size (largest and second-largest open clusters in Bernoulli percolation)
@@ -907,7 +910,8 @@ Needed by 1 paper (not checked):
 Also: Stable polynomial; Polynomial with the half-plane property.  
 A polynomial f ∈ ℝ[z₁,…,z_n] is (real) stable if f ≡ 0 or f(z) ≠ 0 whenever Im z_i > 0 for all i. Homogeneous stable polynomials with nonnegative coefficients have M-convex support and are Lorentzian.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [RamanujanGraphs §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RamanujanGraphs) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [RamanujanGraphs §2.1 Three closure properties](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RamanujanGraphs) (narrower).  
+Status of the work: defined in RamanujanGraphs §2.1.  
 Needed by 1 paper (not checked):
 
 - [Matthew Baker, June Huh, Mario Kummer, Oliver Lorscheid, *Lorentzian polynomials and matroids over triangular hyperfields Part 1: Topological aspects*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10043): as Stable polynomial (homogeneous with nonnegative coefficients and support exactly J; spaces S_J modulo positive scalars and variable rescalings)
@@ -975,7 +979,8 @@ Needed by 1 paper (not checked):
 The reduced mass of two bodies of positive masses m and m′ is μ = mm′/(m + m′) = (1/m + 1/m′)⁻¹, the mass of the equivalent one-body problem for their relative position. In Jacobi coordinates the j-th pair consists of body j and the cluster of bodies 0,…,j−1, giving μ_j = m_j M_{j−1}/M_j with M_j = m₀ + ⋯ + m_j.
 
 Built on: Jacobi coordinates.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [QuantumFoundations §9.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [QuantumFoundations §9.5 Coulomb wave functions and the hydrogen atom](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (same).  
+Status of the work: defined in QuantumFoundations §9.5.  
 Needed by 1 paper (not checked):
 
 - [Andrew Clarke, Jacques Fejoz, Marcel Guardia, *Why are inner planets not inclined?*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00151-z): as Reduced mass (j-th Jacobi pair: μ_j = m_j M_{j−1}/M_j)
@@ -985,7 +990,8 @@ Needed by 1 paper (not checked):
 Also: ΣX; relative reduced suspension; suspension of X/A.  
 For a pointed space (X,x₀) the reduced suspension is ΣX=X×[0,1]/(X×{0}∪X×{1}∪{x₀}×[0,1]) with the quotient topology, i.e. the smash product S¹∧X. For a pair (X,A) the relative version Σ(X,A)=X×[0,1]/(X×{0,1}∪A×[0,1]) collapses all three pieces to one basepoint. It is Σ(X/A) for nonempty A and Σ(X₊) (X with a disjoint basepoint) for A=∅, not the unreduced suspension.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AlgebraicTopology §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AlgebraicTopology §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [GeneralizedCohomology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [AlgebraicTopology §4.4 Pointed quotients and suspension](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AlgebraicTopology §4.8 Compact generation and the pointed adjunction](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower).  
+Status of the work: defined in AlgebraicTopology §4.4.  
 Needed by 1 paper (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Relative reduced suspension (relative version Σ(X,A) for locally compact pairs, including A=∅)

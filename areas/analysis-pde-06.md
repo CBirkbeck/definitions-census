@@ -179,7 +179,7 @@ Needed by 1 paper (not checked):
 Also: Bracket weight ⟨x⟩.  
 For z in R^n (or a normed space), ⟨z⟩=(1+|z|²)^{1/2}. It is smooth, at least 1 and comparable to 1+|z|, and is the standard weight in symbol and Sobolev estimates; the norm |z| must be specified when it is not Euclidean.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SemilinearWaveEquations §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [FourierRestrictionSpacesAndKdV §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups §Semiclassical conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups §Semiclassical conventions.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantitativeOrbitMethodAndMicrolocalAnalysisOnLieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Japanese bracket (scalar time ⟨t⟩ and mixed frequency (k,η) with |k|+|η| as the norm)
@@ -469,7 +469,7 @@ Needed by 1 paper (not checked):
 Also: KdV equation; Distributional solution of KdV; Weak solution of KdV.  
 The Korteweg–de Vries equation for a real q(t,x), x∈R or a circle, is ∂_tq=−∂_x³q+3∂_x(q²), i.e. q_t+q_xxx−6qq_x=0 for classical solutions. A distributional solution on I×R is a locally bounded measurable q with ∫∫q(∂_tφ+∂_x³φ)dxdt=3∫∫q²∂_xφ dxdt for all φ∈C_c^∞(I×R).
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourierRestrictionSpacesAndKdV §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [FourierRestrictionSpacesAndKdV §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [FormalConnectionsOpers §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FourierRestrictionSpacesAndKdV §Equations.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreia Chapouto, Rowan Killip, Monica Vişan, *Bounded solutions of KdV: Uniqueness and the loss of almost periodicity*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0035): as Korteweg–de Vries equation (real line, normalization q_t+q_xxx−6qq_x=0, divergence form); Distributional solution of KdV (bounded measurable distributional solutions on open time intervals)
@@ -663,7 +663,7 @@ Also: Null cone.
 In Minkowski space with light speed one, the future and past null cones from (T,X) are |x−X|=±(t−T) with ±(t−T)>0. Their timelike interiors replace equality by <, and a narrower timelike subcone has |x−X|<γ|t−T| with 0<γ<1 and a chosen time orientation.
 
 Built on: Minkowski space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LorentzianGeometry §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [LorentzianGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [SemilinearWaveEquations §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [LorentzianGeometry §1.2 Time cones and reverse inequalities](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (wider).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Light cone (open forward/backward cones and narrower subcones in R^{1+4})
@@ -686,7 +686,7 @@ Also: Limit-point condition; Weyl limit-point case.
 A singular endpoint of a formally self-adjoint second-order equation or 2×2 first-order system is in the limit-point case if for some (equivalently every) nonreal z the equation has, up to scalar multiples, only one solution square-integrable near that endpoint in the weighted sense of the equation; otherwise it is limit-circle. No boundary condition is imposed at a limit-point endpoint; for a canonical system on [0,∞) the condition is ∫₀^∞tr H(x)dx=∞.
 
 Built on: Canonical system.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [UnboundedOperators §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [UnboundedOperators §4.8 Singular differential expressions and endpoint domains (UO-D07)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Limit-point condition (general system: ∫tr(T(x,0)*A(x)T(x,0))dx=∞, canonical gauge ∫tr H=∞; half-line Schrödinger equations)
@@ -696,7 +696,8 @@ Needed by 1 paper (not checked):
 Also: Matrix cocycle; One-frequency cocycle; Quasiperiodic cocycle.  
 A linear cocycle over a map T:Ω→Ω is a pair (T,A) with A:Ω→M_m(C) (or GL(m,·)), acting as the skew product (x,v)↦(Tx,A(x)v) on Ω×C^m. Its iterates are A_n(x)=A(T^{n−1}x)⋯A(x), A_0=I, and A_{−n}(x)=A_n(T^{−n}x)^{−1} when T and A are invertible. One-frequency (quasiperiodic) cocycles have Ω=R/Z and Tx=x+α; regularity of A (measurable, continuous, analytic) is part of the data.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower); [SubadditiveAndMultiplicativeErgodicTheorems §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [SubadditiveAndMultiplicativeErgodicTheorems §4.1 Cocycles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SubadditiveAndMultiplicativeErgodicTheorems) (narrower).  
+Status of the work: defined in SubadditiveAndMultiplicativeErgodicTheorems §4.1.  
 Needed by 1 paper (not checked):
 
 - [Lingrui Ge, Svetlana Jitomirskaya, Jiangong You, Qi Zhou, *Multiplicative Jensen’s formula and quantitative global theory of one-frequency Schrödinger operators*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10019): as Linear cocycle (continuous matrix cocycles over the rotation x↦x+α on R/Z)
@@ -1038,7 +1039,8 @@ Needed by 1 paper (not checked):
 
 A nonzero projection p in a C*-algebra A is minimal when pAp=Cp. In a von Neumann algebra this is equivalent to saying that no projection q with 0<q<p exists.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [VonNeumannAlgebras §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §Layer 5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [VonNeumannAlgebras §Layer 3: Type I and finite-dimensional algebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Status of the work: defined in VonNeumannAlgebras (Layer 3).  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Minimal projection (von Neumann algebras)

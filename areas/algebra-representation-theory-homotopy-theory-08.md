@@ -31,7 +31,7 @@ Also: Geometric representation; Tits representation; Tits cone; Realization of W
 For a Coxeter system (W,S), a linear reflection representation is a faithful representation W→GL(V) on a finite-dimensional real vector space in which each s∈S acts as a linear reflection, together with a W-invariant open convex cone Ω (the interior of the Tits cone) on which W acts properly discontinuously with a closed polyhedral-cone fundamental chamber bounded by the reflection hyperplanes. Tits' geometric representation on R^S, with B(e_s,e_t)=−cos(π/m_st) and s acting by v↦v−2B(e_s,v)e_s (Tits cone taken in the dual), is the standard example; spherical, Euclidean and hyperbolic types recover reflection actions on a sphere, an affine space and a hyperbolic space.
 
 Built on: Real hyperbolic space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RootSystems §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower); [RootSystems §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower); [KacMoody §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [KacMoody §2.1 Simple reflections and the Weyl group as a Coxeter group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [KacMoody §2.2 Tits cone, dominant chamber and inversion sets](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Linear reflection representation of a Coxeter group (faithful reflection representations with invariant cone, in spherical, Euclidean and hyperbolic types)
@@ -52,7 +52,8 @@ Needed by 1 paper (not checked):
 
 For a local representation or Langlands parameter with a local epsilon factor and a fixed nontrivial additive character ψ, its local root number is ε(1/2,π,ψ)/|ε(1/2,π,ψ)|. In self-dual unitary settings this may be a sign, while in general it is a complex number of modulus one.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArtinRepresentations §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArtinRepresentations) (narrower); [ArtinRepresentations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArtinRepresentations) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ArtinRepresentations §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArtinRepresentations) (narrower).  
+Status of the work: defined in ArtinRepresentations §2.4.  
 Needed by 1 paper (not checked):
 
 - [Paul D. Nelson, *Quantum variance on quaternion algebras, III*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.3): as Local root number (unitary PGL₂ local representation, sign at finite places)
@@ -75,7 +76,7 @@ Also: Local system; ∞-categorical local system; Parametrized object; Local sys
 For a space A (viewed as an ∞-groupoid) and an ∞-category C, a C-valued local system on A is a functor A→C; its global sections are lim_A and its colimit colim_A plays the role of homology. A local system of modules over an algebra-valued local system R:A→Alg(C) assigns to each point a an R(a)-module with coherent transport; for A=BG a local system is an object with a coherent G-action.
 
 Built on: Spectrum with group action; Homotopy colimit; Module spectrum.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RefinedTraceMethods §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeneralizedCohomology §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tobias Barthel, Shachar Carmeli, Tomer M. Schlank, Lior Yanovski, *The Chromatic Fourier Transform*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.5): as Local system (local systems of objects and of modules over varying coefficients)
@@ -97,7 +98,7 @@ Also: Inverting a homotopy element; R[x^{-1}]; Telescope localization of a ring 
 For an E_n-ring spectrum R with n≥2 (or x central) and x∈π_kR, the localization R[x^{−1}] is the R-algebra universal among those in which x becomes invertible; its underlying spectrum is the telescope colim(R→Σ^{−k}R→Σ^{−2k}R→⋯) of multiplication by x, so π_*R[x^{−1}]=(π_*R)[x^{−1}]. It is again an E_n-ring (E∞ if R is).
 
 Built on: E-n ring spectrum; Telescope spectrum; Stable homotopy group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeneralizedCohomology §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeneralizedCohomology §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hood Chatham, Jeremy Hahn, Allen Yuan, *Wilson spaces, snaith constructions, and elliptic orientations*, Inventiones mathematicae 236 (2024), no. 1](https://doi.org/10.1007/s00222-024-01239-3): as Localization of a ring spectrum at a homotopy element (E_n-rings, n≥2, and E∞-rings)
@@ -118,7 +119,7 @@ Also: Short root; Long simple restricted root.
 In an irreducible reduced root system with a W-invariant inner product, either all roots have the same length or there are exactly two lengths; in the latter case (types B_n, C_n, F_4, G_2) the roots of greater length are long and the others short, and simple roots are classified accordingly. In a nonreduced system of type BC_n there are three root lengths and the convention must be stated.
 
 Built on: Restricted root system; Simple root.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RootSystems §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [RootSystems §6.2 Positive invariant forms and squared lengths](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems); [QuantumGroupsAtRootsOfUnity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumGroupsAtRootsOfUnity).  
 Needed by 1 paper (not checked):
 
 - [Olivier Guichard, Anna Wienhard, *Generalizing Lusztig’s total positivity*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01303-y): as Long root (restricted root systems, inner product from the Killing form; Θ the long simple roots)
@@ -152,7 +153,7 @@ Also: Lower central series; Descending central series.
 For a Lie algebra g (or a graded or dg Lie algebra), the lower central series is L¹g=g and L^{n+1}g=[g,L^n g], the span of brackets. Each term is an ideal (a dg ideal in the dg case), and the series is descending.
 
 Built on: Differential graded Lie algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ZagierConjecturePolylogarithms §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZagierConjecturePolylogarithms) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ZagierConjecturePolylogarithms §3.9 Hodge correlators](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ZagierConjecturePolylogarithms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Lower central series (ordinary and dg Lie algebras, indexed from L¹g=g)
@@ -162,7 +163,7 @@ Needed by 1 paper (not checked):
 Also: Unitriangular matrix.  
 A lower unitriangular matrix over a unital ring is a square matrix with all entries above the diagonal zero and every diagonal entry equal to one. In a block lower unitriangular matrix, the diagonal blocks are identity matrices and blocks above them vanish.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MatrixFactorizationsAndSparseElimination §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatrixFactorizationsAndSparseElimination) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [ArithmeticInterpolationDeterminants §3.2 Unitriangular row changes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticInterpolationDeterminants).  
 Needed by 1 paper (not checked):
 
 - [Olivier Brunat, Olivier Dudas, Jay Taylor, *Unitriangular shape of decomposition matrices of unipotent blocks*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.7): as Unitriangular matrix (square distinguished submatrix of a potentially rectangular decomposition matrix)
@@ -185,7 +186,8 @@ Also: Canonical basis of V^λ; Lower global basis; Global crystal basis; V^λ(R)
 For a symmetrizable Kac–Moody datum, Lusztig's canonical basis (equivalently Kashiwara's lower global basis) is a distinguished Z[q^{±1}]-basis of the integral form of U_q^−(g), characterized by bar-invariance and a triangularity (crystal) condition, whose non-zero images u↦u·v_λ form a basis of the integral form of each irreducible integrable highest weight module V_q(λ). Specializing at q=1 gives a basis of V^λ, whose real span V^λ(R) is a real form.
 
 Built on: Quantized enveloping algebra; Integrable highest weight module.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [KacMoodyPartII §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower); [KacMoodyPartII §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower); [KacMoodyPartII §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [KacMoodyPartII §5.1 Balanced triples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII) (narrower); [KacMoodyPartII §6.3 Bar-unitriangularity, integrality of the global basis, and Lusztig's normalization](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII); [KacMoodyPartII §6.4 The integral comparison with Lusztig's divided-power form](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoodyPartII).  
+Status of the work: defined in KacMoodyPartII §6.3.  
 Needed by 1 paper (not checked):
 
 - [Huanchen Bao, Xuhua He, *Product structure and regularity theorem for totally nonnegative flag varieties*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01256-2): as Canonical basis (specialization at q=1 in V^λ, used for a real form and a Euclidean norm)
@@ -274,7 +276,8 @@ Needed by 1 paper (not checked):
 Also: Local logarithm; p-adic matrix logarithm; Exponential chart; Cayley chart.  
 For a p-adic field F and a linear algebraic group G⊆GL_n, the series log g=Σ_{m≥1}(−1)^{m+1}(g−1)^m/m converges for g sufficiently close to 1 and gives a G-equivariant analytic isomorphism from a neighbourhood of 1 in G(F) onto a neighbourhood of 0 in g(F), inverse to the exponential. In character-expansion arguments it may be replaced by other equivariant charts such as the inverse Cayley transform g↦2(g−1)(g+1)^{−1}.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArithmeticGaloisRepresentations §5.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [ArithmeticGaloisRepresentations §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticGaloisRepresentations) (narrower); [HermitianFormsAndLattices §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [HermitianFormsAndLattices §2.5 Compactness, strong approximation and rescaling](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/HermitianFormsAndLattices) (narrower).  
+Status of the work: defined in HermitianFormsAndLattices §2.5.  
 Needed by 1 paper (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Local logarithm (inverse of the p-adic exponential on U_7 near 1, or the inverse Cayley chart)
@@ -295,7 +298,7 @@ Needed by 1 paper (not checked):
 
 For an irreducible representation π and a representation V in a setting where the quotient is π-isotypic, the maximal π-isotypic quotient is V divided by the intersection of kernels of all equivariant maps V→π. It is universal among π-isotypic quotients and, for admissible smooth representations with End_G(π)=C in the theta-correspondence setting, has the form π⊗M with M its multiplicity space.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MetaplecticAutomorphicForms §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [MetaplecticAutomorphicForms §3.4 Big theta module](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MetaplecticAutomorphicForms); [ExceptionalThetaCorrespondencesForG2 §2.5 Exceptional big and small theta modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2); [LocallyAnalyticDistributionsPartII §3.10 Microlocalisation preserves W-isotypic quotients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticDistributionsPartII).  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Maximal isotypic quotient (quotients of an ambient representation with a commuting second group action)
@@ -305,7 +308,8 @@ Needed by 1 paper (not checked):
 The maximal split central torus of a reductive k-group G is the largest k-split subtorus of its center. It is uniquely determined and its cocharacter space provides the central translation directions in the enlarged building over a local field.
 
 Built on: Cocharacter.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AdelicAlgebraicGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower); [ReductiveGroupsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [SmoothRepresentationsOfLocalGroups §SR.3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [AdelicAlgebraicGroups §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdelicAlgebraicGroups) (narrower).  
+Status of the work: defined in SmoothRepresentationsOfLocalGroups §SR.3.3.  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Maximal split central torus (centers of twisted Levi subgroups)
@@ -336,7 +340,7 @@ Needed by 1 paper (not checked):
 Also: Measurable family of Hilbert spaces.  
 A measurable field of Hilbert spaces over a measure space X is a family (H_x) of separable Hilbert spaces with a vector space M of sections such that x↦⟨s(x),t(x)⟩ is measurable for s,t∈M, any section whose inner products with all elements of M are measurable lies in M, and a countable subset of M is fibrewise dense. A field of bounded operators is measurable if it preserves measurable sections.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VonNeumannAlgebras §V4.0.Fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [OperatorAlgebraDynamics §D5.Fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Harris, Yoshiki Oshima, *On the asymptotic support of Plancherel measures for homogeneous spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0061): as Measurable field of Hilbert spaces (general)
@@ -357,7 +361,7 @@ Also: Quadratic differential; GMN differential.
 On a Riemann surface S, a meromorphic quadratic differential is a meromorphic section φ of K_S^{⊗2}; locally φ = f(z)dz² with f meromorphic, and under a coordinate change f(z) = g(w(z))·w′(z)². Its zeros and poles have orders. The input's case has only simple zeros and simple poles.
 
 Built on: Canonical bundle.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §3.16](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ArithmeticDynamics §3.16 Rational quadratic differentials on the complex plane](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Fabian Haiden, *3-d Calabi–Yau categories for Teichmüller theory*, Duke Mathematical Journal 173 (2024), no. 2](https://doi.org/10.1215/00127094-2023-0016): as Meromorphic quadratic differential (simple zeros and simple poles)
@@ -416,7 +420,7 @@ Also: Split minimal Kac–Moody group; Tits' constructive functor; Kac–Peterso
 For a Kac–Moody root datum D and a field k, Tits' (split, minimal) Kac–Moody group G_D(k) is the group generated by the torus T(k)=Y⊗k^× and root subgroups U_{±α_i}≅(k,+), i∈I, subject to Tits' relations, equivalently the value at k of Tits' constructive functor. It comes with a pinning x_i:k→U_{α_i}, y_i:k→U_{−α_i} such that upper and lower unitriangular matrices and diag(b,b^{−1})↦α_i^∨(b) define homomorphisms SL_2(k)→G, and with subgroups U^± generated by the positive (resp. negative) real root subgroups; for a finite-type datum that is the based root datum of a split reductive group it recovers the k-points of that group.
 
 Built on: Kac–Moody root datum.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [KacMoody §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [KacMoody §7.1 The minimal split Kac–Moody group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huanchen Bao, Xuhua He, *Product structure and regularity theorem for totally nonnegative flag varieties*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01256-2): as Minimal Kac–Moody group (over R (with complex points also used), pinned; U^± and an adjoint-type auxiliary group)
@@ -427,7 +431,8 @@ Also: Minimal double-coset representative; Shortest double coset representative;
 For a Coxeter group (or an extended affine Weyl group) W with standard parabolic subgroups W_I and W_J, each double coset W_I w W_J contains a unique element of minimal length, characterized as the element that is minimal in both W_I w and w W_J. For the extended affine Weyl group with I=J the finite Weyl group, the double coset W t_λ W depends only on the W-orbit of λ and its minimal element is written w_λ.
 
 Built on: Extended affine Weyl group; Weyl group.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ReductiveGroupsPartII §RG2.4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [CrystallineLocalGlobalCompatibilityCM §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineLocalGlobalCompatibilityCM) (narrower); [SmoothRepresentationsOfLocalGroups §SR.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (four readings). Places: [ReductiveGroupsPartII §RG2.4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Status of the work: defined in ReductiveGroupsPartII §RG2.4.2.  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Minimal double-coset representative (double cosets W t_λ W in the extended affine Weyl group)
@@ -574,7 +579,7 @@ Also: Vect_n; BGL_n; Pic; Vect_∞; Stack of vector bundles.
 Vect_n is the (pre)stack on schemes sending X to the groupoid (∞-groupoid) of rank-n finite locally free O_X-modules and their isomorphisms; Vect = ⊔_n Vect_n and Pic = Vect_1. Vect_n ≃ BGL_n = [*/GL_n] and Pic ≃ BG_m; the stabilization Vect_∞ = colim(Vect_0 → Vect_1 → ⋯) along E ↦ E ⊕ O carries a direct-sum multiplication and maps to rank-zero K-theory by E ↦ [E] − [O^n].
 
 Built on: Finite locally free sheaf; Quotient stack; Presheaf of spaces; Core of an ∞-category.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometry §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower); [ComplexComparisonPartII §C3.2c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [SchemeAndStackFoundations §1.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometry §7.3 Picard stack carriers and algebraic representability inputs](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower); [ComplexComparisonPartII §C3.2c Algebraicity of the coherent-sheaf stack](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider).  
 Needed by 1 paper (not checked):
 
 - [Toni Annala, Marc Hoyois, Ryomei Iwasa, *Algebraic cobordism and a Conner–Floyd isomorphism for algebraic K-theory*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1045): as Stack of vector bundles (presheaves of anima on schemes, with Pic under tensor product and Vect_∞ under direct sum)
@@ -678,7 +683,8 @@ Also: BMS filtration; Fil^*_BMS; Motivic filtration on TC⁻ and TP.
 For quasisyntomic rings A, the BMS filtrations on THH(A;Z_p), TC⁻(A;Z_p), TP(A;Z_p) (and on HH, HC⁻, HP relative to a perfectoid base) are the unique filtrations by quasisyntomic sheaves restricting on quasiregular semiperfectoid S to the double-speed Postnikov filtration τ_{≥2n} (these theories being even there). The graded pieces are described by Nygaard-completed prismatic cohomology with Breuil–Kisin twists, e.g. gr^n TP(A;Z_p) ≃ \hat Δ_A{n}[2n].
 
 Built on: Topological Hochschild homology; Quasisyntomic ring; Negative cyclic homology; Filtered object in a stable infinity-category; Connective cover; Sheaf of spectra.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AInfCohomology §AI.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower); [PrismaticCohomologyPartIII §7.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomologyPartIII) (narrower); [RefinedTraceMethods §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [RefinedTraceMethods §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [RefinedTraceMethods §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (wider); [RefinedTraceMethods §Negative and periodic cyclic homology from derived de Rham.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [RefinedTraceMethods §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
+Status of the work: defined in RefinedTraceMethods §6.5.  
 Needed by 1 paper (not checked):
 
 - [Baptiste Morin, *Topological Hochschild homology and zeta values*, Duke Mathematical Journal 173 (2024), no. 13](https://doi.org/10.1215/00127094-2023-0067): as BMS filtration (THH, TP, TC⁻ and HH, HP, HC⁻ relative to R, p-completed, with gr^n HH = (LΛ^n L)^∧_p[n])
@@ -969,7 +975,7 @@ Also: Noncocompact lattice.
 A nonuniform lattice in a locally compact group G is a lattice Γ whose quotient G/Γ is noncompact. Thus it has finite covolume but is not a uniform lattice.
 
 Built on: Lattice in a locally compact group; Uniform lattice.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [VonNeumannAlgebras §Layer 9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [BallQuotientsAndComplexHyperbolicLattices §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BallQuotientsAndComplexHyperbolicLattices) (narrower).  
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it (four readings). Places: [VonNeumannAlgebras §Layer 9: Lattice modules and discrete series](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras).  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Nonuniform lattice (lattices in semisimple real groups)
@@ -1050,7 +1056,8 @@ Also: G-oper; Regular oper; Unramified oper; Drinfeld–Sokolov oper.
 For a reductive group H with Borel subgroup B and a smooth curve, formal disc D or punctured disc D^×, an H-oper is a triple of an H-torsor, a connection on it and a B-reduction such that the connection is in maximal transverse position: modulo b its one-form lies in the open B-orbit of Σ_i f_i, the elements of (g^{−1}+b)/b with nonzero component on every negative simple root space. With a coordinate t and a pinning this is the Drinfeld–Sokolov space of gauge classes of ∂_t+Σ_i f_i+v(t), v∈b((t)) (resp. b[[t]]), modulo N((t)) (resp. N[[t]]); an oper on D^× is regular if it extends to D, so Op^reg=Op(D)⊂Op(D^×).
 
 Built on: Principal connection; Parabolic subgroup of a reductive algebraic group; Ind-scheme.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [FormalConnectionsOpers §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [FormalConnectionsOpers §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [FormalConnectionsOpers §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [FormalConnectionsOpers §4.1 Intrinsic opers (F4.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [FormalConnectionsOpers §4.4 Regular and punctured opers; central isogenies (F4.4)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower).  
+Status of the work: defined in FormalConnectionsOpers §4.1.  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Oper (Ĝ-opers on the formal and punctured formal disc, Drinfeld–Sokolov description); Regular oper (regular opers: opers on D^× extending to D, a closed subscheme)
@@ -1097,7 +1104,8 @@ Also: Injectivity radius.
 For an effective properly discontinuous isometric action of a discrete group Λ on a simply connected complete nonpositively curved manifold X, the orbifold injectivity radius at the image of x is ½ inf_{γ∈Λ\{1}}d(x,γx). The infimum of the empty set is +∞, and the value is zero at points with nontrivial stabilizer.
 
 Built on: Locally symmetric orbifold.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [RealSemisimpleLieGroups §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [RealSemisimpleLieGroups §5.6 Quotients by discrete subgroups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Status of the work: defined in RealSemisimpleLieGroups §5.6.  
 Needed by 1 paper (not checked):
 
 - [Mikolaj Fraczyk, Tsachik Gelander, *Infinite volume and infinite injectivity radius*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.6): as Injectivity radius (Λ\X for a noncompact symmetric space)

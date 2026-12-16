@@ -7,7 +7,8 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Dehn filling along a torus boundary component of a 3-manifold attaches a solid torus so that its meridian maps to a chosen unoriented primitive slope in H₁(T²,Z). For a cusped manifold first truncate the selected cusp ends; boundary components not selected remain unfilled.
 
 Built on: Torus cusp.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GeometricTopology §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [GraphManifolds §1.4 Dehn filling as gluing](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphManifolds) (same).  
+Status of the work: defined in GraphManifolds §1.4.  
 Needed by 1 paper (not checked):
 
 - [Uri Bader, David Fisher, Nicholas Miller, Matthew Stover, *Arithmeticity, superrigidity, and totally geodesic submanifolds*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.4): as Dehn filling on torus cusps (torus cusps of a hyperbolic 3-manifold)
@@ -17,7 +18,7 @@ Needed by 1 paper (not checked):
 A del Pezzo surface over a field k is a smooth projective geometrically integral surface X whose anticanonical bundle ω_X^{−1} is ample; its degree is d=K_X², with 1≤d≤9. Over k̄ it is P^1×P^1 or the blow-up of P² in 9−d points in general position; degree-4 del Pezzo surfaces are the smooth complete intersections of two quadrics in P^4.
 
 Built on: Ample line bundle.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [RealSurfacePeriodIndex §7.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [RealSurfacePeriodIndex §7.12 Degree-four del Pezzo surfaces are intersections of two quadrics](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Zhiyu Tian, *Local-global principle and integral Tate conjecture for certain varieties*, Journal of the American Mathematical Society 38 (2025), no. 3](https://doi.org/10.1090/jams/1054): as Del Pezzo surface (degree d, in particular degree 4)
@@ -49,7 +50,8 @@ Needed by 1 paper (not checked):
 A subvariety X of an abelian variety with a specified nonnegative canonical height ĥ has dense small points if, for every ε>0, the points x∈X(K̄) with ĥ(x)<ε are Zariski dense in X. For the canonical heights attached to symmetric ample line bundles over a fixed polarized field, this property is unchanged upon replacing the ample bundle by another one with mutually comparable heights.
 
 Built on: Néron–Tate height; Zariski closure.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [HeightsRationalPointsAndObstructionsPartII §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructionsPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [HeightsRationalPointsAndObstructionsPartII §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructionsPartII) (narrower).  
+Status of the work: defined in HeightsRationalPointsAndObstructionsPartII §7.3.  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, Xinyi Yuan, *Geometric Bogomolov conjecture in arbitrary characteristics*, Inventiones Mathematicae (2022)](https://link.springer.com/journal/222/volumes-and-issues/229-2): as Dense small points (canonical point heights over a polarized geometric function field)
@@ -59,7 +61,8 @@ Needed by 1 paper (not checked):
 An irreducible smooth representation of a reductive group over a nonarchimedean local field has depth zero if it has nonzero vectors fixed by G_(x,0+), the pro-unipotent radical of a parahoric at some point x of the Bruhat–Tits building. More generally depth is the infimum of r≥0 for which some G_(x,r+)-fixed vector is nonzero. For the depth-zero cuspidal constructions one uses a suitable maximal parahoric and its finite reductive quotient.
 
 Built on: Bruhat–Tits building; Parahoric subgroup; Smooth representation.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [LocalFactorsOfTwistsAndTypes §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/LocalFactorsOfTwistsAndTypes) (narrower); [FiniteReductiveGroups §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/FiniteReductiveGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [LocalFactorsOfTwistsAndTypes §2.1 Depth-zero representations and Jacquet modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/LocalFactorsOfTwistsAndTypes) (same).  
+Status of the work: defined in LocalFactorsOfTwistsAndTypes §2.1.  
 Needed by 1 paper (not checked):
 
 - [Jaime Lust and Shaun Stevens, *On depth zero L-packets for classical groups*, Proceedings of the London Mathematical Society 121 (2020), 1083–1120](https://arxiv.org/abs/1611.08421): as Depth-zero representation (classical cuspidals with J_L^1-fixed vectors at maximal parahorics)
@@ -113,7 +116,8 @@ Also: V^{Rla}; Solid locally analytic vectors.
 For a compact p-adic Lie group G and an object V of the derived category of solid Q_p-linear G-representations, V^{Rla}:=RΓ(G,V⊗^L_{Q_p,■}C^{la}(G,Q_p)_{⋆1}), with G acting diagonally (on locally analytic functions by the left regular action) and group cohomology taken in solid modules. For a Banach representation V one has V⊗C^{la}(G,Q_p)=C^{la}(G,V) and H^0(V^{Rla})=V^{la}; V is derived locally analytic when V^{Rla}→V is an isomorphism.
 
 Built on: Locally analytic vector; Solid vector space; Continuous group cohomology; Locally analytic function; p-adic Lie group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LocallyAnalyticRepresentationsOfLocalGroups §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower); [CompletedCohomologyPartII §F.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyPartII) (narrower); [LocallyAnalyticRepresentationsOfLocalGroups §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [LocallyAnalyticRepresentationsOfLocalGroups §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticRepresentationsOfLocalGroups) (wider); [RationalAnalyticPrismatization §10.3 The groups G_r, G^la and locally analytic representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalAnalyticPrismatization).  
+Status of the work: defined in LocallyAnalyticRepresentationsOfLocalGroups §3.8.  
 Needed by 1 paper (not checked):
 
 - [Juan Rodríguez Camargo, *Locally analytic completed cohomology*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1077): as Derived locally analytic vectors (functor on the derived category of solid G-representations, Rep^la_K(G))
@@ -290,7 +294,7 @@ Needed by 1 paper (not checked):
 Also: Interval discrepancy; Kolmogorov discrepancy.  
 For two probability measures μ,ν on a measurable space and a specified family C of measurable test sets, their C-discrepancy is sup_(A∈C)|μ(A)−ν(A)|. On the real line the interval discrepancy uses all intervals, while the Kolmogorov distance uses initial intervals (−∞,t]; on [0,∞) these become [0,t]. The test family and endpoint convention are part of the definition, especially in the presence of atoms.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticStatisticsPartVIII §Kolmogorov distance](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower); [ProbabilisticAndMetricNumberTheory §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticStatisticsPartVIII §Kolmogorov distance](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVIII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Lipnowski and Jacob Tsimerman, *How large is A_g(F_q)?*, Duke Mathematical Journal (2018)](https://www.math.toronto.edu/jacobt/): as Discrepancy of probability measures (probability measures on [0,∞); interval versus initial-interval convention unresolved)
@@ -301,7 +305,7 @@ Also: Hypersurface discriminant locus.
 In the parameter space of degree-d homogeneous forms in n+1 variables, the discriminant locus is the reduced closed locus whose geometric points define singular projective hypersurfaces. It is the image of the projective incidence locus f=partial f/partial x_0=...=partial f/partial x_n=0 in parameter space times projective space; a scheme-theoretic discriminant divisor or equation requires an additional multiplicity convention.
 
 Built on: Complete intersection subscheme; Projective space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LefschetzPencilsAndVanishingCycles §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [MordellLawrenceVenkateshPartII §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Brian Lawrence, Akshay Venkatesh, *Diophantine problems and p-adic period mappings*, Inventiones mathematicae 221 (2020)](https://arxiv.org/abs/1807.02721): as Discriminant locus (forms defining nonsmooth projective hypersurfaces, including residue characteristics)
@@ -320,7 +324,8 @@ Needed by 1 paper (not checked):
 Also: projective distance; sine of the largest principal angle; gap between subspaces; d(x,v).  
 On Euclidean R^d, for lines Ru, Rw put d(Ru,Rw)=|u∧w|/(|u||w|), the sine of their angle. For subspaces x, y with dim x ≤ dim y, d(x,y)=d(y,x)=max over lines x′⊂x of min over lines y′⊂y of d(x′,y′), which equals ‖P_{y^⊥}|_x‖, the sine of the largest principal angle between x and y. It vanishes exactly when x⊂y, and restricted to one Grassmannian it is a metric (the gap ‖P_x−P_y‖).
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PrincipalAngles §PA-C09](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/PrincipalAngles) (narrower); [PrincipalAngles §PA-C08](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/PrincipalAngles) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [PrincipalAngles §PA-C09 — Directed projection gap.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/PrincipalAngles) (wider).  
+Status of the work: defined in PrincipalAngles §PA-C09.  
 Needed by 1 paper (not checked):
 
 - [Nicolas de Saxcé, *Rational approximations to linear subspaces*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.2): as Distance between linear subspaces (subspaces of R^d of arbitrary dimensions, via exterior-product norms)
@@ -340,7 +345,8 @@ Needed by 1 paper (not checked):
 Also: Positive torus monoid.  
 Fix a split reductive group over a discretely valued field, a split maximal torus T, and positive roots. The valuation cocharacter v(t) is defined by ⟨χ,v(t)⟩=v(χ(t)); the dominant monoid consists of t with ⟨α,v(t)⟩≥0 for every positive simple root, and strict dominance requires all these inequalities to be positive.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [LocallyAnalyticDistributions §4.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticDistributions) (narrower); [ReductiveGroupsPartII §RG2.4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [PotentialAutomorphyInfrastructure §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PotentialAutomorphyInfrastructure) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [LocallyAnalyticDistributions §Positive torus monoids and spanning](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LocallyAnalyticDistributions) (narrower).  
+Status of the work: defined in LocallyAnalyticDistributions.  
 Needed by 1 paper (not checked):
 
 - [George Boxer, Vincent Pilloni, *Higher Hida theory for Siegel modular forms*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/244-1): as Positive torus monoid (GSp_2g dominant and strictly dominant valuation cones and w-conjugates)
@@ -395,7 +401,8 @@ Needed by 1 paper (not checked):
 Fix dual based root data for G and its Langlands dual. The standard Levi subgroup of G specified by a subset of its simple roots has dual Levi the standard Levi in the dual group specified by the corresponding simple coroots. For a nonstandard Levi this defines a dual conjugacy class; rational descent and the pinned Galois action must be retained for an L-Levi.
 
 Built on: Langlands dual group; Abstract root datum of a reductive group; L-group.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ReductiveGroupsPartII §RG2.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ReductiveGroupsPartII §RG2.5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Status of the work: defined in ReductiveGroupsPartII §RG2.5.2.  
 Needed by 1 paper (not checked):
 
 - [David Treumann and Akshay Venkatesh, *Functoriality, Smith theory, and the Brauer homomorphism*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p04): as Dual Levi subgroup (standard dual Levi from the selected parabolic and based datum)
@@ -416,7 +423,7 @@ Needed by 1 paper (not checked):
 Also: effective Vinogradov bound; effectively computable implied constant.  
 For functions f,g on a common domain and parameters ν, f≪_ν g (f=O_ν(g)) holds effectively if there is a constant C_ν>0, depending only on ν and effectively computable (an algorithm produces a valid bound for C_ν from ν), with |f|≤C_ν|g| on the stated range; f≍_ν g means f≪_ν g and g≪_ν f. Effectivity is a property of the constant, formalized for instance by a computable function from (discrete or rational) parameters to rational bounds.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EffectiveClassNumbers §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EffectiveClassNumbers) (narrower); [ConformalMappingPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [AnalyticNumberTheoryPartI §0.34](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticNumberTheoryPartI); [SieveMethodsAndPrimePatterns §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SieveMethodsAndPrimePatterns); [EffectiveClassNumbers §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EffectiveClassNumbers).  
 Needed by 1 paper (not checked):
 
 - [Robert J. Lemke Oliver, Jesse Thorner, Asif Zaman, *An approximate form of Artin’s holomorphy conjecture and non-vanishing of Artin \(L\)-functions*, Inventiones mathematicae 235 (2024), no. 3](https://doi.org/10.1007/s00222-023-01232-2): as Effective asymptotic bound (implied constants and exceptional-set bounds depending on parameters ν)
@@ -437,7 +444,8 @@ Needed by 1 paper (not checked):
 For a Hecke algebra H acting on automorphic forms, fix an Eisenstein eigencharacter or a family of Eisenstein eigencharacters, encoded by a homomorphism rho_Eis:H to A; the corresponding Eisenstein ideal is ker(rho_Eis). The Eisenstein data come from parabolic induction on a proper Levi and include the chosen level and character parameters; if one instead uses a quotient such as a cuspidal Hecke algebra, its Eisenstein ideal is the image of these relations. In the rank-one function-field setting a family can be encoded by the constant-term map to the group algebra of torus bundle classes.
 
 Built on: Spherical Hecke algebra; Satake transform; Picard stack.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GlobalShtukasAndFunctionFieldLanglands §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower); [CompletedCohomologyAndLocalGlobalCompatibility §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompletedCohomologyAndLocalGlobalCompatibility) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [GlobalShtukasAndFunctionFieldLanglands §3.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (same); [AutomorphicCongruences §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences) (narrower); [EisensteinIdealAndRationalTorsion §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EisensteinIdealAndRationalTorsion) (narrower).  
+Status of the work: defined in GlobalShtukasAndFunctionFieldLanglands §3.9.  
 Needed by 1 paper (not checked):
 
 - [Zhiwei Yun, Wei Zhang, *Shtukas and the Taylor expansion of L-functions (II)*, Annals of Mathematics 189 (2019), no. 2](https://annals.math.princeton.edu/2019/189-2/p02): as Eisenstein ideal (Kernel of the rational Satake map followed by divisor-to-line-bundle class Q[Div(X minus Sigma)] to Q[Pic_X(k)])
@@ -551,7 +559,8 @@ Also: Kappa character.
 For matching regular elements in an endoscopic correspondence with centralizer torus T, the endoscopic semisimple element supplies a component in the Galois-fixed dual torus. Tate–Nakayama duality evaluates this component against H^1(F,T) to give a character kappa, which is restricted to the stable-orbit kernel when summing rational orbits. Its convention follows the chosen endoscopic element, so inversion of that element inverts the character.
 
 Built on: Endoscopic datum; Endoscopic matching; Tate–Nakayama isomorphism; Stable orbit invariant.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §1.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [EndoscopicTransferAndUnitaryTraceComparison §1.17 Centralizers, stable classes and matching for unitary Lie algebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
+Status of the work: defined in EndoscopicTransferAndUnitaryTraceComparison §1.17.  
 Needed by 1 paper (not checked):
 
 - [Spencer Leslie, *The endoscopic fundamental lemma for unitary Friedberg–Jacquet periods*, Annals of Mathematics 201 (2025), no. 3](https://annals.math.princeton.edu/2025/201-3/p01): as Endoscopic character (unitary ordered blocks: trivial on a-factors and sign on b-factors)
@@ -595,7 +604,7 @@ Needed by 1 paper (not checked):
 For a group scheme A acting on a space Y, the equivariant derived category is the derived category of sheaves on the quotient stack [Y/A], equivalently sheaf complexes with coherent descent along the simplicial action groupoid. Constructible, bounded and adic variants impose their conditions on the atlas, and proalgebraic actions use compatible finite-level or quotient-stack models.
 
 Built on: Derived category; Algebraic stack; Adic coefficient complex.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GlobalShtukasAndFunctionFieldLanglands §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower); [SheafTheoreticSmithTheory §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower); [GlobalShtukasAndFunctionFieldLanglands §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GlobalShtukasAndFunctionFieldLanglands §1.4 ℓ-adic sheaves on stacks of finite type](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalShtukasAndFunctionFieldLanglands) (narrower); [SheafTheoreticSmithTheory §0.3 Equivariant and ind-constructible derived categories](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafTheoreticSmithTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tony Feng, Appendix A jointly with Gus Lonergan, *Smith theory and cyclic base change functoriality*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34): as Equivariant derived category (algebraic or proalgebraic actions with constructible étale coefficients)
@@ -636,7 +645,7 @@ Needed by 1 paper (not checked):
 For a Galois representation T and a specified family of finite abelian extensions K(m), an Euler system is a collection of cohomology classes c_m whose corestrictions satisfy cor(c_(mℓ))=P_ℓ(Frob_ℓ^(-1))c_m at newly adjoined eligible primes, and the prescribed identity relation at already present primes. The cohomological degree, ramification set, Euler polynomial, Frobenius convention and allowed indices are part of the definition; classes may be linear maps from a fixed source by applying the relation pointwise.
 
 Built on: Galois representation; Corestriction in group cohomology; Frobenius polynomial.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [EulerSystemsAndKolyvaginSystems §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EulerSystemsAndKolyvaginSystems) (narrower); [AutomorphicCongruences §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AutomorphicCongruences) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EulerSystemsAndKolyvaginSystems §2.2 The module of Euler systems](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EulerSystemsAndKolyvaginSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kentaro Nakamura, *Zeta morphisms for rank two universal deformations*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/234-1): as Euler system (linear-map-valued cyclotomic Euler system for universal rank-two deformations)
@@ -767,7 +776,7 @@ Needed by 1 paper (not checked):
 For a split connected reductive group with maximal torus T, its extended affine Weyl group is X_*(T)⋊W, acting on X_*(T)⊗R by translations and the finite Weyl action. The affine Weyl subgroup uses the coroot lattice instead of X_*(T), so central translations remain in the extended group. In a dual weight-space convention one uses X^*(T) and roots; a p-dot action rescales translations by p and conjugates the action by a chosen Weyl-vector shift.
 
 Built on: Abstract root datum of a reductive group; Affine Weyl group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroupsPartII §RG2.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [SmoothRepresentationsOfLocalGroups §SR.1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [ReductiveGroupsPartII §Decompositions for `GL_n`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §RG2.4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ReductiveGroupsPartII §RG2.4.1 the Iwahori–Weyl group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII); [FormalConnectionsOpers §3A.3 Normalizer and the full translation lattice (F3A.3)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers).  
 Needed by 1 paper (not checked):
 
 - [Daniel Le, Bao V. Le Hung, Brandon Levin, Stefano Morra, *Local models for Galois deformation rings and applications*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-3): as Extended affine Weyl group (GL_n with full Z^n translations and p-dot action)
@@ -789,7 +798,8 @@ Also: Extended pure inner form.
 In the B(G) formulation, an extended pure inner twist of G is inner-twist data refined by a basic G-isocrystal class, retaining its descent data rather than only the resulting inner form. For a representative b in G(F_breve), its associated group is J_b(R)={g∈G(R tensor_F F_breve):g b=b sigma(g)}, with the natural F-structure; for basic b this is an inner form of G.
 
 Built on: Inner form; Kottwitz set; Isocrystal.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [BunGAndNewtonStrata §1.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (narrower); [AdmissiblePairsAndPadicHodgeStructures §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdmissiblePairsAndPadicHodgeStructures) (narrower); [EndoscopicTransferAndUnitaryTraceComparison §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [EndoscopicTransferAndUnitaryTraceComparison §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [BunGAndNewtonStrata §1.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BunGAndNewtonStrata) (narrower).  
+Status of the work: defined in EndoscopicTransferAndUnitaryTraceComparison §7.5.  
 Needed by 1 paper (not checked):
 
 - [David Hansen, *Excursion operators and the stable Bernstein center*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/D7BB6DF57326F5ED06ABCA47A3819432): as Extended pure inner form (basic unramified-isocrystal presentation via J_b)
@@ -799,7 +809,8 @@ Needed by 1 paper (not checked):
 Also: Outer epimorphism.  
 An exterior epimorphism from a group Π to G is the orbit of a surjective homomorphism Π→G under postcomposition by inner automorphisms of G. For a free group with fixed ordered basis this is a generating tuple modulo simultaneous conjugation.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
+Status of the work: defined in InverseGaloisAndArithmeticFundamentalGroups §IG.3.2.  
 Needed by 1 paper (not checked):
 
 - [William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples*, Annals of Mathematics 199 (2024), no. 1](https://annals.math.princeton.edu/2024/199-1/p05): as Exterior epimorphism (generating pairs modulo simultaneous target conjugation)
@@ -820,7 +831,7 @@ Also: F-isocrystal with coefficient field; F-isocrystal with algebraically close
 In a K-linear category of convergent or overconvergent F-isocrystals, an object with coefficients in a finite extension L/K is an object M with a unital K-algebra action L→End(M), and morphisms commute with that action. Extension to L′ uses M⊗_L L′; for an algebraic extension Ω/K use the filtered 2-colimit over finite intermediate fields, so objects and morphisms descend to some finite coefficient field.
 
 Built on: Convergent F-isocrystal; Overconvergent F-isocrystal.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PadicDifferentialEquationsAndRigidCohomologyPartII §MS.6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomologyPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PadicDifferentialEquationsAndRigidCohomologyPartII §MS.6.5 Overconvergent F-isocrystals with coefficients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nobuo Tsuzuki, *Minimal slope conjecture of F-isocrystals*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/231-1): as F-isocrystal with coefficient field (finite coefficient extension; convergent and overconvergent categories); F-isocrystal with algebraically closed coefficients (algebraic closure as a filtered 2-colimit of finite coefficient extensions)
@@ -854,7 +865,7 @@ Also: Fano scheme.
 For a projective subscheme X⊂P^n, the Fano scheme F_r(X) is the closed subscheme of Gr(r+1,n+1) representing projective r-planes contained scheme-theoretically in X. Its scheme structure is defined by restriction of the equations of X to the universal subbundle; for quadrics these require the restricted quadratic forms to vanish.
 
 Built on: Pencil of quadrics.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArithmeticStatisticsPartII §1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartII) (narrower); [ArithmeticStatisticsPartVII §Ogr smooth projective](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartVII) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [ArithmeticStatisticsPartII §1.12](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticStatisticsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Manjul Bhargava, Benedict H. Gross, Xiaoheng Wang, appendix by Tim Dokchitser and Vladimir Dokchitser, *A positive proportion of locally soluble hyperelliptic curves over Q have no point over any odd degree extension*, Journal of the American Mathematical Society (2017)](https://collaborate.princeton.edu/en/publications/a-positive-proportion-of-locally-soluble-hyperelliptic-curves-ove/): as Fano scheme ((g−1)-planes in a smooth intersection of two quadrics)
@@ -908,7 +919,8 @@ Needed by 1 paper (not checked):
 For an algebraic object X over an algebraically closed extension Ω/k, its field of moduli relative to Ω/k is the fixed field of automorphisms σ∈Aut(Ω/k) for which the conjugate X^σ is isomorphic to X with all specified structures. In a coarse-moduli setting it is the residue field of the corresponding geometric isomorphism class under the usual descent hypotheses, and need not itself be a field of definition.
 
 Built on: Galois conjugate of an algebraic object; Field of definition; Coarse moduli space of curves.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [PELModuli §M6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower); [BelyiMaps §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [InverseGaloisAndArithmeticFundamentalGroups §IG.3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower); [HyperellipticCurves §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperellipticCurves) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [PELModuli §M6.6 Field of moduli](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PELModuli) (narrower); [BelyiMaps §11.3 The field of moduli](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower).  
+Status of the work: defined in PELModuli §M6.6.  
 Needed by 1 paper (not checked):
 
 - [Jacob Tsimerman, *The André-Oort conjecture for A_g*, Annals of Mathematics 187 (2018), no. 2](https://annals.math.princeton.edu/2018/187-2/p02): as Field of moduli (polarized abelian varieties over Q̄; the CM embedding is not automatically marked)
@@ -982,7 +994,8 @@ Also: Finite étale descent obstruction locus.
 The finite descent locus of a variety is the set of adelic points surviving every torsor under a finite group scheme: for each such torsor some twist over the ground field has an adelic point mapping to the given one. In the finite étale version use finite étale torsors, and at archimedean places one may use connected components to define the modified locus.
 
 Built on: Finite étale torsor; Modified adelic point; Twist of a torsor.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GaloisSectionsPadicPeriodMaps §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisSectionsPadicPeriodMaps) (narrower); [HeightsRationalPointsAndObstructions §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [GaloisSectionsPadicPeriodMaps §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaloisSectionsPadicPeriodMaps) (same); [HeightsRationalPointsAndObstructions §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (wider).  
+Status of the work: defined in GaloisSectionsPadicPeriodMaps §0.4.  
 Needed by 1 paper (not checked):
 
 - [L. Alexander Betts, Jakob Stix, *Galois sections and p-adic period mappings*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.2): as Finite descent locus (modified adelic points of a proper curve)
@@ -1058,7 +1071,8 @@ Needed by 1 paper (not checked):
 For a p-adic space or complex with commuting compact Hecke operators admitting slope decompositions, its finite-slope part is assembled from the finite-slope spectral pieces, on which the selected operators have nonzero eigenvalues, with the prescribed limit topology. For a contracting torus monoid one takes simultaneous finite slope so that its action extends to the torus group; in a Jacquet-type construction this is applied after invariants or derived invariants under a compact open unipotent subgroup. The analytic slope construction, its topology, and the derived enhancement are part of the definition and cannot in general be replaced by unrestricted algebraic localization.
 
 Built on: Spherical Hecke algebra; Locally analytic vector.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [PadicFamiliesPartII §7.1b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamiliesPartII) (narrower); [OverconvergentAutomorphicForms §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OverconvergentAutomorphicForms) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [PadicFamiliesPartII §7.1b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicFamiliesPartII) (same); [OverconvergentAutomorphicForms §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OverconvergentAutomorphicForms) (narrower); [ModularityAndLanglandsExtensions §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularityAndLanglandsExtensions) (narrower).  
+Status of the work: defined in PadicFamiliesPartII §7.1b.  
 Needed by 1 paper (not checked):
 
 - [George Boxer, Frank Calegari, Toby Gee and Vincent Pilloni, *Modularity theorems for abelian surfaces*, arXiv:2502.20645](https://arxiv.org/abs/2502.20645): as Finite-slope part (Lambda-smooth B(Q_p)-complexes, contracting T^+ and compact unipotent invariants)
@@ -1078,7 +1092,7 @@ Needed by 1 paper (not checked):
 Also: Quasi-unital algebra.  
 An associative algebra R, not required to have an identity, is firm if its multiplication map R⊗_R R→R is an isomorphism. A left R-module M is firm if the action map R⊗_R M→M is an isomorphism; this is the smooth-module convention used for such an algebra.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [ExoticMonoidalStructuresAndAbstractAutomorphicity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExoticMonoidalStructuresAndAbstractAutomorphicity) (narrower); [PerfectoidSpaces §P0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ExoticMonoidalStructuresAndAbstractAutomorphicity §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExoticMonoidalStructuresAndAbstractAutomorphicity) (narrower); [ExoticMonoidalStructuresAndAbstractAutomorphicity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExoticMonoidalStructuresAndAbstractAutomorphicity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gal Dor, *Exotic Monoidal Structures and Abstractly Automorphic Representations for GL(2)*, Forum of Mathematics, Pi (2023)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/90D8AB5A81D5A4AA0B008C3B0CFC8878): as Quasi-unital algebra (possibly nonunital quasi-unital algebra and its smooth/firm modules)

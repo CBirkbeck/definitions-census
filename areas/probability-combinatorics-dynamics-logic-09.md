@@ -7,7 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: abelian differential; meromorphic 1-form; holomorphic differential.  
 A meromorphic differential on a Riemann surface is a meromorphic section of the holomorphic cotangent bundle: locally f(z)dz with f meromorphic, coefficients transforming by f₁(z₁)=f₂(z₂)·dz₂/dz₁ on overlaps. Its order at a point is the order of f there; holomorphic differentials (of the first kind) have no poles.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ModularForms §10B](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularForms) (narrower); [AlgebraicCurves §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicCurves) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [ModularForms §10B Compact-Riemann-surface cohomology](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularForms); [PrincipalPartsOfVectorValuedModularForms §3.1 Dual weight and finite constant-term pairing](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrincipalPartsOfVectorValuedModularForms).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Meromorphic differential (compact Riemann surfaces)
@@ -272,7 +272,7 @@ Needed by 1 paper (not checked):
 Also: Multilinear polynomial; Square-free polynomial.  
 A polynomial in variables x₁, …, x_n is multiaffine if each variable has degree at most one in every monomial with nonzero coefficient. Equivalently it is a linear combination of the square-free monomials x^S = ∏_{i∈S} x_i, S ⊆ [n].
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ArithmeticLocallySymmetricSpacesPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpacesPartII) (narrower).  
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it (three readings). Places: [DecisionTreeComplexity §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DecisionTreeComplexity); [ArithmeticLocallySymmetricSpacesPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpacesPartII); [RamanujanGraphs §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RamanujanGraphs).  
 Needed by 1 paper (not checked):
 
 - [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.4): as Multiaffine polynomial (general)
@@ -376,7 +376,7 @@ Needed by 1 paper (not checked):
 Also: Čech nerve; nerve of a family of sets.  
 The nerve of a family 𝒰=(U_i)_{i∈I} of subsets of a space is the abstract simplicial complex with vertex set {i: U_i≠∅} whose simplices are the finite nonempty J⊆I with ⋂_{j∈J}U_j≠∅. For Čech cochains one also uses the ordered version, whose n-simplices are the tuples (i₀,…,i_n), repetitions allowed, with nonempty common intersection.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TopologicalDataAnalysis §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalDataAnalysis) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [TopologicalDataAnalysis §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalDataAnalysis) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Nerve of a cover (open covers, with the ordered (repetitions allowed) model for cochains)
@@ -387,7 +387,7 @@ Also: homogeneous Neumann condition; Neumann eigenvalue problem; natural boundar
 A function u on a domain Ω⊆ℝⁿ with C¹ boundary satisfies the homogeneous Neumann boundary condition if its outward normal derivative vanishes: ∂_nu=∇u·n=0 on ∂Ω. The Neumann eigenvalue problem is −Δu=λu in Ω with ∂_nu=0; its weak form asks for u∈H¹(Ω) with ∫∇u·∇v=λ∫uv for all v∈H¹(Ω). Constants are Neumann eigenfunctions with λ=0.
 
 Built on: Domain with smooth boundary.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [PDE §4.6 Mixed and Neumann spectra (D21)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [PDE §4.5 Mixed and Neumann problems (D20)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [GeneralEllipticBoundaryProblems §Layer 8: Neumann, Robin and oblique derivative problems](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralEllipticBoundaryProblems) (wider).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [PDE §4.6 Mixed and Neumann spectra (D21)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [PDE §4.5 Mixed and Neumann problems (D20)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (wider); [GeneralEllipticBoundaryProblems §Layer 8: Neumann, Robin and oblique derivative problems](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralEllipticBoundaryProblems).  
 Status of the work: defined in PDE §4.6.  
 Needed by 1 paper (checked):
 
@@ -517,7 +517,8 @@ Also: Ω(f); non-wandering point; wandering point; non-wandering homeomorphism; 
 For a continuous map, homeomorphism or flow f of a topological space X, a point x is wandering if some neighbourhood U of x has fⁿ(U)∩U=∅ for all n≥1, and non-wandering otherwise. The non-wandering set Ω(f), the set of non-wandering points, is closed, and invariant for homeomorphisms. f is non-wandering if Ω(f)=X, e.g. when f preserves a finite measure of full support; Homeo_{0,nw}(A) denotes the non-wandering homeomorphisms of the annulus isotopic to the identity.
 
 Built on: Group of homeomorphisms isotopic to the identity.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [ConesOfRankKAndMonotoneFlows §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConesOfRankKAndMonotoneFlows) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [MathematicalBilliards §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [ConesOfRankKAndMonotoneFlows §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConesOfRankKAndMonotoneFlows) (narrower).  
+Status of the work: defined in MathematicalBilliards §4.4.  
 Needed by 1 paper (not checked):
 
 - [Alejandro Passeggi, Fábio Armando Tal, *Conditions implying annular chaos*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01438-0): as Non-wandering homeomorphism (homeomorphisms of the open annulus isotopic to the identity)
@@ -666,7 +667,7 @@ Also: Néron–Severi space (codimension one).
 For a projective variety X, N_k(X) is the real vector space of k-dimensional algebraic cycles modulo numerical equivalence, and its dual numerical-class space is denoted Nᵏ(X). On a smooth d-fold the intersection pairing identifies Nᵏ(X) with numerical codimension-k cycles; on singular varieties use degree-k products of Chern-class operators modulo their annihilator on k-cycles for the dual description.
 
 Built on: Algebraic Chern class; Intersection product; Numerical equivalence.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [SchemeAndStackFoundations §5.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.1 The relative numerical group Num(X/S)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §1.4 Relative 1-cycles N₁(X/S) and the cone of curves NE(X/S)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [MotivesAndAlgebraicCycles §3.1 Finite numerical groups and trace radicals](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Numerical cycle space (finite-dimensional real Nᵏ on normal projective varieties and smooth models)
@@ -824,7 +825,7 @@ Needed by 1 paper (not checked):
 Also: Homeo⁺(S¹); Circle homeomorphism; Lift of a circle homeomorphism.  
 A homeomorphism of S¹ = ℝ/ℤ is orientation-preserving if it has a lift F: ℝ → ℝ that is an increasing homeomorphism with F(x + 1) = F(x) + 1. These form the group Homeo⁺(S¹) under composition; S¹ may equivalently be taken as the unit circle in ℂ via x ↦ e^{2πix}.
 
-Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MathematicalBilliards §Scope and ownership](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings).  
 Needed by 1 paper (not checked):
 
 - [Curtis T. McMullen, *The question mark function, welding, and complex dynamics*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01405-9): as Orientation-preserving homeomorphism of the circle (general)
@@ -856,7 +857,8 @@ Needed by 1 paper (not checked):
 Also: finite-dimensional unitary representation; derivative representation; differential of a representation; infinitesimal representation.  
 A finite-dimensional orthogonal representation of a Lie group G is a continuous (automatically smooth) homomorphism ρ:G→O(V) into the orthogonal group of a real inner-product space V; its derivative at the identity dρ:𝔤→𝔬(V) is a Lie algebra representation by skew-symmetric maps, written x·v=dρ(x)v. A complex unitary representation is regarded as a real orthogonal one using the real part of the Hermitian product.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SmoothBanachRepresentations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SmoothBanachRepresentations) (narrower); [CompactGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/CompactGroups) (narrower); [LieGroups §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/LieGroups) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [GeometricWaveEquations §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricWaveEquations) (narrower).  
+Status of the work: defined in GeometricWaveEquations §9.1.  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Orthogonal representation and its derivative representation (compact G acting on the Higgs space V (dim V≥0 allowed), with its derivative representation)

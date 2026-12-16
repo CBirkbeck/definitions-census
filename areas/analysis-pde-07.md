@@ -41,7 +41,8 @@ Needed by 1 paper (not checked):
 Also: Monokinetic distribution; ρ⊗δ_{v(x)}.  
 For a measure ρ on R^d and a measurable velocity field v:R^d→R^d, the monokinetic measure ρ⊗δ_{v(x)} on R^d×R^d is the push-forward of ρ under x↦(x,v(x)): ∫φ(x,w)d(ρ⊗δ_{v(x)})=∫φ(x,v(x))dρ(x). All particles at a point x move with the single velocity v(x).
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [OptimalTransport §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower); [ArithmeticDynamics §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [OptimalTransport §4.3 Density of graph couplings and Pratelli's theorem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower).  
+Status of the work: defined in OptimalTransport §4.3.  
 Needed by 1 paper (not checked):
 
 - [Richard M. Höfer, Richard Schubert, *Sedimentation of particles with very small inertia I: Convergence to the transport-Stokes equation*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0038): as Monokinetic measure (v=u*(t)+g/(6πγ_N), ρ a probability density on R³)
@@ -455,7 +456,8 @@ Needed by 1 paper (not checked):
 Also: Planar function; Planar profile; Ridge function; Plane-like function; One-dimensional solution.  
 A function u on R^n (or on a subset of it) is one-dimensional if there are a unit vector e∈S^{n−1} and a function φ:R→R with u(x)=φ(e·x) for every x, i.e. u is constant on every hyperplane orthogonal to e. Constants are included; in approximation theory such functions, with e any nonzero vector, are called ridge functions.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [UniversalApproximation §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/UniversalApproximation) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [UniversalApproximation §2.1 Density of ridge functions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/UniversalApproximation) (narrower).  
+Status of the work: defined in UniversalApproximation §2.1.  
 Needed by 1 paper (not checked):
 
 - [Hardy Chan, Xavier Fernández-Real, Alessio Figalli, Joaquim Serra, *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional*, Journal of the American Mathematical Society 39 (2026), no. 4](https://doi.org/10.1090/jams/1074): as One-dimensional function (functions on R³ and R⁴ with values in [−1,1] or [0,∞), profile φ valued in the same set; constants included)
@@ -554,7 +556,8 @@ Needed by 1 paper (not checked):
 Also: Orthogonal polynomial; OPRL; OPUC; Orthonormal polynomials of a measure.  
 For a finite positive measure μ on C with infinite support and finite moments, the nth orthonormal polynomial p_n is the unique polynomial of degree exactly n with positive leading coefficient such that ∫p_n conj(p_j)dμ=δ_{nj} for all j≤n; equivalently, Gram–Schmidt applied to 1,z,z²,… in L²(μ). Measures on R give OPRL and measures on the unit circle give OPUC, usually written φ_n.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SpecialFunctionsOrthogonalPolynomialsGeneral §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower); [SpecialFunctionsOrthogonalPolynomialsGeneral §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower); [RandomMatrices §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [SpecialFunctionsOrthogonalPolynomialsGeneral §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower); [OrthogonalPolynomialsOnTheUnitCircle §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrthogonalPolynomialsOnTheUnitCircle) (narrower).  
+Status of the work: defined in SpecialFunctionsOrthogonalPolynomialsGeneral (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Orthogonal polynomial (measures on the real line and on the unit circle)
@@ -783,7 +786,8 @@ Needed by 1 paper (not checked):
 Also: Rotated gradient; Skew gradient; ∇^⊥; Symplectic gradient.  
 For a differentiable scalar ψ on an open subset of R², ∇^⊥ψ=(−∂₂ψ,∂₁ψ) is the gradient rotated by +π/2. It is divergence-free, and its scalar curl ∂₁(∇^⊥ψ)₂−∂₂(∇^⊥ψ)₁ equals Δψ.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [IncompressibleFluids §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [IncompressibleFluids §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [IncompressibleFluids §1.1 Weak divergence and the solenoidal subspace (S1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (same).  
+Status of the work: defined in IncompressibleFluids §1.1.  
 Needed by 1 paper (not checked):
 
 - [Tarek M. Elgindi, Yupei Huang, Ayman Said, Chunjing Xie, *A classification theorem for steady Euler flows*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0087): as Rotated gradient (∇^⊥ψ=(−∂₂ψ,∂₁ψ))
@@ -977,7 +981,7 @@ Also: Pseudoconvexity; Levi pseudoconvexity; Weak pseudoconvexity.
 A domain D⊂C^n with C² boundary is (Levi) pseudoconvex if, for a defining function ρ negative inside, the Levi form ∑_{j,k}∂²ρ/∂z_j∂z̄_k(p)v_jv̄_k is nonnegative for all v∈T^{1,0}_p∂D and all p∈∂D; it is strongly pseudoconvex if this form is positive definite there. For general domains pseudoconvexity means the existence of a continuous plurisubharmonic exhaustion function.
 
 Built on: Defining function; Complex tangent space.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SingularHermitianMetricsAndL2Methods §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower); [SingularHermitianMetricsAndL2Methods §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [ComplexComparisonPartII §C7.1 Hörmander's theorem on pseudoconvex domains](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (same).  
 Needed by 1 paper (not checked):
 
 - [Nikhil Savale, Ming Xiao, *Kähler–Einstein Bergman metrics on pseudoconvex domains of dimension two*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0071): as Pseudoconvexity (smoothly bounded domains in C²)
@@ -1134,7 +1138,7 @@ Needed by 1 paper (not checked):
 
 A continuous function on R^d is quasiperiodic if it has the form f(x)=F(Ax mod 2πZ^m), where m is finite, A:R^d→R^m is linear, and F is continuous on the m-torus. A finite trigonometric sum and an absolutely convergent Fourier series with frequencies generated by finitely many basic vectors are examples.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchrodingerOperatorsAndSpectralTypes §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [SchrodingerOperatorsAndSpectralTypes §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yulia Karpeshina, Leonid Parnovski, Roman Shterenberg, *Bethe–Sommerfeld Conjecture and absolutely continuous spectrum of multi-dimensional quasi-periodic Schrödinger operators*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.1): as Quasiperiodic function (real finite-frequency potential and plane-wave times absolutely convergent torus series)

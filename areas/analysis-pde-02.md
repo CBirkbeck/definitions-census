@@ -7,7 +7,7 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Stationary point.  
 A critical point of a differentiable real-valued function on a smooth manifold is a point where its full differential vanishes. At a boundary point one must specify whether this refers to the tangential restriction or to a differentiable extension; here the latter convention is used whenever an extension is prescribed.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MorseTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [MorseTheory §1.2 Critical Hessians and counts](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseTheory).  
 Needed by 2 papers (not checked):
 
 - [Chris Judge, Sugata Mondal, *Euclidean triangles have no hot spots*, Annals of Mathematics 191 (2020), no. 1](https://doi.org/10.4007/annals.2020.191.1.3): as Critical point (interior and open-edge points of a triangle, using even reflection at edges)
@@ -30,7 +30,7 @@ Also: Prescribed boundary value; Boundary condition of the first kind.
 For a function u on a domain Ω, the Dirichlet boundary condition prescribes its values u=g on ∂Ω or on a part of it; the homogeneous condition is g=0. Its meaning must be specified: pointwise for functions continuous up to the boundary, through traces for Sobolev functions (u−g̃∈W^{1,p}_0), or in a viscosity or Perron sense.
 
 Built on: Sobolev space.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [OptimalTransport §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower); [BoundaryIntegralEquationsAndBoundaryElements §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower); [PDE §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [PDE §4.5 Mixed and Neumann problems (D20)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [OptimalTransport §6.4 The convex Dirichlet problem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Genggeng Huang, Lan Tang, Xu-Jia Wang, *Regularity of free boundary for the Monge–Ampère obstacle problem*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0058): as Dirichlet boundary condition (pointwise: continuous extension of a convex solution to ∂Ω with prescribed positive values)
@@ -55,7 +55,7 @@ Also: Matrix divergence; Row divergence; Double divergence; div div; Tensor dive
 For a matrix field M=(M_ij) on an open set of R^d or a torus (smooth, L¹_loc, or a matrix-valued Radon measure), its divergence div M is the vector distribution with components (div M)_i=Σ_j∂_jM_ij, i.e. ⟨(div M)_i,φ⟩=−Σ_j∫∂_jφ dM_ij; for time-dependent fields only spatial derivatives are taken. For symmetric M the double divergence div²M=div(div M)=Σ_{i,j}∂_i∂_jM_ij is the scalar distribution ⟨div²M,φ⟩=∫D²φ:dM, with a plus sign because two derivatives are moved.
 
 Built on: Schwartz distribution.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IncompressibleFluids §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [StokesReciprocity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StokesReciprocity) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Karol Bołbotowski, Guy Bouchitté, *KANTOROVICH–RUBINSTEIN DUALITY THEORY FOR THE HESSIAN*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0065): as Double distributional divergence (double divergence of a symmetric-matrix-valued measure, ⟨div²σ,φ⟩=∫D²φ:dσ)
@@ -114,7 +114,8 @@ Needed by 2 papers (not checked):
 
 For a finite configuration z₁,…,z_N and a specified positive scale a, its empirical measure is a^{-1}∑_{i=1}^Nδ_{z_i}. With a=N>0 it is a probability measure; other normalizations give a finite positive measure of mass N/a, and an empty configuration gives the zero measure.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [HardSphereDynamicsAndKineticLimits §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [HardSphereDynamicsAndKineticLimits §10.1 The empirical measure](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [RandomMatrices §1.1 Empirical and spectral measures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
+Status of the work: defined in HardSphereDynamicsAndKineticLimits §10.1.  
 Needed by 2 papers (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Empirical measure (random N and deterministic scale μ_ε along hard-sphere trajectories)
@@ -151,7 +152,8 @@ Needed by 2 papers (not checked):
 Also: Nonautonomous propagator; Linearized Boltzmann propagator.  
 For a time-dependent family of linear generators L_t on specified spaces, an evolution family U(t,s), t≥s, maps initial data at s to solutions of ∂_t u=L_tu and satisfies U(s,s)=I and U(t,r)U(r,s)=U(t,s). Its dual acts on tests and satisfies ∂_sU*(t,s)ψ+L_s*U*(t,s)ψ=0, wherever the equations have their specified weak or strong meaning.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ExponentialIntegrators §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExponentialIntegrators) (narrower); [DiracScatteringAndNonlinearFourierTransform §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [ExponentialIntegrators §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExponentialIntegrators) (narrower); [DiracScatteringAndNonlinearFourierTransform §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
+Status of the work: defined in ExponentialIntegrators §1.1.  
 Needed by 2 papers (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Linearized Boltzmann propagator (linearized Boltzmann evolution in Gaussian-weighted spaces)
@@ -223,7 +225,7 @@ Needed by 2 papers (not checked):
 Also: Fisher information functional; Linnik functional.  
 For a nonnegative function h on R^d with √h∈H¹_loc, the Fisher information is I(h)=∫|∇h|²/h dv∈[0,∞], the integrand being set to zero where h=0; equivalently I(h)=4∫|∇√h|², and ∫h|∇log h|² for positive h. No unit-mass normalization is imposed; for probability densities it is the Fisher information of the translation family.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DifferentialEntropyAndEntropyPower §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialEntropyAndEntropyPower) (narrower); [MarkovDiffusionOperators §Layer 8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DifferentialEntropyAndEntropyPower §2.1 Fisher information of smoothed laws](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialEntropyAndEntropyPower) (narrower); [LogConcaveFunctionalInequalities §1.3 Relative Fisher information](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogConcaveFunctionalInequalities) (narrower); [MarkovDiffusionOperators §Layer 8: entropy and logarithmic Sobolev inequalities under curvature](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nestor Guillen, Luis Silvestre, *The Landau equation does not blow up*, Acta Mathematica 234 (2025), no. 2](https://doi.org/10.4310/acta.2025.v234.n2.a2): as Fisher information (smooth nonnegative functions on R³)
@@ -247,7 +249,7 @@ Also: Fourier multiplier operator; m(D); Periodic Fourier multiplier; Bessel pot
 For a measurable symbol m on R^d of at most polynomial growth (resp. m:Z^d→C on the torus T^d=(R/2πZ)^d), the Fourier multiplier m(D) acts on tempered (resp. periodic) distributions by (m(D)u)^(ξ)=m(ξ)û(ξ) (resp. by multiplying the k-th Fourier coefficient by m(k)), wherever the result is again a distribution. Examples: ∂_j has symbol iξ_j and Δ has −|ξ|² (for û=∫e^{−ix·ξ}u), the Bessel potentials ⟨∇⟩^s=(1−Δ)^{s/2} have ⟨ξ⟩^s, sharp truncations have indicator symbols, and time-dependent symbols such as cos(t⟨ξ⟩) are allowed. Boundedness on L^p or H^s is a separate property of the symbol.
 
 Built on: Distribution; Fourier coefficient.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FourierRestrictionSpacesAndKdV §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [RelativisticQuantumFieldTheory §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (narrower); [PDE §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [DispersiveHarmonicAnalysis §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HilbertTransformAndLittlewoodPaleyTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertTransformAndLittlewoodPaleyTheory) (narrower); [WidthsOfFunctionClasses §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WidthsOfFunctionClasses) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Bjoern Bringmann, Yu Deng, Andrea R. Nahmod, Haitian Yue, *Invariant Gibbs measures for the three dimensional cubic nonlinear wave equation*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01254-4): as Fourier multiplier (T³, symbols Z³→C: sharp finite cutoffs, polynomial-order and trigonometric time-dependent symbols); Bessel potential operator (Bessel potential ⟨∇⟩^{±1}=(1−Δ)^{±1/2} on T³, symbol ⟨n⟩^{±1} (value 1 at n=0)); Laplacian (Laplacian Δ on periodic distributions on T³, symbol −|n|²)
@@ -295,7 +297,8 @@ Needed by 2 papers (not checked):
 Also: Fundamental solution matrix; Transfer matrix.  
 For a linear system Y′=A(t)Y with locally integrable matrix coefficients, a fundamental matrix is an invertible matrix-valued solution whose columns form a basis of solutions. The normalized fundamental matrix at t₀ satisfies Y(t₀)=I; the transfer matrix from s to t is Y(t)Y(s)^{-1}.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [DiracScatteringAndNonlinearFourierTransform §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §1.3 The propagator](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (wider).  
+Status of the work: defined in DiracScatteringAndNonlinearFourierTransform §1.3.  
 Needed by 2 papers (not checked):
 
 - [Alexei Poltoratski, *Pointwise convergence of the non-linear Fourier transform*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.4): as Fundamental matrix (Dirac system normalized at t₀=0; Neumann and Dirichlet initial columns)
@@ -307,7 +310,7 @@ Also: Newtonian potential kernel; Free-space Green's function; Periodic Green's 
 A fundamental solution of the Laplacian on R^n is a distribution Φ with −ΔΦ=δ₀ (some authors use ΔΦ=δ₀): Φ(x)=−(1/2π)log|x| for n=2 and Φ(x)=|x|^{2−n}/(n(n−2)ω_n) for n≥3, ω_n the volume of the unit ball, unique up to harmonic functions or after a normalization at infinity. On a flat cylinder or torus one uses the periodic analogues, e.g. G(x,y)=−(1/4π)log(cosh y−cos x) on T_{2π}×R, and on a torus δ₀ is replaced by δ₀−1/|T|; convolution G∗ω solves −Δψ=ω.
 
 Built on: Laplace operator; Schwartz distribution.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RelativisticQuantumFieldTheory §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (same); [RelativisticQuantumFieldTheory §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (narrower); [RelativisticQuantumFieldTheory §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (wider).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CoulombAndRieszGases §Kernel.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoulombAndRieszGases) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Shasha Liao, Zhiwu Lin, Hao Zhu, *On the stability and instability of Kelvin–Stuart cat’s-eye flows*, Inventiones mathematicae 245 (2026), no. 3](https://doi.org/10.1007/s00222-026-01426-4): as Green's function of the Laplacian on the periodic strip (periodic strip T_{2π}×R, −ΔG=δ_{(0,0)}, G=−(1/4π)ln(cosh y−cos x); ∇^⊥G is the Biot–Savart kernel)
@@ -345,7 +348,7 @@ Also: Free boson VOA; M(1); L(h); Heisenberg vertex algebra; Free-boson vertex a
 For a finite-dimensional complex vector space h with a nondegenerate symmetric bilinear form, the Heisenberg VOA is the vacuum module M(1) of the Heisenberg Lie algebra ĥ=h⊗C[t,t^{−1}]⊕CK, K acting by 1, with fields generated by h(z)=Σ_nh(n)z^{−n−1} and conformal vector ½Σ_ih_i(−1)h^i(−1)Ω for dual bases (h_i),(h^i). It is simple of central charge dim h and unitary for a real form on which the form is positive definite, but not regular.
 
 Built on: Vertex operator algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineLieAlgebras §A7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [VertexOperatorAlgebrasAndTensorCategories §Layer 0: conformal VOA foundations (0.3b)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VertexOperatorAlgebrasAndTensorCategories); [AffineLieAlgebras §A7.1 Free-field prerequisites](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Heisenberg vertex operator algebra (the sub-VOA of L_l(g) generated by a Cartan subalgebra, unitary)
@@ -380,7 +383,7 @@ Also: Conjugate function operator; Hilbert transform on the line; Riesz (Szegő)
 On R, Hf(x)=p.v.(1/π)∫f(x−y)dy/y, the Fourier multiplier with symbol −i sgn(ξ). Its idempotent form, the projection onto positive frequencies, has symbol 1_{(0,∞)}=(1+iH)/2 up to the value at 0. For a continuous homomorphism ϕ:G→R, the Hilbert transform along ϕ is the Fourier multiplier on LG with symbol 1_{(0,∞)}∘ϕ.
 
 Built on: Fourier multiplier on a group von Neumann algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PDE §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HilbertTransformAndLittlewoodPaleyTheory §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertTransformAndLittlewoodPaleyTheory) (narrower); [HilbertTransformAndLittlewoodPaleyTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertTransformAndLittlewoodPaleyTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Javier Parcet, Mikael de la Salle, Eduardo Tablate, *The local geometry of idempotent Schur multipliers*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.6): as Hilbert transform (idempotent normalization 1_{(0,∞)}, and along homomorphisms ϕ:G→R on Lie groups)
@@ -416,7 +419,7 @@ Also: Dirichlet Green operator; Dirichlet Poisson operator; Solution operator of
 On a domain Ω where the Dirichlet Laplacian is invertible (for example bounded, or bounded in one direction like a periodic channel), Δ_D^{-1}f is the unique ψ∈H¹_0(Ω) with Δψ=f weakly, i.e. −∫∇ψ·∇φ̄=∫fφ̄ for all φ∈H¹_0(Ω). It is a bounded self-adjoint operator on L²(Ω), negative with the convention Δ=∑∂_j², compact when Ω is bounded, and its integral kernel is the Dirichlet Green function.
 
 Built on: Sobolev space; Dirichlet boundary condition; Poisson equation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PDE §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [PDE §4.4 The Dirichlet spectrum (D19)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE); [RiemannianGeometry §R5b. General normal second variation and hypersurface stability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry).  
 Needed by 2 papers (not checked):
 
 - [Nader Masmoudi, Weiren Zhao, *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.3): as Dirichlet inverse Laplacian (periodic channel T×[0,1]; modewise inverses of ∂_y²−k² with explicit Green kernels)
@@ -577,7 +580,8 @@ Needed by 2 papers (not checked):
 Also: NLS; Focusing NLS; Defocusing NLS; Cubic–quintic NLS.  
 For ψ:I×R^d→C, the nonlinear Schrödinger equation is i∂_tψ+Δψ+f(|ψ|²)ψ=0 with a real function f, e.g. a power f(s)=μs^{(p−1)/2} or a sum of powers; in this sign convention a positive coefficient is focusing and a negative one defocusing. It is invariant under phase rotation, translation and Galilean transformations and formally conserves the mass ∫|ψ|² and the energy ∫(½|∇ψ|²−½F(|ψ|²)), F′=f.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [NonlinearSchrodingerEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower); [NonlinearSchrodingerEquations §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower); [SolitaryWavesAndBlowUp §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [NonlinearSchrodingerEquations §Conventions (The equation.; The general equation.)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations).  
+Status of the work: defined in NonlinearSchrodingerEquations (Conventions).  
 Needed by 2 papers (not checked):
 
 - [Yvan Martel, *Asymptotic stability of small standing solitary waves of the one-dimensional cubic-quintic Schrödinger equation*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01270-4): as Cubic-quintic nonlinear Schrödinger equation (d=1, f(s)=s+s² (focusing cubic and focusing quintic))
@@ -754,7 +758,7 @@ Also: Critical regularity; Supercritical regularity; Subcritical regularity; Cri
 If an evolution equation is invariant under a scaling u↦u_λ (for Navier–Stokes u_λ(t,x)=λu(λ²t,λx)), its scaling-critical Sobolev index s_c is the one for which ‖u_λ(0)‖_{Ḣ^{s_c}} is independent of λ (s_c=d/2−1 for Navier–Stokes in R^d); Ḣ^s with s>s_c is subcritical and s<s_c supercritical. For equations with a family of scalings, such as Euler, criticality is instead measured against a fixed threshold.
 
 Built on: Homogeneous Sobolev space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [NonlinearSchrodingerEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonlinearSchrodingerEquations) (narrower); [SemilinearWaveEquations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [SemilinearWaveEquations §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemilinearWaveEquations) (narrower); [IncompressibleFluids §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [IncompressibleFluids §Scaling.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IncompressibleFluids) (narrower); [GeometricWaveEquations §3.3 Energy, finite speed and scaling](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricWaveEquations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Xiaoyutao Luo, *Illposedness of incompressible fluids in supercritical Sobolev spaces*, Duke Mathematical Journal 175 (2026), no. 12](https://doi.org/10.1215/00127094-2025-0074): as Supercritical regularity (Navier–Stokes s<1/2 (scaling); Euler s<5/2 (Lipschitz threshold, not scaling))
@@ -800,7 +804,7 @@ Needed by 2 papers (not checked):
 Also: Semilinear Poisson equation; Autonomous semilinear elliptic equation.  
 A semilinear elliptic equation is Lu=F(x,u) (sometimes F(x,u,∇u)), where L is a linear second-order elliptic operator and the nonlinearity enters only in lower-order terms. The basic autonomous case is the semilinear Poisson equation Δu=F(u) on a domain Ω, with F defined on the range of u. Classical solutions are C² and satisfy it pointwise.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SolitaryWavesAndBlowUp §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [SolitaryWavesAndBlowUp §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [SolitaryWavesAndBlowUp §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SolitaryWavesAndBlowUp §2.1 Bound states, regularity and decay](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower); [SolitaryWavesAndBlowUp §4.3 The radial initial value problem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SolitaryWavesAndBlowUp) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Tarek M. Elgindi, Yupei Huang, Ayman Said, Chunjing Xie, *A classification theorem for steady Euler flows*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0087): as Semilinear elliptic equation (Δψ=F(ψ) pointwise on Ω with a single nonlinearity F, continuous on [a,b] and analytic on (a,b))
@@ -834,7 +838,8 @@ Also: Fractional Sobolev space; W^{s,p}(Ω); Gagliardo space.
 For an open Ω⊂R^d, 0<s<1 and 1≤p<∞, W^{s,p}(Ω) is the space of v∈L^p(Ω) with finite Gagliardo seminorm, normed by (‖v‖_p^p+[v]^p)^{1/p}; H^s(Ω)=W^{s,2}(Ω). On R^d, W^{s,2} equals the Bessel potential space H^{s,2} with equivalent norms, but for p≠2 the two scales differ; for s>1 the definition is applied to the derivatives of order ⌊s⌋.
 
 Built on: Gagliardo seminorm.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [OperatorsOnBochnerSpaces §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorsOnBochnerSpaces) (narrower); [ClassicalApproximationSpaces §CA-D07](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalApproximationSpaces) (narrower); [BoundaryIntegralEquationsAndBoundaryElements §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BoundaryIntegralEquationsAndBoundaryElements) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [FunctionSpacesOnDomainsAndBoundaries §Conventions (Gagliardo energy; Fractional spaces on domains.)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionSpacesOnDomainsAndBoundaries).  
+Status of the work: defined in FunctionSpacesOnDomainsAndBoundaries (Conventions).  
 Needed by 2 papers (not checked):
 
 - [Moritz Kassmann, Marvin Weidner, *The parabolic Harnack inequality for nonlocal equations*, Duke Mathematical Journal 173 (2024), no. 17](https://doi.org/10.1215/00127094-2024-0008): as Fractional Sobolev space (p=2, s=α/2, normalization (2−α))
@@ -954,7 +959,8 @@ Also: Tangential derivative; Arclength derivative; Gradient along a rectifiable 
 For a countably k-rectifiable set E⊂R^n with H^k(E∩K)<∞ for compact K and a Lipschitz function f on E, the tangential gradient ∇_Ef(x)∈T_xE is defined at H^k-a.e. x as the gradient at x of the restriction of a Lipschitz extension of f to the affine approximate tangent plane x+T_xE; it does not depend on the extension. On a C¹ curve with regular parametrization z(α) this is the arclength derivative ∂_sf=|z_α|^{-1}∂_αf, with ∇_Ef=(∂_sf)z_s.
 
 Built on: Approximate tangent space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricMeasureTheory §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (wider).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [GeometricMeasureTheory §2.3 Tangential differentiation and the tangential area formula](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (wider).  
+Status of the work: defined in GeometricMeasureTheory §2.3.  
 Needed by 2 papers (not checked):
 
 - [Mihalis Mourgoglou, Xavier Tolsa, *The regularity problem for the Laplace equation in rough domains*, Duke Mathematical Journal 173 (2024), no. 9](https://doi.org/10.1215/00127094-2023-0044): as Tangential gradient (Lipschitz f on an n-rectifiable boundary with locally finite H^n measure)
@@ -1015,7 +1021,7 @@ Also: Sobolev trace; Boundary trace; Trace map; Boundary value.
 For a bounded Lipschitz (or C¹) domain Ω⊂R^n and 1≤p<∞, the trace operator is the unique bounded linear map Tr:W^{1,p}(Ω)→L^p(∂Ω,H^{n−1}) with Tr u=u|_{∂Ω} for u smooth up to the boundary; for 1<p<∞ its range is W^{1−1/p,p}(∂Ω) (H^{1/2}(∂Ω) for p=2). Analogous trace maps on higher-order and weighted Sobolev spaces lower the order by 1/p.
 
 Built on: Sobolev space; Sobolev–Slobodeckij space; Smooth domain.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PDE §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (same).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [PDE §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
 Needed by 2 papers (checked):
 
 - [Søren Fournais, Rupert L. Frank, Magnus Goffeng, Ayman Kachmar, Mikael Sundqvist, *Counting negative eigenvalues for the magnetic Pauli operator*, Duke Mathematical Journal 174 (2025), no. 2](https://doi.org/10.1215/00127094-2024-0029): as Sobolev trace (H¹(Ω;C)→L²(∂Ω,ds) on smooth bounded planar domains)
@@ -1050,7 +1056,8 @@ Needed by 2 papers (checked):
 Also: Finite Fourier series; Trigonometric potential.  
 A trigonometric polynomial on T=R/Z is a finite sum p(x)=Σ_{|k|≤d}c_ke^{2πikx}; on T^m one sums over a finite set of k∈Z^m. It is real-valued iff c_{−k} is the complex conjugate of c_k, and its degree is max{|k|: c_k≠0}.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [PositiveDefiniteSequencesAndToeplitzForms §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveDefiniteSequencesAndToeplitzForms) (narrower); [ClassicalApproximationSpaces §CA-C01](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalApproximationSpaces) (narrower); [PolynomialInterpolationAndBestApproximation §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolynomialInterpolationAndBestApproximation) (narrower); [ChebyshevSeriesAndRationalApproximation §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChebyshevSeriesAndRationalApproximation) (narrower); [ParabolicAndSpectralGalerkinMethods §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ParabolicAndSpectralGalerkinMethods) (narrower); [SchrodingerOperatorsAndSpectralTypes §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [PositiveDefiniteSequencesAndToeplitzForms §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveDefiniteSequencesAndToeplitzForms) (narrower); [PolynomialInterpolationAndBestApproximation §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PolynomialInterpolationAndBestApproximation) (narrower).  
+Status of the work: defined in PositiveDefiniteSequencesAndToeplitzForms (Conventions).  
 Needed by 2 papers (checked):
 
 - [Rui Han, Wilhelm Schlag, *Nonperturbative localization on the strip and Avila’s almost reducibility conjecture*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10038): as Trigonometric polynomial (real-valued, mean zero (v̂₀=0), degree exactly d)
@@ -1113,7 +1120,7 @@ Also: Wick ordering; Wick-ordered power; Renormalized power; :φ^n:.
 For a centred real Gaussian x of variance σ>0, :xⁿ: = σ^{n/2}He_n(x/√σ). For a centred complex Gaussian u with E|u|²=σ, :|u|^{2p}: = (−1)^p p! σ^p L_p^{(0)}(|u|²/σ) and :|u|^{2p}u: = (−1)^p p! σ^p L_p^{(1)}(|u|²/σ)·u; for example :|u|²: = |u|²−σ and :|u|²u: = (|u|²−2σ)u. For a Gaussian field, :φⁿ: is the limit (in probability or L^p, in a negative Sobolev space) of the Wick powers of regularisations φ_N, with σ_N = E|φ_N(x)|².
 
 Built on: Gaussian free field; Fourier partial sum operator.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [WienerChaosAndMalliavinCalculus §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [WienerChaosAndMalliavinCalculus §1.2 Wick powers and exponentials](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WienerChaosAndMalliavinCalculus) (narrower).  
 Needed by 2 papers (checked and corrected):
 
 - [Yu Deng, Andrea R. Nahmod, Haitian Yue, *Invariant Gibbs measures and global strong solutions for nonlinear Schrödinger equations in dimension two*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.1): as Wick-ordered power (complex Wick polynomials with variance parameter σ, σ_N from sharp truncation); Wick-ordered power of the free field (Wick power of the complex 2D free field as an H^{0−} limit of truncations, ρ-almost surely)
@@ -1171,7 +1178,8 @@ Also: Action-angle variables; Travel-time angular coordinate.
 Near a family of periodic orbits of an integrable Hamiltonian system with one degree of freedom, such as a planar steady flow with stream function ψ, action–angle coordinates (I,θ) consist of an orbit label I (the action, or another first integral) and an angle θ∈R/2πZ that increases uniformly along the flow: θ is 2π/μ times the travel time from a reference transversal. In them the flow is θ̇=2π/μ(I).
 
 Built on: Period function; Hamiltonian vector field.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [IntegrableSystems §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [IntegrableSystems §2.4 Action–angle coordinates](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/IntegrableSystems) (wider).  
+Status of the work: defined in IntegrableSystems §2.4.  
 Needed by 1 paper (not checked):
 
 - [Theodore D. Drivas, Tarek M. Elgindi, In-Jee Jeong, *Twisting in Hamiltonian flows and perfect fluids*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01285-x): as Action-angle coordinate (orbit label ψ* rather than the action; angle lifted continuously to the cover)

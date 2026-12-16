@@ -182,7 +182,7 @@ Also: Infinite rooted binary tree; Dyadic tree; B.
 The infinite rooted binary tree has as vertices the finite words over {0,1}, with the empty word or a fixed root symbol as root; each word is joined to its two one-letter extensions, its children. Its ancestors are its prefixes, and vertices correspond to dyadic subintervals of [0,1]. A subtree is a connected subgraph containing the path from each of its vertices up to its root, and B^N is the truncation at height N.
 
 Built on: Dyadic interval.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §5.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ArithmeticDynamics §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticDynamics §5.9 The complete rooted d-ary tree T^d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Paul Hagelstein, Blanca Radillo-Murguia, Alexander Stokolos, *Probabilistic construction of Kakeya-type sets in R2 associated to separated sets of directions*, Duke Mathematical Journal 175 (2026), no. 2](https://doi.org/10.1215/00127094-2025-0025): as Full binary tree (words 0j₁…j_k rooted at 0; truncations B^N; subtrees encode direction sets)
@@ -274,7 +274,7 @@ Needed by 1 paper (not checked):
 Two connections on a fixed principal bundle are gauge equivalent if a bundle automorphism covering the identity carries one connection to the other. In a trivialization this means A′=OAO^{-1}−(dO)O^{-1} for an admissible G-valued map O; associated electric data transform by e′=OeO^{-1}.
 
 Built on: Connection form; Gauge transformation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [YangMillsConnectionsAndCaloricGauge §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [YangMillsConnectionsAndCaloricGauge §3.1 Rough bundles, connections and curvature](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [SmoothBundlesConnections §B4.2 The gauge group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sung-Jin Oh, Daniel Tataru, *The threshold conjecture for the energy critical hyperbolic Yang–Mills equation*, Annals of Mathematics 194 (2021), no. 2](https://doi.org/10.4007/annals.2021.194.2.1): as Gauge equivalence (finite-energy Yang–Mills connections and initial pairs with Sobolev gauges)
@@ -284,7 +284,8 @@ Needed by 1 paper (not checked):
 Also: Dimension function; Hausdorff gauge.  
 A gauge (dimension) function is a nondecreasing h:[0,δ)→[0,∞) with h(0)=0, often also right-continuous and positive on (0,δ). It defines the Hausdorff h-measure H^h(E)=lim_{ε→0}inf{∑h(diam U_i): E⊂⋃U_i, diam U_i<ε}; power gauges s^t give t-dimensional Hausdorff measure, and logarithmic gauges such as (log(1/s))^{−t} measure sets of Hausdorff dimension zero.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ProbabilisticAndMetricNumberTheory §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ProbabilisticAndMetricNumberTheory §3.8 Gauges and disjoint expanded coverings](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower).  
+Status of the work: defined in ProbabilisticAndMetricNumberTheory §3.8.  
 Needed by 1 paper (not checked):
 
 - [Artur Avila, Yoram Last, Mira Shamis, Qi Zhou, *On the abominable properties of the almost Mathieu operator with well-approximated frequencies*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0022): as Gauge function (logarithmic gauges ω_t on [0,1] and power gauges s^t, t∈(0,1])
@@ -353,7 +354,8 @@ Needed by 1 paper (not checked):
 Also: Geodesic space.  
 A metric space X is geodesic if any two points x,y are joined by a geodesic segment, an isometric embedding γ:[0,d(x,y)]→X with γ(0)=x and γ(d(x,y))=y. It is uniquely geodesic if this segment is always unique.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FreeGroupsAndLimitGroups §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [HopfRinow §Metric geodesic-space API:](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/HopfRinow) (same).  
+Status of the work: defined in HopfRinow.  
 Needed by 1 paper (not checked):
 
 - [Tattwamasi Amrutam, David Gao, Srivatsav Kunnawalkam Elayavalli, Gregory Patchell, *Strict comparison in reduced group \(C^{*}\)-algebras*, Inventiones mathematicae 242 (2025), no. 3](https://doi.org/10.1007/s00222-025-01366-5): as Geodesic metric space (general)
@@ -399,7 +401,8 @@ Also: GHD; Development of initial data.
 For initial data on a manifold Σ for a hyperbolic system whose causal structure is determined by the solution (Einstein equations, compressible Euler with its acoustic metric), a globally hyperbolic development is a spacetime M carrying a solution together with an embedding ι:Σ→M such that the solution induces the given data on ι(Σ) and ι(Σ) is a Cauchy hypersurface for the solution's causal structure. Developments are compared by embeddings that preserve the solution and commute with the embeddings of Σ.
 
 Built on: Cauchy hypersurface; Classical solution; Cauchy data.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CompressibleEulerEquations §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower); [CompressibleEulerEquationsPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [CompressibleEulerEquations §8.1 Initial data sets and developments](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquations) (narrower).  
+Status of the work: defined in CompressibleEulerEquations §8.1.  
 Needed by 1 paper (not checked):
 
 - [Steve Shkoller, Vlad Vicol, *The geometry of maximal development and shock formation for the Euler equations in multiple space dimensions*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01269-x): as Globally hyperbolic development (smooth solutions of the 2D isentropic Euler equations on T² with the acoustic causal structure)
@@ -619,7 +622,8 @@ Also: Hard-sphere dynamics.
 The hard-sphere flow is the particle evolution on the nonoverlap phase space given by free straight motion between contacts and the elastic collision law at each binary contact, with specular wall reflection if walls are present. It is defined on the regular trajectories avoiding singular multiple or accumulating collisions; the standard measure-theoretic flow is taken on a full-measure regular set and velocities at impacts are chosen right-continuously.
 
 Built on: Elastic binary collision; Hard-sphere phase space.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HardSphereDynamicsAndKineticLimits §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [HardSphereDynamicsAndKineticLimits §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [HardSphereDynamicsAndKineticLimits §7.1 The flow](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [HardSphereDynamicsAndKineticLimits §7.5 The grand canonical phase space](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
+Status of the work: defined in HardSphereDynamicsAndKineticLimits §7.1.  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Hard-sphere flow (equal spheres on a flat torus, sectorwise for random N)
@@ -640,7 +644,7 @@ Also: H^p space; H²(C₊); L²_+; Positive-frequency subspace; H^s_+.
 For 0<p≤∞, the Hardy space H^p(C₊) of the upper half-plane consists of holomorphic F with sup_{y>0}∫|F(x+iy)|^pdx<∞ (sup norm for p=∞), and H^p of the disc is defined with circles. For p=2 the boundary-value map is an isometric isomorphism of H²(C₊) onto L²_+(R)={f∈L²(R): supp f̂⊂[0,∞)}, with inverse F(z)=(2π)^{−1/2}∫_0^∞e^{izξ}f̂(ξ)dξ (unitary Fourier transform), and on the circle H²={f∈L²(T): f̂(k)=0 for k<0}; the Sobolev analogues H^s_+ are the positive-frequency subspaces of H^s.
 
 Built on: Bessel potential space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [ToeplitzOperators §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower); [ToeplitzOperators §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §2.6 Hardy spaces of the half-plane](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [ToeplitzOperators §1.1 Boundary Hardy space and multipliers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower); [ToeplitzOperators §1.2 Analytic model, least majorants and uniqueness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/ToeplitzOperators) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Rowan Killip, Thierry Laurens, Monica Vişan, *Sharp well-posedness for the Benjamin–Ono equation*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01250-8): as Hardy space (p=2: L²_+(R), L²_+(T) and H^s_+); Holomorphic extension of a Hardy function (the holomorphic extension f(z)=(2π)^{−1/2}∫_0^∞e^{iξz}f̂(ξ)dξ of f∈L²_+(R) to the upper half-plane)
@@ -773,7 +777,7 @@ Needed by 1 paper (not checked):
 Also: Square-integrable Hilbert module; L²(G,A).  
 For a locally compact group G with left Haar measure μ and a C*-algebra A, L²(G,A) is the right Hilbert A-module completing C_c(G,A) for the A-valued inner product ⟨f,g⟩=∫_G f(t)*g(t)dμ(t) with right action (fa)(t)=f(t)a; it is the exterior tensor product L²(G)⊗A. An action α of G on A induces the action ᾱ_g(f)(t)=α_g(f(g^{-1}t)).
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [OperatorAlgebraDynamics §D2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower); [OperatorKTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorKTheory) (narrower); [HilbertModules §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModules) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [OperatorAlgebraDynamics §D2.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [James Gabe, Gábor Szabó, *The dynamical Kirchberg–Phillips theorem*, Acta Mathematica 232 (2024), no. 1](https://doi.org/10.4310/acta.2024.v232.n1.a1): as Square-integrable Hilbert module (general, with the induced action)
@@ -806,7 +810,7 @@ Also: Holomorphically separable complex space.
 A complex space X is holomorphically separable if for any two distinct points x,y∈X there is a global holomorphic function f∈O(X) with f(x)≠f(y).
 
 Built on: Reduced complex space; Sheaf of holomorphic functions.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower); [SteinFunctionAlgebras §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SteinFunctionAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [RealAnalyticGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic separability (complex manifolds and reduced complex spaces)
@@ -852,7 +856,7 @@ Also: O(X)-hull; Holomorphic hull; O(X)-convex hull.
 For a complex space X and a compact K⊂X, the O(X)-convex hull is K̂_{O(X)}={x∈X: |f(x)|≤sup_K|f| for all f∈O(X)}; it is closed and contains K, and the hull of the empty set is empty. For X=C^n it equals the polynomial hull.
 
 Built on: Reduced complex space; Sheaf of holomorphic functions.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SteinFunctionAlgebras §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SteinFunctionAlgebras) (narrower); [ComplexComparisonPartII §C1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [GlobalHolomorphicFunctions §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GlobalHolomorphicFunctions) (narrower); [RealAnalyticGeometry §3.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SteinFunctionAlgebras §0.1 The holomorphic hull](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SteinFunctionAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic hull (complex manifolds and reduced complex spaces)
@@ -943,7 +947,8 @@ Also: Approximately finite-dimensional von Neumann algebra.
 A von Neumann algebra is hyperfinite if it is the strong-operator closure of a directed increasing union of finite-dimensional unital *-subalgebras. A sequence suffices in the separable setting; the separably acting hyperfinite type II₁ factor is conventionally denoted R, with its identification up to isomorphism supplied by a uniqueness theorem.
 
 Built on: Type II₁ factor.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [VonNeumannAlgebras §13.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [VonNeumannAlgebras §13.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Status of the work: defined in VonNeumannAlgebras §13.2.  
 Needed by 1 paper (not checked):
 
 - [Christopher Schafhauser, *Subalgebras of simple AF-algebras*, Annals of Mathematics 192 (2020), no. 2](https://doi.org/10.4007/annals.2020.192.2.1): as Hyperfinite von Neumann algebra (separably acting algebras and the factor R)

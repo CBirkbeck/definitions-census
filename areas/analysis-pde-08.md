@@ -74,7 +74,8 @@ Also: Random Hamiltonian; Measurable operator family.
 A random operator on a separable Hilbert space H (e.g. ℓ²(Z^d)) is a map ω↦H_ω from a probability space into bounded (self-adjoint) operators that is weakly measurable: ω↦⟨φ,H_ωψ⟩, in particular every matrix element, is measurable. For unbounded self-adjoint operators measurability is imposed on resolvents or spectral projections.
 
 Built on: Self-adjoint operator.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [VonNeumannAlgebras §V4.0.Fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [BochnerSpaces §Operator-valued functions.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BochnerSpaces) (narrower).  
+Status of the work: defined in BochnerSpaces.  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Random operator (bounded self-adjoint lattice operators with measurable matrix elements)
@@ -233,7 +234,8 @@ Needed by 1 paper (not checked):
 Also: Matrix pencil; Regular pencil; Non-degenerate pencil.  
 A matrix pencil is a pair (A,B) of n×n real or complex matrices, viewed as the family bA−aB; it is regular (non-degenerate) if det(bA−aB) is not identically zero in (a,b), equivalently det(A−λB) is not identically zero in λ, equivalently some linear combination of A and B is invertible. Its eigenvalues are the n zeros of the homogeneous polynomial det(bA−aB) in CP¹, counted with multiplicity, ∞ allowed.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StiffStabilityDAEsAndGeometricIntegration §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StiffStabilityDAEsAndGeometricIntegration) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [StiffStabilityDAEsAndGeometricIntegration §Linear DAEs.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StiffStabilityDAEsAndGeometricIntegration) (narrower).  
+Status of the work: defined in StiffStabilityDAEsAndGeometricIntegration.  
 Needed by 1 paper (not checked):
 
 - [Otte Heinävaara, *Tracial joint spectral measures*, Inventiones mathematicae 239 (2025), no. 2](https://doi.org/10.1007/s00222-024-01309-6): as Regular matrix pencil (real n×n pairs; roots in CP¹)
@@ -372,7 +374,7 @@ Needed by 1 paper (not checked):
 Also: Reproducing kernel Hilbert space; RKHS; Normalized reproducing kernel; Bergman kernel; Coherent state.  
 A Hilbert space H of functions on a set X in which every point evaluation F↦F(w) is continuous is a reproducing kernel Hilbert space; its reproducing kernel is K(z,w)=K_w(z), where K_w∈H is the Riesz representative of evaluation at w, F(w)=⟨F,K_w⟩. When K(w,w)>0 the normalized kernel is k_w=K_w/‖K_w‖=K_w/√K(w,w).
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SingularHermitianMetricsAndL2Methods §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower); [DiracScatteringAndNonlinearFourierTransform §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [SpecialFunctionsGroupModels §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsGroupModels) (narrower); [SpecialFunctionsOrthogonalPolynomialsGeneral §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [HeightsRationalPointsAndObstructions §5.17c.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jaime Gómez, André Guerra, João P. G. Ramos, Paolo Tilli, *Stability of the Faber-Krahn inequality for the short-time Fourier transform*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01248-2): as Normalized reproducing kernel of the Fock space (normalized kernel of the Fock space F²(C^d): K_w(z)=e^{πz·w̄}, F_{z0}=e^{−π|z0|²/2}e^{πz·z̄0})
@@ -382,7 +384,8 @@ Needed by 1 paper (not checked):
 Also: Time restriction space; Restriction norm; X(I).  
 For a normed space X of functions on the time line (possibly with values in a function space) and an interval I, X(I) is the space of restrictions u=v|_I of elements v∈X with the quotient norm ‖u‖_{X(I)}=inf{‖v‖_X : v|_I=u}. It is a normed space when {v∈X : v|_I=0} is closed, e.g. when X embeds continuously into functions with continuous pointwise-in-time evaluation.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FourierRestrictionSpacesAndKdV §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [FourierRestrictionSpacesAndKdV §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower); [FunctionSpacesOnDomainsAndBoundaries §Restriction spaces.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionSpacesOnDomainsAndBoundaries) (narrower).  
+Status of the work: defined in FourierRestrictionSpacesAndKdV §1.7.  
 Needed by 1 paper (not checked):
 
 - [Sebastian Herr, Beomjong Kwak, *Strichartz estimates and global well-posedness of the cubic NLS on $\mathbb {T}^{2}$*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.11): as Restriction space (X=Y^s, compact intervals I)
@@ -425,7 +428,7 @@ Needed by 1 paper (not checked):
 
 A Riemannian covering is a smooth covering map p:(M,g)→(N,h) that is a local isometry. Equivalently, the metric upstairs is g=p*h; no connectedness or finite-degree assumption is built into the term.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RiemannianGeometry §R4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower); [PseudodifferentialOperators §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PseudodifferentialOperators) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [RiemannianGeometry §Complete pullback metrics and the universal covering manifold.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry); [RealSemisimpleLieGroups §5.6 Quotients by discrete subgroups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups).  
 Needed by 1 paper (not checked):
 
 - [Will Hide, Michael Magee, *Near optimal spectral gaps for hyperbolic surfaces*, Annals of Mathematics 198 (2023), no. 2](https://doi.org/10.4007/annals.2023.198.2.6): as Riemannian covering (finite-sheeted coverings of hyperbolic surfaces)
@@ -528,7 +531,8 @@ Also: Schatten matrix amplification.
 For a linear map T:S_p(H)→S_p(K), its mth Schatten amplification acts on m×m operator blocks by [A_ij]↦[T(A_ij)]. Its domain and target use the Schatten p-norms on C^m⊗₂H and C^m⊗₂K, rather than a coordinatewise norm on blocks.
 
 Built on: Hilbert tensor product.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SchattenClassesAndSchurMultipliers §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchattenClassesAndSchurMultipliers) (narrower); [SchattenClassesAndSchurMultipliers §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchattenClassesAndSchurMultipliers) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [SchattenClassesAndSchurMultipliers §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchattenClassesAndSchurMultipliers) (narrower).  
+Status of the work: defined in SchattenClassesAndSchurMultipliers §1.4.  
 Needed by 1 paper (not checked):
 
 - [José M. Conde-Alonso, Adrián M. González-Pérez, Javier Parcet, Eduardo Tablate, *Schur multipliers in Schatten-von Neumann classes*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.5): as Schatten amplification (finite amplifications of Schur multipliers and square functions)
@@ -550,7 +554,8 @@ Needed by 1 paper (not checked):
 Also: Σ_θ; Open sector; Sector S_{φ,ω}.  
 For a vertex ω∈R and a half-opening angle φ∈(0,π], the open sector is S_{φ,ω}={λ∈C∖{ω}: |arg(λ−ω)|<φ}, arg the principal argument in (−π,π]; it is symmetric about the ray ω+[0,∞). Resolvent estimates for generators of analytic semigroups use φ>π/2.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AsymptoticExpansions §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticExpansions) (narrower); [AsymptoticExpansions §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticExpansions) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [RealVariableHarmonicAnalysis §Sectors.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealVariableHarmonicAnalysis) (narrower).  
+Status of the work: defined in RealVariableHarmonicAnalysis.  
 Needed by 1 paper (not checked):
 
 - [Jun Geng, Zhongwei Shen, *Resolvent estimates in \(L^{\infty }\) for the Stokes operator in nonsmooth domains*, Inventiones mathematicae 243 (2026), no. 2](https://doi.org/10.1007/s00222-025-01383-4): as Sector in the complex plane (ω=0, Σ_θ={z≠0: |arg z|<π−θ} with θ∈(0,π/2))
@@ -641,7 +646,8 @@ Also: Isolated spectral patch; Isolated spectral subset; Spectral island.
 If the spectrum of a closed operator T splits as σ′∪σ″ with σ′ bounded and separated from σ″ by a closed curve Γ (for self-adjoint T: dist(σ′,σ″)>0), the Riesz projection P=(2πi)^{−1}∮_Γ(z−T)^{−1}dz reduces T and σ(T|_{PH})=σ′. For self-adjoint T, P is the spectral projection 1_{σ′}(T).
 
 Built on: Spectrum of an operator; Spectral measure.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [BanachAlgebras §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachAlgebras) (narrower); [SelfAdjointSpectralTheory §E.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/SelfAdjointSpectralTheory) (narrower); [SelfAdjointSpectralTheory §C.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/SelfAdjointSpectralTheory) (narrower); [UnboundedOperators §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [BanachAlgebras §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachAlgebras) (narrower); [QuantumOptimization §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumOptimization) (narrower); [UnboundedOperators §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorTheory/UnboundedOperators) (narrower).  
+Status of the work: defined in BanachAlgebras §2.1.  
 Needed by 1 paper (not checked):
 
 - [Wojciech De Roeck, Alexander Elgart, Martin Fraas, *Derivation of Kubo’s formula for disordered systems at zero temperature*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01227-z): as Isolated spectral patch (finite-volume torus Hamiltonian, patch of possibly several eigenvalues, projector zero-extended to the full torus)
@@ -688,7 +694,8 @@ Also: Holomorphic structure sheaf; O_X.
 For an open U⊂C^m or a complex manifold, the sheaf O assigns to each open set the C-algebra of holomorphic functions on it. For an analytic set A⊂U it assigns the functions that are locally restrictions of ambient holomorphic functions, i.e. O_A=O_U/I_A with I_A the ideal sheaf of germs vanishing on A.
 
 Built on: Analytic set.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexComparisonPartII §C0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [ComplexComparisonPartII §C-1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [ComplexKahlerGeometry §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [ComplexComparisonPartII §C-1.1 Analytic local models and scheme analytification](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (wider); [ComplexKahlerGeometry §3.4 Local algebra, the Nullstellensatz, coherence and singular loci](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
+Status of the work: defined in ComplexComparisonPartII §C-1.1.  
 Needed by 1 paper (not checked):
 
 - [Yuta Kusakabe, *Oka properties of complements of holomorphically convex sets*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.7): as Holomorphic structure sheaf (open sets and reduced analytic sets)
@@ -733,7 +740,8 @@ Needed by 1 paper (not checked):
 Also: Sinc kernel; Bulk kernel.  
 For a>0, the sine kernel is S_a(z,w)=sin(a(z−conj w))/(a(z−conj w)) for z≠conj w and 1 when z=conj w; it is entire in z and anti-entire in w. The choice a=π corresponds to unit mean spacing on the real line.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RandomMatrices §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower); [DiracScatteringAndNonlinearFourierTransform §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (same); [RandomMatrices §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
+Status of the work: defined in DiracScatteringAndNonlinearFourierTransform §2.7.  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Sine kernel (a=π on the real line, a=1/2 in the angular unit-circle scaling)
@@ -799,7 +807,8 @@ Also: Partial Sobolev space; W^{d,p} space.
 For a Riemannian domain U, degree k and 1≤p≤∞, W^{d,p}(U;Λ^k) consists of L^p k-forms ω whose distributional exterior derivative dω also belongs to L^p. It carries the graph norm ‖ω‖_p+‖dω‖_p, and in top degree dω=0; unlike componentwise W^{1,p}, only exterior differentiation is controlled.
 
 Built on: Weak exterior derivative.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [SobolevDifferentialForms §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevDifferentialForms) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [SobolevDifferentialForms §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevDifferentialForms) (narrower).  
+Status of the work: defined in SobolevDifferentialForms §3.1.  
 Needed by 1 paper (not checked):
 
 - [Susanna Heikkilä, Pekka Pankka, *De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean*, Annals of Mathematics 201 (2025), no. 2](https://doi.org/10.4007/annals.2025.201.2.3): as Partial Sobolev space (U=B₂^n, p=n/k, the same p on ω and dω)
@@ -892,7 +901,8 @@ Needed by 1 paper (not checked):
 For a nonnegative self-adjoint operator T with zero in its spectrum, the gap above zero is inf(σ(T)∩(0,∞)), taking inf ∅=+∞; a positive finite value separates zero from the remaining spectrum. This definition includes continuous spectrum and does not require the gap endpoint to be an eigenvalue.
 
 Built on: Self-adjoint operator; Spectrum of an operator.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SchrodingerOperatorsAndSpectralTypes §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes) (narrower); [CongruenceSpectralGap §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CongruenceSpectralGap) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [CanonicalModelsAndGonality §8.3 Hyperbolic area and the variational `λ₁`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CanonicalModelsAndGonality) (narrower); [CongruenceSpectralGap §0.4 Positive spectral bottom](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CongruenceSpectralGap) (narrower).  
+Status of the work: defined in CanonicalModelsAndGonality §8.3.  
 Needed by 1 paper (not checked):
 
 - [Will Hide, Michael Magee, *Near optimal spectral gaps for hyperbolic surfaces*, Annals of Mathematics 198 (2023), no. 2](https://doi.org/10.4007/annals.2023.198.2.6): as Spectral gap (Laplacian on a connected finite-area hyperbolic surface)

@@ -111,7 +111,7 @@ Also: Riemann mapping; Uniformizing map; Normalized Riemann map.
 For a simply connected domain Ω ⊆ ℂ̂ whose complement contains at least two points, a Riemann map is a biholomorphism from the unit disc 𝔻 (or from another fixed disc, such as ℂ̂ ∖ cl 𝔻) onto Ω. It exists by the Riemann mapping theorem and is unique up to precomposition by a Möbius automorphism of the disc, hence unique once f(0) and arg f′(0) are prescribed.
 
 Built on: Riemann sphere; Möbius transformation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ConformalMappingPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ConformalMappingPartII §1.2 Pointed analytic cover uniqueness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConformalMappingPartII) (narrower); [ConformalMapping §3.1 Conformal packaging of the Riemann map](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/ConformalMapping).  
 Needed by 1 paper (not checked):
 
 - [Curtis T. McMullen, *The question mark function, welding, and complex dynamics*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01405-9): as Riemann map (from 𝔻 or from ℂ̂ ∖ cl 𝔻, normalized at 0 or ∞ with positive derivative)
@@ -290,7 +290,8 @@ Also: Scaling limit; continuum limit of spin fluctuations.
 A scaling limit is a generalized random field Φ for which the joint laws of all finitely many normalized smeared lattice variables Φ_a(f)=c_a∑_x f(ax)σ_x converge weakly to the corresponding joint laws of Φ(f) as a↓0 along a specified sequence. Finite-volume removal, normalization and any dependence of model parameters on a are part of the limiting prescription, and no pointwise spin convergence is implied.
 
 Built on: Generalized random field; Lattice regularization.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ConstructiveFieldTheoryPhi4 §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ConstructiveFieldTheoryPhi4 §7.2 Reachability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Status of the work: defined in ConstructiveFieldTheoryPhi4 §7.2.  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Scaling limit (four-dimensional φ⁴ or Ising fields; remove volume first, then L=1/a→∞, with parameters varying)
@@ -370,7 +371,8 @@ Also: Euclidean n-point function; moment distribution.
 The nth Schwinger function of a generalized Euclidean random field is its nth moment distribution, characterized by S_n(f₁⊗⋯⊗f_n)=E[Φ(f₁)⋯Φ(f_n)] whenever the moments and the indicated distributional continuity exist. If represented by a locally integrable kernel, this pairing is the integral of S_n(x₁,…,x_n)∏_j f_j(x_j); S₂ is the covariance only for a centered field.
 
 Built on: Generalized random field.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ConstructiveFieldTheoryPhi4 §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [RelativisticQuantumFieldTheory §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ConstructiveFieldTheoryPhi4 §6.2 Moment functionals and Schwinger functions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Status of the work: defined in ConstructiveFieldTheoryPhi4 §6.2.  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Schwinger function (continuum scaling limits, particularly a locally integrable second moment kernel)
@@ -530,7 +532,8 @@ Also: Semipositive adelic metric; Admissible metric.
 A continuous metric on a line bundle L at a place v is semipositive if it is a uniform limit, in the sense that the logarithm of the ratio of metrics tends to 0 uniformly on X_v^an, of smooth metrics with nonnegative curvature form (archimedean v) or of model metrics coming from relatively nef models of positive powers L^e (non-archimedean v). An adelic metric is semipositive if it is semipositive at every place.
 
 Built on: Adelic metrized line bundle; Model metric; Nef numerical class; Positive closed current; dd^c operator.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArithmeticDynamics §4.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [TropicalAndBerkovichArithmetic §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArakelovGeometryAndAbelianHeightsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [HeightsRationalPointsAndObstructions §5.17b Adelic model limits](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (same); [TropicalAndBerkovichArithmetic §6.3 Semipositive and integrable metrics](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArakelovGeometryAndAbelianHeightsPartII §0.1 Continuous hermitian line bundles on projective arithmetic varieties](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower).  
+Status of the work: defined in HeightsRationalPointsAndObstructions §5.17b.  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Semipositive metric (uniform limits of nonnegatively curved smooth metrics and of relatively nef model metrics)
@@ -541,7 +544,7 @@ Also: SSYT; Semistandard tableau; Column-strict tableau; Semistandard tableau of
 A semistandard Young tableau of (skew) shape λ/μ is a filling of the boxes of the skew diagram λ/μ by positive integers that weakly increases along rows and strictly increases along columns (downwards in English, upwards in French convention); its monomial is x^T = ∏_i x_i^{(number of entries i)}. For a tuple of skew shapes one fills the disjoint union semistandardly on each component; with a negative alphabet the roles are exchanged (strict along rows, weak along columns).
 
 Built on: Skew partition.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchurWeyl §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (same); [TypeAHeckeAlgebras §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TypeAHeckeAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchurWeyl §7.1 Skew tableaux, jeu de taquin and Knuth equivalence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SchurWeyl) (same); [TypeAHeckeAlgebras §4.11 The finite joint edge law in the tensor model](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TypeAHeckeAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [J. Blasiak, M. Haiman, J. Morse, A. Pun, G. Seelinger, *Dens, nests and the Loehr-Warrington conjecture*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1057): as Semistandard tableau on a tuple of skew diagrams (tuples of skew diagrams, French convention; negative tableaux)
@@ -643,7 +646,8 @@ Needed by 1 paper (not checked):
 Also: Curvature; Plane-curve curvature.  
 For a regular C² curve q:I→ℝ² in an oriented Euclidean plane, its signed curvature is κ=det(q′,q″)/||q′||³. Equivalently κ=dθ/ds for the tangent angle θ and positively directed arclength s; reversing the orientation changes its sign.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MathematicalBilliards §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [MathematicalBilliards §Tables.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Status of the work: defined in MathematicalBilliards.  
 Needed by 1 paper (not checked):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Curvature (positive everywhere for a counterclockwise planar billiard boundary)
@@ -787,7 +791,8 @@ Needed by 1 paper (not checked):
 Also: space of càdlàg functions; D(ℝ₊,F); Skorokhod J₁ topology.  
 For a metric space F, the Skorokhod space D(ℝ₊,F) is the set of right-continuous functions ℝ₊→F with left limits, with the Skorokhod J₁ topology: convergence uniformly on compact time intervals after composing with increasing time homeomorphisms uniformly close to the identity. For F Polish it is Polish, and its Borel σ-algebra is generated by the evaluation maps.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [OptimalTransport §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [SkorokhodSpace §1.2 The J1 topology on `[0,∞)`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SkorokhodSpace) (same); [SkorokhodSpace §Paths on `[0,∞)`.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SkorokhodSpace) (same).  
+Status of the work: defined in SkorokhodSpace §1.2.  
 Needed by 1 paper (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Skorokhod space (metric space F, J₁ topology and Borel σ-algebra)
@@ -809,7 +814,8 @@ Needed by 1 paper (not checked):
 Also: volume; invariant volume; volume-preserving action; smooth invariant measure.  
 A Borel measure on a smooth manifold is smooth (a volume) if in every chart it has a positive density of class Cʳ (continuous for r=0) with respect to Lebesgue measure. Equivalently it is the measure of a positive density, or of a nowhere-vanishing top form on an oriented manifold. An action is volume-preserving if every acting diffeomorphism pushes such a measure forward to itself.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SmoothBundlesConnections §B2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [SobolevMapsBetweenManifolds §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SobolevMapsBetweenManifolds) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [SmoothBundlesConnections §B2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
+Status of the work: defined in SmoothBundlesConnections §B2.4.  
 Needed by 1 paper (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as Invariant volume (invariance required only for the subgroup A (or a single element a))
@@ -971,7 +977,7 @@ Also: ball packing; packing of congruent balls; lattice sphere packing; lattice 
 A sphere packing in ℝⁿ is a family of open Euclidean balls of a common radius r>0 that are pairwise disjoint; equivalently, a set C of centres with mutual distances at least 2r. It is a lattice packing if C is a full-rank lattice L, possibly translated. This is possible with radius r iff 2r≤λ₁(L), the minimal norm of a nonzero vector of L.
 
 Built on: Lattice in a locally compact group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LatticePackingsAndPerfectForms §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [LatticePackingsAndPerfectForms §Summary.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower); [HardSphereDynamicsAndKineticLimits §3.1 Hard-core phase spaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Boaz Klartag, *Lattice packing of spheres in high dimensions using a stochastically evolving ellipsoid*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01412-w): as Sphere packing (general); Lattice sphere packing (lattice packings)
@@ -981,7 +987,8 @@ Needed by 1 paper (not checked):
 Also: n-point function; two-point function; spin moment.  
 For a probability law on spin configurations, its n-point spin correlation function is S(x₁,…,x_n)=E[∏_(j=1)^n σ_(x_j)], whenever the product is integrable. These are full moments, allowing repeated sites; centered or connected correlations require subtraction of lower moments.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ConstructiveFieldTheoryPhi4 §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [ConstructiveFieldTheoryPhi4 §Expectations and multi-indices.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §4.1 Monotone limits of correlation functions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §4.3 Two-point function, susceptibility and critical point](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Status of the work: defined in ConstructiveFieldTheoryPhi4.  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Spin correlation function (zero-field Ising or scalar-spin Gibbs laws, including two-point functions)
@@ -1095,7 +1102,7 @@ Needed by 1 paper (not checked):
 Also: STS(N); S(2,3,N); 2-(N,3,1) design; Triangle decomposition of K_N.  
 A Steiner triple system of order N is a set of N points with a family of 3-element subsets, its triples, such that every pair of distinct points lies in exactly one triple; equivalently it is a decomposition of the edge set of K_N into triangles. It then has N(N − 1)/6 triples, and one exists exactly when N ≡ 1 or 3 (mod 6).
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StronglyRegularGraphsAndDesigns §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StronglyRegularGraphsAndDesigns) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings).  
 Needed by 1 paper (not checked):
 
 - [Matthew Kwan, Ashwin Sah, Mehtaab Sawhney, Michael Simkin, *High-girth Steiner triple systems*, Annals of Mathematics 200 (2024), no. 3](https://doi.org/10.4007/annals.2024.200.3.4): as Steiner triple system (general)

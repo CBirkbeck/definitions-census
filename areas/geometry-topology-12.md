@@ -8,7 +8,7 @@ Also: LSMH; Locally stable singular minimal hypersurface.
 A connected embedded minimal hypersurface Σ of finite area in an (n+1)-dimensional Riemannian manifold M, whose singular set closure(Σ)∖Σ is small (e.g. H^{n−2}(closure(Σ)∖Σ)=0), is locally stable if every point p∈M, including singular points, has a neighbourhood U_p in which Σ is stable for compactly supported ambient variations. One-sided hypersurfaces are allowed.
 
 Built on: Stable minimal hypersurface; Minimal hypersurface; Regular locus of a hypersurface closure.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
 Needed by 1 paper (not checked):
 
 - [Yangyang Li, Zhihan Wang, *Minimal hypersurfaces for generic metrics in dimension 8*, Inventiones mathematicae 240 (2025), no. 3](https://doi.org/10.1007/s00222-025-01333-0): as Locally stable minimal hypersurface (seven-dimensional hypersurfaces in closed eight-manifolds with H⁵(closure∖Σ)=0)
@@ -19,7 +19,7 @@ Also: Log discrepancy function; Weight function; A_X(v).
 For a pair (X,Δ) with K_X+Δ Q-Cartier and a prime divisor E on a normal model f:Y→X birational to X, the log discrepancy is a(E,X,Δ)=1+ord_E(K_Y−f^*(K_X+Δ)), with compatible canonical divisors. It extends homogeneously to divisorial valuations c·ord_E. For a degeneration over a DVR with a relative volume form Ω, it gives the weight function wt_Ω on X_K^an (Mustaţă–Nicaise). In the input's normalisation this equals a_i/b_i at the divisorial point of a component E_i of 𝒳_0=Σb_iE_i, where Σa_iE_i is the divisor of Ω as a section of the relative log canonical bundle.
 
 Built on: Model of a variety over a discrete valuation ring; Quasi-monomial valuation; Berkovich analytification.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MultiplierIdealsOfPairsAndPointSeparation §9.10a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/MultiplierIdealsOfPairsAndPointSeparation) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [JetSchemesAndArcSpaces §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JetSchemesAndArcSpaces) (narrower); [LogCalabiYauPairs §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogCalabiYauPairs) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yang Li, *Intermediate complex structure limit for Calabi-Yau metrics*, Inventiones mathematicae 240 (2025), no. 2](https://doi.org/10.1007/s00222-024-01314-9): as Log discrepancy (weight function of the volume form Ω on X_K^an, computed on dlt models)
@@ -77,7 +77,7 @@ Also: Ricci curvature bound; Nonnegative Ricci curvature; Positive Ricci curvatu
 A Riemannian manifold satisfies Ric≥K for a real K if Ric_x(v,v)≥K g(v,v) for all x and v; Ric≥0 is nonnegative Ricci curvature. Positive Ricci curvature Ric>0 means Ric_x is positive definite at every point, without a uniform positive lower bound on noncompact manifolds.
 
 Built on: Ricci tensor.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StringOrientation §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StringOrientation) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [StringOrientation §6.1 Positive Ricci curvature and Stolz's conjecture (S6.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StringOrientation) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Elia Bruè, Aaron Naber, Daniele Semola, *Fundamental groups and the Milnor conjecture*, Annals of Mathematics 201 (2025), no. 1](https://doi.org/10.4007/annals.2025.201.1.4): as Ricci curvature bound (Ric≥0 and pointwise Ric>0)
@@ -177,7 +177,7 @@ Needed by 1 paper (not checked):
 Also: Manifold with embedded corners; Compact manifold with corners (Melrose).  
 An n-manifold with corners is a second-countable Hausdorff space with a maximal atlas of charts to open subsets of [0,∞)^k×R^{n−k} (k varying) with smooth transition maps; the depth of a point is the number of vanishing [0,∞)-coordinates. In Melrose's convention every boundary hypersurface is moreover embedded, equivalently has a global boundary defining function.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DifferentialGeometry §5.5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DifferentialGeometry §5.5b Smooth faces, abstract boundary and corner Stokes.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Kottke, Frédéric Rochon, *\(L^{2}\)-Cohomology of quasi-fibered boundary metrics*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01253-5): as Manifold with corners (compact manifolds with corners, Melrose's embedded convention)
@@ -212,7 +212,7 @@ Also: Marked Riemann surface; Marked hyperbolic surface; Marking.
 Fix a reference surface S. A marked Riemann surface (resp. marked hyperbolic surface) is a pair (X,m) with X a Riemann surface (resp. hyperbolic surface) and m:S→X an orientation-preserving homeomorphism. Two marked surfaces (X,m),(Y,n) are equivalent if n∘m⁻¹ is homotopic to a conformal equivalence (resp. an isometry) X→Y; with boundary, homotopies may move boundary points along the boundary.
 
 Built on: Surface.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower); [TeichmullerGeometry §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TeichmullerGeometry §0.4 Markings and their equivalence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Huiping Pan, Michael Wolf, *Ray structures on Teichmüller space*, Acta Mathematica 236 (2026), no. 1](https://doi.org/10.4310/acta.2026.v236.n1.a2): as Marked surface (conformal and hyperbolic markings, closed or with boundary)
@@ -283,7 +283,7 @@ Also: Maximal affine development of a geodesic.
 An affinely parametrized geodesic is maximal if it has no extension as a geodesic to a strictly larger parameter interval in the same manifold; future maximality refers only to the upper endpoint. With initial parameter zero its future affine lifetime is the supremum of its future interval, and its numerical value depends on the initial tangent’s normalization.
 
 Built on: Levi-Civita connection.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [SemiRiemannianFoundations §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [SemiRiemannianFoundations §3.2 Geodesic predicates, spray, maximal flow and exponential](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SemiRiemannianFoundations); [HopfRinow §Maximal interval and homogeneity:](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/HopfRinow).  
 Needed by 1 paper (not checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Maximal geodesic (future null geodesics used in an incompleteness criterion)
@@ -306,7 +306,8 @@ Also: Maximal cusp.
 The maximal horocusp of a chosen cusp is obtained by enlarging its horoball H until its interior first ceases to embed: the translates γH, γ∉Γ_H, have interiors disjoint from H and at least one is tangent to H. Its boundary may touch itself; for several cusps one must specify whether the others are fixed or all are enlarged simultaneously.
 
 Built on: Horocusp.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GeometricTopology §7.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [GeometricTopology §Maximal cusps.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (same).  
+Status of the work: defined in GeometricTopology.  
 Needed by 1 paper (not checked):
 
 - [David Gabai, Robert Haraway, Robert Meyerhoff, Nathaniel Thurston, Andrew Yarmola, *Hyperbolic 3-manifolds of low cusp volume*, Duke Mathematical Journal 175 (2026), no. 16](https://doi.org/10.1215/00127094-2025-0084): as Maximal horocusp (one cusp at a time, not simultaneous maximisation)
@@ -456,7 +457,7 @@ Needed by 1 paper (not checked):
 Also: Metric quotient; Orbit space metric.  
 For a group G acting by isometries on a metric space X, the quotient X/G carries d([x],[y])=inf_(g∈G) d(x,g·y). This is always a pseudometric and is a metric when the orbits are closed, for example for finite groups or properly discontinuous actions such as lattice translations.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HardSphereDynamicsAndKineticLimits §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [YangMillsConnectionsAndCaloricGauge §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CompactQuantumMetricSpaces §4.6 Examples and Jordan estimates](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompactQuantumMetricSpaces) (narrower); [RiemannianGeometry §R4.9.6c. Smooth local graph retention and positive exit cost](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as Metric quotient (finite groups and lattice translation actions)
@@ -571,7 +572,8 @@ Also: N_L.
 For a Lagrangian submanifold L of a symplectic manifold, the minimal Maslov number N_L is the non-negative generator of the subgroup μ_L(π₂(M,L))⊂Z, where μ_L is the Maslov class; by convention N_L=∞ (some authors 0) when this image is zero. For orientable L it is even.
 
 Built on: Maslov index; Homotopy group; Lagrangian submanifold.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FukayaTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [FukayaTheory §3.1 Finite-order regularity and relative perturbations (FK3.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (same).  
+Status of the work: defined in FukayaTheory §3.1.  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Minimal Maslov number (hypothesis N_L≥3 (no discs of Maslov index ≤2))
@@ -665,7 +667,7 @@ Also: M_κ^n; Space form; Standard model space.
 For κ∈R and n≥1, M_κ^n is the complete simply connected Riemannian n-manifold of constant sectional curvature κ, viewed as a geodesic metric space: the round sphere of radius 1/√κ for κ>0, Euclidean space for κ=0, and hyperbolic space with metric scaled by 1/√(−κ) for κ<0. Its diameter D_κ is π/√κ for κ>0 and ∞ otherwise.
 
 Built on: Hyperbolic space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RiemannianGeometry §R4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [RiemannianGeometry §R4. Comparison, complete manifolds and space forms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jean-François Lafont, Lorenzo Ruffoni, *Special cubulation of strict hyperbolization*, Inventiones mathematicae 236 (2024), no. 3](https://doi.org/10.1007/s00222-024-01241-9): as Model space of constant curvature (general κ, as metric spaces)
@@ -675,7 +677,8 @@ Needed by 1 paper (not checked):
 Also: Derived module category; Mod C; Derived category of dg modules.  
 For a small A∞ or dg category C over a commutative ring k, Mod C is the dg (or stable ∞-) category of A∞ functors C^op→Ch(k) with A∞ natural transformations, quasi-isomorphisms inverted; the Yoneda functor sends c to the representable module Hom_C(−,c). Whether such modules are called left or right varies between sources.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DGAInfinity §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [DGAInfinity §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
+Status of the work: defined in DGAInfinity §5.1.  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Microlocal Morse theory of wrapped Fukaya categories*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.1): as Derived module category (k=Z, unbounded complexes; the paper calls these left modules)
@@ -780,7 +783,7 @@ Also: Covering monodromy group.
 For a connected degree-d covering X→Y, its monodromy group is the image of π₁(Y) in the permutation group of a fibre. Equivalently it is π₁(Y) modulo the normal core of the subgroup defining the covering; a branched covering uses the complement of the branch values.
 
 Built on: Branched covering of surfaces.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BelyiMaps §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [BelyiMaps §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [NoncongruenceModularForms §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncongruenceModularForms) (narrower); [GroupActionsOnRiemannSurfaces §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupActionsOnRiemannSurfaces) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [BelyiMaps §0.3 The monodromy group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chris Wendl, *Transversality and super-rigidity for multiply covered holomorphic curves*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.2): as Monodromy group (finite holomorphic covers after deleting precisely the critical values)
@@ -815,7 +818,7 @@ Also: Monotone Lagrangian.
 A Lagrangian submanifold L of (M,ω) is monotone if there is a constant τ>0 with ω(u)=τ·μ_L(u) for every u∈π₂(M,L), where ω(u) is the symplectic area and μ_L the Maslov class. Then M is monotone on spherical classes with the matching constant; the negatively monotone variant allows τ<0, matching a negatively monotone ambient manifold.
 
 Built on: Maslov index; Symplectic area; Homotopy group; Monotone symplectic manifold.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FukayaTheory §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FukayaTheory §3.1 Finite-order regularity and relative perturbations (FK3.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Monotone Lagrangian submanifold (τ of the sign matching λ (monotone or negatively monotone))
@@ -886,7 +889,7 @@ Also: Morse–Bott family; Morse–Bott contact form; Morse–Bott torus.
 For a contact form (or stable Hamiltonian structure) with Reeb flow φ_t, a closed submanifold N_T of points lying on closed orbits of period T is Morse–Bott if T_pN_T=ker(dφ_T(p)−id) for all p∈N_T and dα has constant rank on N_T; the form is Morse–Bott if all such sets are submanifolds of this kind. In dimension three a Morse–Bott torus of orbits can be perturbed to a nondegenerate form with one elliptic and one hyperbolic orbit corresponding to the critical points of a Morse function on the circle of orbits.
 
 Built on: Closed orbit; Linearized return map of a closed orbit; Nondegenerate contact form.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HeegaardFloer §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeegaardFloer) (narrower).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
 Needed by 1 paper (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Morse–Bott family (negative Morse–Bott boundary torus, return matrix [[1,0],[a,1]] with a<0, perturbed to e and h)
@@ -978,7 +981,7 @@ Also: Multiple fiber.
 For a proper surjective holomorphic map f:X→C from a complex manifold (typically a surface) onto a curve, the fibre over p is multiple if its fibre divisor f*(p)=Σn_iC_i equals mD for an effective divisor D and an integer m≥2, equivalently gcd(n_i)>1; the largest such m is its multiplicity. Non-reduced fibres need not be multiple (e.g. Kodaira type I₀*).
 
 Built on: Effective divisor; Elliptic surface.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [RelativeJacobiansAndIntegralCurveModels §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativeJacobiansAndIntegralCurveModels) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §2.2 divisors of fiber and canonical type](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [NeronModelsAndSemistableAbelianVarietiesPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [EnriquesSurfacesAndIntegralNonexistence §1.7 Double fibres](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, *The homology of moduli spaces of 4-manifolds may be infinitely generated*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.26): as Multiple fiber (fibres of elliptic fibrations over ℂP¹; used as ‘no multiple fibre’)
@@ -1091,7 +1094,7 @@ Also: Numerically effective line bundle; Relatively nef line bundle; π-nef line
 A line bundle L on a compact complex space or proper variety Y is nef if deg(L|_C)≥0 for every irreducible compact curve C⊂Y; for a proper morphism π:Y→X it is nef over X (π-nef) if this holds for every compact curve contracted by π. On non-projective compact Kähler manifolds the analytic definition (c₁(L) a limit of Kähler classes) is used instead.
 
 Built on: Degree of a line bundle on a curve; Holomorphic vector bundle; Projective morphism.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [DynamicalDegreesOfRationalMaps §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.5 Relatively nef invertible sheaves and ℝ-Cartier classes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [ComplexComparisonPartII §C5.4f Singular Hermitian metrics on line bundles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Relatively nef line bundle (relatively nef over X for A=K_Y⁻¹)
@@ -1101,7 +1104,7 @@ Needed by 1 paper (not checked):
 Also: Variational 2-capacity; Sobolev 2-capacity; Newtonian zero-capacity set.  
 For compact K⊂R^n, n≥3, cap(K)=inf{∫|∇v|²: v∈C_c^∞(R^n), v≥1 on a neighbourhood of K}, up to a normalizing constant; it extends to open sets by inner regularity and to arbitrary sets by outer regularity. On a smooth manifold a closed set has zero capacity if each of its pieces compactly contained in a chart has zero Euclidean capacity, a property independent of the charts.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ProjectionsSlicesAndKakeya §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProjectionsSlicesAndKakeya) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [CapacityAndFinePotentialTheory §3.2 Equilibrium measures and the capacity of compact sets](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CapacityAndFinePotentialTheory) (narrower); [CapacityAndFinePotentialTheory §3.3 Capacity of arbitrary sets](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CapacityAndFinePotentialTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Chao Li, *Generalized soap bubbles and the topology of manifolds with positive scalar curvature*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.3): as Newtonian capacity (zero-capacity closed subsets of S^n)

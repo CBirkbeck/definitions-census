@@ -33,24 +33,26 @@ In this repository: [`areas/`](areas/README.md) has the list by area, [`papers.m
 
 The [Tau Ceti roadmaps](https://github.com/TauCetiProject/TauCetiRoadmap) are plans for formalising areas of
 mathematics, and many of them define notions of this list. For 8,235 entries the list says whether a roadmap
-defines the notion and where, with a link to the roadmap and the section number. 5,016 of these comparisons rest
-on two or more readings; the other 3,219 rest on a single reading, and say so. 4,867 entries were read
-once more without the earlier verdict, and every finding of that reading that a roadmap defines the notion, in full or
-for some of the cases, was checked by a further reading; for these entries the table counts the latest outcome.
+defines the notion and where, with a link to the roadmap and the section number. 6,464 of these comparisons rest
+on two or more readings; the other 1,771 rest on a single reading, and say so. 6,413 entries were read
+once more without the earlier verdict. A finding of that reading that a roadmap defines the notion, in full or
+for some of the cases, counts only when another reading agrees with it: the earlier one, or a further reading by a
+different reader. Where two readings disagreed, a third decided, and an entry on which no two readings agree is listed
+as not settled. For these entries the table counts the latest outcome.
 
-Roadmap comparison last updated: 15 December 2026.
+Roadmap comparison last updated: 16 December 2026.
 
 | Outcome | Entries |
 |---|---|
-| A roadmap defines it, in the generality or for the cases these papers need | 3,042 |
-| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 2,057 |
-| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 46 |
-| No roadmap defines it | 3,090 |
+| A roadmap defines it, in the generality or for the cases these papers need | 2,996 |
+| Roadmaps define a narrower notion than these papers need, or cover only some of their cases | 2,038 |
+| Not settled (one reader finds the roadmaps' notion too narrow, two readers disagree, or the place is unconfirmed) | 17 |
+| No roadmap defines it | 3,184 |
 | Not compared with the roadmaps | 0 |
 
 Beside each place the list says whether the roadmap's notion is the same as, narrower than or wider than the entry.
 An entry can be covered although every place listed is narrower: the places together cover the cases these papers use,
-and the entry says so (810 entries). A single reading is less reliable than two: among the entries read twice,
+and the entry says so (520 entries). A single reading is less reliable than two: among the entries read twice,
 the second reader changed the first reader's verdict on roadmap coverage in a noticeable share of cases.
 
 ## What is being done about the gaps
@@ -59,19 +61,19 @@ Each entry shows the status of the work on it, where there is one:
 
 | Status of the work | Entries |
 |---|---|
-| Found defined in a roadmap on `main` after all | 476 |
-| Being added to an existing roadmap, in an open pull request | 114 |
+| Found defined in a roadmap on `main` after all | 1,116 |
+| Being added to an existing roadmap, in an open pull request | 112 |
 | In a new roadmap that an open pull request adds | 64 |
 | Planned for a new roadmap that is in preparation | 213 |
 | Planned for a proposed new roadmap | 1,051 |
-| Planned for an existing roadmap | 2,821 |
+| Planned for an existing roadmap | 2,817 |
 | Left out: the same notion is defined or planned elsewhere, it is specific to one paper, or the Lean libraries have it | 65 |
-| No status: found defined only at places not on `main` | 60 |
-| No status: covered for some of the cases or not settled, and not in the plan | 847 |
+| No status: found defined only at places not on `main` | 75 |
+| No status: covered for some of the cases or not settled, and not in the plan | 900 |
 
 - **Sections added to existing roadmaps.** Where an existing roadmap is the natural home of a definition, the
   definition becomes a section of that roadmap, with a few basic checks; open pull requests do this for
-  29 entries in geometric analysis ([#6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212)), 34 in arithmetic geometry
+  29 entries in geometric analysis ([#6212](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6212)), 32 in arithmetic geometry
   ([#6292](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6292)) and 51 in dynamics and ergodic theory ([#6303](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6303)).
 - **New "dictionary" roadmaps.** Where no roadmap is the natural home, a new roadmap states the definitions of one
   subject, each with a few basic checks and nothing else; 6 have open pull requests

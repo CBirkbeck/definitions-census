@@ -30,7 +30,7 @@ Also: Pullback Cauchy–Riemann operator; φ*D.
 For a real Cauchy–Riemann operator D on E→Σ and a nonconstant holomorphic map φ:Σ′→Σ, φ*D is the real Cauchy–Riemann operator on φ*E determined by φ*D(φ*s)=φ*(Ds); locally, if D=∂̄+A then φ*D=∂̄+φ*A. For nodal Σ′ it acts on sections over the normalization that agree at both preimages of each node, with values in (0,1)-forms on the normalization.
 
 Built on: Real Cauchy–Riemann operator; Nodal Riemann surface; Bundle-valued (0,1)-form.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AnalyticStableMaps §0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AnalyticStableMaps §0.8 Normal operators of branched covers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStableMaps) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Shaoyun Bai, Mohan Swaminathan, *Bifurcations of embedded curves and toward an extension of Taubes’s Gromov invariant to Calabi–Yau 3-folds*, Duke Mathematical Journal 173 (2024), no. 15](https://doi.org/10.1215/00127094-2023-0070): as Pullback Cauchy–Riemann operator (normal operators of embedded curves pulled back by stable holomorphic maps, nodal sources allowed)
@@ -86,7 +86,8 @@ Needed by 1 paper (not checked):
 Also: Quadratic form refining a bilinear form; Quadratic enhancement.  
 For an abelian group H (often an F₂-vector space such as H/2H) with a bilinear form ⟨·,·⟩ valued mod 2, a quadratic refinement is a function q:H→Z/2 with q(u+v)=q(u)+q(v)+⟨u,v⟩. Any two differ by a linear functional, so for a nondegenerate form they form a torsor under H; the Arf invariant classifies them.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower); [GeometricTopology §4.3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [HomotopySpheres §7B.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HomotopySpheres) (narrower); [TangentialBordism §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §Wall quadratic forms.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower); [TangentialBordism §8.1 Spin-surface quadratic refinement (B3.2(b))](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (narrower).  
+Status of the work: defined in GeometryOfNumbersAndQuadraticArithmetic.  
 Needed by 1 paper (not checked):
 
 - [Matthias Kreck, Yang Su, *Mapping class group of manifolds which look like 3-dimensional complete intersections*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0036): as Quadratic refinement (refinements of the mod-2 intersection form on H³(#^g(S³×S³)) from a stable framing)
@@ -109,7 +110,7 @@ Also: QH_*(M,ω); Quantum chain complex QC_*(f,g); Fundamental class [M].
 The quantum homology of a closed (semipositive) symplectic manifold is QH_*(M)=H_*(M;Z/2)⊗Λ_ω as a graded module over the Novikov ring Λ_ω, at chain level the Morse complex of a Morse–Smale pair tensored with Λ_ω, with the quantum product deforming the intersection product by genus-zero three-point Gromov–Witten invariants. Its unit is the fundamental class [M], at chain level the sum of the maxima of f.
 
 Built on: Morse–Smale pair; Gromov–Witten invariant.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GromovWittenTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [DGFloer §7.C.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [GromovWittenTheory §7.2 The quantum product](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower); [GromovWittenTheory §0.2 The Novikov coefficient ring and the completed state module](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GromovWittenTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dustin Connery-Grigg, *Hamiltonian Floer theory on surfaces: linking, positively transverse foliations and spectral invariants*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01274-0): as Quantum homology (module structure and the fundamental class only)
@@ -331,7 +332,8 @@ Also: Expansion wave.
 A rarefaction wave is a continuous expanding wave associated to a characteristic family in which the characteristic speeds increase across the wave, spreading an initial transition into a smooth fan. For a genuinely nonlinear one-dimensional conservation law it follows the corresponding characteristic integral curve; centered self-similarity is an additional condition, and multidimensional rarefactions require a specified characteristic foliation.
 
 Built on: Null hypersurface.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CompressibleEulerEquationsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [CompressibleEulerEquationsPartII §4.1 Centered null foliations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Status of the work: defined in CompressibleEulerEquationsPartII §4.1.  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves I: the energy estimates*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.2): as Rarefaction wave (positive-time acoustic fans perturbing a plane centered Euler rarefaction)
@@ -377,7 +379,8 @@ Needed by 1 paper (not checked):
 Also: Federer reach; Set of positive reach.  
 For a nonempty closed A⊂R^n, reach(A) is the supremum of r≥0 such that every point at distance less than r from A has a unique nearest point in A (possibly +∞, e.g. for closed convex A); A has positive reach if reach(A)>0. The local reach at a∈A uses only points in a neighbourhood of a.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [TopologicalDataAnalysis §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalDataAnalysis) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [TopologicalDataAnalysis §5.2 Critical points, weak feature size and reach](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalDataAnalysis) (same).  
+Status of the work: defined in TopologicalDataAnalysis §5.2.  
 Needed by 1 paper (not checked):
 
 - [Ulrich Menne, Christian Scharrer, *A priori bounds for geodesic diameter. Part III. A Sobolev–Poincaré inequality and applications to a variety of geometric variational problems*, Duke Mathematical Journal 175 (2026), no. 9](https://doi.org/10.1215/00127094-2025-0051): as Reach (compact C² submanifolds, which have positive reach)
@@ -517,7 +520,8 @@ Also: Minimal cone with smooth link; Minimal hypercone with isolated singularity
 A regular minimal cone in R^{k+1} is a closed dilation-invariant set C (cone with vertex 0) such that C∖{0} is a smooth properly embedded hypersurface with zero mean curvature; equivalently its link C∩S^k is a smooth closed minimal hypersurface of the sphere. It is nonflat if it is not a hyperplane.
 
 Built on: Geometric cone; Minimal hypersurface.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MinimalSurfaces §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [MinimalSurfaces §7.8 Stability across a singular set, strict stability and minimal cones](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower); [RiemannianGeometry §R5a.2. First variation and immersion examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
+Status of the work: defined in MinimalSurfaces §7.8.  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Kyeongsu Choi, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0034): as Regular minimal cone (hypercones in R^(k+1), vertex possibly singular)
@@ -709,7 +713,7 @@ Also: T⌞A; Current restricted to a set.
 For a current T representable by integration, T=‖T‖∧ξ (in particular of locally finite mass), and a ‖T‖-measurable set A, the restriction is (T⌞A)(ω)=∫_A⟨ω,ξ⟩d‖T‖; for an integer rectifiable current it restricts the multiplicity to A. For an open set it agrees on forms supported there with T itself; mod-p restriction is taken on representatives where the result is independent of the choice.
 
 Built on: Current; Mass of a current; Integer rectifiable current.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricCurrents §G1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (same); [GeometricCurrents §G2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricCurrents §G1.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents); [GeometricCurrents §G2.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
 Needed by 1 paper (not checked):
 
 - [Camillo De Lellis, Jonas Hirsch, Andrea Marchese, Luca Spolaor, Salvatore Stuvard, *Fine structure of the singular set of area-minimizing hypersurfaces modulo $p$*, Acta Mathematica 237 (2026), no. 1](https://doi.org/10.4310/acta.2026.v237.n1.a1): as Restriction of a current (rectifiable currents, and mod-p classes locally where defined)
@@ -854,7 +858,7 @@ Needed by 1 paper (not checked):
 Also: s-energy; Riesz potential; I_s(μ); U_sμ; Logarithmic energy.  
 For a positive Radon measure μ on R^N and s>0, the Riesz s-potential is U_sμ(x)=∫|x−y|^{−s}dμ(y) and the s-energy is I_s(μ)=∫U_sμ dμ=∬|x−y|^{−s}dμ(x)dμ(y)∈[0,∞]. For s=0 the logarithmic kernel log(1/|x−y|), possibly normalised by 1/2π, gives the logarithmic potential and energy.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FractalGeometry §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower); [ProjectionsSlicesAndKakeya §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProjectionsSlicesAndKakeya) (narrower); [RandomMatrices §9.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower); [RandomMatrices §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower); [DiophantineApproximationAndTranscendencePartII §3.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendencePartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FractalGeometry §3.3 Energy and dimension](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower); [CoulombAndRieszGases §1.1 The kernel family](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CoulombAndRieszGases) (narrower); [AsymptoticsAndPotentialTheoryOfOrthogonalPolynomials §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticsAndPotentialTheoryOfOrthogonalPolynomials) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ian Fleschler, Xavier Tolsa, Michele Villa, *Carleson’s \(\varepsilon ^{2}\) conjecture in higher dimensions*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01337-w): as Riesz energy (Radon measures on R^(n+1), s>0, and s=0 with kernel (1/2π)log(1/|x−y|))
@@ -1051,7 +1055,7 @@ Also: Spinor configuration; Configuration pair (A,Ψ); Reducible configuration; 
 For a Riemannian manifold with Spinᶜ structure and spinor bundle S, a configuration is a pair (A,Ψ) of a unitary Spinᶜ connection A on S (compatible with Clifford multiplication and the Levi-Civita connection) and a section Ψ of S. It is reducible if Ψ≡0 and irreducible otherwise; the configuration space is the affine space of such pairs, Sobolev-completed as needed.
 
 Built on: Spinᶜ structure; Connection on a vector bundle; Clifford multiplication.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SeibergWittenTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [SeibergWittenTheory §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SeibergWittenTheory §4.1 Sobolev completions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [SeibergWittenTheory §4.5 Properness and the quotient](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Spinor configuration (Spinᶜ 3- and 4-manifolds)

@@ -167,7 +167,8 @@ Needed by 1 paper (not checked):
 A semialgebraic triangulation of a semialgebraic space S over a real closed field is a semialgebraic homeomorphism from a union of open simplices of a finite simplicial complex onto S. For closed bounded S the entire finite complex may be used, and compatibility with specified semialgebraic subsets means they are unions of images of open simplices.
 
 Built on: Semialgebraic space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineMorseLefschetz §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineMorseLefschetz) (narrower); [RealAnalyticGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower); [ComplexComparisonPartII §C6.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [AlgebraicTopologyPartII §From TauCetiRoadmap.AffineMorseLefschetz and TauCetiRoadmap.RealAnalyticGeometry](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopologyPartII) (same).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [RealAnalyticGeometry §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealAnalyticGeometry) (narrower).  
+Status of the work: defined in RealAnalyticGeometry §2.1.  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, *The period-index problem for real surfaces*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Semialgebraic triangulation (finite triangulations of closed bounded projective real point sets)
@@ -234,7 +235,8 @@ Also: separable covering; generically étale finite morphism; separable morphism
 A dominant morphism (or rational map) f:X→Y of integral varieties over a field is separable if the function-field extension K(X)/f^*K(Y) is separably generated; for generically finite f this means K(X)/K(Y) is a finite separable extension, equivalently f is étale over a dense open subset of Y. For finite morphisms of smooth curves it is the hypothesis of the Riemann–Hurwitz formula; the Frobenius morphism is the basic inseparable example.
 
 Built on: Generically finite rational map; Étale morphism.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [PurityOfBranchLocus §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityOfBranchLocus) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [PurityOfBranchLocus §2.2 The global corollary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityOfBranchLocus) (narrower).  
+Status of the work: defined in PurityOfBranchLocus §2.2.  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Separable morphism of curves (finite morphisms of curves C→P¹ (function-field extension separable, equivalently generically étale))
@@ -245,7 +247,7 @@ Also: S_n condition.
 For a coherent module M on a locally noetherian scheme, Serre’s condition S_n requires depth(M_x)≥min(n,dim Supp(M_x)) at every point x. A scheme satisfies S_n when its structure sheaf does, and zero stalks are treated as satisfying the condition.
 
 Built on: Coherent sheaf.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [SchemeAndStackFoundations §0.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [SchemeAndStackFoundations §0.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [SchemeAndStackFoundations §0.19](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations); [PurityForFlatCohomology §From TauCetiRoadmap.SchemeAndStackFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PurityForFlatCohomology).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, *Macaulayfication of Noetherian schemes*, Duke Mathematical Journal (2021)](https://webusers.imj-prg.fr/~kestutis.cesnavicius/): as Serre condition (S₂ for coherent modules and structure sheaves)
@@ -256,7 +258,7 @@ Also: relative Serre functor.
 For a k-linear triangulated category T with finite-dimensional Hom spaces, a Serre functor is an exact autoequivalence S with isomorphisms Hom(E,F)≅Hom(F,S(E))^∨ natural in E and F; it is unique up to unique isomorphism when it exists. For X smooth projective of dimension n, S=(−)⊗ω_X[n] on D^b(X). For a category linear over a base M with structure map π, a relative Serre functor represents the O_M-dual of π_*RHom(E,F).
 
 Built on: Proper dg category; Bounded derived category of coherent sheaves; Dualizing sheaf; Good moduli space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DGAInfinity §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DGAInfinity §9.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity).  
 Needed by 1 paper (not checked):
 
 - [Tudor Padurariu, Yukinobu Toda, *Quasi-BPS categories for K3 surfaces*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10021): as Serre functor (absolute and M-linear (good moduli space) versions; S_absolute=S_relative[dim M])
@@ -358,7 +360,8 @@ Needed by 1 paper (not checked):
 At a compact open level K, the Shimura stack is the stack retaining the stabilizers of the Shimura quotient. In the finite-refinement setting, choose a normal neat subgroup K₁⊂K and define it as [Sh_{K₁}/(K/K₁)], with different such refinements giving equivalent stacks.
 
 Built on: Neat subgroup; Quotient stack; Shimura variety.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ShimuraVarietiesPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower); [ShimuraVarieties §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [ShimuraVarietiesPartII §0.2 Integral Shimura stacks](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower); [ShimuraVarieties §4.6 AGHMP torus stack and coarse model](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
+Status of the work: defined in ShimuraVarietiesPartII §0.2.  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Shimura stack at non-neat level (possibly non-neat prime-to-p levels)
@@ -592,7 +595,7 @@ Also: family of smooth n-pointed genus-g curves; n-marked smooth curve; smooth n
 Over a base scheme S, a smooth n-pointed curve of genus g is a proper smooth morphism C→S of relative dimension one whose geometric fibres are connected of genus g (dim H^1(C_s̄,O)=g), together with n sections S→C with pairwise disjoint images; isomorphisms are S-isomorphisms respecting the ordered sections. These are the objects of the moduli stack M_{g,n}.
 
 Built on: Smooth morphism; Arithmetic genus.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StableReductionPartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower); [SchemeAndStackFoundations §4.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [StableReductionPartII §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReductionPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchemeAndStackFoundations §4.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [MotivicStructuresInModuliOfCurves §Stacks.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sam Payne, Thomas Willwacher, *Weight 2 compactly supported cohomology of moduli spaces of curves*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0003): as Smooth pointed curve of genus g (general)
@@ -754,7 +757,8 @@ Also: Translation stabilizer; Stab_A(X).
 For a group scheme G acting on a scheme Y over k and a closed subscheme X⊂Y, the stabilizer Stab_G(X) is the subgroup functor of g with g·X=X (scheme-theoretically, after base change); when Y is proper, or more generally the relevant Hilbert scheme exists, it is represented by a closed subgroup scheme. For an abelian variety acting on itself by translation, Stab_A(X)={a: X+a=X}.
 
 Built on: Fixed-point subscheme.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HeightsRationalPointsAndObstructions §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [MordellLawrenceVenkatesh §0.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (narrower); [MordellLawrenceVenkateshPartII §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [HeightsRationalPointsAndObstructions §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
+Status of the work: defined in HeightsRationalPointsAndObstructions §5.2.  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Translation stabilizer (translation stabilizer of a closed subvariety of an abelian variety; geometric version after field extension)
@@ -787,7 +791,7 @@ Also: stably isomorphic vector bundles; stabilization map.
 Two vector bundles E, F on a scheme X are stably isomorphic if E⊕O_X^r≅F⊕O_X^r for some r≥0; the stabilization map sends the isomorphism class of a rank-n bundle E to that of E⊕O_X. On an affine scheme Spec A, bundles of equal rank are stably isomorphic exactly when their projective modules have the same class in K_0(A).
 
 Built on: Vector bundle.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalArithmeticCompletion §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ClassicalArithmeticCompletion §7.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jean Fasel, *Suslin’s cancellation conjecture in the smooth case*, Duke Mathematical Journal 174 (2025), no. 12](https://doi.org/10.1215/00127094-2024-0076): as Stable isomorphism of vector bundles (equal-rank algebraic bundles, the same trivial rank added on both sides)
@@ -927,7 +931,7 @@ Also: skeleton of G_m^r; Gauss points of the analytic torus.
 For w∈R^r the Gauss point η_w of (G_m^r)^an is the multiplicative seminorm with v(Σ_m a_mT^m)=min_m(v(a_m)+⟨m,w⟩) on Laurent polynomials, extended by continuity. The standard skeleton is {η_w:w∈R^r}; the tropicalization map by the coordinates restricts to a homeomorphism from it onto R^r.
 
 Built on: Berkovich spectrum; Algebraic torus; Tropicalization map.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TropicalAndBerkovichArithmetic §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TropicalAndBerkovichArithmetic §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Standard skeleton (with the standard weight of R^r)
@@ -961,7 +965,8 @@ Needed by 1 paper (not checked):
 The Steenrod squares are the canonical natural operations Sqⁱ:Hᵐ(-,F₂)→H^{m+i}(-,F₂), defined by the cup-i construction and its sheaf-cohomological version. The convention is Sq⁰=id, Sqⁱ=0 for i<0 or i>m, and Sqᵐ(x)=x∪x.
 
 Built on: Cup product in sheaf cohomology.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [TangentialBordism §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (narrower); [MotivesAndAlgebraicCycles §7.6b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [MotivesAndAlgebraicCycles §7.26 Steenrod squares with supports, and their equivariant form](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [TangentialBordism §4.1 Higher diagonals and squares (B4.1)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TangentialBordism) (narrower).  
+Status of the work: defined in MotivesAndAlgebraicCycles §7.26.  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, Olivier Wittenberg, *On the integral Hodge conjecture for real varieties, I*, Inventiones Mathematicae (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Steenrod square (mod-two operations on the semialgebraic site)
@@ -993,7 +998,7 @@ Also: Stokes coefficient; Stokes multiplier; S_A.
 For a simple resurgent series whose Borel transform has a logarithmic singularity at ω, with singular part proportional to φ̂_ω(ζ−ω)log(ζ−ω) where φ̂_ω is the Borel transform of a fixed normalized series (e.g. another formal solution of the same ODE), the Stokes constant S_ω is the proportionality constant; equivalently the coefficient in the alien derivative Δ_ωφ=S_ωφ_ω, or the jump of lateral Borel sums across a Stokes ray. For exponential integrals it is an intersection number of Lefschetz thimbles.
 
 Built on: Simple resurgent function; Formal WKB solution; Borel transform.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AsymptoticExpansions §10.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticExpansions) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AsymptoticExpansions §10.4 Irregular singularity of rank one at infinity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AsymptoticExpansions) (narrower); [IrregularSingularitiesOfLinearSystems §3.1 Stokes matrices](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/IrregularSingularitiesOfLinearSystems) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bertrand Eynard, Elba Garcia-Failde, Alessandro Giacchetto, Paolo Gregori, Danilo Lewanski, *Resurgent large genus asymptotics of intersection numbers*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10037): as Stokes constant (Airy, r-Airy (value 1 up to signs) and Bessel (value 2) formal solutions, normalization −S_A/(2π))
@@ -1004,7 +1009,7 @@ Also: Boundary stratum; Open stratum; Closed stratum.
 For a simple normal crossings divisor D=⋃_{i∈S}E_i on a smooth variety X and I⊂S, an open stratum is a connected component of (⋂_{i∈I}E_i)∖⋃_{j∉I}E_j (for I=∅, of X∖D), and closed strata are their closures. Strata are smooth, locally closed, of codimension |I|, partition X, and are the loci where the characteristic monoid of the divisorial log structure is constant.
 
 Built on: Simple normal crossing divisor; Divisorial log structure.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeAndStackFoundations §4.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [AdicCoefficientsAndComparisonsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicCoefficientsAndComparisonsPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ToroidalEmbeddings §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ToroidalEmbeddings) (wider); [SchemeAndStackFoundations §4.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Dhruv Ranganathan, *Logarithmic Donaldson–Thomas theory*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.1): as Boundary stratum (snc pairs, including the open complement; logarithmic strata of expansions)
@@ -1025,7 +1030,8 @@ Needed by 1 paper (not checked):
 For a smooth tame quotient stack over F_q with Frobenius-compatible inertia sectors Z and chosen age convention, its stringy point count is Σ_Z q^{age(Z)} Σ_{[x]∈Z(F_q)} Tr(Frob_x,L_x)/|Aut(x)|. Here L is the transgression local system of a finite gerbe, or the constant rank-one sheaf in the untwisted case. If roots of unity or conjugacy sectors are not defined over F_q, sectors and rational objects must be formed with Frobenius descent, using cyclotomic inertia as appropriate.
 
 Built on: Age of a finite-order automorphism; Inertia stack; Cyclotomic inertia stack; Groupoid cardinality; Transgression of a gerbe to inertia.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [TopologicalMirrorSymmetryForHitchinSystems §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower); [TopologicalMirrorSymmetryForHitchinSystems §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (four readings). Places: [TopologicalMirrorSymmetryForHitchinSystems §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower); [TopologicalMirrorSymmetryForHitchinSystems §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
+Status of the work: defined in TopologicalMirrorSymmetryForHitchinSystems §0.6.  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Stringy point count (tame quotient stacks over finite fields, with optional gerbe trace coefficients)

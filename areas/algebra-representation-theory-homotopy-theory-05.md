@@ -111,7 +111,7 @@ Also: Compact open subgroup; Open compact subgroup of G((t)).
 For a reductive group G over k, a compact open subgroup of G((t)) is a closed pro-algebraic group subfunctor K⊂G((t)) that contains some congruence subgroup K_n=ker(G[[t]]→G(k[t]/t^n)) with K/K_n of finite type, so that K is commensurable with G[[t]]; examples are G[[t]], Iwahori subgroups and the K_n. The terminology imitates locally profinite groups and involves no topology on k.
 
 Built on: Loop group; Arc group; Pro-algebraic group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FormalConnectionsOpers §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FormalConnectionsOpers) (narrower); [ReductiveGroupsPartII §RG2.3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Tau Ceti roadmaps: no roadmap defines it (two readings).  
 Needed by 1 paper (not checked):
 
 - [Sam Raskin, David Yang, *Affine Beilinson-Bernstein localization at the critical level*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.2): as Compact open subgroup (pro-unipotent subgroups supplying the Lie algebras used for induction)
@@ -121,7 +121,8 @@ Needed by 1 paper (not checked):
 Also: Compactly supported modulo H; Compact support modulo the centre.  
 For a topological group G and a closed subgroup H, a function f on G has compact support modulo H if the image of its support in H\G (or G/H) has compact closure, i.e. supp f⊆HC for some compact C. When H is open this means that f is supported on finitely many cosets.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SmoothRepresentationsOfLocalGroups §SR.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [SmoothRepresentationsOfLocalGroups §SR.3a.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [SmoothRepresentationsOfLocalGroups §Compact induction](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower); [SmoothRepresentationsOfLocalGroups §Compact representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Status of the work: defined in SmoothRepresentationsOfLocalGroups.  
 Needed by 1 paper (not checked):
 
 - [Cheng-Chiang Tsai, *Geometric wave-front set may not be a singleton*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1031): as Compact support modulo a subgroup (H an open subgroup K (compact induction) or H the centre (supercuspidal matrix coefficients))
@@ -470,7 +471,8 @@ Needed by 1 paper (not checked):
 In a root datum, the coroot of a root α is its paired element α∨ in the dual lattice, with ⟨α,α∨⟩=2 and the prescribed dual reflection. For a split reductive group this is the cocharacter G_m→T determined by the rank-one root subgroup pair, and H_α denotes its differential at 1.
 
 Built on: Root datum; Cocharacter.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ReductiveGroups §Layer 7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [ReductiveGroups §Layer 7C](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups) (narrower); [ChevalleyGroups §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [ReductiveGroupsPartII §RG2.1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider).  
+Status of the work: defined in ReductiveGroupsPartII §RG2.1.2.  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Coroot (split reductive groups over local splitting fields)
@@ -551,7 +553,7 @@ Also: Spherical type; Finite-type Coxeter or Artin group; Artin group of spheric
 A Coxeter system (W,S), its Coxeter presentation graph Γ, or the associated Artin group A_Γ, is of spherical type if W is finite, equivalently W acts as a reflection group of a round sphere, equivalently its Tits bilinear form is positive definite. A subset T⊆S is spherical if the standard parabolic subgroup W_T is finite.
 
 Built on: Linear reflection representation of a Coxeter group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RootSystems §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower); [RootSystems §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [RootSystems §3.3 Finite Coxeter groups and positive definite forms](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/RootSystems).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Spherical type (Coxeter graphs, Artin groups and subsets T⊆S)
@@ -617,7 +619,8 @@ Needed by 1 paper (not checked):
 Also: Jordan algebra of degree three; Freudenthal–Jordan algebra of rank 3.  
 A cubic Jordan algebra in characteristic different from two is a unital Jordan algebra of degree three equipped with its generic cubic norm N. Equivalently its cubic norm structure has basepoint 1, trace pairing and quadratic adjoint x↦x# satisfying x##=N(x)x and the usual polarized adjoint identities, which recover the Jordan operations.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ExceptionalThetaCorrespondencesForG2 §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ExceptionalThetaCorrespondencesForG2 §2.1 Freudenthal–Jordan exceptional data](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExceptionalThetaCorrespondencesForG2) (narrower).  
+Status of the work: defined in ExceptionalThetaCorrespondencesForG2 §2.1.  
 Needed by 1 paper (not checked):
 
 - [Wee Teck Gan, Gordan Savin, *Howe duality and dichotomy for exceptional theta correspondences*, Inventiones Mathematicae (2023)](https://link.springer.com/journal/222/volumes-and-issues/232-1): as Cubic Jordan algebra (D⁺, M₃(F)⁺ and H₃ of the split quaternion algebra)
@@ -706,7 +709,7 @@ Needed by 1 paper (not checked):
 The cyclotomic sphere is the sphere spectrum with trivial circle action and Frobenius maps S→S^{hC_p}→S^{tC_p}, where the first map comes from the constant equivariant unit. Their quotient-circle equivariance is specified by the lift through S^{hS¹}≃(S^{hC_p})^{h(S¹/C_p)}; in the genuine model the structure maps are the canonical identifications Φ^{C_n}S≃S. This is the unit object used to define cyclotomic mapping spectra and topological cyclic homology.
 
 Built on: Sphere spectrum; Cyclotomic spectrum; Homotopy fixed point; Tate construction; Genuine cyclotomic spectrum.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RefinedTraceMethods §2.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [RefinedTraceMethods §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AInfCohomology §AI.7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AInfCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Nikolaus, Peter Scholze, *On topological cyclic homology*, Acta Mathematica 221 (2018)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Cyclotomic sphere (the unit sphere in both Frobenius–Tate and genuine cyclotomic theories)
@@ -879,7 +882,8 @@ Needed by 1 paper (not checked):
 For a covector λ in the Lie algebra dual of a reductive local group, its depth at a building point x is sup{r:λ∈g*_{x,r}}, with depth of zero equal to infinity. Its global depth is the supremum of these values over the building; for nonzero λ the usual discrete lattice jumps make the local supremum a maximum.
 
 Built on: Moy–Prasad filtration.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ReductiveGroupsPartII §RG2.3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (four readings). Places: [ReductiveGroupsPartII §RG2.3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Status of the work: defined in ReductiveGroupsPartII §RG2.3.6.  
 Needed by 1 paper (not checked):
 
 - [Jessica Fintzen, *Types for tame p-adic groups*, Annals of Mathematics 193 (2021), no. 1](https://annals.math.princeton.edu/2021/193-1/p04): as Depth of a covector (base-field-normalized dual filtration)

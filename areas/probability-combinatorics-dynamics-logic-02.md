@@ -8,7 +8,7 @@ Also: Curvature measure; Mixed first-Chern measure; c₁(L̄₁)⋯c₁(L̄_q); 
 For a q-dimensional subvariety Y and semipositive metrized line bundles L̄₁,…,L̄_q, the Chambert-Loir measure c₁(L̄₁) ∧ ⋯ ∧ c₁(L̄_q) on Y_v^an is a positive measure of total mass (L₁⋯L_q | Y). At an archimedean place it is the Bedford–Taylor product of the curvature currents dd^c(−log‖e‖) of local frames e; at a non-archimedean place, for model metrics from models ℒ_i of L_i^{e_i}, it is Σ_V m_V (ℒ₁⋯ℒ_q | V)/(e₁⋯e_q) δ_{x_V} over the irreducible components V of the special fibre of the model of Y, with multiplicities m_V and divisorial points x_V, and it extends to semipositive metrics by continuity.
 
 Built on: Semipositive metric; Berkovich analytification; Bedford–Taylor product; Intersection product; Model of a variety.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TropicalAndBerkovichArithmetic §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [TropicalAndBerkovichArithmetic §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArithmeticDynamics §4.1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [HeightsRationalPointsAndObstructions §5.17b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [ArithmeticDynamics §4.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [TropicalAndBerkovichArithmetic §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [TropicalAndBerkovichArithmetic §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArakelovGeometryAndAbelianHeightsPartII §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Curvature measure (archimedean curvature products and non-archimedean Dirac sums at divisorial points)
@@ -20,7 +20,7 @@ Also: Chow parameter space.
 For a projective variety X ⊆ P^N over a field and integers r, δ ≥ 0, the Chow variety Chow_{r,δ}(X) is the projective parameter space whose geometric points represent effective r-dimensional algebraic cycles of degree δ supported on X, using their Chow coordinates. A bounded-degree Chow space is the finite disjoint union over 0 ≤ δ ≤ D. For an open subset U of X one can further take the open locus of cycles whose support meets U, which is a different condition from requiring every component to meet U.
 
 Built on: Degree of a projective variety; Chow form.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [AlgebraicModuliForArithmeticGeometry §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [AlgebraicModuliForArithmeticGeometry §1.6 Chow parameters and numerical boundedness](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Laura DeMarco, Niki Myrto Mavraki, Hexi Ye, *Bounded geometry for PCF-special subvarieties*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/listing?aggs%5BproductJournalArticleTopic%5D%5Bfilters%5D=D9FE9DA61495B9129119121E83F5C56B): as Chow variety (Bounded-degree cycles in a projective closure, then the open locus whose support intersects the original quasiprojective variety)
@@ -80,7 +80,8 @@ Needed by 2 papers (not checked):
 Also: cone point; cone-angle singularity.  
 A point p of a surface whose punctured neighbourhood has a flat metric isometric to a punctured neighbourhood of the apex of a Euclidean cone of total angle θ>0, the cone angle. On translation surfaces θ=2π(r+1) with integer r≥0, realised by the (r+1)-fold cyclic branched cover of a disc, i.e. the flat structure of z^r dz at 0. r=0 is a regular (marked) point.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §11.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [MathematicalBilliards §10.2 Translation surfaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Status of the work: defined in MathematicalBilliards §10.2.  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, John Smillie, Barak Weiss, *Tremors and horocycle dynamics on the moduli space of transition surfaces*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.1): as Conical singularity (translation-surface cone angles 2π(r+1))
@@ -115,7 +116,7 @@ Needed by 2 papers (not checked):
 For a rational self-map f of P¹ over the algebraic closure of a global field, of degree d ≥ 2 and with a finite ramification locus, its critical height in the ramification-index convention is ĥ_crit(f) = Σ_c (e_c(f)−1)ĥ_f(c). The canonical heights use a fixed global logarithmic height normalization; in characteristic zero this weights the full critical divisor and is invariant under projective conjugacy, hence defines a function on M_d.
 
 Built on: Canonical height; Ramification point; Moduli space of rational maps.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArithmeticDynamics §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ArithmeticDynamics §4.49](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ArithmeticDynamics §6.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Laura DeMarco, Niki Myrto Mavraki, Hexi Ye, *Bounded geometry for PCF-special subvarieties*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/listing?aggs%5BproductJournalArticleTopic%5D%5Bfilters%5D=D9FE9DA61495B9129119121E83F5C56B): as Critical height (Nonnegative critical height on M_d(Qbar), using the absolute logarithmic normalization)
@@ -127,7 +128,7 @@ Also: critical point; critical temperature (reciprocal convention); β_c.
 For a specified ferromagnetic spin system with fixed interaction and single-site law, define β_c=inf{β≥0:m*(β)>0}, where m* is spontaneous magnetization and inf ∅=∞. Alternative thresholds based on susceptibility or correlation length require separate equivalence results and are not assumed as definitions here.
 
 Built on: Spontaneous magnetization.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GibbsMeasuresAndTheIsingModel §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel) (narrower); [ConstructiveFieldTheoryPhi4 §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GibbsMeasuresAndTheIsingModel §5.3 The critical inverse temperature](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel); [ConstructiveFieldTheoryPhi4 §4.3 Two-point function, susceptibility and critical point](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4).  
 Needed by 2 papers (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Critical inverse temperature (zero-field nearest-neighbor ferromagnet on ℤ⁴)
@@ -201,7 +202,8 @@ Also: K(G,n); Eilenberg–MacLane space; K(A,n).
 For n≥1 and a group G (abelian if n≥2), an Eilenberg–Mac Lane space K(G,n) is a path-connected space with π_n≅G and π_i=0 for all other i≥1; for n=0 one takes G discrete. CW models exist and are unique up to homotopy equivalence. For abelian G they can be chosen to be topological abelian groups (hence abelian H-groups), and they represent cohomology: [X,K(G,n)]≅Hⁿ(X;G) for CW complexes X.
 
 Built on: H-group.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AlgebraicTopology §8.8c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AlgebraicTopology §8.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [AlgebraicTopology §8.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [ClassifyingSpaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassifyingSpaces) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [AlgebraicTopology §8.8c Functorial abelian Eilenberg–MacLane models](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower).  
+Status of the work: defined in AlgebraicTopology §8.8c.  
 Needed by 2 papers (not checked):
 
 - [Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos, *The definable content of homological invariants II: Čech cohomology and homotopy classification*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.7): as Eilenberg–Mac Lane space (countable abelian G, with countable locally finite polyhedral H-group models; n=0 discrete)
@@ -212,7 +214,7 @@ Needed by 2 papers (not checked):
 Also: ellipse; elliptical domain; solid ellipsoid; origin-symmetric ellipsoid; centred ellipsoid; E_A.  
 A solid ellipsoid in ℝⁿ is the image c+T(Bⁿ) of the closed (or open) unit ball under an invertible affine map x↦c+Tx; its boundary is the ellipsoid surface. It is origin-symmetric (centred) if c=0, i.e. E_A={x: x·Ax<1} (open) or ≤1 (closed) with A=(TTᵀ)⁻¹ positive-definite symmetric, and Vol(E_A)=det(A)^{−1/2}Vol(Bⁿ). In the plane the boundary is an ellipse, in suitable rigid-motion coordinates {x²/a²+y²/b²=1} with semiaxes a≥b>0 (the singular values of T); it is a circle iff a=b.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BanachSpaceTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachSpaceTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [BanachSpaceTheory §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachSpaceTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Ellipse (planar ellipse curve and its interior, arbitrary position and scale, usually noncircular)
@@ -236,7 +238,7 @@ Needed by 2 papers (not checked):
 Also: Exponential decay of correlations.  
 A measure-preserving map or flow is exponentially mixing for a specified class of observables if there is κ>0 such that |∫A(B∘Tᵗ)dμ−∫A dμ∫B dμ|≤C_(A,B)e^(−κt) for all nonnegative times and all A,B in that class. Time is integral for a map and real for a flow, and the rate may depend on the system, measure and regularity class but is independent of A,B.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ClassicalErgodicTheory §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ClassicalErgodicTheory §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Masato Tsujii, Zhiyuan Zhang, *Smooth mixing Anosov flows in dimension three are exponentially mixing*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.2): as Exponential mixing (equilibrium measures of transitive Anosov flows, for each positive Hölder regularity)
@@ -348,7 +350,7 @@ Also: gauge transformation; group of gauge transformations; gauge action; gauge 
 The gauge group of a principal G-bundle P is the group of G-equivariant automorphisms of P covering the identity; for the trivial bundle M×G it is the group of maps g:M→G of a chosen regularity (C^∞, Hölder C^ρ, …) under pointwise multiplication. It acts on configurations by A^g=Ad_gA−(dg)g⁻¹ and Φ^g=gΦ (side and sign conventions vary); configurations in one orbit are gauge equivalent, and the orbit set is the configuration space modulo gauge.
 
 Built on: Connection on a principal bundle; Higgs field.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SmoothBundlesConnections §B4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [YangMillsConnectionsAndCaloricGauge §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [SeibergWittenTheory §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [InstantonFloerTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InstantonFloerTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SmoothBundlesConnections §B4.2 The gauge group](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower); [YangMillsConnectionsAndCaloricGauge §2.1 Vector-valued Sobolev classes and `G^{k,p}`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge) (narrower); [GeometricWaveEquations §9.1 The Yang–Mills–Higgs system](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricWaveEquations) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ajay Chandra, Ilya Chevyrev, Martin Hairer, Hao Shen, *Stochastic quantisation of Yang–Mills–Higgs in 3D*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01264-2): as Gauge transformation (Hölder gauge groups G^ρ, G^{0,ρ}, G^∞ of maps T³→G acting on (possibly distributional) configurations, products by Young multiplication); Gauge equivalence of smooth configurations (gauge equivalence of smooth configurations under G^∞ and the orbit space O^∞)
@@ -372,7 +374,7 @@ Needed by 2 papers (not checked):
 Also: random distribution; Euclidean random field.  
 A generalized random field on a domain is a linear map Φ from a specified topological vector space of test functions into random variables modulo almost-sure equality, continuous in probability for the chosen test topology. It is considered through the joint laws of (Φ(f₁),…,Φ(f_n)); the common distribution-valued version uses smooth compactly supported tests, while a field may extend to continuous compactly supported tests under stronger local bounds.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ConstructiveFieldTheoryPhi4 §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it (three readings). Places: [ConstructiveFieldTheoryPhi4 §6.1 Random fields indexed by test functions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4); [RelativisticQuantumFieldTheory §Provenance: existing formalizations outside Tau Ceti](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativisticQuantumFieldTheory); [GaussianMarkovRandomFieldsAndTheSPDELink §Beyond this roadmap (a roadmap for a roadmap; do not implement)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GaussianMarkovRandomFieldsAndTheSPDELink).  
 Needed by 2 papers (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Generalized random field (real C_c(ℝ⁴) tests with the local continuity and integrability used in the scaling limit)
@@ -433,7 +435,7 @@ Needed by 2 papers (not checked):
 Also: Irreducible representation of U_n with highest weight; Signature; Dominant weight; V_{n,ρ}; Rational Weyl module.  
 The irreducible continuous finite-dimensional representations of U_n, equivalently the irreducible rational representations of GL_n(ℂ), are classified by their highest weights, the signatures l = (l₁ ≥ l₂ ≥ ⋯ ≥ l_n) ∈ ℤⁿ; V_l denotes the one of highest weight l, made unitary by an invariant inner product. A pair of partitions ρ = (λ, μ) with ℓ(λ) + ℓ(μ) ≤ n determines the signature (λ₁,…,λ_{ℓ(λ)},0,…,0,−μ_{ℓ(μ)},…,−μ₁), which describes the representations uniformly in n.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalGroups §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups) (narrower); [ClassicalGroups §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups) (narrower); [ClassicalGroups §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups) (narrower); [IntegralRepresentationsOfGeneralLinearGroups §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/IntegralRepresentationsOfGeneralLinearGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ReductiveGroups §10B. Induction, Weyl modules and simple heads](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroups); [ClassicalGroups §3.2 Dominant weights; 3.3 Highest weight and the classification; 4.3 The rational character is Laurent](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ClassicalGroups).  
 Needed by 2 papers (not checked):
 
 - [Charles Bordenave, Benoît Collins, *Strong asymptotic freeness for independent uniform variables on compact groups associated to nontrivial representations*, Inventiones mathematicae 237 (2024), no. 1](https://doi.org/10.1007/s00222-024-01259-z): as Signature of a representation of the unitary group (signatures as pairs of Young diagrams (λ, μ), nontrivial unless both empty); Irreducible representation of the unitary group with given highest weight (V_{n,ρ} attached to a signature ρ)
@@ -471,7 +473,7 @@ Also: Holonomy pseudogroup of a foliation; Holonomy group of a leaf.
 For a foliation and a complete transversal T (meeting every leaf), the holonomy pseudogroup is the pseudogroup of local homeomorphisms of T (biholomorphisms for transversely holomorphic foliations) generated by the holonomy maps obtained by continuing plaques along leafwise paths between points of T. The germs at a base point of holonomy maps of leafwise loops form the holonomy group of the leaf.
 
 Built on: Transversal to a foliation; Leaf of a foliation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FoliationCStarAlgebras §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower); [FoliationCStarAlgebras §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FoliationCStarAlgebras §1.3 Holonomy groups and the holonomy pseudogroup (Fo1.3)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower); [FoliationCStarAlgebras §1.2 Holonomy germs of leafwise paths (Fo1.2)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Aurélien Alvarez, Bertrand Deroin, *Stabilité structurelle du feuilletage de Jouanolou de degré 2*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00153-x): as Holonomy pseudogroup (regular part of singular holomorphic foliations of P², holomorphic transverse discs)
@@ -547,7 +549,7 @@ Needed by 2 papers (not checked):
 Also: M^eq; Imaginary sort; Eq-expansion; Elimination of imaginaries.  
 For a structure M, M^eq is the many-sorted expansion with, for each ∅-definable equivalence relation E on some M^n, a new sort M^n/E and the quotient map M^n → M^n/E. Elements of the new sorts are imaginaries, and definable sets, types and closures can be taken in M^eq. A theory eliminates imaginaries if every imaginary is interdefinable with a tuple from the home sort.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LogicAndDefinabilityInNumberTheory §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [LogicAndDefinabilityInNumberTheory §0.1 Interpretations on definable quotients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as Imaginary expansion (sorts D/E for definable equivalence relations on definable sets, with induced relations)
@@ -679,7 +681,7 @@ Also: limit set; Λ_Γ; limit set of a Kleinian group; Limit set of a Kleinian g
 For a discrete group Γ of isometries of a proper Gromov hyperbolic space X (e.g. a rank one symmetric space), the limit set Λ_Γ⊆∂X is the set of accumulation points in ∂X of an orbit Γo; it does not depend on o and is closed and Γ-invariant.
 
 Built on: Gromov hyperbolic space; Rank one symmetric space of noncompact type.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FuchsianOrbifoldsPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FuchsianOrbifoldsPartII §0.1 Limit set](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifoldsPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Limit set (discrete subgroups of Isom(H^d_K))
@@ -691,7 +693,7 @@ Also: attractor; IFS attractor; Hutchinson attractor.
 For a finite iterated function system of continuous maps v_j:D→D of a compact set D, the limit set is Λ=⋂_{m≥1}⋃_{|σ|=m}v_σ(D), a nonempty compact set with Λ=⋃_jv_j(Λ). If all v_j are contractions it is the unique nonempty compact set with this property and does not depend on D; for countable systems one uses the image of the coding map instead.
 
 Built on: Iterated function system.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FractalGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower); [FractalGeometry §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower); [ProbabilisticAndMetricNumberTheoryPartII §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheoryPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [FractalGeometry §1.1 Systems and attractors](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FractalGeometry) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Polina L. Vytnova, Caroline L. Wormell, *Hausdorff dimension of the Apollonian gasket*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01311-y): as Limit set of an iterated function system (finite families of self-maps of a compact domain, no uniform contraction)
@@ -702,7 +704,7 @@ Needed by 2 papers (not checked):
 The Liouville volume of a 2n-dimensional symplectic manifold is ωⁿ/n!, and its standard energy-shell version on a Riemannian unit tangent bundle is base volume times unit-sphere measure. For a Euclidean billiard this latter measure is pushed through the boundary reflection quotient; in a planar table P its probability normalization is (2π area(P))⁻¹ times the pushforward of dx dy dθ.
 
 Built on: Billiard flow phase space.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [ConvexityToric §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ConvexityToric) (narrower); [SmoothBundlesConnections §B2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [MathematicalBilliards §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [SmoothBundlesConnections §B2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Jon Chaika, Giovanni Forni, *Weakly mixing polygonal billiards*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.1): as Liouville measure (all positions and all directions in a polygonal billiard)
@@ -798,7 +800,7 @@ Also: Base polytope; Basis polytope; Matroid polytope.
 For a matroid M on a finite set E, P(M) = conv{e_B : B a basis of M} ⊆ ℝ^E, where e_B is the indicator vector of B. Its edges are parallel to vectors e_i − e_j (Gelfand–Goresky–MacPherson–Serganova), and its dimension is |E| minus the number of connected components of M.
 
 Built on: Convex polytope.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MatroidOptimization §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MatroidOptimization §4.3 The base polytope](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MatroidOptimization) (wider).  
 Needed by 2 papers (not checked):
 
 - [Ben Elias, Dane Miyata, Nicholas Proudfoot, Lorenzo Vecchi, *CATEGORICAL VALUATIVE INVARIANTS OF POLYHEDRA AND MATROIDS*, Duke Mathematical Journal 174 (2025), no. 10](https://doi.org/10.1215/00127094-2024-0065): as Base polytope (with its affine dimension d(M))
@@ -882,7 +884,7 @@ Needed by 2 papers (not checked):
 Also: Integral model; Model of a line bundle; Model of a variety over a discrete valuation ring; Model; SNC model; Model metric; Metric induced by a model; Standard metric on O(1).  
 For a projective variety X over the fraction field K of a valuation ring or Dedekind domain R, a model of X is a flat projective R-scheme 𝒳 with an isomorphism of its generic fibre with X; a model of a line bundle L (or of L^e for some e ≥ 1) is a line bundle on 𝒳 restricting to L (resp. L^e). Over a number field one uses models over O_K or over the ring of integers away from finitely many places.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RelativeJacobiansAndIntegralCurveModels §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RelativeJacobiansAndIntegralCurveModels) (narrower); [TropicalAndBerkovichArithmetic §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [StableReduction §A model carries its generic-fibre identification.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower); [TropicalAndBerkovichArithmetic §0.23](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [ArithmeticDynamics §4.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [TropicalAndBerkovichArithmetic §6.1 Formal and model metrics](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower); [StableReduction §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Model of a variety (flat projective models over valuation rings or over O_K away from finitely many primes, with models of L or L^e); Model metric (models of L^e over valuation rings and the standard metric on O(1))
@@ -930,7 +932,8 @@ Needed by 2 papers (not checked):
 Also: n.n.f. interaction; ferromagnetic coupling.  
 A nearest-neighbor ferromagnetic pair interaction on a graph has symmetric couplings J_xy≥0 on edges, zero couplings on nonedges and no self-interaction, contributing −J_xyσ_xσ_y once per unoriented edge to the Hamiltonian. On ℤᵈ the nearest-neighbor graph has edges ||x−y||₁=1, and the translation-invariant isotropic convention sets all edge couplings equal to one constant J.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ConstructiveFieldTheoryPhi4 §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [GibbsMeasuresAndTheIsingModel §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GibbsMeasuresAndTheIsingModel) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [ConstructiveFieldTheoryPhi4 §Couplings and the Hamiltonian.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (same).  
+Status of the work: defined in ConstructiveFieldTheoryPhi4.  
 Needed by 2 papers (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Nearest-neighbor ferromagnetic interaction (ℤ⁴, uniform J>0, no other couplings)
@@ -942,7 +945,7 @@ Also: Nef class.
 A numerical codimension-k class is nef if its pairing with every effective k-dimensional cycle is nonnegative, equivalently with every class in the closed effective cone of such cycles. For divisor b-classes over a projective variety, a Cartier b-class is nef when represented by a nef divisor class on a determining model, and a Weil b-class is nef in the input convention when it lies in the closure of Cartier nef b-classes for modelwise convergence.
 
 Built on: Intersection product; Numerical cycle space; Pseudo-effective numerical cycle class.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [DynamicalDegreesOfRationalMaps §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.5 Relatively nef invertible sheaves and ℝ-Cartier classes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [DynamicalDegreesOfRationalMaps §2.3 Real coefficients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Nef class (higher numerical classes on smooth models and Cartier/Weil b-divisors)
@@ -978,7 +981,7 @@ Also: Numerical equivalence of line bundles.
 A k-cycle on a projective variety is numerically trivial if every degree-k polynomial in Chern-class operators of vector bundles has degree zero when applied to it, and two cycles are numerically equivalent if their difference is trivial. On a smooth projective d-fold this agrees with vanishing of all complementary intersection numbers; dually, expressions in Chern classes are identified when they act with the same degree on every k-cycle.
 
 Built on: Algebraic Chern class; Intersection product.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MotivesAndAlgebraicCycles §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [SchemeAndStackFoundations §5.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MotivesAndAlgebraicCycles §0.5 Adequate and numerical relations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [SchemeAndStackFoundations §Numerical equivalence.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [AlgebraicModuliForArithmeticGeometryPartII §0.4 Relative numerical triviality and the subgroup Pic^τ(X/S)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Numerical equivalence (smooth cycle pairing and dual Chern-class quotient on normal varieties)
@@ -990,7 +993,7 @@ Also: Definable dimension; Dimension of a definable set; o-minimal dimension; di
 In an o-minimal structure M, the dimension of a nonempty definable X ⊆ M^n is the largest k such that some coordinate projection of X to M^k has nonempty interior, equivalently the largest dimension of a cell in a cell decomposition of X; dim ∅ = −∞. For a tuple a and parameters A, dim(a/A) is the least dimension of an A-definable set containing a, and a type-definable set has the least dimension of a definable set containing it.
 
 Built on: O-minimal structure; Type-definable set.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ShimuraVarieties §3.4d](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ShimuraVarieties §3.4d Definable dimension](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Artem Chernikov, Ya’acov Peterzil, Sergei Starchenko, *Model-theoretic Elekes–Szabó for stable and o-minimal hypergraphs*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0018): as O-minimal dimension (definable sets, tuples over A and type-definable sets)
@@ -1014,7 +1017,7 @@ Also: Orbit foliation; Foliation by orbits; Orbit distribution of a locally free
 For a locally free Cʳ action of ℝ^k (or of a connected Lie group) on a manifold, the orbits are injectively immersed k-dimensional submanifolds that form a foliation with the regularity of the action, whose tangent bundle is spanned at each point by the infinitesimal generators of a basis of the Lie algebra. For actions of ℝ^k × ℤ^ℓ the orbit foliation is that of the ℝ^k-subaction; the ℤ^ℓ-directions do not contribute leaves.
 
 Built on: Locally free action; Foliation; Infinitesimal action of a Lie algebra.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [LieGroupoidsPoisson §G2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower); [FoliationCStarAlgebras §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it (four readings). Places: [LieGroupoidsPoisson §G2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LieGroupoidsPoisson) (narrower); [FoliationCStarAlgebras §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower); [FoliationCStarAlgebras §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FoliationCStarAlgebras) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Ralf Spatzier, Kurt Vinhage, *Cartan actions of higher rank abelian groups and their classification*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1033): as Orbit foliation (ℝ^k-orbits of a locally free ℝ^k × ℤ^ℓ action)
@@ -1074,7 +1077,7 @@ Also: open cluster; cluster of o; C_o; infinite cluster; Open cluster; Cluster o
 Given a percolation configuration ω on a graph G, its clusters are the connected components of the spanning subgraph of open edges; C(o) is the cluster of the vertex o and |C(o)|∈ℕ∪{∞} its number of vertices. An open path is a path all of whose edges are open, and o is connected to infinity when C(o) is infinite.
 
 Built on: Bernoulli bond percolation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [BernoulliPercolation §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BernoulliPercolation) (narrower); [BranchingProcessesAndRandomGraphs §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BranchingProcessesAndRandomGraphs) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [BernoulliPercolation §Clusters.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BernoulliPercolation) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Daniel Contreras, Sébastien Martineau, Vincent Tassion, *Supercritical percolation on graphs of polynomial growth*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0032): as Percolation cluster (clusters of Bernoulli bond percolation; finite or infinite cluster of a root o)
@@ -1098,7 +1101,7 @@ Also: periodic homogeneous orbit; closed orbit of finite volume; periodic orbit.
 Let Γ be a lattice in a Lie group G and L a closed subgroup. For x=gΓ∈G/Γ, the orbit Lx is periodic if it is closed and carries an L-invariant Borel probability; for a closed orbit this means that L∩gΓg⁻¹ is a lattice in L, and the invariant probability is then unique.
 
 Built on: Lattice in a locally compact group; Homogeneous space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §Linearization of singular homogeneous orbits.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Michael Bersudsky, Nimish A. Shah, Hao Xing, *Equidistribution of polynomially bounded o-minimal curves in homogeneous spaces*, Duke Mathematical Journal 175 (2026), no. 3](https://doi.org/10.1215/00127094-2025-0033): as Periodic homogeneous orbit (orbits of closed subgroups L on G/Γ)
@@ -1121,7 +1124,8 @@ Needed by 2 papers (not checked):
 Also: Face-adjacency graph.  
 The planar dual of an embedded planar graph has one vertex for each face and an edge across every primal edge joining its incident faces, allowing loops and multiple edges when necessary. For a triangular-face domain, the interior face-adjacency graph is the dual with the exterior-face vertex and its incident edges removed, so its vertices are exactly the allowed triangles.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DimerModelsAndLozengeTilings §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [DimerModelsAndLozengeTilings §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [BernoulliPercolation §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BernoulliPercolation) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [PlanarMaps §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PlanarMaps) (wider); [DimerModelsAndLozengeTilings §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower); [DimerModelsAndLozengeTilings §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower).  
+Status of the work: defined in PlanarMaps §1.4.  
 Needed by 2 papers (not checked):
 
 - [Amol Aggarwal, *Universality for lozenge tiling local statistics*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.1): as Planar dual graph (bounded triangular-face adjacency graph with exterior face omitted)
@@ -1132,7 +1136,7 @@ Needed by 2 papers (not checked):
 Also: spectral-gap inverse; C_P.  
 For a probability μ on ℝⁿ, the Poincaré constant C_P(μ) is the least C≥0 with Var_μ(g)≤C∫|∇g|²dμ for all smooth (or locally Lipschitz) g of finite energy. When finite, 1/C_P is the spectral gap of the associated weighted Laplacian. The standard Gaussian has C_P=1.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RandomMatrices §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower); [MarkovDiffusionOperators §Layer 7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [MarkovDiffusionOperators §Layer 7: Poincaré inequalities and spectral gap under curvature](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovDiffusionOperators).  
 Needed by 2 papers (not checked):
 
 - [Yin Tat Lee, Santosh S. Vempala, *Eldan’s stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.2): as Poincaré constant (log-concave measures; not the square-root convention)
@@ -1155,7 +1159,7 @@ Also: P_f; postcritical set of a rational map.
 For a rational map f of the Riemann sphere, or more generally a branched self-covering of a surface, the postcritical set P_f is the closure of ⋃_{n≥1}fⁿ(C_f), where C_f is the set of critical points; equivalently the closure of the forward orbits of the critical values. f is postcritically finite exactly when P_f is finite.
 
 Built on: Rational map; Ramification point; Postcritically finite map.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticDynamics §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Nicolás Matte Bon, Volodymyr Nekrashevych, Tianyi Zheng, *Liouville property for groups and conformal dimension*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01360-x): as Postcritical set (rational maps of ℂP¹)
@@ -1167,7 +1171,7 @@ Also: PCF map.
 A nonconstant self-map of a smooth projective curve over an algebraically closed field is postcritically finite if the union of the forward orbits of its ramification points is finite. For a degree-at-least-two rational map in characteristic zero, this says that every critical point is preperiodic, including critical points at poles and at infinity.
 
 Built on: Rational map; Ramification point.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ArithmeticDynamics §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [ArithmeticDynamics §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Laura DeMarco, Niki Myrto Mavraki, Hexi Ye, *Bounded geometry for PCF-special subvarieties*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/listing?aggs%5BproductJournalArticleTopic%5D%5Bfilters%5D=D9FE9DA61495B9129119121E83F5C56B): as Postcritically finite map (Rational self-maps of P¹_C of degree d ≥ 2; their conjugacy classes form PCF_d)
@@ -1191,7 +1195,7 @@ Needed by 2 papers (not checked):
 Also: ε-chain; ε-pseudo-orbit.  
 For ε > 0 and a map f of a metric space, an ε-pseudo-orbit is a finite or infinite sequence (x_i) with d(f(x_i), x_{i+1}) < ε for every i. An ε-chain from x to y is a finite ε-pseudo-orbit x = x₀, …, x_N = y of length N ≥ 1.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HyperbolicDynamicsAndThermodynamicFormalism §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower); [PoincareBendixson §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HyperbolicDynamicsAndThermodynamicFormalism §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism) (narrower).  
 Needed by 2 papers (not checked):
 
 - [Sylvain Crovisier, Enrique Pujals, Charles Tresser, *Mildly dissipative diffeomorphisms of the disk with zero entropy*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a1): as Pseudo-orbit (ε-chains in the closed disk or in a compact invariant subset)

@@ -169,7 +169,8 @@ Also: Spinᶜ structure of an almost complex structure; Spinᶜ structure of an 
 An almost complex structure J on a 2m-manifold M (with a compatible metric) determines a canonical Spinᶜ structure s_J with spinor bundle Λ^{0,*}T*M, Clifford multiplication a multiple of v^{0,1}∧(·)−ι_v, positive spinors Λ^{0,even} and determinant line K^{−1}=Λ^mT^{1,0}M, so c₁(s_J)=c₁(TM,J); on a symplectic manifold one uses an ω-compatible J. On an oriented 3-manifold, an oriented 2-plane field ξ with TY=R⊕ξ and a complex structure on ξ gives s_ξ, with spinor bundle C⊕ξ (ξ viewed as a complex line). The isomorphism class does not depend on the auxiliary metric and complex structure (a lemma).
 
 Built on: Spinᶜ structure; Determinant line of a Spinᶜ structure; Contact structure; First Chern class.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SeibergWittenTheory §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [TaubesGromov §10.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [SeibergWittenTheory §11.1 The canonical lift](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SeibergWittenTheory) (narrower); [TaubesGromov §10.1 Product geometry and the canonical lift](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TaubesGromov) (narrower).  
+Status of the work: defined in SeibergWittenTheory §11.1.  
 Needed by 1 paper (not checked):
 
 - [Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, Juan Muñoz-Echániz, *On 4-dimensional Dehn twists and Milnor fibrations*, Duke Mathematical Journal 175 (2026), no. 17](https://doi.org/10.1215/00127094-2026-0006): as Canonical spin-c structure (s_ξ of a cooriented plane field (contact or Seifert horizontal plane field) on a 3-manifold, and s_ω of a symplectic 4-manifold)
@@ -203,7 +204,8 @@ Needed by 1 paper (not checked):
 Also: ⌢.  
 For a space X and coefficient ring R, the cap product H^p(X;R)⊗H_n(X;R)→H_{n−p}(X;R) is induced by the chain-level map φ⌢σ=φ(σ|[v_0,…,v_p])·σ|[v_p,…,v_n] on singular simplices; it makes H_*(X;R) a module over H^*(X;R) and has relative versions such as H^p(X;R)⊗H_n(X,A;R)→H_{n−p}(X,A;R).
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MotivesAndAlgebraicCycles §0.5a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [AlgebraicTopology §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology) (narrower); [CohomologyOfGroups §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CohomologyOfGroups) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [AlgebraicTopology §6.2 Products and category](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicTopology).  
+Status of the work: defined in AlgebraicTopology §6.2.  
 Needed by 1 paper (not checked):
 
 - [Vincent Colin, Paolo Ghiggini, Ko Honda, *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I*, Publications mathématiques de l'IHÉS 139 (2024), no. 1](https://doi.org/10.1007/s10240-024-00145-x): as Cap product (integral singular (co)homology)
@@ -330,7 +332,8 @@ Also: Centered rarefaction fan.
 For a one-dimensional strictly hyperbolic conservation law U_t+F(U)_x=0, a centered i-rarefaction is a self-similar solution U=R(x/t) joining constant states by an integral curve of the ith characteristic field. Within its nonconstant fan, (DF(R)-ξI)R′=0 and λ_i(R)=ξ, with characteristic speed increasing from left to right.
 
 Built on: Rarefaction wave.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CompressibleEulerEquationsPartII §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [HamiltonJacobiAndConservationLaws §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HamiltonJacobiAndConservationLaws) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [FiniteVolumeSchemesAndHyperbolicSystems §8.2 Hyperbolicity and elementary waves](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteVolumeSchemesAndHyperbolicSystems) (same).  
+Status of the work: defined in FiniteVolumeSchemesAndHyperbolicSystems §8.2.  
 Needed by 1 paper (not checked):
 
 - [Tian-Wen Luo, Pin Yu, *On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem*, Annals of Mathematics 202 (2025), no. 2](https://doi.org/10.4007/annals.2025.202.2.3): as Centered rarefaction wave (two acoustic families of polytropic Euler)
@@ -365,7 +368,7 @@ Also: Equivariant height function; χ-equivariant height function.
 For a group G acting freely and cocompactly by deck transformations on the universal cover X̃ of a K(G,1) CW complex (or of its n-skeleton) and a character χ:G→R, a height function is a continuous h:X̃→R with h(gx)=h(x)+χ(g); it can be built cellwise. For a closed manifold one may take a primitive of the lift of a closed 1-form representing χ.
 
 Built on: Classifying space; Aspherical space.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MorseNovikov §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseNovikov) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MorseNovikov §2.2 Periods and connected abelian covers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MorseNovikov) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Claudio Llosa Isenrich, Pierre Py, *Subgroups of hyperbolic groups, finiteness properties and complex hyperbolic lattices*, Inventiones mathematicae 235 (2024), no. 1](https://doi.org/10.1007/s00222-023-01223-3): as Equivariant height function (universal covers of K(G,1)s, smooth closed-manifold version via closed 1-forms)
@@ -411,7 +414,8 @@ Also: Characteristic line field; Characteristic distribution.
 For a hypersurface S in a symplectic manifold (M,ω), the characteristic line field is ker(ω|_(TS)), and its integral curves form the characteristic foliation. If S is a regular level set of H it is spanned by the Hamiltonian vector field of H; if ω|_S=dα for a contact form α on S, by the Reeb vector field of α.
 
 Built on: Reeb vector field.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [CotangentLagrangian §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [CotangentLagrangian §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (wider).  
+Status of the work: defined in CotangentLagrangian §4.8.  
 Needed by 1 paper (not checked):
 
 - [Alberto Abbondandolo, Gabriele Benedetti, Oliver Edtmair, *Symplectic capacities of domains close to the ball and Banach–Mazur geodesics in the space of contact forms*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0066): as Characteristic foliation (boundaries of star-shaped domains in C^n)
@@ -433,7 +437,7 @@ Also: Hermitian–holomorphic connection; Canonical connection of a Hermitian ho
 For a holomorphic vector bundle E with a Hermitian metric over a complex manifold, the Chern connection is the unique connection compatible with the metric whose (0,1)-part is the Dolbeault operator ∂̄_E; in a holomorphic frame with metric matrix H its connection matrix is H⁻¹∂H, under a fixed matrix convention. For a holomorphic principal K_C-bundle with a reduction to the compact group K there is likewise a unique K-connection compatible with the holomorphic structure.
 
 Built on: Hermitian metric on a complex vector bundle; Connection on a principal bundle; Reduction of structure group; Principal bundle.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexKahlerGeometry §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [ComplexKahlerGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ComplexKahlerGeometry §4.2 Chern connections and Koszul–Malgrange](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nathaniel Sagman, Peter Smillie, *Unstable minimal surfaces in symmetric spaces of non-compact type*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.4): as Chern connection (Hermitian holomorphic vector bundles and holomorphic K_C-bundles with a K-reduction)
@@ -500,7 +504,7 @@ Also: Clifford torus in S³; Clifford torus in a lens space.
 The Clifford torus in S³⊂C² is C={(z,w):|z|²=|w|²=1/2}, an embedded flat minimal torus of area 2π²; Clifford tori are its images under isometries of the round S³. In a round lens space L(p,q) a Clifford torus is the image under the covering projection of a Z/p-invariant Clifford torus of S³ (such as C), an embedded minimal torus of area 2π²/p.
 
 Built on: Lens space; Minimal surface.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MinimalSurfaces §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MinimalSurfaces §6.5 Examples in `S³` and `ℝP³`: equatorial sphere, projective plane, Clifford torus](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry/MinimalSurfaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Daniel Ketover, Yevgeny Liokumovich, *The Smale conjecture and min-max theory*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01334-z): as Clifford torus (S³ and round lens spaces)
@@ -724,7 +728,8 @@ Needed by 1 paper (not checked):
 Also: Comass norm.  
 The comass of a k-covector φ on an inner product space is sup φ(ξ) over unit simple k-vectors ξ, i.e. the maximum of φ on oriented unit k-planes; it is the norm dual to the mass norm on k-vectors. The comass of a k-form on a Riemannian manifold is the supremum over points of its pointwise comass.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [CalibratedGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [CalibratedGeometry §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (narrower).  
+Status of the work: defined in CalibratedGeometry §1.1.  
 Needed by 1 paper (not checked):
 
 - [Zhenhua Liu, *On a conjecture of Almgren: area-minimizing submanifolds with fractal singular sets*, Annals of Mathematics 204 (2026), no. 3](https://doi.org/10.4007/annals.2026.204.3.3): as Comass (smooth d-forms on a Riemannian manifold)
@@ -735,7 +740,8 @@ Also: Combinatorial complex of dimension two.
 A combinatorial 2-complex is a 2-dimensional CW complex given by a graph Γ and a combinatorial map λ from a disjoint union of subdivided circles to Γ, with one 2-cell attached along each circle. Presentation complexes of group presentations are the one-vertex examples.
 
 Built on: Immersion of graphs.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FreeGroupsAndLimitGroups §6.0a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [FreeGroupsAndLimitGroups §6.0a Compact polygonal surfaces and their boundary incidence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FreeGroupsAndLimitGroups) (same).  
+Status of the work: defined in FreeGroupsAndLimitGroups §6.0a.  
 Needed by 1 paper (not checked):
 
 - [Marco Linton, *One-relator hierarchies*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0040): as Combinatorial 2-complex (attaching maps are graph immersions)
@@ -871,7 +877,8 @@ Also: Laplacian on a Kähler manifold; Δ_ω.
 On a Kähler manifold (X,ω), the complex Laplacian of a real C² function is Δ_ωh=tr_ω(i∂∂̄h)=g^{ab̄}∂_a∂_{b̄}h. With ω=g(J·,·) and g_{ab̄} the complex-bilinear extension of g evaluated on ∂_a,∂_{b̄}, it equals one half of the Riemannian Laplacian div_g grad_g h; other normalizations of g_{ab̄} give the Riemannian Laplacian itself.
 
 Built on: Trace of a (1,1)-form; Kähler manifold.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexHessianEquations §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [ComplexHessianEquations §3.1 Eigenvalue functions, `i∂∂̄` and the complex Laplacian](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexHessianEquations) (wider).  
+Status of the work: defined in ComplexHessianEquations §3.1.  
 Needed by 1 paper (not checked):
 
 - [Hans-Joachim Hein, Man-Chun Lee, Valentino Tosatti, *Collapsing immortal Kähler-Ricci flows*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10): as Laplacian on a Kähler manifold (real functions, the paper’s complex normalization)

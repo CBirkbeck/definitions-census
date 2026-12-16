@@ -7,7 +7,8 @@ Ordered by the number of papers that need the definition. [All areas](README.md)
 Also: Smooth complex algebraic surface.  
 An algebraic surface is a nonsingular algebraic variety of dimension two over C (often required projective or complete). Its analytification is a complex surface, compact exactly when the variety is complete.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [EnriquesSurfaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfaces) (narrower); [EnriquesSurfacesAndIntegralNonexistence §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnriquesSurfacesAndIntegralNonexistence) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [EllipticSurfacesAndUniruledness §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticSurfacesAndUniruledness) (narrower); [EllipticSurfacesAndUniruledness §Varieties and surfaces.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticSurfacesAndUniruledness) (narrower).  
+Status of the work: defined in EllipticSurfacesAndUniruledness §0.1.  
 Needed by 1 paper (not checked):
 
 - [Song Sun, Ruobing Zhang, *Collapsing geometry of hyperkähler 4-manifolds and applications*, Acta Mathematica 232 (2024), no. 2](https://doi.org/10.4310/acta.2024.v232.n2.a2): as Algebraic surface (compact smooth complex algebraic surface viewed as a complex surface)
@@ -18,7 +19,8 @@ Also: Algebraic dual; Algebraic dual sphere class.
 In an oriented 4-manifold N, a based class S∈π₂N is algebraically dual to a based sphere or surface G if their equivariant intersection number λ(S,G) equals 1∈Z[π₁N], not merely if their integer intersection number is one. A geometric dual is algebraically dual.
 
 Built on: Equivariant intersection form; Geometric dual sphere.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (same).  
+Status of the work: defined in FourManifolds §3.2.  
 Needed by 1 paper (not checked):
 
 - [Danica Kosanović, Peter Teichner, *A new approach to light bulb tricks: Disks in 4-manifolds*, Duke Mathematical Journal 173 (2024), no. 4](https://doi.org/10.1215/00127094-2023-0036): as Algebraic dual sphere class (set [S²,N]_G of classes dual to G)
@@ -368,7 +370,7 @@ Also: Arithmetic lift.
 An arithmetic lift of a residual representation of a geometric étale fundamental group is a characteristic-zero arithmetic continuous representation with a stable integral lattice whose reduction becomes isomorphic to the residual representation after the specified residue-field extension. Reduction is literal representation reduction, with no semisimplification unless separately required.
 
 Built on: Arithmetic representation of a geometric fundamental group; Invariant lattice.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [MappingClassGroupsAndCanonicalRepresentations §11.1 Arithmetic lifts and residual non-liftability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Canonical representations of surface groups*, Annals of Mathematics 199 (2024), no. 2](https://doi.org/10.4007/annals.2024.199.2.6): as Arithmetic lift (residue characteristic p, coefficients in an algebraic closure of a p-adic field)
@@ -555,7 +557,8 @@ Needed by 1 paper (not checked):
 Also: Chart at infinity; Asymptotically flat coordinate chart; Asymptotically Euclidean end.  
 An end E of a Riemannian n-manifold (M,g), n≥3, is asymptotically flat of order σ>0 with k derivatives if there is a diffeomorphism (chart at infinity) Φ:E→R^n∖B̄_R onto the complement of a closed ball in which |∂^l(g_ij−δ_ij)(x)|≤C|x|^{−σ−|l|} for all multi-indices |l|≤k. The usual convention for mass is σ>(n−2)/2 and k=2; the chart is part of the data, and weighted Hölder or Sobolev decay is also used.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [PositiveMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [PositiveMass §0.1 Asymptotically Euclidean ends](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
+Status of the work: defined in PositiveMass §0.1.  
 Needed by 1 paper (not checked):
 
 - [Conghan Dong, Antoine Song, *Stability of Euclidean 3-space for the positive mass theorem*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01302-z): as Asymptotically flat end (n=3, σ>1/2, k=2, chart onto R³ minus the closed unit ball; containment up to enlarging the compact set)
@@ -566,7 +569,8 @@ Also: AF manifold; Asymptotically Euclidean manifold.
 A complete connected Riemannian n-manifold (M,g), n≥3, is asymptotically flat (of order σ, with k derivatives) if the complement of some compact set is a finite disjoint union of asymptotically flat ends. For the ADM mass one usually also requires σ>(n−2)/2 and integrable scalar curvature; orientability, regularity and the number of ends are specified separately.
 
 Built on: Asymptotically flat end; Scalar curvature.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [PositiveMass §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [PositiveMass §0.1 Asymptotically Euclidean ends](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PositiveMass) (narrower).  
+Status of the work: defined in PositiveMass §0.1.  
 Needed by 1 paper (not checked):
 
 - [Conghan Dong, Antoine Song, *Stability of Euclidean 3-space for the positive mass theorem*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01302-z): as Asymptotically flat manifold (smooth orientable connected 3-manifolds, σ>1/2, k=2, scalar curvature in L¹, finitely many ends)
@@ -636,7 +640,7 @@ Also: Geometrically atoroidal 3-manifold; Homotopically atoroidal 3-manifold.
 A compact orientable irreducible 3-manifold M is (geometrically) atoroidal if every incompressible (π₁-injective) embedded torus in M is isotopic into a boundary component. It is homotopically atoroidal if every π₁-injective map of a torus is homotopic into ∂M, i.e. every Z² subgroup of π₁(M) is peripheral; the two notions can differ for some Seifert fibred manifolds.
 
 Built on: Essential surface.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GeometricTopology §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [GeometricTopology §8.5 The JSJ theorem](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology); [GeometricTopology §8.5.1 The relative JSJ theorem for compact torus-boundary manifolds](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology).  
 Needed by 1 paper (not checked):
 
 - [Pierre-Louis Blayac, Gabriele Viaggi, *Divisible convex sets with properly embedded cones*, Publications mathématiques de l'IHÉS 141 (2025), no. 1](https://doi.org/10.1007/s10240-024-00152-y): as Atoroidal 3-manifold (compact orientable irreducible 3-manifolds with boundary, embedded π₁-injective tori isotopic into ∂M)
@@ -695,7 +699,8 @@ Also: A∞-bimodule; Yoneda module; Diagonal bimodule; Right A∞-module.
 A right A∞-module N over an A∞-category A assigns graded K-modules N(X) to objects and maps μ^{1|d}:N(X_d)⊗hom(X_{d−1},X_d)⊗…⊗hom(X_0,X_1)→N(X_0)[1−d] satisfying the module A∞-equations, equivalently an A∞-functor from A^{op} to chain complexes; left modules and A–B-bimodules are analogous. Examples are the Yoneda modules hom(−,L), hom(L,−) and the diagonal bimodule hom(−,−); modules form a dg category.
 
 Built on: A∞-category.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DGAInfinity §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [DGAInfinity §2.4 `A∞` modules and bimodules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (same); [FukayaTheory §0.3 Filtered functors, modules and completions (FK0.3)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FukayaTheory) (wider).  
+Status of the work: defined in DGAInfinity §2.4.  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as A∞-module (right/left modules and bimodules over the Fukaya category, Yoneda and diagonal bimodules)
@@ -774,7 +779,8 @@ Also: Density of states function; Bergman density function; Distortion function.
 For a compact complex space with a Hermitian holomorphic line bundle (L,h) and a volume measure dV, the Bergman kernel function of L^k is ρ_k(x)=Σ_j|s_j(x)|²_{h^k} for an L²(h^k,dV)-orthonormal basis (s_j) of H⁰(X,L^k); it equals sup{|s(x)|²_{h^k}: ‖s‖_{L²}=1}, hence is independent of the basis and invariant under constant rescaling of h.
 
 Built on: Holomorphic section; Hermitian metric on a complex vector bundle; Riemannian area measure of a rectifiable set.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SingularHermitianMetricsAndL2Methods §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower); [SlopesOfHermitianVectorBundles §6.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SlopesOfHermitianVectorBundles) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [SingularHermitianMetricsAndL2Methods §3.6 Bergman spaces and Bergman kernels](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SingularHermitianMetricsAndL2Methods) (narrower); [SlopesOfHermitianVectorBundles §6.5 L² norms and Bergman densities](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/SlopesOfHermitianVectorBundles) (narrower).  
+Status of the work: defined in SingularHermitianMetricsAndL2Methods §3.6.  
 Needed by 1 paper (not checked):
 
 - [Gabor Szekelyhidi, *Singular Kähler-Einstein metrics and RCD spaces*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2025.10015): as Density of states (metric of curvature kω, volume induced by kω)
@@ -992,7 +998,7 @@ Also: Boundary sum; ♮-sum.
 For compact connected manifolds M₁,M₂ of the same dimension n with nonempty boundary, the boundary connected sum M₁♮M₂ is obtained by identifying an (n−1)-disk in ∂M₁ with one in ∂M₂ (orientation-reversingly for oriented manifolds), equivalently by attaching a one-handle D¹×D^(n−1) joining the two boundaries, and smoothing corners. Its diffeomorphism type depends on the chosen boundary components and orientations, not on the disks.
 
 Built on: Handle attachment.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricTopology §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (wider); [GeometricTopology §1.7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §Basis, orientation and boundary sums](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings).  
 Needed by 1 paper (not checked):
 
 - [Otis Chodosh, Christos Mantoulidis, Felix Schulze, *Mean curvature flow with generic low-entropy initial data II*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2024-0080): as Boundary connected sum (compact manifolds with unknotted, disjoint attaching handles in the embedded setting)

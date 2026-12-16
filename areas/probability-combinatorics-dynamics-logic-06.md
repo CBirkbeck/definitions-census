@@ -54,7 +54,7 @@ Also: equivariant degree; equivariant pushforward to a point; ∫_Z.
 For a torus T, a T-invariant compact (e.g. projective) complex subvariety Z⊆X of pure dimension d and a class f∈H_T^*(X), the equivariant integral ∫_Z f is the equivariant pushforward to a point of f|_Z capped with the equivariant fundamental class [Z]_T. It lies in H_T^*(pt)=ℤ[t] and lowers degree by 2d, and it can be computed by ordinary pushforward on the finite-dimensional approximations of the Borel construction. At t=0, for smooth Z, it is the ordinary pairing ⟨f,[Z]⟩.
 
 Built on: Equivariant cohomology; Equivariant fundamental class.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EquivariantIntersectionTheory §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricQuantization §6.3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricQuantization).  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Equivariant degree (T-invariant projective subvarieties of the flag variety, via approximations Z_m over (P^m)^n)
@@ -86,7 +86,8 @@ Needed by 1 paper (not checked):
 
 For a measurable map or flow T of a standard Borel space preserving a probability μ, an ergodic decomposition is a measurable, T-invariant, μ-a.e. defined assignment x↦μ_x of T-invariant ergodic probabilities with μ=∫μ_x dμ(x); it is unique μ-a.e. For continuous T on a compact metric space, μ_x can be taken as the weak* limit of the empirical measures (1/n)Σ_{k<n}δ_{Tᵏx}. The pushforward ê of μ under x↦μ_x is a probability on the space of invariant probabilities.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [GeometryOfNumbersAndQuadraticArithmetic §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [ArithmeticDynamics §2.7 Measure entropy and maximizing measures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics); [GeometryOfNumbersAndQuadraticArithmetic §Averaging and additional measure invariance.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (wider).  
+Status of the work: defined in ArithmeticDynamics §2.7.  
 Needed by 1 paper (not checked):
 
 - [Pierre Berger, *Analytic pseudo-rotations*, Annals of Mathematics 204 (2026), no. 1](https://doi.org/10.4007/annals.2026.204.1.3): as Ergodic decomposition (area-preserving map; ê=e_*μ via a.e. empirical limits e(x))
@@ -141,7 +142,7 @@ Needed by 1 paper (not checked):
 Also: Essential minimum of a height.  
 For an irreducible variety X over an algebraically closed field and a real-valued height function h on its points, the essential minimum is sup_{Z ⊊ X closed} inf_{x ∈ X\Z} h(x). Equivalently it is the infimum of real t for which {x : h(x) ≤ t} is Zariski dense, using extended real values and inf ∅ = +∞. Thus the definition measures the threshold for dense small points and does not assert density at the threshold itself.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArakelovGeometryAndAbelianHeightsPartII §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower); [HeightsRationalPointsAndObstructions §5.17f](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [HeightsRationalPointsAndObstructions §5.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [HeightsRationalPointsAndObstructionsPartII §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructionsPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [HeightsRationalPointsAndObstructions §5.17f](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [ArakelovGeometryAndAbelianHeightsPartII §4.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII) (narrower); [HeightsRationalPointsAndObstructions §5.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Laura DeMarco, Niki Myrto Mavraki, Hexi Ye, *Bounded geometry for PCF-special subvarieties*, Forum of Mathematics, Pi (2026)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/listing?aggs%5BproductJournalArticleTopic%5D%5Bfilters%5D=D9FE9DA61495B9129119121E83F5C56B): as Essential minimum (Critical height on irreducible Qbar-defined subvarieties of M_d)
@@ -152,7 +153,7 @@ Also: inessential set; essential set; essential simple closed curve; essential c
 A subset of the open annulus A (more generally of a surface) is inessential if it is contained in an open topological disk in A, and essential otherwise. An essential simple closed curve is a subset homeomorphic to a circle that is essential, equivalently not null-homotopic in A, equivalently separating the two ends of A. For compact subsets of A, being essential is equivalent to separating the two ends.
 
 Built on: Topological disk.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PoincareBendixson §7.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PoincareBendixson) (narrower); [MathematicalBilliards §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings).  
 Needed by 1 paper (not checked):
 
 - [Alejandro Passeggi, Fábio Armando Tal, *Conditions implying annular chaos*, Inventiones mathematicae 246 (2026), no. 2](https://doi.org/10.1007/s00222-026-01438-0): as Inessential set (subsets of the open annulus); Essential simple closed curve (essential simple closed curves)
@@ -288,7 +289,8 @@ Also: Face degree; Pentagonal face; Hexagonal face.
 A face of a map is a connected component of the complement of the embedded graph (an open disc), equivalently an orbit of the face permutation in the combinatorial model. Its degree is the length of its boundary walk, an edge being counted twice when both its sides lie on the face.
 
 Built on: Map on a surface.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TemperleyLiebOperatorAlgebras §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TemperleyLiebOperatorAlgebras) (narrower); [BelyiMaps §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BelyiMaps) (narrower); [GeometricTopology §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [PlanarMaps §1.1 Maps and their cells](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PlanarMaps) (same); [PlanarMaps §Faces.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PlanarMaps) (same).  
+Status of the work: defined in PlanarMaps §1.1.  
 Needed by 1 paper (not checked):
 
 - [Philip Engel, Peter Smillie, Jan Goedgebeur, *Exact enumeration of fullerenes*, Duke Mathematical Journal 174 (2025), no. 3](https://doi.org/10.1215/00127094-2024-0037): as Face of a map (maps on S²; pentagons and hexagons as faces of degree 5 and 6)
@@ -333,7 +335,7 @@ Needed by 1 paper (not checked):
 Also: Farey pair; Farey neighbours; Mediant; Farey tessellation; Stern–Brocot subdivision.  
 A Farey interval is [p/q, r/s] with integers p, q, r, s, q, s > 0 and |ps − qr| = 1; its mediant (p+r)/(q+s) splits it into two Farey intervals, and every Farey interval arises from some [n, n+1] by finitely many such splittings (its level). The hyperbolic geodesics joining Farey neighbours, together with the vertical geodesics from the integers to ∞, form the Farey tessellation, an SL₂(ℤ)-orbit.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalArithmeticCompletion §2.36](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [ClassicalArithmeticCompletion §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [NoncongruenceModularForms §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NoncongruenceModularForms) (narrower); [ModularSymbolsPadicLFunctions §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularSymbolsPadicLFunctions) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ClassicalArithmeticCompletion §2.36](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower); [ClassicalArithmeticCompletion §2.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Curtis T. McMullen, *The question mark function, welding, and complex dynamics*, Inventiones mathematicae 244 (2026), no. 2](https://doi.org/10.1007/s00222-026-01405-9): as Farey interval (general, with levels and the Farey tessellation)
@@ -380,7 +382,7 @@ Also: Non-escaping set; Filled-in Julia set; K(f).
 For a polynomial P of degree at least 2 the filled Julia set K(P) is the set of z ∈ ℂ whose forward orbit (Pⁿ(z))_{n≥0} is bounded. For a polynomial-like map f: U → V it is K(f) = {z ∈ U : fⁿ(z) ∈ U for all n ≥ 0}, a nonempty compact subset of U; for a polynomial, restriction to the preimage of a large disc gives a polynomial-like map with the same filled Julia set.
 
 Built on: Polynomial-like map.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §2.52](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ArithmeticDynamics §2.52 `G_{F,v}(x)` ≤ 0 exactly on the filled Julia set of F](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dzmitry Dudko, Mikhail Lyubich, *MLC at Feigenbaum points*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.2): as Filled Julia set (quadratic-like maps and quadratic polynomials)
@@ -664,7 +666,7 @@ Needed by 1 paper (not checked):
 Also: C^{2,1}_{x,t}; parabolic C²; C^{2,1} regularity.  
 A function u(x,t) on an open subset of ℝ^d×ℝ is of class C^{2,1} if u, its spatial derivatives ∂_{x_i}u and ∂_{x_i}∂_{x_j}u, and its time derivative ∂_tu exist and are continuous; no further time or mixed derivatives are required. It is the natural regularity of classical solutions of second-order parabolic equations, one time derivative counting as two space derivatives.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [FinancialMathematics §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FinancialMathematics) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [FinancialMathematics §Classical solutions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FinancialMathematics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Pablo Linares, Felix Otto, Markus Tempelmayr, Pavlos Tsatsoulis, *A diagram-free approach to the stochastic estimates in regularity structures*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01275-z): as Parabolic differentiability (d=1 on ℝ²; called C² in the paper)
@@ -721,7 +723,7 @@ Also: gauge equivalence; gauge transformation.
 Two edge-weight functions ν,ν′ on a bipartite graph are gauge equivalent if ν′(wb)=λ(w)ν(wb)λ(b) for nonzero vertex factors λ. A positive gauge leaves the dimer measure unchanged, since every perfect matching’s weight is multiplied by ∏_vλ(v). Face weights, the alternating products of edge weights around faces, are gauge invariant and determine the gauge class on planar graphs.
 
 Built on: Dimer model.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DimerModelsAndLozengeTilings §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DimerModelsAndLozengeTilings §5.2 The dimer specification](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DimerModelsAndLozengeTilings) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander I. Bobenko, Nikolai Bobenko, *Dimers and M-curves: Limit shapes from Riemann surfaces*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0068): as Gauge equivalence (positive and complex nonzero vertex factors)
@@ -984,7 +986,7 @@ Needed by 1 paper (not checked):
 Also: Heat-bath dynamics; Single-site Gibbs sampler; Block Glauber dynamics; k-Glauber dynamics; Uniform block dynamics.  
 For a probability measure ν on a finite product space Ω^V, the (heat-bath) Glauber dynamics is the Markov chain on the support of ν that picks a site v ∈ V uniformly at random and resamples the spin at v from its conditional law under ν given all other spins. Its k-block version picks a uniformly random k-subset S ⊆ V and resamples σ_S jointly from its conditional law given σ_{V∖S}; both chains are reversible with respect to ν.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MarkovChainMixing §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainMixing) (narrower); [MarkovRandomFieldsAndAutoModels §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovRandomFieldsAndAutoModels) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MarkovChainMixing §6.1 Glauber dynamics](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MarkovChainMixing) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yuansi Chen, Ronen Eldan, *Localization schemes: A framework for proving mixing bounds for Markov chains*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0063): as Glauber dynamics (single-site heat bath for laws on {−1,+1}ⁿ, restricted to the support); Block Glauber dynamics (uniform k-subset blocks (k-Glauber), update probabilities fixed by the ambient coordinate count even when spins are pinned)
@@ -1004,7 +1006,7 @@ Needed by 1 paper (not checked):
 Also: Gowers U^s-norm; Localised Gowers norm; U^1-seminorm.  
 For s ≥ 1 and f on a finite abelian group G, ‖f‖_{U^s}^{2^s} = E_{x,h₁,…,h_s∈G} Δ_{h₁}⋯Δ_{h_s} f(x) with the multiplicative derivative Δ_h f(x) = f(x) · conj f(x + h); this is a seminorm for s = 1, where ‖f‖_{U¹} = |E f|, and a norm for s ≥ 2. For finitely supported f: ℤ → ℂ the averages are replaced by sums (counting measure), and the norm localised to a set S is ‖f · 1_S‖_{U^s}.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GowersUniformityNorms §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GowersUniformityNorms) (narrower); [GowersUniformityNorms §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GowersUniformityNorms) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GowersUniformityNorms §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GowersUniformityNorms) (wider); [GowersUniformityNorms §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GowersUniformityNorms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sarah Peluse, Sean Prendiville, *Quantitative bounds in the nonlinear Roth theorem*, Inventiones mathematicae 238 (2024), no. 3](https://doi.org/10.1007/s00222-024-01293-x): as Gowers uniformity norm (finitely supported f: ℤ → ℂ with unnormalised sums, localised to sets S; U¹ = |Σ f|)

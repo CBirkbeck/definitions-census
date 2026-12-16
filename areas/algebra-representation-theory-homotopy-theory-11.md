@@ -97,7 +97,7 @@ Needed by 1 paper (not checked):
 Also: Finite-type surface; Compact surface with finitely many punctures.  
 A surface of finite type is a connected 2-manifold, orientable or not and possibly with boundary, homeomorphic to a compact surface with finitely many points removed. By the classification of surfaces it is determined up to homeomorphism by orientability, genus, number of boundary components and number of punctures.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [MordellLawrenceVenkatesh §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (narrower); [MappingClassGroupsAndCanonicalRepresentations §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [MordellLawrenceVenkatesh §5.1 Surfaces with boundary and punctures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkatesh) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Haettel, Jingyin Huang, *New Garside structures and applications to Artin groups*, Duke Mathematical Journal 174 (2025), no. 9](https://doi.org/10.1215/00127094-2024-0062): as Surface of finite type (possibly non-orientable) (orientable and nonorientable, with boundary or punctures)
@@ -131,7 +131,7 @@ Also: Bilinear part; Bilinear cross-effect; Symmetric bilinear functor on a stab
 For a stable ∞-category C, a symmetric bilinear functor is a functor B:C^op×C^op→Sp that is exact in each variable separately, together with a homotopy fixed point structure for the C₂-action on such functors swapping the two variables (a coherent symmetry B(X,Y)≃B(Y,X), including its involutive coherence). The cross-effect B_Q(X,Y)=fib(Q(X⊕Y)→Q(X)⊕Q(Y)) of a quadratic functor is the basic example.
 
 Built on: Stable infinity-category; Exact functor of stable infinity-categories; Spectrum; Spectrum with group action; Homotopy fixed point.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometryOfNumbersAndQuadraticArithmetic §Poincaré structures and Poincaré objects](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [GeometryOfNumbersAndQuadraticArithmetic §Poincaré structures and Poincaré objects.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Fabian Hebestreit, Wolfgang Steimle, Yonatan Harpaz, *Stable moduli spaces of Hermitian forms*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10032): as Symmetric bilinear functor (general, and the bilinear part B_Q of a reduced quadratic functor)
@@ -187,7 +187,8 @@ Also: ν; Synthetic analogue of a spectrum; Spherical Yoneda embedding.
 ν:Sp→Syn_E sends X to the sheafification of the presheaf P↦τ_{≥0}Map(P,X) on finite E-projective spectra; it is lax symmetric monoidal, preserves filtered colimits, and sends a cofiber sequence to a cofiber sequence exactly when it is short exact on E-homology. νX encodes the E-based Adams spectral sequence of X.
 
 Built on: Synthetic spectrum; Connective cover; Lax symmetric monoidal functor.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [StableHomotopyKTheory §7.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [StableHomotopyKTheory §7.31 HF₂-synthetic spectra and the vanishing line of C(2̃^q)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
+Status of the work: defined in StableHomotopyKTheory §7.31.  
 Needed by 1 paper (not checked):
 
 - [Robert Burklund, Zhouli Xu, *The Adams differentials on the classes \(h_{j}^{3}\)*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01298-6): as Synthetic analogue functor (E=HF_2)
@@ -198,7 +199,8 @@ Also: λ; τ; τ: S^{0,−1}→S^{0,0}.
 The class τ∈π_{0,−1}(S) in Syn_E is the canonical comparison map Σν(S^{−1})→ν(ΣS^{−1}), i.e. S^{0,−1}→S^{0,0}, the assembly map of ν for the suspension of S^{−1}. Inverting τ recovers Sp, and its cofiber governs the E_2-page of the Adams spectral sequence.
 
 Built on: Bigraded synthetic homotopy group; Synthetic analogue functor.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [StableHomotopyKTheory §7.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [StableHomotopyKTheory §7.31 HF₂-synthetic spectra and the vanishing line of C(2̃^q)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower).  
+Status of the work: defined in StableHomotopyKTheory §7.31.  
 Needed by 1 paper (not checked):
 
 - [Robert Burklund, Zhouli Xu, *The Adams differentials on the classes \(h_{j}^{3}\)*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01298-6): as Synthetic class lambda (E=HF_2, written λ to avoid a clash with motivic τ)
@@ -221,7 +223,8 @@ Also: F_2-synthetic spectra; Syn_{F_2}; E-based synthetic spectra; Syn_E.
 For a ring spectrum E of Adams type (e.g. HF_p or MU), Pstrągowski's ∞-category Syn_E of E-synthetic spectra consists of the hypercomplete spherical sheaves of spectra on the site of finite spectra P with E_*P finitely generated projective, coverings being the maps surjective on E-homology; it is stable and presentably symmetric monoidal. It deforms Sp: inverting τ (written λ in some papers) recovers Sp, and modules over the cofiber of τ are equivalent to Hovey's stable ∞-category of E_*E-comodules.
 
 Built on: Spectrum; Sheaf of spectra; Hypercompletion; Stable infinity-category; Generalized homology.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [StableHomotopyKTheory §7.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower); [EllipticCohomology §E4.A](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCohomology) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (four readings). Places: [StableHomotopyKTheory §7.31](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableHomotopyKTheory) (narrower); [EllipticCohomology §E4.A](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCohomology) (narrower).  
+Status of the work: defined in StableHomotopyKTheory §7.31.  
 Needed by 1 paper (not checked):
 
 - [Robert Burklund, Zhouli Xu, *The Adams differentials on the classes \(h_{j}^{3}\)*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01298-6): as Synthetic spectrum (E=HF_2)
@@ -507,7 +510,7 @@ Also: k⊕V; Split square-zero extension.
 For a commutative ring R and an R-module M, the trivial square-zero extension R⊕M has multiplication (a,m)(b,n)=(ab,an+bm), so M·M=0, and is augmented over R. For simplicial commutative or E∞-rings the same construction on (connective) modules gives the square-zero algebra in modules.
 
 Built on: Augmented algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EnhancedDerivedSheaves §E5:cotangent-export.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [RefinedTraceMethods §4.14](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [AnalyticStacks §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticStacks) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DerivedModuleAlgebra §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedModuleAlgebra) (same); [EnhancedDerivedSheaves §E5:cotangent-export.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [DeformationAndDerivedPatchingAlgebra §1.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeformationAndDerivedPatchingAlgebra) (narrower).  
 Needed by 1 paper (not checked):
 
 - [D. Lukas B. Brantner, Akhil Mathew, *Deformation theory and partition Lie algebras*, Acta Mathematica 235 (2025), no. 1](https://doi.org/10.4310/acta.2025.v235.n1.a1): as Trivial square-zero extension (k⊕V over a field k in the derived and spectral settings, as algebras under A through A→k)
@@ -518,7 +521,8 @@ Also: Integral tropical points of a cluster variety; Integer tropicalization; Y(
 A positive space Y is given by an atlas of split algebraic tori T_t whose transition maps are subtraction-free (positive) birational maps. Its set of integral tropical points Y(Z^t) is obtained by gluing the cocharacter lattices X_*(T_t) along the tropicalisations of the transition maps, which replace +, · and ÷ by min, + and −; each chart identifies Y(Z^t) with Z^n, and the transition maps are piecewise linear. For a cluster variety the charts are the seed tori, so a seed identifies Y(Z^t) with Z^I.
 
 Built on: Cluster variety.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ClusterAlgebras §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ClusterAlgebras §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
+Status of the work: defined in ClusterAlgebras §3.4.  
 Needed by 1 paper (not checked):
 
 - [Roger Casals, Eugene Gorsky, Mikhail Gorsky, Ian Le, Linhui Shen, José Simental, *Cluster structures on braid varieties*, Journal of the American Mathematical Society 38 (2025), no. 2](https://doi.org/10.1090/jams/1048): as Integral tropical points of a cluster variety (integral tropical points of the cluster variety of the dual braid variety X^∨(β); min convention)
@@ -752,7 +756,8 @@ Also: Configuration space.
 For a topological space X and n≥0, the unordered configuration space is the quotient of {(x₁,…,x_n)∈X^n:x_i≠x_j for i≠j} by the coordinate-permutation action of S_n. It carries the quotient topology and parametrizes n-element subsets of X.
 
 Built on: Ordered configuration space.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.5.9 Configuration carriers over arbitrary spaces and rings](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (same).  
+Status of the work: defined in InverseGaloisAndArithmeticFundamentalGroups §IG.5.9.  
 Needed by 1 paper (not checked):
 
 - [Jordan S. Ellenberg, Akshay Venkatesh, Craig Westerland, *Homological stability for Hurwitz spaces and the Cohen-Lenstra conjecture over function fields*, Annals of Mathematics 183 (2016), no. 3](https://annals.math.princeton.edu/2016/183-3/p01): as Unordered configuration space (interior of a disk with a fixed exterior boundary basepoint)
@@ -931,7 +936,7 @@ Also: h-diagonalizable module; Weight space V[λ]; Set of weights P(V).
 For a Lie algebra g containing a commutative subalgebra h acting by derivations (e.g. a Cartan subalgebra of a Kac–Moody algebra), a g-module V is a weight module if V=⊕_{λ∈h*}V[λ] with V[λ]={v: hv=λ(h)v for all h∈h}; P(V)={λ: V[λ]≠0} is its set of weights.
 
 Built on: Kac–Moody algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [KacMoody §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower); [KacMoody §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [KacMoody §3.1 Verma modules and simple highest-weight modules](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody); [KacMoody §3.3 Category O, its integrable part and complete reducibility](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody).  
 Needed by 1 paper (not checked):
 
 - [Andrea Appel, Valerio Toledano Laredo, *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01242-8): as Weight module (modules over a Kac–Moody algebra or over h)
@@ -1127,7 +1132,7 @@ Also: Lambda-ring; Pre-λ-ring; Special λ-ring; Exterior power operations.
 A pre-λ-ring is a commutative unital ring R with maps λ^i:R→R (i≥0) such that λ^0(x)=1, λ^1(x)=x and λ^n(x+y)=Σ_{i+j=n}λ^i(x)λ^j(y), i.e. λ_t(x)=Σλ^i(x)t^i is a homomorphism from (R,+) to (1+tR[[t]])^×. It is a special λ-ring if moreover λ^n(xy) and λ^m(λ^n(x)) are given by the universal polynomials, i.e. λ_t is a λ-ring homomorphism to the big Witt vectors; representation rings, and Grothendieck rings of symmetric tensor categories in characteristic zero with λ^i[V]=[Λ^iV], are basic examples.
 
 Built on: Grothendieck group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeKTheoryOperations §6.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (same); [SchemeKTheoryOperations §6.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (same); [SchemeKTheoryOperations §6.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [SchemeKTheoryOperations §6.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations); [SchemeKTheoryOperations §6.2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperations) (same).  
 Needed by 1 paper (not checked):
 
 - [Nate Harman, Andrew Snowden, Noah Snyder, *The Delannoy category*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0012): as λ-ring (pre-λ-rings and special λ-rings); λ-ring structure on the Grothendieck ring of a pre-Tannakian category (Grothendieck ring of a pre-Tannakian category with λ^i[V]=[Λ^iV])

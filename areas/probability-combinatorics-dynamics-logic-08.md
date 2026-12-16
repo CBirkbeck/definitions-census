@@ -168,7 +168,7 @@ Needed by 1 paper (not checked):
 Also: three-sorted valued-field language; valued-field language; L_val; Denef–Pas language (variant with angular component).  
 A first-order language for valued fields. In the common three-sorted form it has a field sort with the ring language {0,1,+,−,·}, a residue-field sort with the ring language, a value-group sort Γ∪{∞} with {0,+,<,∞}, and function symbols for the valuation and the residue map (totalised, e.g. res=0 off the valuation ring); one-sorted variants use a divisibility predicate or a predicate for the valuation ring, and constants for a uniformiser or a base field may be added.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LogicAndDefinabilityInNumberTheory §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower); [LogicAndDefinabilityInNumberTheory §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower); [AxKochenErshov §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AxKochenErshov) (narrower); [RigidAnalyticGeometry §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RigidAnalyticGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [LogicAndDefinabilityInNumberTheory §1.1 The Denef–Pas language](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LogicAndDefinabilityInNumberTheory) (narrower); [AxKochenErshov §0.1 The language and the theory of valued fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AxKochenErshov) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Franziska Jahnke, Konstantinos Kartas, *Beyond the Fontaine-Wintenberger theorem*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1056): as Valued-field language (three-sorted, with constants for ϖ or a base valued field)
@@ -179,7 +179,8 @@ Also: Dirichlet spectrum; Neumann spectrum; Laplacian spectrum; isospectrality; 
 For a bounded domain Ω⊆ℝⁿ (with Lipschitz or smoother boundary in the Neumann case), the Dirichlet (respectively Neumann) Laplacian is the nonnegative self-adjoint operator −Δ on L²(Ω) defined by the form ∫∇u·∇v on H¹₀(Ω) (respectively H¹(Ω)). It has compact resolvent, and its spectrum is a nondecreasing sequence 0≤λ₁≤λ₂≤⋯→∞ of eigenvalues repeated with multiplicity (λ₁=0 in the Neumann case). Two domains are Dirichlet- or Neumann-isospectral if these sequences coincide.
 
 Built on: Neumann boundary condition; Sobolev space H¹₀; Domain with smooth boundary.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [PDE §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [PDE §4.4 The Dirichlet spectrum (D19)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower); [PDE §4.6 Mixed and Neumann spectra (D21)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PDE) (narrower).  
+Status of the work: defined in PDE §4.4.  
 Needed by 1 paper (not checked):
 
 - [Illya Koval, *Local strong Birkhoff conjecture and local spectral uniqueness of almost every ellipse*, Inventiones mathematicae 244 (2026), no. 1](https://doi.org/10.1007/s00222-025-01397-y): as Laplace spectrum (bounded smooth planar domains, Dirichlet or Neumann)
@@ -189,7 +190,8 @@ Needed by 1 paper (not checked):
 Also: one-sided Laplace transform; ρ̂(z); Laplace–Stieltjes transform.  
 For a locally integrable function ρ on [0,∞), the one-sided Laplace transform is ρ̂(z)=∫_0^∞e^{−zt}ρ(t)dt for complex z in the half-plane where the integral converges absolutely (Re z>0 when ρ is bounded); it is holomorphic there. The Laplace–Stieltjes version integrates against a measure instead of ρ(t)dt.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ArithmeticDirichletSeriesPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDirichletSeriesPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [ArithmeticDirichletSeriesPartII §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDirichletSeriesPartII) (wider).  
+Status of the work: defined in ArithmeticDirichletSeriesPartII §0.1.  
 Needed by 1 paper (not checked):
 
 - [Osama Khalil, *Exponential mixing via additive combinatorics*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1076): as Laplace transform (bounded measurable ρ on [0,∞), Re z>0)
@@ -200,7 +202,8 @@ Also: LDP; LDP with speed a_ε and rate function I.
 A family of Borel probability measures (P_ε) on a topological space X satisfies a large deviation principle with speed a_ε → ∞ and rate function I: X → [0,∞] if for every Borel set A, −inf_{int A} I ≤ liminf a_ε^{−1} log P_ε(A) ≤ limsup a_ε^{−1} log P_ε(A) ≤ −inf_{cl A} I. Usually I is required to be a (good) rate function; sequences use speed n or similar.
 
 Built on: Good rate function.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [RandomMatrices §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [RandomMatrices §9.1 Large deviation principles](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
+Status of the work: defined in RandomMatrices §9.1.  
 Needed by 1 paper (not checked):
 
 - [Sayan Das, Duncan Dauvergne, Bálint Virág, *Upper tail large deviations of the directed landscape*, Duke Mathematical Journal 175 (2026), no. 13](https://doi.org/10.1215/00127094-2025-0071): as Large deviation principle (laws of rescaled directed landscapes, written as exp((o(1) − inf I)a_ε) bounds)
@@ -266,7 +269,8 @@ Needed by 1 paper (not checked):
 Also: Lattice cutoff; ultraviolet cutoff; finite-volume cutoff; infrared cutoff.  
 A lattice regularization replaces a continuum domain by sites of a lattice of spacing a>0, and a finite-volume regularization restricts those sites to a bounded region of physical size R_phys. For a box this is aℤᵈ∩[−R_phys,R_phys]ᵈ; removing the ultraviolet cutoff means a↓0 and removing the infrared cutoff means R_phys→∞, with the order of limits part of the specified regularization.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ConstructiveFieldTheoryPhi4 §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [ConstructiveFieldTheoryPhi4 §Lattice and boxes.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (same); [ConstructiveFieldTheoryPhi4 §7.2 Reachability](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Status of the work: defined in ConstructiveFieldTheoryPhi4.  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Lattice cutoff (finite boxes, infinite-volume limit followed by a=1/L→0)
@@ -277,7 +281,7 @@ Also: δ_n; optimal lattice packing density; δ_L(Bⁿ); maximal lattice sphere 
 δ_n is the supremum of the densities of lattice sphere packings in ℝⁿ: δ_n=sup_L Vol((λ₁(L)/2)Bⁿ)/covol(L) over full-rank lattices L⊆ℝⁿ, λ₁(L) the minimal norm of a nonzero lattice vector. It satisfies 0<δ_n≤1 and is attained by some lattice (Mahler compactness). In terms of the Hermite constant γ_n, δ_n=2^{−n}Vol(Bⁿ)γ_n^{n/2}.
 
 Built on: Density of a sphere packing; Sphere packing; Lattice in a locally compact group.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [LatticePackingsAndPerfectForms §2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower); [LatticePackingsAndPerfectForms §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [LatticePackingsAndPerfectForms §1.5 The covolume and the Hermite invariant](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms); [LatticePackingsAndPerfectForms §2.1 Definition, finiteness, monotonicity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms).  
 Needed by 1 paper (not checked):
 
 - [Boaz Klartag, *Lattice packing of spheres in high dimensions using a stochastically evolving ellipsoid*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01412-w): as Lattice packing constant δ_n (general)
@@ -288,7 +292,8 @@ Also: λφ₄⁴ model; lattice phi-four field; φ⁴ spin system.
 A scalar lattice φ⁴ model has real spins and finite-volume density proportional to exp(∑_{unordered {x,y}}J_xyφ_xφ_y+∑_x h_xφ_x)∏_x exp(−λ_xφ_x⁴+b_xφ_x²)dφ_x, with λ_x>0. Couplings, single-site parameters and boundary terms specify the model, with inverse temperature either explicit in the Hamiltonian or absorbed into these coefficients; infinite-volume laws satisfy its Gibbs specification.
 
 Built on: Gibbs measure; Lattice regularization; Partition function; Quartic single-site measure.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ConstructiveFieldTheoryPhi4 §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [ConstructiveFieldTheoryPhi4 §1.1 Couplings, partition function and the Gibbs measure](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower); [ConstructiveFieldTheoryPhi4 §0.2 The φ⁴, Gaussian and Ising single-site measures](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConstructiveFieldTheoryPhi4) (narrower).  
+Status of the work: defined in ConstructiveFieldTheoryPhi4 §1.1.  
 Needed by 1 paper (not checked):
 
 - [Michael Aizenman, Hugo Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and φ₄⁴ models*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.3): as Lattice φ⁴ model (dimension four, λ>0, uniform b, nearest-neighbor ferromagnetic J, h=0, varying cutoffs)
@@ -438,7 +443,8 @@ Needed by 1 paper (not checked):
 Also: linear extension of a poset.  
 A linear extension of a partial order ≺ on a set X is a linear order on X containing ≺; for a finite n-element poset it is equivalently a bijection f:X→{1,…,n} with f(x)<f(y) whenever x≺y. The number of linear extensions is a basic counting invariant.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [SymmetricFunctions §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymmetricFunctions) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [MobiusFunctionsOfLattices §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MobiusFunctionsOfLattices) (narrower).  
+Status of the work: defined in MobiusFunctionsOfLattices §6.3.  
 Needed by 1 paper (not checked):
 
 - [Swee Hong Chan, Igor Pak, *Equality cases of the Alexandrov–Fenchel inequality are not in the polynomial hierarchy*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.20): as Linear extension (finite posets; the set of all extensions)
@@ -484,7 +490,7 @@ Also: rational linking number; lk(K₁,K₂).
 For disjoint oriented knots K₁, K₂ in a closed oriented 3-manifold M, both rationally null-homologous, choose m≥1 and an integral 2-chain C with ∂C=mK₂ transverse to K₁, and set lk(K₁,K₂)=(K₁·C)/m∈ℚ. This is independent of the choices and symmetric. In S³ it is the classical integer linking number.
 
 Built on: Algebraic intersection number.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GeometricTopology §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower); [GeometricTopology §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [GeometricTopology §4.3 Seifert surfaces, genus and the Seifert form](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nguyen Viet Dang, Gabriel Rivière, *Poincaré series and linking of Legendrian knots*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2023-0008): as Rational linking number (in S*X with the α∧dα orientation; push-off convention for coinciding conormal knots)
@@ -859,7 +865,8 @@ Needed by 1 paper (not checked):
 
 For a countable finitary language L on a fixed countable universe A, identify a structure with its relation truth values in {0,1} and its function values in A, and give the resulting coordinate product its product topology with discrete factors. Basic open sets fix finitely many relation values or function values; constants are treated as zero-arity functions.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CountableStructureSpaces §Layer 0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpaces) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [CountableStructureSpaces §Layer 0 — The coding space](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpaces) (narrower); [CountableStructureSpacesPartII §1.3 Classes with function symbols](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII) (same).  
+Status of the work: defined in CountableStructureSpacesPartII §1.3.  
 Needed by 1 paper (not checked):
 
 - [Gianluca Paolini, Saharon Shelah, *Torsion-free abelian groups are Borel complete*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.4): as Logic topology (A=ω, including groups, graphs and order-theoretic trees)
@@ -939,7 +946,7 @@ Needed by 1 paper (not checked):
 Also: Mahler measure of a polynomial; Mahler measure of an algebraic number.  
 For a nonzero polynomial P(x) = a ∏_i (x − α_i) ∈ ℂ[x], M(P) = |a| ∏_i max(1, |α_i|) = exp ∫₀¹ log|P(e^{2πit})| dt. For an algebraic number α, M(α) is the Mahler measure of its minimal polynomial over ℤ (primitive, with its leading coefficient), i.e. |a| times the product of max(1,|α′|) over the conjugates α′.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DiophantineApproximationAndTranscendence §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower); [ClassicalArithmeticCompletion §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [DiophantineApproximationAndTranscendence §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence); [ClassicalArithmeticCompletion §Layer 6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalArithmeticCompletion); [CyclotomicPolynomialsAndMahlerMeasure §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CyclotomicPolynomialsAndMahlerMeasure).  
 Needed by 1 paper (not checked):
 
 - [Ariel Rapaport, Péter P. Varjú, *Self-similar measures associated to a homogeneous system of three maps*, Duke Mathematical Journal 173 (2024), no. 3](https://doi.org/10.1215/00127094-2023-0019): as Mahler measure (algebraic numbers via the primitive integer minimal polynomial; M(λ) = +∞ for transcendental λ by convention)
@@ -995,7 +1002,8 @@ Needed by 1 paper (not checked):
 Also: Γ-extension; G-extension.  
 For a field K and a fixed finite group Γ, a marked Galois extension is a finite Galois extension L/K together with a chosen isomorphism ι:Gal(L/K) → Γ. An isomorphism of two marked extensions is a K-field isomorphism α:L → L′ satisfying ι′(ασα⁻¹) = ι(σ) for every σ ∈ Gal(L/K). Thus the marking is part of the object, rather than only the assertion that its Galois group is abstractly isomorphic to Γ.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [InverseGaloisAndArithmeticFundamentalGroups §IG.6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups); [InverseGaloisAndArithmeticFundamentalGroups §IG.4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroups) (narrower).  
+Status of the work: defined in InverseGaloisAndArithmeticFundamentalGroups §IG.6.1.  
 Needed by 1 paper (not checked):
 
 - [Yuan Liu, Melanie Matchett Wood, David Zureick-Brown, *A predicted distribution for Galois groups of maximal unramified extensions*, Inventiones Mathematicae (2024)](https://link.springer.com/journal/222/volumes-and-issues/237-1): as Γ-extension (Marked Γ-extensions of Q or F_q(t) used in arithmetic counting)

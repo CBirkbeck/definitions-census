@@ -183,7 +183,7 @@ Also: Normalized Beltrami solution; Normal solution w^μ.
 For a measurable μ on the Riemann sphere with ‖μ‖∞<1, the normalized solution is the unique quasiconformal homeomorphism w of the sphere with ∂̄w=μ∂w almost everywhere that fixes three chosen points, e.g. 0,1,∞ or -1,-i,1; existence and uniqueness is the measurable Riemann mapping theorem. Reflection-symmetric μ gives a solution preserving the unit circle, and μ vanishing on D gives a map conformal on D.
 
 Built on: Quasiconformal map; Beltrami coefficient.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TeichmullerGeometry §7.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [TeichmullerGeometry §7.4 Wirtinger derivatives, quasiconformal maps and the Beltrami equation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TeichmullerGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Martin Bridgeman, Kenneth Bromberg, Franco Vargas Pallete, Yilin Wang, *Universal Liouville action as a renormalized volume and its gradient flow*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0007): as Normalized Beltrami solution (normalization fixing -1,-i,1; reflection and zero extensions from D*)
@@ -229,7 +229,8 @@ Also: Null extrinsic curvature; Null deformation form.
 For a spacelike submanifold S and a chosen null normal L, its null second fundamental form is χ_L(X,Y)=g(∇_X L,Y) for tangent X,Y. It is symmetric and equals -g(II(X,Y),L); for a deformation of cuts along L it is half the Lie derivative of their induced metric.
 
 Built on: Induced metric; Levi-Civita connection; Lie derivative; Second fundamental form; Spacelike submanifold.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [LorentzianGeometry §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower); [LorentzianGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [LorentzianGeometry §4.4 Null expansion and trapped surfaces](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LorentzianGeometry).  
+Status of the work: defined in LorentzianGeometry §4.4.  
 Needed by 1 paper (not checked):
 
 - [Igor Rodnianski, Yakov Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: The exterior solution*, Annals of Mathematics 198 (2023), no. 1](https://doi.org/10.4007/annals.2023.198.1.3): as Null second fundamental form (outgoing and incoming forms on spacelike two-spheres)
@@ -252,7 +253,8 @@ Also: Numerable principal bundle; Numerable cover.
 An open cover {U_i} of a space B is numerable if it admits a subordinate locally finite partition of unity {φ_i}; a fibre bundle or principal G-bundle is numerable if it is trivial over the members of a numerable cover. Over paracompact Hausdorff bases every locally trivial bundle is numerable, and numerable principal G-bundles are those classified by maps to BG.
 
 Built on: Principal bundle.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [TopologicalKTheory §T6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (narrower); [GeneralizedCohomology §2.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [TopologicalKTheory §T6. Equivariant K-theory and associated-bundle products](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalKTheory) (narrower).  
+Status of the work: defined in TopologicalKTheory §T6.  
 Needed by 1 paper (not checked):
 
 - [David Gabai, David Gay, Daniel Hartman, Vyacheslav Krushkal, Mark Powell, *Pseudo-isotopies of simply connected 4-manifolds*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10026): as Numerable bundle (principal bundles, supp φ_i⊂U_i)
@@ -369,7 +371,7 @@ Also: Node; A₁ curve singularity; Positive double point.
 A point p of a curve C on a smooth complex surface is an ordinary double point (node) if the germ (C,p) is analytically equivalent to {xy=0}⊂(C²,0), equivalently {x²=y²}: two smooth branches meeting transversally. For an immersed surface in an oriented 4-manifold, a double point is a transverse self-intersection of two branches; when the branches are oriented (e.g. symplectic) it is positive if their orientations together give the ambient orientation.
 
 Built on: Irreducible curve on a complex surface.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StableReduction §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower); [LefschetzPencilsAndVanishingCycles §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (narrower); [FourManifolds §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourManifolds) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [StableReduction §1.1 The singular locus over a general base and the pointwise criterion](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StableReduction) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dusa McDuff, Kyler Siegel, *Singular algebraic curves and infinite symplectic staircases*, Inventiones mathematicae 242 (2025), no. 2](https://doi.org/10.1007/s00222-025-01359-4): as Ordinary double point (plane and surface curves, and positive double points of symplectic curves)
@@ -379,7 +381,8 @@ Needed by 1 paper (not checked):
 Also: Orientation line bundle; Orientation local system.  
 For a smooth manifold M, the orientation line bundle is the real line bundle whose transition functions are the signs of the Jacobian determinants of the chart changes; M is orientable iff it is trivial. Forms with values in it (twisted forms, densities in top degree) can be integrated without an orientation; on a vector space an orientation is a component of the nonzero top exterior forms.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ImplicitAtlases §0.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ImplicitAtlases) (narrower); [Hyperfunctions §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Hyperfunctions) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [ComplexKahlerGeometry §5.1 Pointwise algebra, densities, bundle tests and distributions (K5a)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same).  
+Status of the work: defined in ComplexKahlerGeometry §5.1.  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Orientation line bundle (general)
@@ -412,7 +415,7 @@ Needed by 1 paper (not checked):
 Also: Sphere of rays; Cosphere bundle; P₊(V).  
 For a finite-dimensional real vector space V, P₊(V)=(V∖{0})/R_{>0} is the manifold of open rays, diffeomorphic to the unit sphere of any inner product. Applied fibrewise to a vector bundle it gives the oriented projectivization bundle; for T*M this is the cosphere bundle P₊(T*M), a contact manifold of dimension 2n−1.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CalibratedGeometry §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CalibratedGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ContactGeometry §5.6 Unit cosphere bundles and unit conormals](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/ContactGeometry); [CotangentLagrangian §2.2 Exact Lagrangians and basic examples](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian).  
 Needed by 1 paper (not checked):
 
 - [Dmitry Faifman, Georg C. Hofstätter, *Convex valuations from Whitney to Nash*, Duke Mathematical Journal 174 (2025), no. 14](https://doi.org/10.1215/00127094-2025-0012): as Oriented projectivization (vector spaces and cotangent bundles)
@@ -643,7 +646,7 @@ Needed by 1 paper (not checked):
 Also: Pin±(n); Pin⁺ group; Pin⁻ group.  
 For a real quadratic space (V,Q), Pin(V,Q) is the subgroup of units of the Clifford algebra Cl(V,Q) generated by the vectors v with Q(v)=±1; for V=R^n and Q=±Σx_i² this gives Pin^±(n). The twisted adjoint action gives a surjection Pin^±(n)→O(n) with kernel {±1}, restricting to Spin(n)→SO(n); which sign is called Pin⁺ depends on the Clifford relation convention v²=±Q(v).
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeneralizedCohomology §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeneralizedCohomology §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Sheel Ganatra, John Pardon, Vivek Shende, *Sectorial descent for wrapped Fukaya categories*, Journal of the American Mathematical Society 37 (2024), no. 2](https://doi.org/10.1090/jams/1035): as Pin group (double cover Pin±(n) of O(n), sign fixed by the quadratic-form convention)
@@ -654,7 +657,7 @@ Also: PSS map; PSS isomorphism; Chain-level PSS map; Regular PSS data.
 Given a Morse–Smale pair (f,g), a compatible J^- and a regular homotopy of Floer data from (0,J^-) to (H,J), the PSS map QC_{*+n}(f,g)→CF_*(H,J) (one grading convention) counts mod 2 rigid configurations of a negative gradient half-line from a critical point followed by a finite-energy solution of the s-dependent Floer equation asymptotic to a capped orbit in the matching class. It is a chain map inducing an isomorphism of Novikov modules QH_{*+n}(M)→HF_*(H).
 
 Built on: Quantum homology; Hamiltonian Floer complex; Morse–Smale pair; Floer trajectory; Floer-regular pair.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DGFloer §7.C.5b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower); [DGFloer §7.C.2b(ii)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [DGFloer §7.C.5b PSS maps and equivalence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Dustin Connery-Grigg, *Hamiltonian Floer theory on surfaces: linking, positively transverse foliations and spectral invariants*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01274-0): as PSS map (chain-level map for regular PSS data)
@@ -721,7 +724,7 @@ Needed by 1 paper (not checked):
 Also: Hyperbolic metric; Hyperbolic metric of a domain.  
 The Poincaré metric of a hyperbolic domain Ω⊂Ĉ (complement with at least three points) or hyperbolic Riemann surface is its complete conformal metric of constant curvature -1. On D it is 4|dz|²/(1-|z|²)², and on a simply connected Ω it is the pushforward by any Riemann map f, ρ_Ω(f(z))|f′(z)|²=4/(1-|z|²)².
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexCurveModuli §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexCurveModuli) (narrower); [RiemannianGeometry §R4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannianGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [GeometricTopology §7.1 Hyperbolic space and its isometries](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricTopology) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Martin Bridgeman, Kenneth Bromberg, Franco Vargas Pallete, Yilin Wang, *Universal Liouville action as a renormalized volume and its gradient flow*, Duke Mathematical Journal 174 (2025), no. 13](https://doi.org/10.1215/00127094-2025-0007): as Poincaré metric (Jordan domains in the sphere, D and D*; density written ρ_Ω|dz|²)
@@ -939,7 +942,8 @@ Also: Prequantization; Pre-quantum bundle; Hermitian line bundle with connection
 For a symplectic manifold (M,ω), a prequantum line bundle is a Hermitian complex line bundle 𝓛→M with a unitary connection ∇ of curvature F_∇=−2πi·ω (normalizations and signs vary, e.g. curvature −iω/ħ); one exists iff [ω] lies in the image of H²(M;Z)→H²(M;R), and then c₁(𝓛)=[ω] in real cohomology. Variants prescribe curvature −2πi·lω for an integer l together with an isomorphism of 𝓛 with a power of the anticanonical bundle.
 
 Built on: Symplectic manifold; First Chern class; Canonical bundle; Hermitian metric on a complex vector bundle; Connection on a principal bundle.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricQuantization §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricQuantization) (same); [GeometricQuantization §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricQuantization) (same).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [GeometricQuantization §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricQuantization) (same).  
+Status of the work: defined in GeometricQuantization (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Yusuf Barış Kartal, *Iterations of symplectomorphisms and \(p\)-adic analytic actions on the Fukaya category*, Inventiones mathematicae 239 (2025), no. 3](https://doi.org/10.1007/s00222-024-01308-7): as Prequantum line bundle (negative convention, curvature −2πi·lω with an isomorphism 𝓛≅(K^{−1})^{⊗k} when [ω]=(k/l)c₁(M))

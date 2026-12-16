@@ -363,7 +363,7 @@ Needed by 1 paper (not checked):
 Also: R-semisimple element; ℝ-diagonalisable element; ℝ-split semisimple element; hyperbolic element.  
 An element g of a Lie group G is ℝ-semisimple if Ad(g) (for a matrix group, g itself) is diagonalisable over ℝ. It is hyperbolic if moreover all these eigenvalues are positive. In a connected semisimple group the hyperbolic elements are exactly the conjugates of elements of A=exp 𝔞.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealSemisimpleLieGroups §2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [RealSemisimpleLieGroups §2.4 Hyperbolic elements, `ℝ`-split subgroups and split tori](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Danijela Damianović, Ralf Spatzier, Kurt Vinhage, Disheng Xu, *The Zimmer program for partially hyperbolic actions*, Acta Mathematica 236 (2026), no. 2](https://doi.org/10.4310/acta.2026.v236.n2.n1): as R-semisimple element (elements whose a-part is conjugate into A (positive eigenvalues); density of hyperbolic ℝ-semisimple elements of an action)

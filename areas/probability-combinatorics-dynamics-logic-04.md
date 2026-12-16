@@ -100,7 +100,8 @@ Needed by 1 paper (not checked):
 Also: Bernoulli path; Lattice path with 0/1 steps.  
 A Bernoulli walk on an integer time interval [s,t] is a function q: {s,…,t} → ℤ with q(r+1) − q(r) ∈ {0,1} for every s ≤ r < t; each step is a non-jump or a unit right-jump. A Bernoulli random walk with parameter p takes independent steps equal to 1 with probability p.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [NonintersectingPathsAndLGV §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonintersectingPathsAndLGV) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [NonintersectingPathsAndLGV §Lattice paths.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NonintersectingPathsAndLGV) (same).  
+Status of the work: defined in NonintersectingPathsAndLGV.  
 Needed by 1 paper (not checked):
 
 - [Amol Aggarwal, Jiaoyang Huang, *Edge Statistics for Lozenge Tilings of Polygons, II: Airy Line Ensemble*, Forum of Mathematics, Pi 13 (2025)](https://doi.org/10.1017/fmp.2024.16): as Bernoulli walk (nonnegative integer values)
@@ -158,7 +159,8 @@ Also: Big class.
 A real numerical Cartier divisor class on a projective variety is big if it lies in the interior of the pseudo-effective divisor cone. The interior is taken in the finite-dimensional real numerical divisor space.
 
 Built on: Numerical cycle space; Pseudo-effective numerical cycle class.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [DynamicalDegreesOfRationalMaps §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower); [AlgebraicModuliForArithmeticGeometry §1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [AlgebraicModuliForArithmeticGeometryPartII §1.6 Bigness on integral proper schemes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometryPartII) (narrower); [DynamicalDegreesOfRationalMaps §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower); [DynamicalDegreesOfRationalMaps §2.3 Real coefficients](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps) (narrower).  
+Status of the work: defined in AlgebraicModuliForArithmeticGeometryPartII §1.6.  
 Needed by 1 paper (not checked):
 
 - [Nguyen-Bac Dang, Charles Favre, *Spectral interpretations of dynamical degrees and applications*, Annals of Mathematics 194 (2021), no. 1](https://doi.org/10.4007/annals.2021.194.1.5): as Big class (big and nef divisor polarization)
@@ -169,7 +171,8 @@ Also: Billiard phase cylinder; Billiard phase space; Space of oriented chords.
 The collision space of a piecewise smooth table consists of pairs (q,v) with q a regular boundary point and v an inward-pointing unit vector transverse to the boundary. For a smooth strictly convex planar table of perimeter L it is (ℝ/Lℤ)×(0,π), where the angle is measured counterclockwise from the positively oriented tangent, equivalently the space of oriented lines crossing the interior.
 
 Built on: Billiard table.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [MathematicalBilliards §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Status of the work: defined in MathematicalBilliards (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Billiard phase cylinder (phase cylinder of a positively curved planar table)
@@ -180,7 +183,8 @@ Also: Billiard phase space; Unit tangent bundle of a billiard; T¹(P).
 The unit-speed phase space of a piecewise smooth Euclidean table Q is (Q×S^(d−1))/∼, where incoming and specularly reflected outgoing vectors over each regular boundary point are identified. To obtain an everywhere-time dynamical system one restricts to the invariant subset admitting complete nonsingular trajectories; singular boundary points have no prescribed reflection.
 
 Built on: Billiard table.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [MathematicalBilliards §7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Status of the work: defined in MathematicalBilliards §7.2.  
 Needed by 1 paper (not checked):
 
 - [Jon Chaika, Giovanni Forni, *Weakly mixing polygonal billiards*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.1): as Billiard phase space (polygon P and circle of directions, with vertex-hitting trajectories removed)
@@ -191,7 +195,7 @@ Also: Birkhoff billiard map; billiard ball map; collision map.
 For a bounded strictly convex planar domain Ω with C^r boundary (r≥2), the billiard map acts on the collision space of pairs (x,φ), x∈∂Ω and φ∈(0,π) the angle between the tangent and an inward unit vector v. It follows the ray from x in direction v to its next intersection x′ with ∂Ω, reflects elastically (tangential component kept, normal component reversed), and records (x′,φ′). It is a C^{r−1} diffeomorphism of the open annulus ∂Ω×(0,π) preserving sin φ ds dφ; for general piecewise smooth tables it is the first-return map of the billiard flow to the collision space.
 
 Built on: Billiard table; Billiard collision space; Billiard flow; First return map.  
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [MathematicalBilliards §2.1 The lift and the map](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards); [CotangentLagrangian §3.1 Discrete action, iterates and convex billiards](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [MathematicalBilliards §2.1 The lift and the map](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards); [CotangentLagrangian §3.1 Discrete action, iterates and convex billiards](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
 Status of the work: defined in MathematicalBilliards §2.1.  
 Needed by 1 paper (checked):
 
@@ -203,7 +207,8 @@ Also: Convex billiard table; Birkhoff billiard table.
 A Euclidean billiard table is a domain, usually taken together with its boundary, with nonempty interior and piecewise smooth boundary at whose regular points specular reflection is defined. A smooth convex planar billiard table has a simple closed smooth boundary enclosing a convex body; positive signed curvature in counterclockwise orientation is a stronger regularity and convexity hypothesis often imposed.
 
 Built on: Signed curvature.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [CotangentLagrangian §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [MathematicalBilliards §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Status of the work: defined in MathematicalBilliards §1.1.  
 Needed by 1 paper (not checked):
 
 - [Misha Bialy, Andrey E. Mironov, *The Birkhoff-Poritsky conjecture for centrally-symmetric billiard tables*, Annals of Mathematics 196 (2022), no. 1](https://doi.org/10.4007/annals.2022.196.1.2): as Billiard table (bounded C² planar table with positive curvature and central symmetry)
@@ -282,7 +287,7 @@ Needed by 1 paper (not checked):
 For a countable finitary language L, a Borel class of countable structures is a Borel subset K of the space of L-structures with universe ℕ, equipped with its induced Borel structure. In the isomorphism-invariant convention, additionally require K to be closed under transport of structure by permutations of ℕ.
 
 Built on: Logic topology.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CountableStructureSpacesPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII) (narrower); [CountableStructureSpacesPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (three readings). Places: [CountableStructureSpacesPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII); [CountableStructureSpacesPartII §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpacesPartII); [CountableStructureSpaces §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CountableStructureSpaces).  
 Needed by 1 paper (not checked):
 
 - [Gianluca Paolini, Saharon Shelah, *Torsion-free abelian groups are Borel complete*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.4): as Borel class of countable structures (isomorphism-invariant classes on ω)
@@ -328,7 +333,8 @@ Also: homotopy quotient; homotopy orbit space; X_G; EG×_G X.
 For a G-space X and a universal principal bundle EG→BG, the Borel construction is X_G=EG×_G X, the quotient of EG×X by the free diagonal action (e,x)·g=(eg,g⁻¹x) (or its left-action variant). It fibres over BG with fibre X, its homotopy type does not depend on the chosen EG, and for X a point it is BG.
 
 Built on: Universal principal bundle.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [InverseGaloisAndArithmeticFundamentalGroupsPartII §4.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/InverseGaloisAndArithmeticFundamentalGroupsPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [GeneralizedCohomology §5.7 Coherent module families, Borel cochains and oriented supports (G5.7)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeneralizedCohomology) (narrower).  
+Status of the work: defined in GeneralizedCohomology §5.7.  
 Needed by 1 paper (not checked):
 
 - [Nantel Bergeron, Lucas Gagnon, Philippe Nadeau, Hunter Spink, Vasu Tewari, *The quasisymmetric flag variety: A toric complex on noncrossing partitions*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10034): as Borel construction (torus actions)
@@ -450,7 +456,8 @@ Needed by 1 paper (not checked):
 Also: strong Bruhat order; Bruhat–Chevalley order; Bruhat order on weights.  
 For a Coxeter system (W,S) with length function ℓ, the (strong) Bruhat order is the partial order generated by w<wt whenever t is a reflection (a conjugate of an element of S) with ℓ(w)<ℓ(wt). Equivalently, u≤v iff some (every) reduced word of v contains a subword that is a reduced word of u. On the W-orbit of a weight one uses the induced order on minimal-length coset representatives, and different orbits are incomparable.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ReductiveGroupsPartII §RG2.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [ReductiveGroupsPartII §RG2.4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [KacMoody §2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KacMoody) (narrower).  
+Status of the work: defined in ReductiveGroupsPartII §RG2.4.1.  
 Needed by 1 paper (not checked):
 
 - [Jonah Blasiak, Jennifer Morse, Anna Pun, *Demazure crystals and the Schur positivity of Catalan functions*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01237-5): as Bruhat order (symmetric group, and the induced order on the orbit of α⁺ via shortest coset representatives)
@@ -461,7 +468,8 @@ Also: Affine building of PGL_n(F); Building of type Ã_{n−1}; Lattice building
 For a nonarchimedean local field F with valuation ring O, uniformizer π and residue field of size q, the Bruhat–Tits building of PGL_n(F) is the simplicial complex whose vertices are homothety classes [L] of O-lattices L ⊂ Fⁿ (free O-submodules of rank n), a set of vertices being a simplex iff it has representatives with πL_0 ⊊ L_r ⊊ ⋯ ⊊ L_1 ⊊ L_0. It is an (n − 1)-dimensional affine building of type Ã_{n−1} with every panel in q + 1 chambers, on which PGL_n(F) acts and SL_n(F) acts strongly transitively by type-preserving automorphisms; the colour of [gOⁿ] is v(det g) mod n.
 
 Built on: Building; Thickness of a chamber complex.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ReductiveGroupsPartII §gl-building-lattice-chains](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower); [ReductiveGroupsPartII §building](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider); [ReductiveGroupsPartII §sl2-tree](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [ReductiveGroupsPartII §RG2.2.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (same); [ReductiveGroupsPartII §RG2.2.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ReductiveGroupsPartII) (wider).  
+Status of the work: defined in ReductiveGroupsPartII §RG2.2.4.  
 Needed by 1 paper (not checked):
 
 - [Shai Evra, Tali Kaufman, *Bounded degree cosystolic expanders of every dimension*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1019): as Bruhat–Tits building (vertices homothety classes of lattices, chains between L_0 and πL_0; thickness q + 1)
@@ -1104,7 +1112,8 @@ Also: CI statement; (A ⊥ B | C); Conditional independence constraint.
 For a finite index set E, a conditional independence statement is a triple (A ⊥ B | C) of subsets of E; a family (X_e)_{e∈E} of jointly distributed random variables satisfies (realizes) it if X_A and X_B are conditionally independent given X_C, where X_S = (X_e)_{e∈S}. For discrete variables of finite entropy this is h(A∪C) + h(B∪C) − h(A∪B∪C) − h(C) = 0 for the entropy function h.
 
 Built on: Shannon entropy.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GraphicalModelsAndConditionalIndependence §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphicalModelsAndConditionalIndependence) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [GraphicalModelsAndConditionalIndependence §Conditional independence](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GraphicalModelsAndConditionalIndependence) (narrower).  
+Status of the work: defined in GraphicalModelsAndConditionalIndependence.  
 Needed by 1 paper (not checked):
 
 - [Lukas Kühne, Geva Yashfe, *On entropic and almost multilinear representability of matroids*, Duke Mathematical Journal 175 (2026), no. 8](https://doi.org/10.1215/00127094-2025-0047): as Conditional independence statement (discrete random variables; A, B, C not required disjoint)

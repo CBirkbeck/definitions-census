@@ -30,7 +30,7 @@ Also: Closed operator affiliated with a von Neumann algebra; π(A) for affiliate
 A closed densely defined operator A on H is affiliated with a von Neumann algebra M⊂B(H) if uAu*=A for every unitary u in the commutant M′; equivalently, in the polar decomposition A=U|A|, U∈M and all spectral projections of |A| lie in M. For a normal representation π of M one sets π(A)=π(U)π(|A|), π(|A|) defined by the functional calculus, characterized by TA⊂π(A)T for the bounded intertwiners T.
 
 Built on: Polar decomposition of a closed operator.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VonNeumannAlgebras §V10.Affiliation](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (same).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [VonNeumannAlgebras §V10.Affiliation — self-adjoint affiliated operators and PVMs.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Closed operator affiliated with a von Neumann algebra (general, with images under normal representations)
@@ -52,7 +52,7 @@ Needed by 1 paper (not checked):
 Also: Airy flow; Linear KdV flow; Airy group.  
 The Airy propagator is the one-parameter group S(t)=exp(−t∂_x³), t∈R, acting on tempered distributions on R by the Fourier multiplier (S(t)f)^(ξ)=e^{itξ³}f̂(ξ) in the convention where ∂_x corresponds to iξ; it is unitary on L² and on every H^s. With f̂(ξ)=∫f(x)e^{−2πixξ}dx the multiplier is e^{it(2πξ)³}.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DispersiveHarmonicAnalysis §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (narrower); [DispersiveHarmonicAnalysis §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (narrower); [FourierRestrictionSpacesAndKdV §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FourierRestrictionSpacesAndKdV) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DispersiveHarmonicAnalysis §8.1 The groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DispersiveHarmonicAnalysis) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreia Chapouto, Rowan Killip, Monica Vişan, *Bounded solutions of KdV: Uniqueness and the loss of almost periodicity*, Duke Mathematical Journal 173 (2024), no. 7](https://doi.org/10.1215/00127094-2023-0035): as Airy propagator (tempered distributions on R)
@@ -62,7 +62,8 @@ Needed by 1 paper (not checked):
 Also: Alexandrov solution; Generalized solution of the Monge–Ampère equation; Monge–Ampère measure.  
 For a convex function w on an open set Ω⊂R^n, its Monge–Ampère measure is MA_w(E)=|∂w(E)|, the Lebesgue measure of the union of the subdifferentials ∂w(x), x∈E, for Borel E⊂Ω. A convex w solves det D²w=μ in the Aleksandrov sense, for a Borel measure μ, if MA_w=μ; for a density h, μ=h dx.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [OptimalTransport §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower); [OptimalTransport §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [OptimalTransport §6.1 The Aleksandrov Monge--Ampère measure](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (same); [OptimalTransport §6.3 Solution concepts and their bridges](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OptimalTransport) (narrower).  
+Status of the work: defined in OptimalTransport §6.1.  
 Needed by 1 paper (not checked):
 
 - [Genggeng Huang, Lan Tang, Xu-Jia Wang, *Regularity of free boundary for the Monge–Ampère obstacle problem*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0058): as Aleksandrov solution (densities, and for the dual equation a density plus an atom at 0)
@@ -84,7 +85,7 @@ Needed by 1 paper (not checked):
 Also: Subtorus of (C*)^n; Compact subtorus.  
 An algebraic subtorus of (C*)^n is a connected Zariski-closed subgroup; it is isomorphic to (C*)^c and is the image of a monomial map y↦y^M given by an integer n×c matrix M of rank c, its cosets being its translates. It is proper if c<n; the compact analogues are the connected closed subgroups of T^n=(S¹)^n.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ProbabilisticAndMetricNumberTheory §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ProbabilisticAndMetricNumberTheory §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ProbabilisticAndMetricNumberTheory) (narrower); [GroupSchemesOverABase §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (wider).  
 Needed by 1 paper (not checked):
 
 - [Lior Alon, Mario Kummer, Pavel Kurasov, Cynthia Vinzant, *Higher dimensional Fourier quasicrystals from Lee–Yang varieties*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01307-8): as Algebraic subtorus ((C*)^n, cosets parametrized as {exp(a+My)}; compact subtori of T^n)
@@ -418,7 +419,7 @@ Needed by 1 paper (not checked):
 Also: Mean; Expectation; Centre of mass; First moment.  
 For a Borel probability measure μ on R^d (or on a Banach space) with finite first moment ∫|x|dμ<∞, its barycentre is the vector [μ]=∫x dμ(x), a Bochner integral. It is the expectation of a random vector with law μ and commutes with affine maps: the barycentre of the image of μ under an affine map A is A([μ]).
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DifferentialEntropyAndEntropyPower §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DifferentialEntropyAndEntropyPower) (narrower); [ConvexAnalysisAndDuality §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ConvexAnalysisAndDuality) (narrower); [MultiArmedBandits §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MultiArmedBandits) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings).  
 Needed by 1 paper (not checked):
 
 - [Karol Bołbotowski, Guy Bouchitté, *KANTOROVICH–RUBINSTEIN DUALITY THEORY FOR THE HESSIAN*, Duke Mathematical Journal 175 (2026), no. 11](https://doi.org/10.1215/00127094-2025-0065): as Barycentre (probability measures on R^d with finite first (and second) moment)
@@ -576,7 +577,7 @@ Also: Connes bicentralizer; B(N,φ); Relative bicentralizer; B(N⊂M,φ).
 For a faithful normal state φ on a von Neumann algebra N, the bicentralizer B(N,φ) is the von Neumann subalgebra of x∈N with xa_n−a_nx→0 strongly for every (a_n) in the asymptotic centralizer AC(N,φ). For an inclusion with expectation N⊂M (or N⊂c(M)), the relative bicentralizer B(N⊂M,φ) is defined by the same condition for x∈M; a type III₁ factor has trivial bicentralizer if B(N,φ)=C1, a property independent of φ.
 
 Built on: Asymptotic centralizer; Inclusion with expectation; Continuous core of a von Neumann algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VonNeumannAlgebras §13.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VonNeumannAlgebras §13.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Bicentralizer (N=M, triviality for type III₁ factors); Relative bicentralizer (relative bicentralizer of an inclusion with expectation, also into the core c(M))
@@ -634,7 +635,8 @@ Also: Billiard winding number; Winding number.
 For a planar billiard orbit with boundary length ℓ, lift successive positively oriented boundary coordinates so that each advance lies in (0,ℓ); when the limit exists, its rotation number is lim_{n→∞}(s_n−s_0)/(nℓ). For a q-periodic orbit the total advance is pℓ with integer p, giving rotation number p/q and boundary winding number p.
 
 Built on: Billiard map.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalBilliards §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [MathematicalBilliards §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower); [MathematicalBilliards §5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalBilliards) (narrower).  
+Status of the work: defined in MathematicalBilliards §6.2.  
 Needed by 1 paper (not checked):
 
 - [Hamid Hezari, Steve Zelditch, *One can hear the shape of ellipses of small eccentricity*, Annals of Mathematics 196 (2022), no. 3](https://doi.org/10.4007/annals.2022.196.3.4): as Winding number (periodic orbits including two-bounce trajectories)
@@ -703,7 +705,8 @@ Needed by 1 paper (not checked):
 Also: Boltzmann–Grad limit; Low-density kinetic scaling.  
 For hard particles of diameter ε in dimension d≥2, Boltzmann–Grad scaling sends ε→0 and the number or intensity N_ε→∞ while N_ε ε^{d−1} tends to a fixed positive collision-density constant. Then the occupied volume fraction N_ε ε^d tends to zero while the collision-rate scale remains finite.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [HardSphereDynamicsAndKineticLimits §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower); [HardSphereDynamicsAndKineticLimits §9.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [HardSphereDynamicsAndKineticLimits §Grand canonical normalisation.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits) (narrower).  
+Status of the work: defined in HardSphereDynamicsAndKineticLimits.  
 Needed by 1 paper (not checked):
 
 - [Thierry Bodineau, Isabelle Gallagher, Laure Saint-Raymond, Sergio Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations*, Annals of Mathematics 198 (2023), no. 3](https://doi.org/10.4007/annals.2023.198.3.3): as Boltzmann–Grad limit (grand-canonical activity μ_ε=ε^{−(d−1)})
@@ -771,7 +774,8 @@ Also: Bourgain–Delbaen construction; Bourgain–Delbaen extension scheme; Bour
 Given increasing finite sets Γ_n with union Γ and linear extension operators i_{n,n+1}:ℓ_∞(Γ_n)→ℓ_∞(Γ_{n+1}) that restrict to the identity on Γ_n and whose compositions i_{m,n} are bounded by one constant C, the induced compatible maps i_n:ℓ_∞(Γ_n)→ℓ_∞(Γ) define the Bourgain–Delbaen space X, the closure of ⋃_ni_n(ℓ_∞(Γ_n)) in ℓ_∞(Γ). It is an L_{∞,C}-space, and the vectors d_γ=i_n(e_γ), γ∈Γ_n∖Γ_{n−1}, ordered compatibly with n, form a Schauder basis with biorthogonal functionals d_γ^*=e_γ^*−c_γ^*, where c_γ^* is the functional defining the new coordinate γ.
 
 Built on: L_∞-space.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [BanachSpaceTheory §B4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachSpaceTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [BanachSpaceTheory §B4.1. Bourgain–Delbaen spaces and the scalar-plus-compact example](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachSpaceTheory) (same).  
+Status of the work: defined in BanachSpaceTheory §B4.1.  
 Needed by 1 paper (not checked):
 
 - [Pavlos Motakis, *Separable spaces of continuous functions as Calkin algebras*, Journal of the American Mathematical Society 37 (2024), no. 1](https://doi.org/10.1090/jams/1024): as Bourgain–Delbaen extension scheme (the extension scheme (Γ_n, i_{n,n+1}, c_γ^*, projections P_q)); Bourgain–Delbaen space (the space X(Γ_n,i_n) with its canonical basis)
@@ -781,7 +785,7 @@ Needed by 1 paper (not checked):
 Also: C*-category; C*-tensor category; Unitary tensor category; Unitary braiding.  
 A C*-category is a C-linear category with an antilinear contravariant involution * on morphisms such that every Hom space is a Banach space with ‖f*f‖=‖f‖² and f*f positive in its endomorphism algebra. A C*-tensor category is a C*-category with a monoidal structure compatible with * whose associators and unitors are unitary, and it is braided if it carries a unitary braiding; subcategories, functors and isomorphisms are required to respect this structure.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CategoricalOperatorAlgebras §CA1a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (narrower); [CategoricalOperatorAlgebras §CA2a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (narrower); [CategoricalOperatorAlgebras §CA6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [CategoricalOperatorAlgebras §CA6. Unitary anchored planar algebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CategoricalOperatorAlgebras).  
 Needed by 1 paper (not checked):
 
 - [Bin Gui, *Unbounded field operators in categorical extensions of conformal nets*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01407-7): as Braided C*-tensor category (general, with subcategories and isomorphisms)
@@ -886,7 +890,7 @@ Also: CCR; Rescaled CCR.
 Operators a(f), a*(g), indexed by f,g in a Hilbert space h, satisfy the canonical commutation relations if on a common invariant dense domain [a(f),a*(g)]=⟨f,g⟩I and [a(f),a(g)]=[a*(f),a*(g)]=0, with [A,B]=AB−BA and the inner product conjugate-linear in its first argument. Scaled versions replace ⟨f,g⟩ by ħ⟨f,g⟩ or α^{−2}⟨f,g⟩; the Fock creation and annihilation operators satisfy them on finite-particle vectors.
 
 Built on: Creation operator; Annihilation operator.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [QuantumFoundations §6.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations) (narrower); [OperatorAlgebraDynamics §D8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics) (narrower).  
+Tau Ceti roadmaps: two readers disagree on whether the roadmaps cover it (three readings). Places: [QuantumFoundations §6.4 Creation and annihilation, CCR and CAR, Weyl continuity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuantumFoundations); [OperatorAlgebraDynamics §D8. CAR, Weyl algebras, and free equilibrium states](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OperatorAlgebraDynamics).  
 Needed by 1 paper (not checked):
 
 - [Morris Brooks, Robert Seiringer, *The Fröhlich polaron at strong coupling: Part II — Energy-momentum relation and effective mass*, Publications mathématiques de l'IHÉS 140 (2024), no. 1](https://doi.org/10.1007/s10240-024-00150-0): as Canonical commutation relation (α^{−2}-rescaled, on the finite-particle core of F_s(L²(R³)))
@@ -954,7 +958,7 @@ Also: Development of a Lie-algebra-valued path; Product integral; Time-ordered e
 For a Lie group G with Lie algebra g and a locally integrable path B:I→g on an interval I∋x₀, its development is the unique absolutely continuous b:I→G with b′(x)=d(L_{b(x)})_e B(x) (b′=bB for matrix groups) and b(x₀)=e. It is the product integral (time-ordered exponential) of B, equal to exp((x−x₀)B) for constant B, and it inverts the left logarithmic derivative; it extends continuously to rough paths such as Brownian paths, where it solves a Stratonovich SDE.
 
 Built on: Left logarithmic derivative.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DiracScatteringAndNonlinearFourierTransform §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower); [SmoothBundlesConnections §B5.0](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothBundlesConnections) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DiracScatteringAndNonlinearFourierTransform §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiracScatteringAndNonlinearFourierTransform) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Bjoern Bringmann, *Invariant Gibbs measures for \((1+1)\)-dimensional wave maps into Lie groups*, Inventiones mathematicae 245 (2026), no. 1](https://doi.org/10.1007/s00222-026-01414-8): as Development of a Lie-algebra-valued path (smooth B and its continuous extension to low-regularity (white-noise) data, base points 0 and t₀)
@@ -965,7 +969,8 @@ Also: Type-I bounded symmetric domain; Matrix ball; Classical domain of type I.
 For integers p≥q≥1, the type I Cartan domain is D_{p,q}={Z∈Mat_{p×q}(C): I_q−Z*Z positive definite}, the open unit ball of p×q matrices in operator norm; D_{p,1} is the unit ball of C^p. It embeds in the Grassmannian Gr(q,C^{p+q}) by Z↦graph(Z), as the q-planes negative definite for a Hermitian form of signature (q,p).
 
 Built on: Bounded symmetric domain; Grassmannian.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HolomorphicDiscreteSeriesOfUnitaryGroups §9.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/HolomorphicDiscreteSeriesOfUnitaryGroups) (narrower); [RealSemisimpleLieGroups §5.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSemisimpleLieGroups) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [HolomorphicDiscreteSeriesOfUnitaryGroups §9.8 Holomorphic functions of a weight and holomorphic sections](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShortGRH/HolomorphicDiscreteSeriesOfUnitaryGroups) (same); [DiscreteSeriesCoefficientsAndAutomorphicMetrics §6.8a Poincaré series on products of the domains of `U(p, q)`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/DiscreteSeriesCoefficientsAndAutomorphicMetrics).  
+Status of the work: defined in HolomorphicDiscreteSeriesOfUnitaryGroups §9.8.  
 Needed by 1 paper (not checked):
 
 - [Sung-Yeon Kim, *Rationality of proper holomorphic maps between bounded symmetric domains of type one*, Duke Mathematical Journal 174 (2025), no. 8](https://doi.org/10.1215/00127094-2024-0060): as Cartan domain of type I (p≥q≥1 with the Grassmannian embedding)
@@ -987,7 +992,7 @@ Also: Cartan subalgebra; Cartan MASA.
 A Cartan subalgebra of a von Neumann algebra N is a maximal abelian subalgebra A⊂N with a faithful normal conditional expectation of N onto A whose normalizer {u unitary in N: uAu*=A} generates N as a von Neumann algebra.
 
 Built on: Maximal abelian subalgebra; Inclusion with expectation.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [FactorRigidity §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [FactorRigidity §6.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FactorRigidity) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Cartan subalgebra (general)
@@ -1031,7 +1036,8 @@ Needed by 1 paper (not checked):
 Also: Cauchy stress tensor; Fluid stress tensor; Newtonian stress tensor; Strain-rate tensor; Symmetric gradient.  
 For an incompressible Newtonian fluid with viscosity μ>0, velocity u and pressure p, the stress tensor is σ(u,p)=2μe(u)−pI with e(u)=(∇u+∇u^T)/2 the symmetric gradient (strain-rate tensor); for divergence-free u, div σ=μΔu−∇p. The hydrodynamic force and torque on a rigid body B are ∫_{∂B}σn dH^{d−1} and ∫_{∂B}(x−x_B)×σn dH^{d−1}, with a sign fixed by the orientation of n.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [StokesReciprocity §Layer 1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StokesReciprocity) (narrower); [StokesReciprocity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StokesReciprocity) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [StokesReciprocity §Layer 1: Stress and contraction](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/StokesReciprocity) (same).  
+Status of the work: defined in StokesReciprocity (Layer 1).  
 Needed by 1 paper (not checked):
 
 - [Richard M. Höfer, Richard Schubert, *Sedimentation of particles with very small inertia I: Convergence to the transport-Stokes equation*, Duke Mathematical Journal 174 (2025), no. 4](https://doi.org/10.1215/00127094-2024-0038): as Cauchy stress tensor (μ=1, forces and torques on spherical particles in R³)
@@ -1054,7 +1060,7 @@ Also: M_φ; Centralizer of a state; Fixed-point algebra of the modular flow.
 For a normal semifinite faithful weight φ on M, the centralizer M_φ is the fixed-point algebra {x∈M: σ^φ_t(x)=x for all t}; for a faithful normal state it equals {x∈M: φ(xy)=φ(yx) for all y∈M}. For two weights, M_{ψ,φ} is the space of x with ψ^{it}xφ^{-it}=x for all t, defined through Connes cocycles.
 
 Built on: Modular automorphism group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VonNeumannAlgebras §Layer 11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower); [VonNeumannAlgebras §V10.KMS](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [VonNeumannAlgebras §11.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VonNeumannAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Amine Marrakchi, *Kadison’s problem for type III subfactors and the bicentralizer conjecture*, Inventiones mathematicae 239 (2025), no. 1](https://doi.org/10.1007/s00222-024-01299-5): as Centralizer of a state (states, with the intertwiner spaces M_{ψ,φ})
@@ -1065,7 +1071,8 @@ Also: Characteristic surface; Characteristic; Acoustic characteristic hypersurfa
 For a first-order system Σ_μA^μ(U)∂_μU=0 in spacetime (or a linear operator P of order m with principal symbol p), a hypersurface {φ=0} with dφ≠0 is characteristic if the characteristic matrix Σ_μA^μ(U)∂_μφ (resp. p(x,dφ)) is singular at each of its points. For hyperbolic systems the characteristic hypersurfaces of the k-th family are the level sets of solutions of the eikonal equation ∂_tφ+λ_k(U,∇φ/|∇φ|)|∇φ|=0, λ_k the k-th characteristic speed; for isentropic Euler the acoustic families are the fronts whose normal speed is u·n±c.
 
 Built on: Characteristic speed.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [CompressibleEulerEquationsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [CompressibleEulerEquationsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower); [CompressibleEulerEquationsPartII §3.2 Characteristic data sets and compatibility](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CompressibleEulerEquationsPartII) (narrower).  
+Status of the work: defined in CompressibleEulerEquationsPartII (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Steve Shkoller, Vlad Vicol, *The geometry of maximal development and shock formation for the Euler equations in multiple space dimensions*, Inventiones mathematicae 237 (2024), no. 3](https://doi.org/10.1007/s00222-024-01269-x): as Acoustic characteristic hypersurface (fast and slow acoustic characteristic hypersurfaces of the 2D isentropic Euler system, built by transporting lines with velocity u+cn)
@@ -1112,7 +1119,7 @@ Also: CD kernel; Polynomial Szegő kernel; Matrix Christoffel–Darboux kernel.
 For a measure μ with orthonormal polynomials p_j, the nth Christoffel–Darboux kernel is K_n(z,w)=∑_{j=0}^{n−1}p_j(z)conj(p_j(w)), the reproducing kernel of the polynomials of degree less than n in L²(μ); it is holomorphic in z and antiholomorphic in w. On the real line the 2×2 matrix variant replaces p_j by the row e_j=(p_j,q_j) with the second-kind polynomials q_j and sums e_j(w)*e_j(z).
 
 Built on: Orthonormal polynomial; Orthogonal polynomial of the second kind.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SpecialFunctionsOrthogonalPolynomialsGeneral §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower); [RandomMatrices §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RandomMatrices) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SpecialFunctionsOrthogonalPolynomialsGeneral §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpecialFunctionsOrthogonalPolynomialsGeneral) (narrower); [OrthogonalPolynomialsOnTheUnitCircle §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/OrthogonalPolynomialsOnTheUnitCircle) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Benjamin Eichinger, Milivoje Lukić, Brian Simanek, *An approach to universality using Weyl $m$-functions*, Annals of Mathematics 203 (2026), no. 2](https://doi.org/10.4007/annals.2026.203.2.2): as Christoffel–Darboux kernel (scalar kernel for real-line and unit-circle measures); Matrix Christoffel–Darboux kernel (2×2 matrix variant built from first- and second-kind polynomials)

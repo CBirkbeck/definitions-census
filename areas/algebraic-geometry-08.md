@@ -52,7 +52,7 @@ Also: Semispin representation; S⁺ and S⁻.
 For Spin_{2n} (n≥2), the half-spin representations S⁺ and S⁻ are the two irreducible 2^{n−1}-dimensional summands of the spin representation (even and odd parts of ∧^•W). They are dual to each other when n is odd and self-dual when n is even; for n odd they are faithful, while for n even their images are the half-spin groups, quotients of Spin_{2n} by a central μ₂ other than the kernel of Spin_{2n}→SO_{2n}.
 
 Built on: Spin representation; Spin group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SpinRepresentations §Summary](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations) (narrower); [SpinRepresentations §Layer 4: the spin and half-spin representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations) (narrower); [SpinGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpinGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SpinRepresentations §Layer 4: the spin and half-spin representations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations).  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Half-spin representation (Spin_{4m} with self-dual half-spin modules; images Spin^±_{4m})
@@ -122,7 +122,7 @@ Also: Abstract Prym; Picard stack of regular centralizer torsors.
 Over the Hitchin base, the Hitchin Picard stack assigns to a section a the groupoid of J_a-torsors on the curve, with tensor product from the commutative regular centralizer. It acts on the Hitchin fiber by twisting a Higgs bundle through the map J_a→Aut(P,θ). Rigidification by the specified constant central automorphisms gives a different Picard stack or group space and is recorded as extra data.
 
 Built on: Regular centralizer; Torsor; Strictly commutative Picard stack; Hitchin fibration; Rigidification.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EndoscopicTransferAndUnitaryTraceComparison §3.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower); [TopologicalMirrorSymmetryForHitchinSystems §3.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EndoscopicTransferAndUnitaryTraceComparison §3.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EndoscopicTransferAndUnitaryTraceComparison) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss and Paul Ziegler, *Geometric stabilisation via p-adic integration*, Journal of the American Mathematical Society (2020)](https://www.ams.org/journals/jams/2020-33-03/S0894-0347-2020-00948-1/viewer/): as Abstract Prym (relative Picard stack of J_a-torsors and its Z(X,G)-rigidification)
@@ -145,7 +145,7 @@ Also: Hochschild complex; Hochschild homology of a dg category; Cyclic bar compl
 For a dg category A over k, the Hochschild chain complex is the cyclic bar complex ⊕_{n≥0}⊕_{a_0,…,a_n}Hom(a_1,a_0)⊗Hom(a_2,a_1)⊗⋯⊗Hom(a_0,a_n)[n], with differential combining the internal differentials and the Hochschild boundary b (Koszul signs). It computes A⊗^L_{A^e}A, and Connes' operator B (b²=B²=bB+Bb=0) makes it a mixed complex whose homology is Hochschild homology HH_*(A).
 
 Built on: Differential graded module; Tensor product of dg categories; Derived tensor product of modules.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RefinedTraceMethods §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower); [DGAInfinity §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [HochschildHomologyAndHKR §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HochschildHomologyAndHKR §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HochschildHomologyAndHKR) (narrower); [RefinedTraceMethods §The cyclic enhancement of supplied derived Hochschild chains.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RefinedTraceMethods) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ben Davison, *Purity and 2-Calabi–Yau categories*, Inventiones mathematicae 238 (2024), no. 1](https://doi.org/10.1007/s00222-024-01279-9): as Hochschild chain complex (dg categories over C with Connes' operator)
@@ -225,7 +225,8 @@ Needed by 1 paper (not checked):
 For a connected reductive group over a nonarchimedean local field, an acceptable pair ([b],{μ}) is Hodge–Newton irreducible if μ^diamond−ν_b is a linear combination of all simple coroots with strictly positive rational coefficients. Acceptability also requires κ_G(b)=μ^natural and nonnegative dominance. For a torus the positivity condition is vacuous; Hodge–Newton indecomposability is a different, weaker condition.
 
 Built on: Acceptable σ-conjugacy class; Newton cocharacter.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [PadicHodgeTheoryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheoryPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [PadicHodgeTheoryPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheoryPartII) (narrower).  
+Status of the work: defined in PadicHodgeTheoryPartII (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Ian Gleason, Dong Gyu Lim, Yujie Xu, *The connected components of affine Deligne–Lusztig varieties*, Inventiones Mathematicae (2026)](https://link.springer.com/journal/222/volumes-and-issues/243-2): as Hodge–Newton irreducibility (arbitrary reductive G/Q_p and not necessarily minuscule μ)
@@ -397,7 +398,8 @@ Needed by 1 paper (not checked):
 Also: Small-element ideal.  
 For a nonarchimedean Banach ring A, let A° be its subring of power-bounded elements and A°° the ideal in A° of elements a with a^n→0. For a uniform algebra equipped with its power-multiplicative spectral norm, these are respectively {a:|a|≤1} and {a:|a|<1}; the latter may be regarded as a nonunital ring.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [AdicSpacesPartII §R0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (narrower); [AdicSpacesPartII §R0.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (narrower); [TropicalAndBerkovichArithmetic §0.27](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [AdicSpaces §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/Completed/AdicSpaces) (wider).  
+Status of the work: defined in AdicSpaces §0.1.  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Small-element ideal (uniform nonarchimedean Banach algebras with their spectral norm)
@@ -600,7 +602,8 @@ Also: Middle cohomology; Inner cohomology.
 For a cohomology theory with a natural proper-support map H_c^i(X,E)→H^i(X,E), its interior cohomology is the image of this map in the coefficient abelian category. It inherits any functorial Hodge, Galois or other realization structure; identification with cohomology of an intermediate extension requires additional hypotheses and is not the definition.
 
 Built on: Derived global sections.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [KloostermanMomentsAndPotentialAutomorphy §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy) (narrower); [KloostermanMomentsAndPotentialAutomorphy §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.5b.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [HilbertModularVarietiesAndShimuraCurves §R18.4.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [KloostermanMomentsAndPotentialAutomorphy §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy); [KloostermanMomentsAndPotentialAutomorphy §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KloostermanMomentsAndPotentialAutomorphy) (narrower); [ArithmeticLocallySymmetricSpaces §ALS.5b.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticLocallySymmetricSpaces) (narrower); [HilbertModularVarietiesAndShimuraCurves §R18.4.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower).  
+Status of the work: defined in KloostermanMomentsAndPotentialAutomorphy (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, *Hodge theory of Kloosterman connections*, Duke Mathematical Journal (2022)](https://arxiv.org/abs/1810.06454): as Middle cohomology (de Rham, etale and Hodge realizations for a curve)
@@ -623,7 +626,7 @@ Also: Serre intersection multiplicity; Tor formula.
 For subvarieties V,W meeting properly in a regular (e.g. smooth) variety X and an irreducible component Z of V∩W with local ring R=O_{X,Z}, the intersection multiplicity is i(Z;V·W)=Σ_i(−1)^i length_R Tor_i^R(O_V,O_W) (Serre's formula). The intersection product is V·W=Σ_Z i(Z;V·W)[Z].
 
 Built on: Proper intersection.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [EtaleDualityAndPerverseSheaves §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower); [SchemeAndStackFoundations §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [SchemeKTheoryOperationsPartII §1.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeKTheoryOperationsPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleDualityAndPerverseSheaves §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [János Kollár, Claire Voisin, *Flat pushforwards of Chern classes and the smoothability of cycles below the middle dimension*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.7): as Intersection multiplicity (properly intersecting integral subvarieties of a smooth variety)
@@ -667,7 +670,8 @@ Needed by 1 paper (not checked):
 
 For an inverse diagram of Grothendieck topoi and geometric morphisms, its inverse limit is the 2-categorical, or pseudolimit, topos equipped with a compatible cone of geometric morphisms. Its universal property identifies geometric morphisms from any test topos with compatible cones to the diagram, including the coherence isomorphisms. In a presentation by sites this may be constructed by a suitable limit site; it is not the inverse limit of spaces or of their point sets.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [PerfectoidSpaces §P7.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower); [DiamondsAndVStacks §D0.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (narrower); [AnalyticToricGeometryPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticToricGeometryPartII) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [DiamondsAndVStacks §D0.21](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiamondsAndVStacks) (narrower); [AnalyticToricGeometryPartII §3.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AnalyticToricGeometryPartII) (narrower).  
+Status of the work: defined in DiamondsAndVStacks §D0.21.  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Perfectoid spaces*, Publications mathématiques de l'IHÉS 116 (2012), 245–313](https://arxiv.org/abs/1111.4914): as Inverse limit of étale topoi (2-limit of etale topoi along coordinate p-power maps)
@@ -702,7 +706,7 @@ Also: Serre quotient by bounded torsion; A_Q; Category modulo bounded torsion.
 For an abelian category A, the objects M killed by some integer n≥1 (n·id_M=0) form a Serre subcategory T, and the isogeny category A_Q is the Serre quotient A/T, with exact quotient functor M↦M_Q. Thus M_Q=0 iff M is killed by one integer, which is stronger than M⊗Q=0 for objects that are not finitely generated. Variants quotient only by objects killed by a power of a fixed prime p.
 
 Built on: Bounded power torsion.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomologyPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CrystallineCohomologyPartII §0.2 Rational Witt sheaves: tensor and isogeny conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Serre quotient by bounded torsion (sheaves of WO-modules and étale sheaves modulo objects killed by an integer; R^iπ_*Wω_{Y,Q}=0 and H^i(Y,WI_D)_Q=0)
@@ -713,7 +717,7 @@ Also: isogeny of formal modules; quasi-isogeny; height of a formal O-module; O_F
 An isogeny of formal O_F-modules is an O_F-linear homomorphism that is finite and locally free as a morphism of formal schemes; its kernel has rank q^a (q the residue cardinality), and a is its height. X has height h if [π]_X is an isogeny of height h. A quasi-isogeny is an element ρ of Hom(X,Y)⊗_{O_F}F with π^mρ an isogeny for some m; its height ht(π^mρ)−mh is independent of m.
 
 Built on: Formal O-module; Formal scheme.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [HilbertModularVarietiesAndShimuraCurves §R18.5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [HilbertModularVarietiesAndShimuraCurves §R18.5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves) (narrower); [LubinTateFormalModulesAndQuasiCanonicalLifts §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LubinTateFormalModulesAndQuasiCanonicalLifts) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Isogeny of formal modules (general, with heights and quasi-isogenies)
@@ -723,7 +727,7 @@ Needed by 1 paper (not checked):
 Also: Witt vector isogeny.  
 For a ring A with distinguished element p, a p-isogeny of A-modules is an A-linear map that becomes an isomorphism after inverting p. For finite projective modules over a p-torsion-free ring this is injective with cokernel killed by a power of p, and the sheaf version is imposed locally.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomologyPartII §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [PadicDifferentialEquationsAndRigidCohomology §RD.3.35](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.26](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory); [PadicDifferentialEquationsAndRigidCohomology §RD.1.43](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology).  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Peter Scholze, *Projectivity of the Witt vector affine Grassmannian*, Inventiones Mathematicae (2017)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Witt vector isogeny (finite projective W(R)-modules and W(O_X)-module inclusions)
@@ -768,7 +772,8 @@ Also: Hecke algebra of a Coxeter group.
 For a Coxeter system (W,S), the Iwahori–Hecke algebra is the Z[q^{±1}]-algebra (or Z[v^{±1}]-algebra, v^2=q) with basis T_w (w∈W) such that T_wT_{w'}=T_{ww'} when ℓ(ww')=ℓ(w)+ℓ(w'), and (T_s−q)(T_s+1)=0 for s∈S. It specializes to Z[W] at q=1; other normalizations, e.g. (T_s+q)(T_s−1)=0 or v-normalized generators, rescale and change signs in formulas.
 
 Built on: Coxeter length.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SpringerResolutionAndCharacteristicCycles §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower); [TypeAHeckeAlgebras §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TypeAHeckeAlgebras) (narrower); [SmoothRepresentationsOfLocalGroups §SR.1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SmoothRepresentationsOfLocalGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [KazhdanLusztigCombinatorics §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KazhdanLusztigCombinatorics) (same); [SpringerResolutionAndCharacteristicCycles §11.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower).  
+Status of the work: defined in KazhdanLusztigCombinatorics §1.2.  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Iwahori–Hecke algebra (finite Weyl group over C[q^{±1}], normalization (T_s+q)(T_s−1)=0)

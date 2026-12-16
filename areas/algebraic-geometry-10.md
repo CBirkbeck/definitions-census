@@ -191,7 +191,8 @@ Needed by 1 paper (not checked):
 For an abelian variety A over a subfield E⊂C, use Betti–étale comparison to identify H¹_et(A_Ē,Q_ℓ) with H¹_B(A(C),Q)⊗Q_ℓ. If the Galois action preserves the Hodge tensors defining G=MT(A), its factorization ρ_ℓ^G:Gal(Ē/E)→G(Q_ℓ) is the Mumford–Tate-valued representation.
 
 Built on: Hodge structure of an abelian variety; Hodge tensor; Mumford–Tate group; ℓ-adic cohomological realization of an abelian variety.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ShimuraVarieties §7.0i.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ShimuraVarieties §7.0i.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarieties) (narrower).  
+Status of the work: defined in ShimuraVarieties §7.0i.1.  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Betti–etale comparison and Mumford–Tate-valued Galois representation (number-field abelian varieties after fixing absolute Hodge tensors)
@@ -247,7 +248,7 @@ Needed by 1 paper (not checked):
 An algebraic stack is locally noetherian if it has a smooth atlas by locally noetherian schemes. It is noetherian if it is also quasi-compact and quasi-separated.
 
 Built on: Algebraic stack; Quasi-compact morphism; Quasi-separated algebraic stack.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeAndStackFoundations §1.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SchemeAndStackFoundations §1.20 Inertia, the setoid criterion, properties of morphisms and presentations](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jarod Alper, Jack Hall, David Rydh, *A Luna étale slice theorem for algebraic stacks*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.1): as Noetherian algebraic stack (stack-theoretic noetherianity)
@@ -257,7 +258,8 @@ Needed by 1 paper (not checked):
 A multiplicative genus-one fiber is non-split over its residue field when the rank-one torus of the smooth identity component of its Jacobian fiber is non-split. For type I₁ this means the two branches of the node are exchanged over a quadratic extension; for the I₂ form with rational components it means their two intersection points are conjugate.
 
 Built on: Jacobian elliptic fibration; Kodaira fiber type.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [NeronModelsAndSemistableAbelianVarietiesPartII §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [EllipticCurves §Layer 4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [NeronModelsAndSemistableAbelianVarietiesPartII §2.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [NeronModelsAndSemistableAbelianVarietiesPartII §2.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarietiesPartII) (narrower); [EllipticCurves §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower).  
+Status of the work: defined in NeronModelsAndSemistableAbelianVarietiesPartII §2.7.  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as Non-split multiplicative fiber (non-split I₁ and I₂ fibers over F₂)
@@ -361,7 +363,7 @@ Also: Wick ordering; :·:.
 For products of modes of free fields (bosonic Heisenberg modes or fermions), the normally ordered product :a_1⋯a_m: places creation operators (negative modes) to the left of annihilation operators (nonnegative modes, which kill the vacuum) without commutator corrections, with the sign of the permutation for fermions; for fields, :A(z)B(z):=A(z)_+B(z)+B(z)A(z)_−. Normal ordering makes infinite sums of products of modes well defined on Fock spaces; conventions for zero modes and vacuum subtraction vary.
 
 Built on: Heisenberg vertex algebra; Vertex algebra.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AffineLieAlgebras §A5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [AffineLieAlgebras §A5.4 The smooth/completed module equivalence, completed centers and fields](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AffineLieAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Normal ordering (bosonic differential modes with J_0=0, and fermionic bilinears with sign and vacuum subtraction)
@@ -509,7 +511,8 @@ Needed by 1 paper (not checked):
 For a connected reductive group G with maximal torus T and Borel subgroup B⊃T, the opposite Borel subgroup B^- is the unique Borel subgroup containing T with B∩B^-=T. Its roots are the negatives of those of B, and B^-=ẇ_0Bẇ_0^{-1} for the longest Weyl group element w_0.
 
 Built on: Relative Weyl group.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [GroupSchemesOverABase §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [GroupSchemesOverABase §Flags and line bundles.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GroupSchemesOverABase) (narrower); [ChevalleyGroups §3.2 The unipotent radical and Borel subgroup](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ChevalleyGroups) (narrower).  
+Status of the work: defined in ChevalleyGroups §3.2.  
 Needed by 1 paper (not checked):
 
 - [Pavel Galashin, Thomas Lam, *Positroids, knots, and q,t-Catalan numbers*, Duke Mathematical Journal 173 (2024), no. 11](https://doi.org/10.1215/00127094-2023-0049): as Opposite Borel subgroup (complex semisimple groups)
@@ -520,7 +523,8 @@ Also: Virtual Euler characteristic; Stacky Euler characteristic; Harer–Zagier 
 For a finite-type Deligne–Mumford stack or orbifold X admitting a finite étale cover Y→X by a space (or a group Γ with a torsion-free finite-index subgroup Γ′ of finite type), the orbifold Euler characteristic is the rational number χ^orb(X)=χ(Y)/deg(Y→X) (resp. χ(Γ′)/[Γ:Γ′]), independent of the cover. It weights points by reciprocal stabilizer orders (χ^orb([M/G])=χ(M)/|G| for a finite group G), unlike the Euler characteristic of the coarse space; for M_g it equals the virtual Euler characteristic of the mapping class group.
 
 Built on: Deligne–Mumford stack; Topological Euler characteristic; Moduli stack of smooth pointed curves.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [FinitenessAndDualityOfGroups §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FinitenessAndDualityOfGroups) (narrower); [FuchsianOrbifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifolds) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [FinitenessAndDualityOfGroups §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FinitenessAndDualityOfGroups) (narrower); [FuchsianOrbifolds §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FuchsianOrbifolds) (narrower).  
+Status of the work: defined in FinitenessAndDualityOfGroups §8.4.  
 Needed by 1 paper (not checked):
 
 - [Nitin Kumar Chidambaram, Elba Garcia-Failde, Alessandro Giacchetto, *Relations on \(\overline{\mathcal{M}}_{g,n}\) and the negative \(r\)-spin Witten conjecture*, Inventiones mathematicae 241 (2025), no. 3](https://doi.org/10.1007/s00222-025-01351-y): as Orbifold Euler characteristic (χ_orb(M_g), g≥2, via a torsion-free finite-index level cover)
@@ -531,7 +535,8 @@ Also: Stringy Hodge number.
 The compact-support orbifold cohomology with a finite gerbe twist is, as a graded Hodge object, the direct sum over inertia sectors Z of H_c^i(Z,L_α), assigning total degree i+2age(Z) and shifting each Hodge bidegree by (age(Z),age(Z)). Its Hodge numbers are the dimensions of the corresponding Hodge and weight graded pieces, keeping cohomological degree when the cohomology is mixed. Rationally indexed bidegrees are bookkeeping for fractional ages, not an assertion that fractional Tate twists exist as ordinary Hodge structures.
 
 Built on: Inertia stack; Age of a finite-order automorphism; Hodge number; Transgression of a gerbe to inertia.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [TopologicalMirrorSymmetryForHitchinSystems §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [TopologicalMirrorSymmetryForHitchinSystems §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower); [TopologicalMirrorSymmetryForHitchinSystems §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower); [TopologicalMirrorSymmetryForHitchinSystems §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TopologicalMirrorSymmetryForHitchinSystems) (narrower).  
+Status of the work: defined in TopologicalMirrorSymmetryForHitchinSystems §5.2.  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Stringy Hodge number (gerbe-twisted sector Hodge numbers with compact supports)
@@ -553,7 +558,7 @@ Also: Forward orbit; O_f(x); Zariski dense orbit.
 For a variety X over a field k, a rational self-map f:X⇢X and x∈X(k), the forward orbit is O_f(x)={f^n(x):n≥0}; it is well defined if f is defined at f^n(x) for every n≥0, which is automatic for endomorphisms. The orbit is Zariski dense if its Zariski closure is X.
 
 Built on: Algebraic variety.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ArithmeticDynamics §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ArithmeticDynamics §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Junyi Xie, *The existence of Zariski dense orbits for endomorphisms of projective surfaces*, Journal of the American Mathematical Society 38 (2025), no. 1](https://doi.org/10.1090/jams/1004): as Orbit of a point under a self-map of a variety (k-points of varieties under rational self-maps and endomorphisms; Zariski density)
@@ -564,7 +569,8 @@ Also: ord_E(a); Valuation of an ideal.
 For a valuation v of the function field of X with center on X (e.g. v=ord_E for a prime divisor E over X) and a nonzero coherent ideal a, v(a)=min{v(h): h∈a_ξ} at the center ξ, equivalently computed on any generating set; for E on a model f:Y→X, ord_E(a) is the coefficient of E in the divisor of aO_Y. It extends to ℝ-ideals by ord_E(∏a_i^{r_i})=Σr_i ord_E(a_i).
 
 Built on: Prime divisor over a variety; R-ideal.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ResolutionOfSingularitiesCharacteristicZero §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ResolutionOfSingularitiesCharacteristicZero) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [JetSchemesAndArcSpaces §7.4 Discrepancies of pairs; Mather and Mather–Jacobian discrepancies](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/JetSchemesAndArcSpaces) (narrower).  
+Status of the work: defined in JetSchemesAndArcSpaces §7.4.  
 Needed by 1 paper (not checked):
 
 - [Yusuke Nakamura, Kohsuke Shibata, *A counterexample to the PIA conjecture for minimal log discrepancies*, Duke Mathematical Journal 175 (2026), no. 10](https://doi.org/10.1215/00127094-2025-0057): as Order of an ideal (divisorial valuations ord_E and ℝ-ideals)
@@ -598,7 +604,8 @@ Needed by 1 paper (not checked):
 Also: orientation in a graph complex; edge ordering up to sign; det of the edge set.  
 In Kontsevich-type graph complexes an orientation of a graph is a generator of a one-dimensional orientation line: in the even-edge convention a total ordering of (a specified set of) the edges up to even permutations, i.e. a generator of det(R^E); in the odd convention an ordering of the vertices together with directions of the edges (or an ordering of half-edges), up to sign. The complex is spanned by oriented graphs modulo isomorphism and (Γ,−o)=−(Γ,o), so graphs with an orientation-reversing automorphism vanish.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MotivicStructuresInModuliOfCurves §10.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [MotivicStructuresInModuliOfCurves §10.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivicStructuresInModuliOfCurves) (narrower).  
+Status of the work: defined in MotivicStructuresInModuliOfCurves §10.7.  
 Needed by 1 paper (not checked):
 
 - [Sam Payne, Thomas Willwacher, *Weight 2 compactly supported cohomology of moduli spaces of curves*, Duke Mathematical Journal 173 (2024), no. 16](https://doi.org/10.1215/00127094-2024-0003): as Orientation of a graph in a graph complex (total ordering of the structural edges up to sign)
@@ -674,7 +681,7 @@ Also: p-primary torsion sheaf; J[p^∞]; p-primary torsion subgroup; μ_{p^∞}.
 For a sheaf of abelian groups J on a site (e.g. a commutative group scheme or rigid group) and a prime p, J[p^n]=ker([p^n]:J→J) and the p-power torsion subsheaf is J[p^∞]=colim_n J[p^n]=∪_n J[p^n]. For J=G_m it is μ_{p^∞}, the sheaf of p-power roots of unity.
 
 Built on: Multiplicative group sheaf.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AbelianSchemesAndArithmeticModuli §A4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.1.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [ModularIwasawaMainConjectures §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModularIwasawaMainConjectures); [HodgeTateAndCanonicalSubgroups §0.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HodgeTateAndCanonicalSubgroups); [FiniteFlatGroupsAndIntegralPadicHodgeTheory §R07.2.25](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FiniteFlatGroupsAndIntegralPadicHodgeTheory).  
 Needed by 1 paper (not checked):
 
 - [Ben Heuer, Daxin Xu, *𝑝-Adic non-abelian Hodge theory for curves via moduli stacks*, Journal of the American Mathematical Society 39 (2026), no. 3](https://doi.org/10.1090/jams/1065): as p-primary torsion sheaf (J[p^∞] of the regular centralizer and μ_{p^∞}; P[p^∞]=ν*R¹f_ét,*J[p^∞])
@@ -730,7 +737,8 @@ Also: Parabolic semistability; Parabolic slope; Mehta–Seshadri stability.
 The parabolic slope of a parabolic bundle of positive rank is parμ(E)=pardeg(E)/rank(E). E is parabolic semistable (resp. stable) if parμ(F)≤parμ(E) (resp. <) for every proper nonzero subbundle F with its induced parabolic structure. By Mehta–Seshadri, stable parabolic bundles of parabolic degree zero correspond to irreducible unitary representations of π_1(C∖D) with prescribed local monodromy.
 
 Built on: Parabolic degree; Parabolic vector bundle; Slope stability.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MappingClassGroupsAndCanonicalRepresentations §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (three readings). Places: [MappingClassGroupsAndCanonicalRepresentations §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations) (narrower).  
+Status of the work: defined in MappingClassGroupsAndCanonicalRepresentations §5.2.  
 Needed by 1 paper (not checked):
 
 - [Aaron Landesman, Daniel Litt, *Geometric local systems on very general curves and isomonodromy*, Journal of the American Mathematical Society 37 (2024), no. 3](https://doi.org/10.1090/jams/1038): as Parabolic semistability (parabolic semistability of nonzero parabolic bundles); Parabolic slope (the parabolic slope pardeg/rank)
@@ -794,7 +802,7 @@ Needed by 1 paper (not checked):
 Also: Completed root polynomial algebra.  
 For a complete nonarchimedean field K of residue characteristic p, K⟨T₁^{1/p^∞},…,T_d^{1/p^∞}⟩ is the separated Gauss-norm completion of the union of the polynomial algebras with compatible p-power roots of the variables. Its integral version is the analogous completion over K°; when K is perfectoid this is a perfectoid K-algebra.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [PerfectoidSpaces §P1.30](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [PerfectoidSpaces §P1.30 perfected Tate algebras](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Yves André, *Le lemme d’Abhyankar perfectoïde*, Publications Mathématiques de l'IHÉS (2018)](https://pmihes.centre-mersenne.org/volume/PMIHES_2018__127_/): as Completed root polynomial algebra (one variable with all compatible p-power roots; also its integral uncompleted subalgebra)

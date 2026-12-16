@@ -8,7 +8,7 @@ Also: Symmetric object.
 An object T in a symmetric monoidal infinity-category is symmetric in the stabilization convention if the cyclic permutation of the three tensor factors of T⊗T⊗T is homotopic to the identity. This is an extra property of T and does not assert that every permutation on every tensor power acts trivially.
 
 Built on: Symmetric monoidal infinity-category.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EnhancedDerivedSheaves §E5:presentability.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower); [MotivesAndAlgebraicCycles §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [EnhancedDerivedSheaves §Formal inversion of an object](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves); [MotivesAndAlgebraicCycles §4.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles).  
 Needed by 1 paper (not checked):
 
 - [Peter Scholze, *Berkovich Motives*, Journal of the American Mathematical Society (2026)](https://people.mpim-bonn.mpg.de/scholze/papers.html): as Symmetric tensor object (general)
@@ -30,7 +30,7 @@ Also: SH_*(W); Floer homology of a Liouville domain; symplectic cohomology.
 For a Liouville domain W with completion Ŵ, symplectic homology SH_*(W) is the direct limit, along continuation maps, of the Hamiltonian Floer homologies HF_*(H) of Hamiltonians on Ŵ that are linear at infinity with slopes tending to +∞ (avoiding the action spectrum of ∂W). With field coefficients it is graded by Conley–Zehnder indices of 1-periodic orbits: Z-graded when c_1(TW)=0 and Q-graded when c_1^Q(TW)=0, after choosing a trivialisation of (a power of) det_C TW; the cohomological version (symplectic cohomology) reverses the grading.
 
 Built on: Liouville domain; Conley–Zehnder index; Chern class.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [DGFloer §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [DGFloer §7.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGFloer) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Chi Li, Zhengyi Zhou, *Kähler compactification of \(\mathbb{C}^{n}\) and Reeb dynamics*, Inventiones mathematicae 243 (2026), no. 1](https://doi.org/10.1007/s00222-025-01377-2): as Symplectic homology (rational coefficients, Q-graded when c_1^Q(W)=0)
@@ -84,7 +84,8 @@ Needed by 1 paper (not checked):
 
 A morphism of schemes is syntomic if it is flat, locally of finite presentation, and a local complete intersection morphism. Locally it admits a presentation by a smooth algebra followed by a regular immersion, with the resulting algebra flat over the base.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [PerfectoidQuotientsPartII §Q7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidQuotientsPartII) (narrower); [DerivedDeRhamCohomology §0.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DerivedDeRhamCohomology) (narrower); [PrismaticCohomology §1.15](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PrismaticCohomology) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [PerfectoidQuotientsPartII §Q7.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidQuotientsPartII) (narrower).  
+Status of the work: defined in PerfectoidQuotientsPartII §Q7.2.  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Syntomic morphism (ordinary affine syntomic algebras and their filtered colimits)
@@ -171,7 +172,8 @@ Also: Tensor-generated subcategory; ⟨X⟩.
 For an object X of a rigid symmetric monoidal abelian category C, ⟨X⟩ is the smallest full abelian subcategory containing X, closed under finite direct sums, tensor products, duals and subquotients; equivalently its objects are subquotients of finite sums of X^{⊗a}⊗(X^∨)^{⊗b}. If C is Tannakian, so is ⟨X⟩, and its Tannaka group is the image of that of C in GL(ω(X)).
 
 Built on: Neutral Tannakian category.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [SheafConvolutionOnAbelianVarieties §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower); [PadicDifferentialEquationsAndRigidCohomology §RD.6.65](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower); [AdmissiblePairsAndPadicHodgeStructures §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdmissiblePairsAndPadicHodgeStructures) (narrower); [PadicHodgeTheoryPartII §0.7](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicHodgeTheoryPartII) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [SheafConvolutionOnAbelianVarieties §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower); [PadicDifferentialEquationsAndRigidCohomology §RD.6.65](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology) (narrower).  
+Status of the work: defined in SheafConvolutionOnAbelianVarieties §1.3.  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Tensor-generated subcategory (⟨P⟩ inside the perverse quotient by negligible sheaves)
@@ -227,7 +229,7 @@ Also: Thick ⊗-ideal; tt-ideal.
 In a tensor triangulated category K, a thick tensor ideal is a full subcategory J that is triangulated (closed under isomorphisms, shifts and cones), thick (closed under direct summands) and a tensor ideal (X⊗Y∈J for X∈K, Y∈J). It is radical if X^{⊗n}∈J implies X∈J.
 
 Built on: Tensor triangulated category.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EnhancedDerivedSheaves §E5:abstract.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [EnhancedDerivedSheaves §Stable subcategories and tensor ideals](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EnhancedDerivedSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Alexander Vishik, *Isotropic and numerical equivalence for Chow groups and Morava K-theories*, Inventiones mathematicae 237 (2024), no. 2](https://doi.org/10.1007/s00222-024-01267-z): as Thick tensor ideal (general)
@@ -247,7 +249,7 @@ Needed by 1 paper (not checked):
 
 For a ring A with an element ϖ such that A/ϖ has characteristic p, its tilt relative to this presentation is A♭=lim_{x↦x^p}A/ϖ, a perfect characteristic-p ring. Under perfectoid hypotheses on the ϖ-adic completion this recovers the usual tilt and supplies a compatible element ϖ♭ and a reduction comparison A♭/(ϖ♭)≅A/(ϖ).
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [EtaleDualityAndPerverseSheavesPartII §8.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheavesPartII) (narrower); [PerfectoidQuotientsPartII §Q5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidQuotientsPartII) (narrower); [PerfectoidSpaces §P1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidSpaces) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleDualityAndPerverseSheavesPartII §8.1 Matched punctured opens of a henselian perfectoid pair and its tilt](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheavesPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, Peter Scholze, *Purity for flat cohomology*, Annals of Mathematics 199 (2024), no. 1](https://doi.org/10.4007/annals.2024.199.1.2): as Generalized tilt (not necessarily complete ϖ-Henselian rings with perfectoid completion)
@@ -270,7 +272,7 @@ Also: Euler characteristic of a constructible complex; Euler–Poincaré charact
 For a variety X and a bounded constructible complex K (with coefficients in a field F, classical over C or ℓ-adic over an algebraically closed field), χ(X,K)=Σ_i(−1)^i dim_F H^i(X,K), and e(X)=χ(X,F_X). For smooth proper complex X it equals the Euler characteristic of X(C); in characteristic zero it does not depend on ℓ or on the model.
 
 Built on: Derived global sections; Bounded constructible derived category.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SheafConvolutionOnAbelianVarieties §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower); [EtaleCohomologyFoundations §F.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [NeronModelsAndSemistableAbelianVarieties §5.3c](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/NeronModelsAndSemistableAbelianVarieties) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SheafConvolutionOnAbelianVarieties §0.5 Negligible perverse sheaves](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Topological Euler characteristic (smooth proper subvarieties of abelian varieties and constructible complexes, ℓ-adic or complex)
@@ -501,7 +503,7 @@ Also: Transgression of a gerbe.
 For an A-banded gerbe G→X with commutative band, its transgression to I_X is the A-torsor of lifts of the universal automorphism. More explicitly, above (x,g) choose locally an object y of the gerbe over x; the lifts of g to y form an A-torsor, and changing y canonically identifies these torsors so that they descend. A character of A turns this torsor into a rank-one local system on inertia.
 
 Built on: Gerbe; Inertia stack; Torsor; Finite locally constant étale sheaf.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AlgebraicModuliForArithmeticGeometry §4.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [AlgebraicModuliForArithmeticGeometry §4.5 Self-equivalences, affine images and twisted inertia](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AlgebraicModuliForArithmeticGeometry) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Michael Groechenig, Dimitri Wyss, Paul Ziegler, *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration*, Inventiones Mathematicae (2020)](https://link.springer.com/article/10.1007/s00222-020-00957-8): as Transgression of a gerbe (root-of-unity gerbes transgressed to coefficient torsors on inertia sectors)
@@ -536,7 +538,7 @@ Also: abstract tropical curve; metric graph with legs and genus function; stable
 An abstract tropical curve is a finite connected graph G with ordered legs (unbounded half-edges of infinite length), a length function ℓ:E(G)→R_{>0} on bounded edges and a genus (weight) function g:V(G)→Z_{≥0}, regarded as a metric space or one-dimensional polyhedral complex; its genus is b_1(G)+Σ_v g(v). It is weightless if all g(v)=0 and stable if 2g(v)−2+val(v)>0 at every vertex; isomorphisms preserve lengths, weights and leg labels.
 
 Built on: First Betti number of a graph; Morphism of stable graphs.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [TropicalAndBerkovichArithmetic §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [TropicalAndBerkovichArithmetic §3.1 Metric graphs with loops and vertex genus](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (same).  
 Needed by 1 paper (not checked):
 
 - [Karl Christ, Xiang He, Ilya Tyomkin, *The irreducibility of Hurwitz spaces and Severi varieties on toric surfaces*, Inventiones mathematicae 246 (2026), no. 1](https://doi.org/10.1007/s00222-026-01430-8): as Tropical curve (graphs with ordered legs, positive edge lengths and vertex genera; weightless and stable curves)
@@ -571,7 +573,7 @@ Also: toric coordinates; moment map (Chambert-Loir–Ducros); t_f.
 For a k-analytic space X and invertible analytic functions f=(f_1,…,f_r) on X, equivalently a morphism X→(G_m^r)^an, the tropicalization map is t_f:X→R^r, x↦(v(f_1(x)),…,v(f_r(x))) with v=−log|·|. For compact X its image is a compact polyhedral subset of R^r of dimension at most dim X (Berkovich, Ducros).
 
 Built on: Berkovich analytic space; Algebraic torus.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [TropicalAndBerkovichArithmetic §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (four readings). Places: [TropicalAndBerkovichArithmetic §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Toric coordinate (finite tuples of invertible analytic functions with valuation convention v=−log|·|)
@@ -676,7 +678,7 @@ Also: Character twist; Tensoring with a character.
 For an algebraic group G acting on Y, a character χ:G→G_m and a G-equivariant sheaf E, the twist E⊗χ is E with its equivariant structure multiplied by χ, i.e. E tensored with the pullback of the one-dimensional representation k(χ). A central subgroup acting on E through z↦z^w has central weight w; grading twists (1) use an extra G_m-character.
 
 Built on: Equivariant coherent sheaf.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EquivariantIntersectionTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower); [EquivariantIntersectionTheory §1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [EquivariantIntersectionTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EquivariantIntersectionTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Tudor Pădurariu, Yukinobu Toda, *Categorical and K-theoretic Donaldson–Thomas theory of C3 (part I)*, Duke Mathematical Journal 173 (2024), no. 10](https://doi.org/10.1215/00127094-2023-0048): as Character twist (GL_d characters and grading twists)
@@ -687,7 +689,8 @@ Also: α-twisted coherent sheaf; Twisted sheaf.
 Let α be a Brauer class represented by a Čech 2-cocycle (α_{ijk}) of G_m on an étale (or analytic) cover {U_i}. An α-twisted coherent sheaf is a family of coherent sheaves F_i on U_i with isomorphisms φ_{ij}:F_j|_{U_ij}→F_i|_{U_ij} such that φ_ii=id, φ_ij=φ_ji^{-1} and φ_ij∘φ_jk∘φ_ki=α_{ijk}·id; morphisms are compatible families of maps. Equivalently: weight-one coherent sheaves on the associated G_m-gerbe, or coherent modules over an Azumaya algebra of class α.
 
 Built on: Coherent sheaf; Cohomological Brauer group; Gerbe; Azumaya algebra.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [HeightsRationalPointsAndObstructions §2.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [HeightsRationalPointsAndObstructions §2.6a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
+Status of the work: defined in HeightsRationalPointsAndObstructions §2.6a.  
 Needed by 1 paper (not checked):
 
 - [Davesh Maulik, Junliang Shen, Qizheng Yin, Ruxuan Zhang, *The \(D\)-equivalence conjecture for hyper-Kähler varieties via hyperholomorphic bundles*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01339-8): as Twisted coherent sheaf (étale Čech cocycles on smooth projective complex varieties)
@@ -720,7 +723,8 @@ Needed by 1 paper (not checked):
 Also: Frobenius support; Sigma-support.  
 For a Coxeter system (W,S), the support supp(w) is the set of simple reflections occurring in a reduced expression of w, independent of that expression. If σ permutes S preserving the Coxeter system, define supp_σ(w)=⋃_{n∈Z}σ^n(supp(w)). Full twisted support means this union is all of S, not merely that the ordinary support is nonempty.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [HeckeStacksAndLocalShtukasPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [HeckeStacksAndLocalShtukasPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeckeStacksAndLocalShtukasPartII) (narrower).  
+Status of the work: defined in HeckeStacksAndLocalShtukasPartII (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Xuhua He, *Cordial elements and dimensions of affine Deligne–Lusztig varieties*, Forum of Mathematics, Pi (2021)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/A0F34FDF4105CBC68BD961812700E85E): as Frobenius support (sigma-saturated support of finite Weyl elements)
@@ -743,7 +747,8 @@ Also: Polarization type; Type (d_1,…,d_g).
 For a polarization λ of a g-dimensional abelian variety over an algebraically closed field of characteristic not dividing deg λ, the type is the unique tuple (d_1,…,d_g) of positive integers with d_i | d_{i+1} and ker λ≅(⊕_i Z/d_i)²; then deg λ=(∏d_i)². Over C it is the tuple of elementary divisors of the alternating form c_1(L) on H_1(A,Z).
 
 Built on: Polarization of an abelian variety.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [AbelianSchemesAndArithmeticModuli §A5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [AbelianSchemesAndArithmeticModuli §A5.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (same).  
+Status of the work: defined in AbelianSchemesAndArithmeticModuli §A5.4.  
 Needed by 1 paper (not checked):
 
 - [Aitor Iribar López, *Noether-Lefschetz cycles on the moduli space of abelian varieties*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2025.10018): as Polarization type (complex abelian varieties; induced type on abelian subvarieties)
@@ -810,7 +815,8 @@ Also: Universal smooth hypersurface family; U_{n,d}.
 For n≥0 and d≥1 over a field k, let U_{n,d}⊂P(H^0(P^{n+1},O(d))) be the Zariski-open set of degree-d forms F, up to scalars, whose zero scheme V(F)⊂P^{n+1} is smooth. The universal family is the incidence subscheme {([F],x): F(x)=0}⊂U_{n,d}×P^{n+1} with its projection to U_{n,d}, a smooth projective morphism whose fibre over [F] is V(F).
 
 Built on: Algebraic hypersurface; Smooth morphism; Projective morphism.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MordellLawrenceVenkateshPartII §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [LefschetzPencilsAndVanishingCycles §3.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (narrower).  
+Status of the work: defined in LefschetzPencilsAndVanishingCycles §3.2.  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi, Bruno Klingler, Emmanuel Ullmo, *On the distribution of the Hodge locus*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01226-0): as Universal family of smooth hypersurfaces (over C)
@@ -833,7 +839,7 @@ Also: ULA.
 A morphism f:X→Y is universally locally acyclic relative to an étale complex F if for every base change Y′→Y the map X×_Y Y′→Y′ is locally acyclic relative to the pullback of F. A complex with this property is called ULA over Y, with respect to the specified structure map.
 
 Built on: Local acyclicity; Derived inverse image.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EtaleCohomologyFoundations §F.2.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower); [ClassicalAdicEtaleCohomology §5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalAdicEtaleCohomology) (narrower); [VStackSheavesAndLisseCategories §VS1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (wider); [VStackSheavesAndLisseCategories §VS1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategories) (wider).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [EtaleCohomologyFoundations §F.2.3 Local and universal local acyclicity](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleCohomologyFoundations) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Universal local acyclicity (general)
@@ -864,7 +870,8 @@ Needed by 1 paper (not checked):
 
 In a category with fiber products, a morphism Y→X is an effective epimorphism if X with its map from Y is the coequalizer of Y×_X Y⇉Y. It is universally effective if this remains true after every base change in that category.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ArcTopologyAndDescent §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArcTopologyAndDescent) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ArcTopologyAndDescent §7.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArcTopologyAndDescent) (narrower).  
+Status of the work: defined in ArcTopologyAndDescent §7.8.  
 Needed by 1 paper (not checked):
 
 - [Bhargav Bhatt, Akhil Mathew, *The arc-topology*, Duke Mathematical Journal (2021)](https://math.uchicago.edu/~amathew/): as Universally effective epimorphism (qcqs perfect F_p-schemes)
@@ -874,7 +881,7 @@ Needed by 1 paper (not checked):
 A ring R is universally Japanese if every finitely generated R-algebra A that is a domain has finite integral closure in every finite extension of Frac(A). A scheme is universally Japanese when its affine coordinate rings have this property; the term Nagata additionally incorporates the usual noetherian convention.
 
 Built on: Normalization.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SchemeAndStackFoundations §0.20](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [SchemeAndStackFoundations §0.20 Japanese and Nagata rings](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations).  
 Needed by 1 paper (not checked):
 
 - [Michael Temkin, *Tame distillation and desingularization by p-alterations*, Annals of Mathematics 186 (2017), no. 1](https://annals.math.princeton.edu/2017/186-1/p03): as Universally Japanese scheme (general)
@@ -906,7 +913,7 @@ Needed by 1 paper (not checked):
 For a regular integral scheme X with function field K, a Brauer class over K is unramified along X if it extends over each codimension-one local ring of X. Where Brauer purity applies this is equivalent to belonging to the image of Br(X)→Br(K), and over a smooth proper variety over a field it gives the usual unramified Brauer subgroup.
 
 Built on: Brauer group; Cohomological Brauer group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [RealSurfacePeriodIndex §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower); [HeightsRationalPointsAndObstructions §2.17](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower); [HeightsRationalPointsAndObstructions §2.17a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [HeightsRationalPointsAndObstructions §2.17 Unramified Brauer groups](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/HeightsRationalPointsAndObstructions) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, *The period-index problem for real surfaces*, Publications Mathématiques de l'IHÉS (2019)](https://pmihes.centre-mersenne.org/volume/PMIHES_2019__130_/): as Unramified Brauer class (image of Br(S) in Br(k(S)) for a smooth projective surface)
@@ -916,7 +923,7 @@ Needed by 1 paper (not checked):
 A regular local ring (R,m) is unramified if it is equicharacteristic or is of mixed characteristic (0,p) with p∉m². Equivalently R/pR is regular with p the residue characteristic and with p=0 in residue characteristic zero.
 
 Built on: Mixed-characteristic local ring; Equicharacteristic ring.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [PerfectoidQuotientsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidQuotientsPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [PerfectoidQuotientsPartII §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PerfectoidQuotientsPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Kęstutis Česnavičius, *Grothendieck–Serre in the quasi-split unramified case*, Forum of Mathematics, Pi (2022)](https://webusers.imj-prg.fr/~kestutis.cesnavicius/): as Unramified regular local ring (regular local rings with R/pR regular)
@@ -950,7 +957,8 @@ Also: Geometric variation of Hodge structure; Variation of geometric origin; Coh
 For a smooth projective morphism f:X→S of complex varieties, the local system R^kf_*Z modulo torsion, the holomorphic bundle R^kf_*C⊗O_{S^an} with its Gauss–Manin connection, and the Hodge filtration by the subbundles F^p induced fibrewise from the Hodge filtrations of H^k(X_s) form a polarizable integral variation of Hodge structure of weight k. Using a relatively ample class one restricts to primitive cohomology, polarized fibrewise by the Hodge–Riemann form.
 
 Built on: Polarized variation of Hodge structure; Gauss–Manin connection; Derived direct and inverse image; Primitive cohomology; Mixed Hodge structure on algebraic cohomology.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MordellLawrenceVenkateshPartII §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower); [MordellLawrenceVenkateshPartII §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower); [RealSurfacePeriodIndex §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RealSurfacePeriodIndex) (narrower); [SheafConvolutionOnAbelianVarieties §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower); [AbelianSchemesAndArithmeticModuli §A5.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [MordellLawrenceVenkateshPartII §0.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower); [MordellLawrenceVenkateshPartII §9.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII) (narrower).  
+Status of the work: defined in MordellLawrenceVenkateshPartII §0.5.  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi, Bruno Klingler, Emmanuel Ullmo, *On the distribution of the Hodge locus*, Inventiones mathematicae 235 (2024), no. 2](https://doi.org/10.1007/s00222-023-01226-0): as Cohomological variation of Hodge structures (primitive middle cohomology modulo torsion of the universal smooth hypersurface family)

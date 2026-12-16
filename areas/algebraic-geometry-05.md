@@ -555,7 +555,8 @@ Needed by 1 paper (not checked):
 Also: formal Borel transform; Borel plane.  
 The formal Borel transform is the linear map on formal power series sending ħ^{m+1} to ζ^m/m! (constant terms are treated separately, e.g. as a Dirac mass); it turns Gevrey-1 series into germs convergent at 0 in the Borel plane and products into convolutions.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [DiophantineApproximationAndTranscendence §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DiophantineApproximationAndTranscendence) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [BorelSummabilityAndResurgence §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelSummabilityAndResurgence) (wider); [BorelSummabilityAndResurgence §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BorelSummabilityAndResurgence) (same).  
+Status of the work: defined in BorelSummabilityAndResurgence §1.2.  
 Needed by 1 paper (not checked):
 
 - [Bertrand Eynard, Elba Garcia-Failde, Alessandro Giacchetto, Paolo Gregori, Danilo Lewanski, *Resurgent large genus asymptotics of intersection numbers*, Forum of Mathematics, Pi 14 (2026)](https://doi.org/10.1017/fmp.2026.10037): as Borel transform (the paper's convention ħ^m↦s^m/m!)
@@ -862,7 +863,8 @@ Also: Group of characters of π₁; Rank-one local systems; Π(A,F).
 For a connected pointed space or scheme X and a coefficient field F (with its topology, e.g. ℓ-adic for F=Q̄_ℓ), the character group is Hom_cont(π₁(X,x),F^×) with pointwise multiplication; it is identified with the group of isomorphism classes of rank-one F-local systems L_χ under tensor product. For abelian varieties, characters of A^n are n-tuples of characters of A.
 
 Built on: Étale fundamental group; Finite locally constant étale sheaf.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SheafConvolutionOnAbelianVarieties §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (three readings). Places: [SheafConvolutionOnAbelianVarieties §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower); [SheafConvolutionOnAbelianVarieties §0.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower).  
+Status of the work: defined in SheafConvolutionOnAbelianVarieties §0.1.  
 Needed by 1 paper (not checked):
 
 - [Ariyan Javanpeykar, Thomas Krämer, Christian Lehn, Marco Maculan, *The monodromy of families of subvarieties on abelian varieties*, Duke Mathematical Journal 174 (2025), no. 6](https://doi.org/10.1215/00127094-2024-0053): as Character group (characters of π₁ of an abelian variety, topological (F=C) or étale (F=Q̄_ℓ))
@@ -909,7 +911,7 @@ Also: Characteristic class map.
 A principal G-bundle P→X has a classifying map X→BG, and its characteristic class map with coefficients A is the induced pullback H*(BG,A)→H*(X,A). The map is independent of the classifying map up to homotopy; for a discrete finite G this identifies the source with group cohomology.
 
 Built on: Torsor; Borel construction; Singular cohomology.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [CharacteristicClasses §1.1b](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (four readings). Places: [CharacteristicClasses §1.3 Finite faithful representations and finite smooth approximations (C1.3)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses); [CharacteristicClasses §1.4 Smooth representatives of reductions and isomorphisms (C1.4)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CharacteristicClasses).  
 Needed by 1 paper (not checked):
 
 - [Benson Farb, Mark Kisin and Jesse Wolfson, *Essential dimension via prismatic cohomology*, Duke Mathematical Journal (2024)](https://people.math.harvard.edu/~kisin/preprints.html): as Characteristic class map (G-covers and F_p cohomology of their complex realizations)
@@ -920,7 +922,7 @@ Also: CC(M); characteristic cycle of a holonomic D-module.
 For a coherent D_X-module M on a smooth variety X over a field of characteristic zero with a good filtration, CC(M)=Σ_C m_C[C] is the cycle of the coherent sheaf gr M on T^*X, summed over the irreducible components C of the characteristic variety with m_C the length of gr M at the generic point of C; it does not depend on the good filtration. For a bounded complex with coherent cohomology CC(M)=Σ_i(−1)^iCC(H^iM); for holonomic modules it is a conic Lagrangian cycle, and it descends to smooth stacks by smooth descent.
 
 Built on: Characteristic variety; Fundamental cycle of a scheme; Algebraic cycle.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SpringerResolutionAndCharacteristicCycles §8.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles) (narrower); [SheafConvolutionOnAbelianVarieties §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SpringerResolutionAndCharacteristicCycles §8.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles); [SpringerResolutionAndCharacteristicCycles §8.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SpringerResolutionAndCharacteristicCycles); [SheafConvolutionOnAbelianVarieties §4.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SheafConvolutionOnAbelianVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Joakim Færgeman, Sam Raskin, *Non-vanishing of geometric Whittaker coefficients for reductive groups*, Journal of the American Mathematical Society 38 (2025), no. 4](https://doi.org/10.1090/jams/1051): as Characteristic cycle (holonomic D-modules and complexes, on Bun_G with cycle groups completed over quasi-compact opens)
@@ -955,7 +957,7 @@ Also: chart; logarithmic chart; chart of a log morphism; neat chart.
 For a log scheme (X,M_X) and a monoid P, a chart is a homomorphism P→Γ(X,M_X) whose associated log structure maps isomorphically to M_X, equivalently a strict morphism X→Spec Z[P]. A chart of a log morphism f:X→Y is a pair of charts P for Y and Q for X with a compatible θ:P→Q, inducing X→Y×_{Spec Z[P]}Spec Z[Q]. A chart is neat at x if θ^gp is injective and Q^gp/θ(P^gp)≅M̄^gp_{X/Y,x} (for a single log scheme: Q≅M̄_x); log structures are quasi-coherent, coherent, fine or fs if charts by arbitrary, finitely generated, fine or fs monoids exist étale locally.
 
 Built on: Log structure; Fine saturated monoid; Fine saturated log structure; Strict morphism of log schemes.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomology §CR.5:log-algebra.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [CrystallineCohomology §CR.5:log-algebra.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology); [CrystallineCohomology §CR.5:log-algebra.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomology).  
 Needed by 1 paper (not checked):
 
 - [Dan Abramovich, Michael Temkin, Jarosław Włodarczyk, *Relative desingularization and principalization of ideals*, Publications mathématiques de l'IHÉS 144 (2026)](https://doi.org/10.5802/pmihes.29): as Chart of a log structure (charts over Q (Spec Q[P]) and morphism charts P→Q); Neat logarithmic chart (neat morphism charts and sharp exact charts at a point)
@@ -966,7 +968,7 @@ Also: External product of Chow classes.
 The exterior product of cycles induces CH_i(X)⊗CH_j(Y)→CH_{i+j}(X×Y), using the fundamental cycle of each product with its generic multiplicities. It descends modulo rational equivalence and extends to algebraic stacks in their equivariant or intersection-theoretic Chow theory.
 
 Built on: Chow group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VirtualFundamentalClassPartII §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII) (narrower); [SchemeAndStackFoundations §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [VirtualFundamentalClass §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VirtualFundamentalClassPartII §3.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClassPartII); [SchemeAndStackFoundations §5.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SchemeAndStackFoundations) (narrower); [VirtualFundamentalClass §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VirtualFundamentalClass) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Samir Canning, Hannah Larson, Sam Payne, *Extensions of tautological rings and motivic structures in the cohomology of the moduli spaces of stable curves*, Forum of Mathematics, Pi (2024)](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/volume/F8892C4B042F5A303D4C4571F67D5E34?pageNum=2): as Chow exterior product (rational exterior products for schemes and quotient-stratified stacks)
@@ -976,7 +978,8 @@ Needed by 1 paper (not checked):
 For a proper variety X, the group CH_i(X) is supported in dimension at most r if there is a closed subvariety Z⊂X of dimension at most r such that CH_i(Z)→CH_i(X) is surjective. A universal support condition requires the indicated surjectivity after every extension of the base field; the quantifier over Z and extensions must be specified.
 
 Built on: Chow group; Chow functoriality.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [MotivesAndAlgebraicCycles §0.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [MotivesAndAlgebraicCycles §0.6 Universal support, diagonal decomposition, and coniveau](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MotivesAndAlgebraicCycles) (narrower); [CrystallineCohomologyPartII §6.10 Universally CH_0-trivial varieties](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
+Status of the work: defined in MotivesAndAlgebraicCycles §0.6.  
 Needed by 1 paper (not checked):
 
 - [Olivier Benoist, Olivier Wittenberg, *On the integral Hodge conjecture for real varieties, I*, Inventiones Mathematicae (2020)](https://www.math.univ-paris13.fr/~wittenberg/): as Chow group supported in dimension two (CH₀ supported in dimension at most two, sometimes after every algebraically closed extension)
@@ -987,7 +990,7 @@ Also: closed analytic subspace of a k-analytic space; V(f_1,…,f_r); Zariski-cl
 A closed analytic subspace of a k-analytic space X is defined by a coherent ideal sheaf I⊂O_X: on each affinoid domain M(A) it is M(A/I(A)) with the quotient structure, glued along the net. Nilpotents are retained, so V(f_1,…,f_r) for analytic functions f_i carries the structure of the ideal they generate, including multiplicities.
 
 Built on: Berkovich analytic space; Affinoid algebra; Affinoid domain.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [AdicSpacesPartIII §R3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartIII) (narrower); [AdicSpacesPartII §R0.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartII) (narrower); [AdicSpacesPartV §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/AdicSpacesPartV) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [TropicalAndBerkovichArithmetic §1.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/TropicalAndBerkovichArithmetic).  
 Needed by 1 paper (not checked):
 
 - [Andreas Mihatsch, *δ-Forms on Lubin–Tate spaces*, Duke Mathematical Journal 173 (2024), no. 14](https://doi.org/10.1215/00127094-2023-0069): as Closed analytic subspace (subspaces defined locally by finitely generated ideals, e.g. V(f_1,…,f_r))
@@ -1010,7 +1013,7 @@ Also: Cluster torus; Seed torus.
 For a variety V with a cluster structure (a mutation class of seeds whose cluster variables are regular functions on V), each seed gives an open embedding of an algebraic torus (G_m)^m→V on which that seed's cluster variables are invertible coordinates; charts of seeds related by mutation are glued by the birational mutation maps. Every regular function on V restricts to a Laurent polynomial in the coordinates of any cluster chart.
 
 Built on: Cluster seed.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClusterAlgebras §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower); [ClusterAlgebras §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [ClusterAlgebras §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower); [ClusterAlgebras §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClusterAlgebras) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Thomas Lam, Nicolas Templier, *The mirror conjecture for minuscule flag varieties*, Duke Mathematical Journal 173 (2024), no. 1](https://doi.org/10.1215/00127094-2024-0007): as Cluster chart (cluster tori in the open projected Richardson variety; constant term of the restricted potential)
@@ -1090,7 +1093,7 @@ Also: Abbes–Saito characteristic class.
 For a separated finite-type morphism f:X→S and a constructible finite-Tor complex F that is ULA over S, the relative cohomological characteristic class is C_X/S(F)=Tr(id_F)∈H⁰(X,K_X/S), using the diagonal as a cohomological correspondence. Over a field this is the absolute Abbes–Saito characteristic class; it is a class on X, not the scalar trace on its global cohomology.
 
 Built on: Lefschetz–Verdier trace; Relative dualizing object; Universal local acyclicity.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [VStackSheavesAndLisseCategoriesPartII §8.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower); [EtaleDualityAndPerverseSheaves §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [VStackSheavesAndLisseCategoriesPartII §8.11](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/VStackSheavesAndLisseCategoriesPartII) (narrower); [EtaleDualityAndPerverseSheaves §6.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Enlin Yang and Yigeng Zhao, *Cohomological Milnor formula and Saito's conjecture on characteristic classes*, Inventiones Mathematicae (2025)](https://link.springer.com/journal/222/volumes-and-issues/240-1): as Cohomological characteristic class (general)
@@ -1125,7 +1128,7 @@ Also: Commuting variety; C^2_G; C^2_g.
 For an algebraic group G with Lie algebra g, the commuting scheme C^2_G⊂G×G is the scheme-theoretic fibre over 1 of the commutator map (g_1,g_2)↦g_1g_2g_1^{-1}g_2^{-1} (not necessarily reduced); the Lie algebra version C^2_g⊂g×g is the fibre over 0 of the bracket, and the mixed version is {(X,g)∈g×G : Ad_g X=X}. G acts by simultaneous conjugation.
 
 Built on: Lie algebra of an algebraic group.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [SurfaceGroupCharacterVarieties §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower); [SurfaceGroupCharacterVarieties §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [SurfaceGroupCharacterVarieties §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower); [SurfaceGroupCharacterVarieties §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Penghui Li, David Nadler, Zhiwei Yun, *Functions on the commuting stack via Langlands duality*, Annals of Mathematics 200 (2024), no. 2](https://doi.org/10.4007/annals.2024.200.2.5): as Commuting scheme (group, Lie algebra and mixed versions; invariant functions)
@@ -1134,7 +1137,7 @@ Needed by 1 paper (not checked):
 
 For a vector space with prescribed Hodge numbers and a polarizing bilinear form, the compact dual is the closed flag variety of filtrations of those dimensions satisfying the bilinear orthogonality relations. Opposedness to the conjugate filtration and Hodge positivity are omitted; imposing them selects the period domain as an open subset.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ShimuraData §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ShimuraData §3.8](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraData) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Gregorio Baldi and Emmanuel Ullmo, *Special subvarieties of non-arithmetic ball quotients and Hodge theory*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.3): as Flag variety and compact dual (polarized Hodge filtrations and the ball compact dual)

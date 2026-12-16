@@ -87,7 +87,7 @@ Needed by 1 paper (not checked):
 Also: Jacobian; Volume Jacobian.  
 For a differentiable map from a d-dimensional Euclidean or Riemannian domain to a Riemannian manifold, its d-Jacobian is J_df=√det((Df)*Df), using orthonormal bases on the source. It is nonnegative and vanishes when the derivative has rank less than d; for Lipschitz maps it is defined almost everywhere.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricMeasureTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory) (narrower); [GeometricCurrents §G3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
+Tau Ceti roadmaps: roadmaps use it without defining it (two readings). Places: [GeometricMeasureTheory §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricMeasureTheory); [GeometricCurrents §G3a. Lipschitz chains in metric spaces, mass and filling volume](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents).  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Jacobian (Lipschitz simplex or disc into a Riemannian or piecewise Euclidean target)
@@ -109,7 +109,7 @@ Needed by 1 paper (not checked):
 For a Lipschitz map f from a d-dimensional Euclidean or Riemannian domain to a Riemannian manifold, its parametrized d-volume is vol_d(f)=∫J_df with respect to the source volume. Equivalently, by the area formula it is normalized Hausdorff measure of the target image counted with multiplicity; piecewise Euclidean targets use the simplexwise version.
 
 Built on: Parametric Jacobian.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [GeometricCurrents §G3a](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [GeometricCurrents §G3a. Lipschitz chains in metric spaces, mass and filling volume](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (wider).  
 Needed by 1 paper (not checked):
 
 - [Enrico Leuzinger and Robert Young, *Filling functions of arithmetic groups*, Annals of Mathematics 193 (2021), no. 3](https://doi.org/10.4007/annals.2021.193.3.2): as Parametrized volume (Lipschitz simplices and discs)
@@ -153,7 +153,8 @@ Also: First Voronoi decomposition; Perfect cone complex; Admissible decompositio
 An admissible decomposition of the rational closure P^rt_g is a GL_g(Z)-stable set of rational polyhedral cones covering it, closed under faces, any two meeting in a common face, with finitely many GL_g(Z)-orbits. Voronoi's theorem says the Voronoi cones σ_Q of positive definite forms form such a decomposition, the perfect cone decomposition, whose maximal cones are the cones of perfect forms.
 
 Built on: Voronoi cone of a quadratic form; Perfect quadratic form; Rational closure of the positive definite cone.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [LatticePackingsAndPerfectForms §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower); [BernoulliBoundsForClassGroupEigenspaces §9.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/BernoulliBoundsForClassGroupEigenspaces) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (three readings). Places: [LatticePackingsAndPerfectForms §4.9](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower); [ShimuraCompactifications §0.13](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraCompactifications) (wider).  
+Status of the work: defined in LatticePackingsAndPerfectForms §4.9.  
 Needed by 1 paper (not checked):
 
 - [Francis Brown, *Bordifications of the moduli spaces of tropical curves and abelian varieties, and unstable cohomology of \(\mathrm{GL}_{g}(\mathbb{Z})\) and \(\mathrm{SL}_{g}(\mathbb{Z})\)*, Inventiones mathematicae 241 (2025), no. 1](https://doi.org/10.1007/s00222-025-01335-y): as Perfect cone decomposition (g arbitrary)
@@ -289,7 +290,8 @@ Needed by 1 paper (not checked):
 Also: Karp reduction; Polynomial-time mapping reduction.  
 A polynomial-time many-one reduction from a language A⊆Σ* to a language B⊆Γ* is a function f:Σ*→Γ* computable by a deterministic Turing machine in time polynomial in the input length such that x∈A iff f(x)∈B for every x.
 
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [SatisfiabilityComplexity §4.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatisfiabilityComplexity) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [SatisfiabilityComplexity §4.3 The classes P and NP and reductions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SatisfiabilityComplexity) (same).  
+Status of the work: defined in SatisfiabilityComplexity §4.3.  
 Needed by 1 paper (not checked):
 
 - [Christian Ikenmeyer, Greta Panova, *All Kronecker coefficients are reduced Kronecker coefficients*, Forum of Mathematics, Pi 12 (2024)](https://doi.org/10.1017/fmp.2024.23): as Polynomial-time many-one reduction (general)
@@ -573,7 +575,8 @@ Needed by 1 paper (not checked):
 For a locally closed subscheme X of affine space, its projective closure is its scheme-theoretic closure in the chosen projective compactification of that affine space. Its homogeneous ideal is the homogenization of the full defining ideal, saturated with respect to the homogenizing coordinate; for a single hypersurface equation f it is cut out by f^h.
 
 Built on: Hypersurface.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ExponentialSumsAndCircleMethodPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExponentialSumsAndCircleMethodPartII) (narrower); [LefschetzPencilsAndVanishingCycles §2.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LefschetzPencilsAndVanishingCycles) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ExponentialSumsAndCircleMethodPartII §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ExponentialSumsAndCircleMethodPartII) (narrower).  
+Status of the work: defined in ExponentialSumsAndCircleMethodPartII §3.3.  
 Needed by 1 paper (not checked):
 
 - [Tim Browning, Will Sawin, *A geometric version of the circle method*, Annals of Mathematics 191 (2020), no. 3](https://doi.org/10.4007/annals.2020.191.3.4): as Projective closure (polynomial hypersurface and its infinity section)
@@ -583,7 +586,8 @@ Needed by 1 paper (not checked):
 Also: Projective envelope.  
 In an abelian category, a projective cover of an object M is an epimorphism p:P→M from a projective object P that is essential: a morphism g:Q→P with p∘g epi is itself epi, equivalently no proper subobject of P maps onto M. Projective covers are unique up to non-unique isomorphism when they exist, e.g. for finitely generated modules over semiperfect rings such as finite-dimensional algebras.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArtinAlgebras §1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ArtinAlgebras) (narrower); [PadicLocalLanglandsForGL2Qp §5.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/PadicLocalLanglandsForGL2Qp) (narrower); [ModpRepresentationsOfGL2OverLocalFields §4.6](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ModpRepresentationsOfGL2OverLocalFields) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ArtinAlgebras §1.5 Projective covers](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RepresentationTheory/ArtinAlgebras) (narrower).  
+Status of the work: defined in ArtinAlgebras §1.5.  
 Needed by 1 paper (not checked):
 
 - [Pramod N. Achar, William Hardesty, *Silting complexes of coherent sheaves and the Humphreys conjecture*, Duke Mathematical Journal 173 (2024), no. 12](https://doi.org/10.1215/00127094-2023-0060): as Projective cover (finite truncations of a highest-weight category)
@@ -876,7 +880,7 @@ Also: A_q(n); Quantum coordinate ring of the unipotent group; A_q(n(w)).
 For a symmetrizable Kac–Moody type, A_q(n)=⊕_{β∈Q_−}Hom_{Q(q)}(U_q^+(g)_{−β},Q(q)) is the graded dual of the positive half U_q^+(g), with multiplication dual to the twisted coproduct Δ_n(e_i)=e_i⊗1+1⊗e_i (into U_q^+⊗U_q^+ with q-twisted multiplication); its integral form A_q(n)_{Z[q^{±1}]} consists of the functionals with values in Z[q^{±1}] on the divided-power integral form of U_q^+(g). For a Weyl group element w, A_q(n(w)) denotes the analogous subalgebra attached to w.
 
 Built on: Quantized enveloping algebra.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [KLRAlgebras §5.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/KLRAlgebras) (narrower).  
+Tau Ceti roadmaps: no roadmap defines it (four readings).  
 Needed by 1 paper (not checked):
 
 - [Masaki Kashiwara, Myungho Kim, Se-jin Oh, Euiyong Park, *Monoidal categorification and quantum affine algebras II*, Inventiones mathematicae 236 (2024), no. 2](https://doi.org/10.1007/s00222-024-01249-1): as Quantum unipotent coordinate ring (finite simply-laced g over Q(q), with integral form)
@@ -956,7 +960,7 @@ Also: Quasi-isomorphic dg algebras; Quasi-isomorphism type; Weak equivalence of 
 A morphism of differential graded algebras of a fixed type (associative, commutative, Lie, or algebras over a dg operad P) is a quasi-isomorphism if its underlying chain map induces an isomorphism on homology. Two such algebras are quasi-isomorphic in that category if they are joined by a finite zigzag of quasi-isomorphisms of that type; this is the relation of having the same quasi-isomorphism type there.
 
 Built on: Algebra over an operad; Commutative differential graded algebra; Differential graded Lie algebra.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [RationalHomotopyModels §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower); [RationalHomotopyModels §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower); [DGAInfinity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower); [DGAInfinity §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (four readings). Places: [RationalHomotopyModels §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower); [DGAInfinity §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DGAInfinity) (wider); [RationalHomotopyModels §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/RationalHomotopyModels) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Ricardo Campos, Dan Petersen, Daniel Robert-Nicoud, Felix Wierstra, *Lie, associative and commutative quasi-isomorphism*, Acta Mathematica 233 (2024), no. 2](https://doi.org/10.4310/acta.2024.v233.n2.a1): as Quasi-isomorphic differential graded algebras (zigzags of strict quasi-isomorphisms in a specified category (associative, commutative or Lie dg algebras))
@@ -1040,7 +1044,8 @@ Needed by 1 paper (not checked):
 Also: Ramification of a quaternion algebra.  
 For a quaternion algebra B over a global field F, a place v is split if B⊗_F F_v≃M₂(F_v), and ramified if this local algebra is the quaternion division algebra. The ramification set may contain real and finite places; complex places are always split.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [GL2AutomorphicRepresentationsAndTransfer §R17.1.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GL2AutomorphicRepresentationsAndTransfer) (narrower); [QuaternionArithmetic §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuaternionArithmetic) (narrower); [QuaternionArithmetic §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuaternionArithmetic) (narrower); [ArithmeticFuchsianGroups §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticFuchsianGroups) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [QuaternionArithmetic §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuaternionArithmetic) (narrower); [QuaternionArithmetic §0.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuaternionArithmetic) (same); [QuaternionArithmetic §0.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/QuaternionArithmetic) (same).  
+Status of the work: defined in QuaternionArithmetic (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Paul D. Nelson, *Quantum variance on quaternion algebras, III*, Annals of Mathematics 203 (2026), no. 3](https://doi.org/10.4007/annals.2026.203.3.3): as Ramification of a quaternion algebra (finite ramification set S of a nonsplit quaternion algebra)

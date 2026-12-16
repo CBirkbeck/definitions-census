@@ -181,7 +181,7 @@ Also: W_nω^•_X; Canonical W_n-dualizing complex; Ekedahl dualizing complex.
 For a separated scheme X of finite type over a perfect field k of characteristic p, with structure map g_n:W_nX→Spec W_n(k), the Witt dualizing complex is W_nω^•_X=g_n^!W_n(k), a dualizing complex on W_nX. It carries the Cartier operator C:F_*W_nω^•_X→W_nω^•_X (the Frobenius trace) and restriction maps R:W_{n+1}ω^•_X→W_nω^•_X, and Wω^•_X=Rlim_n W_nω^•_X; for smooth X of pure dimension d it is W_nΩ^d_X[d].
 
 Built on: Witt vector sheaf; Exceptional inverse image; Dualizing complex; Grothendieck trace.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [CrystallineCohomologyPartII §4.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (two readings). Places: [CrystallineCohomologyPartII §4.1 The Witt canonical system and Ekedahl duality](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/CrystallineCohomologyPartII) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jefferson Baudin, *A Grauert–Riemenschneider vanishing theorem for Witt canonical sheaves*, Inventiones mathematicae 246 (2026), no. 3](https://doi.org/10.1007/s00222-026-01441-5): as Canonical W_n-dualizing complex (varieties over a perfect field; W_nω^•_X=g^!O_{W_n(k)} with C and R=C∘D(V), and the limit Wω^•_X)
@@ -250,7 +250,8 @@ Needed by 1 paper (not checked):
 Also: Hasse–Weil zeta function over a finite field.  
 For a finite-type scheme X over F_q, define Z(X,t)=exp(Σ_{n≥1}#X(F_{q^n})t^n/n) as a formal power series. Equivalently it is the Euler product ∏_{x closed}(1−t^{deg x})^{−1}. Expressions as rational functions or as alternating Frobenius determinants require additional theorems and are not built into the definition.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [DeligneWeightsAndPurity §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower); [WeilConjectures §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower); [FunctionFieldArithmetic §5.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/FunctionFieldArithmetic) (narrower); [EllipticCurves §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EllipticCurves) (narrower).  
+Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (two readings). Places: [DeligneWeightsAndPurity §1.10](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower); [WeilConjectures §1.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower).  
+Status of the work: defined in DeligneWeightsAndPurity §1.10.  
 Needed by 1 paper (not checked):
 
 - [Olivier Schiffmann, *Indecomposable vector bundles and stable Higgs bundles over smooth projective curves*, Annals of Mathematics 183 (2016), no. 1](https://annals.math.princeton.edu/2016/183-1/p06): as Zeta function of a variety over a finite field (zeta function of a smooth projective curve and its Frobenius expression)
@@ -261,7 +262,7 @@ Also: Artin–Mazur étale homotopy group; π_i^ét(X); Étale homotopy group.
 For a pointed connected locally noetherian scheme X (pointed by a geometric point) and i≥1, the i-th étale homotopy pro-group is π_i(Ét(X)), the pro-group of homotopy groups of the terms of the étale homotopy type; variants apply π_i to a completion of Ét(X) (profinite, pro-p-finite). Profinite and pro-p-finite ones may be regarded as affine group schemes over a field via pro-constant group schemes.
 
 Built on: Étale homotopy type; Pro-p-finite completion; Constant group scheme; Profinite group scheme.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [EtaleHomotopyTypes §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same); [EtaleHomotopyTypes §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (wider); [EtaleHomotopyTypes §6.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleHomotopyTypes §0.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (wider); [EtaleHomotopyTypes §3.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleHomotopyTypes) (same).  
 Needed by 1 paper (not checked):
 
 - [Shubhodip Mondal, Emanuel Reinecke, *Unipotent homotopy theory of schemes*, Journal of the American Mathematical Society 39 (2026), no. 1](https://doi.org/10.1090/jams/1064): as Artin–Mazur p-adic étale homotopy group (π_i of the pro-p-finite completion Ét(X)^∧_p for proper X over an algebraically closed field of characteristic p, viewed as an affine group scheme)
@@ -343,7 +344,7 @@ Also: Étale Betti number.
 For a variety over an algebraically closed field and a prime ℓ invertible in that field, its i-th ℓ-adic Betti number is b_i(X,ℓ)=dim_{Q_ℓ}H^i_et(X,Q_ℓ), when finite. Writing b_i without ℓ assumes an independence result in the given setting, such as the smooth proper varieties used here.
 
 Built on: Étale cohomology.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [WeilConjectures §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/WeilConjectures) (narrower); [DeligneWeightsAndPurity §10.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/DeligneWeightsAndPurity) (narrower).  
+Tau Ceti roadmaps: roadmaps define a narrower notion than these papers need (three readings). Places: [EtaleDualityAndPerverseSheaves §8.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/EtaleDualityAndPerverseSheaves) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Stefan Schröer, *There is no Enriques surface over the integers*, Annals of Mathematics 197 (2023), no. 1](https://doi.org/10.4007/annals.2023.197.1.1): as ℓ-adic Betti number (second Betti number of smooth proper surfaces)
@@ -353,7 +354,8 @@ Needed by 1 paper (not checked):
 For a Shimura variety with fixed level away from ℓ, the inverse system obtained by varying the ℓ-component of the level is the ℓ-adic level tower. The associated G(Q_ℓ)-torsor is its canonical ℓ-adic local system; where the prime-to-p tower extends étale over an integral model, its restriction to that model or its special fiber gives the corresponding torsor.
 
 Built on: Shimura variety; Étale fundamental group.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [ShimuraVarietiesPartII §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (four readings). Places: [ShimuraVarietiesPartII §7.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ShimuraVarietiesPartII) (narrower).  
+Status of the work: defined in ShimuraVarietiesPartII §7.1.  
 Needed by 1 paper (not checked):
 
 - [Mark Kisin and Rong Zhou, *Independence of ℓ for Frobenius conjugacy classes attached to abelian varieties*, Annals of Mathematics 202 (2025), no. 3](https://doi.org/10.4007/annals.2025.202.3.3): as Canonical l-adic torsor on an integral Shimura model (ℓ≠p on the specified integral Shimura model)

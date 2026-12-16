@@ -206,7 +206,8 @@ Also: Jellium energy; Logarithmic interaction energy; Coulomb energy of a point 
 For distinct points x₁,…,x_N in ℝ^d, a Coulomb kernel g and a background measure m of total mass N, the energy is F_N = ½∬_{x≠y} g(x − y) d(X − m)(x) d(X − m)(y) with X = Σ_i δ_{x_i}, that is Σ_{i<j} g(x_i − x_j) − Σ_i ∫ g(x_i − y) dm(y) + ½∬ g(x − y) dm(x) dm(y), the point self-interactions being removed; it is +∞ at a collision. It is the Hamiltonian of the one-component plasma.
 
 Built on: Coulomb kernel; Point configuration.  
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [ArithmeticDynamics §4.18](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower); [ArithmeticDynamics §2.5](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (two readings). Places: [ArithmeticDynamics §2.5 Local mutual energy and test functions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ArithmeticDynamics) (narrower).  
+Status of the work: defined in ArithmeticDynamics §2.5.  
 Needed by 1 paper (not checked):
 
 - [Thomas Leblé, *The two-dimensional one-component plasma is hyperuniform*, Duke Mathematical Journal 175 (2026), no. 5](https://doi.org/10.1215/00127094-2025-0036): as Logarithmic interaction energy (d = 2, g = −log|·|, uniform unit-density background on the disk Σ_N)
@@ -216,7 +217,7 @@ Needed by 1 paper (not checked):
 Also: Countable state Markov shift; Topological Markov shift.  
 For a countable directed graph G, the two-sided Markov shift is the space Σ(G) of sequences (xᵢ)_(i∈ℤ) with an edge xᵢ→x_(i+1) for every i, together with the left shift σ(x)ᵢ=x_(i+1). Give the vertex alphabet the discrete topology and Σ(G) the induced product topology, metrized for unequal sequences by exp(−min{|i|:xᵢ≠yᵢ}) and by zero on the diagonal.
 
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ClassicalErgodicTheory §8.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (two readings). Places: [ClassicalErgodicTheory §Subshifts of finite type.](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ClassicalErgodicTheory) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Jérôme Buzzi, Sylvain Crovisier, Omri Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Annals of Mathematics 195 (2022), no. 2](https://doi.org/10.4007/annals.2022.195.2.2): as Countable state Markov shift (countable or finite graph with no vertex lacking an incoming or outgoing edge)
@@ -308,7 +309,7 @@ Needed by 1 paper (not checked):
 Also: de Rham current; Current of bidegree (p,q).  
 A current on a smooth manifold X is a continuous linear functional on the space of compactly supported smooth differential forms of a fixed degree, with the inductive-limit topology of uniform convergence of all derivatives on fixed compact sets; currents of degree p act on test forms of complementary degree. On a complex manifold of dimension k a current of bidegree (p,q) acts on test forms of bidegree (k−p, k−q). Currents converge weakly when all pairings converge, and d, ∂, ∂̄ act on currents by duality, extending their action on forms.
 
-Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (two readings). Places: [GeometricCurrents §G1. Test forms, currents and mass](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower); [ComplexComparisonPartII §C5.4 Integration over analytic cycles and the Chern normalisation (CurrentCalculus)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [GeometricCurrents §G1. Test forms, currents and mass](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GeometricCurrents) (narrower); [ComplexComparisonPartII §C5.4 Integration over analytic cycles and the Chern normalisation (CurrentCalculus)](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII).  
 Status of the work: defined in ComplexComparisonPartII §C5.4.  
 Needed by 1 paper (checked):
 
@@ -401,7 +402,8 @@ Also: d^c operator; Complex differential operator; Twisted exterior derivative.
 On a complex manifold the exterior derivative splits as d = ∂ + ∂̄, and the real operator d^c is (i/2π)(∂̄ − ∂), so that dd^c = (i/π)∂∂̄ and dd^c log|z| = δ₀ in ℂ. Both act on currents by duality.
 
 Built on: Current.  
-Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (one reading). Places: [ComplexKahlerGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (narrower); [ComplexComparisonPartII §C1.3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexComparisonPartII) (narrower); [GrossZagierAndArithmeticHeights §2.2](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/GrossZagierAndArithmeticHeights) (narrower).  
+Tau Ceti roadmaps: a roadmap defines it in the generality these papers need (three readings). Places: [ComplexKahlerGeometry §Conventions](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/ComplexKahlerGeometry) (same); [Polylogarithms §5.2 Analytic cycles, resolutions and Poincaré–Lelong](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/Polylogarithms).  
+Status of the work: defined in ComplexKahlerGeometry (Conventions).  
 Needed by 1 paper (not checked):
 
 - [Thomas Gauthier, Johan Taflin, Gabriel Vigny, *Sparsity of postcritically finite maps of $\mathbb{P}^k$ and beyond: A complex analytic approach*, Publications mathématiques de l'IHÉS 143 (2026)](https://doi.org/10.5802/pmihes.1): as Complex differential operator (dd^c = (i/π)∂∂̄, d^c = (i/2π)(∂̄ − ∂))
@@ -605,7 +607,7 @@ Also: packing density; upper density of a packing; proportion of space covered.
 The (upper) density of a sphere packing 𝒫 in ℝⁿ is limsup_{R→∞}Vol(⋃𝒫∩B(0,R))/Vol(B(0,R)); the packing has a density if the limit exists, and the value does not depend on the centre of the balls B(0,R). For a lattice packing of radius r with lattice L the density exists and equals Vol(rBⁿ)/covol(L).
 
 Built on: Sphere packing; Lattice in a locally compact group.  
-Tau Ceti roadmaps: stated in less generality than the definition above, enough for these papers (one reading). Places: [LatticePackingsAndPerfectForms §1.4](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower).  
+Tau Ceti roadmaps: roadmaps cover some of the cases these papers need and not others (three readings). Places: [LatticePackingsAndPerfectForms §1.4 Packing radius, center density, density](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/LatticePackingsAndPerfectForms) (narrower).  
 Needed by 1 paper (not checked):
 
 - [Boaz Klartag, *Lattice packing of spheres in high dimensions using a stochastically evolving ellipsoid*, Inventiones mathematicae 244 (2026), no. 3](https://doi.org/10.1007/s00222-026-01412-w): as Density of a sphere packing (mainly lattice packings, Vol(rBⁿ)/covol(L))
@@ -1068,7 +1070,8 @@ Needed by 1 paper (not checked):
 Also: positive empirical process; uncentered empirical process.  
 Given i.i.d. Y₁,…,Y_N with law ν on a measurable space T and a class F of measurable functions, the empirical process is (P_N f)_{f∈F} with P_N f=N⁻¹Σ_i f(Y_i), P_N being the empirical measure. The usual centred and scaled version is √N(P_N f−∫f dν). The positive empirical process is the uncentred one for a class of nonnegative functions.
 
-Tau Ceti roadmaps: each roadmap below states the notion in part of this generality; together they cover the cases these papers use (one reading). Places: [MathematicalStatisticsAsymptotic §3.1](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsAsymptotic) (narrower); [MathematicalStatisticsAsymptotic §Layer 3](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsAsymptotic) (narrower).  
+Tau Ceti roadmaps: roadmaps define the cases these papers need (two readings). Places: [MathematicalStatisticsAsymptotic §Layer 3: empirical processes](https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/MathematicalStatisticsAsymptotic) (same).  
+Status of the work: defined in MathematicalStatisticsAsymptotic (Layer 3).  
 Needed by 1 paper (not checked):
 
 - [Jinyoung Park, Huy Tuan Pham, *On a conjecture of Talagrand on selector processes and a consequence on positive empirical processes*, Annals of Mathematics 199 (2024), no. 3](https://doi.org/10.4007/annals.2024.199.3.6): as Positive empirical process (uncentred, unscaled, nonnegative functions on a Polish space)
